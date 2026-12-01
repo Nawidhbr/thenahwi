@@ -952,7 +952,8 @@
       "library": "Bütün kütüphane",
       "newsLead": "Her hafta The Mantiqi tarafından toplanır.",
       "generationsLink": "Nahivcilerin tabakaları",
-      "tabaqatLink": "Nüzhetü'l-elibba, madde madde"
+      "tabaqatLink": "Nüzhetü'l-elibba, madde madde",
+      "bughyaLink": "Buğyetü'l-vuat, madde madde"
     },
     "curricula": {
       "title": "Müfredatlar",
@@ -1033,7 +1034,10 @@
       "generationsLead": "Aynı alimler, eski tabakat kitaplarının düzenlediği gibi ekol ve tabakaya göre, bir de yüzyıllara göre.",
       "tabaqatLink": "Nüzhetü'l-elibba, kitabın tamamı",
       "tabaqatLead": "İbnü'l-Enbari'nin nahivciler tarihi, madde madde, Arapça ve İngilizce; her madde kendi aliminin sayfasına bağlı.",
-      "inNuzhat": "Nüzhetü'l-elibba, madde {n}"
+      "inNuzhat": "Nüzhetü'l-elibba, madde {n}",
+      "inBughya": "Buğyetü'l-vuat, madde {n}",
+      "bughyaLink": "Buğyetü'l-vuat, kitabın tamamı",
+      "bughyaLead": "Süyuti'nin nahivciler sözlüğü, madde madde, Arapça ve İngilizce; her madde kendi aliminin sayfasına bağlı."
     },
     "scholar": {
       "life": "Hayatı",
@@ -1047,7 +1051,8 @@
       "school": "Ekol",
       "tabaqa": "Zübeydi'nin Tabakat'ında",
       "inNuzhat": "Nüzhetü'l-elibba'da",
-      "nuzhatEntry": "Madde {n}, {pages}"
+      "nuzhatEntry": "Madde {n}, {pages}",
+      "inBughya": "Buğyetü'l-vuat'ta"
     },
     "news": {
       "title": "Nahiv ve sarf havadisi",
@@ -1240,7 +1245,9 @@
       "undated": "Vefat yılı bilinmiyor",
       "grammarianOne": "1 nahivci",
       "nuzhatShort": "Nüzhe {n}",
-      "nuzhatLabel": "Nüzhetü'l-elibba'daki maddesi (madde {n})"
+      "nuzhatLabel": "Nüzhetü'l-elibba'daki maddesi (madde {n})",
+      "bughyaShort": "Buğye {n}",
+      "bughyaLabel": "Buğyetü'l-vuat'taki maddesi (madde {n})"
     },
     "tabaqat": {
       "title": "Nüzhetü'l-elibba: nahivcilerin tabakatı",
@@ -1258,7 +1265,8 @@
         "pages": "Sayfa",
         "copy": "Taranan nüsha",
         "scan": "Tarama",
-        "scanLink": "Baskı, sayfa sayfa"
+        "scanLink": "Baskı, sayfa sayfa",
+        "editor": "Neşir"
       },
       "preface": "Yazarın mukaddimesi",
       "closing": "Yazarın hatimesi: hocalarının silsilesi",
@@ -1291,7 +1299,43 @@
       "readBookLead": "Nüzhe'nin her maddesi Arapça ve İngilizce, alimlerin sayfalarına bağlı.",
       "facet": "Yüzyıl",
       "years": "H. {from}–{to}",
-      "pageInScan": "taramada s. {page}"
+      "pageInScan": "taramada s. {page}",
+      "overview": {
+        "title": "Nahivcilerin tabakatı, madde madde",
+        "description": "Nahivcilerin iki klasik tarihi, eksiksiz: İbnü'l-Enbari'nin Nüzhetü'l-elibba'sı ve Süyuti'nin Buğyetü'l-vuat'ı, harekeli Arapçasıyla ve bizim İngilizce çevirimizle.",
+        "kicker": "İki kitap, madde madde",
+        "lead": "Klasik tabakat eserlerinin anlattığı gibi nahivcilerin hayatları: iki kitap, her biri sitede eksiksiz, ilk baskısının Arapçasıyla ve bizim İngilizce çevirimizle; her madde kendi aliminin sayfasına bağlı.",
+        "booksKicker": "Kitaplar",
+        "booksTitle": "İki tabakat eseri",
+        "open": "Kitabı açın",
+        "progress": "Şimdiye kadar yaklaşık {m} maddeden {n}",
+        "order": {
+          "death": "Vefat sırasına göre",
+          "alphabetical": "Ad sırasına göre"
+        },
+        "nuzhatSummary": "İbnü'l-Enbari (ö. 577/1181): Ebu'l-Esved ed-Düeli'den kendi hocalarına kadar nahivcilerin hikayesi, vefat sırasına göre, 181 kısa maddede.",
+        "togetherKicker": "İki kitap, bir ansiklopedi",
+        "togetherTitle": "Hikaye ve başvuru eseri",
+        "together": "Nüzhe ilk altı yüzyılın hikayesidir, baştan sona okunacak kadar kısadır; Buğye ise Süyuti'nin zamanına kadar bütün geleneğin başvuru eseridir, bir nahivciyi aramak içindir. Her alimin sayfası onun iki kitaptaki maddelerine bağlanır; tabakalar sayfası da alimleri Zübeydi'nin listelerine yerleştirir.",
+        "generations": "Nahivcilerin tabakaları"
+      },
+      "bughya": {
+        "title": "Buğyetü'l-vuat: Süyuti'nin nahivciler tabakatı",
+        "description": "Süyuti'nin Buğyetü'l-vuat'ı, kitabın tamamı: yaklaşık 2.200 nahivci ve lügatçi, 1908 Kahire baskısının harekeli Arapçasıyla ve bizim İngilizce çevirimizle.",
+        "lead": "Süyuti'nin nahivciler ve lügatçiler sözlüğü, ilk nesillerden kendi hocalarına kadar: kitabın tamamı, madde madde, ilk baskısının Arapçasıyla ve bizim İngilizce çevirimizle.",
+        "summary": "Süyuti (ö. 911/1505): kendi zamanına kadar yaklaşık 2.200 nahivci ve lügatçi, ad sırasına göre, önce Muhammed ve Ahmed adını taşıyanlar; tabakat eserlerinin en kapsamlısı.",
+        "introTitle": "Süyuti'nin nahivciler sözlüğü",
+        "entriesTitle": "Kitabın sırasıyla nahivciler",
+        "entriesLead": "Her madde kitabın kendi sırasıyla, adlarının bölümlerine göre, numarası, vefat yılı ve şehriyle. Bir bölüm seçin ya da kimlerin o yüzyılda vefat ettiğini görmek için bir yüzyıl seçin.",
+        "entryTitle": "Buğyetü'l-vuat'ta {name}",
+        "entryDescription": "Süyuti'nin Buğyetü'l-vuat'ında {name}{died} (madde {n}): 1326/1908 Kahire baskısının harekeli Arapçası, bizim İngilizce çevirimizle.",
+        "closing": "Yazarın hatimesi: kaynakları",
+        "readBookLead": "Buğye'nin her maddesi Arapça ve İngilizce, alimlerin sayfalarına bağlı.",
+        "sectionLabel": "Bölüm",
+        "allSections": "Bütün bölümler",
+        "appendix": "Maddelerden sonra",
+        "englishOnly": "Maddeler Arapçanın yanında İngilizce açılır: sayfaları henüz bu dile çevrilmedi."
+      }
     }
   },
   "preview": {
@@ -1634,7 +1678,8 @@
     "ownCourse": "The Nahwi'nin, klasik ilk kitaplardan yararlanan, sarf ve nahvin temelleri üzerine kendi kursu; hiçbir asıl metin gösterilmez.",
     "translationLanguages": "The Nahwi'ye ait, {language} aslından: {languages} dillerine. Dili pasajların altında seçin.",
     "and": "ve",
-    "transcribedVocalised": "The Nahwi tarafından taş baskıdan aktarıldı ve bizim tarafımızdan harekelendi (baskıda hareke azdır); kenarlarındaki okuyucu notları olmadan"
+    "transcribedVocalised": "The Nahwi tarafından taş baskıdan aktarıldı ve bizim tarafımızdan harekelendi (baskıda hareke azdır); kenarlarındaki okuyucu notları olmadan",
+    "transcribedTypeset": "The Nahwi tarafından baskıdan aktarıldı ve bizim tarafımızdan harekelendi (baskıda hareke azdır); musahhihin dipnotları olmadan"
   },
   "contact": {
     "title": "İletişim",

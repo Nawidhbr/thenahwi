@@ -952,7 +952,8 @@
       "library": "De hele bibliotheek",
       "newsLead": "Elke week verzameld door The Mantiqi.",
       "generationsLink": "De generaties van de grammatici",
-      "tabaqatLink": "Nuzhat al-alibba', vermelding voor vermelding"
+      "tabaqatLink": "Nuzhat al-alibba', vermelding voor vermelding",
+      "bughyaLink": "Bughyat al-wu'at, vermelding voor vermelding"
     },
     "curricula": {
       "title": "Leerplannen",
@@ -1033,7 +1034,10 @@
       "generationsLead": "Dezelfde geleerden per school en generatie, zoals de oude tabaqat-boeken ze ordenen, en per eeuw.",
       "tabaqatLink": "Nuzhat al-alibba', het hele boek",
       "tabaqatLead": "De geschiedenis van de grammatici van Ibn al-Anbari, vermelding voor vermelding, in het Arabisch en het Engels, elk verbonden met de pagina van zijn geleerde.",
-      "inNuzhat": "Nuzhat al-alibba', vermelding {n}"
+      "inNuzhat": "Nuzhat al-alibba', vermelding {n}",
+      "inBughya": "Bughyat al-wu'at, vermelding {n}",
+      "bughyaLink": "Bughyat al-wu'at, het hele boek",
+      "bughyaLead": "Het woordenboek van de grammatici van al-Suyuti, vermelding voor vermelding, in het Arabisch en het Engels, elk verbonden met de pagina van zijn geleerde."
     },
     "scholar": {
       "life": "Leven",
@@ -1047,7 +1051,8 @@
       "school": "School",
       "tabaqa": "In de Tabaqat van al-Zubaydi",
       "inNuzhat": "In Nuzhat al-alibba'",
-      "nuzhatEntry": "Vermelding {n}, {pages}"
+      "nuzhatEntry": "Vermelding {n}, {pages}",
+      "inBughya": "In Bughyat al-wu'at"
     },
     "news": {
       "title": "Nieuws over nahw en sarf",
@@ -1240,7 +1245,9 @@
       "undated": "Sterfjaar onbekend",
       "grammarianOne": "1 grammaticus",
       "nuzhatShort": "Nuzhat {n}",
-      "nuzhatLabel": "Zijn vermelding in Nuzhat al-alibba' (vermelding {n})"
+      "nuzhatLabel": "Zijn vermelding in Nuzhat al-alibba' (vermelding {n})",
+      "bughyaShort": "Bughya {n}",
+      "bughyaLabel": "Zijn vermelding in Bughyat al-wu'at (vermelding {n})"
     },
     "tabaqat": {
       "title": "Nuzhat al-alibba': de tabaqat van de grammatici",
@@ -1258,7 +1265,8 @@
         "pages": "Bladzijden",
         "copy": "Gescand exemplaar",
         "scan": "Scan",
-        "scanLink": "De druk, bladzijde voor bladzijde"
+        "scanLink": "De druk, bladzijde voor bladzijde",
+        "editor": "Uitgave"
       },
       "preface": "Het voorwoord van de schrijver",
       "closing": "Het slot van de schrijver: zijn keten van leraren",
@@ -1291,7 +1299,43 @@
       "readBookLead": "Elke vermelding van de Nuzha in het Arabisch en het Engels, verbonden met de pagina's van de geleerden.",
       "facet": "Eeuw",
       "years": "AH {from}–{to}",
-      "pageInScan": "blz. {page} in de scan"
+      "pageInScan": "blz. {page} in de scan",
+      "overview": {
+        "title": "De tabaqat van de grammatici, vermelding voor vermelding",
+        "description": "Twee klassieke geschiedenissen van de grammatici, volledig: Ibn al-Anbari's Nuzhat al-alibba' en al-Suyuti's Bughyat al-wu'at, in gevocaliseerd Arabisch.",
+        "kicker": "Twee boeken, vermelding voor vermelding",
+        "lead": "De levens van de grammatici zoals de klassieke tabaqat-werken ze vertellen: twee boeken, elk volledig op de site, in het Arabisch van zijn eerste druk met ons Engels, elke vermelding verbonden met de pagina van haar geleerde.",
+        "booksKicker": "De boeken",
+        "booksTitle": "Twee tabaqat-werken",
+        "open": "Open het boek",
+        "progress": "Tot nu toe {n} van ongeveer {m} vermeldingen",
+        "order": {
+          "death": "Op volgorde van overlijden",
+          "alphabetical": "Op volgorde van naam"
+        },
+        "nuzhatSummary": "Ibn al-Anbari (gest. 577/1181): het verhaal van de grammatici van Abu al-Aswad al-Du'ali tot zijn eigen leraren, op volgorde van overlijden, in 181 korte vermeldingen.",
+        "togetherKicker": "Twee boeken, één encyclopedie",
+        "togetherTitle": "Het verhaal en het naslagwerk",
+        "together": "De Nuzha is het verhaal van de eerste zes eeuwen, kort genoeg om helemaal door te lezen; de Bughya is het naslagwerk voor de hele traditie tot de tijd van al-Suyuti, om een grammaticus in op te zoeken. De pagina van elke geleerde linkt naar zijn vermeldingen in allebei, en de pagina over de generaties plaatst de geleerden in de lijsten van al-Zubaydi.",
+        "generations": "De generaties van de grammatici"
+      },
+      "bughya": {
+        "title": "Bughyat al-wu'at: de tabaqat van de grammatici van al-Suyuti",
+        "description": "De Bughyat al-wu'at van al-Suyuti, het hele boek: zo'n 2200 grammatici en lexicografen in gevocaliseerd Arabisch uit de Caïreense druk van 1908, met ons Engels.",
+        "lead": "Het woordenboek van de grammatici en lexicografen van al-Suyuti, van de eerste generaties tot zijn eigen leraren: het hele boek, vermelding voor vermelding, in het Arabisch van zijn eerste druk met ons Engels.",
+        "summary": "Al-Suyuti (gest. 911/1505): zo'n 2200 grammatici en lexicografen tot in zijn eigen tijd, op volgorde van naam, eerst wie Muhammad of Ahmad heet; de uitgebreidste van de tabaqat.",
+        "introTitle": "Het woordenboek van de grammatici van al-Suyuti",
+        "entriesTitle": "De grammatici in de volgorde van het boek",
+        "entriesLead": "Elke vermelding in de eigen volgorde van het boek, per afdeling van zijn namen, met haar nummer, het sterfjaar en de stad. Kies een afdeling, of een eeuw om te zien wie er toen stierf.",
+        "entryTitle": "{name} in Bughyat al-wu'at",
+        "entryDescription": "{name}{died} in Bughyat al-wu'at van al-Suyuti (vermelding {n}): het Arabisch van de Caïreense druk van 1326/1908, gevocaliseerd, met ons Engels.",
+        "closing": "Het slot van de schrijver: zijn bronnen",
+        "readBookLead": "Elke vermelding van de Bughya in het Arabisch en het Engels, verbonden met de pagina's van de geleerden.",
+        "sectionLabel": "Afdeling",
+        "allSections": "Alle afdelingen",
+        "appendix": "Na de vermeldingen",
+        "englishOnly": "De vermeldingen openen in het Engels, naast het Arabisch: hun pagina's zijn nog niet in deze taal vertaald."
+      }
     }
   },
   "preview": {
@@ -1634,7 +1678,8 @@
     "ownCourse": "De eigen cursus van The Nahwi over de grondslagen van sarf en nahw, gebaseerd op de klassieke beginnersboeken; er wordt geen originele tekst getoond.",
     "translationLanguages": "Van The Nahwi zelf, uit het {language} origineel: in het {languages}. Kies de taal onder de passages.",
     "and": "en",
-    "transcribedVocalised": "door The Nahwi overgeschreven uit de lithografie en door ons gevocaliseerd (de druk heeft weinig klinkers), zonder de aantekeningen van de lezer in de marges"
+    "transcribedVocalised": "door The Nahwi overgeschreven uit de lithografie en door ons gevocaliseerd (de druk heeft weinig klinkers), zonder de aantekeningen van de lezer in de marges",
+    "transcribedTypeset": "door The Nahwi overgeschreven uit de druk en door ons gevocaliseerd (de druk heeft weinig klinkers), zonder de voetnoten van de corrector"
   },
   "contact": {
     "title": "Contact",

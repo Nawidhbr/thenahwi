@@ -952,7 +952,8 @@
       "library": "Seluruh perpustakaan",
       "newsLead": "Dikumpulkan setiap pekan oleh The Mantiqi.",
       "generationsLink": "Thabaqat para ahli nahwu",
-      "tabaqatLink": "Nuzhatul Alibba', entri demi entri"
+      "tabaqatLink": "Nuzhatul Alibba', entri demi entri",
+      "bughyaLink": "Bughyatul Wu'at, entri demi entri"
     },
     "curricula": {
       "title": "Kurikulum",
@@ -1033,7 +1034,10 @@
       "generationsLead": "Para ulama yang sama menurut mazhab dan generasi, sebagaimana disusun kitab-kitab thabaqat lama, dan menurut abad.",
       "tabaqatLink": "Nuzhatul Alibba', seluruh kitab",
       "tabaqatLead": "Sejarah para ahli nahwu karya Ibnul Anbari, entri demi entri, dalam bahasa Arab dan Inggris, masing-masing terhubung dengan halaman ulamanya.",
-      "inNuzhat": "Nuzhatul Alibba', entri {n}"
+      "inNuzhat": "Nuzhatul Alibba', entri {n}",
+      "inBughya": "Bughyatul Wu'at, entri {n}",
+      "bughyaLink": "Bughyatul Wu'at, seluruh kitab",
+      "bughyaLead": "Kamus para ahli nahwu karya as-Suyuthi, entri demi entri, dalam bahasa Arab dan Inggris, masing-masing terhubung dengan halaman ulamanya."
     },
     "scholar": {
       "life": "Riwayat hidup",
@@ -1047,7 +1051,8 @@
       "school": "Mazhab",
       "tabaqa": "Dalam Thabaqat az-Zubaidi",
       "inNuzhat": "Dalam Nuzhatul Alibba'",
-      "nuzhatEntry": "Entri {n}, {pages}"
+      "nuzhatEntry": "Entri {n}, {pages}",
+      "inBughya": "Dalam Bughyatul Wu'at"
     },
     "news": {
       "title": "Berita nahwu dan sharaf",
@@ -1240,7 +1245,9 @@
       "undated": "Tahun wafat tidak diketahui",
       "grammarianOne": "1 ahli nahwu",
       "nuzhatShort": "Nuzhah {n}",
-      "nuzhatLabel": "Entrinya dalam Nuzhatul Alibba' (entri {n})"
+      "nuzhatLabel": "Entrinya dalam Nuzhatul Alibba' (entri {n})",
+      "bughyaShort": "Bughyah {n}",
+      "bughyaLabel": "Entrinya dalam Bughyatul Wu'at (entri {n})"
     },
     "tabaqat": {
       "title": "Nuzhatul Alibba': thabaqat para ahli nahwu",
@@ -1258,7 +1265,8 @@
         "pages": "Halaman",
         "copy": "Naskah yang dipindai",
         "scan": "Pindaian",
-        "scanLink": "Cetakannya, halaman demi halaman"
+        "scanLink": "Cetakannya, halaman demi halaman",
+        "editor": "Edisi"
       },
       "preface": "Muqaddimah pengarang",
       "closing": "Penutup pengarang: sanad guru-gurunya",
@@ -1291,7 +1299,43 @@
       "readBookLead": "Setiap entri Nuzhah dalam bahasa Arab dan Inggris, terhubung dengan halaman-halaman para ulama.",
       "facet": "Abad",
       "years": "{from}–{to} H",
-      "pageInScan": "hlm. {page} dalam pindaian"
+      "pageInScan": "hlm. {page} dalam pindaian",
+      "overview": {
+        "title": "Thabaqat para ahli nahwu, entri demi entri",
+        "description": "Dua sejarah klasik para ahli nahwu, lengkap: Nuzhatul Alibba' karya Ibnul Anbari dan Bughyatul Wu'at karya as-Suyuthi, dalam bahasa Arab berharakat.",
+        "kicker": "Dua kitab, entri demi entri",
+        "lead": "Riwayat hidup para ahli nahwu sebagaimana diceritakan kitab-kitab thabaqat klasik: dua kitab, masing-masing lengkap di situs ini, dalam bahasa Arab cetakan pertamanya dengan terjemahan Inggris kami, setiap entri terhubung dengan halaman ulamanya.",
+        "booksKicker": "Kitab-kitab",
+        "booksTitle": "Dua kitab thabaqat",
+        "open": "Buka kitab",
+        "progress": "Sejauh ini {n} dari sekitar {m} entri",
+        "order": {
+          "death": "Menurut urutan wafat",
+          "alphabetical": "Menurut urutan nama"
+        },
+        "nuzhatSummary": "Ibnul Anbari (w. 577/1181): kisah para ahli nahwu dari Abul Aswad ad-Du'ali sampai guru-gurunya sendiri, menurut urutan wafat, dalam 181 entri pendek.",
+        "togetherKicker": "Dua kitab, satu ensiklopedia",
+        "togetherTitle": "Kisah dan rujukan",
+        "together": "Nuzhah adalah kisah enam abad pertama, cukup pendek untuk dibaca sampai habis; Bughyah adalah rujukan bagi seluruh tradisi sampai masa as-Suyuthi, tempat mencari seorang ahli nahwu. Halaman setiap ulama terhubung ke entri-entrinya di kedua kitab, dan halaman generasi para ahli nahwu menempatkan para ulama dalam daftar-daftar az-Zubaidi.",
+        "generations": "Thabaqat para ahli nahwu"
+      },
+      "bughya": {
+        "title": "Bughyatul Wu'at: thabaqat para ahli nahwu karya as-Suyuthi",
+        "description": "Bughyatul Wu'at karya as-Suyuthi, seluruh kitab: sekitar 2.200 ahli nahwu dan bahasa, dalam bahasa Arab berharakat dari cetakan Kairo 1908.",
+        "lead": "Kamus para ahli nahwu dan ahli bahasa karya as-Suyuthi, dari generasi-generasi pertama sampai guru-gurunya sendiri: seluruh kitab, entri demi entri, dalam bahasa Arab cetakan pertamanya dengan terjemahan Inggris kami.",
+        "summary": "As-Suyuthi (w. 911/1505): sekitar 2.200 ahli nahwu dan ahli bahasa sampai masanya sendiri, menurut urutan nama, yang bernama Muhammad dan Ahmad lebih dahulu; kitab thabaqat yang paling lengkap.",
+        "introTitle": "Kamus para ahli nahwu karya as-Suyuthi",
+        "entriesTitle": "Para ahli nahwu menurut urutan kitab",
+        "entriesLead": "Setiap entri menurut urutan kitab itu sendiri, per bab nama-namanya, dengan nomornya, tahun wafat dan kotanya. Pilih sebuah bab, atau sebuah abad untuk melihat siapa yang wafat pada abad itu.",
+        "entryTitle": "{name} dalam Bughyatul Wu'at",
+        "entryDescription": "{name}{died} dalam Bughyatul Wu'at karya as-Suyuthi (entri {n}): bahasa Arab cetakan Kairo tahun 1326/1908, berharakat, dengan terjemahan Inggris kami.",
+        "closing": "Penutup pengarang: sumber-sumbernya",
+        "readBookLead": "Setiap entri Bughyah dalam bahasa Arab dan Inggris, terhubung dengan halaman-halaman para ulama.",
+        "sectionLabel": "Bab",
+        "allSections": "Semua bab",
+        "appendix": "Sesudah entri-entri",
+        "englishOnly": "Entri-entri terbuka dalam bahasa Inggris, di samping bahasa Arab: halaman-halamannya belum diterjemahkan ke bahasa ini."
+      }
     }
   },
   "preview": {
@@ -1634,7 +1678,8 @@
     "ownCourse": "Kursus The Nahwi sendiri tentang dasar-dasar sharaf dan nahwu, bersumber dari kitab-kitab dasar klasik; tidak ada teks asli yang ditampilkan.",
     "translationLanguages": "Milik The Nahwi sendiri, dari teks asli bahasa {language}: ke dalam {languages}. Pilih bahasanya di bawah bagian-bagian teks.",
     "and": "dan",
-    "transcribedVocalised": "disalin oleh The Nahwi dari cetakan litografi dan diberi harakat oleh kami (cetakannya sedikit berharakat), tanpa catatan pembaca di pinggirnya"
+    "transcribedVocalised": "disalin oleh The Nahwi dari cetakan litografi dan diberi harakat oleh kami (cetakannya sedikit berharakat), tanpa catatan pembaca di pinggirnya",
+    "transcribedTypeset": "disalin oleh The Nahwi dari cetakannya dan diberi harakat oleh kami (cetakannya sedikit berharakat), tanpa catatan kaki pentashihnya"
   },
   "contact": {
     "title": "Kontak",

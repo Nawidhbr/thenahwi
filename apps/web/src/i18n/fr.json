@@ -952,7 +952,8 @@
       "library": "Toute la bibliothèque",
       "newsLead": "Rassemblées chaque semaine par The Mantiqi.",
       "generationsLink": "Les générations des grammairiens",
-      "tabaqatLink": "La Nuzhat al-alibbâ', notice par notice"
+      "tabaqatLink": "La Nuzhat al-alibbâ', notice par notice",
+      "bughyaLink": "La Bughyat al-wu'ât, notice par notice"
     },
     "curricula": {
       "title": "Cursus",
@@ -1033,7 +1034,10 @@
       "generationsLead": "Les mêmes savants par école et par génération, comme les anciens livres de tabaqât les présentent, et par siècle.",
       "tabaqatLink": "La Nuzhat al-alibbâ', le livre entier",
       "tabaqatLead": "L'histoire des grammairiens d'Ibn al-Anbârî, notice par notice, en arabe et en anglais, chacune reliée à la page de son savant.",
-      "inNuzhat": "Nuzhat al-alibbâ', notice {n}"
+      "inNuzhat": "Nuzhat al-alibbâ', notice {n}",
+      "inBughya": "Bughyat al-wu'ât, notice {n}",
+      "bughyaLink": "La Bughyat al-wu'ât, le livre entier",
+      "bughyaLead": "Le dictionnaire des grammairiens d'al-Suyûtî, notice par notice, en arabe et en anglais, chacune reliée à la page de son savant."
     },
     "scholar": {
       "life": "Vie",
@@ -1047,7 +1051,8 @@
       "school": "École",
       "tabaqa": "Dans les Tabaqât d'al-Zubaydî",
       "inNuzhat": "Dans la Nuzhat al-alibbâ'",
-      "nuzhatEntry": "Notice {n}, {pages}"
+      "nuzhatEntry": "Notice {n}, {pages}",
+      "inBughya": "Dans la Bughyat al-wu'ât"
     },
     "news": {
       "title": "Actualités du nahw et du sarf",
@@ -1240,7 +1245,9 @@
       "undated": "Année de mort inconnue",
       "grammarianOne": "1 grammairien",
       "nuzhatShort": "Nuzhat {n}",
-      "nuzhatLabel": "Sa notice dans la Nuzhat al-alibbâ' (notice {n})"
+      "nuzhatLabel": "Sa notice dans la Nuzhat al-alibbâ' (notice {n})",
+      "bughyaShort": "Bughya {n}",
+      "bughyaLabel": "Sa notice dans la Bughyat al-wu'ât (notice {n})"
     },
     "tabaqat": {
       "title": "La Nuzhat al-alibbâ' : les tabaqât des grammairiens",
@@ -1258,7 +1265,8 @@
         "pages": "Pages",
         "copy": "Exemplaire numérisé",
         "scan": "Scan",
-        "scanLink": "L'édition, page par page"
+        "scanLink": "L'édition, page par page",
+        "editor": "Établissement du texte"
       },
       "preface": "La préface de l'auteur",
       "closing": "La conclusion de l'auteur : sa chaîne de maîtres",
@@ -1291,7 +1299,43 @@
       "readBookLead": "Chaque notice de la Nuzhat en arabe et en anglais, reliée aux pages des savants.",
       "facet": "Siècle",
       "years": "{from}–{to} de l'hégire",
-      "pageInScan": "p. {page} dans le scan"
+      "pageInScan": "p. {page} dans le scan",
+      "overview": {
+        "title": "Les tabaqât des grammairiens, notice par notice",
+        "description": "Deux histoires classiques des grammairiens, en entier : la Nuzhat al-alibbâ' d'Ibn al-Anbârî et la Bughyat al-wu'ât d'al-Suyûtî, en arabe vocalisé avec notre anglais.",
+        "kicker": "Deux livres, notice par notice",
+        "lead": "La vie des grammairiens telle que la racontent les ouvrages classiques de tabaqât : deux livres, chacun en entier sur le site, dans l'arabe de sa première édition avec notre traduction anglaise, chaque notice reliée à la page de son savant.",
+        "booksKicker": "Les livres",
+        "booksTitle": "Deux ouvrages de tabaqât",
+        "open": "Ouvrir le livre",
+        "progress": "{n} notices sur environ {m} à ce jour",
+        "order": {
+          "death": "Par ordre de décès",
+          "alphabetical": "Par ordre des noms"
+        },
+        "nuzhatSummary": "Ibn al-Anbârî (m. 577/1181) : l'histoire des grammairiens d'Abû al-Aswad al-Du'alî à ses propres maîtres, par ordre de décès, en 181 notices brèves.",
+        "togetherKicker": "Deux livres, une encyclopédie",
+        "togetherTitle": "Le récit et l'ouvrage de référence",
+        "together": "La Nuzhat est le récit des six premiers siècles, assez courte pour être lue d'un bout à l'autre ; la Bughya est l'ouvrage de référence pour toute la tradition jusqu'à l'époque d'al-Suyûtî, où l'on cherche un grammairien. La page de chaque savant renvoie à ses notices dans les deux livres, et la page des générations place les savants dans les listes d'al-Zubaydî.",
+        "generations": "Les générations des grammairiens"
+      },
+      "bughya": {
+        "title": "La Bughyat al-wu'ât : les tabaqât des grammairiens d'al-Suyûtî",
+        "description": "La Bughyat al-wu'ât d'al-Suyûtî, le livre entier : quelque 2200 grammairiens et lexicographes en arabe vocalisé d'après l'édition du Caire de 1908, avec notre anglais.",
+        "lead": "Le dictionnaire des grammairiens et des lexicographes d'al-Suyûtî, des premières générations à ses propres maîtres : le livre entier, notice par notice, dans l'arabe de sa première édition, avec notre traduction anglaise.",
+        "summary": "Al-Suyûtî (m. 911/1505) : quelque 2200 grammairiens et lexicographes jusqu'à son époque, par ordre des noms, ceux qui s'appellent Muhammad et Ahmad en tête ; le plus complet des tabaqât.",
+        "introTitle": "Le dictionnaire des grammairiens d'al-Suyûtî",
+        "entriesTitle": "Les grammairiens dans l'ordre du livre",
+        "entriesLead": "Chaque notice dans l'ordre propre du livre, par les sections de ses noms, avec son numéro, l'année de sa mort et sa ville. Choisissez une section, ou un siècle pour voir qui y est mort.",
+        "entryTitle": "{name} dans la Bughyat al-wu'ât",
+        "entryDescription": "{name}{died} : notice {n} de la Bughyat al-wu'ât d'al-Suyûtî, en arabe vocalisé d'après l'édition du Caire de 1326/1908, avec notre traduction anglaise.",
+        "closing": "La conclusion de l'auteur : ses sources",
+        "readBookLead": "Chaque notice de la Bughya en arabe et en anglais, reliée aux pages des savants.",
+        "sectionLabel": "Section",
+        "allSections": "Toutes les sections",
+        "appendix": "Après les notices",
+        "englishOnly": "Les notices s'ouvrent en anglais, à côté de l'arabe : leurs pages ne sont pas encore traduites dans cette langue."
+      }
     }
   },
   "preview": {
@@ -1634,7 +1678,8 @@
     "ownCourse": "Le cours propre de The Nahwi sur les fondements du sarf et du nahw, puisé dans les manuels classiques ; aucun texte original n'est affiché.",
     "translationLanguages": "Celle de The Nahwi, d'après l'original {language} : en {languages}. Choisissez la langue sous les passages.",
     "and": "et",
-    "transcribedVocalised": "transcrit par The Nahwi d'après la lithographie et vocalisé par nous (l'édition porte peu de voyelles), sans les notes du lecteur dans ses marges"
+    "transcribedVocalised": "transcrit par The Nahwi d'après la lithographie et vocalisé par nous (l'édition porte peu de voyelles), sans les notes du lecteur dans ses marges",
+    "transcribedTypeset": "transcrit par The Nahwi d'après l'édition et vocalisé par nous (l'édition porte peu de voyelles), sans les notes de bas de page du correcteur"
   },
   "contact": {
     "title": "Contact",
