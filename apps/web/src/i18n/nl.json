@@ -12,7 +12,8 @@
     "home": "Home",
     "book": "Het boek",
     "glossary": "Begrippen",
-    "about": "Over"
+    "about": "Over",
+    "menu": "Menu"
   },
   "header": {
     "search": "Zoek in begrippen en tekst",
@@ -243,17 +244,17 @@
     "description": "Wat The Nahwi bewaart en meet: geen accounts, geen cookies, geen volgen over sites heen.",
     "intro": "The Nahwi heeft geen accounts en plaatst geen cookies.",
     "deviceTitle": "Op je apparaat",
-    "device": "Je voortgang, het madrasapad dat je koos, je antwoorden bij de oefeningen, wanneer elke les weer aan de beurt is voor herhaling, hoeveel toetsen je per dag maakt en je dagdoel, je keuzes voor het thema, de transliteratie, de klinkertekens en het lettertype, en de datum van het nieuwste nieuws dat je hebt gezien (om te tonen wat nieuw is) worden bewaard in de lokale opslag van je browser. Ze verlaten je apparaat nooit. Als je je browsergegevens wist, zijn ze weg.",
+    "device": "Je voortgang, het madrasapad dat je koos, je antwoorden bij de oefeningen, wanneer elke les weer aan de beurt is voor herhaling, hoeveel toetsen je per dag maakt en je dagdoel, je keuzes voor het thema, de transliteratie, de klinkertekens, het lettertype, de jaartelling van de datums en de taal van de vertalingen, en de datum van het nieuwste nieuws dat je hebt gezien (om te tonen wat nieuw is) worden bewaard in de lokale opslag van je browser. Ze verlaten je apparaat nooit. Als je je browsergegevens wist, zijn ze weg.",
     "offline": "Zodat je offline kunt lezen, bewaart de site de cursus, de teksten en de pagina's die je hebt gelezen in de cache van je browser.",
     "statsTitle": "Bezoekersstatistieken",
-    "stats": "Om te zien welke pagina's worden gebruikt, tellen we paginaweergaven met Vercel Web Analytics. Dat gebruikt geen cookies, volgt je niet naar andere sites en slaat je IP-adres niet op; bezoeken worden alleen in totalen geteld. De lettertypen komen van deze site zelf, dus je browser maakt geen contact met Google of een andere letterdienst. De knoppen “Google Translate” onder de oude teksten sturen die passage alleen naar Google Translate als je erop klikt.",
+    "stats": "Om te zien welke pagina's worden gebruikt, tellen we paginaweergaven met Vercel Web Analytics. Dat gebruikt geen cookies, volgt je niet naar andere sites en slaat je IP-adres niet op; bezoeken worden alleen in totalen geteld. De lettertypen komen van deze site zelf, dus je browser maakt geen contact met Google of een andere letterdienst. Het nieuws over nahw en sarf wordt in je browser gelezen uit de nieuwsfeed van The Mantiqi (themantiqi.com), de moedersite: je browser vraagt dat bestand op zoals hij een pagina opvraagt, zonder cookies en zonder iets over jou.",
     "contactTitle": "Het contactformulier",
     "contact": "Wat je in het contactformulier schrijft (je naam, e-mailadres, onderwerp en bericht) wordt per e-mail naar {email} gestuurd, via de maildienst Resend, zodat we het kunnen lezen en beantwoorden. Het wordt niet op deze site bewaard en nergens anders voor gebruikt.",
     "errorsTitle": "Foutmeldingen",
     "errors": "Als een script op een pagina in je browser misgaat, wordt een kort bericht naar de site gestuurd zodat we het kunnen herstellen: de pagina, de foutmelding, waar in het script het gebeurde en de naam van je browser. Er staat niets over jou in, ook niet je IP-adres; het blijft alleen korte tijd in het serverlog staan en wordt nergens anders voor gebruikt.",
     "descriptionAccounts": "Wat The Nahwi bewaart en meet: accounts naar keuze, bewaard in de EU, geen cookies, geen volgen over sites heen.",
     "introAccounts": "The Nahwi plaatst geen cookies. Een account is niet verplicht: alles wat open is, blijft ook zonder account open, en je voortgang blijft dan gewoon op dit apparaat.",
-    "deviceAccounts": "Je voortgang, het gekozen madrasapad, je oefenantwoorden, wanneer elke les weer aan de beurt is voor herhaling, hoeveel toetsen je per dag maakt en je dagdoel, je keuzes voor thema, transliteratie, klinkertekens en lettertype, en de datum van het nieuwste nieuws dat je zag (om te tonen wat nieuw is) staan in de lokale opslag van je browser. Ze blijven op je apparaat, tenzij je inlogt (zie hieronder). Wis je je browsergegevens, dan verdwijnen ze van dit apparaat.",
+    "deviceAccounts": "Je voortgang, het gekozen madrasapad, je oefenantwoorden, wanneer elke les weer aan de beurt is voor herhaling, hoeveel toetsen je per dag maakt en je dagdoel, je keuzes voor thema, transliteratie, klinkertekens, lettertype, jaartelling van de datums en taal van de vertalingen, en de datum van het nieuwste nieuws dat je zag (om te tonen wat nieuw is) staan in de lokale opslag van je browser. Ze blijven op je apparaat, tenzij je inlogt (zie hieronder). Wis je je browsergegevens, dan verdwijnen ze van dit apparaat.",
     "hearts": "Je hartjes (hoeveel toetsen je nu kunt maken en wanneer het volgende terugkomt), welke vragen je laatste toets van elke les stelde en of een les opnieuw gelezen moet worden, worden daar ook bewaard. Met een account worden je hartjes ook daarbij bewaard, zodat ze op elk apparaat gelijk zijn; een bijvulling die je bij Paddle koopt, wordt daar genoteerd.",
     "accountTitle": "Als je inlogt",
     "account": "Als je inlogt, met je e-mailadres of met Google, bewaart je account je e-mailadres, de scores van je toetsen, de stappen die je zag en het madrasapad dat je koos, zodat je op een ander apparaat verder kunt. Log je in met Google, dan geeft Google ons ook je naam en het adres van je profielfoto; meer vragen we niet. Het account staat bij Supabase in de Europese Unie (Frankfurt), dat voor de veiligheid ook een tijd een logboek van inlogpogingen bijhoudt (tijdstip en IP-adres); de inlogmails gaan via Resend. Je sessie staat in de lokale opslag van je browser, niet in een cookie. Op je accountpagina kun je alles downloaden wat over je is opgeslagen, of je account verwijderen; dan verdwijnt het met alles erin meteen.",
@@ -953,7 +954,34 @@
       "newsLead": "Elke week verzameld door The Mantiqi.",
       "generationsLink": "De generaties van de grammatici",
       "tabaqatLink": "Nuzhat al-alibba', vermelding voor vermelding",
-      "bughyaLink": "Bughyat al-wu'at, vermelding voor vermelding"
+      "bughyaLink": "Bughyat al-wu'at, vermelding voor vermelding",
+      "figuresLabel": "De site in cijfers",
+      "figures": {
+        "books": "Onderwezen boeken",
+        "lessons": "Lessen",
+        "scholars": "Geleerden",
+        "entries": "Tabaqat-vermeldingen",
+        "terms": "Begrippen"
+      },
+      "numberWords": "nul één twee drie vier vijf zes zeven acht negen tien elf twaalf dertien veertien vijftien",
+      "timelineTitle": "{N} eeuwen grammatici",
+      "timelineLead": "Elke grammaticus bij zijn sterfjaar, in jaren na de hijra.",
+      "timelineAll": "Alle generaties",
+      "yearAh": "{y} AH",
+      "handbooksTitle": "De handboeken",
+      "columns": {
+        "book": "Boek",
+        "author": "Auteur",
+        "died": "Gestorven",
+        "science": "Wetenschap",
+        "arabic": "Arabisch"
+      },
+      "pathsTitle": "Volg een madrasapad",
+      "pathsLead": "{books} boeken in {lessons} lessen, niveau voor niveau gelezen langs de paden van drie madrasatradities.",
+      "pathMeta": "{levels} niveaus · {books} boeken",
+      "tabaqatTitle": "De tabaqat van de grammatici",
+      "tabaqatLead": "Twee klassieke geschiedenissen van de grammatici, elk volledig op de site, vermelding voor vermelding, in het Arabisch van zijn eerste druk met ons Engels.",
+      "tabaqatAll": "De twee boeken"
     },
     "curricula": {
       "title": "Leerplannen",
@@ -971,6 +999,7 @@
       "scholars": "Geleerden",
       "readText": "Lees de tekst",
       "study": "Bestudeer het op niveau {n}",
+      "taught": "Onderwezen op The Nahwi",
       "treeLead": "De commentaren die in de madrasa's het meest gelezen werden, met de glossen die erop geschreven zijn.",
       "catalogueLead": "Alles wat over dit boek geschreven is en dat we konden vinden, met edities en bronnen.",
       "openCatalogue": "Open de catalogus",
@@ -986,6 +1015,21 @@
       "died": "Gestorven",
       "allScholars": "Alle geleerden van het boek",
       "more": "nog {n}"
+    },
+    "columns": {
+      "work": "Werk",
+      "author": "Auteur",
+      "died": "Gestorven",
+      "kind": "Soort",
+      "science": "Wetenschap",
+      "arabic": "Arabisch",
+      "course": "Cursus",
+      "level": "Pad en niveau",
+      "lessons": "Lessen",
+      "scholar": "Geleerde",
+      "glosses": "Glossen erop",
+      "term": "Begrip",
+      "topic": "Onderwerp"
     },
     "article": {
       "of": "{section} · artikel {n} van {m}",
@@ -1052,7 +1096,18 @@
       "tabaqa": "In de Tabaqat van al-Zubaydi",
       "inNuzhat": "In Nuzhat al-alibba'",
       "nuzhatEntry": "Vermelding {n}, {pages}",
-      "inBughya": "In Bughyat al-wu'at"
+      "inBughya": "In Bughyat al-wu'at",
+      "died": "Gestorven",
+      "place": "Plaats",
+      "from": "Herkomst",
+      "work": "Werk",
+      "kind": "Soort",
+      "science": "Wetenschap",
+      "arabic": "Arabisch",
+      "by": "Door",
+      "inTabaqat": "In de tabaqat",
+      "entryCard": "Vermelding {n}, {pages} van de druk van {place}, met ons Engels",
+      "taught": "Onderwezen op The Nahwi"
     },
     "news": {
       "title": "Nieuws over nahw en sarf",
@@ -1300,6 +1355,25 @@
       "facet": "Eeuw",
       "years": "AH {from}–{to}",
       "pageInScan": "blz. {page} in de scan",
+      "sectionN": "Afdeling {n} van {m}",
+      "partN": "Deel {n} van {m}",
+      "sectionsTitle": "De afdelingen van het boek",
+      "sectionsLead": "De eigen volgorde van het boek, afdeling voor afdeling: eerst wie Muhammad of Ahmad heet, daarna de letters van het alfabet. Open een afdeling, of zoek in alle vermeldingen op naam, stad of jaar.",
+      "searchBook": "Zoek in het hele boek",
+      "searchMore": "{n} vermeldingen komen overeen; de eerste {max} worden getoond.",
+      "searchOffline": "Voor zoeken in het hele boek heb je een verbinding nodig.",
+      "prevSection": "Vorige afdeling",
+      "nextSection": "Volgende afdeling",
+      "sectionLead": "Vermeldingen {from}–{to} van {m}: {n} grammatici en lexicografen in de eigen volgorde van het boek, elk met zijn sterfjaar, zijn stad en de bladzijden van de druk.",
+      "entries": "Vermeldingen",
+      "numbers": "Nummers",
+      "range": "nrs. {from}–{to}",
+      "rangeOne": "nr. {n}",
+      "printPages": "Bladzijden van de druk",
+      "died": "Gestorven",
+      "place": "Plaats",
+      "scholarPage": "Pagina van de geleerde",
+      "printNote": "Het Arabisch van de druk van {place} uit {year}, gevocaliseerd; het Engels is onze vertaling. Elk bladzijdenummer opent die bladzijde in de scan.",
       "overview": {
         "title": "De tabaqat van de grammatici, vermelding voor vermelding",
         "description": "Twee klassieke geschiedenissen van de grammatici, volledig: Ibn al-Anbari's Nuzhat al-alibba' en al-Suyuti's Bughyat al-wu'at, in gevocaliseerd Arabisch.",
@@ -1314,6 +1388,13 @@
           "alphabetical": "Op volgorde van naam"
         },
         "nuzhatSummary": "Ibn al-Anbari (gest. 577/1181): het verhaal van de grammatici van Abu al-Aswad al-Du'ali tot zijn eigen leraren, op volgorde van overlijden, in 181 korte vermeldingen.",
+        "columns": {
+          "book": "Boek",
+          "author": "Auteur",
+          "order": "Volgorde",
+          "print": "Druk",
+          "entries": "Vermeldingen"
+        },
         "togetherKicker": "Twee boeken, één encyclopedie",
         "togetherTitle": "Het verhaal en het naslagwerk",
         "together": "De Nuzha is het verhaal van de eerste zes eeuwen, kort genoeg om helemaal door te lezen; de Bughya is het naslagwerk voor de hele traditie tot de tijd van al-Suyuti, om een grammaticus in op te zoeken. De pagina van elke geleerde linkt naar zijn vermeldingen in allebei, en de pagina over de generaties plaatst de geleerden in de lijsten van al-Zubaydi.",
@@ -1333,6 +1414,10 @@
         "readBookLead": "Elke vermelding van de Bughya in het Arabisch en het Engels, verbonden met de pagina's van de geleerden.",
         "sectionLabel": "Afdeling",
         "allSections": "Alle afdelingen",
+        "sectionTitle": "{section}: Bughyat al-wu'at, vermeldingen {from}–{to}",
+        "appendixTitle": "{part}: {book}",
+        "appendixDescription": "{part}, na de vermeldingen in {book} van {author}: het Arabisch van de druk van {place} uit {year}, gevocaliseerd, met ons Engels.",
+        "sectionDescription": "{section} van al-Suyuti's Bughyat al-wu'at: vermeldingen {from}–{to}, {n} grammatici, elk in gevocaliseerd Arabisch met ons Engels.",
         "appendix": "Na de vermeldingen",
         "englishOnly": "De vermeldingen openen in het Engels, naast het Arabisch: hun pagina's zijn nog niet in deze taal vertaald."
       }
@@ -1632,7 +1717,7 @@
     "copied": "Gekopieerd",
     "textTitle": "{title}: de tekst in het {language}",
     "textDescription": "{title} van {author}: het origineel in het {language}, overgeschreven uit een rechtenvrije druk, met Engelse (en Arabische) vertalingen om onder elke passage te openen.",
-    "textLead": "Het origineel in het {language}, in {n} passages, overgeschreven uit de druk. Onder elke passage kun je onze vertaling openen, de tekst kopiëren of naar Google Translate sturen.",
+    "textLead": "Het origineel in het {language}, in {n} passages, overgeschreven uit de druk. Onder elke passage kun je de tekst kopiëren en onze vertaling openen.",
     "studyCourse": "Bestudeer het als cursus ({level})",
     "englishTranslation": "Engelse vertaling",
     "readText": "Lees de hele tekst in het {language}",
@@ -1735,6 +1820,16 @@
     "lead": "Liever privé schrijven?",
     "ask": "Stel een vraag",
     "mistake": "Meld een fout"
+  },
+  "lesson": {
+    "nav": "Lessen van het boek",
+    "allLessons": "Alle lessen van het boek",
+    "previous": "Vorige les",
+    "nextLesson": "Volgende les: {name}",
+    "termsHere": "Begrippen in deze les",
+    "tikrar": "Tikrar",
+    "tikrarBody": "De lessen die je hebt gehaald, komen hier terug om te herhalen, elk op zijn eigen dag.",
+    "tikrarGo": "Nu herhalen"
   },
   "certificate": {
     "title": "Certificaat: {book}",
@@ -1903,5 +1998,19 @@
     "line": "Een site van {mantiqi}",
     "lineLong": "The Nahwi is een site van {mantiqi}, de encyclopedie en het studieportaal van de mantiq. Het nieuws, het adres en de accounts worden gedeeld.",
     "visit": "Bezoek The Mantiqi"
+  },
+  "sciences": {
+    "nahw": "nahw (zinsleer)",
+    "sarf": "sarf (vormleer)",
+    "lugha": "lugha (lexicografie)",
+    "balagha": "balagha (retorica)"
+  },
+  "places": {
+    "cairo": "Caïro",
+    "calcutta": "Calcutta",
+    "cambridge": "Cambridge",
+    "constantinople": "Constantinopel",
+    "kanpur": "Kanpur",
+    "lucknow": "Lucknow"
   }
 }

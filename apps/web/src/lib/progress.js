@@ -68,7 +68,7 @@ export function progress(data, scores, visited, madrasa, opts = {}) {
     for (const dep of x.a) if (!bookDone(dep)) return dep === "terms" ? { terms: true } : blocker(dep, depth + 1) ?? { id: dep, ...tr[dep] };
     return null;
   };
-  // A lesson (kati-2) or term: its book (if any), whether it is open, passed, next, and its step.
+  // A lesson (izzi-2) or term: its book (if any), whether it is open, passed, next, and its step.
   const info = (slug) => {
     for (const id in tr) {
       const x = tr[id];

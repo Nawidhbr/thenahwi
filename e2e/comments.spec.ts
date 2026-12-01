@@ -227,5 +227,6 @@ test("a moderator skips the study path: any term or lesson opens at once", async
   await page.goto(`/en/terms/${later}/`);
   await expect(page.locator("html")).not.toHaveAttribute("data-locked", /.+/);
   await expect(page.locator("html")).toHaveAttribute("data-access", "paid");
-  await expect(page.locator(".lockable")).toBeVisible();
+  // The lesson in its frame (LessonFrame: the lesson, its aside and what follows each in a .lockable of their own).
+  await expect(page.locator(".lockable .lesson-main")).toBeVisible();
 });

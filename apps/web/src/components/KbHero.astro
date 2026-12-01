@@ -52,7 +52,7 @@ const hasFacts = facts.length > 0 || factsSlot.length > 0;
           ))}
         </p>
       )}
-      {kicker && <p class="kicker kb-kicker">{kicker}</p>}
+      {kicker && <p class="kicker">{kicker}</p>}
       <h1 set:html={title} />
       {arabic && <p class:list={["kufi kb-hero-ar", { "kb-hero-ar-sm": arabicSmall }]} lang="ar">{arabic}</p>}
       {sub && <p class="kb-hero-sub">{sub}</p>}

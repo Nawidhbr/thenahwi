@@ -114,6 +114,53 @@ export function diedHijri(p: Pick<BackgroundPerson, "died">): number | null {
   const m = (p.died ?? "").match(/(\d{1,4})\s*\/\s*\d/);
   return m ? Number(m[1]) : null;
 }
+/**
+ * The Gregorian years a Hijri year falls in (the tabular calendar, within a day or two of the sighted months; years
+ * before 15 October 1582 in the Julian calendar, as historians write them): [first, last], the same year when the Hijri
+ * year lies inside one.
+ */
+export function hijriYearSpan(h: number): [number, number] {
+  // The Julian day of 1 Muḥarram of year y, and the calendar year of a Julian day.
+  const start = (y: number) => 1948439 + (y - 1) * 354 + Math.floor((3 + 11 * y) / 30);
+  const yearOf = (jd: number) => {
+    let a = jd;
+    if (jd >= 2299161) {
+      const alpha = Math.floor((jd - 1867216.25) / 36524.25);
+      a = jd + 1 + alpha - Math.floor(alpha / 4);
+    }
+    const b = a + 1524;
+    const c = Math.floor((b - 122.1) / 365.25);
+    const e = Math.floor((b - Math.floor(365.25 * c)) / 30.6001);
+    return (e < 14 ? e - 1 : e - 13) > 2 ? c - 4716 : c - 4715;
+  };
+  return [yearOf(start(h)), yearOf(start(h + 1) - 1)];
+}
+
+/** Two Gregorian years as a span: "1273–74", in full when more than the last two digits change ("1299–1300"). */
+export const yearSpan = (a: number, b: number) => {
+  const x = String(a), y = String(b);
+  return a === b ? x : x.length === y.length && x.slice(0, -2) === y.slice(0, -2) ? `${x}–${y.slice(-2)}` : `${x}–${y}`;
+};
+
+/**
+ * A date of death with honest Gregorian years. A ṭabaqāt work gives only the Hijri year, so a Gregorian year beside it
+ * that is one of the two its Hijri year falls in (as a converter writes it, from the year's start) says more than the
+ * source does: "672/1273" becomes "672/1273–74" (Muḥarram 672 is July 1273, Dhū l-Ḥijja June 1274). Where the man's
+ * own page knows the year ("672/1274", from a source with the month), that year is used. A pair inside a range
+ * ("540/1145–550/1155"), a span already written or a year that fits neither stays as written.
+ */
+export function honestDied(died: string, known?: string): string {
+  const own = new Map<string, string>();
+  for (const m of (known ?? "").matchAll(/(?<![\d/–-])(\d{1,4})\/(?:\d{1,2} [A-Z][a-z]+ )?(\d{3,4})(?![\d/–-])/g)) if (!own.has(m[1])) own.set(m[1], m[2]);
+  return died.replace(/(?<![\d/–-])(\d{1,4})\/(\d{3,4})(?![\d/–-])/g, (pair, h: string, g: string) => {
+    const [a, b] = hijriYearSpan(Number(h));
+    const mine = own.get(h);
+    if (mine && (Number(mine) === a || Number(mine) === b)) return `${h}/${mine}`;
+    if (Number(g) !== a && Number(g) !== b) return pair;
+    return `${h}/${yearSpan(a, b)}`;
+  });
+}
+
 /** The hijri century of a death (AH 1–100 is the first); from "early 8th/14th century" too. Null when unknown. */
 export function hijriCentury(p: Pick<BackgroundPerson, "died">): number | null {
   const y = diedHijri(p);

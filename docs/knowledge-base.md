@@ -111,7 +111,10 @@ pipeline is in `docs/news.md`.
     (shown, no longer behind a fold); the notes on doubtful readings in a fold; the entries before and after as
     outlined links. At the side the facts (died, place, the pages of the print linked to the scan, the section), the
     scholar's page as a soft card, his entry in the other book as a link card, and a word on the print. Number ranges
-    stay left to right on right-to-left pages (`ltrRun`, `rangeVars`). Entries are numbered 1, 2, 3 … in the book's order; `person` ties an entry to
+    stay left to right on right-to-left pages (`ltrRun`, `rangeVars`). The Gregorian year beside an entry's Hijri year
+    of death is made honest when shown (`entryDied`, `honestDied` in `lib/kb.ts`, `test/tabaqat-dates.test.ts`): the
+    books give only the Hijri year, so the scholar page's year is used where it has the same Hijri year, and otherwise
+    both years the Hijri year falls in ("672/1273–74"); the data keep what the chunk workers wrote. Entries are numbered 1, 2, 3 … in the book's order; `person` ties an entry to
     `background/people/<slug>.json` (the validation fails on a slug without a page). Each scholar page shows "In Nuzhat
     al-alibbāʾ" and "In Bughyat al-wuʿāt" with his entries; the scholars list and the generations page put links to them
     beside his name ("Nuzhat 15", "Bughya 1104"); the home page (under the masters), the scholars page, the library
@@ -174,8 +177,8 @@ the knowledge base and the study portal look the same.
   row) for links, the main action, the current item and the kickers. The ink panel (`--deep`, `.panel-deep`) for the one
   thing that matters now (the current level). True red only for wrong answers and errors (`--bad`). Locked items are
   greyed with `--muted`, not with opacity. Dark mode is a deep blue-black (`#0b1220`) with the same roles. The tokens of
-  "Turkoois en koper" (`--red`, `--red-fill`, `--header`, `--sky…`, `--glass…`, `--panel…`) are aliases of these until the
-  redesign is done: `--red` is the blue, `--header` the soft panel.
+  "Turkoois en koper" (`--red`, `--red-fill`, `--header`, `--sky…`, `--glass…`, `--panel…`) are gone (1 December
+  2026); `--bg` (the page's ground, soft in the study portal) and `--mark-…` (the logo's square) remain.
 - **Shape**: a strict grid (`.atlas-wrap`, 1280px), square corners, thin rules: a 1px ink rule on top of lists and
   tables (`.atlas-table`, `.rule-list`, `.figures-row`, `.facts`), hairlines between rows; no shadows, except under a
   floating menu or window. Tables, a timeline and figures where the content is data.

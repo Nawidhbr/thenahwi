@@ -5,6 +5,7 @@ import ReviewBadge from "../../../components/ReviewBadge.astro";
 import LessonHelp from "../../../components/LessonHelp.astro";
 import LessonComments from "../../../components/LessonComments.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import LessonFrame from "../../../components/study/LessonFrame.astro";
 import { CHAPTER_PART, getBackground, type Term } from "@nahwi/content";
 import { kbPath } from "../../../lib/kb";
 import { LIVE_LOCALES, fmt, t } from "../../../i18n";
@@ -15,6 +16,7 @@ import { practiceSets } from "../../../lib/practice";
 import Diagram from "../../../components/Diagram.astro";
 import { gloss } from "../../../lib/gloss";
 import { nextStep } from "../../../lib/course";
+import { bookStructure } from "../../../lib/structure";
 import TermQuiz from "../../../components/TermQuiz.astro";
 import { getQuiz } from "@nahwi/content";
 
@@ -56,6 +58,25 @@ const lower = (s: string) => (["en", "nl"].includes(locale) ? s.toLowerCase() : 
 const practiceHere = practice?.items.filter((i) => i.terms.includes(term.slug)) ?? [];
 // The free entry of the glossary on the same concept, open to everyone (also when this lesson is locked).
 const glossaryEntry = getBackground(locale).concepts.find((c) => c.term === term.slug);
+// The frame of a lesson (LessonFrame, as the other books' lessons): the way back, the term's place in the book, and the
+// chapters of al-Mabādiʾ at the side with this term's chapter open.
+const structure = bookStructure(all, locale);
+const inBook = structure.flatMap((p) => p.chapters.flatMap((c) => c.terms));
+const hub = `/${locale}/study/mabadi/`;
+// al-Mabādiʾ is level 1 of all three paths, so the way back names only the portal and the book.
+const crumbs = [
+  { name: ui.kb.nav.study, href: `/${locale}/study/` },
+  { name: locale === "ar" ? localMatn(locale).arabicTitle : localMatn(locale).title, href: hub },
+];
+const navParts = structure.flatMap((p) =>
+  p.chapters.map((c) => ({
+    label: p.numeral ? fmt(ui.structure.part, { n: p.numeral }) : p.title.english,
+    title: c.title.english,
+    href: `/${locale}/terms/${c.terms[0].slug}/`,
+    count: c.terms.length,
+    lessons: c.key === term.chapter ? c.terms.map((x, k) => ({ n: k + 1, title: x.english, href: `/${locale}/terms/${x.slug}/`, slug: x.slug, here: x.slug === term.slug })) : undefined,
+  })),
+);
 ---
 
 <BaseLayout
@@ -63,6 +84,7 @@ const glossaryEntry = getBackground(locale).concepts.find((c) => c.term === term
   description={term.definition.length < 90 ? `${term.definition} ${ui.term.metaMore}` : term.definition}
   path={path}
   locale={locale}
+  wide
   noindex
   jsonLd={[
     ...paywalledLesson(locale, path, term.english, PAYWALL),
@@ -73,10 +95,10 @@ const glossaryEntry = getBackground(locale).concepts.find((c) => c.term === term
     ]),
   ]}
 >
-  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/study/mabadi/#part-${CHAPTER_PART[term.chapter]}`}>{singleChapterPart ? chapter.english : part.english}</a> / {term.english}</p>
-
   <div data-visit={term.slug} hidden></div>
 
+  <LessonFrame locale={locale} crumbs={crumbs} n={inBook.findIndex((x) => x.slug === term.slug) + 1} m={inBook.length} parts={navParts} bookHref={hub} terms={[]}>
+  <Fragment slot="notes">
   {glossaryEntry && <p class="muted term-glossary"><a href={kbPath.glossary(locale, glossaryEntry.slug)}>{fmt(ui.term.inGlossary, { name: glossaryEntry.name })}</a></p>}
 
   <AccessNote locale={locale} book={"mabadi"} title={(locale === "ar" ? term.arabic : term.english)} previewsHref={previewsOfBook("mabadi")[0]?.href(locale)} />
@@ -93,9 +115,9 @@ const glossaryEntry = getBackground(locale).concepts.find((c) => c.term === term
     <p data-lock-text={ui.lock.termBody}></p>
     <a class="btn btn-red" data-lock-go data-label={ui.lock.cta} href={`/${locale}/`}>{ui.nav.home}</a>
   </section>
+  </Fragment>
 
-  <div class="lockable">
-  <section class="card card-current">
+  <section class="card lesson-head term-head">
     <p class="eyebrow">{[singleChapterPart ? null : part.english, chapter.english, fmt(ui.term.nOfM, { n: term.order, m: inChapter.length })].filter(Boolean).join(" · ")}</p>
     <div class="term-hero">
       <span class="tile-wrap" aria-hidden="true">
@@ -176,6 +198,7 @@ const glossaryEntry = getBackground(locale).concepts.find((c) => c.term === term
     )
   }
 
+  <Fragment slot="more">
   {
     related.length > 0 && (
       <section class="card">
@@ -235,6 +258,7 @@ const glossaryEntry = getBackground(locale).concepts.find((c) => c.term === term
   }
   <LessonComments locale={locale} />
   <LessonHelp locale={locale} />
-  </div>
+  </Fragment>
+  </LessonFrame>
   <script is:inline src={termLockScript}></script>
 </BaseLayout>

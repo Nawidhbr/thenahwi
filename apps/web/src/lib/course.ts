@@ -45,15 +45,15 @@ export function nextStep(slug: string): string | undefined {
 export const starsFor = (score: number) => (score >= 8.5 ? 3 : score >= 6 ? 2 : score >= 3 ? 1 : 0);
 
 /**
- * The levels after the first reading: level 2 is al-Kātī's commentary, read lesson by lesson; later
- * levels add further books (on the Indian path: Mīzān al-ṣarf, Naḥw-i Mīr, al-Kāfiya). Level 2 opens once
+ * The levels after the first reading (al-Mabādiʾ): books read lesson by lesson, a ṣarf lane and a naḥw lane on
+ * every level (on the Indian path: Mīzān al-ṣarf and Naḥw-i Mīr first). Level 2 opens once
  * the whole study path above (first reading and the terms from the commentaries) is passed; each
  * further level opens once every lesson of the level before it is passed. Lessons open one at a time,
  * like the terms. Lesson URLs: /<locale>/study/<book>/<n>/ (one address per book, whatever the path); n is the lesson group
  * (lessons.json for a commentary on al-Mabādiʾ).
  */
 export interface TrackStep {
-  /** Lesson id, e.g. kati-2 (also the key of its score). */
+  /** Lesson id, e.g. izzi-2 (also the key of its score). */
   s: string;
   /** 1 if the lesson has a test. */
   q: 0 | 1;

@@ -4,6 +4,7 @@ import KbHero from "../../../components/KbHero.astro";
 import ScienceTag from "../../../components/ScienceTag.astro";
 import { getBackground, getLibrary, type BackgroundPerson } from "@nahwi/content";
 import { dirOf, fmt, LIVE_LOCALES, t } from "../../../i18n";
+import { placeName } from "../../../lib/localize";
 import { ord } from "../../../lib/ord";
 import { gloss } from "../../../lib/gloss";
 import { KB_BOOKS, kbBook, kbPath, lastPlace, scholarPhoto, shortDied, shortName } from "../../../lib/kb";
@@ -69,7 +70,7 @@ const courses = [...new Map([...KB_BOOKS.filter((b) => b.authorSlug === p.slug).
 // al-Suyūṭī's Bughyat al-wuʿāt (its entries in English until they are translated).
 const tabaqatEntries = tabaqatEntriesFor(p.slug, locale);
 const path = kbPath.scholar(locale, p.slug);
-// The search title adds the year of death in the reader's language ("al-Abharī (d. 663/1265)"): it tells namesakes
+// The search title adds the year of death in the reader's language ("Ibn Malik (d. 672/1274)"): it tells namesakes
 // apart and keeps the title of one scholar different in each language, where the Latin name alone is the same.
 const diedShort = p.died ? shortDied(p.died, locale) : "";
 const withDate = diedShort ? `${shortName(p)} (${B.died} ${diedShort})` : "";
@@ -183,7 +184,7 @@ const pagesLabel = (x: string) => fmt(x.includes("–") ? ui.primer.pages : ui.p
           <span class="kicker">{K.inTabaqat}</span>
           <span class="link-card-title">{x.book.short ?? x.book.title}</span>
           <span class="kufi" lang="ar">{x.book.arabicTitle}</span>
-          <span class="link-card-sub">{fmt(K.entryCard, { n: x.entry.n, pages: pagesLabel(x.entry.pages), place: x.book.edition.place })} {rtl ? "←" : "→"}</span>
+          <span class="link-card-sub">{fmt(K.entryCard, { n: x.entry.n, pages: pagesLabel(x.entry.pages), place: placeName(x.book.edition.place, locale) })} {rtl ? "←" : "→"}</span>
         </a>
       ))}
       {courses.length > 0 && (

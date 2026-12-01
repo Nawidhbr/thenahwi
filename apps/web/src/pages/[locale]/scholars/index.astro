@@ -32,7 +32,7 @@ for (const p of people) {
 }
 const roles = ui.book.roles as Record<string, string>;
 const P = S.periods as Record<string, string>;
-/** The period a scholar belongs to, by the year they died: before Islam, then the four ages of Arabic logic. */
+/** The period a scholar belongs to, by the year they died: before Islam, then the four ages of Arabic grammar. */
 const periodOf = (p: BackgroundPerson) => {
   const y = diedYear(p);
   if (y === 99999) return p.roles.includes("modern-scholar") ? "modern" : "";

@@ -361,3 +361,12 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
 - Reserved words kept: a word in general = واژه; a state in general = چگونگی; a quality = ویژگی.
 - Arabic the English gives only in transliteration is written in vocalised Arabic script; Latin never stays in Persian
   text ("The Nahwi" excepted).
+
+## Interface of the redesign (added by the interface translator, 1 December 2026)
+
+- Ṭabaqāt pages: a section of the Bughya = باب (باب {n} از {m}، بابِ پیشین / بعد); a part of its appendix = بخش;
+  no. / nos. = شمارهٔ / شماره‌های; pages of the print = صفحه‌های چاپ; place = محل; from (a scholar's origin) = خاستگاه.
+- The sciences' names beside their Arabic tags: نحو (ترکیب جمله)، صرف (ساختمان کلمه)، لغت (واژه‌شناسی)، بلاغت (معانی و
+  بیان); the column = علم.
+- “Taught on The Nahwi” = تدریس در The Nahwi; the timeline's years: {y}ق, the number nine written نُه.
+- The cities of the prints (interface `places`, 1 December 2026): قاهره، کلکته، کمبریج، قسطنطنیه، کانپور، لکهنو.

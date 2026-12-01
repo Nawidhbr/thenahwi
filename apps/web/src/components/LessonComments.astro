@@ -13,7 +13,7 @@ interface Props {
 }
 const { locale } = Astro.props;
 const C = t(locale).comments;
-// The lesson without its language, so that a lesson has one conversation in every language: terms/jins, level-2/kati/3.
+// The lesson without its language, so that a lesson has one conversation in every language: terms/fil, study/izzi/3.
 const page = Astro.url.pathname.replace(/^\/[a-z]{2}\//, "").replace(/\/+$/, "");
 const ui = {
   learner: C.learner, answer: C.answer, inLanguage: C.inLanguage, pending: C.pending, hiddenOwn: C.hiddenOwn,

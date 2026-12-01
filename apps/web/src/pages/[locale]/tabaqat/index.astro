@@ -2,6 +2,7 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import KbHero from "../../../components/KbHero.astro";
 import { dirOf, fmt, localePaths, t } from "../../../i18n";
+import { placeName } from "../../../lib/localize";
 import { KB_SECTIONS, kbPath } from "../../../lib/kb";
 import { breadcrumbs } from "../../../lib/structured-data";
 import { BOOK_SIZE, bookText, tabaqatBooks } from "../../../lib/tabaqat";
@@ -53,7 +54,7 @@ const path = kbPath.tabaqat(locale);
                 </td>
                 <td class="tb-books-author"><a href={kbPath.scholar(locale, b.authorSlug)}>{b.author}</a><span class="sub num">{b.died}</span></td>
                 <td class="tb-books-order">{O.order[b.order]}</td>
-                <td class="tb-books-print">{b.edition.place}<span class="sub num">{b.edition.year}</span></td>
+                <td class="tb-books-print">{placeName(b.edition.place, locale)}<span class="sub num">{b.edition.year}</span></td>
                 <td class="num end k tb-books-n">{count}</td>
               </tr>
             ))}

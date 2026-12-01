@@ -48,9 +48,11 @@ interface Props {
   wide?: boolean;
   /** Full-bleed content (knowledge-base pages lay out their own columns). */
   bleed?: boolean;
+  /** For a page in English only: where the other languages go instead (a path without the locale; englishOnlyFallback). */
+  langFallback?: string;
 }
 
-const { locale = SITE.defaultLocale, wide = false, bleed = false, ...seo } = Astro.props;
+const { locale = SITE.defaultLocale, wide = false, bleed = false, langFallback, ...seo } = Astro.props;
 const here = Astro.url.pathname;
 const ui = t(locale);
 const hasText = getMatn().sections.some((s) => s.segments.length > 0);
@@ -89,7 +91,7 @@ const studyNav = [
 ];
 // The same page in another language (the settings menu and the footer): an English-only page leads to its nearest page
 // in that language.
-const langHref = (code: string) => (ENGLISH_ONLY(seo.path) && code !== "en" ? `/${code}${englishOnlyFallback(seo.path)}` : seo.path === "/404/" ? `/${code}/` : `/${code}${seo.path}`);
+const langHref = (code: string) => (ENGLISH_ONLY(seo.path) && code !== "en" ? `/${code}${englishOnlyFallback(seo.path, langFallback)}` : seo.path === "/404/" ? `/${code}/` : `/${code}${seo.path}`);
 // The deployed commit, sent with error reports so a report can be matched to a version.
 const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "local";
 ---

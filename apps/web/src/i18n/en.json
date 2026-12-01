@@ -244,17 +244,17 @@
     "description": "What The Nahwi stores and measures: no accounts, no cookies, no tracking across sites.",
     "intro": "The Nahwi has no accounts and sets no cookies.",
     "deviceTitle": "On your device",
-    "device": "Your progress, the madrasa path you chose, your practice answers, when each lesson is due for review, how many tests you take each day and your daily goal, your choices for the theme, the transliteration, the vowel marks and the typeface, and the date of the newest news you have seen (to mark what is new) are kept in your browser's local storage. They never leave your device. Clearing your browser data removes them.",
+    "device": "Your progress, the madrasa path you chose, your practice answers, when each lesson is due for review, how many tests you take each day and your daily goal, your choices for the theme, the transliteration, the vowel marks, the typeface, the calendar of the dates and the language of the translations, and the date of the newest news you have seen (to mark what is new) are kept in your browser's local storage. They never leave your device. Clearing your browser data removes them.",
     "offline": "So that you can read offline, the site saves the course, the texts and the pages you have read in your browser's cache.",
     "statsTitle": "Visitor statistics",
-    "stats": "To see which pages are used, we count page views with Vercel Web Analytics. It uses no cookies, does not follow you to other sites, and does not store your IP address; visits are counted in aggregate only. The fonts are served from this site, so your browser does not contact Google or any other font service. The “Google Translate” buttons under the old texts send that passage to Google Translate only when you click them.",
+    "stats": "To see which pages are used, we count page views with Vercel Web Analytics. It uses no cookies, does not follow you to other sites, and does not store your IP address; visits are counted in aggregate only. The fonts are served from this site, so your browser does not contact Google or any other font service. The news of nahw and sarf is read in your browser from the news feed of The Mantiqi (themantiqi.com), the parent site: your browser asks for that file as it asks for a page, with no cookies and nothing about you.",
     "contactTitle": "The contact form",
     "contact": "What you write in the contact form (your name, email address, subject and message) is sent by email to {email}, through the mail service Resend, so that we can read and answer it. It is not stored on this site and not used for anything else.",
     "errorsTitle": "Error reports",
     "errors": "If a script on a page goes wrong in your browser, a short report is sent to the site so that we can repair it: the page, the error message, where in the script it happened and the name of your browser. It holds nothing about you, not even your IP address, is kept only in the server log for a short time, and is not used for anything else.",
     "descriptionAccounts": "What The Nahwi stores and measures: optional accounts kept in the EU, no cookies, no tracking across sites.",
     "introAccounts": "The Nahwi sets no cookies. An account is optional: everything that is open stays open without one, and your progress then simply stays on this device.",
-    "deviceAccounts": "Your progress, the madrasa path you chose, your practice answers, when each lesson is due for review, how many tests you take each day and your daily goal, your choices for the theme, the transliteration, the vowel marks and the typeface, and the date of the newest news you have seen (to mark what is new) are kept in your browser's local storage. They stay on your device unless you sign in (see below). Clearing your browser data removes them from this device.",
+    "deviceAccounts": "Your progress, the madrasa path you chose, your practice answers, when each lesson is due for review, how many tests you take each day and your daily goal, your choices for the theme, the transliteration, the vowel marks, the typeface, the calendar of the dates and the language of the translations, and the date of the newest news you have seen (to mark what is new) are kept in your browser's local storage. They stay on your device unless you sign in (see below). Clearing your browser data removes them from this device.",
     "hearts": "Your hearts (how many tests you can take now, and when the next comes back), which questions your last test of each lesson asked, and whether a lesson is to be read again are kept there too. With an account your hearts are also kept with it, so they are the same on every device; a refill bought with Paddle is written there.",
     "accountTitle": "If you sign in",
     "account": "When you sign in, with your email address or with Google, your account keeps your email address, the scores of your tests, the steps you have seen and the madrasa path you chose, so that you can continue on another device. If you sign in with Google, Google also gives us your name and the address of your profile picture; we ask for nothing more. The account is stored with Supabase in the European Union (Frankfurt), which also keeps a log of sign-ins (time and IP address) for security for a limited time; the sign-in mails are sent through Resend. Your session is kept in your browser's local storage, not in a cookie. On your account page you can download everything stored about you, or delete your account, which removes it and everything in it at once.",
@@ -2004,5 +2004,13 @@
     "sarf": "sarf (morphology)",
     "lugha": "lugha (lexicon)",
     "balagha": "balagha (rhetoric)"
+  },
+  "places": {
+    "cairo": "Cairo",
+    "calcutta": "Calcutta",
+    "cambridge": "Cambridge",
+    "constantinople": "Constantinople",
+    "kanpur": "Kanpur",
+    "lucknow": "Lucknow"
   }
 }

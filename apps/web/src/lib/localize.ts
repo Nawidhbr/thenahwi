@@ -1,5 +1,6 @@
 import { CHAPTER_PART, getLocaleBundle, getMatn, getTerms, type Chapter, type Matn, type Term } from "@nahwi/content";
 import { t } from "../i18n";
+import { SITE } from "../config/site";
 
 /** Terms in a site language: names, definitions, explanations and examples translated; Arabic, slugs and order unchanged. */
 export function localTerms(locale: string): Term[] {
@@ -51,6 +52,25 @@ const CHAPTER_ARABIC: Record<Chapter, string> = {
  * "(uncertain)"), or an author line that ends in one, in the reader's language: the abbreviations and the few words
  * from `book` in the UI dictionary. The dates themselves stay as they are (scripts/calendar.js shows them).
  */
+/**
+ * The author of al-Mabādiʾ in the reader's language: the course is The Nahwi's own, so in Arabic it is the site's
+ * Arabic name (النَّحْوِيّ); any other author keeps his name with "d." in the reader's language.
+ */
+export function matnAuthor(locale: string, author = getMatn().author): string {
+  if (locale === "ar" && author === SITE.name) return SITE.arabicName;
+  return diedIn(author, locale);
+}
+
+/**
+ * The name of a print's city in the reader's language: `places` in the UI dictionary, keyed by the English name as a
+ * slug ("Cairo" → cairo); the data's name where a language has none yet.
+ */
+export function placeName(place: string | undefined, locale: string): string {
+  if (!place) return "";
+  const key = place.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return (t(locale).places as Record<string, string> | undefined)?.[key] ?? place;
+}
+
 export function diedIn(text: string, locale: string): string {
   if (locale === "en" || !text) return text;
   const B = t(locale).book;

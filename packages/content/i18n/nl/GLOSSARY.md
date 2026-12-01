@@ -397,3 +397,11 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
   (Seldjoeks), Mamelukken, Almohaden, Mariniden, Hafsiden, Ilkhaniden, Timuriden; fa-idha huwa hiya / iyyaha = "en zie,
   hij is zij / hij is haar". Boektitels na "zijn" zonder al- (zijn Addad, zijn Kitab al-Nawadir); plaatsnamen met een
   Nederlandse vorm in het Nederlands (Bagdad, Caïro, Mekka, Alexandrië, Sevilla, Marrakech, Buchara, Khorasan).
+- **Interface van de tabaqat en de wetenschappen** (2026-12-01, interfacevertaler): in de interface heet een entry van
+  de Nuzha of de Bughya "vermelding" (mv. "vermeldingen", "vermelding voor vermelding"; in de teksten van de
+  encyclopedie blijft "lemma"); a section of the Bughya = "afdeling", a part (na de vermeldingen) = "deel", the print =
+  "de druk" (de druk van {plaats} uit {jaar}), pages of the print = "bladzijden van de druk", no. / nos. = "nr. /
+  nrs."; "with our English" = "met ons Engels"; "Taught on The Nahwi" = "Onderwezen op The Nahwi". De namen van de
+  wetenschappen bij de Arabische labels: nahw (zinsleer), sarf (vormleer), lugha (lexicografie), balagha (retorica).
+- **Drukplaatsen** (interface `places`, 2026-12-01): Caïro, Calcutta, Cambridge, Constantinopel, Kanpur, Lucknow; "de
+  druk van {plaats}" werkt voor elke stad.

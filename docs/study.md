@@ -116,7 +116,9 @@ score.
   where its form mostly has another sense: "rhetoric" (en, nl, fr, ru) there usually means balāgha, not khaṭāba, and
   in Urdu and Persian «مشہور»/«مشهور» means famous and «مسلم» Muslim (the widely-accepted and conceded premises).
   Both are tested in `test/gloss.test.ts`.
-- **The frame of a lesson** (Atlas, design B-Lesson; `components/study/LessonFrame.astro`, used by both kinds of lesson):
+- **The frame of a lesson** (Atlas, design B-Lesson; `components/study/LessonFrame.astro`, used by both kinds of lesson
+  and, since the end round, by al-Mabādiʾ's terms: there the way back is study portal / al-Mabādiʾ, the place "6 of
+  27" is in the whole book, the side lists the chapters with the term's chapter open, and the aside has no terms list):
   under the site header a white bar with the way back (study portal / path and level / the book in bold) and how far the
   lesson stands in its book ("3 of 35" and a thin bar, a `<progress>`); then three columns on wide screens (from 1100px):
   the lessons of the book at the side (`.lesson-nav`: the parts, the current part open with its lessons as a `.path`,

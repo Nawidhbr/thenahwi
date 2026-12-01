@@ -394,3 +394,10 @@ keep that file in step with this list. The layout follows the English source lis
   (never “kasus”). The masʾala zunbūriyya: fa-idza huwa hiya “ternyata ia adalah dia (tawon itu)”, fa-idza huwa iyyaha
   “ternyata ia adalah dirinya (tawon itu)”; Abu 'Ali al-Farisi to Ibnu Jinni: “Engkau sudah menjadi kismis padahal
   masih anggur masam” (tazabbabta wa anta hishrim).
+- Interface of the redesign (2026-12-01): a section of the Bughyah = bab (“Bab {n} dari {m}”, “Bab sebelumnya”); a
+  part after its entries = bagian; entry numbers “no. 5”, “no. 1–150”; “AH” after a year = H (“900 H”); the column
+  “Arabic” = Arab; the titles of the science tags: nahwu (susunan kalimat), sharaf (perubahan bentuk kata), lughah
+  (perkamusan), balaghah (retorika). In the number words of the timeline (kb.home.numberWords, split at spaces) twelve
+  to fifteen are joined by a no-break space: dua belas, tiga belas, empat belas, lima belas.
+- The cities of the prints (interface `places`, 2026-12-01), after “cetakan”: Kairo, Kalkuta, Cambridge, Konstantinopel,
+  Kanpur, Lucknow. The calendar of the dates (privacy page) = “sistem penanggalan”.

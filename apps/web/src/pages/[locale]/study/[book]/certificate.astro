@@ -3,7 +3,7 @@ import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import { getLessonQuiz, getMatn, getQuiz, getReview, getTerms, primerIn, type Exercise } from "@nahwi/content";
 import { LIVE_LOCALES, fmt, t } from "../../../../i18n";
 import { bookName, bookPath, pathLevel, primerLessons, primers, tracks } from "../../../../lib/course";
-import { diedIn } from "../../../../lib/localize";
+import { matnAuthor } from "../../../../lib/localize";
 import TermQuiz from "../../../../components/TermQuiz.astro";
 import { EXAM_PASS, EXAM_SIZE, examKey, examScore } from "../../../../lib/progress.js";
 
@@ -24,7 +24,7 @@ export function getStaticPaths() {
     const matn = getMatn();
     const terms = getTerms();
     const books: Book[] = [
-      { id: "mabadi", title: locale === "ar" ? matn.arabicTitle : matn.title, arabic: matn.arabicTitle, author: diedIn(matn.author, locale), lessons: terms.length, reviewed: terms.filter((x) => x.review?.status === "reviewed").length, pool: terms.flatMap((x) => getQuiz(x.slug, locale)?.items ?? []) },
+      { id: "mabadi", title: locale === "ar" ? matn.arabicTitle : matn.title, arabic: matn.arabicTitle, author: matnAuthor(locale, matn.author), lessons: terms.length, reviewed: terms.filter((x) => x.review?.status === "reviewed").length, pool: terms.flatMap((x) => getQuiz(x.slug, locale)?.items ?? []) },
       ...primers()
         .map((p) => primerIn(p, locale))
         .map((p) => {
@@ -53,7 +53,7 @@ const label = pathLevel(ui, b.id);
 
   <section class="certificate" data-certificate data-book={b.id} data-score={C.score} hidden>
     <div class="certificate-frame">
-      <p class="certificate-brand"><svg class="certificate-mark" viewBox="0 0 512 512" width="34" height="34" aria-hidden="true"><g transform="translate(0 10)"><path d="M150 200H194V328H318V200H362V372H150Z" fill="currentColor" fill-rule="evenodd" /><rect x="232" y="120" width="48" height="48" fill="var(--red)" /></g></svg> The Nahwi <span class="ar" lang="ar">النَّحْوِيّ</span></p>
+      <p class="certificate-brand"><svg class="certificate-mark" viewBox="0 0 512 512" width="34" height="34" aria-hidden="true"><g transform="translate(0 10)"><path d="M150 200H194V328H318V200H362V372H150Z" fill="currentColor" fill-rule="evenodd" /><rect x="232" y="120" width="48" height="48" fill="var(--blue)" /></g></svg> The Nahwi <span class="ar" lang="ar">النَّحْوِيّ</span></p>
       <p class="eyebrow certificate-kicker">{C.kicker}</p>
       <p class="certificate-record">{C.record}</p>
       <p class="certificate-name">

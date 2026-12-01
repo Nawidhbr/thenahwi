@@ -1,7 +1,7 @@
 import { getMatn } from "@nahwi/content";
 import { t } from "../i18n";
 import { bookStructure } from "./structure";
-import { localTerms, chapterTitle, diedIn } from "./localize";
+import { localTerms, chapterTitle, matnAuthor } from "./localize";
 import { tracks, lessonTitle, bookName, primers, pathLevel, placeOfBook, primerPath, levelPath } from "./course";
 
 /**
@@ -26,7 +26,7 @@ export function studyBooks(locale: string): StudyBook[] {
     label: pathLevel(ui, "mabadi"),
     title: matn.title,
     arabic: matn.arabicTitle,
-    author: locale === "ar" ? "أَثِيرُ الدِّينِ الأَبْهَرِيّ" : diedIn(matn.author, locale),
+    author: matnAuthor(locale, matn.author),
     href: `/${locale}/study/mabadi/`,
     groups: bookStructure(terms, locale)
       .flatMap((part) => part.chapters)

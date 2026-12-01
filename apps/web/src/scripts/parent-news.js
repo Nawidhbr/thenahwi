@@ -4,8 +4,21 @@
 // reached, its own text stays (the link to The Mantiqi's news is always there). No content of the parent is copied into
 // this site's pages, so search engines find the news once, where it is gathered.
 // The feed is The Mantiqi's, in its scholarly transliteration; this site shows Latin letters without marks (lib/plain-latin.ts):
-// the same rule for English, ʿayn and hamza as an apostrophe.
-const plain = (t) => t.replace(/[\u02BB\u02BC\u02BE\u02BF]/g, "'").replace(/[\u00C0-\u024F\u1E00-\u1EFF]/g, (m) => { const b = m === "ı" ? "i" : m.normalize("NFD").replace(/[\u0300-\u036F]/g, ""); return /^[A-Za-z]$/.test(b) ? b : m; });
+// the letters of the page's language stay (KEEP, the same as there: Turkish ş, French é), every other Latin letter loses
+// its marks, and ʿayn and hamza become an apostrophe. The French rule for â î û (kept only in French words) is not
+// repeated here: the feed is English, and its transliteration writes long vowels with a macron (ā), not â.
+const KEEP = { tr: "çÇşŞğĞıİöÖüÜ", fr: "éÉèÈêÊëËàÀâÂîÎïÏôÔùÙûÛüÜçÇÿŸ", nl: "éÉèÈëËïÏöÖüÜ" };
+const keep = KEEP[(document.documentElement.lang || "en").toLowerCase().split("-")[0]] || "";
+const plain = (t) =>
+  t
+    .normalize("NFC")
+    .replace(/[\u02BB\u02BC\u02BE\u02BF]/g, "'")
+    .replace(/([A-Za-z])[\u0300-\u036F]+/g, "$1")
+    .replace(/[\u00C0-\u024F\u1E00-\u1EFF]/g, (m) => {
+      if (keep.includes(m)) return m;
+      const b = m === "ı" ? "i" : m.normalize("NFD").replace(/[\u0300-\u036F]/g, "");
+      return /^[A-Za-z]$/.test(b) ? b : m;
+    });
 (() => {
   const blocks = [...document.querySelectorAll("[data-parent-news]")];
   if (!blocks.length) return;

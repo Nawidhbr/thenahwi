@@ -1,6 +1,6 @@
 import { getBackground, getTabaqat, tabaqatEntriesOf, type BackgroundPerson, type TabaqatBook, type TabaqatEntry } from "@nahwi/content";
 import { RTL, t } from "../i18n";
-import { diedHijri, hijriCentury, kbPath, lastPlace } from "./kb";
+import { diedHijri, hijriCentury, honestDied, kbPath, lastPlace } from "./kb";
 
 /**
  * The ṭabaqāt works on the site whole (packages/content/tabaqat/<id>.json; docs/tabaqat-pipeline.md): Ibn al-Anbārī's
@@ -49,9 +49,12 @@ export function entryPerson(e: TabaqatEntry, locale: string): BackgroundPerson |
   return e.person ? getBackground(locale).people.find((p) => p.slug === e.person) : undefined;
 }
 
-/** The death date of an entry's man: as the entry gives it, else as his page has it. */
+/**
+ * The death date of an entry's man: as the entry gives it, else as his page has it. The entry's Gregorian years are made
+ * honest (`honestDied`): his page's year where it has the same Hijri year, else the two years the Hijri year falls in.
+ */
 export function entryDied(e: TabaqatEntry, person?: BackgroundPerson): string {
-  return e.died ?? person?.died?.split(/ \(|;/)[0] ?? "";
+  return e.died ? honestDied(e.died, person?.died) : person?.died?.split(/ \(|;/)[0] ?? "";
 }
 /** The hijri year of that death, and its century (null when unknown). */
 export const entryHijri = (e: TabaqatEntry, person?: BackgroundPerson) => diedHijri({ died: entryDied(e, person) });

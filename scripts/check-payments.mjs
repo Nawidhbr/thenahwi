@@ -2,7 +2,8 @@
 // normal check builds with both off, so this walks what only payments-on shows, with Paddle.js and Supabase answered
 // here: Paddle's prices on the pricing page, the subscribe window (plan, sign-in, checkout with the account, the price,
 // a ?discount= code and the way back), the locks for no account, a free account and full access, the previews, the
-// account page with a licence, and the Android app (nothing to buy). docs/accounts-payments.md.
+// account page with a licence, the Android app (nothing to buy) and the iPhone app (Apple, never Paddle).
+// docs/accounts-payments.md.
 import { chromium } from "@playwright/test";
 import { readFileSync, readdirSync } from "node:fs";
 import { spawn } from "node:child_process";
@@ -22,20 +23,31 @@ const session = { access_token: "t", refresh_token: "r", token_type: "bearer", e
 const fakePaddle = `window.Paddle={Initialize(o){window.__paddleInit=o},PricePreview(o){return Promise.resolve({data:{address:{countryCode:"NL"},details:{lineItems:o.items.map(i=>({price:{id:i.priceId},formattedTotals:{total:i.priceId==="${M}"?"€24":"€240"},totals:{total:i.priceId==="${M}"?"2400":"24000"}}))}}})},Checkout:{open(o){window.__checkout=o}}};`;
 
 const results = [];
-// The first lesson of al-Kātī, a book behind the paywall.
-const KATI = readdirSync(`${ROOT}/apps/web/dist/en/study/kati`).filter((d) => /^\d+$/.test(d)).map(Number).sort((a, b) => a - b)[0];
+// The study data as built (lib/study-data.ts): the free book, the previews and the books with what each needs first.
+const sd = readFileSync(`${ROOT}/apps/web/dist/en/study-data.js`, "utf8");
+const study = new Function("window", `${sd};return window.__studyVars;`)({});
+const MADRASA = "ottoman";
+// A book behind the paywall that opens as soon as al-Mabādiʾ's terms are passed (the first such book in the study data,
+// Mīzān al-ṣarf), so its first lesson is locked only by access, never by the order of lessons.
+const needs = (k) => (k.ap && k.ap[MADRASA]) || k.a;
+const BOOK = study.tracks.find((k) => k.id !== study.freeBook && needs(k).join() === "terms").id;
+const FIRST = readdirSync(`${ROOT}/apps/web/dist/en/study/${BOOK}`).filter((d) => /^\d+$/.test(d)).map(Number).sort((a, b) => a - b)[0];
+const LESSON = `${BASE}/en/study/${BOOK}/${FIRST}/`;
+const lockable = /class="(?:[^"]*\s)?lockable(?:\s[^"]*)?"/;
+// A term of al-Mabādiʾ that is not a preview: locked by access for a reader without an account.
+const lockedTerm = terms.find((s) => !study.previews.includes(s));
 const ok = (name, cond, extra = "") => results.push(`${cond ? "PASS" : "FAIL"}  ${name}${extra ? "  — " + extra : ""}`);
 
 // A lesson behind the paywall says so to search engines (paywalled content), naming the hidden part, which it has.
 {
-  const html = readFileSync(`${ROOT}/apps/web/dist/en/study/kati/${KATI}/index.html`, "utf8");
+  const html = readFileSync(`${ROOT}/apps/web/dist/en/study/${BOOK}/${FIRST}/index.html`, "utf8");
   const lds = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]));
   const page = lds.find((d) => d["@type"] === "WebPage");
   ok("paywalled lesson: WebPage with isAccessibleForFree false", page?.isAccessibleForFree === false && page?.hasPart?.isAccessibleForFree === false);
-  ok("paywalled lesson: the hidden part (.lockable) is on the page", page?.hasPart?.cssSelector === ".lockable" && html.includes('class="lockable"'));
-  const term = readFileSync(`${ROOT}/apps/web/dist/en/terms/${terms[0]}/index.html`, "utf8");
+  ok("paywalled lesson: the hidden part (.lockable) is on the page", page?.hasPart?.cssSelector === ".lockable" && lockable.test(html));
+  const term = readFileSync(`${ROOT}/apps/web/dist/en/terms/${lockedTerm}/index.html`, "utf8");
   const tl = [...term.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]));
-  ok("term (opens with a free account): marked as gated", tl.some((d) => d["@type"] === "WebPage" && d.isAccessibleForFree === false) && term.includes('class="lockable"'));
+  ok("term (opens with a free account): marked as gated", tl.some((d) => d["@type"] === "WebPage" && d.isAccessibleForFree === false) && lockable.test(term));
 }
 
 const browser = await chromium.launch();
@@ -69,13 +81,13 @@ async function ctx({ signedIn = false, licence = null, scores = null, android = 
     if (p === "/rest/v1/licences") return j(licence ? [{ starts_at: "2026-01-01T00:00:00Z", ends_at: licence, manage_url: null, update_url: null }] : []);
     return j({});
   });
-  await c.addInitScript(({ signedIn, session, licence, scores }) => {
+  await c.addInitScript(({ signedIn, session, licence, scores, madrasa }) => {
     if (sessionStorage.getItem("seeded")) return;
     sessionStorage.setItem("seeded", "1");
     if (signedIn) localStorage.setItem("nahwi-auth", JSON.stringify(session));
     if (licence) localStorage.setItem("nahwi-access", JSON.stringify({ paid: true, until: licence }));
-    if (scores) { localStorage.setItem("scores", JSON.stringify(scores)); localStorage.setItem("madrasa", "ottoman"); }
-  }, { signedIn, session, licence, scores });
+    if (scores) { localStorage.setItem("scores", JSON.stringify(scores)); localStorage.setItem("madrasa", madrasa); }
+  }, { signedIn, session, licence, scores, madrasa: MADRASA });
   if (ios) await c.addInitScript(iosBridge);
   const page = await c.newPage();
   page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
@@ -87,12 +99,12 @@ async function ctx({ signedIn = false, licence = null, scores = null, android = 
 const lockOf = (page) => page.evaluate(() => document.documentElement.dataset.locked || "");
 const vis = (page, sel) => page.locator(sel).first().isVisible();
 
-// Previews of the Īsāghūjī and al-Kātī, from the built study data.
-const sd = readFileSync(`${ROOT}/apps/web/dist/en/study-data.js`, "utf8");
-const previews = JSON.parse(sd.match(/"previews":(\[[^\]]*\])/)[1]);
+// Previews of al-Mabādiʾ's terms and of the paid book, from the built study data.
+const previews = study.previews;
 const termPreview = previews.find((p) => terms.includes(p));
-const katiPreview = previews.find((p) => p.startsWith("kati-"));
-results.push(`info  previews: ${previews.length}; term preview ${termPreview}; kati preview ${katiPreview}`);
+const bookPreview = previews.find((p) => p.startsWith(`${BOOK}-`));
+results.push(`info  free book ${study.freeBook}; paid book ${BOOK} (lesson ${FIRST}); previews: ${previews.length}; term preview ${termPreview}; book preview ${bookPreview}`);
+ok("payments on in the build (paywall)", study.paywall === true, String(study.paywall));
 
 // 1. Pricing page, not signed in.
 {
@@ -141,23 +153,23 @@ results.push(`info  previews: ${previews.length}; term preview ${termPreview}; k
 // 3. Locks for a reader without an account.
 {
   const { c, page, errors } = await ctx();
-  await page.goto(`${BASE}/en/terms/${terms[0]}/`);
+  await page.goto(`${BASE}/en/terms/${lockedTerm}/`);
   ok("anon: first term locked by access", (await lockOf(page)) === "access");
   ok("anon: access note shown", await vis(page, ".access-note"));
   await page.goto(`${BASE}/en/terms/${termPreview}/?preview`);
   ok("anon: a term preview opens", (await lockOf(page)) === "" , await lockOf(page));
-  await page.goto(`${BASE}/en/study/${katiPreview.replace("-", "/")}/?preview`);
-  ok("anon: a kati preview opens", (await lockOf(page)) === "", await lockOf(page));
-    await page.goto(`${BASE}/en/scholars/abhari/`);
+  await page.goto(`${BASE}/en/study/${bookPreview.replace(/-(\d+)$/, "/$1")}/?preview`);
+  ok(`anon: a ${BOOK} preview opens`, (await lockOf(page)) === "", await lockOf(page));
+  await page.goto(`${BASE}/en/scholars/sibawayh/`);
   ok("anon: knowledge base stays open", (await lockOf(page)) === "");
   ok("no script errors (anon)", errors.length === 0, errors.join(" ; "));
   await c.close();
 }
-// 4. Free account: the Īsāghūjī opens, al-Kātī stays behind the paywall even when its level is open.
+// 4. Free account: al-Mabādiʾ opens, the paid book stays behind the paywall even when its level is open.
 const all = Object.fromEntries(terms.map((s) => [s, 10]));
 {
   const { c, page, errors } = await ctx({ signedIn: true, scores: all });
-  await page.goto(`${BASE}/en/terms/${terms[0]}/`);
+  await page.goto(`${BASE}/en/terms/${lockedTerm}/`);
   ok("free: first term readable", (await lockOf(page)) === "", await lockOf(page));
   // No hearts left: the refill opens Paddle's checkout for the refill price, with the learner and kind "hearts".
   await page.evaluate(() => localStorage.setItem("nahwi-hearts", JSON.stringify({ n: 0, at: Date.now(), r: 0 })));
@@ -167,18 +179,18 @@ const all = Object.fromEntries(terms.map((s) => [s, 10]));
   await page.waitForTimeout(1200);
   const rc = await page.evaluate(() => window.__checkout || null);
   ok("hearts: refill checkout", !!rc && rc.items?.[0]?.priceId === pricing.paddle.refill && rc.customData?.kind === "hearts" && rc.customData?.user_id === user.id && /refilled=1/.test(rc.settings?.successUrl || ""), JSON.stringify(rc?.customData));
-  await page.goto(`${BASE}/en/study/kati/${KATI}/`);
-  ok("free: first kati lesson locked by access", (await lockOf(page)) === "access", await lockOf(page));
+  await page.goto(LESSON);
+  ok(`free: first ${BOOK} lesson locked by access`, (await lockOf(page)) === "access", await lockOf(page));
   ok("free: access note offers full access", await vis(page, ".access-note [data-subscribe]"));
   ok("no script errors (free)", errors.length === 0, errors.join(" ; "));
   await c.close();
 }
-// 5. Full access: al-Kātī opens; the account page shows the licence and hides the upgrade.
+// 5. Full access: the paid book opens; the account page shows the licence and hides the upgrade.
 {
   const until = new Date(Date.now() + 200 * 86400e3).toISOString();
   const { c, page, errors } = await ctx({ signedIn: true, licence: until, scores: all });
-  await page.goto(`${BASE}/en/study/kati/${KATI}/`);
-  ok("paid: first kati lesson readable", (await lockOf(page)) === "", await lockOf(page));
+  await page.goto(LESSON);
+  ok(`paid: first ${BOOK} lesson readable`, (await lockOf(page)) === "", await lockOf(page));
   await page.goto(`${BASE}/en/account/`);
   await page.waitForTimeout(1500);
   ok("paid: account shows full access", /full access, until/i.test(await page.locator("[data-plan]").innerText()), await page.locator("[data-plan]").innerText());
@@ -192,10 +204,10 @@ const all = Object.fromEntries(terms.map((s) => [s, 10]));
   await page.goto(`${BASE}/en/pricing/`);
   await page.waitForTimeout(500);
   ok("app: no subscribe button on pricing", !(await vis(page, "main [data-subscribe]")));
-  await page.goto(`${BASE}/en/study/kati/${KATI}/`);
-  ok("app: first kati lesson still locked", (await lockOf(page)) === "access");
+  await page.goto(LESSON);
+  ok(`app: first ${BOOK} lesson still locked`, (await lockOf(page)) === "access");
   ok("app: no buy button in the access note", !(await vis(page, ".access-note [data-subscribe]")));
-  await page.goto(`${BASE}/en/terms/${terms[0]}/`);
+  await page.goto(`${BASE}/en/terms/${lockedTerm}/`);
   await page.evaluate(() => localStorage.setItem("nahwi-hearts", JSON.stringify({ n: 0, at: Date.now(), r: 0 })));
   await page.reload();
   ok("app: no refill button", !(await vis(page, ".term-quiz [data-refill]")));
@@ -208,8 +220,8 @@ const all = Object.fromEntries(terms.map((s) => [s, 10]));
   const { c, page, errors } = await ctx({ signedIn: true, scores: all, ios: true });
   const paddle = [];
   page.on("request", (r) => { if (r.url().includes("paddle.com")) paddle.push(r.url()); });
-  await page.goto(`${BASE}/en/study/kati/${KATI}/`);
-  ok("iPhone: first kati lesson still locked", (await lockOf(page)) === "access");
+  await page.goto(LESSON);
+  ok(`iPhone: first ${BOOK} lesson still locked`, (await lockOf(page)) === "access");
   await page.waitForFunction(() => "appStore" in document.documentElement.dataset, null, { timeout: 5000 }).catch(() => {});
   ok("iPhone: the access note offers full access", await vis(page, ".access-note [data-subscribe]"));
   ok("iPhone: no gift button", !(await vis(page, ".nav-support")));
@@ -233,7 +245,7 @@ const all = Object.fromEntries(terms.map((s) => [s, 10]));
 // 8. The purchase itself: RevenueCat is told the account and gets the yearly package.
 {
   const { c, page } = await ctx({ signedIn: true, scores: all, ios: true });
-  await page.goto(`${BASE}/en/study/kati/${KATI}/`);
+  await page.goto(LESSON);
   await page.waitForFunction(() => "appStore" in document.documentElement.dataset, null, { timeout: 5000 }).catch(() => {});
   await page.locator(".access-note [data-subscribe]").first().click();
   await page.waitForTimeout(800);

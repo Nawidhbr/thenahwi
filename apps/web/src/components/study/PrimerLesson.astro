@@ -20,6 +20,7 @@ import { MADRASAS, levelCourses } from "../../config/madrasas";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 import { LIVE_LOCALES, dirOf, fmt, t } from "../../i18n";
+import { placeName } from "../../lib/localize";
 import { primers, primerHasText, primerLessons, primerLessonPath, primerPath, placeOfBook, pathLevel } from "../../lib/course";
 import { gloss } from "../../lib/gloss";
 import { breadcrumbs, paywalledLesson } from "../../lib/structured-data";
@@ -136,7 +137,7 @@ const subject = MADRASAS.flatMap((m) => m.levels.flatMap((lv) => levelCourses(lv
               </div>
             ))}
             <div class="lesson-text-foot">
-              <p class="muted lesson-edition">{fmt(p.textEdition.selection ? P.quotedFrom : P.original, { language: (P.languages as Record<string, string>)[p.textEdition.language], edition: `${p.textEdition.title}, ${p.textEdition.place} ${p.textEdition.year}` })}</p>
+              <p class="muted lesson-edition">{fmt(p.textEdition.selection ? P.quotedFrom : P.original, { language: (P.languages as Record<string, string>)[p.textEdition.language], edition: `${p.textEdition.title}, ${placeName(p.textEdition.place, locale)} ${p.textEdition.year}` })}</p>
               {languages.length > 1 && <TextLanguage locale={locale} codes={languages} />}
               {primerHasText(p) && <p class="lesson-text-all"><a class="more-link" href={`/${locale}/text/${p.id}/#l${lesson.n}`}>{fmt(P.readText, { language: (P.languages as Record<string, string>)[p.textEdition.language] })} <span class="arrow" aria-hidden="true">→</span></a></p>}
             </div>

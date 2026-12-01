@@ -337,3 +337,11 @@ file in step with this list. The layout follows the English source list, `packag
   Zeccac, Zeccaci, Ahfeş, Ebu Ali el-Farisi, İbn Cinni, Mazini, İbnü'l-Enbari, Zübeydi, Sirafi, Kıfti, Yakut,
   İbn Usfur, İbn Mada', Rummani, Ukberi, Ayni, Dünküz, Kemalpaşazade, Teftazani, Çarperdi, Üşmuni, Sabban,
   Abdülgafur-i Lari, İsamüddin el-İsferayini, Zeynizade Hüseyin Efendi, Halid el-Ezheri, Hamlavi.
+
+## Choices added in the interface round (redesign, 1 December 2026)
+
+- The sciences by their Turkish names with the glossary's gloss: nahiv (cümle ve son hareke ilmi), sarf (kelimenin
+  yapı ilmi), lügat (sözlük ilmi), belagat (söz sanatı ilmi); a column of them is “İlim”. A scholar's place of origin
+  is “Aslen”; a year AH is “H. {y}”; an entry number “no.”.
+- The cities of the prints (interface `places`, 1 December 2026), in the nominative before “baskısı”: Kahire, Kalküta,
+  Cambridge, İstanbul (for the Ottoman prints of Constantinople, as TDV cites them), Kanpur, Leknev (TDV).

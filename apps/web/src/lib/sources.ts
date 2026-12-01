@@ -1,7 +1,7 @@
 import { getCommentaries, getMatn, getPrimers, primerTextVariants, type Commentary, type Primer, type TabaqatBook } from "@nahwi/content";
 import { TEACHER } from "../config/about";
 import { fmt, t } from "../i18n";
-import { diedIn } from "./localize";
+import { diedIn, placeName } from "./localize";
 
 /**
  * Where each text and course on the site comes from, told the same way everywhere (components/SourceNote.astro):
@@ -25,8 +25,8 @@ export interface SourceInfo {
 }
 
 type Edition = { title: string; editor?: string; publisher?: string; place?: string; year?: string; pages?: string; source?: string };
-const editionText = (e: Edition) => [`<em>${esc(e.title)}</em>`, e.editor, e.publisher, [e.place, e.year].filter(Boolean).join(" ")].filter(Boolean).map((x) => (x!.startsWith("<em>") ? x : esc(x!))).join(", ");
-const shortEdition = (e: { place?: string; year?: string }) => [e.place?.replace(/:.*$/, ""), e.year].filter(Boolean).join(" ");
+const editionText = (e: Edition, locale: string) => [`<em>${esc(e.title)}</em>`, e.editor, e.publisher, [placeName(e.place, locale), e.year].filter(Boolean).join(" ")].filter(Boolean).map((x) => (x!.startsWith("<em>") ? x : esc(x!))).join(", ");
+const shortEdition = (e: { place?: string; year?: string }, locale: string) => [placeName(e.place?.replace(/:.*$/, ""), locale), e.year].filter(Boolean).join(" ");
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 function common(locale: string): SourceRow[] {
@@ -47,12 +47,12 @@ export function matnSource(locale: string): SourceInfo {
     title: m.title,
     arabic: m.arabicTitle,
     author: diedIn(m.author, locale),
-    rows: [{ label: S.text, value: `${esc(S.languages.ar)}, ${esc(S.vocalised)}: ${editionText(e)}` }, ...common(locale)],
-    short: fmt(S.shortLine, { language: S.languages.ar, edition: shortEdition(e) }),
+    rows: [{ label: S.text, value: `${esc(S.languages.ar)}, ${esc(S.vocalised)}: ${editionText(e, locale)}` }, ...common(locale)],
+    short: fmt(S.shortLine, { language: S.languages.ar, edition: shortEdition(e, locale) }),
   };
 }
 
-/** A commentary or later text read lesson by lesson (al-Kātī, al-Mirqāt). */
+/** A commentary or later text read lesson by lesson (al-ʿIzzī, Marāḥ al-arwāḥ). */
 export function bookSource(book: Commentary, locale: string): SourceInfo {
   const S = t(locale).source;
   const e = book.edition;
@@ -61,10 +61,10 @@ export function bookSource(book: Commentary, locale: string): SourceInfo {
     arabic: book.arabicTitle,
     author: diedIn(book.died ? `${locale === "ar" ? book.authorArabic : book.author} (${book.died})` : locale === "ar" ? book.authorArabic : book.author, locale),
     rows: [
-      { label: S.text, value: `${esc(S.languages.ar)}: ${editionText(e)}`, ...(e.source ? { href: e.source, linkText: S.scan } : {}) },
+      { label: S.text, value: `${esc(S.languages.ar)}: ${editionText(e, locale)}`, ...(e.source ? { href: e.source, linkText: S.scan } : {}) },
       ...common(locale),
     ],
-    short: fmt(S.shortLine, { language: S.languages.ar, edition: shortEdition(e) || e.publisher || e.title }),
+    short: fmt(S.shortLine, { language: S.languages.ar, edition: shortEdition(e, locale) || e.publisher || e.title }),
   };
 }
 
@@ -84,10 +84,10 @@ export function primerSource(p: Primer, locale: string): SourceInfo {
   const list = (codes: string[]) => { const n = codes.map((c) => names[c] ?? c); return n.length > 1 ? `${n.slice(0, -1).join(", ")} ${S.and} ${n[n.length - 1]}` : n[0]; };
   const textRow: SourceRow = te
     ? te.selection && hasText
-      ? { label: S.text, value: `${esc(lang)}: ${esc(S.quoted)}: ${editionText(te)}${te.pages ? `, ${esc(te.pages)}` : ""}`, href: te.source, linkText: S.scan }
+      ? { label: S.text, value: `${esc(lang)}: ${esc(S.quoted)}: ${editionText(te, locale)}${te.pages ? `, ${esc(te.pages)}` : ""}`, href: te.source, linkText: S.scan }
       : hasText
-      ? { label: S.text, value: `${esc(lang)}, ${esc(te.language === "fa" ? S.transcribedLitho : S.transcribed)}: ${editionText(te)}${te.pages ? `, ${esc(te.pages)}` : ""}`, href: te.source, linkText: S.scan }
-      : { label: S.text, value: `${esc(fmt(S.inPreparation, { language: lang }))}: ${editionText(te)}`, href: te.source, linkText: S.scan }
+      ? { label: S.text, value: `${esc(lang)}, ${esc(te.language === "fa" ? S.transcribedLitho : S.transcribed)}: ${editionText(te, locale)}${te.pages ? `, ${esc(te.pages)}` : ""}`, href: te.source, linkText: S.scan }
+      : { label: S.text, value: `${esc(fmt(S.inPreparation, { language: lang }))}: ${editionText(te, locale)}`, href: te.source, linkText: S.scan }
     : { label: S.text, value: esc(S.notShown) };
   return {
     title: p.title,
@@ -95,14 +95,14 @@ export function primerSource(p: Primer, locale: string): SourceInfo {
     author: diedIn(p.died ? `${locale === "ar" ? p.authorArabic ?? p.author : p.author} (${p.died})` : locale === "ar" ? p.authorArabic ?? p.author : p.author, locale),
     rows: [
       textRow,
-      { label: S.lessonsFollow, value: te?.selection ? esc(fmt(S.lessonsAfter, { author: p.author })) : te && te.source === p.edition.source ? esc(S.lessonsOwnText) : `${editionText(p.edition)}${p.edition.pages ? `, ${esc(fmt(S.pages, { pages: p.edition.pages }))}` : ""}. ${esc(S.lessonsOwn)}` },
+      { label: S.lessonsFollow, value: te?.selection ? esc(fmt(S.lessonsAfter, { author: p.author })) : te && te.source === p.edition.source ? esc(S.lessonsOwnText) : `${editionText(p.edition, locale)}${p.edition.pages ? `, ${esc(fmt(S.pages, { pages: p.edition.pages }))}` : ""}. ${esc(S.lessonsOwn)}` },
       ...(langs.length > 1
         ? [{ label: S.translation, value: `${esc(fmt(S.translationLanguages, { language: lang, languages: list(langs) }))} ${esc(t(locale).primer.aiNote)}` }]
         : p.parts.some((part) => part.lessons.some((l) => l.text.some((x) => (x as { ar?: string }).ar)))
         ? [{ label: S.translation, value: `${esc(S.translationOwnAr)} ${esc(t(locale).primer.aiNote)}` }, common(locale)[1]].filter(Boolean)
         : common(locale)),
     ],
-    short: te?.selection && hasText ? fmt(S.shortQuoted, { edition: shortEdition(te) }) : te && hasText ? fmt(S.shortLine, { language: lang, edition: shortEdition(te) }) : fmt(S.shortLessons, { edition: shortEdition(p.edition) }),
+    short: te?.selection && hasText ? fmt(S.shortQuoted, { edition: shortEdition(te, locale) }) : te && hasText ? fmt(S.shortLine, { language: lang, edition: shortEdition(te, locale) }) : fmt(S.shortLessons, { edition: shortEdition(p.edition, locale) }),
   };
 }
 
@@ -115,10 +115,10 @@ export function tabaqatSource(b: TabaqatBook, locale: string): SourceInfo {
     arabic: b.arabicTitle,
     author: diedIn(`${locale === "ar" ? b.authorArabic : b.author} (${b.died})`, locale),
     rows: [
-      { label: S.text, value: `${esc(S.languages.ar)}, ${esc(e.typeset ? S.transcribedTypeset : S.transcribedVocalised)}: ${editionText(e)}`, href: e.source, linkText: S.scan },
+      { label: S.text, value: `${esc(S.languages.ar)}, ${esc(e.typeset ? S.transcribedTypeset : S.transcribedVocalised)}: ${editionText(e, locale)}`, href: e.source, linkText: S.scan },
       ...common(locale),
     ],
-    short: fmt(S.shortLine, { language: S.languages.ar, edition: shortEdition(e) }),
+    short: fmt(S.shortLine, { language: S.languages.ar, edition: shortEdition(e, locale) }),
   };
 }
 

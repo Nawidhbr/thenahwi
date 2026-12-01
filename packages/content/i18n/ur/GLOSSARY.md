@@ -358,3 +358,7 @@ with this list. The concepts and their order follow the English source list, `pa
   script without the article (زبیدی، ابنِ انباری، اخفشِ اکبر / اوسط / اصغر، ابنِ آجرُّوم، کمال پاشا زادہ، ملا جامی)؛ work titles in
   Urdu script (الکتاب، مأۃ عامل، الفیہ، شافیہ)؛ the library's `title` stays the English transliteration. Concept names are the
   Urdu terms (عامل، اعراب کی چار قسمیں، «وفیہ نظر» (اس میں کلام ہے)، نعت (صفت)، اسمِ ظرف (اسمِ زمان و مکان)، اعلال (تعلیل)).
+- Interface (redesign, 1 December 2026): the column "Science" and the science tags' titles: فن؛ علمِ نحو، علمِ صرف، علمِ لغت، علمِ
+  بلاغت (the tags themselves stay Arabic)؛ "From" (a scholar's origin) وطن، "Place" مقام؛ a ṭabaqāt entry stays ترجمہ in the
+  interface, as in the existing ṭabaqāt keys (تراجم، ترجمہ بہ ترجمہ)؛ the appendix "Part {n}" جز؛ the column "Print" طبع؛ "Menu" مینو.
+- The cities of the prints (interface `places`, 1 December 2026): قاہرہ، کلکتہ، کیمبرج، قسطنطنیہ، کانپور، لکھنؤ.

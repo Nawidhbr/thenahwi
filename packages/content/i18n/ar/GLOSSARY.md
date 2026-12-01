@@ -342,3 +342,11 @@ column "Persian of the books" gives the word of the Persian primers that each Ar
   brigand poets «الصعاليك»; şeyhülislâm «شيخ الإسلام»; TDV «الموسوعة الإسلامية التركية (TDV)»; Dikqoz/Dunqūz «دنقوز»;
   Kemalpaşazâde «ابن كمال (باشا)»; Molla Câmî «ملا جامي»; Sharḥ Jāmī «شرح جامي»; Jāmī «الجامي»; Birgivī «البركوي»;
   the conjugation tool «أداة التصريف»; Dates «247هـ/861م», centuries «القرن الرابع الهجري/العاشر الميلادي».
+- Interface round of 1 December 2026 (the redesign): the stage Foundations «الأُسُسُ» (so that level 1 of a path does not
+  read «المَبَادِئ: المَبَادِئ»; the glossary's chapter keeps «المَبَادِئُ»); a section of the Bughya «البَابُ», a part after
+  its entries «القِسْمُ»; a scholar's place «البَلَدُ», where he came from «المَنْشَأُ»; the column of Arabic titles
+  «بِالعَرَبِيَّةِ»; the names of the science tags «عِلْمُ النَّحْوِ، عِلْمُ الصَّرْفِ، عِلْمُ اللُّغَةِ، عِلْمُ البَلَاغَةِ»; a book
+  taught on the site «يُدَرَّسُ فِي مَوْقِعِ النَّحْوِيِّ»; the timeline's number words in the form that counts a masculine noun
+  (ثَلَاثَةُ … عَشَرَةُ, compounds joined by a no-break space), before «قُرُونٍ».
+- The cities of the prints (interface `places`, 1 December 2026), unvocalised as in the other print notes: القاهرة،
+  كلكتا، كامبريدج، القسطنطينية، كانبور، لكهنؤ (as Indian prints and Nadwa write it, not لكناو).

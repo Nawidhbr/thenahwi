@@ -16,6 +16,8 @@ list when it is made. The layout follows the English source list, `packages/cont
   mâdî, masdar, binâ', 'âmil, ma'mûl, tanwîn, hâl, tamyîz. Digraphs stay as in the English (sh, kh, dh, th, gh): khabar,
   shart, dhahaba. No other marks on Latin letters (no ā, ṣ, ḥ, ʿ, ʾ). The French accents (é è ê à ç ô ï) stay in
   French words. The article is written as in the English: al-fâ'il, al-mubtada', ism al-fâ'il, fî l-bayti.
+  The site shows the transliteration plain (nahw, i'rab, fa'il, Sibawayh: `lib/plain-latin.ts`, `docs/i18n.md`):
+  on French pages â î û stay only in French words (âge, île, connaît, sûr), so the content may keep them as here.
 - Two letter names fall together without the dots: ṭāʾ and tāʾ (« tâ' »), ḥāʾ and hāʾ (« hâ' »). Where the text
   speaks of the letter itself and both could be meant, the Arabic letter follows in brackets: « le tâ' [ط] »,
   « le hâ' [ح] », « le hâ' [ه] ». sâd / sîn, dâd / dâl and zâ' / zây stay apart by their names.
@@ -342,3 +344,6 @@ list when it is made. The layout follows the English source list, `packages/cont
   « commensal »; a person's speech « parler » (« discours » stays for kalâm); the classes of poets « rangs »; Turkish
   names without Turkish letters (Kemalpachazâde, Ibn Kemal; şeyhülislâm « shaykh al-islâm »); « tu » only in glosses
   of Arabic forms (« tu aides »), quoted speech between scholars in « vous ».
+- The cities of the prints (interface `places`, 1 December 2026): Le Caire, Calcutta, Cambridge, Constantinople, Kanpur,
+  Lucknow. Since « de » + « Le Caire » would need « du Caire », a template names the city in brackets: « l'édition
+  (Le Caire, 1908) », never « l'édition de {place} ».

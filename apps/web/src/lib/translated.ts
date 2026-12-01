@@ -4,7 +4,7 @@ import { getBackground, getLibrary, hasBackgroundTranslation, hasLibraryTranslat
  * Whether a page exists in its own language, or still shows the English text (the knowledge base is translated later).
  * Untranslated pages stay readable, but point their canonical at the English page, carry no hreflang and stay out of the sitemap,
  * so that search engines do not see eight copies of the same text.
- * `path` is the path within the locale, e.g. "/scholars/abhari/".
+ * `path` is the path within the locale, e.g. "/scholars/sibawayh/".
  */
 const KB = /^\/(nahw|curricula|books|scholars|news|updates|glossary|tabaqat)\//;
 export function isTranslated(locale: string, path: string): boolean {

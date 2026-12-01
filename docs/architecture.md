@@ -99,7 +99,9 @@ the app; Vercel's trailing-slash redirect leaves `/.well-known/` alone.
 - `components/Seo.astro`: one `<h1>` per page (the lock note uses `role="heading"`); titles up to 65 characters,
   descriptions about 155 (cut at a sentence or word); every page has an og:image: `public/og/<photo>.jpg` for a page
   with a photo (pass `image={photo}` to `BaseLayout`), `og/default.jpg` otherwise. The share images are made by
-  `apps/web/scripts/make-og.cjs`; run it after adding photos.
+  `apps/web/scripts/make-og.cjs` (Atlas: the photo in black and white beside a white panel with the ink logo, the Arabic
+  name in Noto Kufi Arabic, the name and tagline in Inter under an ink rule, the address in blue; `default.jpg` from the
+  home page's photo); run it after adding photos.
 - The main pages have search titles and descriptions of their own (`seo` in the UI dictionaries, by path, read with
   `seoFor`; only a language's own dictionary counts), written for what people type: "nahw" and "sarf" without the
   dots, "Arabic grammar", "course".

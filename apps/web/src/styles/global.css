@@ -16,8 +16,8 @@
    - tools.css     the conjugation tool
    - home.css      the home page
 
-   The tokens of "Turkoois en koper" (--red, --header, --sky, --glass, --panel …) are kept as aliases of the Atlas
-   tokens while the page groups move over (phase 2); remove an alias once nothing uses it. */
+   The tokens of "Turkoois en koper" (--red, --header, --sky, --glass, --panel …) were removed on 1 December 2026, once
+   nothing used them: new code uses the Atlas names. */
 
 @import "./atlas/base.css";
 @import "./atlas/chrome.css";
@@ -78,71 +78,19 @@
   /* Type: running text in Inter; titles, names and big numbers in Noto Kufi Arabic (it sets Latin letters too); the
      Arabic of the texts in the reader's typeface (settings menu: Kufi, Naskh or Amiri). Arabic-script interface text
      falls through to the Arabic face. */
-  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-title: "Noto Kufi Arabic Variable", "Noto Kufi Arabic", "Inter Variable", system-ui, sans-serif;
   --font-arabic: "Noto Kufi Arabic Variable", "Noto Kufi Arabic", "Noto Naskh Arabic", sans-serif;
   --font-body: "Inter Variable", "Inter", "Noto Kufi Arabic Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-head: var(--font-title);
   /* Arabic titles are always in the site's own Arabic face, whatever the typeface setting. */
   --font-kufi: "Noto Kufi Arabic Variable", "Noto Kufi Arabic", sans-serif;
-  --font-kb: var(--font-body);
 
-  /* ===== Aliases of "Turkoois en koper" (until phase 2 has moved every page group over) ===== */
+  /* The page's ground: the soft ground in the study portal (data-area="study", below). */
   --bg: var(--ground);
-  --bg-glow: transparent;
-  --bg-glow-2: transparent;
-  --glass: var(--surface);
-  --glass-dim: var(--surface);
-  --glass-bar: var(--ground);
-  --glass-tab: var(--ground);
-  --glass-edge: var(--hairline);
-  --glass-hi: transparent;
-  --glass-shadow: 0 0 0 transparent;
-  --glass-header: var(--ground);
-  --glass-header-ink: var(--ink);
-  --glass-header-sub: var(--muted);
-  --control-line: var(--line);
-  --control-hover: var(--soft);
-  /* The old turquoise panels (knowledge-base heroes, the account and price panels, the madrasa cards) are soft panels
-     with ink text now; the old glass panel (the current level, the access note) is the ink panel. */
-  --header: var(--soft);
-  --header-ink: var(--ink);
-  --header-sub: var(--muted);
-  --panel: var(--deep);
-  --panel-ink: var(--on-deep);
-  --panel-sub: var(--on-deep-sub);
-  --panel-edge: var(--deep);
-  --panel-shadow: 0 0 0 transparent;
+  /* The logo's square (the header and the certificate): ink, with its dot in the ground's colour. */
   --mark-bg: var(--ink);
   --mark-ink: var(--ground);
   --mark-dot: var(--ground);
-  /* The one accent (copper before) is the blue now: --red is the accent, --red-fill a fill under --on-red text. */
-  --primary: var(--blue);
-  --primary-ink: var(--blue);
-  --on-primary: var(--on-blue);
-  --primary-soft: var(--blue-soft);
-  --red: var(--blue);
-  --red-ink: var(--blue);
-  --red-soft: var(--blue-soft);
-  --red-fill: var(--blue);
-  --on-red: var(--on-blue);
-  --on-dark-red: var(--blue);
-  --red-glow: transparent;
-  --red-ring: var(--blue);
-  --red-halo: transparent;
-  --lock: var(--soft);
-  --sky: var(--line);
-  --sky-soft: var(--soft);
-  --sky-ink: var(--ink);
-  /* Diagrams: plain shapes with a line, the focus in blue. */
-  --dg-fill: var(--surface);
-  --dg-focus: var(--blue-soft);
-  --dg-bg: var(--soft);
-  --dg-stroke: var(--line);
-  --dg-line: var(--muted);
-  --dg-shadow: transparent;
-  --dg-frame: var(--soft);
-  --dg-dot: var(--ink);
   color-scheme: light;
 }
 
@@ -213,18 +161,9 @@
    Otherwise the two areas look the same. */
 :root[data-area="study"] { --bg: var(--soft); }
 
-/* On the ink panel the text is white and the accent a light blue; the main action keeps its blue fill. */
-:is(.panel-deep, .level-card[data-state="current"], .access-note) {
+/* On the ink panel the text is white and its accent a light blue (set where it is used: kickers, links); the main
+   action keeps its blue fill. The current level is an ink panel without the class. */
+:is(.panel-deep, .level-card[data-state="current"]) {
   --ink: var(--on-deep);
   --muted: var(--on-deep-sub);
-  --header-ink: var(--on-deep);
-  --header-sub: var(--on-deep-sub);
-  --panel-sub: var(--on-deep-sub);
-  --red: var(--on-deep-accent);
-  --red-ink: var(--on-deep-accent);
-  --on-dark-red: var(--on-deep-accent);
-  --primary: var(--on-deep);
-  --primary-ink: var(--on-deep-accent);
-  --on-primary: var(--deep);
-  --red-soft: rgb(255 255 255 / 0.14);
 }

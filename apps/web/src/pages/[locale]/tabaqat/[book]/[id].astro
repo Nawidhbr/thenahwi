@@ -3,6 +3,7 @@ import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import TabaqatParagraphs from "../../../../components/TabaqatParagraphs.astro";
 import type { TabaqatBook, TabaqatEntry } from "@nahwi/content";
 import { dirOf, fmt, LIVE_LOCALES, t } from "../../../../i18n";
+import { placeName } from "../../../../lib/localize";
 import { kbPath, scholarPhoto, shortName } from "../../../../lib/kb";
 import { breadcrumbs, tabaqatChapter } from "../../../../lib/structured-data";
 import { BOOK_PHOTO, bookText, ltrRun, entryDied, entryHref, entryInList, entryPerson, entryPlace, firstPage, scanHref, sectionHref, sectionOf, tabaqatBooks, tabaqatEntriesFor } from "../../../../lib/tabaqat";
@@ -51,7 +52,7 @@ const section = sectionOf(book, e);
 const ed = book.edition;
 ---
 
-<BaseLayout image={photo} title={title} description={description} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[tabaqatChapter(book, e, locale, description), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: book.title, path: kbPath.tabaqat(locale, book.id) }, { name: e.name, path }])]}>
+<BaseLayout image={photo} title={title} description={description} path={path.slice(locale.length + 1)} locale={locale} bleed langFallback={section ? entryInList(book, e, locale).slice(locale.length + 1) : undefined} jsonLd={[tabaqatChapter(book, e, locale, description), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: book.title, path: kbPath.tabaqat(locale, book.id) }, { name: e.name, path }])]}>
   <div class="atlas-wrap tb-entry-page">
     <article class="tb-entry-main">
       <p class="crumbs tb-entry-crumbs">
@@ -116,7 +117,7 @@ const ed = book.edition;
           <span class="kufi" lang="ar">{x.book.arabicTitle}</span>
         </a>
       ))}
-      <p class="tb-print-note">{fmt(T.printNote, { place: ed.place, year: ed.year })}</p>
+      <p class="tb-print-note">{fmt(T.printNote, { place: placeName(ed.place, locale), year: ed.year })}</p>
       <p class="tb-print-note"><a href={kbPath.tabaqat(locale, book.id)}>{T.all}</a> · {fmt(T.count, { n: num(book.entries.length) })}</p>
     </aside>
   </div>

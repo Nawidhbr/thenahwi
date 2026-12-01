@@ -24,7 +24,7 @@
       it.li.hidden = !ok;
       if (ok) { shown++; if (q) H.mark(it.li, ts); }
     }
-    for (const g of document.querySelectorAll("[data-kb-group]")) g.hidden = !g.querySelector("li:not([hidden])");
+    for (const g of document.querySelectorAll("[data-kb-group]")) g.hidden = !g.querySelector(":is(li, tr)[data-q]:not([hidden])");
     for (const sel of bars) { sel.value = state[sel.dataset.facet]; sel.parentElement.classList.toggle("is-set", !!sel.value); }
     none.hidden = shown > 0;
     const filtered = q || keys.some((k) => state[k]);

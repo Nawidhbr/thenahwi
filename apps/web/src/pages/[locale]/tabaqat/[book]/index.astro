@@ -5,6 +5,7 @@ import SourceNote from "../../../../components/SourceNote.astro";
 import TabaqatParagraphs from "../../../../components/TabaqatParagraphs.astro";
 import type { TabaqatBook } from "@nahwi/content";
 import { fmt, LIVE_LOCALES, t } from "../../../../i18n";
+import { placeName } from "../../../../lib/localize";
 import { kbPath } from "../../../../lib/kb";
 import { ord } from "../../../../lib/ord";
 import { tabaqatSource } from "../../../../lib/sources";
@@ -84,7 +85,7 @@ const searchVars = alphabetical
     <dl class="facts" slot="facts">
       <div><dt>{T.facts.author}</dt><dd><a href={kbPath.scholar(locale, book.authorSlug)}>{book.author}</a></dd></div>
       {book.died && <div><dt>{T.died}</dt><dd class="num">{book.died}</dd></div>}
-      <div><dt>{T.facts.printed}</dt><dd>{e.place} <span class="num">{e.year}</span></dd></div>
+      <div><dt>{T.facts.printed}</dt><dd>{placeName(e.place, locale)} <span class="num">{e.year}</span></dd></div>
       <div><dt>{T.entries}</dt><dd class="num">{num(book.entries.length)}</dd></div>
     </dl>
   </KbHero>
@@ -98,7 +99,7 @@ const searchVars = alphabetical
       </div>
       <dl class="tb-print">
         {book.printTitle && <div><dt>{T.facts.printTitle}</dt><dd class="kufi tb-print-title" lang="ar">{book.printTitle}</dd></div>}
-        <div><dt>{T.facts.printed}</dt><dd>{e.place}: {e.publisher}, {e.year}</dd></div>
+        <div><dt>{T.facts.printed}</dt><dd>{placeName(e.place, locale)}: {e.publisher}, {e.year}</dd></div>
         {e.editor && <div><dt>{T.facts.editor}</dt><dd>{e.editor}</dd></div>}
         <div><dt>{T.facts.pages}</dt><dd>{e.pages}</dd></div>
         <div><dt>{T.facts.copy}</dt><dd>{e.copy}</dd></div>

@@ -6,9 +6,6 @@
    Colours only as tokens, logical properties only, square corners; at least 44px for whatever is tapped. ===== */
 
 /* ----- The frame ----- */
-/* .kb-wrap is the older name of .atlas-wrap (the 1280px grid), kept for pages that still use it. */
-.kb-wrap { max-width: var(--wide); margin: 0 auto; padding-inline: clamp(16px, 2.6vw, 32px); }
-.kb-kicker { margin: 0; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); }
 
 /* The head (KbHero): a soft band across the page. Text at the start; the facts beside it (B-Scholar) or under it when
    the page has a photo, which then stands at the end, as tall as the text. */
@@ -22,7 +19,7 @@
 .kb-crumbs { margin: 0 0 14px; font-size: 0.875rem; color: var(--muted); }
 .kb-crumbs a { color: var(--blue); text-decoration: none; }
 .kb-crumbs a:hover { color: var(--blue-ink); text-decoration: underline; }
-.kb-hero .kb-kicker { margin: 0 0 8px; }
+.kb-hero .kicker { margin: 0 0 8px; }
 .kb-hero h1 { margin: 0; max-width: 22em; font-size: clamp(2rem, 1.35rem + 2.4vw, 3.25rem); line-height: 1.2; }
 .kb-hero h1 em { font-style: normal; }
 /* The Arabic under the title, at the start of the line as the title is (B-Scholar), in the title face. */
@@ -73,14 +70,6 @@
 .kb-head .section-lead { margin-top: 4px; }
 .kb-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 0; }
 .kb-figures { margin: 0; }
-/* An overview: text beside its facts (the ṭabaqāt books). */
-.kb-overview { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 28px 56px; }
-.kb-overview > p, .kb-overview > div > p:not(.badge, .kb-kicker, .kicker) { margin: 0 0 14px; font-size: 1.0625rem; line-height: 1.7; }
-.kb-facts { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); align-content: start; border-top: 1px solid var(--ink); font-size: 0.95rem; }
-.kb-facts dt, .kb-facts dd { padding: 10px 0; border-bottom: 1px solid var(--hairline); }
-.kb-facts dt { padding-inline-end: 20px; color: var(--muted); }
-.kb-facts dd { margin: 0; }
-
 /* The body and its aside (B-Scholar: the text, and beside it cards and lists). */
 .kb-layout { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px 56px; padding-top: 40px; }
 .kb-body { flex: 999 1 560px; min-width: 0; max-width: 46rem; font-size: 1.0625rem; line-height: 1.75; }
@@ -92,7 +81,7 @@
 .kb-lead { font-size: 1.25rem; line-height: 1.6; }
 .kb-body figure { margin: 8px 0 28px; }
 .kb-body figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
-.kb-body figcaption, .kb-figcap { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
+.kb-body figcaption { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
 .kb-part, .kb-path-books { margin-top: 44px; }
 .kb-body .kb-part .kb-head h2 { margin: 0; }
 .kb-back { margin-top: 32px; }
@@ -101,8 +90,6 @@
 .kb-aside-block { min-width: 0; }
 .kb-aside-label { margin: 0 0 8px; }
 .kb-aside .card + .card { margin-top: 0; }
-/* The older dark aside box: a plain card now. */
-.kb-aside-dark { padding: 20px 22px; border: 1px solid var(--hairline); background: var(--surface); }
 /* "Taught on The Nahwi" (B-Scholar's aside): a card with a course on each line. */
 .kb-taught { gap: 10px; }
 .kb-taught a { display: flex; flex-direction: column; gap: 2px; color: var(--ink); text-decoration: none; }
@@ -130,11 +117,11 @@
 .kb-pager a { display: flex; flex-direction: column; gap: 2px; min-height: 44px; padding: 14px 18px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
 .kb-pager a:hover { border-color: var(--ink); color: var(--ink); }
 .kb-pager a:hover strong { color: var(--blue); }
-.kb-pager-label, .kb-pager .kb-kicker { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.kb-pager-label { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--muted); }
 .kb-pager strong { font-family: var(--font-head); font-weight: 600; line-height: 1.4; }
 .kb-pager .muted { font-size: 0.875rem; }
-.kb-pager .kb-pager-next, .kb-pager .u-end { grid-column: 2; align-items: flex-end; text-align: end; }
-@media (max-width: 560px) { .kb-pager { grid-template-columns: minmax(0, 1fr); } .kb-pager .kb-pager-next, .kb-pager .u-end { grid-column: 1; } .kb-pager > span:empty { display: none; } }
+.kb-pager .kb-pager-next { grid-column: 2; align-items: flex-end; text-align: end; }
+@media (max-width: 560px) { .kb-pager { grid-template-columns: minmax(0, 1fr); } .kb-pager .kb-pager-next { grid-column: 1; } .kb-pager > span:empty { display: none; } }
 /* A note: the soft ground with a blue rule at its start. */
 .kb-note { margin: 24px 0; padding: 16px 20px; background: var(--soft); border-inline-start: 3px solid var(--blue); }
 .kb-note > :first-child { margin-top: 0; }
@@ -197,15 +184,6 @@
 .kb-shown { margin: 12px 0 0; min-height: 1.4em; font-size: 0.92rem; }
 .kb-clear { min-height: 32px; margin-inline-start: 6px; padding: 0; border: 0; background: none; color: var(--blue); font: inherit; text-decoration: underline; cursor: pointer; }
 @media (max-width: 720px) { .kb-toolbar { grid-template-columns: repeat(3, minmax(0, 1fr)); } .kb-toolbar .kb-filter { grid-column: 1 / -1; } .kb-select select { padding-inline: 12px 30px; font-size: 0.92rem; } .kb-select::after { inset-inline-end: 11px; } }
-/* A heading inside a long list (a century, a letter): the title face on an ink rule. */
-.kb-century { margin: 36px 0 0; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-family: var(--font-head); font-size: 1.15rem; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--ink); }
-.kb-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.kb-chip { display: inline-flex; align-items: center; gap: 4px; min-height: 36px; padding: 4px 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 0.92rem; text-decoration: none; }
-.kb-chip:hover { border-color: var(--ink); color: var(--ink); }
-.kb-chip.is-main { border-color: var(--ink); font-weight: 600; }
-button.kb-chip { font: inherit; font-size: 0.92rem; cursor: pointer; }
-.kb-chip[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: var(--on-blue); font-weight: 600; }
-@media (pointer: coarse) { .kb-chip { min-height: 44px; } }
 
 /* ----- The library: one table by century (work, author, died, kind, science, Arabic). The rows are list items laid
    out on one grid, because the filter hides list items; the column heads stand once above them. ----- */

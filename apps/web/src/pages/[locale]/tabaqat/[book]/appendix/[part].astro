@@ -4,6 +4,7 @@ import KbHero from "../../../../../components/KbHero.astro";
 import TabaqatParagraphs from "../../../../../components/TabaqatParagraphs.astro";
 import type { TabaqatAppendix, TabaqatBook } from "@nahwi/content";
 import { dirOf, fmt, LIVE_LOCALES, t } from "../../../../../i18n";
+import { placeName } from "../../../../../lib/localize";
 import { kbPath } from "../../../../../lib/kb";
 import { breadcrumbs } from "../../../../../lib/structured-data";
 import { appendixHref, BOOK_PHOTO, ltrRun, tabaqatBooks } from "../../../../../lib/tabaqat";
@@ -38,7 +39,7 @@ const pages = p1 === p2 ? p1 : `${p1}–${p2}`;
 const path = appendixHref(locale, book, part.id);
 const withBook = fmt(T.bughya.appendixTitle, { part: part.en, book: book.short ?? book.title });
 const title = withBook.length <= 65 ? withBook : part.en;
-const description = fmt(T.bughya.appendixDescription, { part: part.en, book: book.short ?? book.title, author: book.author, place: book.edition.place, year: book.edition.year });
+const description = fmt(T.bughya.appendixDescription, { part: part.en, book: book.short ?? book.title, author: book.author, place: placeName(book.edition.place, locale), year: book.edition.year });
 ---
 
 <BaseLayout image={BOOK_PHOTO[book.id] ?? BOOK_PHOTO.nuzhat} title={title} description={description} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: T.overview.title, path: kbPath.tabaqat(locale) }, { name: book.title, path: kbPath.tabaqat(locale, book.id) }, { name: part.en, path }])]}>

@@ -52,9 +52,8 @@
 .home-book-list .hb-author a { color: var(--ink); text-decoration: none; }
 .home-book-list .hb-author a:hover { color: var(--blue); text-decoration: underline; }
 .home-book-list .hb-ar { font-size: 1.3rem; }
-/* The Arabic title at the end of its row, under its head, in both directions: the cell keeps the page's direction (a
-   right-to-left cell would put "end" on the left of an English page); the title itself still reads right to left. */
-.home-book-list td.hb-ar { direction: inherit; }
+/* The Arabic title at the end of its row, under its head, in both directions (base.css: td.kufi keeps the page's
+   direction). */
 @media (max-width: 720px) {
   .home-book-list thead { display: none; }
   .home-book-list, .home-book-list tbody { display: block; border-top: 1px solid var(--ink); }

@@ -55,7 +55,8 @@
     const a = el("a", "tb-row");
     a.href = V.entry.replace("{id}", id);
     if (V.english) a.hreflang = "en";
-    a.append(el("span", "tb-row-n", String(n)), el("span", "tb-row-name", name));
+    // The name isolated (<bdi>), so a final apostrophe stays with it on a right-to-left page (lib/rtl-latin.ts).
+    a.append(el("span", "tb-row-n", String(n)), el("bdi", "tb-row-name", name));
     // A page range stays left to right on a right-to-left page (lib/tabaqat.ts, ltrRun).
     const run = document.documentElement.dir === "rtl" ? `\u2066${pages}\u2069` : pages;
     const meta = [year && `${V.died} ${year}`, place, (pages.includes("–") ? V.pages : V.page).replace("{pages}", run)].filter(Boolean).join(" · ");

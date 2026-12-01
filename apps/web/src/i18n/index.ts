@@ -51,7 +51,10 @@ export { getLocaleBundle };
  */
 const BUGHYA_ENTRY = /^\/tabaqat\/bughya\/[^/]+\/$/;
 export const ENGLISH_ONLY = (path: string) => path.startsWith("/tools/") || path === "/moderate/" || BUGHYA_ENTRY.test(path);
-/** Where another language goes from an English-only page: the Bughya's page for one of its entries, else home. */
-export const englishOnlyFallback = (path: string) => (BUGHYA_ENTRY.test(path) ? "/tabaqat/bughya/" : "/");
+/**
+ * Where another language goes from an English-only page: the nearest page the page names (`langFallback` in BaseLayout:
+ * a Bughya entry gives its section's page), else the Bughya's page for one of its entries, else home.
+ */
+export const englishOnlyFallback = (path: string, near?: string) => near ?? (BUGHYA_ENTRY.test(path) ? "/tabaqat/bughya/" : "/");
 /** The locales a page exists in. */
 export const localesFor = (path: string) => (ENGLISH_ONLY(path) ? ["en"] : LIVE_LOCALES);

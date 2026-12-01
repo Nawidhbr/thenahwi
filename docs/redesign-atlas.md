@@ -133,7 +133,7 @@ Naskh and Amiri stay in `fonts-alt.css` for the settings.
 - Layout: `.atlas-wrap` (the 1280px grid with its side padding), `.atlas-section` (56px above), `.section-head`
   (title left, `.more-link` right; `.section-lead` under the title), `.band-soft` (a soft band across the page),
   `.wrap` and `.wrap-wide` as before (BaseLayout's column for pages that are not `bleed`).
-- Type: `.kicker` (= `.eyebrow`, `.kb-kicker`), `.k` (a name or number in the title face), `.kufi` (an Arabic title),
+- Type: `.kicker` (= `.eyebrow`; `.kb-kicker` is gone since the end round), `.k` (a name or number in the title face), `.kufi` (an Arabic title),
   `.ar` (Arabic in the reader's face), `.lead`, `.muted`.
 - Buttons: `.btn` with `.btn-main` (= `.btn-red`), `.btn-outline`, `.btn-ink`, `.btn-small`; `.more-link`. Fields:
   plain `input`, `select`, `textarea` are styled at zero specificity; `.field` (label above), `.search-field` (field and
@@ -199,8 +199,9 @@ Every page reads well with the new tokens in light and dark, left to right and r
 - **Account (`account.css`)**: the account page (soft panel beside the form), prices (the soft hero, the plans under an
   ink line), legal pages, the subscribe and support windows, the access note (ink panel).
 - **Tools (`tools.css`)**: the conjugation tables as `.atlas-table`.
-- **Everywhere, at the end**: remove the aliases nobody uses; rewrite "House style" in `CLAUDE.md` as "Atlas" (and its
-  line on copper under white text); the eight other languages translate the new keys (`nav.menu`, `sciences`,
+- **Everywhere, at the end** (done in the end round, below, except where it says otherwise): remove the aliases nobody
+  uses; rewrite "House style" in `CLAUDE.md` as "Atlas" (and its line on copper under white text); the eight other
+  languages translate the new keys (`nav.menu`, `sciences`,
   `kb.home.figures…pathMeta…tabaqatAll`); the share images (`make-og.cjs` still draws the turquoise panel and copper
   tile) and the store screenshots (`public/screenshots/`) are made again; the owner decides whether the favicon, the
   PNG icons and the app icons change from the copper tile to the ink tile, and the iPhone app's launch screen
@@ -437,3 +438,41 @@ are as they were.
 Next: `BookStructure.astro` (the parts of al-Mabādiʾ in the study portal) still shows its rotated tile, styled in
 `study.css`; it changes with the study portal's tiles. The library has no science per work: a `sciences` field in
 `library.json` would fill the empty cells.
+
+## End round: done / left
+
+Done (1 December 2026, not committed), the loose ends of the phase agents:
+
+- **Correctness**: `scripts/check-payments.mjs` is The Nahwi's: it reads the built study data and takes the free book,
+  the previews and a paid book that opens right after al-Mabādiʾ (Mīzān al-ṣarf), matches
+  `class="lockable"` among other classes, opens a Nahwi scholar (Sībawayh) and first checks that the build has the
+  paywall on. The Arabic author of al-Mabādiʾ is the site's Arabic name (`matnAuthor` in `lib/localize.ts`), no longer
+  al-Abharī (book lists, texts, certificate); The Mantiqi's examples in comments are gone. `privacy.stats` names what the
+  site does now (Vercel Web Analytics, the fonts from the site, The Mantiqi's news feed read in the browser) instead of
+  the "Google Translate" buttons, and the settings kept in the browser name the calendar and the language of the
+  translations. A ṭabaqāt entry's Gregorian year is honest (`honestDied` in `lib/kb.ts`, `test/tabaqat-dates.test.ts`:
+  the scholar page's year for the same Hijri year, else "672/1273–74"). The scholars' filter hides a group by its
+  rows (`:is(li, tr)[data-q]`). From a Bughya entry another language leads to the entry's row on its section page
+  (`langFallback` of `BaseLayout`). On ar, ur and fa pages an apostrophe at the edge of a Latin name stays with it
+  (`lib/rtl-latin.ts` from the middleware, `<bdi>` in the Bughya search's rows). The city of a print is a key in the UI
+  dictionaries (`places`, `placeName` in `lib/localize.ts`): the ṭabaqāt overview, book, entry and appendix pages, the
+  scholar page's entry card, the source notes and a primer's text edition.
+- **The look**: `.atlas-table td.kufi` keeps the page's direction (base.css; the home page's own rule is gone); the
+  info tile is a square; `.card-current` has only its blue rule at the start; the term pages (al-Mabādiʾ's lessons) use
+  `LessonFrame` (the way back, n of 27, the chapters at the side with the current one open, the tikrār box), their
+  content and scripts unchanged; `.kb-kicker` is `.kicker`; the account's fields checked with `.field`. Removed as
+  unused (checked in `src`, `store` and the built pages): the aliases of "Turkoois en koper" in `global.css` (`--bg`
+  and `--mark-…` stay, as the page's ground and the logo's square), `.access-note` in the ink panel's list, `--font-kb`,
+  `--font-sans`, `.kb-wrap`, `.kb-overview`, `.kb-facts`, `.kb-aside-dark`, `.kb-century`, `.kb-chip(s)`, `.kb-figcap`
+  and 33 `u-…` utilities.
+- **Docs and rules**: "House style" in `CLAUDE.md` is Atlas (and the token line names `--blue`/`--on-blue`);
+  `decisions.md` has the knowledge base's look, the honest Gregorian years and the apostrophes on right-to-left pages;
+  `config/updates.ts` has the new look (2026-12-01).
+- **Share images**: `make-og.cjs` draws Atlas (white panel, ink logo, Kufi for the Arabic name, Inter, a thin ink rule,
+  the address in blue; the photo in black and white); the 19 images are made again, `default.jpg` from the home page's
+  photo (`painted-vault-allah`, which had none before).
+
+Left: the app icons, the iPhone app's launch screen and notification colour (the owner decides); the store screenshots
+(`public/screenshots/`); the fonts the site no longer loads (Atkinson, Bricolage, Literata, Noto Sans) are still in
+`apps/web/package.json`; the library has no science per work (`library.json`, content); the skipped tests of level 2 in
+`e2e/learning.spec.ts` still name The Mantiqi's al-Kātī.
