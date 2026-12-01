@@ -319,3 +319,19 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
 | A sentence that states something | الْجُمْلَةُ الْخَبَرِيَّةُ | جملهٔ خبریّه |
 | Affirmative speech (in the exception) | الْكَلَامُ الْمُوجَبُ | کلامِ موجَب |
 | More eloquent (usage) | الْأَفْصَحُ | بر وجهِ افصح (never «بنا بر») |
+| The future (Marāḥ's name for the muḍāriʿ) | الْمُسْتَقْبَلُ | مستقبل (the book's word; مضارع where the English says muḍāriʿ) |
+| The pillars of the bābs (ḍaraba, qatala, ʿalima) | دَعَائِمُ الْأَبْوَابِ | دعائم ابواب (one: دعامه) |
+| The branches of the triliteral / quadriliteral | مُنْشَعِبَةُ الثُّلَاثِيِّ / الرُّبَاعِيِّ | منشعبهٔ ثلاثی / رباعی (شاخه‌ها) |
+| Conformity (a form changed to match its fellows) | الْمُشَاكَلَةُ | مشاکله |
+| The comprehensive principle of iʿlāl (fifteen cases) | الْأَصْلُ الشَّامِلُ | اصل شامل |
+| A strong barrier / not a strong barrier | حَاجِزٌ حَصِينٌ / غَيْرُ حَصِينٍ | حاجز حصین / غیر حصین |
+| Moving the vowel back | نَقْلُ الْحَرَكَةِ | نقل حرکت |
+| Ishmām (a touch of ḍamma, qīla) | الْإِشْمَامُ | اشمام |
+| Transposition of root letters | الْقَلْبُ الْمَكَانِيُّ | قلب مکانی (مقلوب) |
+| The letters of substitution; necessary / optional and regular; allowed, not regular | حُرُوفُ الْإِبْدَالِ؛ وُجُوبًا / جَوَازًا مُطَّرِدًا؛ جَائِزٌ غَيْرُ مُطَّرِدٍ | حروف ابدال؛ واجب و مطّرد / جایز و مطّرد؛ جایز غیر مطّرد |
+| Whispered / voiced; raised / covered / lowered letters | الْمَهْمُوسَةُ / الْمَجْهُورَةُ؛ الْمُسْتَعْلِيَةُ / الْمُطْبَقَةُ / الْمُنْخَفِضَةُ | مهموسه / مجهوره؛ مستعلیه / مطبقه / منخفضه |
+| The seat of the hamza (in writing) | صُورَةُ الْهَمْزَةِ | کرسی همزه |
+| The hāʾ of the pause; the tāʾ marbūṭa | هَاءُ الْوَقْفِ؛ التَّاءُ الْمَرْبُوطَةُ | هاء وقف؛ تاء مدوّره |
+| The implied difference (forms alike in sound) | الْفَرْقُ التَّقْدِيرِيُّ | فرق تقدیری |
+| A change within a change; two changes in one word | الْإِعْلَالُ فِي الْإِعْلَالِ؛ اجْتِمَاعُ الْإِعْلَالَيْنِ | اعلال در اعلال؛ اجتماع دو اعلال |
+| A state in general (of a weak letter: vowelled, quiescent) | — | وضع، صورت (never حالت/حال) |
