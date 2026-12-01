@@ -26,7 +26,7 @@ const info = photoInfo(photo);
 <section class:list={["kb-hero", { "kb-hero-big": big }]}>
   <figure class="kb-hero-photo">
     {/* The hero opens every knowledge-base page, so its photo is the largest thing on screen: load it first. */}
-    <Photo slug={photo} sizes="(max-width: 840px) 100vw, 50vw" alt={info?.alt ?? ""} loading="eager" fetchpriority="high" class={info?.colour ? "photo-colour" : undefined} />
+    <Photo slug={photo} sizes="(max-width: 840px) 100vw, 50vw" alt={info?.alt ?? ""} loading="eager" fetchpriority="high" />
     {info?.place && <figcaption class="kb-credit">{info.place}</figcaption>}
   </figure>
   <div class="kb-hero-panel">

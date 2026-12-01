@@ -153,9 +153,8 @@ field uses the same helper.
   `public/photos/`, listed with alt text and, for the record, the photographer and Unsplash page in
   `src/config/photos.ts`). The files are in colour; the site shows them in black and white with a little more contrast
   (`picture img` in `global.css`, and the share images in `make-og.cjs`), so the turquoise and copper are the only colours
-  on the page. None says where it was taken, so none has a `place` and no caption is shown. The one exception is the home
-  page's photo: the interior of an Ottoman mosque with its lit chandelier (`mosque-interior-chandelier`, Pexels, since
-  1 December 2026, the owner's choice), shown in colour (`colour: true`, class `photo-colour`). Sultan Ali's painted arch
+  on the page. None says where it was taken, so none has a `place` and no caption is shown. The home page has a painted vault with the name
+  Allāh among panels of calligraphy (`painted-vault-allah`, Pexels, since 1 December 2026, the owner's choice). Sultan Ali's painted arch
   with Allāh kāfī (`painted-arch-allah-kafi`) stays the home page's share image and the Indian path's photo; the glossary has the tiled portal with its verse (`tiled-portal-verse`); the carved stucco
   medallion (`stucco-medallion-blue`) is kept for articles and scholars without a photo of their own. Each section, handbook and madrasa path has its own (`KB_SECTIONS` in `lib/kb.ts`, `config/kb-books.json`, `curriculum.json`), and articles and
   scholars without one get one of the seventeen by `photoFor`. They stand beside the panels, never as a background behind text. After

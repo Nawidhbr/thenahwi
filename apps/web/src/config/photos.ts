@@ -16,14 +16,12 @@ export interface Photo {
   place?: string;
   photographer?: string;
   url?: string;
-  /** Shown in colour: the one exception to the black-and-white photos (decisions 2026-12-01). */
-  colour?: boolean;
 }
 
 export const PHOTOS: Photo[] = [
-  // The home page's photo, the only one shown in colour (decisions 2026-12-01). From Pexels (Pexels License: free to use,
-  // no credit required); chosen by the owner.
-  { slug: "mosque-interior-chandelier", alt: "The prayer hall of an Ottoman mosque seen from the gallery: a lit chandelier, gilded columns, the miḥrāb and minbar, and blue windows under a painted dome", shape: "portrait", photographer: "Şevket Kazan", url: "https://www.pexels.com/photo/37430520/", colour: true },
+  // The home page's photo (decisions 2026-12-01), from Pexels (Pexels License: free to use, no credit required);
+  // chosen by the owner.
+  { slug: "painted-vault-allah", alt: "A painted vault of interlacing ribs and floral panels above three arched panels of calligraphy, the name Allāh in large letters in the middle", shape: "landscape", photographer: "Syed Nouman", url: "https://www.pexels.com/photo/7171154/" },
   // None says where it was taken, so no photo has a place and no caption is shown.
   { slug: "painted-arch-allah-kafi", alt: "A painted arch with Allāh kāfī in gold on blue, among floral panels in red, yellow and green", shape: "landscape", photographer: "Sultan Ali", url: "https://unsplash.com/photos/tKjP-y8LrCY" },
   { slug: "zellij-star-inscription", alt: "Black interlacing zellij bands around an eight-pointed star tile inscribed wa-lā ghāliba illā Allāh", shape: "landscape", photographer: "Abdullah Habib", url: "https://unsplash.com/photos/-744gdjPhEY" },

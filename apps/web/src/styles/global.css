@@ -2201,8 +2201,6 @@ li[data-locked="1"] .g-name { color: var(--muted); }
 
 /* The photos in black and white, a little more contrast so the inscriptions stay clear (decisions 2026-11-26). */
 picture img { filter: grayscale(1) contrast(1.12); }
-/* The one exception: the home page's mosque interior keeps its colour (decisions 2026-12-01). */
-picture img.photo-colour { filter: none; object-position: 50% 62%; }
 
 /* The Nahwi is a site of The Mantiqi (decisions 2026-11-26): the line under the home page's search, the footer line, and
    the news of naḥw and ṣarf read from The Mantiqi (scripts/parent-news.js). */
