@@ -373,3 +373,24 @@ keep that file in step with this list. The layout follows the English source lis
   wawu], irmi [dengan ya'] (the origin ارْمِي) beside irmi [pr.], qi [pr.], fa'lah (with ta') beside fa'la [alif
   maqshurah], fa'il [pendek] (فَعِل), fa'ul [dengan wawu], mikhyath [dengan alif], qatala [dengan alif], ra'a stays
   plain; haraqtu with ha' (ه) beside “haraqtu dengan ha' (ح)”.
+- Encyclopedia (articles, concepts, library, scholars; 2026-12-01): names in running text in their pesantren form
+  (ش sy, ص sh, ض dh, ط th, ظ zh, ذ dz, ث ts; ay = ai, aw = au; the article assimilated; bin between names, Ibnu
+  before a name, joined before al-: Ibnul Anbari, Ibnus Sarraj, Ibnun Nazhim, Ibnusy Syajari; Abu + al- joined: Abul
+  Aswad, Abuth Thayyib; -uddin: Radhiyuddin, Badruddin, Saifuddaulah); as-Suyuthi, as-Sirafi, az-Zubaidi, az-Zajjaj,
+  az-Zajjaji, al-Mubarrad, Tsa'lab, al-Kisa'i, al-Asymuni, ash-Shabban, Ibnu 'Ushfur, Ibnu Mu'thi, Ibnu Ya'isy. The
+  name and known fields of the scholars' pages and the library's titles and bylines stay in the source spelling
+  (id is in SOURCE_SPELLING in packages/content/src/index.ts), given only where the English has English words
+  (“…, dikenal sebagai …”, “…, dijuluki …”, “sekitar 180/796”, “awal abad ke-8/14”). Places: Bashrah, Kufah, Makkah,
+  Madinah, Kairo, Mesir, Mesir Hulu, Syam (Syria), Yaman, Damaskus, Iskandariah, Kordoba, Sevilla, Fes, Syiraz,
+  Nisyapur, Marw, Khawarizm, Samarkand, Qairawan, Andalusia, Irak; “near X” = “dekat X”. Words: ṭabaqa(t) = thabaqah /
+  kitab thabaqat; reports (akhbār) = riwayat; entry = entri; generation = generasi; commentary = syarah (title Syarh);
+  gloss = hasyiyah; commentator = pensyarah; poem = nazham; verse = bait; metre = bahar; prosody = ilmu 'arudh;
+  rhetoric = balaghah; logic = mantiq; theology = ilmu tauhid (teologi for the Mu'tazilah), never “kalam”; the
+  Basrans / Kufans = ulama Bashrah / ulama Kufah; grammarians = ahli nahwu; lexicographers = ahli bahasa; reader =
+  qari'; readings = qira'at, irregular readings = qira'at syadzdzah; client (mawlā) = maula; boon companion = teman
+  bercengkerama (nadim); vizier = wazir; governor = gubernur; judge = qadhi; Bedouin = orang Badui; Byzantine =
+  Bizantium; Ottoman = Utsmani; Buyid / Ḥamdānid / Fāṭimid / Almohad = Buwaihi / Hamdaniyah / Fathimiyah /
+  Muwahhidun; Mamluk = Mamluk; Saljūq = Saljuk; irregular (shādhdh) = syadz; case by case = masalah demi masalah
+  (never “kasus”). The masʾala zunbūriyya: fa-idza huwa hiya “ternyata ia adalah dia (tawon itu)”, fa-idza huwa iyyaha
+  “ternyata ia adalah dirinya (tawon itu)”; Abu 'Ali al-Farisi to Ibnu Jinni: “Engkau sudah menjadi kismis padahal
+  masih anggur masam” (tazabbabta wa anta hishrim).

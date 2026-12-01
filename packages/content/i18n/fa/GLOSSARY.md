@@ -345,3 +345,19 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
 | Those endowed with reason (of the sound masculine plural) | أُولُو الْعِلْمِ / الْعُقَلَاءُ | صاحبان خرد |
 | The judgements of the ṣifa mushabbaha: best / good / ugly | أَحْسَنُ / حَسَنٌ / قَبِيحٌ | احسن / حسن / قبیح |
 | Happening / lasting (participle vs. ṣifa mushabbaha) | الْحُدُوثُ / الثُّبُوتُ | حدوث / ثبوت |
+
+## Encyclopedia: articles, concepts, library, scholars (added by the encyclopedia translator)
+
+- Names in Persian script without al-: سیبویه، ابوالاسود دؤلی، خلیل، کسائی، فرّاء، مبرّد، ثعلب، زجّاج، زجّاجی، ابوعلی فارسی،
+  ابن جنّی، ابن انباری، زبیدی، سیرافی، سیوطی، رضی‌الدین استرآبادی، جامی، عصام‌الدین؛ Birgivī = برگوی (as the lessons);
+  Molla Câmî = «ملّا جامی»; Dunqūz = دنقوز; Kemalpaşazâde = کمال‌پاشازاده.
+- Book titles in Persian script, ة in a construct or before an article (العوامل المائة، لامیّة الافعال)، ه at the end of
+  a single nisba (الکافیه، الشافیه، الآجرّومیّه، الفوائد الضیائیّه); al-Kitāb = الکتاب.
+- Centuries «سدهٔ چهارمِ هجری/دهمِ میلادی»; years «247ق/861م»; ca. = حدود.
+- The Basrans / the Kufans = بصریان / کوفیان; the Baghdadis = بغدادیان; ṭabaqa(t) = طبقه/طبقات; entry = مدخل;
+  reports (akhbār) = اخبار; handbook = متن درسی; students = طلّاب، طالب‌علم; the governor (political) = والی.
+- Concepts: ʿilla (cause) = علّت; samāʿ / qiyās / ijmāʿ = سماع / قیاس / اجماع; shādhdh = شاذّ; ḍarūra = ضرورتِ شعری;
+  taqdīr / maḥall = تقدیر / محلّ; khilāf = خلاف; matn, sharḥ, ḥāshiya, taqrīr, taʿlīq = متن، شرح، حاشیه، تقریر، تعلیق.
+- Reserved words kept: a word in general = واژه; a state in general = چگونگی; a quality = ویژگی.
+- Arabic the English gives only in transliteration is written in vocalised Arabic script; Latin never stays in Persian
+  text ("The Nahwi" excepted).

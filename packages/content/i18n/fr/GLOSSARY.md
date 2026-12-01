@@ -333,3 +333,12 @@ list when it is made. The layout follows the English source list, `packages/cont
   tawaqqu' « l'attente », taqrîb « le rapprochement »; rad' « la réprimande »; the kinds of tanwîn: tamakkun
   « l'établissement », tankîr « l'indétermination », 'iwad « la compensation », muqâbala « la correspondance »,
   tarannum « le chant »; « au sujet de » is avoided (« sujet » is reserved): « à propos de ».
+- Encyclopédie (articles, notions, bibliothèque, savants; STATUS-i18n-fr-encyclopedia.md): the paths « cursus »
+  (indien, ottoman, nord-africain); Basra / Kufa « Bassora / Koufa », the schools « les Basriens / les Koufiens »,
+  Baghdadis « les Bagdadiens »; ṭabaqa(t) « tabaqa(t) », an entry « notice », akhbār « récits »; the hijri calendar
+  « le calendrier de l'hégire »; centuries « au IVe/Xe siècle »; ilhāq « le rattachement » (« assimilation » is the
+  idghām); « l'élatif », « l'adjectif assimilé », « la rection » ('amal); a weak view (ḍaʿīf, marjūḥ) « moins solide »
+  (« faible » stays for the weak letters); akhfash « celui qui a la vue basse »; judge « cadi »; boon companion
+  « commensal »; a person's speech « parler » (« discours » stays for kalâm); the classes of poets « rangs »; Turkish
+  names without Turkish letters (Kemalpachazâde, Ibn Kemal; şeyhülislâm « shaykh al-islâm »); « tu » only in glosses
+  of Arabic forms (« tu aides »), quoted speech between scholars in « vous ».

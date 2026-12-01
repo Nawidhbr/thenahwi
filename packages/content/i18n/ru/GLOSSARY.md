@@ -345,3 +345,15 @@ follows the English source list, `packages/content/i18n/GLOSSARY.md`.
   (transposition) «перестановка»; ishmām «ишмам (оттенок даммы)»; bayna bayna «между-между»; the alif of ishbāʿ «алиф
   удлинения»; the hāʾ of pause «ха паузы»; mafrūq / maqrūn «разделённый / соединённый (ляфиф)»; the separating alif
   «разделяющий алиф».
+- Encyclopedia (articles, concepts, library, people; `staging/STATUS-i18n-ru-encyclopedia.md`): ṭabaqāt «книги
+  табакат», ṭabaqa «табака», an entry «статья», akhbār «ахбар» / «известия», the grammarians «грамматисты», Baghdadis
+  «багдадцы», the Companions «сподвижники», a client (mawlā) «клиент», the masʾala zunbūriyya «осиный вопрос
+  (аль-масъаля аз-зунбурийя)», samāʿ as a noun «самаъ» («сама» is a Russian word), qiyās «кыяс»; law and theology
+  «право и богословие» (калям stays speech), the logical genus «джинс (общее)», never «род»; lugha «диалект» / «лугат»
+  (not the singular «луга», a Russian word); a grammarian's made-up example «пример (мисаль)»; ṭāʾ «та (ط)» beside
+  tāʾ «та»; al-ishtiqāq al-akbar «величайшее словопроизводство». Names: the glossary's forms, then the script without
+  ъ (Масуд, Саид ибн Масада, Ибн Мути, аль-Маарри), with Саалаб, Сулейман, Яхья, Исмаил, Абдуллах / Убайдуллах /
+  Джаруллах, Саад ад-Дин, аль-Астарабади, «джж» for jj (аз-Заджжадж), аль-Азхари, Ибн Халявейх, Нифтавейх by hand;
+  book titles by the script, ъ kept («Маъани аль-Куръан», «аль-Муъарраб»), in running text and in the works lists
+  alike, with «ат-Тасхиль» (not «Ташиль»), «Нузхат», «аль-Азхар» by hand. Places in their Russian forms (Каир, Дамаск, Кордова, Севилья, Хорезм, Хорасан, Герат,
+  Тебриз, Рей, Тверия, Фес).

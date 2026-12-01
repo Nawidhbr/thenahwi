@@ -115,3 +115,4 @@
 - p172: «كَمَا فِي رُمِيَ» is kept as printed (the passive); it may be meant as رَمَى.
 - p108: «الْحُمْرِ … الْحُمْرُ» may be meant as «الْأَحْمَر»; p112 «فَقَدْ جَاءَ اشْرَاطُهَا» and p182 «لَيْسَ مِنَ امْبِرِّ امْصِيَامُ فِي امْسَفَرِ»
   (the lām of the article as mīm, in the dialect the book quotes) are kept as printed.
+- Lesson 57: the print reads «فَقُلِبَتِ الْيَاءُ أَلِفًا كَمَا فِي رُمِيَ» for yurmā; the model word looks wrong (ramā would fit). Three translators (Indonesian, Russian, Arabic) flagged it; the lessons follow the print. For the teacher (1 Dec 2026).

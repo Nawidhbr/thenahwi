@@ -317,3 +317,23 @@ file in step with this list. The layout follows the English source list, `packag
   muttasıl em); the five tenvins: temekkün, tenkir, ivaz, mukabele, terennüm; nun-ı te'kid hafife / sakile. The
   particle ي is written “ya harfi” wherever “ya” could be read as “or”. Long-vowel forms beside short ones take a
   bracket: yermi [ya ile], yağzu [vav ile], yes'a [elifle] (lem yermi, lem yağzu, lem yes'a bare), fe'alil [ya ile].
+
+## Choices added in the encyclopedia round (articles, concepts, library, people)
+
+- Centuries as in TDV: “II./VIII. yüzyıl” (hijri/miladi), a Western century alone “XIX. yüzyıl”. Quran references
+  “Maide 5/117”. The schools: Basralılar / Kufeliler, Basra ekolü / Kufe ekolü, “Basra nahivcileri” (as the
+  interface), the Baghdadis Bağdatlılar. Reports (akhbār) are “rivayetler (ahbar)”, never “haber”; an entry of a
+  ṭabaqāt book is “madde”, a generation “tabaka” or “nesil”, the biographers “tabakat yazarları”; a scholar “alim”,
+  a lexicographer “lügatçi”, a commentator “şarih”, a glossator “muhaşşi”, a gloss “haşiye”, a primer “risale”.
+- Paths: Osmanlı yolu, Hint yolu, Kuzey Afrika yolu. Concepts are named by their Turkish term (Mübteda, Fiil-i mazi,
+  İnne ve kardeşleri, Zarf (mef'ulün fih)), with a short gloss in brackets where useful (Ecvef (orta harfi illetli
+  fiil)); the transliteration stays the English one.
+- Library titles in the medrese spelling: el-Kitab, Şerhu'l-Kafiye, Evdahu'l-mesalik, Mugni'l-lebib, Şerhu İbn Akil,
+  el-Fevaidü'z-Ziyaiyye, el-Avamilü'l-cedide, Şeze'l-arf, Emsile (el-Emsiletü'l-muhtelife), Ahbarü'n-nahviyyini
+  'l-Basriyyin, Tabakatü'n-nahviyyin ve'l-lugaviyyin, Nüzhetü'l-elibba, Buğyetü'l-vuat, el-Muktedab, el-Usul fi'n-
+  nahv, el-Cümel, el-İzah ve't-Tekmile, el-Hasais, el-Munsif, el-Lüma', el-Mufassal, el-İnsaf, el-Mümti', et-Teshil,
+  Hem'u'l-hevami', et-Tasrih, Haşiyetü's-Sabban, Haşiye-i İsam.
+- Names (TDV forms, no circumflex): Ebu'l-Esved ed-Düeli, Halil b. Ahmed, Kisai, Ferra, Ruasi, Müberred, Sa'leb,
+  Zeccac, Zeccaci, Ahfeş, Ebu Ali el-Farisi, İbn Cinni, Mazini, İbnü'l-Enbari, Zübeydi, Sirafi, Kıfti, Yakut,
+  İbn Usfur, İbn Mada', Rummani, Ukberi, Ayni, Dünküz, Kemalpaşazade, Teftazani, Çarperdi, Üşmuni, Sabban,
+  Abdülgafur-i Lari, İsamüddin el-İsferayini, Zeynizade Hüseyin Efendi, Halid el-Ezheri, Hamlavi.

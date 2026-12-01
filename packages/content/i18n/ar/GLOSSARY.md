@@ -318,3 +318,27 @@ column "Persian of the books" gives the word of the Persian primers that each Ar
   التَّقْدِيرِيُّ / المَحَلِّيُّ», reported iʿrāb «الإِعْرَابُ المَحْكِيُّ», full / deficient iʿrāb «تَامُّ / نَاقِصُ الإِعْرَابِ»,
   built in origin / by what comes upon it «مَبْنِيُّ الأَصْلِ / مَبْنِيُّ العَارِضِ», the words of allusion «الكِنَايَاتُ», lament
   «النُّدْبَةُ», necessary / allowed binā «وَاجِبُ / جَائِزُ البِنَاءِ».
+- Round 8 (main translator, marah 41–62): the seat of the hamza in writing «صُورَةُ الهَمْزَةِ», the speaker's strength at
+  the start «قُوَّةُ المُتَكَلِّمِ عِنْدَ الابْتِدَاءِ», an implied / a real vowel «الحَرَكَةُ التَّقْدِيرِيَّةُ / التَّحْقِيقِيَّةُ», conformity
+  «المُشَاكَلَةُ», a barrier «الحَاجِزُ» (a weak barrier «الحَاجِزُ غَيْرُ الحَصِينِ»), the comprehensive principle of iʿlāl «الأَصْلُ
+  الشَّامِلُ», “the one of three / of four” «ذُو الثَّلَاثَةِ / ذُو الأَرْبَعَةِ», following (of another form) «المُتَابَعَةُ» (also
+  «التَّبَعِيَّةُ»), commotion in the meaning «الاضْطِرَابُ», a change within a change «الإِعْلَالُ فِي الإِعْلَالِ», two changes in
+  one word «اجْتِمَاعُ الإِعْلَالَيْنِ», the pull of a verb on its forms «الاسْتِتْبَاعُ», moving the vowel «نَقْلُ الحَرَكَةِ», an
+  accidental sukūn «السُّكُونُ العَارِضُ», a vowel from outside / inside the word «الحَرَكَةُ الخَارِجِيَّةُ / الدَّاخِلِيَّةُ»,
+  counting as a sukūn «فِي حُكْمِ السُّكُونِ», an oversight of the one who laid down the language «غِرَّةُ الوَاضِعِ», transposition
+  «القَلْبُ المَكَانِيُّ», against analogy «عَلَى غَيْرِ قِيَاسٍ», ishmām «الإِشْمَامُ», the yāʾ of annexation “my” «يَاءُ الإِضَافَةِ»,
+  merging two weak letters «الإِدْغَامُ فِي العِلِّيَّةِ», a run of kasras «تَوَالِي الكَسَرَاتِ», bringing back the dropped letter
+  «رَدُّ المَحْذُوفِ»; substitution «الإِبْدَالُ»: necessary and regular «وُجُوبًا مُطَّرِدًا», optional and regular «جَوَازًا
+  مُطَّرِدًا», allowed but not regular «جَائِزٌ غَيْرُ مُطَّرِدٍ», the letter replaced (grid head) «المُبْدَلُ مِنْهُ»; nearness of
+  articulation «قُرْبُ المَخْرَجِ», whispering and voice «الهَمْسُ وَالجَهْرُ», hiddenness (of the hāʾ) «الخَفَاءُ».
+- Encyclopedia (ar encyclopedia translator, articles, concepts, library, people; notes in
+  `staging/STATUS-i18n-ar-encyclopedia.md`): plain modern fuṣḥā, unvocalised except where misreading is likely; book
+  titles in «» copied vocalised from the English `arabic` («قَطْرُ النَّدَى وَبَلُّ الصَّدَى»), otherwise unvocalised in «»;
+  names in running text unvocalised; a person's `known` = the English `arabic` without marks, `name` = the full name
+  unvocalised; places in Arabic (القاهرة، الشام، صعيد مصر …). The paths: المسار العثماني / الهندي / المغاربي (“the Arab
+  and North-African path” المسار العربي والمغاربي); pesantren «معاهد البسانترين»; the ṭabaqāt page «طبقات النحاة»; an entry
+  of a ṭabaqāt book «الترجمة»; a generation «الطبقة»; the masʾala zunbūriyya «المسألة الزنبورية»; the Baghdadis
+  «البغداديون»; the Companions «الصحابة»; client (mawlā) «مولى»; transmitter «راوية / راوٍ»; boon companion «نديم»;
+  brigand poets «الصعاليك»; şeyhülislâm «شيخ الإسلام»; TDV «الموسوعة الإسلامية التركية (TDV)»; Dikqoz/Dunqūz «دنقوز»;
+  Kemalpaşazâde «ابن كمال (باشا)»; Molla Câmî «ملا جامي»; Sharḥ Jāmī «شرح جامي»; Jāmī «الجامي»; Birgivī «البركوي»;
+  the conjugation tool «أداة التصريف»; Dates «247هـ/861م», centuries «القرن الرابع الهجري/العاشر الميلادي».

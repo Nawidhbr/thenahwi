@@ -348,3 +348,13 @@ with this list. The concepts and their order follow the English source list, `pa
   ابواب کے ستون؛ مُنْشَعِبَة شاخیں؛ ملحق، الحاق؛ مشاکلت؛ مداریت؛ متداخل لغات؛ بنو طے؛ اشتقاقِ صغیر / کبیر / اکبر؛ ضمیرِ متصل /
   منفصل، مستتر / بارز، واجب استتار؛ ابراز؛ قرینہ؛ معانقہ (lahu)؛ «مناسب مقدار» (al-qadr al-ṣāliḥ)؛ اشباع کا الف؛ لامِ ابتدا؛
   لامِ امر؛ امرِ غائب / حاضر؛ حروفِ زوائد؛ علامتِ مضارع (the prefix, حروفِ أَتَيْنَ)؛ «فرع کے لیے فرع»؛ رفع کا نون؛ نونِ نسوہ.
+- Encyclopedia: articles, concepts, library, people (ur encyclopedia translator, 1 December 2026;
+  staging/STATUS-i18n-ur-encyclopedia.md): centuries «دوسری صدی ہجری/آٹھویں صدی عیسوی»؛ بصری، کوفی، بغدادی (the two schools:
+  دو مکاتب)؛ اخبار (روایات) at first mention, then روایات؛ the entry of a ṭabaqāt book اندراج (not ترجمہ)؛ طبقہ / طبقات؛
+  تذکرہ؛ اہلِ لغت؛ ہجری تقویم؛ صحابہ؛ بدو (Bedouin; اعراب is reserved)؛ مولیٰ (client)؛ راوی؛ ندیم (boon companion)؛ اتالیق
+  (tutor)؛ صعالیک شعرا (brigand poets)؛ ایامِ عرب؛ سبع معلقات؛ قراءاتِ شاذہ / متواتر قراءات؛ عصرِ احتجاج؛ دیانت اسلامی انسائیکلوپیڈیا
+  (TDV)؛ طبع شدہ نسخہ (the print)؛ حضرت علی بن ابی طالب؛ امام ابو حنیفہ؛ امام برکوی؛ نبی ﷺ؛ dynasties: اموی، عباسی، بویہی،
+  حمدانی، فاطمی، سلجوقی، ایوبی، مملوک، موحدین، حفصی، مرینی، ایلخانی، تیموری، بہمنی، مغل؛ رومی (Byzantine)؛ قشتالہ؛ زنج۔ Names in Urdu
+  script without the article (زبیدی، ابنِ انباری، اخفشِ اکبر / اوسط / اصغر، ابنِ آجرُّوم، کمال پاشا زادہ، ملا جامی)؛ work titles in
+  Urdu script (الکتاب، مأۃ عامل، الفیہ، شافیہ)؛ the library's `title` stays the English transliteration. Concept names are the
+  Urdu terms (عامل، اعراب کی چار قسمیں، «وفیہ نظر» (اس میں کلام ہے)، نعت (صفت)، اسمِ ظرف (اسمِ زمان و مکان)، اعلال (تعلیل)).
