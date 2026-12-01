@@ -1,0 +1,184 @@
+/* ===== The account, the prices and legal pages, the subscribe and support windows, the access note (phase 2
+   restyles them in Atlas: docs/redesign-atlas.md). Moved here from the one global.css on 1 December 2026. ===== */
+
+/* The account page (pages/[locale]/account.astro): a black panel beside the form, like the knowledge base. */
+.account { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); min-height: min(760px, calc(100dvh - 64px)); }
+.account [hidden] { display: none !important; }
+.account-panel { background: var(--header); color: var(--header-ink); padding: 48px clamp(24px, 4vw, 64px) 56px; display: flex; flex-direction: column; gap: 18px; }
+.account-panel > div { display: flex; flex-direction: column; gap: 18px; flex: 1; }
+.account-panel a { color: var(--header-sub); }
+.account-panel .kb-kicker { color: var(--on-dark-red); margin-top: 24px; }
+.account-panel h1 { margin: 0; color: var(--header-ink); font-size: clamp(2rem, 1.4rem + 2.4vw, 3.1rem); line-height: 1.06; max-width: 12em; hyphens: manual; }
+.account-perks { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 14px; max-width: 30em; }
+.account-perks li { position: relative; padding-inline-start: 28px; color: var(--header-sub); font-size: 1.05rem; line-height: 1.5; }
+.account-perks li::before { content: ""; position: absolute; inset-inline-start: 3px; top: 0.55em; width: 9px; height: 9px; background: var(--on-dark-red); transform: rotate(45deg); }
+.account-panel-note { margin: auto 0 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--header-sub); font-size: 0.92rem; line-height: 1.6; max-width: 34em; }
+.account-id { display: flex; align-items: center; gap: 18px; margin: 4px 0 0; }
+.account-initial { width: 64px; height: 64px; flex: none; display: grid; place-items: center; background: var(--header-ink); color: var(--header); font-family: var(--font-head); font-weight: 700; font-size: 2rem; }
+.account-email { display: block; font-size: 1.25rem; color: var(--header-ink); overflow-wrap: anywhere; }
+.account-how { display: block; margin-top: 2px; color: var(--header-sub); font-size: 0.92rem; }
+.account-main { padding: 64px clamp(24px, 4vw, 64px) 56px; width: 100%; max-width: 520px; box-sizing: border-box; }
+.account-h { margin: 0 0 22px; font-size: 1.35rem; }
+.account-h-small { margin: 44px 0 4px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 1.05rem; }
+.account-google { width: 100%; min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 12px; border: 1.5px solid var(--ink); border-radius: 0; background: var(--surface); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+.account-google:hover { background: var(--primary-soft); }
+.account-apple { margin-top: 10px; }
+.account-google .g-red { fill: var(--google-red); }
+.account-google .g-blue { fill: var(--google-blue); }
+.account-google .g-yellow { fill: var(--google-yellow); }
+.account-google .g-green { fill: var(--google-green); }
+.account-or { display: flex; align-items: center; gap: 14px; margin: 26px 0; color: var(--muted); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.account-or::before, .account-or::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
+/* Code by email or a password (lib/email-signin.ts): two halves of one bar, the chosen one filled with ink. */
+.account-modes { display: flex; margin: 0 0 18px; border: 1.5px solid var(--ink); }
+.account-modes button { flex: 1; min-height: 44px; padding: 8px 12px; border: 0; background: var(--surface); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+.account-modes button + button { border-inline-start: 1.5px solid var(--ink); }
+.account-modes button[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); }
+.account-modes button:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.account-pw-hint { margin: -6px 0 4px; }
+.account-field { display: flex; flex-direction: column; gap: 8px; margin: 0 0 14px; }
+.account-field > span { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.account-field input { font: inherit; font-size: 1.05rem; padding: 14px; border: 1.5px solid var(--muted); border-radius: 0; background: var(--surface); color: var(--ink); }
+.account-field input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px var(--primary-soft); }
+.account-code { font-size: 1.6rem !important; letter-spacing: 0.35em; font-variant-numeric: tabular-nums; max-width: 11ch; }
+.account-primary { width: 100%; min-height: 54px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 0; background: var(--red-fill); color: var(--on-red); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.account-primary:hover { color: var(--on-red); filter: brightness(1.08); }
+.account-primary[disabled] { cursor: progress; filter: grayscale(0.4); }
+.account-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 18px 0 6px; }
+.account-links button { padding: 0; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; cursor: pointer; }
+.account-links button[disabled] { color: var(--muted); cursor: default; }
+.account-links .account-danger { color: var(--bad); }
+.account-links a { font-weight: 700; color: var(--ink); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.account-fine { margin: 10px 0; color: var(--muted); font-size: 0.9rem; line-height: 1.55; }
+.account-stats { display: grid; grid-template-columns: 1fr 1fr; margin: 0 0 6px; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); }
+.account-stats p { margin: 0; padding: 18px 0; display: flex; flex-direction: column; gap: 6px; }
+.account-stats p + p { padding-inline-start: 22px; border-inline-start: 1px solid var(--line); }
+.account-num { font-family: var(--font-head); font-size: 2.6rem; font-weight: 700; line-height: 1; }
+.account-stats p > span:last-child { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.account-main .account-primary { margin-top: 18px; }
+.account-status { margin: 0 0 18px; padding: 12px 14px; background: var(--warn-soft); color: var(--warn-ink); font-weight: 700; }
+.account-status[data-kind="ok"], .account-welcome { margin: 0 0 18px; padding: 12px 14px; background: var(--good-soft); color: var(--ink); font-weight: 700; }
+.account-confirm { margin-top: 14px; padding: 16px; border: 1.5px solid var(--ink); }
+.account-confirm p:first-child { margin-top: 0; }
+@media (max-width: 860px) {
+  .account { grid-template-columns: 1fr; min-height: 0; }
+  .account-panel { padding: 20px 16px 30px; }
+  .account-panel .kb-kicker { margin-top: 8px; }
+  .account-perks { gap: 8px; margin-top: 2px; }
+  .account-perks li { font-size: 0.98rem; }
+  .account-panel-note { display: none; }
+  .account-main { padding: 28px 16px 44px; max-width: none; }
+}
+
+/* Prices (pages/[locale]/pricing.astro) and the legal pages. */
+.price-hero { background: var(--header); color: var(--header-ink); padding: 40px 0 56px; }
+.price-hero a { color: var(--header-sub); }
+.price-hero .kb-kicker { color: var(--on-dark-red); margin-top: 28px; }
+.price-hero h1 { margin: 12px 0 0; color: var(--header-ink); font-size: clamp(2rem, 1.4rem + 2.4vw, 3.2rem); line-height: 1.06; max-width: 16em; hyphens: manual; }
+.price-hero-sub { margin: 18px 0 0; max-width: 40em; color: var(--header-sub); font-size: 1.12rem; line-height: 1.6; }
+.price-plans-wrap { margin-top: -28px; margin-bottom: 8px; }
+.price-plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1.5px solid var(--ink); background: var(--surface); }
+.price-plan { padding: 30px 28px 32px; display: flex; flex-direction: column; gap: 10px; }
+.price-plan + .price-plan { border-inline-start: 1px solid var(--line); }
+.price-plan h2 { margin: 0; font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.price-plans { font-family: var(--font-body); }
+.price-amount { margin: 6px 0 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
+.price-num { font-family: var(--font-head); font-size: 2.6rem; font-weight: 700; line-height: 1; letter-spacing: -0.01em; }
+.price-unit { font-size: 1rem; color: var(--muted); }
+.price-plan-full .price-unit { color: var(--header-sub); }
+.price-alt { margin: 0; min-height: 1.5em; color: var(--muted); font-size: 0.95rem; }
+.price-plan ul { list-style: none; margin: 14px 0 18px; padding: 0; display: grid; gap: 10px; }
+.price-plan li { position: relative; padding-inline-start: 24px; line-height: 1.5; }
+.price-plan li::before { content: ""; position: absolute; inset-inline-start: 3px; top: 0.6em; width: 8px; height: 8px; background: var(--ink); transform: rotate(45deg); }
+.price-plan-full { background: var(--header); color: var(--header-ink); }
+.price-plan-full h2, .price-plan-full .price-alt, .price-plan-full .price-fine { color: var(--header-sub); }
+.price-plan-full li::before { background: var(--on-dark-red); }
+.price-cta { margin-top: auto; min-height: 52px; display: flex; align-items: center; justify-content: center; padding: 0 18px; border: 0; background: var(--red-fill); color: var(--on-red); font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+.price-cta:hover { color: var(--on-red); filter: brightness(1.08); }
+.price-cta-outline { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+.price-cta-outline:hover { color: var(--ink); background: var(--primary-soft); filter: none; }
+.price-cta-soon { background: transparent; color: var(--header-sub); border: 1.5px dashed var(--line); cursor: default; }
+.price-cta-soon:hover { color: var(--header-sub); filter: none; }
+.price-checkout { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+.price-checkout .price-cta { margin-top: 0; }
+.price-cta-text { padding: 6px 0; color: var(--header-ink); font-weight: 700; text-align: center; text-underline-offset: 4px; }
+.price-cta-text:hover { color: var(--header-ink); }
+.price-checkout[data-low] .price-cta-text[data-subscribe="monthly"] { display: none; }
+:root[data-signed-in] .price-signin-note { display: none; }
+.price-cta-in { display: none; margin-top: auto; font-weight: 700; }
+:root[data-signed-in] .price-cta-out { display: none; }
+:root[data-signed-in] .price-cta-in { display: block; }
+.price-fine { margin: 6px 0 0; font-size: 0.9rem; color: var(--muted); }
+.price-more { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 56px; padding-block: 48px 8px; }
+.price-more h2 { margin: 0 0 8px; font-size: 1.3rem; }
+.price-more h2 + p { margin-top: 0; }
+.price-more div > h2:not(:first-child) { margin-top: 28px; }
+.price-more p { line-height: 1.65; }
+.price-link { font-weight: 700; }
+.price-faq { padding: 32px 0 56px; max-width: 760px; }
+.price-faq > h2 { font-size: 1.3rem; margin: 0 0 8px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+.price-faq details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+.price-faq summary { cursor: pointer; font-weight: 700; }
+.price-faq details p { margin: 10px 0 0; line-height: 1.6; }
+.price-legal { margin-top: 24px; color: var(--muted); }
+.legal h2 { font-size: 1.15rem; margin-top: 26px; }
+.legal p { line-height: 1.65; }
+@media (max-width: 860px) {
+  .price-hero { padding: 20px 0 48px; }
+  .price-plans { grid-template-columns: 1fr; }
+  .price-plan + .price-plan { border-inline-start: 0; border-top: 1px solid var(--line); }
+  .price-more { grid-template-columns: 1fr; padding-top: 36px; }
+}
+
+/* The access note (components/AccessNote.astro): a lesson the reader's access does not open, once payments are on. */
+.access-note { display: none; margin: 8px 0 24px; padding: 36px clamp(20px, 4vw, 48px) 40px; background: var(--panel); color: var(--header-ink); border-radius: var(--radius-l); border: 1px solid var(--panel-edge); box-shadow: var(--panel-shadow); }
+html[data-locked="access"] .access-note { display: block; }
+html[data-access="free"] .access-note .access-signin { display: none; }
+.access-note .kb-kicker { color: var(--on-dark-red); }
+.access-title { margin: 12px 0 0; font-family: var(--font-head); font-weight: 700; font-size: clamp(1.8rem, 1.3rem + 2vw, 2.6rem); line-height: 1.1; color: var(--header-ink); overflow-wrap: break-word; }
+.access-body { margin: 14px 0 0; max-width: 38em; color: var(--header-sub); font-size: 1.05rem; line-height: 1.6; }
+.access-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 24px; }
+.access-cta { min-height: 52px; display: inline-flex; align-items: center; padding: 0 26px; border-radius: 0; background: var(--red-fill); color: var(--on-red); font-weight: 700; text-decoration: none; }
+.access-cta:hover { color: var(--on-red); filter: brightness(1.08); }
+.access-alt { color: var(--header-ink); font-weight: 700; text-underline-offset: 4px; }
+
+/* The subscribe window (components/SubscribeDialog.astro): the black panel beside the steps, like the account page. */
+.sub-dialog { width: min(860px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; border-radius: var(--radius-l); background: var(--surface); color: var(--ink); box-shadow: 0 30px 80px rgb(0 0 0 / 0.35); overflow: auto; }
+.sub-dialog[open] { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+.sub-dialog::backdrop { background: var(--scrim); }
+.sub-dialog [hidden] { display: none !important; }
+.sub-panel { background: var(--header); color: var(--header-ink); padding: 36px 32px; display: flex; flex-direction: column; gap: 14px; }
+.sub-panel .kb-kicker { color: var(--on-dark-red); margin: 0; }
+.sub-panel h2 { margin: 0; color: var(--header-ink); font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.2rem); line-height: 1.1; }
+.sub-fine { margin: auto 0 0; padding-top: 14px; border-top: 1px solid var(--line); color: var(--header-sub); font-size: 0.9rem; }
+.sub-main { position: relative; padding: 36px 32px 30px; }
+.sub-close { position: absolute; inset-block-start: 12px; inset-inline-end: 12px; width: 38px; height: 38px; display: grid; place-items: center; border: 0; background: none; color: var(--muted); cursor: pointer; }
+.sub-close:hover { color: var(--ink); }
+.sub-plans { margin: 0 0 6px; padding: 0; border: 0; display: grid; gap: 10px; }
+.sub-plans legend { margin-bottom: 12px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.sub-plan { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 4px 12px; padding: 16px; border: 1.5px solid var(--line); cursor: pointer; }
+.sub-plan:has(input:checked) { border-color: var(--ink); box-shadow: inset 4px 0 0 var(--red-fill); }
+.sub-plan input { width: 18px; height: 18px; margin: 0; accent-color: var(--red-fill); }
+.sub-plan-name { font-weight: 700; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.sub-save { padding: 2px 8px; background: var(--red-fill); color: var(--on-red); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; }
+.sub-plan-price { color: var(--muted); white-space: nowrap; }
+.sub-plan-price strong { color: var(--ink); font-family: var(--font-head); font-size: 1.35rem; }
+.sub-main .account-primary { margin-top: 14px; }
+@media (max-width: 760px) {
+  .sub-dialog { width: 100vw; max-width: none; max-height: 92dvh; margin: auto 0 0; }
+  .sub-dialog[open] { grid-template-columns: 1fr; }
+  .sub-panel { padding: 22px 16px 18px; gap: 8px; }
+  .sub-panel .account-perks, .sub-fine { display: none; }
+  .sub-main { padding: 22px 16px 26px; }
+}
+/* The support window and its header button (components/SupportDialog.astro). */
+.support-body { margin: 0; color: var(--header-sub); line-height: 1.6; }
+.support-way + .support-way { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line); }
+.support-way .account-h { margin-bottom: 4px; }
+.support-soon { margin: 10px 0 0; padding: 12px; border: 1.5px dashed var(--line); color: var(--muted); font-weight: 700; text-align: center; }
+/* The App Store window (components/AppStoreDialog.astro): its legal links on one line, and the email way in. */
+.store-legal { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.store-email { display: block; margin-top: 10px; text-align: center; text-decoration: none; }
+/* Paddle's checkout window: Paddle sizes it with a style attribute, which browsers without CSP style-src-attr would
+   refuse; this keeps it full screen there too (Paddle removes the frame when it closes). */
+.paddle-frame-overlay { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 2147483647; border: 0; background: transparent; }

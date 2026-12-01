@@ -1,0 +1,29 @@
+/* ===== The conjugation tool (/en/tools/tasrif/) and the older checker form (phase 2: docs/redesign-atlas.md). ===== */
+
+/* Syllogism checker */
+.checker { display: grid; gap: 14px; }
+.checker fieldset { border: 1px solid var(--line); border-radius: var(--radius-l); padding: 14px 18px 18px; margin: 0; background: var(--surface); }
+.checker legend { padding: 0 6px; font-family: var(--font-head); font-weight: 700; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.checker label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.checker select, .checker input {
+  font: inherit; font-size: 0.95rem; min-height: 44px; padding: 6px 10px; border-radius: 12px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink); min-width: 0;
+}
+.checker input { width: 9rem; }
+.premise { font-size: 1.05rem; margin: 8px 0 0; }
+.result { border-radius: var(--radius-l); padding: 16px 20px; border: 3px solid var(--line); background: var(--surface); }
+.result[data-status="productive"] { border-color: var(--primary); }
+.result[data-status="sterile"] { border-color: var(--bad); }
+.result[data-status="conditional"] { border-color: var(--warn-ink); }
+.result .verdict { font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; margin: 0 0 6px; }
+.result[data-status="productive"] .verdict { color: var(--primary-ink); }
+.result[data-status="sterile"] .verdict { color: var(--bad); }
+.result[data-status="conditional"] .verdict { color: var(--warn-ink); }
+.result ul { margin: 6px 0 0; padding-inline-start: 20px; }
+/* The conjugation tool (/en/tools/tasrif/): one small table per tense, side by side where there is room. */
+.tasrif-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.tasrif-table { border-collapse: collapse; width: 100%; background: var(--surface); border: 1px solid var(--line); }
+.tasrif-table caption { text-align: start; font-family: var(--font-head); font-weight: 700; padding: 6px 0; }
+.tasrif-table th, .tasrif-table td { padding: 4px 8px; border-block-start: 1px solid var(--line); text-align: start; font-weight: 400; }
+.tasrif-table td { font-size: 1.2rem; }

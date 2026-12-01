@@ -1,0 +1,317 @@
+/* ===== Atlas, the foundation (phase 1; docs/redesign-atlas.md). Type, links, buttons, fields, tables, the science
+   tags, cards and panels, the shared patterns of the Atlas pages, and the small widgets every page can show. Colours
+   only as tokens (global.css); logical properties only; square corners. ===== */
+
+* { box-sizing: border-box; }
+html { font-size: 16px; overflow-x: clip; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { color: var(--blue); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: var(--blue-ink); text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+/* Titles and the big names of things in Noto Kufi Arabic (the owner's rule); running text in Inter. */
+h1, h2, h3 { font-family: var(--font-head); font-weight: 700; line-height: 1.3; letter-spacing: 0; color: var(--ink); }
+h1 { font-size: clamp(1.85rem, 1.45rem + 1.6vw, 2.5rem); margin: 0; overflow-wrap: break-word; hyphens: auto; }
+h2 { font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.75rem); margin: 2em 0 0.6em; }
+h3 { font-size: 1.15rem; margin: 1.4em 0 0.4em; }
+em { font-style: italic; }
+strong, b { font-weight: 600; }
+
+.lead { font-size: 1.125rem; color: var(--ink-2); }
+.muted { color: var(--muted); }
+/* A name, a title or a big number set in the title face. */
+.k { font-family: var(--font-head); }
+
+/* Arabic: always vocalised, right to left inside its own isolate. .ar follows the reader's typeface; .kufi is the
+   site's own face for Arabic titles and names. */
+.ar { font-family: var(--font-arabic); direction: rtl; unicode-bidi: isolate; line-height: 1.8; }
+.kufi { font-family: var(--font-kufi); font-weight: 600; direction: rtl; unicode-bidi: isolate; line-height: 1.6; }
+[dir="rtl"] .tr, [dir="rtl"] [lang^="en"] { unicode-bidi: isolate; }
+
+/* Containers: the reading column (.wrap), the wide grid (.wrap-wide) and the Atlas grid for full-width pages. */
+.wrap { max-width: var(--measure); margin: 0 auto; padding-inline: 16px; }
+.wrap-wide { max-width: var(--wide); }
+.atlas-wrap { max-width: var(--wide); margin: 0 auto; padding-inline: clamp(16px, 2.6vw, 32px); }
+@media (min-width: 721px) { .wrap-wide { padding-inline: clamp(16px, 2.6vw, 32px); } }
+main { padding: 24px 0 64px; }
+main.bleed { padding-top: 0; }
+
+/* Kickers: small capitals in blue above a title. .eyebrow and .kb-kicker are the older names. */
+.kicker, .eyebrow { margin: 0; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); }
+
+.crumbs { font-size: 0.875rem; color: var(--muted); margin: 0 0 16px; }
+.crumbs a { color: var(--muted); }
+.crumbs a:hover { color: var(--blue); }
+
+/* ----- Buttons: square; the main action blue, the others outlined; at least 44px tall. ----- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 20px;
+  border: 1px solid transparent; border-radius: 0; background: var(--surface); color: var(--ink);
+  font: inherit; font-size: 0.95rem; font-weight: 600; line-height: 1.3; text-align: center; text-decoration: none; cursor: pointer;
+}
+.btn:hover { text-decoration: none; }
+.btn-main, .btn-red { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.btn-main:hover, .btn-red:hover { background: var(--blue-ink); border-color: var(--blue-ink); color: var(--on-blue); }
+.btn-outline { background: var(--surface); border-color: var(--line); color: var(--ink); }
+.btn-outline:hover { border-color: var(--ink); color: var(--ink); }
+.btn-ink { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+.btn-ink:hover { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.btn-small { min-height: 32px; padding: 5px 12px; font-size: 0.85rem; line-height: 1.4; }
+.btn[hidden] { display: none; }
+.btn:disabled, .btn[aria-disabled="true"] { background: var(--soft); border-color: var(--hairline); color: var(--muted); cursor: not-allowed; }
+/* A plain link that leads on ("All books →"). */
+.more-link { font-weight: 600; text-decoration: none; white-space: nowrap; }
+.more-link:hover { text-decoration: underline; }
+
+/* ----- Form fields: a 1px line, square, 44px; the focus a blue ring. Zero specificity, so a component's own rules win. */
+:where(input:not([type="checkbox"], [type="radio"], [type="range"], [type="submit"], [type="button"], [type="hidden"]), select, textarea) {
+  font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 0; min-height: 44px; padding: 9px 12px;
+}
+:where(input, select, textarea):focus-visible { outline: 2px solid var(--blue); outline-offset: 0; border-color: var(--blue); }
+:where(input[type="checkbox"], input[type="radio"]) { accent-color: var(--blue); }
+::placeholder { color: var(--muted); opacity: 1; }
+.field { display: flex; flex-direction: column; gap: 6px; margin: 0 0 16px; }
+.field > span { font-weight: 600; }
+.field small { font-size: 0.85rem; }
+.field input, .field select, .field textarea { width: 100%; }
+.field textarea { resize: vertical; min-height: 9em; line-height: 1.5; }
+/* The Atlas search bar: field and button as one, under a 1.5px ink line (B-Home). */
+.search-field { display: flex; max-width: 36rem; border: 1.5px solid var(--ink); background: var(--surface); }
+.search-field input { flex: 1 1 auto; min-width: 0; border: 0; background: transparent; padding: 13px 16px; font-size: 1rem; }
+.search-field input:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+.search-field button { flex: none; border: 0; background: var(--ink); color: var(--ground); padding: 0 22px; min-height: 48px; font: inherit; font-weight: 600; cursor: pointer; }
+.search-field button:hover { background: var(--blue); color: var(--on-blue); }
+
+/* ----- Tables: a 1px ink rule under the head, hairlines between the rows; the names in the title face. ----- */
+.table-scroll { overflow-x: auto; }
+.atlas-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.atlas-table th {
+  padding: 10px 12px; border-bottom: 1px solid var(--ink); text-align: start; vertical-align: bottom;
+  font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
+}
+.atlas-table td { padding: 14px 12px; border-bottom: 1px solid var(--hairline); text-align: start; vertical-align: middle; }
+.atlas-table :is(th, td):first-child { padding-inline-start: 0; }
+.atlas-table :is(th, td):last-child { padding-inline-end: 0; }
+.atlas-table .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.atlas-table .end { text-align: end; }
+.atlas-table .name { font-family: var(--font-head); font-weight: 600; color: var(--ink); text-decoration: none; }
+.atlas-table a.name:hover { color: var(--blue); text-decoration: underline; }
+.atlas-table td.kufi { font-size: 1.25rem; font-weight: 500; line-height: 1.6; }
+.atlas-table .sub { display: block; font-size: 0.875rem; color: var(--muted); }
+/* A list in the same manner: an ink rule on top, a hairline under each row. */
+.rule-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.rule-list > li { border-bottom: 1px solid var(--hairline); }
+
+/* ----- The sciences as tags, in Arabic, white on a bright colour (the owner's rule; components/ScienceTag.astro). ----- */
+.sci-tags { display: inline-flex; flex-wrap: wrap; gap: 6px; vertical-align: middle; }
+.sci {
+  display: inline-block; padding: 1px 10px 3px; background: var(--muted); color: var(--on-tag);
+  font-family: var(--font-kufi); font-size: 0.875rem; font-weight: 600; line-height: 1.6; white-space: nowrap;
+  direction: rtl; unicode-bidi: isolate;
+}
+.sci-nahw { background: var(--nahw); }
+.sci-sarf { background: var(--sarf); }
+.sci-lugha { background: var(--lugha); }
+.sci-balagha { background: var(--balagha); }
+
+/* ----- Cards and panels: square, a hairline; the soft panel and the ink panel. ----- */
+.card { background: var(--surface); border: 1px solid var(--hairline); border-radius: 0; padding: 20px 22px; }
+.card + .card { margin-top: 14px; }
+.card h2:first-child { margin-top: 0; }
+.card-current { border-color: var(--blue); border-inline-start: 3px solid var(--blue); }
+.panel-soft { background: var(--soft); }
+.panel-deep { background: var(--deep); color: var(--on-deep); }
+/* A card that is a link (B-Scholar's aside, the madrasa paths): kicker, a name in the title face, a line under it. */
+.link-card { display: flex; flex-direction: column; gap: 4px; padding: 20px 22px; background: var(--surface); border: 1px solid var(--hairline); color: var(--ink); text-decoration: none; }
+.link-card:hover { border-color: var(--ink); color: var(--ink); }
+.link-card:hover .link-card-title { color: var(--blue); }
+.link-card-title { font-family: var(--font-head); font-size: 1.2rem; font-weight: 600; line-height: 1.4; }
+/* The Arabic under a name sits at the start of the line, as the name does (B-Scholar), not at its own right. */
+.link-card .kufi { align-self: flex-start; font-size: 1.3rem; color: var(--muted); }
+.link-card-sub { color: var(--muted); font-size: 0.95rem; }
+
+/* ----- The shared patterns of an Atlas page ----- */
+/* A section: its title on the left, a link that leads on at the right. */
+.atlas-section { padding-block: 56px 16px; }
+.section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; margin: 0 0 18px; }
+.section-head h2 { margin: 0; font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem); }
+.section-lead { margin: 4px 0 0; max-width: 40rem; color: var(--ink-2); }
+/* A band of the soft ground across the page (the madrasa paths on the home page, a scholar's head). */
+.band-soft { background: var(--soft); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+/* Figures: an ink rule on top, a hairline under; the label small, the number big in the title face. */
+.figures-row { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--hairline); }
+.figures-row > div { padding: 16px 0; }
+.figures-row > div + div { padding-inline-start: 0; }
+.figures-row dt { font-size: 0.8125rem; color: var(--muted); }
+.figures-row dd { margin: 0; font-family: var(--font-head); font-size: 2rem; font-weight: 700; line-height: 1.5; font-variant-numeric: tabular-nums; }
+/* Facts in two columns (B-Scholar: died, place, from, madhhab). */
+.facts { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+.facts > div { padding: 12px 0; border-bottom: 1px solid var(--hairline); }
+.facts > div:nth-child(even) { padding-inline-start: 16px; }
+.facts dt { font-size: 0.8125rem; color: var(--muted); }
+.facts dd { margin: 0; font-family: var(--font-head); font-size: 1.3rem; font-weight: 600; line-height: 1.5; }
+
+/* ----- Chips and badges: square, a hairline, the chosen one in blue ----- */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.chips a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none; font-weight: 500; font-size: 0.92rem; }
+.chips a:hover { border-color: var(--ink); color: var(--ink); }
+.badge { display: inline-block; font-size: 0.8rem; padding: 2px 8px; border: 1px solid transparent; border-radius: 0; background: var(--soft); color: var(--ink-2); font-weight: 600; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.badge-level { background: var(--blue-soft); color: var(--blue-ink); }
+.badge-source { background: var(--soft); color: var(--muted); }
+.badge.badge-reviewed { border-color: var(--ink); color: var(--ink); background: transparent; }
+.badge.badge-reviewed::before { content: "✓ "; }
+
+/* Touch: at least 44px for whatever is tapped (the apps, phones). */
+@media (pointer: coarse) {
+  .btn-small, .chips a { min-height: 44px; }
+}
+
+/* ----- Photos: in black and white, a little more contrast, so the inscriptions stay clear (decisions 2026-11-26) */
+picture { display: contents; }
+picture > source { display: none; }
+picture img { filter: grayscale(1) contrast(1.12); }
+
+.sr-only, .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ===== Shared widgets, used in more than one area ===== */
+
+/* A small info tile beside a heading; opens a popover with the explanation. */
+.info-tile {
+  position: relative; width: 22px; height: 22px; flex: none; display: grid; place-items: center; cursor: pointer; padding: 0;
+  transform: rotate(45deg); border-radius: 0; border: 1.5px solid var(--muted); background: var(--surface); color: var(--muted);
+  margin: 5px;
+}
+.info-tile > span { transform: rotate(-45deg); font-family: var(--font-body); font-weight: 700; font-size: 0.72rem; }
+.info-tile:hover, .info-tile:focus-visible { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.info-tile::after { content: ""; position: absolute; inset: -11px; }
+.info-pop {
+  margin: auto; width: min(38rem, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); overflow: auto; border: 1px solid var(--line); border-radius: 0;
+  background: var(--surface); color: var(--ink); padding: 20px 22px; box-shadow: var(--shadow-pop);
+}
+.info-pop::backdrop { background: var(--scrim); }
+.info-pop p { margin: 0 0 12px; }
+.info-pop-title { font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.info-pop-title .ar { color: var(--blue); font-size: 1.4rem; }
+
+/* Word explanations: technical words are buttons; the pop-up gives a plain word. */
+.gloss {
+  display: inline; padding: 0; margin: 0; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; text-align: inherit;
+  text-decoration: underline dotted; text-decoration-color: var(--muted); text-decoration-thickness: 1.5px; text-underline-offset: 0.22em;
+}
+.gloss:hover, .gloss[aria-expanded="true"] { color: var(--blue); text-decoration-color: var(--blue); }
+.gloss:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.gloss-pop {
+  margin: 0; position: fixed; inset: auto; width: min(20rem, calc(100vw - 32px)); border: 1px solid var(--line); border-top: 2px solid var(--ink); border-radius: 0;
+  background: var(--surface); color: var(--ink); padding: 14px 16px 16px; box-shadow: var(--shadow-pop); text-align: start;
+}
+.gloss-pop .gloss-word { margin-block: 0 2px; margin-inline: 0 32px; font-size: 0.8rem; color: var(--muted); }
+.gloss-pop .gloss-plain { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; color: var(--ink); line-height: 1.45; }
+.gloss-pop .gloss-note { margin: 8px 0 0; font-size: 0.92rem; line-height: 1.5; }
+.gloss-pop .gloss-link { display: flex; align-items: baseline; gap: 8px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--hairline); font-weight: 600; font-size: 0.9rem; }
+.gloss-pop .gloss-link .ar { font-weight: 700; color: var(--blue); }
+.gloss-pop .gloss-link[hidden], .gloss-pop .gloss-note[hidden] { display: none; }
+.gloss-close { position: absolute; top: 4px; inset-inline-end: 4px; width: 40px; height: 40px; border-radius: 0; border: 0; background: none; color: var(--muted); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.gloss-close:hover { background: var(--soft); color: var(--ink); }
+
+/* A link to what is still locked: muted, with a small lock after it. */
+a[data-lock] { opacity: 1; color: var(--muted); }
+a[data-lock]::after { content: ""; display: inline-block; width: 10px; height: 10px; margin-inline-start: 5px; background: currentColor; vertical-align: 0;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z'/%3E%3C/svg%3E") center / contain no-repeat; }
+
+/* Amiri sets its vowel marks high: give the lines more room. */
+:root[data-font="classic"] .ar, :root[data-font="classic"] .seg-ar { line-height: 2.05; }
+:root[data-font="classic"][dir="rtl"] body { line-height: 1.95; }
+:root[data-font="naskh"][dir="rtl"] body { line-height: 1.8; }
+
+/* Words found by the search, on the page the result opens (components/SearchHighlight.astro). */
+mark.search-hl { background: var(--blue-soft); color: var(--blue-ink); font-weight: 700; border-radius: 0; padding: 0 1px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+/* Where a text comes from (components/SourceNote.astro). */
+.source-rows { display: grid; gap: 10px; margin: 0 0 14px; }
+.source-rows > div { display: grid; grid-template-columns: minmax(7rem, 9rem) 1fr; gap: 4px 14px; }
+@media (max-width: 520px) { .source-rows > div { grid-template-columns: 1fr; } }
+.source-rows dt { font-weight: 600; }
+.source-rows dd { margin: 0; color: var(--muted); }
+.source-note .source-rows { margin-bottom: 0; }
+.source-line { display: flex; align-items: center; gap: 10px; margin: 10px 0 0; font-size: 0.88rem; }
+.library-source { font-size: 0.85rem; }
+
+/* A translation behind a fold, under the passage it translates (closed until asked for; components/Translation.astro). */
+.primer-tr { margin: 2px 0 12px; }
+.primer-tr > summary { cursor: pointer; font-size: 0.9rem; font-weight: 600; color: var(--muted); width: max-content; max-width: 100%; min-height: 32px; display: flex; align-items: center; }
+.primer-tr[open] > summary { color: var(--ink); margin-bottom: 4px; }
+.primer-tr .seg-en { margin: 0 0 6px; }
+/* Verse as hemistichs side by side (primers and the ṭabaqāt). */
+.primer-verses { margin: 8px 0 10px; display: grid; gap: 6px; }
+.primer-verse { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 28px; font-size: clamp(1.15rem, 1rem + 0.9vw, 1.45rem); line-height: 1.9; }
+@media (max-width: 560px) { .primer-verse { grid-template-columns: 1fr; gap: 0; } .primer-verse span + span { padding-inline-start: 1.5em; } }
+
+/* The language of the translations (Translation.astro): English unless the reader chose another in the settings or
+   beside a text (TextLanguage.astro); a passage without the chosen language keeps its English. */
+.tr-v:not([data-tr-lang="en"]) { display: none; }
+.tr-name { margin: 0 0 2px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue); }
+.tr-v[dir="rtl"] .tr-name { text-transform: none; letter-spacing: 0; font-size: 0.9rem; }
+.seg-rtl { font-family: var(--font-arabic); font-size: 1.12rem; line-height: 1.9; }
+:root[data-trlang="id"] .tr-set:has(> [data-tr-lang="id"]) > .tr-v, :root[data-trlang="tr"] .tr-set:has(> [data-tr-lang="tr"]) > .tr-v,
+:root[data-trlang="ur"] .tr-set:has(> [data-tr-lang="ur"]) > .tr-v, :root[data-trlang="fa"] .tr-set:has(> [data-tr-lang="fa"]) > .tr-v,
+:root[data-trlang="ar"] .tr-set:has(> [data-tr-lang="ar"]) > .tr-v { display: none; }
+:root[data-trlang="id"] .tr-set > .tr-v[data-tr-lang="id"], :root[data-trlang="tr"] .tr-set > .tr-v[data-tr-lang="tr"], :root[data-trlang="ur"] .tr-set > .tr-v[data-tr-lang="ur"],
+:root[data-trlang="fa"] .tr-set > .tr-v[data-tr-lang="fa"], :root[data-trlang="ar"] .tr-set > .tr-v[data-tr-lang="ar"] { display: block; }
+.trlang-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 0.92rem; font-weight: 600; }
+.trlang-select { min-height: 40px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--ink); font: inherit; font-weight: 500; font-size: 0.92rem; }
+
+/* News dates in both calendars; the reader's setting shows one (Hijri by default). */
+.news-date-alt { white-space: nowrap; }
+
+/* Utility classes for one-off spacing and type (formerly inline style attributes). */
+.u-1253e9 { margin: 14px 0 28px; }
+.u-178f4c { margin: 4px 0 0; }
+.u-195e77 { margin: 14px 0 0; }
+.u-1c508b { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: 4px 12px; }
+.u-23868a { counter-reset: none; }
+.u-273e41 { margin-bottom: 10px; }
+.u-2e513f { margin-inline-end: 10px; }
+.u-319c15 { padding: 8px 0 8px; }
+.u-4d3ef4 { color: var(--ink); margin-bottom: 4px; }
+.u-4fa7d2 { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.u-668c7b { font-family: var(--font-arabic); }
+.u-66a623 { margin: 0 0 4px; }
+.u-824472 { margin: 8px 0 0; line-height: 1.9; }
+.u-8bdabc { color: inherit; text-decoration: none; }
+.u-8c195f { margin: 0 0 16px; }
+.u-8ced3a { margin-top: 10px; }
+.u-ac43ea { font-size: 1.1rem; letter-spacing: 0; }
+.u-c7486a { color: var(--ink); margin-bottom: 10px; }
+.u-cd9b9c { display: block; font-size: 0.92rem; }
+.u-cfd4b5 { border: 0; }
+.u-d1e74e { list-style: none; margin: 0; padding: 0; }
+.u-e1837b { margin-bottom: 64px; }
+.u-efd631 { margin-top: 6px; font-weight: 600; }
+.u-block { display: block; }
+.u-end { text-align: end; }
+.u-f00aba { margin: 8px 0 18px; }
+.u-f28e1e { padding-block: 36px 64px; }
+.u-fs95 { font-size: 0.95rem; }
+.u-fw400 { font-weight: 400; }
+.u-ib { display: inline-block; }
+.u-ink { color: var(--ink); }
+.u-m0 { margin: 0; }
+.u-mb8 { margin-bottom: 8px; }
+.u-mt4 { margin-top: 4px; }
+.u-mt14 { margin-top: 14px; }
+.u-nodeco { text-decoration: none; }
+.u-pb64 { padding-bottom: 64px; }
+.u-red { color: var(--blue); }
+.u-self-start { align-self: flex-start; }

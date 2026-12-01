@@ -56,8 +56,11 @@ The site never reads the content JSON files directly: `npm run validate -w @nahw
   (`lib/study-data.ts`, versioned by `?v=<hash>`), loaded just before the head script; never put that data back into
   every page.
 - Interface text is never written into a page: `t(locale)` and `fmt()` read `apps/web/src/i18n/<code>.json`.
-- The first fonts of each area are preloaded in `BaseLayout`, so text does not shift as they load: Atkinson and
-  Bricolage in the study portal, Literata in the knowledge base.
+- Fonts (Atlas, decisions 2026-12-01): Inter for running text and Noto Kufi Arabic for titles, names and Arabic, both
+  variable woff2 from `@fontsource-variable/…`, imported in `BaseLayout`; their Latin files are preloaded, so text does not
+  shift as they load. Naskh and Amiri, the other typefaces of the settings menu, are in `styles/fonts-alt.css`.
+- Styles: `src/styles/global.css` holds the colour and type tokens (light and dark) and imports one file per part of the
+  site from `src/styles/atlas/` (base, chrome, kb, scholars, study, account, tools, home; `docs/redesign-atlas.md`).
 - Photos (`components/Photo.astro`) are offered in five widths as AVIF and WebP. The hero photo of a knowledge-base
   page loads first (`loading="eager"`, `fetchpriority="high"`); other photos load lazily.
 
@@ -68,7 +71,7 @@ vercel.live for the preview toolbar, the Supabase URL in `connect-src`, and Padd
 cdn.paddle.com, frame buy.paddle.com, connect *.paddle.com; `payment` allowed for buy.paddle.com; the opener policy
 is `same-origin-allow-popups` for Paddle's pop-ups). `style-src-attr 'unsafe-inline'` lets Paddle.js size its checkout
 window with a style attribute (without it the window stayed 300×150 pixels, found on 18 November 2026; a fallback rule
-for `.paddle-frame-overlay` is in `global.css`); style elements and scripts stay strict. A new outside resource (font, script, embed) needs an entry
+for `.paddle-frame-overlay` is in `styles/atlas/account.css`); style elements and scripts stay strict. A new outside resource (font, script, embed) needs an entry
 there. Hashed assets are cached for a year.
 
 ## Offline (PWA)

@@ -1,0 +1,77 @@
+/* ===== The home page (Atlas, B-Home; pages/[locale]/index.astro). Phase 1. ===== */
+
+/* The hero: kicker, title, the Arabic, the lead, the search and the parent site, beside the painted vault. */
+.home-hero { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 40px; align-items: stretch; padding-block: 56px 40px; }
+.home-hero-text { min-width: 0; display: flex; flex-direction: column; justify-content: center; }
+.home-hero h1 { margin: 12px 0 0; font-size: clamp(2.25rem, 1.4rem + 3vw, 3.25rem); line-height: 1.2; max-width: 14em; hyphens: manual; }
+.home-hero h1 em { font-style: normal; }
+.home-hero-ar { align-self: flex-start; margin: 14px 0 0; font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.125rem); font-weight: 500; line-height: 1.5; color: var(--muted); }
+.home-hero-lead { margin: 16px 0 0; max-width: 35rem; font-size: 1.125rem; color: var(--ink-2); }
+.home-search { margin-top: 28px; }
+.home-hero .kb-parent { margin: 14px 0 0; font-size: 0.9rem; color: var(--muted); }
+.home-hero .kb-parent a { color: var(--ink); font-weight: 600; }
+.home-hero-photo { margin: 0; min-height: 380px; position: relative; overflow: hidden; background: var(--soft); }
+.home-hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 75%; display: block; }
+@media (max-width: 900px) {
+  .home-hero { grid-template-columns: minmax(0, 1fr); padding-block: 28px 32px; gap: 28px; }
+  .home-hero-photo { min-height: 240px; order: -1; }
+}
+
+.home-figures dd { font-size: clamp(1.6rem, 1.3rem + 1vw, 2rem); }
+@media (max-width: 560px) { .home-figures { grid-template-columns: repeat(2, minmax(0, 1fr)); } .home-figures > div:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+
+/* The timeline of the grammarians: an ink axis, a blue dot at each year of death, the names in the title face. */
+.timeline-svg { display: block; overflow: visible; direction: ltr; margin-top: 8px; }
+.timeline-svg text { unicode-bidi: plaintext; }
+.tl-axis { stroke: var(--ink); stroke-width: 2; }
+.tl-tick { stroke: var(--ink); stroke-width: 1; }
+.tl-scale { font-family: var(--font-body); font-size: 12px; fill: var(--muted); }
+.tl-dot { fill: var(--blue); stroke: var(--ground); stroke-width: 3; }
+.tl-name { font-family: var(--font-head); font-size: 13.5px; font-weight: 600; fill: var(--ink); }
+.tl-year { font-family: var(--font-body); font-size: 13px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.timeline-svg a { text-decoration: none; }
+.timeline-svg a:hover .tl-name, .timeline-svg a:focus-visible .tl-name { fill: var(--blue); text-decoration: underline; }
+.timeline-svg a:hover .tl-dot, .timeline-svg a:focus-visible .tl-dot { fill: var(--blue-ink); }
+.timeline-svg a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+/* On a narrow screen the same as a list down an axis. */
+.tl-list { display: none; list-style: none; margin: 8px 0 0; padding: 0; border-inline-start: 2px solid var(--ink); }
+.tl-list li { position: relative; }
+.tl-list li::before { content: ""; position: absolute; inset-inline-start: -8px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 3px var(--bg); }
+.tl-list a { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); align-items: center; gap: 12px; min-height: 48px; padding-inline-start: 20px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hairline); }
+.tl-list li:last-child a { border-bottom: 0; }
+.tl-list a:hover strong { color: var(--blue); }
+.tl-list-year { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.tl-list strong { font-weight: 600; }
+@media (max-width: 900px) {
+  .timeline-svg { display: none; }
+  .tl-list { display: block; }
+}
+
+/* The handbooks: a table; on a phone each book becomes a block (title and tags, author and year, the Arabic). */
+.home-book-list .hb-book .name { font-size: 1.05rem; }
+.home-book-list .hb-author a { color: var(--ink); text-decoration: none; }
+.home-book-list .hb-author a:hover { color: var(--blue); text-decoration: underline; }
+.home-book-list .hb-ar { font-size: 1.3rem; }
+@media (max-width: 720px) {
+  .home-book-list thead { display: none; }
+  .home-book-list, .home-book-list tbody { display: block; border-top: 1px solid var(--ink); }
+  .home-book-list tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 12px 0; border-bottom: 1px solid var(--hairline); }
+  .home-book-list td { display: block; padding: 0; border: 0; }
+  .home-book-list .hb-book { grid-column: 1; }
+  .home-book-list .hb-science { grid-column: 2; grid-row: 1; justify-self: end; }
+  .home-book-list .hb-author { grid-column: 1; grid-row: 2; font-size: 0.92rem; }
+  .home-book-list .hb-died { grid-column: 1; grid-row: 3; font-size: 0.92rem; color: var(--muted); }
+  .home-book-list .hb-ar { grid-column: 2; grid-row: 2 / span 2; align-self: center; font-size: 1.15rem; }
+}
+
+/* The madrasa paths on the soft band, the ṭabaqāt books on white: link cards side by side. */
+.home-paths { margin-top: 56px; padding-block: 56px; }
+.home-paths .section-head { align-items: end; }
+.home-path-list, .home-tabaqat { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+.home-path-list .link-card, .home-tabaqat .link-card { height: 100%; }
+.link-card-meta { margin-top: auto; padding-top: 10px; font-size: 0.875rem; font-weight: 600; color: var(--ink); }
+.home-tabaqat .link-card .kufi { font-size: 1.2rem; line-height: 1.7; }
+
+/* The news: an ink rule on top, a hairline under each item (filled by scripts/parent-news.js). */
+.home-news-list { border-top: 1px solid var(--ink); }
+.home-news { padding-bottom: 40px; }

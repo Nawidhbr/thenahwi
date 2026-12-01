@@ -1,0 +1,16 @@
+---
+/**
+ * A science as a tag (Atlas): its Arabic name, white on its own bright colour (`.sci` in styles/atlas/base.css), in the
+ * site's Kufi. Its name in the reader's language is the tag's title. Several in a row: wrap them in `.sci-tags`.
+ */
+import { SCIENCES, type Science } from "../lib/sciences";
+import { t } from "../i18n";
+
+interface Props {
+  science: Science;
+  locale: string;
+}
+const { science, locale } = Astro.props;
+const names = t(locale).sciences as Record<string, string>;
+---
+<span class={`sci sci-${science}`} lang="ar" title={names[science]}>{SCIENCES[science]}</span>

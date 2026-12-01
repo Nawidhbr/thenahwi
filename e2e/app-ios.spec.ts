@@ -61,9 +61,12 @@ test("in the iPhone app the site leaves out the gift and Paddle, and sets its ow
   for (const b of await page.locator("[data-subscribe]").all()) await expect(b).toBeHidden();
   await expect.poll(async () => (await calls(page)).find((c) => c.plugin === "AppShortcuts" && c.method === "set")?.options.shortcuts).toHaveLength(3);
   expect((await calls(page)).some((c) => c.plugin === "App" && c.method === "addListener")).toBe(true);
-  // Under the status bar: the page reaches up behind it, and the clock is light over the black header.
+  // Under the status bar: the page reaches up behind it, and the clock is dark over the white header (Atlas), light
+  // over the dark header in dark mode.
   expect(await page.locator('meta[name="viewport"]').getAttribute("content")).toContain("viewport-fit=cover");
   await page.goto("/en/scholars/");
+  await expect.poll(async () => (await calls(page)).filter((c) => c.plugin === "StatusBar").at(-1)?.options.style).toBe("LIGHT");
+  await page.emulateMedia({ colorScheme: "dark" });
   await expect.poll(async () => (await calls(page)).filter((c) => c.plugin === "StatusBar").at(-1)?.options.style).toBe("DARK");
 });
 

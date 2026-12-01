@@ -28,7 +28,8 @@ make them again after a visible change.
 2. **Make the package** at pwabuilder.com: enter `https://thenahwi.com/en/`, choose Android → "Google Play", and set:
    - package ID `com.thenahwi.app`, app name `The Nahwi`, launcher name `The Nahwi`;
    - start URL `/en/?source=android` (the site then leaves out every payment, see below);
-   - theme and navigation colour `#0a0a0a`, background `#ffffff`, display "standalone";
+   - theme (status bar) and navigation colour `#ffffff`, and for dark mode `#0b1220`, background `#ffffff`, display
+     "standalone" (the colours of the site's header in the "Atlas" look, decisions 2026-12-01);
    - signing key: "Create new". Keep the downloaded `signing.keystore` and its passwords somewhere safe (a password
      manager), never in the repository: without it no update can be signed.
 3. **Upload** the `.aab` from the download to a new app in the Play Console (internal testing first), with Play App

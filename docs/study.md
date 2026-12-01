@@ -9,8 +9,8 @@ How a learner moves through the course. The content behind it is in `docs/conten
   lock from the head script's `__study`). A locked level's card shows only its name and when it opens, and opens a
   small window (what it is, when it opens, a preview) instead of its page. Once a path is chosen the page is calm:
   the path's name is the title, the three madrasa cards fold away behind "Change path", the "Preview a lesson" button
-  goes once the reader has started; the level the reader is on is one wide dark panel, the levels to come short
-  glass cards below it. A level that holds several books (the Indian path's level 1: al-Jurjānī's Ṣughrā, then his
+  goes once the reader has started; the level the reader is on is one wide ink panel, the levels to come short
+  cards below it. A level that holds several books (the Indian path's level 1: al-Jurjānī's Ṣughrā, then his
   Kubrā) is one card per book, numbered 1a and 1b (`levelNumber` in `lib/course.ts`; the letter per language in
   `madrasa.subLetters`), and a locked card names the card before it ("Opens after level 1a"). Every page that names a
   book's level says 1a or 1b too (`pathLevel`), so a book's own page shows only its own level, not the other book. The Today card is not here but on the progress page, so the study page and the lessons stay
@@ -25,7 +25,9 @@ How a learner moves through the course. The content behind it is in `docs/conten
   sitemap, and links to its free glossary entry, which is the page search engines show for the word; the word pop-ups
   link to the glossary too. The texts are at `/<locale>/text/` (see "Texts"
   below).
-- The header shows a second "study" row in the portal, and the phone tab bar switches to the study tabs.
+- The header shows a second "study" row in the portal (levels, text, practice; on phones a strip that scrolls sideways);
+  the header and the phone tab bar are the same as in the knowledge base (Atlas, `docs/knowledge-base.md`). The portal stands
+  on the soft ground (`--soft`), its cards white on it.
 
 ## The rules (`apps/web/src/lib/progress.js`)
 
@@ -112,15 +114,16 @@ score.
   `components/Translation.astro`: folded. That it was made with the help of AI and that the original is what counts
   is said once, in the "Translation" row of the source note (`lib/sources.ts`), not under every passage.
 - **Diagrams**: every term, primer lesson and commentary lesson's explanation sets `diagram: { type, focus?, after? }`;
-  the SVGs live in `components/Diagram.astro`, drawn with the colour tokens in the "Clear glass" look (a tinted pane,
-  frosted shapes, the focus orange with an orange glow; `global.css`, "Diagrams"). They are division trees drawn from one
+  the SVGs live in `components/Diagram.astro`, drawn with the colour tokens (`--dg-…` in `global.css`: a soft pane,
+  plain shapes with a line, the focus in blue; the rules in `styles/atlas/study.css`, "Diagrams"; to be redrawn in Atlas in
+  phase 2 of the redesign, `docs/redesign-atlas.md`). They are division trees drawn from one
   data table (`trees`: `sciences` ṣarf and naḥw, `kalima` the three kinds of word, `mizan` the root and the pattern
   فَعَلَ, `fil` the past, present and imperative, `sahih` sound and weak, `mushtaqq` the derived nouns, `irab` the four
   states and bināʾ, `jumla` the nominal and verbal sentence); the conjugation tables are not diagrams but come from
   the engine (`/tools/tasrif/`). Every type and focus used has its own caption in `diagram.cap` of the UI dictionaries, and every
   explanation has a diagram: both are tested in `test/diagrams.test.ts`. In Arabic the extra Arabic names in a
   figure are left out, since the labels are the Arabic terms. Keep labels at least 13px in a 360-wide viewBox so they
-  stay legible on phones; examples and key terms are glass tiles (`.primer-example`, `.primer-terms`, `.examples`).
+  stay legible on phones; examples and key terms are tiles (`.primer-example`, `.primer-terms`, `.examples`).
   A primer lesson may instead carry a diagram of its own (`LessonDiagram` in the schema, drawn by
   `components/LessonFigure.astro`): a division `tree` (boxes in rows up to four leaves, an indented outline beyond,
   its `focus` node in copper) or a `grid` (an HTML table of forms, Arabic cells from the print or the engine), with a
@@ -162,7 +165,7 @@ and so do the last lesson's card and al-Mabādiʾ's last "complete" page.
 ## Daily goal
 
 `components/StudyToday.astro` at the top of the progress page (`scripts/study-today.js`; the account menu's "Your
-progress" leads there), shown once a lesson is passed, as a slim glass bar: the tests
+progress" leads there), shown once a lesson is passed, as a slim bar: the tests
 taken today (a lesson's test or a review) against the reader's goal (1, 2, 3 or 5; `nahwi-goal`), the days in a row
 and the lessons due for review, with a link to tikrār. Every finished test adds one to the day in `nahwi-days`
 (`logDay`, `streak` in `progress.js`, tested; days older than 120 are dropped). Nothing leaves the browser.

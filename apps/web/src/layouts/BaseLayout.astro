@@ -13,46 +13,15 @@ import SupportDialog from "../components/SupportDialog.astro";
 import { ACCOUNTS, ANALYTICS, PARENT, SITE, SITE_URL, SUPPORT } from "../config/site";
 import { getMatn, getNews } from "@nahwi/content";
 import { LIVE_LOCALES, ENGLISH_ONLY, englishOnlyFallback, dirOf, fmt, t } from "../i18n";
-// Fonts are served from this site (no requests to Google): only the weights and scripts the site uses.
-import "@fontsource/atkinson-hyperlegible/latin-400.css";
-import "@fontsource/atkinson-hyperlegible/latin-ext-400.css";
-import "@fontsource/atkinson-hyperlegible/latin-700.css";
-import "@fontsource/atkinson-hyperlegible/latin-ext-700.css";
-import "@fontsource/atkinson-hyperlegible/latin-400-italic.css";
-import "@fontsource/atkinson-hyperlegible/latin-ext-400-italic.css";
-import "@fontsource/bricolage-grotesque/latin-700.css";
-import "@fontsource/bricolage-grotesque/latin-ext-700.css";
-// The Arabic face (decisions 2026-11-27): Noto Kufi Arabic, as on The Mantiqi.
-import "@fontsource/noto-kufi-arabic/arabic-500.css";
-import "@fontsource/noto-kufi-arabic/arabic-700.css";
-// The other two typefaces of the settings menu; a browser only downloads the files of the one in use.
-import "@fontsource/noto-sans/latin-400.css";
-import "@fontsource/noto-sans/latin-ext-400.css";
-import "@fontsource/noto-sans/cyrillic-400.css";
-import "@fontsource/noto-sans/latin-400-italic.css";
-import "@fontsource/noto-sans/latin-ext-400-italic.css";
-import "@fontsource/noto-sans/latin-700.css";
-import "@fontsource/noto-sans/latin-ext-700.css";
-import "@fontsource/noto-sans/cyrillic-700.css";
-import "@fontsource/literata/latin-400.css";
-import "@fontsource/literata/latin-ext-400.css";
-import "@fontsource/literata/cyrillic-400.css";
-import "@fontsource/literata/latin-400-italic.css";
-import "@fontsource/literata/latin-ext-400-italic.css";
-import "@fontsource/literata/latin-700.css";
-import "@fontsource/literata/latin-ext-700.css";
-import "@fontsource/literata/cyrillic-700.css";
-// The faces of the first lines of text, preloaded so the text does not reflow when they arrive (layout shift).
-import atkinson400 from "@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-400-normal.woff2?url";
-import atkinson700 from "@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-700-normal.woff2?url";
-import atkinsonExt400 from "@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-ext-400-normal.woff2?url";
-import atkinsonItalic from "@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-400-italic.woff2?url";
-import atkinsonExtItalic from "@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-ext-400-italic.woff2?url";
-import bricolage700 from "@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-700-normal.woff2?url";
-import literata400 from "@fontsource/literata/files/literata-latin-400-normal.woff2?url";
-import literata700 from "@fontsource/literata/files/literata-latin-700-normal.woff2?url";
-import literataExt400 from "@fontsource/literata/files/literata-latin-ext-400-normal.woff2?url";
-import literataExt700 from "@fontsource/literata/files/literata-latin-ext-700-normal.woff2?url";
+// Fonts are served from this site (no requests to Google; they work offline, in the apps and under the CSP).
+// Atlas (decisions 2026-12-01): Inter for running text and Noto Kufi Arabic for titles, names and Arabic, both variable.
+import "@fontsource-variable/inter/wght.css";
+import "@fontsource-variable/inter/wght-italic.css";
+import "@fontsource-variable/noto-kufi-arabic/wght.css";
+// The faces of the first lines of every page, preloaded so the text does not reflow when they arrive (layout shift).
+import interLatin from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
+import kufiLatin from "@fontsource-variable/noto-kufi-arabic/files/noto-kufi-arabic-latin-wght-normal.woff2?url";
+// The other two typefaces of the settings menu (Naskh, Amiri); a browser only downloads the files of the one in use.
 import "../styles/fonts-alt.css";
 
 import "../styles/global.css";
@@ -90,15 +59,10 @@ const studyHere = ["/study/", "/complete/", "/terms/", "/text/", "/practice/"].s
 const K = ui.kb.nav;
 // The date of the newest news item: News gets a red dot for readers who have not seen it (see the script at the end).
 const latestNews = getNews()[0]?.date ?? "";
-// The header: News, the Encyclopedia (books, scholars, curricula), the Glossary, About (naḥw and ṣarf, the site, updates, contact, privacy) and the
-// study portal. A section with sub-pages shows them in a second row under the header, like the study portal.
+// The header (Atlas, B-Home): the places of the knowledge base side by side, then the tools and the study portal as the
+// main action. About (naḥw and ṣarf, the site, updates, prices, contact, privacy) and the study portal (levels, text,
+// practice) show their pages in a second row under the header. The same header and tab bar in both areas.
 const under = (...xs: string[]) => xs.some((x) => here.startsWith(`/${locale}${x}`));
-const encyclopediaNav = [
-  { href: `/${locale}/books/`, label: K.books, current: under("/books/") },
-  { href: `/${locale}/scholars/`, label: K.scholars, current: under("/scholars/") },
-  { href: `/${locale}/tabaqat/`, label: K.tabaqat, current: under("/tabaqat/") },
-  { href: `/${locale}/curricula/`, label: K.curricula, current: under("/curricula/") },
-];
 const aboutNav = [
   { href: `/${locale}/nahw/`, label: K.nahw, current: under("/nahw/") },
   { href: `/${locale}/about/`, label: K.aboutSite, current: under("/about/") },
@@ -107,21 +71,25 @@ const aboutNav = [
   { href: `/${locale}/contact/`, label: K.contact, current: under("/contact/") },
   { href: `/${locale}/privacy/`, label: K.privacy, current: under("/privacy/") },
 ];
-const encyclopediaHere = encyclopediaNav.some((x) => x.current);
 const aboutHere = aboutNav.some((x) => x.current);
-const nav = [
-  { href: `/${locale}/news/`, label: K.news, current: under("/news/") },
-  { href: `/${locale}/books/`, label: K.encyclopedia, current: encyclopediaHere },
+const nav: { href: string; label: string; current: boolean; news?: boolean; sub?: typeof aboutNav }[] = [
+  { href: `/${locale}/books/`, label: K.books, current: under("/books/") },
+  { href: `/${locale}/scholars/`, label: K.scholars, current: under("/scholars/") },
+  { href: `/${locale}/tabaqat/`, label: K.tabaqat, current: under("/tabaqat/") },
+  { href: `/${locale}/curricula/`, label: K.curricula, current: under("/curricula/") },
   { href: `/${locale}/glossary/`, label: K.concepts, current: under("/glossary/") },
-  { href: `/${locale}/about/`, label: K.about, current: aboutHere },
+  { href: `/${locale}/news/`, label: K.news, current: under("/news/"), news: true },
+  { href: `/${locale}/about/`, label: K.about, current: aboutHere, sub: aboutNav },
 ];
-const subNav = encyclopediaHere ? { label: K.encyclopedia, items: encyclopediaNav } : aboutHere ? { label: K.about, items: aboutNav } : null;
+const subNav = aboutHere ? { label: K.about, items: aboutNav } : null;
 const studyNav = [
   { href: `/${locale}/study/`, label: K.levels, current: here === `/${locale}/study/` || here.startsWith(`/${locale}/complete/`) || (here.startsWith(`/${locale}/terms/`) && here !== `/${locale}/terms/`) },
   ...(hasText ? [{ href: `/${locale}/text/`, label: K.text, current: here.startsWith(`/${locale}/text/`) }] : []),
   { href: `/${locale}/practice/`, label: K.practice, current: here.startsWith(`/${locale}/practice/`) },
 ];
-const isCurrent = (item: { href: string }) => here.startsWith(item.href);
+// The same page in another language (the settings menu and the footer): an English-only page leads to its nearest page
+// in that language.
+const langHref = (code: string) => (ENGLISH_ONLY(seo.path) && code !== "en" ? `/${code}${englishOnlyFallback(seo.path)}` : seo.path === "/404/" ? `/${code}/` : `/${code}${seo.path}`);
 // The deployed commit, sent with error reports so a report can be matched to a version.
 const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "local";
 ---
@@ -135,9 +103,10 @@ const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "l
     <script is:inline src={headSettingsScript}></script>
     <script is:inline src={`/${locale}/study-data.js?v=${studyData(locale).v}`}></script>
     <script is:inline src={headStudyScript}></script>
-    <meta name="theme-color" content="#0e4f55" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b1819" media="(prefers-color-scheme: dark)" />
-    {(studyHere ? [atkinson400, atkinson700, bricolage700, atkinsonExt400, atkinsonItalic, atkinsonExtItalic] : [literata400, literata700, literataExt400, literataExt700]).map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
+    {/* The browser's bar (and the Android app's status bar) in the colour of the header: white, or the dark ground. */}
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)" />
+    {[interLatin, kufiLatin].map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
@@ -148,14 +117,13 @@ const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "l
   <body>
     <header class="site-header">
       <div class="site-tabs">
-        <div class="wrap wrap-wide">
-          <a class="brand" href={`/${locale}/`}>
-            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 512 512" width="36" height="36"><g transform="translate(0 10)"><path d="M150 200H194V328H318V200H362V372H150Z" fill="currentColor" fill-rule="evenodd" /><rect x="232" y="120" width="48" height="48" fill="var(--mark-dot)" /></g></svg></span>
-            <span class="brand-latin">{SITE.name}</span>
+        <div class="wrap wrap-wide site-bar">
+          <a class="brand" href={`/${locale}/`} aria-label={SITE.name}>
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 512 512" width="34" height="34"><g transform="translate(0 10)"><path d="M150 200H194V328H318V200H362V372H150Z" fill="currentColor" fill-rule="evenodd" /><rect x="232" y="120" width="48" height="48" fill="var(--mark-dot)" /></g></svg></span>
+            <span class="brand-latin" aria-hidden="true">{SITE.name}</span>
           </a>
           <nav class="site-nav" aria-label={ui.nav.main}>
-            {nav.map((item) => <a href={item.href} aria-current={item.current ? "page" : undefined} data-news-link={item.href.endsWith("/news/") ? "" : undefined}>{item.label}</a>)}
-            <a class="nav-study" href={`/${locale}/study/`} aria-current={studyHere ? "page" : undefined}>{K.study}</a>
+            {nav.map((item) => <a href={item.href} aria-current={item.current ? "page" : undefined} data-news-link={item.news ? "" : undefined}>{item.label}</a>)}
           </nav>
           <div class="header-tools">
             <Search locale={locale} />
@@ -224,7 +192,7 @@ const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "l
                   return (
                     <li>
                       {live ? (
-                        <a href={ENGLISH_ONLY(seo.path) && l.code !== "en" ? `/${l.code}${englishOnlyFallback(seo.path)}` : seo.path === "/404/" ? `/${l.code}/` : `/${l.code}${seo.path}`} hreflang={l.code} aria-current={l.code === locale ? "true" : undefined}>
+                        <a href={langHref(l.code)} hreflang={l.code} aria-current={l.code === locale ? "true" : undefined}>
                           <span lang={l.code} dir={l.dir}>{l.name}</span>{l.code === locale && <span class="lang-check" aria-hidden="true">✓</span>}
                         </a>
                       ) : (
@@ -245,6 +213,7 @@ const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "l
             )}
             {ACCOUNTS && <AccountMenu locale={locale} here={here} />}
           </div>
+          <a class="btn btn-main nav-study" href={`/${locale}/study/`} aria-current={studyHere ? "page" : undefined}>{K.study}</a>
         </div>
       </div>
       {subNav && (
@@ -271,61 +240,64 @@ const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "l
         </div>
       )}
     </main>
+    {/* Phones and tablets held upright (global.css, atlas/chrome.css): four places and the whole menu as a sheet, the same
+        in both areas; the logo above leads home. */}
     <nav class="tabbar" aria-label={ui.nav.main}>
-      {studyHere ? (
-        <>
-      <a href={`/${locale}/`} aria-current={false ? "page" : undefined}>
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"></path><path d="M9 21v-6h6v6"></path></svg>
-        {K.home}
+      <a href={`/${locale}/books/`} aria-current={under("/books/") ? "page" : undefined}>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"><path d="M4 4h4v16H4zM10 4h4v16h-4z"></path><path d="m16 5 3.5-1 3 15.5-3.5 1z"></path></svg>
+        {K.books}
       </a>
-      <a href={`/${locale}/study/`} aria-current={studyNav[0].current ? "page" : undefined}>
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"></path><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"></path></svg>
-        {K.levels}
+      <a href={`/${locale}/scholars/`} aria-current={under("/scholars/", "/tabaqat/") ? "page" : undefined}>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>
+        {K.scholars}
       </a>
-      {hasText && (
-      <a href={`/${locale}/text/`} aria-current={here.startsWith(`/${locale}/text/`) ? "page" : undefined}>
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="M8 8h8M8 12h8M8 16h5"></path></svg>
-        {K.text}
-      </a>
-      )}
-      <a href={`/${locale}/practice/`} aria-current={here.startsWith(`/${locale}/practice/`) ? "page" : undefined}>
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2" transform="rotate(45 12 12)"></rect><path d="m9.5 12 2 2 3.5-4"></path></svg>
-        {K.practice}
-      </a>
-        </>
-      ) : (
-        <>
-      {/* Five tabs fit a phone: the logo above leads home, so the Glossary takes the place of a Home tab. */}
-      <a href={`/${locale}/books/`} aria-current={encyclopediaHere ? "page" : undefined}>
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h4v16H4zM10 4h4v16h-4z"></path><path d="m16 5 3.5-1 3 15.5-3.5 1z"></path></svg>
-        {K.encyclopediaShort}
-      </a>
-      <a href={`/${locale}/glossary/`} aria-current={here.startsWith(`/${locale}/glossary/`) ? "page" : undefined}>
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"></path><path d="M5 17a3 3 0 0 1 3-3h11"></path><path d="M9 8h6"></path></svg>
+      <a href={`/${locale}/glossary/`} aria-current={under("/glossary/") ? "page" : undefined}>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"></path><path d="M5 17a3 3 0 0 1 3-3h11"></path><path d="M9 8h6"></path></svg>
         {K.concepts}
       </a>
-      <a href={`/${locale}/news/`} aria-current={here.startsWith(`/${locale}/news/`) ? "page" : undefined} data-news-link>
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"></path><path d="M17 9h3v8a2 2 0 0 1-2 2"></path><path d="M8 9h5M8 13h5"></path></svg>
-        {K.news}
-      </a>
-      <a href={`/${locale}/about/`} aria-current={aboutHere ? "page" : undefined}>
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6M12 7.5v.5"></path></svg>
-        {K.about}
-      </a>
-      <a href={`/${locale}/study/`} aria-current={false ? "page" : undefined} class="tab-study">
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"></path><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"></path></svg>
+      <a href={`/${locale}/study/`} aria-current={studyHere ? "page" : undefined} class="tab-study">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"></path><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"></path></svg>
         {K.studyShort}
       </a>
-        </>
-      )}
+      <button type="button" class="menu-tab" popovertarget="site-menu" data-news-link>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        {ui.nav.menu}
+      </button>
     </nav>
+    <div class="menu-sheet" id="site-menu" popover aria-label={ui.nav.main}>
+      <ul>
+        <li><a href={`/${locale}/`} aria-current={here === `/${locale}/` ? "page" : undefined}>{K.home}</a></li>
+        {nav.map((item) => (
+          <li>
+            <a href={item.href} aria-current={item.current ? "page" : undefined} data-news-link={item.news ? "" : undefined}>{item.label}</a>
+            {item.sub && (
+              <ul class="menu-sub">
+                {item.sub.map((x) => <li><a href={x.href} aria-current={x.current ? "page" : undefined} data-store-hide={x.storeHide ? "" : undefined}>{x.label}</a></li>)}
+              </ul>
+            )}
+          </li>
+        ))}
+      </ul>
+      <a class="btn btn-main menu-study" href={`/${locale}/study/`}>{K.study}</a>
+    </div>
     <footer class="site-footer">
       <div class="wrap wrap-wide">
-        {/* The site's accounts and address as one row (components/SocialLinks.astro), then only what the menus do not
-            hold: About, contact, privacy, prices and support are all in the header (About). */}
+        {/* B-Home: the site and its parent, the languages; then the accounts and the address
+            (components/SocialLinks.astro); then only what the menus do not hold (decisions 2026-11-19). */}
+        <div class="footer-top">
+          <p class="footer-parent" set:html={fmt(ui.parent.lineLong, { mantiqi: `<a href="${PARENT.url}/">${PARENT.name}</a>` })} />
+          <ul class="footer-langs" aria-label={ui.header.language}>
+            {SITE.languages.map((l) => (
+              <li>
+                {LIVE_LOCALES.includes(l.code)
+                  ? <a href={langHref(l.code)} hreflang={l.code} lang={l.code} dir={l.dir} aria-current={l.code === locale ? "true" : undefined}>{l.name}</a>
+                  : <span class="lang-soon" lang={l.code} dir={l.dir} title={ui.header.inPreparation}>{l.name}</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
         <SocialLinks locale={locale} />
-        <p class="footer-parent" set:html={fmt(ui.parent.lineLong, { mantiqi: `<a href="${PARENT.url}/">${PARENT.name}</a>` })} />
-        <p><span>© {SITE.name}</span><a href={`/${locale}/terms-of-service/`}>{ui.footer.terms}</a><a href={`/${locale}/refunds/`} data-store-hide>{ui.footer.refunds}</a></p>
+        <p class="footer-fine"><span>© {SITE.name}</span><a href={`/${locale}/terms-of-service/`}>{ui.footer.terms}</a><a href={`/${locale}/refunds/`} data-store-hide>{ui.footer.refunds}</a><a href={`/${locale}/privacy/`}>{ui.footer.privacy}</a><a href={`/${locale}/contact/`}>{K.contact}</a></p>
       </div>
     </footer>
     <div id="gloss-pop" class="gloss-pop" popover role="dialog" aria-labelledby="gloss-plain" data-src={`/${locale}/glossary.json`} data-label={ui.gloss.label} data-lock-title={ui.lock.title} data-lock-body={ui.lock.linkBody} data-lock-practice={ui.lock.practiceBody} data-lock-cta={ui.lock.cta} data-lock-level2={ui.track.lockBase} data-lock-lesson={ui.track.lockLesson} data-lock-level={ui.track.lockLevel} data-lock-book={ui.track.lockBook}>

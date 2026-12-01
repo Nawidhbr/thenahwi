@@ -5,10 +5,13 @@ pipeline is in `docs/news.md`.
 
 ## Pages
 
-- **Home** `/<locale>/`: the carved stucco medallion of Arabic script beside a turquoise panel with the title and the search (`KbHero`), then the
-  six handbooks (al-Kāfiya, al-Shāfiya, al-ʿIzzī, the Alfiyya, al-Ājurrūmiyya, Qaṭr al-nadā; turquoise panel, with
-  their photos) beside the masters (a line of the main scholars), then the news in
-  its three sections side by side, the curricula and the study portal.
+- **Home** `/<locale>/` (Atlas, B-Home; `pages/[locale]/index.astro`, styles `atlas/home.css`): the hero (kicker, title,
+  the Arabic, the lead, the search and the line on The Mantiqi) beside the painted vault; the site in figures, counted from
+  the content (books and lessons of the study portal, scholars, ṭabaqāt entries, glossary terms); the grammarians from
+  Abū al-Aswad to Birgivī on a timeline of their hijri death years (`TIMELINE` in the page, the years from their pages; an
+  SVG on wide screens, a list on phones); the six handbooks as a table with their sciences as tags (`sciences` in
+  `config/kb-books.json`); the three madrasa paths as cards (first and last book, traditions, levels and books, from
+  `curriculum.json`; each leads to its path's article); the two ṭabaqāt books; the news of naḥw and ṣarf from The Mantiqi.
 - **Articles**: `/nahw/` (About naḥw and ṣarf: what each is, why ṣarf comes first, the stories of the grammarians,
   the ṭabaqāt of the grammarians, Basra and Kufa) and `/curricula/` (articles
   with `book: "nahw"` or `"curricula"`). A curriculum article
@@ -27,7 +30,7 @@ pipeline is in `docs/news.md`.
   `kb.generations`, styles `.gen-…`): the backbone of the scholars, after the idea of Hanafiatlas's scholars by century
   and region. An introduction on the ṭabaqāt works (with links to them in the library, kind `biography`); then
   al-Zubaydī's lists (Ṭabaqāt al-naḥwiyyīn wa-l-lughawiyyīn: the grammarians and lexicographers of Basra and Kufa, the
-  Egyptians, the men of Qayrawān, the Andalusians), each generation a copper tile with its scholars in the order of his
+  Egyptians, the men of Qayrawān, the Andalusians), each generation a tile with its scholars in the order of his
   entries; then the later grammarians by `school`; then everyone by the hijri century of his death. Beside each name the
   hijri year of death (`diedHijri` in `lib/kb.ts`), his city (the last of his `places`: list a scholar's places in the
   order of his life, the place of death last) and his books with a page. Each person has `school` (`SCHOOLS` in the
@@ -66,7 +69,7 @@ pipeline is in `docs/news.md`.
     `background/people/<slug>.json` (the validation fails on a slug without a page). Each scholar page shows "In Nuzhat
     al-alibbāʾ" and "In Bughyat al-wuʿāt" with his entries; the scholars list and the generations page put links to them
     beside his name ("Nuzhat 15", "Bughya 1104"); the home page (under the masters), the scholars page, the library
-    entries `nuzhat-al-alibba` and `bughyat-al-wuat` and the second menu row (Ṭabaqāt, the overview) link to the books;
+    entries `nuzhat-al-alibba` and `bughyat-al-wuat` and the menu (Ṭabaqāt, the overview) link to the books;
     the entries are in the site search. Interface text in `kb.tabaqat` (the Bughya's own in `kb.tabaqat.bughya`, the
     overview's in `kb.tabaqat.overview`). The pages are English (our translation) in every language until translated
     (`lib/translated.ts`).
@@ -105,62 +108,62 @@ Interface text of the knowledge base is in the `kb` dictionary.
 Every search (the site search with its result list and the page opened from it via `?hl=`, the glossary A–Z, the
 scholars list, the book catalogues) finds and marks words the same way, through `window.__hl`
 (`components/HighlightLib.astro`, in `<head>`): folded like the search, all words must occur, hits wrapped in
-`mark.search-hl` (copper). Results whose match is not in the title show the piece of text where it occurs. A new search
+`mark.search-hl` (blue). Results whose match is not in the title show the piece of text where it occurs. A new search
 field uses the same helper.
 
-## House style: "Turkoois en koper"
+## House style: "Atlas"
 
-- Deep turquoise, copper orange and pale turquoise on white (decisions 2026-11-26), after the turquoise tilework of Iran
-  and Central Asia. Deep turquoise (`#0e4f55`, `--header`, `--panel`) for the structure: the knowledge base's header and
-  tab row, its hero, the handbooks on the home page, the account and price panels, the madrasa cards and the current
-  level. Copper for the accent (`--red`, `--red-fill`: the old names are kept): the main buttons (`#c2410c` under white
-  text, 5.2:1), the current item and the kickers; on turquoise, text and marks take a lighter copper (`#ffb27a`,
-  5.3:1) while buttons keep the copper fill (the last block of `global.css`). Pale turquoise for the soft surfaces: the
-  bands of the knowledge base (`.kb-band`, `.kb-cta`), the masters beside the handbooks, the second menu row, chosen
-  chips and the faint ground of the study portal (`--sky`, `--sky-soft`, `--primary-soft`); there the text is ink and
-  the accent the darker copper (`#a8380a`). Reading text is a deep green-black ink (`--ink`), secondary text `--muted`.
-  Dark mode is a deep green-black (`#0b1819`) with a turquoise header and the same copper. True red is kept for wrong
-  answers and errors only (`--bad`, `--bad-soft`). Locked items are greyed with `--muted`, not with opacity. Tiles
-  (rotated squares) mark steps.
-- Arabic is set in Noto Kufi Arabic (`--font-arabic`, and `--font-kufi` for the titles), as on The Mantiqi (since
-  27 November 2026, the owner's choice; before it Baloo Bhaijaan 2); the settings menu of the study portal still
-  offers Naskh and Amiri.
-- Colours are CSS tokens in `apps/web/src/styles/global.css`, with light and dark values; never hard-code a colour.
-- Two looks, by area (`data-area` on `<html>`, set in `BaseLayout`): the study portal (`study`: `/study/`,
-  `/complete/`, `/terms/`, `/text/`, `/practice/`) is in "Clear glass"; everything else (`kb`: the knowledge base,
-  the account, prices, contact, about) keeps the classic look (decisions 2026-11-23).
-- "Clear glass" (study portal, 2026-11-21): a warm white ground with a faint orange glow (`--bg`, `--bg-glow`), cards of
-  frosted glass (`--glass`, `--glass-edge`, `--glass-shadow`, a backdrop blur), round buttons (pills) with a soft orange
-  glow under the main action, and turquoise glass panels (`--panel…`) for the one thing that matters now, such as the
-  level the reader is on or the access note. Dark mode has its own values for every glass token. Keep the blur on
-  surfaces that sit over something (header, bars, cards); never put glass behind long reading text without a solid
-  enough `--glass`. The header there is one row of light glass that stays at the top while scrolling (`.site-tabs`,
-  `--glass-header…`), with a copper logo tile and a white nūn (`--mark-bg`, `--mark-ink`, `--mark-dot`).
-- The classic look (outside the study portal): a plain white ground (a deep green-black in dark mode) without the glow,
-  the header one turquoise row that scrolls away with the copper logo tile, square turquoise and pale-turquoise panels the full width of the page (the
-  knowledge-base heroes and bands, the handbooks on the home page, the account and price panels), plain cards with a
-  hairline, buttons, chips, search bars and fields with square or slightly rounded corners, a solid tab bar. The
-  `kb-…`, `home-…`, `account…` and `price-…` rules are written in this look; the shared rules (header, cards,
-  buttons) are set back to it under `:root[data-area="kb"]` in the last block of `global.css`, and its tokens right
-  after the dark-mode tokens.
-- The header holds the logo, the menu (News, Encyclopedia, Glossary, About and the Study portal as a copper button) and the
-  tools. Encyclopedia (books, scholars, curricula) and About show their pages in a second row under it, like the
-  study portal; on phones that row scrolls sideways.
-- The knowledge base uses the "Split" design: `components/KbHero.astro` (a photo beside a turquoise panel) and
-  `KbBand.astro`. Reading text in Literata; Arabic titles always in the site's Arabic face (`.kufi`, `--font-kufi`),
-  whatever the typeface setting.
-- Photos: seventeen photos of Arabic inscriptions, chosen by the owner (tile, stucco, paint, wood and stone; Unsplash,
+Chosen by the owner on 1 December 2026 (design B; decisions 2026-12-01, `docs/redesign-atlas.md`), for the whole site:
+the knowledge base and the study portal look the same.
+
+- **Colours** are tokens in `apps/web/src/styles/global.css`, light and dark; never hard-code a colour. A white ground
+  (`--ground`), deep ink (`--ink`, `#0b1220`) for text and the strong rules, `--muted` for secondary text, `--soft` for
+  bands and side panels and as the study portal's ground, `--surface` for cards on it, `--hairline` between rows and
+  `--line` around fields and outlined buttons. One blue (`--blue`, `--blue-ink` on hover, `--blue-soft` for the selected
+  row) for links, the main action, the current item and the kickers. The ink panel (`--deep`, `.panel-deep`) for the one
+  thing that matters now (the current level). True red only for wrong answers and errors (`--bad`). Locked items are
+  greyed with `--muted`, not with opacity. Dark mode is a deep blue-black (`#0b1220`) with the same roles. The tokens of
+  "Turkoois en koper" (`--red`, `--red-fill`, `--header`, `--sky…`, `--glass…`, `--panel…`) are aliases of these until the
+  redesign is done: `--red` is the blue, `--header` the soft panel.
+- **Shape**: a strict grid (`.atlas-wrap`, 1280px), square corners, thin rules: a 1px ink rule on top of lists and
+  tables (`.atlas-table`, `.rule-list`, `.figures-row`, `.facts`), hairlines between rows; no shadows, except under a
+  floating menu or window. Tables, a timeline and figures where the content is data.
+- **Type**: Noto Kufi Arabic (`--font-head`, `.k`, `.kufi`) for every title (h1–h3), the logo, the names of books,
+  scholars, paths and sections in lists, tables, cards and the timeline, the big numbers and every Arabic title; Inter
+  (`--font-body`) for running text. Both are self-hosted variable fonts (`@fontsource-variable/…`, imported in
+  `BaseLayout`), so they work offline, in the apps and under the CSP. Long vocalised Arabic (a matn, a ṭabaqāt paragraph,
+  a lesson's passages: `.ar`, `--font-arabic`) keeps the reader's typeface (Kufi, Naskh or Amiri in the settings of the
+  study portal). No marks on Latin letters anywhere (`lib/plain-latin.ts`); write new interface text plain.
+- **The sciences** are tags in Arabic, white on a bright colour, in Kufi (`components/ScienceTag.astro`, `.sci`,
+  `lib/sciences.ts`): نَحْو blue (`--nahw`), صَرْف orange (`--sarf`), لُغَة teal and بَلَاغَة violet; at least 4.5:1, in both
+  themes.
+- **Buttons**: square, at least 44px; the main action blue (`.btn-main`, `.btn-red` is the older name), the others
+  outlined (`.btn-outline`), `.btn-ink` for the search button. Fields have a 1px line and a blue focus ring; the search
+  bar is field and button under one ink line (`.search-field`).
+- **The header** is one white row under a hairline that stays at the top: the logo (an ink tile with the square-Kufic
+  nūn, the name in Kufi), the menu (Library, Scholars, Ṭabaqāt, Curricula, Glossary, News, About), the tools (search,
+  settings, support and account when on) and the study portal as the blue button. About and the study portal show their
+  pages in a second row. On phones and upright tablets the menu is a tab bar at the bottom (Library, Scholars, Glossary,
+  Study, and Menu, which opens the whole menu as a sheet above the bar), the same in both areas. The footer: the site and
+  The Mantiqi, the languages, the accounts and the address, then terms, refunds, privacy and contact.
+- **Photos**: seventeen photos of Arabic inscriptions, chosen by the owner (tile, stucco, paint, wood and stone; Unsplash,
   `public/photos/`, listed with alt text and, for the record, the photographer and Unsplash page in
   `src/config/photos.ts`). The files are in colour; the site shows them in black and white with a little more contrast
-  (`picture img` in `global.css`, and the share images in `make-og.cjs`), so the turquoise and copper are the only colours
-  on the page. None says where it was taken, so none has a `place` and no caption is shown. The home page has a painted vault with the name
-  Allāh among panels of calligraphy (`painted-vault-allah`, Pexels, since 1 December 2026, the owner's choice). Sultan Ali's painted arch
-  with Allāh kāfī (`painted-arch-allah-kafi`) stays the home page's share image and the Indian path's photo; the glossary has the tiled portal with its verse (`tiled-portal-verse`); the carved stucco
-  medallion (`stucco-medallion-blue`) is kept for articles and scholars without a photo of their own. Each section, handbook and madrasa path has its own (`KB_SECTIONS` in `lib/kb.ts`, `config/kb-books.json`, `curriculum.json`), and articles and
-  scholars without one get one of the seventeen by `photoFor`. They stand beside the panels, never as a background behind text. After
-  adding a photo, put its 1600-wide WebP in `public/photos/`, run `apps/web/scripts/make-photos.cjs` (the smaller
-  sizes) and `apps/web/scripts/make-og.cjs` (the share images).
-- The logo is a square-Kufic nūn (ن), its dot a square: white on a copper tile (`public/favicon.svg`, the PNGs in
-  `public/icons/`, the app icons, the brand mark in `BaseLayout`). The site's Arabic name is النَّحْوِيّ.
-- The eight-pointed-star pattern (`.tegels`, `public/patterns/khatam.svg`) is not in use.
-- Right-to-left languages use logical CSS properties (`docs/i18n.md`).
+  (`picture img` in `atlas/base.css`, and the share images in `make-og.cjs`). None says where it was taken, so none has a
+  `place` and no caption is shown. The home page has a painted vault with the name Allāh among panels of calligraphy
+  (`painted-vault-allah`, Pexels, since 1 December 2026, the owner's choice). Sultan Ali's painted arch with Allāh kāfī
+  (`painted-arch-allah-kafi`) stays the home page's share image and the Indian path's photo; the glossary has the tiled
+  portal with its verse (`tiled-portal-verse`); the carved stucco medallion (`stucco-medallion-blue`) is kept for
+  articles and scholars without a photo of their own. Each section, handbook and madrasa path has its own (`KB_SECTIONS`
+  in `lib/kb.ts`, `config/kb-books.json`, `curriculum.json`), and articles and scholars without one get one of the
+  seventeen by `photoFor`. They stand beside the text, never as a background behind it. After adding a photo, put its
+  1600-wide WebP in `public/photos/`, run `apps/web/scripts/make-photos.cjs` (the smaller sizes) and
+  `apps/web/scripts/make-og.cjs` (the share images).
+- The logo is a square-Kufic nūn (ن), its dot a square: on the site an ink tile with a white nūn (`--mark-bg`); the
+  favicon, the PNGs in `public/icons/`, the app icons and the share images still have the copper tile of "Turkoois en
+  koper" until the owner decides. The site's Arabic name is النَّحْوِيّ.
+- **The CSS** is one file per part of the site in `src/styles/atlas/`, imported by `global.css` (which holds only the
+  tokens): `base.css`, `chrome.css`, `kb.css`, `scholars.css`, `study.css`, `account.css`, `tools.css`, `home.css`
+  (`docs/redesign-atlas.md`).
+- Right-to-left languages use logical CSS properties (`docs/i18n.md`); the phones' safe areas are the one exception, as
+  they are physical (`atlas/chrome.css`).

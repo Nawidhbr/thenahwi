@@ -1,124 +1,242 @@
 ---
 import Photo from "../../components/Photo.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import KbHero from "../../components/KbHero.astro";
-import KbBand from "../../components/KbBand.astro";
+import ScienceTag from "../../components/ScienceTag.astro";
 import { getBackground } from "@nahwi/content";
-import { photoSrc } from "../../config/photos";
 import { PARENT, SITE } from "../../config/site";
-import { fmt, localePaths, t } from "../../i18n";
-import { articleHref, articlesOf, catalogueCounts, diedYear, KB_BOOKS, KB_SECTIONS, kbPath, ROMAN, shortDied, shortName } from "../../lib/kb";
+import { MADRASAS } from "../../config/madrasas";
+import { dirOf, fmt, localePaths, t } from "../../i18n";
+import { articleHref, articlesOf, diedHijri, KB_BOOKS, kbPath, photoInfo, shortName } from "../../lib/kb";
+import { pathBooks, primerLessons, primers, studyPath, tracks } from "../../lib/course";
+import { isScience, SCIENCE_ORDER } from "../../lib/sciences";
 import { organization, website } from "../../lib/structured-data";
-import { BUGHYA_ID, NUZHAT_ID } from "../../lib/tabaqat";
+import { tabaqatBooks } from "../../lib/tabaqat";
 
 import parentNewsScript from "../../scripts/parent-news.js?url";
 import homeSearchScript from "../../scripts/home-search.js?url";
-/** The home page: the knowledge base of ṣarf and naḥw, with the way into the study portal. */
+/**
+ * The home page (Atlas, B-Home): the hero with the search beside the painted vault; the site in figures, counted from
+ * the content; the grammarians on a timeline of their death years; the handbooks as a table with their sciences; the
+ * three madrasa paths; the two ṭabaqāt books; the news of naḥw and ṣarf from The Mantiqi.
+ */
 export const getStaticPaths = localePaths;
 const { locale } = Astro.params as { locale: string };
 const ui = t(locale);
 const H = ui.kb.home;
-const curricula = articlesOf(locale, "curricula").filter((a) => a.slug !== "curricula-overview");
-const overview = articlesOf(locale, "curricula").find((a) => a.slug === "curricula-overview");
-// The newest news in its three sections (academic, publications, talks and media); items the reader has not seen yet get a "New" tile.
-const roles = ui.book.roles as Record<string, string>;
-// The first sentence, not cut at an abbreviation ("b.", "ed.").
-const firstSentence = (x: string) => x.split(/(?<=[^\s.]{3}[.!?])\s(?=[A-Z\u00C0-\u024F"'‘“(])/)[0];
-// A line of scholars through the centuries: the authors of the handbooks and their great forerunners.
-// The masters beside the handbooks: the grammarians of the knowledge base, by date of death.
-const timelineSlugs = ["sibawayh", "abd-al-qahir", "ibn-al-hajib", "zanjani", "ibn-malik", "radi", "ibn-ajurrum", "ibn-hisham", "ibn-aqil", "sharif-jurjani", "jami", "birgivi", "hamalawi"];
-const people = getBackground(locale).people;
-// The handbooks on the home page: the six of KB_BOOKS, by date of death.
-const homeBooks = [...KB_BOOKS].sort((a, b) => parseInt(a.died, 10) - parseInt(b.died, 10));
-const timeline = timelineSlugs.map((s) => people.find((p) => p.slug === s)).filter((p) => p !== undefined).sort((a, b) => diedYear(a) - diedYear(b));
+const rtl = dirOf(locale) === "rtl";
+const num = (n: number) => new Intl.NumberFormat(locale).format(n);
+const background = getBackground(locale);
+const people = background.people;
+const tabaqat = tabaqatBooks();
+
+// The site in figures, counted from the content, never typed: the books of the study portal (al-Mabādiʾ, the primers
+// and the books read lesson by lesson) and their lessons, the scholars, the entries of the ṭabaqāt, the glossary.
+const courseLessons = studyPath().length + primers().reduce((n, p) => n + primerLessons(p).length, 0) + tracks().reduce((n, x) => n + x.lessons.length, 0);
+const courseBooks = 1 + primers().length + tracks().length;
+const figures = [
+  { label: H.figures.books, n: courseBooks },
+  { label: H.figures.lessons, n: courseLessons },
+  { label: H.figures.scholars, n: people.length },
+  { label: H.figures.entries, n: tabaqat.reduce((n, b) => n + b.entries.length, 0) },
+  { label: H.figures.terms, n: background.concepts.length },
+];
+
+// The timeline: the great grammarians from Abū al-Aswad to Birgivī, each at the hijri year of his death (from his page).
+const TIMELINE = ["abu-al-aswad", "sibawayh", "mubarrad", "ibn-jinni", "zamakhshari", "ibn-al-hajib", "ibn-malik", "ibn-hisham", "suyuti", "birgivi"];
+const points = TIMELINE.map((slug) => people.find((p) => p.slug === slug))
+  .filter((p) => p !== undefined)
+  .map((p) => ({ p, y: diedHijri(p) as number }))
+  .filter((x) => x.y !== null)
+  .sort((a, b) => a.y - b.y);
+const span = Math.ceil(Math.max(...points.map((x) => x.y)) / 100) * 100;
+const centuries = Math.round((points.at(-1)!.y - points[0].y) / 100);
+const words = H.numberWords.split(" ");
+const word = words[centuries] ?? String(centuries);
+// A name of more than two words on two lines, split at the space nearest its middle, so neighbours never touch.
+const lines = (name: string) => {
+  const parts = name.split(" ");
+  if (parts.length < 3 || name.length < 14) return [name];
+  let best = 1;
+  for (let i = 1; i < parts.length; i++) if (Math.abs(parts.slice(0, i).join(" ").length - name.length / 2) < Math.abs(parts.slice(0, best).join(" ").length - name.length / 2)) best = i;
+  return [parts.slice(0, best).join(" "), parts.slice(best).join(" ")];
+};
+const timeline = points.map(({ p, y }, i) => {
+  const at = (y / span) * 100;
+  const x = rtl ? 100 - at : at;
+  const year = /^(ca\.|c\.)/.test(p.died ?? "") ? `${ui.book.circa} ${y}` : String(y);
+  return { href: kbPath.scholar(locale, p.slug), name: shortName(p), lines: lines(shortName(p)), year, x, up: i % 2 === 0, anchor: x < 6 ? "start" : x > 94 ? "end" : "middle" };
+});
+const ticks = [0, span / 2, span].map((y) => ({ label: y === 0 ? fmt(H.yearAh, { y: num(0) }) : num(y), x: rtl ? 100 - (y / span) * 100 : (y / span) * 100 }));
+const anchorOf = (x: number) => (x < 1 ? "start" : x > 99 ? "end" : "middle");
+
+// The handbooks, as a table, by date of death; their sciences as tags.
+const handbooks = [...KB_BOOKS].sort((a, b) => parseInt(a.died, 10) - parseInt(b.died, 10));
+const sciencesOf = (xs: string[]) => SCIENCE_ORDER.filter((s) => xs.includes(s) && isScience(s));
+
+// The three madrasa paths: their first and last book, their traditions, and how many levels and books, from the
+// curriculum; each card leads to the article on its path.
+const traditionNames = ui.madrasa.traditions as Record<string, string>;
+const pathArticles = articlesOf(locale, "curricula");
+const paths = MADRASAS.map((m) => {
+  const books = pathBooks(m.id).filter((b) => b.id !== "mabadi");
+  const article = pathArticles.find((a) => a.madrasa === m.id);
+  const P = (ui.madrasa.paths as Record<string, { name: string; arabic: string }>)[m.id];
+  return {
+    id: m.id,
+    name: P.name,
+    arabic: P.arabic,
+    route: books.length > 1 ? `${books[0].title} → ${books.at(-1)!.title}` : (books[0]?.title ?? ""),
+    traditions: m.traditions.map((x) => traditionNames[x] ?? x).join(" · "),
+    meta: fmt(H.pathMeta, { levels: num(m.levels.length), books: num(books.length + 1) }),
+    href: article ? articleHref(locale, article) : kbPath.study(locale),
+  };
+});
+
+const T = ui.kb.tabaqat;
+const heroAlt = photoInfo("painted-vault-allah")?.alt ?? "";
 ---
 
 <BaseLayout image="painted-arch-allah-kafi" title={SITE.name} description={ui.kb.home.lead} path="/" locale={locale} bleed jsonLd={[organization(), website(locale)]}>
 
-  <KbHero locale={locale} photo="painted-vault-allah" kicker={H.kicker} arabic="الصَّرْفُ وَالنَّحْوُ" title={H.title} sub={H.lead}>
-    <form class="kb-search" role="search" data-kb-search>
-      <label for="kb-q" class="visually-hidden">{H.search}</label>
-      <input id="kb-q" type="search" placeholder={H.search} autocomplete="off" />
-      <button type="submit">{H.searchButton}</button>
-    </form>
-    <p class="kb-parent" set:html={fmt(ui.parent.line, { mantiqi: `<a href="${PARENT.url}/">${PARENT.name}</a>` })} />
-  </KbHero>
-
-  <section class="home-split" aria-label={`${H.handbooksKicker} · ${H.mastersKicker}`}>
-    <div class="home-books">
-      <div class="home-split-head">
-        <div><p class="kb-kicker">{H.handbooksKicker}</p><p class="home-split-lead">{H.handbooksLead}</p></div>
-        <p class="kufi" lang="ar">المُتُون</p>
-      </div>
-      <ol class="home-book-list">
-        {homeBooks.map((b, n) => {
-          const c = catalogueCounts(b.id);
-          return (
-            <li>
-              <a href={kbPath.book(locale, b.id)}>
-                <span class="home-book-n">{ROMAN[n]}</span>
-                <Photo slug={b.photo} sizes="84px" max={320} width={84} height={84} />
-                <span class="home-book-text">
-                  <strong>{b.title}</strong>
-                  <span>{fmt(ui.kb.books.by, { author: b.author, died: b.died })}{c.all > 0 && <> · {c.all === 1 ? H.worksOne : fmt(H.works, { n: c.all })}</>}</span>
-                </span>
-                <span class="kufi" lang="ar">{b.arabic}</span>
-              </a>
-            </li>
-          );
-        })}
-      </ol>
-      <p class="home-split-more"><a href={kbPath.books(locale)}>{H.library} →</a></p>
+  <section class="atlas-wrap home-hero">
+    <div class="home-hero-text">
+      <p class="kicker">{H.kicker}</p>
+      <h1 set:html={H.title} />
+      <p class="home-hero-ar kufi" lang="ar">الصَّرْفُ وَالنَّحْوُ</p>
+      <p class="home-hero-lead">{H.lead}</p>
+      <form class="search-field home-search" role="search" data-kb-search>
+        <label for="kb-q" class="visually-hidden">{H.search}</label>
+        <input id="kb-q" type="search" placeholder={H.search} autocomplete="off" />
+        <button type="submit">{H.searchButton}</button>
+      </form>
+      <p class="kb-parent" set:html={fmt(ui.parent.line, { mantiqi: `<a href="${PARENT.url}/">${PARENT.name}</a>` })} />
     </div>
-    <div class="home-masters">
-      <div class="home-split-head">
-        <div><p class="kb-kicker">{H.mastersKicker}</p><p class="home-split-lead">{H.mastersLead}</p></div>
-        <p class="kufi" lang="ar">{KB_SECTIONS.scholars.arabic}</p>
+    <figure class="home-hero-photo">
+      {/* The first thing on the page and the largest: load it first. */}
+      <Photo slug="painted-vault-allah" sizes="(max-width: 900px) 100vw, 46vw" alt={heroAlt} loading="eager" fetchpriority="high" />
+    </figure>
+  </section>
+
+  <section class="atlas-wrap" aria-label={H.figuresLabel}>
+    <dl class="figures-row home-figures">
+      {figures.map((f) => <div><dt>{f.label}</dt><dd>{num(f.n)}</dd></div>)}
+    </dl>
+  </section>
+
+  <section class="atlas-wrap atlas-section" aria-labelledby="timeline-h">
+    <div class="section-head">
+      <div>
+        <h2 id="timeline-h">{fmt(H.timelineTitle, { N: word.charAt(0).toLocaleUpperCase(locale) + word.slice(1), n: word })}</h2>
+        <p class="section-lead">{H.timelineLead}</p>
       </div>
-      <ol class="home-master-list">
-        {timeline.map((p) => (
+      <a class="more-link" href={kbPath.generations(locale)}>{H.timelineAll} {rtl ? "←" : "→"}</a>
+    </div>
+    {/* Wide screens: the axis of the hijri centuries, a dot at each death year, the names above and below in turn
+        (an SVG with its x in per cent, so the text keeps its size). Narrow screens: the same as a list. */}
+    <svg class="timeline-svg" width="100%" height="168" role="group" aria-label={fmt(H.timelineTitle, { N: word, n: word })}>
+      <line class="tl-axis" x1="0" x2="100%" y1="84" y2="84"></line>
+      {ticks.map((k) => <line class="tl-tick" x1={`${k.x}%`} x2={`${k.x}%`} y1="78" y2="90"></line>)}
+      {ticks.map((k) => <text class="tl-scale" x={`${k.x}%`} y="106" text-anchor={anchorOf(k.x)}>{k.label}</text>)}
+      {timeline.map((d) => (
+        <a href={d.href}>
+          <circle class="tl-dot" cx={`${d.x}%`} cy="84" r="8"></circle>
+          {d.up
+            ? <>{d.lines.map((l, i) => <text class="tl-name" x={`${d.x}%`} y={(d.lines.length === 2 ? 18 : 34) + i * 16} text-anchor={d.anchor}>{l}</text>)}<text class="tl-year" x={`${d.x}%`} y="56" text-anchor={d.anchor}>{d.year}</text></>
+            : <>{d.lines.map((l, i) => <text class="tl-name" x={`${d.x}%`} y={124 + i * 16} text-anchor={d.anchor}>{l}</text>)}<text class="tl-year" x={`${d.x}%`} y={d.lines.length === 2 ? 160 : 144} text-anchor={d.anchor}>{d.year}</text></>}
+        </a>
+      ))}
+    </svg>
+    <ol class="tl-list">
+      {timeline.map((d) => <li><a href={d.href}><span class="tl-list-year">{d.year}</span><strong class="k">{d.name}</strong></a></li>)}
+    </ol>
+  </section>
+
+  <section class="atlas-wrap atlas-section" aria-labelledby="handbooks-h">
+    <div class="section-head">
+      <div>
+        <h2 id="handbooks-h">{H.handbooksTitle}</h2>
+        <p class="section-lead">{H.handbooksLead}</p>
+      </div>
+      <a class="more-link" href={kbPath.books(locale)}>{H.library} {rtl ? "←" : "→"}</a>
+    </div>
+    <table class="atlas-table home-book-list">
+      <thead>
+        <tr><th scope="col">{H.columns.book}</th><th scope="col">{H.columns.author}</th><th scope="col">{H.columns.died}</th><th scope="col">{H.columns.science}</th><th scope="col" class="end">{H.columns.arabic}</th></tr>
+      </thead>
+      <tbody>
+        {handbooks.map((b) => (
+          <tr>
+            <td class="hb-book"><a class="name" href={kbPath.book(locale, b.id)}>{b.title}</a></td>
+            <td class="hb-author"><a href={kbPath.scholar(locale, b.authorSlug)}>{b.author}</a></td>
+            <td class="hb-died num">{b.died}</td>
+            <td class="hb-science"><span class="sci-tags">{sciencesOf(b.sciences).map((s) => <ScienceTag science={s} locale={locale} />)}</span></td>
+            <td class="hb-ar kufi end" lang="ar">{b.arabic}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+
+  <section class="band-soft home-paths" aria-labelledby="paths-h">
+    <div class="atlas-wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="paths-h">{H.pathsTitle}</h2>
+          <p class="section-lead">{fmt(H.pathsLead, { books: num(courseBooks), lessons: num(courseLessons) })}</p>
+        </div>
+        <a class="btn btn-main" href={kbPath.study(locale)}>{H.studyCta}</a>
+      </div>
+      <ul class="home-path-list">
+        {paths.map((p) => (
           <li>
-            <a href={kbPath.scholar(locale, p.slug)}>
-              <span class="home-master-date">{shortDied(p.died, locale)}</span>
-              <span class="home-master-text">
-                <strong>{shortName(p)}</strong>
-                <span>{p.roles.slice(0, 2).map((r) => roles[r] ?? r).join(" · ")}</span>
-              </span>
+            <a class="link-card" href={p.href}>
+              <span class="kicker">{p.name}</span>
+              <span class="link-card-title">{p.route}</span>
+              <span class="kufi" lang="ar">{p.arabic}</span>
+              <span class="link-card-sub">{p.traditions}</span>
+              <span class="link-card-meta">{p.meta}</span>
             </a>
           </li>
         ))}
-      </ol>
-      <p class="home-split-more"><a href={kbPath.scholars(locale)}>{H.allScholars} →</a> <a href={kbPath.generations(locale)}>{H.generationsLink} →</a> <a href={kbPath.tabaqat(locale, NUZHAT_ID)}>{H.tabaqatLink} →</a> <a href={kbPath.tabaqat(locale, BUGHYA_ID)}>{H.bughyaLink} →</a></p>
+      </ul>
     </div>
   </section>
 
-  <div class="kb-wrap">
+  <section class="atlas-wrap atlas-section" aria-labelledby="tabaqat-h">
+    <div class="section-head">
+      <div>
+        <h2 id="tabaqat-h">{H.tabaqatTitle}</h2>
+        <p class="section-lead">{H.tabaqatLead}</p>
+      </div>
+      <a class="more-link" href={kbPath.tabaqat(locale)}>{H.tabaqatAll} {rtl ? "←" : "→"}</a>
+    </div>
+    <ul class="home-tabaqat">
+      {tabaqat.map((b) => (
+        <li>
+          <a class="link-card" href={kbPath.tabaqat(locale, b.id)}>
+            <span class="kicker">{(T.overview.order as Record<string, string>)[b.order]}</span>
+            <span class="link-card-title">{b.short ?? b.title}</span>
+            <span class="kufi" lang="ar">{b.arabicTitle}</span>
+            <span class="link-card-sub">{fmt(ui.kb.books.by, { author: b.author, died: b.died })}</span>
+            <span class="link-card-meta">{b.entries.length === 1 ? T.countOne : fmt(T.count, { n: num(b.entries.length) })}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="atlas-wrap atlas-section home-news parent-news" aria-labelledby="latest-h" data-parent-news data-feed={PARENT.feed} data-field={PARENT.newsField} data-max="3" data-none={ui.kb.news.none}>
     {/* The news of naḥw and ṣarf, from The Mantiqi (scripts/parent-news.js, config/site.ts PARENT). */}
-    <section class="kb-section home-news parent-news" aria-labelledby="latest-h" data-parent-news data-feed={PARENT.feed} data-field={PARENT.newsField} data-max="3" data-none={ui.kb.news.none}>
-      <div class="kb-head">
-        <div><p class="kb-kicker">{H.latestKicker}</p><h2 id="latest-h">{H.newsTitle}</h2><p class="muted u-mt4">{H.newsLead}</p></div>
-        <p class="home-news-all"><a href={kbPath.news(locale)}>{H.allNews} →</a></p>
+    <div class="section-head">
+      <div>
+        <h2 id="latest-h">{H.newsTitle}</h2>
+        <p class="section-lead">{H.newsLead}</p>
       </div>
-      <p class="muted" data-parent-news-state>{ui.kb.news.loading}</p>
-      <ul class="kb-news" data-parent-news-list hidden></ul>
-    </section>
-    <script is:inline src={parentNewsScript}></script>
-
-    <KbBand id="curricula" photo={KB_SECTIONS.curricula.photo} kicker={H.curriculaKicker} title={H.curriculaTitle} arabic={KB_SECTIONS.curricula.arabic} href={kbPath.curricula(locale)} />
-    <section class="kb-grid u-319c15">
-      {curricula.map((a) => <a class="kb-link" href={articleHref(locale, a)}><strong>{a.title}</strong><span class="muted">{a.summary.split(/(?<=[.!?])\s/)[0]}</span></a>)}
-      {overview && <a class="kb-link" href={articleHref(locale, overview)}><strong>{overview.title} →</strong><span class="muted">{overview.summary.split(/(?<=[.!?])\s/)[0]}</span></a>}
-    </section>
-
-    <section class="kb-cta u-e1837b">
-      <Photo slug={KB_SECTIONS.study.photo} sizes="(max-width: 760px) 100vw, 560px" max={800} />
-      <div class="kb-cta-text">
-        <p class="kb-kicker">{H.studyKicker}</p>
-        <p class="kufi" lang="ar">{KB_SECTIONS.study.arabic}</p>
-        <p>{H.studyTitle}</p>
-        <a class="kb-btn" href={kbPath.study(locale)}>{H.studyCta}</a>
-      </div>
-    </section>
-  </div>
+      <a class="more-link" href={kbPath.news(locale)}>{H.allNews} {rtl ? "←" : "→"}</a>
+    </div>
+    <p class="muted" data-parent-news-state>{ui.kb.news.loading}</p>
+    <ul class="kb-news home-news-list" data-parent-news-list hidden></ul>
+  </section>
+  <script is:inline src={parentNewsScript}></script>
   <script is:inline src={homeSearchScript}></script>
 </BaseLayout>

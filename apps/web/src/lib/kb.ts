@@ -17,6 +17,8 @@ export interface KbBook {
   authorSlug: string;
   died: string;
   photo: string;
+  /** The sciences it teaches (lib/sciences.ts), shown as tags. */
+  sciences: string[];
 }
 
 /** The handbooks, in the order they were written (config/kb-books.json, so the content check can read the same list). */

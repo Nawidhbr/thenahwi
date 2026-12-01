@@ -1,0 +1,276 @@
+/* ===== Atlas: the frame of every page (phase 1). The header and its menu, the second row of a section, the phone tab
+   bar and its menu sheet, the settings and account menus, the search window, the footer, and the apps. The same in the
+   knowledge base and the study portal (layouts/BaseLayout.astro). ===== */
+
+/* ----- The header: one white row under a hairline that stays at the top: the logo (an ink tile with the nūn, the
+   name in Kufi), the menu, the tools, and the study portal as the blue main action. ----- */
+.site-header { position: sticky; top: 0; z-index: 20; background: var(--ground); }
+.site-tabs { background: var(--ground); color: var(--ink); border-bottom: 1px solid var(--hairline); }
+.site-bar { display: flex; align-items: center; gap: 12px 28px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; flex: none; color: var(--ink); text-decoration: none; }
+.brand:hover { color: var(--ink); }
+.brand-mark { width: 34px; height: 34px; flex: none; display: grid; place-items: center; background: var(--mark-bg); color: var(--mark-ink); }
+.brand-mark svg { display: block; width: 34px; height: 34px; }
+.brand-latin { font-family: var(--font-head); font-size: 1.125rem; font-weight: 700; line-height: 1; white-space: nowrap; }
+.site-nav { display: flex; align-items: center; gap: 4px 22px; flex: 1 1 auto; min-width: 0; font-size: 0.9375rem; font-weight: 500; }
+.site-nav a { position: relative; display: flex; align-items: center; min-height: 64px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.site-nav a:hover { color: var(--blue); }
+.site-nav a[aria-current="page"] { color: var(--blue); font-weight: 600; box-shadow: inset 0 -2px 0 var(--blue); }
+.header-tools { display: flex; align-items: center; gap: 8px; margin-inline-start: auto; }
+/* The square tools: search and settings (the class name is older than the look). */
+.theme-toggle {
+  width: 40px; height: 40px; padding: 0; display: grid; place-items: center; flex: none; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--ink);
+}
+.theme-toggle:hover, .theme-toggle[aria-expanded="true"] { border-color: var(--ink); background: var(--surface); }
+.theme-toggle .icon-sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+:root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
+  :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
+}
+.nav-study { flex: none; white-space: nowrap; }
+.nav-study[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--blue-ink); }
+/* News in the menu: a blue dot while there is news the reader has not seen (scripts/news-dot.js). */
+[data-news-link].has-new { position: relative; }
+.site-nav [data-news-link].has-new::after { content: ""; position: absolute; top: 18px; inset-inline-end: -9px; width: 7px; height: 7px; background: var(--blue); }
+.tabbar [data-news-link].has-new::after { content: ""; position: absolute; top: 8px; inset-inline-start: calc(50% + 10px); width: 8px; height: 8px; background: var(--blue); }
+.menu-sheet [data-news-link].has-new::after { content: ""; width: 8px; height: 8px; margin-inline-start: auto; background: var(--blue); }
+
+/* A narrow desktop: the name beside the logo goes before the menu would run into the tools. */
+@media (min-width: 901px) and (max-width: 1120px) {
+  .brand-latin { display: none; }
+  .site-bar { gap: 12px 18px; }
+  .site-nav { gap: 4px 16px; font-size: 0.9rem; }
+}
+
+/* ----- The second row of a section (About; the study portal: levels, text, practice): its label as a kicker, the
+   current page in ink on a blue rule. On phones it stays, as a strip that scrolls sideways. ----- */
+.study-nav { background: var(--ground); border-bottom: 1px solid var(--hairline); }
+.study-nav .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; min-height: 46px; font-size: 0.9375rem; }
+.study-nav-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); }
+.study-nav a { display: flex; align-items: center; min-height: 46px; color: var(--muted); text-decoration: none; box-shadow: inset 0 -2px 0 transparent; white-space: nowrap; }
+.study-nav a:hover { color: var(--ink); }
+.study-nav a[aria-current="page"] { color: var(--ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--blue); }
+@media (max-width: 900px) {
+  .study-nav .wrap { flex-wrap: nowrap; overflow-x: auto; gap: 0 20px; scrollbar-width: none; }
+  .study-nav .wrap::-webkit-scrollbar { display: none; }
+  .study-nav-label { display: none; }
+  .study-nav a { min-height: 44px; }
+}
+
+/* ----- Phones and tablets held upright: the menu moves to a tab bar at the bottom, as in the apps. Four places and
+   "Menu", which opens the whole menu as a sheet above the bar (a popover: no script). ----- */
+.tabbar, .menu-tab { display: none; }
+@media (max-width: 900px) {
+  .site-nav, .site-bar > .nav-study { display: none; }
+  .site-bar { min-height: 56px; gap: 8px 12px; }
+  .header-tools { gap: 6px; }
+  .theme-toggle { width: 44px; height: 44px; }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+  .tabbar {
+    display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); position: fixed; inset-inline: 0; bottom: 0; z-index: 30;
+    background: var(--ground); border-top: 1px solid var(--hairline);
+    /* The safe areas are physical (the home indicator, the notch in landscape). */
+    padding: 0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+  }
+  .tabbar > a, .tabbar > button {
+    position: relative; min-height: 60px; min-width: 44px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+    padding: 6px 2px 4px; border: 0; background: none; font: inherit; font-size: 0.72rem; font-weight: 500; line-height: 1.2;
+    color: var(--muted); text-decoration: none; white-space: nowrap; cursor: pointer;
+  }
+  .tabbar > [aria-current="page"] { color: var(--ink); font-weight: 600; box-shadow: inset 0 2px 0 var(--blue); }
+  .tabbar > .tab-study { color: var(--blue); font-weight: 600; }
+  .tabbar > .tab-study[aria-current="page"] { color: var(--blue); }
+  .menu-tab { display: flex; }
+}
+@media (max-width: 360px) { .tabbar > a, .tabbar > button { font-size: 0.68rem; } }
+/* The menu sheet: every place of the site, above the tab bar, an ink rule on top. */
+.menu-sheet {
+  margin: 0; position: fixed; inset: auto 0 calc(60px + env(safe-area-inset-bottom, 0px)) 0; width: 100%; max-width: none;
+  max-height: calc(100dvh - 60px - 64px - env(safe-area-inset-bottom, 0px) - env(safe-area-inset-top, 0px)); overflow-y: auto; overscroll-behavior: contain;
+  border: 0; border-top: 1px solid var(--ink); background: var(--surface); color: var(--ink); padding: 6px 16px 14px;
+}
+.menu-sheet::backdrop { background: var(--scrim); }
+.menu-sheet ul { list-style: none; margin: 0; padding: 0; }
+.menu-sheet li > a {
+  display: flex; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid var(--hairline);
+  font-family: var(--font-head); font-size: 1.05rem; font-weight: 600; color: var(--ink); text-decoration: none;
+}
+.menu-sheet li > a[aria-current="page"] { color: var(--blue); }
+.menu-sheet .menu-sub li > a { min-height: 44px; padding-inline-start: 16px; font-family: var(--font-body); font-size: 0.95rem; font-weight: 500; color: var(--ink-2); }
+.menu-sheet .menu-sub li > a[aria-current="page"] { color: var(--blue); font-weight: 600; }
+.menu-sheet .menu-study { margin-top: 12px; width: 100%; }
+@media (min-width: 901px) { .menu-sheet { display: none; } }
+
+/* ----- The settings menu (gear) and the account menu: a white sheet under the header, square, an ink rule on top. */
+.lang-menu {
+  margin: 0; inset: auto; position: fixed; top: 64px; inset-inline-end: max(16px, env(safe-area-inset-right, 0px)); inset-inline-start: auto;
+  width: min(19rem, calc(100vw - 32px)); border: 1px solid var(--line); border-top: 2px solid var(--ink); border-radius: 0;
+  background: var(--surface); color: var(--ink); padding: 14px 16px 16px; box-shadow: var(--shadow-pop);
+  /* A long menu scrolls inside itself, between the header and the bottom of the screen (or the phone tab bar). */
+  max-height: calc(100dvh - 64px - 16px); overflow-y: auto; overscroll-behavior: contain;
+}
+@media (max-width: 900px) { .lang-menu { top: 56px; max-height: calc(100dvh - 56px - 64px - 12px - env(safe-area-inset-bottom, 0px)); } }
+.lang-menu .eyebrow { color: var(--muted); }
+.lang-menu ul { list-style: none; margin: 6px 0 10px; padding: 0; display: grid; gap: 0; }
+.lang-menu li > * { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 44px; padding: 6px 8px; border-bottom: 1px solid var(--hairline); text-decoration: none; color: var(--ink); }
+.lang-menu a:hover { background: var(--soft); color: var(--ink); }
+.lang-menu a[aria-current="true"] { font-weight: 600; }
+.lang-check { color: var(--blue); }
+.lang-soon { color: var(--muted); cursor: default; }
+.lang-soon small { font-size: 0.75rem; }
+.lang-note { font-size: 0.82rem; margin: 0; }
+.setting-rows { display: grid; gap: 0; margin: 6px 0 14px; border-top: 1px solid var(--hairline); }
+.setting-row { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 4px 2px; border-bottom: 1px solid var(--hairline); }
+.setting-icon { width: 26px; height: 26px; flex: none; display: grid; place-items: center; border: 1px solid var(--line); color: var(--ink); font-weight: 600; font-size: 0.9rem; line-height: 1; }
+.setting-icon.ar { font-family: var(--font-arabic); }
+.setting-label { flex: 1; font-size: 0.95rem; }
+/* A switch: square, ink when off, blue when on. 44px of tap area around a 40×24 drawing. */
+.switch { position: relative; width: 44px; height: 26px; flex: none; border-radius: 0; border: 1px solid var(--line); background: var(--soft); cursor: pointer; padding: 0; }
+.switch::after { content: ""; position: absolute; inset: -9px -2px; }
+.switch > span { position: absolute; top: 3px; inset-inline-start: 3px; width: 18px; height: 18px; background: var(--muted); transition: inset-inline-start 0.15s; }
+.switch[aria-checked="true"] { background: var(--blue); border-color: var(--blue); }
+.switch[aria-checked="true"] > span { inset-inline-start: 21px; background: var(--on-blue); }
+@media (prefers-reduced-motion: reduce) { .switch > span { transition: none; } }
+.install { margin: 0 0 14px; }
+.install-btn { width: 100%; }
+.install-help { font-size: 0.85rem; margin: 8px 2px 0; }
+/* Typeface choice: three samples, each in its own face. */
+.setting-fonts { display: grid; gap: 8px; padding: 4px 0 14px; }
+.font-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.font-choice { display: grid; justify-items: center; gap: 2px; min-height: 64px; padding: 8px 4px; border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--ink); cursor: pointer; font: inherit; }
+.font-choice[aria-checked="true"] { border-color: var(--blue); box-shadow: inset 0 0 0 1px var(--blue); }
+.font-sample { font-size: 1.15rem; line-height: 1.5; white-space: nowrap; }
+.font-sample .ar { line-height: 1.5; }
+.font-name { font-size: 0.8rem; color: var(--muted); }
+.font-modern .font-sample { font-family: var(--font-kufi); }
+.font-naskh .ar, .font-naskh .font-sample { font-family: "Nahwi Naskh", serif; }
+.font-classic .ar, .font-classic .font-sample { font-family: "Nahwi Amiri", serif; }
+.setting-trlang { display: grid; gap: 6px; }
+.setting-trlang .trlang-select { width: 100%; }
+.setting-note { margin: 0; font-size: 0.82rem; }
+
+/* ----- Support and the account place at the end of the header ----- */
+.nav-support { display: inline-flex; align-items: center; gap: 7px; height: 40px; padding: 0 12px; border: 1px solid var(--line); color: var(--ink); font-weight: 600; font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
+.nav-support svg { color: var(--blue); }
+.nav-support:hover { color: var(--ink); border-color: var(--ink); }
+/* Below a wide screen, Support and Sign in become square icons, so the menu never runs into them. */
+@media (max-width: 1240px) { .nav-support { width: 40px; padding: 0; justify-content: center; } .nav-support .nav-account-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+.nav-account { display: inline-flex; align-items: center; color: var(--ink); text-decoration: none; }
+.nav-account-out { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 0; font-weight: 600; font-size: 0.9rem; white-space: nowrap; }
+.nav-account:hover .nav-account-out { border-color: var(--ink); color: var(--ink); }
+.nav-account-in { display: none; width: 40px; height: 40px; place-items: center; border-radius: 0; background: var(--ink); color: var(--ground); font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; }
+.nav-account-in::before { content: var(--account-initial, "·"); }
+.nav-account[aria-current="page"] .nav-account-in, .nav-account-btn[data-current] .nav-account-in { box-shadow: inset 0 -3px 0 var(--blue); }
+.nav-account[aria-current="page"] .nav-account-out { border-color: var(--ink); box-shadow: inset 0 -2px 0 var(--blue); }
+:root[data-signed-in] .nav-account-signin { display: none; }
+.nav-account-btn { display: none; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; }
+:root[data-signed-in] .nav-account-btn { display: inline-flex; }
+:root[data-signed-in] .nav-account-in { display: grid; }
+.nav-account-btn:hover .nav-account-in { background: var(--blue); color: var(--on-blue); }
+/* The account menu (components/AccountMenu.astro), opened from the initial. */
+.account-menu-id { display: flex; align-items: center; gap: 12px; margin: 0 0 6px; padding: 0 2px 12px; border-bottom: 1px solid var(--hairline); }
+.account-menu-initial { flex: none; display: grid; place-items: center; width: 40px; height: 40px; background: var(--ink); color: var(--ground); font-family: var(--font-head); font-weight: 700; font-size: 1.1rem; }
+.account-menu-initial::before { content: var(--account-initial, "·"); }
+.account-menu-who { display: flex; flex-direction: column; min-width: 0; }
+.account-menu-who strong, .account-menu-who span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-menu-who span { font-size: 0.85rem; color: var(--muted); }
+.account-menu ul { margin: 6px 0 12px; }
+.account-menu-mod { display: none; }
+:root[data-moderator] .account-menu-mod { display: block; }
+.account-menu-out { width: 100%; }
+@media (max-width: 1240px) {
+  .nav-account-out { width: 40px; padding: 0; justify-content: center; }
+  .nav-account-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+@media (max-width: 900px) {
+  .nav-support, .nav-account-out, .nav-account-in { width: 44px; height: 44px; }
+}
+/* Small phones (360–400 px): the logo and the tools must fit on one row without sideways scrolling. */
+@media (max-width: 400px) {
+  .brand { gap: 8px; }
+  .brand-latin { font-size: 1rem; }
+  .site-bar:has(.nav-support):has(.nav-account) .brand-latin { display: none; }
+}
+@media (max-width: 330px) { .brand-latin { display: none; } }
+
+/* ----- The search window, opened from the header (components/Search.astro) ----- */
+.search {
+  width: min(40rem, calc(100vw - 32px)); max-height: min(36rem, calc(100dvh - 96px)); margin: 72px auto auto; padding: 0;
+  border: 1px solid var(--line); border-top: 2px solid var(--ink); border-radius: 0; background: var(--surface); color: var(--ink);
+  box-shadow: var(--shadow-pop); overflow: hidden; display: none; flex-direction: column;
+}
+.search[open] { display: flex; }
+.search::backdrop { background: var(--scrim); }
+.search-bar { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--hairline); color: var(--ink); }
+.search-bar input { flex: 1; min-width: 0; min-height: 44px; border: 0; outline: none; background: transparent; color: var(--ink); font: inherit; font-size: 1.1rem; padding: 6px 0; }
+.search-bar input::-webkit-search-cancel-button { display: none; }
+.search-close { min-height: 32px; border: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--muted); font: inherit; font-size: 0.8rem; padding: 4px 8px; cursor: pointer; }
+.search-hint { margin: 0; padding: 14px 18px; font-size: 0.9rem; }
+.search-results { list-style: none; margin: 0; padding: 0 6px 6px; overflow-y: auto; }
+.search-results li + li { border-top: 1px solid var(--hairline); }
+.search-hit { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 10px 12px; color: var(--ink); text-decoration: none; }
+.search-hit:hover, .search-results li[aria-selected="true"] .search-hit { background: var(--blue-soft); color: var(--ink); }
+.search-main { display: grid; gap: 2px; min-width: 0; }
+.search-main .tr { display: inline; }
+.search-where { font-size: 0.8rem; }
+.search-snip { font-size: 0.88rem; color: var(--muted); line-height: 1.45; overflow-wrap: anywhere; }
+.search-hit .ar { flex: none; font-size: 1.15rem; color: var(--ink); }
+.search-text strong { font-weight: 400; }
+@media (max-width: 900px) { .search { margin-top: 16px; max-height: calc(100dvh - 120px); } }
+@media (max-width: 420px) { .search-hit .ar { font-size: 1rem; max-width: 45%; text-align: end; } }
+
+/* ----- The footer (B-Home): the site and its parent, the languages; the accounts and the address; the fine print. */
+.site-footer { margin-top: 24px; border-top: 1px solid var(--hairline); padding: 28px 0 40px; font-size: 0.875rem; color: var(--muted); }
+.site-footer a { color: var(--ink); }
+.site-footer a:hover { color: var(--blue); }
+.footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 32px; }
+.site-footer p.footer-parent { margin: 0; max-width: 40rem; }
+.site-footer p.footer-parent a { font-weight: 600; white-space: nowrap; }
+.footer-langs { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.footer-langs a[aria-current="true"] { color: var(--ink); font-weight: 600; text-decoration: none; }
+.footer-langs .lang-soon { color: var(--muted); }
+.footer-fine { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--hairline); }
+.footer-fine > * { white-space: nowrap; }
+/* The site's accounts and address (components/SocialLinks.astro): an icon, the name, the handle in muted ink; a row in
+   the footer, a stack in the contact page's side panel. */
+.social-links { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 28px; }
+.social-links a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--ink); text-decoration: none; }
+.social-links svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.social-links svg .dot { fill: currentColor; }
+.social-links strong { font-size: 0.95rem; font-weight: 600; }
+.social-links span { color: var(--muted); font-size: 0.9rem; }
+.social-links a:hover strong, .social-links a:focus-visible strong { color: var(--blue); }
+.social-links-stack, .contact-side .social-links-stack { display: grid; justify-content: start; gap: 2px; margin: 4px 0 14px; padding: 0; border: 0; list-style: none; }
+
+/* ----- The apps (store/ios: Capacitor; store/android: a Trusted Web Activity) ----- */
+/* In the Android app (data-app, scripts/head-settings.js) nothing offers a payment: no gift, no subscription, no prices. */
+html[data-app="android"] [data-support],
+html[data-app="android"] [data-subscribe],
+html[data-app="android"] [data-checkout],
+html[data-app="android"] [data-store-hide] { display: none !important; }
+/* In the iPhone app no gift, no Paddle (its checkout, the hearts refill) and no links to the prices or refunds pages:
+   full access is bought through Apple there (lib/app-ios.ts), so the subscribe buttons stay. Parts made for the app
+   only (data-ios-only) show there and nowhere else; data-not-ios hides their web counterpart. */
+html[data-app="ios"] :is([data-support], [data-checkout], [data-store-hide], [data-not-ios]),
+html[data-app="ios"]:not([data-app-store]) [data-subscribe],
+html:not([data-app="ios"]) [data-ios-only] { display: none !important; }
+/* The iPhone app draws under the status bar (viewport-fit=cover, set before paint by head-settings.js): the header
+   moves down by the status bar's height, a strip in the header's colour (white, or the dark ground in dark mode) stays
+   behind the clock (lib/app-ios.ts sets --app-status-bg and the clock's colour from the header), and the sides keep
+   clear of the notch in landscape. The safe areas are physical, so these are the only left and right in the file. */
+html[data-app="ios"] .site-header { padding-top: env(safe-area-inset-top, 0px); }
+html[data-app="ios"] body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 40; pointer-events: none;
+  background: var(--app-status-bg, var(--ground));
+}
+html[data-app="ios"] body { padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); }
+html[data-app="ios"] .lang-menu { top: calc(64px + env(safe-area-inset-top, 0px)); }
+@media (max-width: 900px) { html[data-app="ios"] .lang-menu { top: calc(56px + env(safe-area-inset-top, 0px)); } }
+
+@media print {
+  .site-header, .study-nav, .tabbar, .menu-sheet, .site-footer, .no-print, .gloss-pop { display: none !important; }
+  body { padding: 0 !important; }
+}
