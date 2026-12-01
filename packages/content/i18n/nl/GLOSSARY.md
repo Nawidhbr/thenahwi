@@ -375,3 +375,16 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
   geplaatst zijn / de onbepaaldheid / de vervanging / de tegenhanger / het zingen"; khafifa / thaqila = "licht /
   zwaar". "Weak" in het gewone zin = "minder goed" (een vorm), "geringheid" (tegenover kracht). Haakjes ook: la'anna
   [met 'ayn] naast la'anna, allati [met lange a] voor allātī, atika [met lange i] voor ātīka naast atika.
+- **Encyclopedie: artikelen, begrippen, bibliotheek** (2026-12-01, encyclopedievertaler): ṭabaqa / ṭabaqāt = "tabaqa /
+  tabaqat", een entry daarin = "lemma"; akhbār = "berichten" (nooit "khabar"); the Basrans / Kufans zoals hierboven, the
+  Baghdadis = "de Bagdadi's"; the Companions = "de Metgezellen"; Ḥanafī = "Hanafitisch"; Ẓāhirī = "Zahiritisch"; the
+  hijri calendar = "de hijri-jaartelling"; samāʿ = "het horen (sama')", qiyās = "de analogie (qiyas)", ijmāʿ al-nuḥāt =
+  "de overeenstemming van de grammatici", al-jumhūr = "de meerderheid", khilāf = "het meningsverschil", ʿilla = "de
+  oorzaak" (teaching / analogical / speculative cause = "onderwijsoorzaak / analogische / beschouwende oorzaak"), aṣl =
+  "de oorspronkelijke vorm (asl)", ḍarūra = "de dichterlijke vrijheid", shāhid = "het bewijsvers" (mv. "bewijsplaatsen",
+  shawahid), taʾwīl = "de herinterpretatie", taqdīr = "het veronderstellen" (muqaddar "verondersteld"); matn / sharḥ /
+  ḥāshiya = "matn / sharh (commentaar) / hashiya (glosse)"; ḍaʿīf als oordeel over een opvatting = "minder sterk";
+  muṭāwaʿa = "de meegaandheid", een compliant verb = "meegaande vorm"; the defective (nāqiṣ) = "gebrekkig (naqis)";
+  mithāl als gemaakt voorbeeld tegenover shāhid = "voorbeeld". Boektitels in lopende tekst met "de" (de Insaf, de
+  Mumti', de Tasrih); titels in de kop van een bibliotheekwerk houden "al-" (al-Idah en al-Takmila). Turkse namen
+  zonder tekens: Molla Cami, Kemalpasazade, "shaykh al-islam" voor şeyhülislâm.

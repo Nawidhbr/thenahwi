@@ -300,3 +300,10 @@ column "Persian of the books" gives the word of the Persian primers that each Ar
   المُسْتَقَرُّ / اللَّغْوُ», dropping and joining «الحَذْفُ وَالإِيصَالُ», an object that is not explicit «مَفْعُولٌ بِهِ غَيْرُ
   صَرِيحٍ», the intermediary «الوَاسِطَةُ». The second ṭabaqāt book: «بُغْيَةُ الوُعَاةِ» (short «البُغْيَةُ»); the editor's
   work on a print: «التَّحْقِيقُ» (interface).
+- Round 6 (main translator, izhar 13–32): cancelling / suspending (verbs of the heart) «الإِلْغَاءُ / التَّعْلِيقُ», the verbs
+  joined to the verbs of the heart «الأَفْعَالُ المُلْحَقَةُ بِأَفْعَالِ القُلُوبِ», the verbs of beginning «أَفْعَالُ الشُّرُوعِ»,
+  leaning (of a participle) «الاعْتِمَادُ», the borrowed noun «الاسْمُ المُسْتَعَارُ», the relative adjective «المَنْسُوبُ», the
+  pronoun moved into the adverb «الضَّمِيرُ المُنْتَقِلُ», governed in its own right / by following «مَعْمُولٌ بِالأَصَالَةِ /
+  بِالتَّبَعِيَّةِ», necessarily / possibly hidden «وَاجِبُ / جَائِزُ الاسْتِتَارِ», the pronoun of separation «ضَمِيرُ الفَصْلِ», the
+  pronoun of the matter «ضَمِيرُ الشَّأْنِ», the referent in a khabar sentence «العَائِدُ», standing in the place of the khabar
+  «سَادٌّ مَسَدَّ الخَبَرِ», a place in iʿrāb «المَحَلُّ مِنَ الإِعْرَابِ».
