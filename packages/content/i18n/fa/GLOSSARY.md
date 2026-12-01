@@ -335,3 +335,13 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
 | The implied difference (forms alike in sound) | الْفَرْقُ التَّقْدِيرِيُّ | فرق تقدیری |
 | A change within a change; two changes in one word | الْإِعْلَالُ فِي الْإِعْلَالِ؛ اجْتِمَاعُ الْإِعْلَالَيْنِ | اعلال در اعلال؛ اجتماع دو اعلال |
 | A state in general (of a weak letter: vowelled, quiescent) | — | وضع، صورت (never حالت/حال) |
+| Reported iʿrāb / reporting (a word kept as heard) | الْإِعْرَابُ الْمَحْكِيُّ؛ الْحِكَايَةُ | اعراب محکی؛ حکایت |
+| Built in origin / built by what comes upon it | مَبْنِيُّ الْأَصْلِ / مَبْنِيُّ الْعَارِضِ | مبنی اصل / مبنی عارض |
+| Calling for help / lament (in calling) | الِاسْتِغَاثَةُ / النُّدْبَةُ | استغاثه / ندبه |
+| The lām that tells apart (after the lightened inna) | اللَّامُ الْفَارِقَةُ | لام فارقه |
+| The numbers of distribution (mathnā, thulāth) | أَلْفَاظُ الْعَدَدِ الْمَعْدُولَةُ | اعداد توزیع |
+| Words of limit (qablu, baʿdu cut off from the iḍāfa) | الْغَايَاتُ | غایات (کلمه‌های غایت) |
+| The specifier of a number | مُمَيِّزُ الْعَدَدِ | ممیِّز (عدد) |
+| Those endowed with reason (of the sound masculine plural) | أُولُو الْعِلْمِ / الْعُقَلَاءُ | صاحبان خرد |
+| The judgements of the ṣifa mushabbaha: best / good / ugly | أَحْسَنُ / حَسَنٌ / قَبِيحٌ | احسن / حسن / قبیح |
+| Happening / lasting (participle vs. ṣifa mushabbaha) | الْحُدُوثُ / الثُّبُوتُ | حدوث / ثبوت |

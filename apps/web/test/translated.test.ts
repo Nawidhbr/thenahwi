@@ -5,9 +5,12 @@ import { isTranslated } from "../src/lib/translated";
 // point their canonical there; English and the study portal always count as their own.
 describe("which pages count as translated", () => {
   it("no scholar, article or section before its translation exists", () => {
-    expect(isTranslated("nl", "/scholars/ibn-malik/")).toBe(false);
+    expect(isTranslated("tr", "/scholars/ibn-malik/")).toBe(false);
     expect(isTranslated("ar", "/nahw/what-is-nahw/")).toBe(false);
     expect(isTranslated("tr", "/books/")).toBe(false);
+  });
+  it("a scholar once its translation exists", () => {
+    expect(isTranslated("nl", "/scholars/ibn-malik/")).toBe(true);
   });
   it("not the catalogues, the news or the updates, which are in English", () => {
     for (const path of ["/books/kafiya/catalogue/", "/news/", "/updates/"]) {

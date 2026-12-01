@@ -21,6 +21,9 @@ describe("the library", () => {
     for (const b of en.filter((x) => x.kind === "commentary")) expect(b.on, b.id).toBeTruthy();
   });
   it("shows English in a language without its translation yet", () => {
-    expect(getLibrary("nl").map((b) => b.summary)).toEqual(en.map((b) => b.summary));
+    expect(getLibrary("tr").map((b) => b.summary)).toEqual(en.map((b) => b.summary));
+  });
+  it("shows a language's own summaries once they are translated", () => {
+    expect(getLibrary("nl").map((b) => b.summary)).not.toEqual(en.map((b) => b.summary));
   });
 });

@@ -307,3 +307,14 @@ column "Persian of the books" gives the word of the Persian primers that each Ar
   بِالتَّبَعِيَّةِ», necessarily / possibly hidden «وَاجِبُ / جَائِزُ الاسْتِتَارِ», the pronoun of separation «ضَمِيرُ الفَصْلِ», the
   pronoun of the matter «ضَمِيرُ الشَّأْنِ», the referent in a khabar sentence «العَائِدُ», standing in the place of the khabar
   «سَادٌّ مَسَدَّ الخَبَرِ», a place in iʿrāb «المَحَلُّ مِنَ الإِعْرَابِ».
+- Round 7 (main translator, izhar 33–52): the wāw of company «وَاوُ المَعِيَّةِ», the owner of the ḥāl «صَاحِبُ الحَالِ», the link
+  of a ḥāl sentence «الرَّابِطُ», a sentence that states / makes a request «الجُمْلَةُ الخَبَرِيَّةُ / الإِنْشَائِيَّةُ», the joined /
+  cut-off exception «المُسْتَثْنَى المُتَّصِلُ / المُنْقَطِعُ», affirmative speech «الكَلَامُ المُوجَبُ», the tanwīn in place of a
+  dropped word «تَنْوِينُ العِوَضِ», a word of limit «الغَايَةُ», the words of requital «كَلِمُ المُجَازَاةِ», the followers
+  «التَّوَابِعُ», ʿaṭf by particles / explanatory ʿaṭf «العَطْفُ بِالحُرُوفِ / عَطْفُ البَيَانِ», verbal emphasis / emphasis of
+  meaning «التَّأْكِيدُ اللَّفْظِيُّ / المَعْنَوِيُّ», the badal of inclusion / of mistake «بَدَلُ الاشْتِمَالِ / بَدَلُ الغَلَطِ»,
+  the name of an individual / of a genus «عَلَمُ الشَّخْصِ / عَلَمُ الجِنْسِ», the kāf of address «كَافُ الخِطَابِ», the lām of
+  the known / of the genus «لَامُ العَهْدِ / لَامُ الجِنْسِ», verbal / understood / place iʿrāb «الإِعْرَابُ اللَّفْظِيُّ /
+  التَّقْدِيرِيُّ / المَحَلِّيُّ», reported iʿrāb «الإِعْرَابُ المَحْكِيُّ», full / deficient iʿrāb «تَامُّ / نَاقِصُ الإِعْرَابِ»,
+  built in origin / by what comes upon it «مَبْنِيُّ الأَصْلِ / مَبْنِيُّ العَارِضِ», the words of allusion «الكِنَايَاتُ», lament
+  «النُّدْبَةُ», necessary / allowed binā «وَاجِبُ / جَائِزُ البِنَاءِ».

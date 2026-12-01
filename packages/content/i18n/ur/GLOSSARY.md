@@ -337,3 +337,14 @@ with this list. The concepts and their order follow the English source list, `pa
   مبنی الاصل / مبنی العارض؛ واجب البنا / جائز البنا؛ نونِ نسوہ. Reserved words kept apart: "the quality of iʿrāb" is کیفیت
   (not صفت); gender in agreement is تذکیر و تانیث (not جنس, kept for the genus); a state in general is حالت (حال is the ḥāl);
   the act of a doer is کام where فعل would be read as "verb". Sūrat Ṣād is written (سورۂ ص 38:30), so as not to read as a page.
+- Lāmiyyat al-afʿāl (main translator, round 5, 1 December 2026; all 20 lessons): quotations of the verse in «…» in the
+  تم imperative of the poem (لو، دو، رکھو), our own prose in آپ; "the conjugation tool" گردان کا آلہ؛ Volck فولک؛ Badr al-Dīn
+  بدر الدین (ناظم کے بیٹے)؛ ناظم for the poet؛ مغالبہ (the verb of contest)؛ دو وجہیں / صرف کسرہ (two ways / kasra alone)؛ شہرت
+  (usage) and سبب؛ مطاوعت کی تاء؛ حدوث؛ صفتِ مشبہ؛ اصل سے عدول؛ قیاس / سماع؛ ہیئت for the manner (fiʿla), not کیفیت؛ اسمِ مرّہ؛
+  تائے تعویض؛ مصدرِ میمی؛ اسمِ زمان و مکان؛ «کثرت کی جگہ» for the land of abundance (مَفْعَلَةٌ)؛ اسمِ آلہ؛ تثلیث؛ "act" کام.
+  Patterns and verbs with ہمزۂ وصل vocalised on the alif (اِسْتَفْعَلَ، اِسْتَقَامَ؛ passive اُسْتُخْرِجَ، اُخْتِيرَ).
+- Marāḥ al-arwāḥ (main translator, round 5): title مراح الارواح (مراح in running text); al-mustaqbal مستقبل (the book's name
+  for the muḍāriʿ; مضارع where the English says muḍāriʿ); bāb باب, both chapter and conjugation class; دَعَائِمُ الْأَبْوَابِ
+  ابواب کے ستون؛ مُنْشَعِبَة شاخیں؛ ملحق، الحاق؛ مشاکلت؛ مداریت؛ متداخل لغات؛ بنو طے؛ اشتقاقِ صغیر / کبیر / اکبر؛ ضمیرِ متصل /
+  منفصل، مستتر / بارز، واجب استتار؛ ابراز؛ قرینہ؛ معانقہ (lahu)؛ «مناسب مقدار» (al-qadr al-ṣāliḥ)؛ اشباع کا الف؛ لامِ ابتدا؛
+  لامِ امر؛ امرِ غائب / حاضر؛ حروفِ زوائد؛ علامتِ مضارع (the prefix, حروفِ أَتَيْنَ)؛ «فرع کے لیے فرع»؛ رفع کا نون؛ نونِ نسوہ.

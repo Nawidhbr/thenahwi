@@ -388,3 +388,12 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
   mithāl als gemaakt voorbeeld tegenover shāhid = "voorbeeld". Boektitels in lopende tekst met "de" (de Insaf, de
   Mumti', de Tasrih); titels in de kop van een bibliotheekwerk houden "al-" (al-Idah en al-Takmila). Turkse namen
   zonder tekens: Molla Cami, Kemalpasazade, "shaykh al-islam" voor şeyhülislâm.
+- **Encyclopedie: geleerden** (2026-12-01, encyclopedievertaler): client (mawla) = "cliënt"; transmitter (rawi) =
+  "overleveraar"; the readings (qira'at) = "de leeswijzen", irregular readings = "de afwijkende leeswijzen"; a Basran
+  als persoon = "Basriër" (de school blijft "de Basrische grammatici"); companions of X = "de gezellen van X"; boon
+  companion = "tafelgenoot"; the governor (een bestuurder) = "de gouverneur" (nooit "regeerder"); theology (kalam) =
+  "theologie" (kalam is gereserveerd); the weak-eyed (akhfash) = "de slechtziende"; by subject = "naar thema" (onderwerp
+  is gereserveerd); dynastieën: Umayyaden, Abbasiden (Abbasidisch), Buyiden, Hamdaniden, Fatimiden, Seldjoeken
+  (Seldjoeks), Mamelukken, Almohaden, Mariniden, Hafsiden, Ilkhaniden, Timuriden; fa-idha huwa hiya / iyyaha = "en zie,
+  hij is zij / hij is haar". Boektitels na "zijn" zonder al- (zijn Addad, zijn Kitab al-Nawadir); plaatsnamen met een
+  Nederlandse vorm in het Nederlands (Bagdad, Caïro, Mekka, Alexandrië, Sevilla, Marrakech, Buchara, Khorasan).
