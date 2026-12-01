@@ -46,6 +46,11 @@ The site never reads the content JSON files directly: `npm run validate -w @nahw
   are translated) are English only (`ENGLISH_ONLY`; the language menu leads elsewhere through `englishOnlyFallback`).
   Moved pages keep their old addresses as permanent redirects in `vercel.json` (the Nuzha's entries moved from
   `/tabaqat/<id>/` to `/tabaqat/nuzhat/<id>/` on 27 November 2026).
+- A list too long for one page gets pages of its own, and a small JSON file for the search over all of it, read by the
+  script only when the reader searches: the Bughya's 2,205 entries stand on the pages of its 30 sections
+  (`/<locale>/tabaqat/bughya/section/<n>/`), and its page searches them through `/<locale>/tabaqat/bughya/entries.json`
+  (`scripts/tabaqat-search.js`; decisions 2026-12-01); the parts after its entries have a page each
+  (`/<locale>/tabaqat/bughya/appendix/<id>/`).
 - No inline scripts (the CSP forbids them) and no `on…=` attributes. A page script is a file in
   `apps/web/src/scripts/<name>.js`, imported with `?url` (hashed, cached a year) and loaded with
   `<script is:inline src={url}>` where it used to stand, so it runs at the same moment; head scripts still run before

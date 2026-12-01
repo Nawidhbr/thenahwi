@@ -1,6 +1,7 @@
 ---
 import SocialLinks from "../../components/SocialLinks.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import KbHero from "../../components/KbHero.astro";
 import { fmt, localePaths, t } from "../../i18n";
 import { SITE } from "../../config/site";
 import contactScript from "../../scripts/contact.js?url";
@@ -18,15 +19,11 @@ const F = C.form;
 const topics = F.topics as Record<string, string>;
 ---
 
-<BaseLayout title={C.title} description={C.description} path="/contact/" locale={locale}>
-  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {C.title}</p>
-  <header class="contact-head">
-    <h1>{C.title}</h1>
-    <p class="lead">{C.lead}</p>
-  </header>
+<BaseLayout title={C.title} description={C.description} path="/contact/" locale={locale} bleed>
+  <KbHero locale={locale} crumbs={[{ label: ui.nav.home, href: `/${locale}/` }]} title={C.title} sub={C.lead} />
 
-  <div class="contact-grid">
-    <form class="card contact-form" data-contact novalidate data-to={SITE.email} data-locale={locale} data-texts={JSON.stringify({ invalid: F.invalid, failed: fmt(F.failed, { email: SITE.email }) })}>
+  <div class="atlas-wrap contact-grid">
+    <form class="contact-form" data-contact novalidate data-to={SITE.email} data-locale={locale} data-texts={JSON.stringify({ invalid: F.invalid, failed: fmt(F.failed, { email: SITE.email }) })}>
       <h2>{F.title}</h2>
       <div class="contact-row">
         <label class="field">
@@ -61,13 +58,13 @@ const topics = F.topics as Record<string, string>;
         <button type="submit" class="btn btn-red" data-send data-sending={F.sending}>{F.send}</button>
         <small class="muted">{fmt(F.note, { email: SITE.email })}</small>
       </div>
-      <p class="contact-sent card" hidden data-sent>{F.sent}</p>
+      <p class="contact-sent" hidden data-sent>{F.sent}</p>
     </form>
 
-    <aside class="card contact-side">
-      <p class="eyebrow">{C.emailLabel}</p>
+    <aside class="panel-soft contact-side">
+      <p class="kicker">{C.emailLabel}</p>
       <p class="contact-email"><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
-      <p class="eyebrow">{C.followLabel}</p>
+      <p class="kicker">{C.followLabel}</p>
       <SocialLinks locale={locale} stack />
       <h2>{C.reasonsTitle}</h2>
       <ul>

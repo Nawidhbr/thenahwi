@@ -1,0 +1,118 @@
+---
+import BaseLayout from "../../../../../layouts/BaseLayout.astro";
+import KbHero from "../../../../../components/KbHero.astro";
+import type { TabaqatBook } from "@nahwi/content";
+import { dirOf, fmt, LIVE_LOCALES, t } from "../../../../../i18n";
+import { kbPath } from "../../../../../lib/kb";
+import { ord } from "../../../../../lib/ord";
+import { breadcrumbs } from "../../../../../lib/structured-data";
+import { BOOK_PHOTO, bookSections, ltrRun, rangeVars, entryCentury, entryDied, entryHijri, entryHref, entryPerson, entryPlace, sectionHref, tabaqatBooks, type TabaqatSection } from "../../../../../lib/tabaqat";
+
+import scholarsFilterScript from "../../../../../scripts/scholars-filter.js?url";
+/**
+ * A section of an alphabetical ṭabaqāt book (/<locale>/tabaqat/<book>/section/<n>/: the Bughya's "بَابُ الْمُحَمَّدِينَ",
+ * then its letters): the book is too long for one page (2,205 entries), so its page has the index of the sections and a
+ * search of all the entries, and each section its own page. The index of the letters, then every entry of the section
+ * in the book's order with its number, year of death, city and pages, a search field and a century dropdown
+ * (scripts/scholars-filter.js, window.__hl), and the sections before and after. Every entry keeps its own page.
+ */
+export function getStaticPaths() {
+  return LIVE_LOCALES.flatMap((locale) =>
+    tabaqatBooks()
+      .filter((b) => b.order === "alphabetical")
+      .flatMap((book) => bookSections(book).map((section) => ({ params: { locale, book: book.id, n: String(section.n) }, props: { book, section } }))),
+  );
+}
+interface Props {
+  book: TabaqatBook;
+  section: TabaqatSection;
+}
+const { locale } = Astro.params as { locale: string };
+const { book, section: s } = Astro.props;
+const ui = t(locale);
+const T = ui.kb.tabaqat;
+const G = ui.kb.generations;
+const B = T.bughya;
+const rtl = dirOf(locale) === "rtl";
+const num = (n: number) => new Intl.NumberFormat(locale).format(n);
+const sections = bookSections(book);
+const prev = sections[s.n - 2];
+const next = sections[s.n];
+const englishEntries = book.entryLanguages === "en" && locale !== "en";
+const pagesLabel = (x: string) => fmt(x.includes("–") ? ui.primer.pages : ui.primer.page, { pages: ltrRun(x, locale) });
+const items = s.entries.map((e) => {
+  const person = entryPerson(e, locale);
+  const died = entryDied(e, person);
+  return { e, person, died, hijri: entryHijri(e, person), century: entryCentury(e, person), place: entryPlace(e, person) };
+});
+const centuries = [...new Set(items.map((x) => x.century))].filter((c): c is number => c !== null).sort((a, b) => a - b);
+const yearOf = (x: (typeof items)[number]) => (x.hijri !== null ? x.died.split(/[,;(]/)[0].replace(/^ca\. /, `${ui.book.circa} `).trim() : "");
+const name = s.tr || s.arabic;
+const range = ltrRun(`${num(s.from)}–${num(s.to)}`, locale);
+const path = sectionHref(locale, book, s.n);
+const title = fmt(B.sectionTitle, { section: name, from: s.from, to: s.to });
+const description = fmt(B.sectionDescription, { section: name, from: s.from, to: s.to, n: s.entries.length });
+const photo = BOOK_PHOTO[book.id] ?? BOOK_PHOTO.nuzhat;
+---
+
+<BaseLayout image={photo} title={title} description={description} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: T.overview.title, path: kbPath.tabaqat(locale) }, { name: book.title, path: kbPath.tabaqat(locale, book.id) }, { name, path }])]}>
+  <KbHero locale={locale} crumbs={[{ label: ui.kb.nav.tabaqat, href: kbPath.tabaqat(locale) }, { label: book.short ?? book.title, href: kbPath.tabaqat(locale, book.id) }]} kicker={fmt(T.sectionN, { n: s.n, m: sections.length })} arabic={s.arabic} title={name} sub={fmt(T.sectionLead, { ...rangeVars(num(s.from), num(s.to), locale), m: num(book.entries.length), n: num(s.entries.length) })}>
+    <dl class="facts" slot="facts">
+      <div><dt>{T.entries}</dt><dd class="num">{num(s.entries.length)}</dd></div>
+      <div><dt>{T.numbers}</dt><dd class="num">{range}</dd></div>
+      <div><dt>{T.printPages}</dt><dd class="num">{ltrRun(s.pages, locale)}</dd></div>
+      <div><dt>{T.facts.author}</dt><dd><a href={kbPath.scholar(locale, book.authorSlug)}>{book.author}</a></dd></div>
+    </dl>
+  </KbHero>
+
+  <div class="atlas-wrap atlas-section tb-section-page">
+    <nav class="tb-letters" aria-label={T.sectionsTitle}>
+      <ol>
+        {sections.map((x) => (
+          <li><a href={sectionHref(locale, book, x.n)} aria-current={x.n === s.n ? "page" : undefined} title={`${x.tr || x.arabic} · ${x.from === x.to ? fmt(T.rangeOne, { n: x.from }) : fmt(T.range, rangeVars(x.from, x.to, locale))}`}><span class="kufi" lang="ar">{x.short}</span></a></li>
+        ))}
+      </ol>
+    </nav>
+
+    {englishEntries && <p class="tb-note">{B.englishOnly}</p>}
+    <div class="kb-toolbar tb-toolbar" role="search">
+      <input type="search" class="kb-filter" placeholder={T.filter} aria-label={T.filter} data-kb-filter />
+      <label class="kb-select"><span class="visually-hidden">{T.centuryLabel}</span>
+        <select data-facet="century"><option value="">{T.allCenturies}</option>{centuries.map((c) => <option value={`c${c}`}>{fmt(G.century, { n: ord(c, locale) })}</option>)}</select>
+      </label>
+      <a class="tb-search-all" href={`${kbPath.tabaqat(locale, book.id)}#search`}>{T.searchBook} {rtl ? "←" : "→"}</a>
+    </div>
+    <p class="muted kb-shown"><span data-kb-shown data-tpl={T.shown} aria-live="polite"></span> <button type="button" class="kb-clear" data-kb-clear hidden>{T.clear}</button></p>
+    <p class="muted" data-kb-none hidden>{T.none}</p>
+    <section data-kb-group aria-label={name}>
+      <ol class="rule-list tb-rows">
+        {items.map((x) => (
+          <li id={`e-${x.e.id}`} data-q={[x.e.name, x.e.heading, x.place, x.died, x.e.id.replace(/-/g, " "), x.person?.known, x.person?.name].filter(Boolean).join(" ").toLowerCase()} data-century={x.century === null ? "" : `c${x.century}`}>
+            <a class="tb-row" href={entryHref(book, x.e, locale)} hreflang={englishEntries ? "en" : undefined}>
+              <span class="tb-row-n">{x.e.n}</span>
+              <span class="tb-row-name">{x.e.name}</span>
+              <span class="tb-row-meta">{[yearOf(x) && `${G.died} ${yearOf(x)}`, x.place, pagesLabel(x.e.pages)].filter(Boolean).join(" · ")}</span>
+              <span class="kufi tb-row-ar" lang="ar">{x.e.heading}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <nav class="tb-pager" aria-label={T.sectionsTitle}>
+      {prev ? (
+        <a class="tb-pager-prev" href={sectionHref(locale, book, prev.n)}>
+          <span class="tb-pager-label">{rtl ? "→" : "←"} {T.prevSection}</span>
+          <span class="tb-pager-name">{prev.tr || prev.arabic} <span class="kufi" lang="ar">{prev.arabic}</span></span>
+        </a>
+      ) : <span />}
+      {next && (
+        <a class="tb-pager-next" href={sectionHref(locale, book, next.n)}>
+          <span class="tb-pager-label">{T.nextSection} {rtl ? "←" : "→"}</span>
+          <span class="tb-pager-name">{next.tr || next.arabic} <span class="kufi" lang="ar">{next.arabic}</span></span>
+        </a>
+      )}
+    </nav>
+  </div>
+  <script is:inline src={scholarsFilterScript}></script>
+</BaseLayout>

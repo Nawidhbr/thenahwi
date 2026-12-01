@@ -3,7 +3,7 @@
  * A diagram made for one lesson from its own data (schema LessonDiagram), in the look of Diagram.astro: a division
  * tree (`tree`) or a table of forms (`grid`). A small tree (up to four leaves) is drawn as boxes in rows, like the
  * built-in diagrams; a larger one as an indented outline, one box a line, so its labels stay at least 13px in a
- * 360-wide viewBox. The node named by `focus` is drawn in the accent colour. A grid is an HTML table: Arabic cells
+ * 360-wide viewBox. The node named by `focus` is drawn in blue, the boxes square (Atlas). A grid is an HTML table: Arabic cells
  * (vocalised, from the print or the engine) in the Arabic face, the rest as text.
  */
 import type { FigureTree } from "@nahwi/content";
@@ -97,7 +97,6 @@ if (tree) {
     height = y - 4;
   }
 }
-const one = boxes.length > 0 && boxes[0].anchor === "start";
 ---
 
 <figure class="diagram lesson-figure">
@@ -118,7 +117,7 @@ const one = boxes.length > 0 && boxes[0].anchor === "start";
           }
           return (
             <>
-              <rect x={b.x} y={b.y} width={b.w} height={b.h} rx={one ? 12 : 14} class={b.on ? "focus" : "fill"} />
+              <rect x={b.x} y={b.y} width={b.w} height={b.h} class={b.on ? "focus" : "fill"} />
               {out.map((o) => (
                 <text x={o.x} y={o.y} class={o.cls} text-anchor={o.anchor} data-fit={b.w - 16}>{o.text}</text>
               ))}

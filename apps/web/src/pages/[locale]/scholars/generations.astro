@@ -2,17 +2,19 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import KbHero from "../../../components/KbHero.astro";
 import { getBackground, getLibrary, SCHOOLS, TABAQA_LISTS, TABAQA_GENERATIONS, type BackgroundPerson } from "@nahwi/content";
-import { fmt, localePaths, t } from "../../../i18n";
+import { dirOf, fmt, localePaths, t } from "../../../i18n";
 import { diedHijri, diedYear, hijriCentury, KB_BOOKS, KB_SECTIONS, kbPath, lastPlace, shortName, TABAQA_ARABIC } from "../../../lib/kb";
 import { ord } from "../../../lib/ord";
 import { breadcrumbs } from "../../../lib/structured-data";
-import { bughyaEntryOf, nuzhatEntryOf } from "../../../lib/tabaqat";
+import { bughyaEntryOf, nuzhatEntryOf, rangeVars } from "../../../lib/tabaqat";
 
 /**
- * The generations of the grammarians (/<locale>/scholars/generations/): the backbone of the scholars made visible, in
- * the manner of the ṭabaqāt books. First al-Zubaydī's lists, generation by generation (`tabaqa` of each person), then
- * the later grammarians by school or land (`school`), then everyone by the hijri century of his death; beside each name
- * the hijri year of death, the city and the books he wrote that have a page here. No script: the two views are anchors.
+ * The generations of the grammarians (/<locale>/scholars/generations/; Atlas): the backbone of the scholars made visible,
+ * in the manner of the ṭabaqāt books. First al-Zubaydī's lists, generation by generation (`tabaqa` of each person), each
+ * generation a row under the list's ink rule with its number in the title face (no tiles: Atlas marks steps with numbers
+ * and rules); then the later grammarians by school or land (`school`), then everyone by the hijri century of his death,
+ * in columns. Beside each name the hijri year of death, the city, his entries in the ṭabaqāt and the books he wrote that
+ * have a page here. No script: the two views are anchors.
  */
 export const getStaticPaths = localePaths;
 const { locale } = Astro.params as { locale: string };
@@ -53,50 +55,66 @@ const workPages = ["akhbar-al-nahwiyyin", "maratib-al-nahwiyyin", "tabaqat-al-zu
 const nz = (p: BackgroundPerson) => nuzhatEntryOf(p.slug, locale);
 const bg = (p: BackgroundPerson) => bughyaEntryOf(p.slug, locale);
 const path = kbPath.generations(locale);
+const rtl = dirOf(locale) === "rtl";
 ---
+
 
 <BaseLayout image={KB_SECTIONS.generations.photo} title={G.title} description={G.description} path="/scholars/generations/" locale={locale} bleed jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: ui.kb.scholars.title, path: kbPath.scholars(locale) }, { name: G.title, path }])]}>
   <KbHero locale={locale} photo={KB_SECTIONS.generations.photo} crumbs={[{ label: ui.nav.home, href: kbPath.home(locale) }, { label: ui.kb.scholars.title, href: kbPath.scholars(locale) }]} kicker={fmt(G.count, { n: people.length })} arabic={KB_SECTIONS.generations.arabic} title={G.title} sub={G.lead} />
-  <div class="kb-wrap">
-    <section class="kb-section gen-intro" aria-labelledby="gen-intro-h">
-      <div>
-        <p class="kb-kicker">{G.introKicker}</p>
+  <div class="atlas-wrap">
+    <section class="atlas-section gen-intro" aria-labelledby="gen-intro-h">
+      <div class="gen-intro-text">
+        <p class="kicker">{G.introKicker}</p>
         <h2 id="gen-intro-h">{G.introTitle}</h2>
         {(G.intro as string[]).map((x) => <p>{x}</p>)}
       </div>
-      <aside>
+      <aside class="gen-intro-aside">
         {workPages.length > 0 && (
           <>
-            <p class="kb-kicker u-c7486a">{G.worksTitle}</p>
-            <ul class="gen-works">{workPages.map((b) => <li><a href={kbPath.book(locale, b.id)}>{b.title}</a> <span class="muted">· {b.author}</span></li>)}</ul>
+            <p class="kicker gen-aside-k">{G.worksTitle}</p>
+            <ul class="rule-list gen-works">{workPages.map((b) => <li><a class="gen-work" href={kbPath.book(locale, b.id)}>{b.title}</a><span class="muted">{b.author}</span></li>)}</ul>
           </>
         )}
-        <nav class="kb-chips gen-jump" aria-label={G.title}>
-          <a class="kb-chip" href="#by-school">{G.bySchool}</a>
-          <a class="kb-chip" href="#by-century">{G.byCentury}</a>
+        <nav class="gen-jump" aria-label={G.title}>
+          <a class="btn btn-outline" href="#by-school">{G.bySchool} {rtl ? "←" : "→"}</a>
+          <a class="btn btn-outline" href="#by-century">{G.byCentury} {rtl ? "←" : "→"}</a>
         </nav>
       </aside>
     </section>
 
-    <section class="kb-section" id="by-school" aria-labelledby="gen-zub-h">
-      <div class="kb-head"><div><p class="kb-kicker">{G.bySchool}</p><h2 id="gen-zub-h">{G.zubaydiTitle}</h2></div><p class="kufi" lang="ar">طَبَقَاتُ الزُّبَيْدِيّ</p></div>
-      <p class="muted gen-lead">{G.zubaydiLead}</p>
+    <section class="atlas-section" id="by-school" aria-labelledby="gen-zub-h">
+      <div class="section-head">
+        <div>
+          <p class="kicker">{G.bySchool}</p>
+          <h2 id="gen-zub-h">{G.zubaydiTitle}</h2>
+          <p class="section-lead">{G.zubaydiLead}</p>
+        </div>
+        <p class="kufi gen-head-ar" lang="ar">طَبَقَاتُ الزُّبَيْدِيّ</p>
+      </div>
       {lists.map((l) => (
         <section class="gen-list" id={l.list} aria-labelledby={`gen-${l.list}`}>
           <h3 class="gen-list-h" id={`gen-${l.list}`}><span>{listName[l.list]}</span> <span class="kufi" lang="ar">{TABAQA_ARABIC[l.list]}</span></h3>
           <ol class="gen-steps">
             {l.generations.map((g) => (
               <li class="gen-step">
-                <span class="gen-tile" aria-hidden="true"><span>{g.n}</span></span>
-                <div>
+                <span class="gen-n" aria-hidden="true">{g.n}</span>
+                <div class="gen-step-body">
                   <p class="gen-step-h">{fmt(G.generation, { n: ord(g.n, locale) })}</p>
                   <ul class="gen-names">
                     {g.people.map((p) => (
                       <li>
-                        <a href={kbPath.scholar(locale, p.slug)}><strong>{shortName(p)}</strong></a>
-                        {p.arabic && <span class="kufi" lang="ar"> {p.arabic}</span>}
-                        <span class="muted"> · {[yearOf(p) && `${G.died} ${yearOf(p)}`, lastPlace(p), p.tabaqa?.entry && fmt(G.entry, { n: p.tabaqa.entry })].filter(Boolean).join(" · ")}</span>{nz(p) && <a class="gen-nuzhat" href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}{bg(p) && <a class="gen-nuzhat" href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
-                        {booksOf(p).length > 0 && <span class="gen-books">{booksOf(p).map((b) => <a href={kbPath.book(locale, b.id)}>{b.title}</a>)}</span>}
+                        <a class="gen-name" href={kbPath.scholar(locale, p.slug)}>{shortName(p)}</a>
+                        {p.arabic && <span class="kufi gen-ar" lang="ar">{p.arabic}</span>}
+                        <span class="gen-line">
+                          <span class="gen-meta">{[yearOf(p) && `${G.died} ${yearOf(p)}`, lastPlace(p), p.tabaqa?.entry && fmt(G.entry, { n: p.tabaqa.entry })].filter(Boolean).join(" · ")}</span>
+                          {(nz(p) || bg(p)) && (
+                            <span class="gen-tb">
+                              {nz(p) && <a href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}
+                              {bg(p) && <a href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
+                            </span>
+                          )}
+                          {booksOf(p).length > 0 && <span class="gen-books">{booksOf(p).map((b) => <a href={kbPath.book(locale, b.id)}>{b.title}</a>)}</span>}
+                        </span>
                       </li>
                     ))}
                   </ul>
@@ -107,18 +125,32 @@ const path = kbPath.generations(locale);
         </section>
       ))}
 
-      <div class="kb-head gen-later-head"><div><p class="kb-kicker">{G.bySchool}</p><h2>{G.laterTitle}</h2></div><p class="kufi" lang="ar">المَدَارِسُ وَالبُلْدَان</p></div>
-      <p class="muted gen-lead">{G.laterLead}</p>
-      <div class="gen-schools">
+      <div class="section-head gen-later-head">
+        <div>
+          <p class="kicker">{G.bySchool}</p>
+          <h2>{G.laterTitle}</h2>
+          <p class="section-lead">{G.laterLead}</p>
+        </div>
+        <p class="kufi gen-head-ar" lang="ar">المَدَارِسُ وَالبُلْدَان</p>
+      </div>
+      <div class="gen-columns">
         {later.map((s) => (
-          <section class="gen-school" id={`school-${s.school}`} aria-labelledby={`gen-s-${s.school}`}>
-            <h3 class="gen-list-h" id={`gen-s-${s.school}`}>{schoolName[s.school]} <span class="muted">· {s.people.length === 1 ? G.grammarianOne : fmt(G.grammarians, { n: s.people.length })}</span></h3>
-            <ul class="gen-names">
+          <section class="gen-col" id={`school-${s.school}`} aria-labelledby={`gen-s-${s.school}`}>
+            <h3 class="gen-col-h" id={`gen-s-${s.school}`}>{schoolName[s.school]} <span class="gen-col-n">{s.people.length === 1 ? G.grammarianOne : fmt(G.grammarians, { n: s.people.length })}</span></h3>
+            <ul class="gen-names gen-names-ruled">
               {s.people.map((p) => (
                 <li>
-                  <a href={kbPath.scholar(locale, p.slug)}><strong>{shortName(p)}</strong></a>
-                  <span class="muted"> · {[yearOf(p) ? `${G.died} ${yearOf(p)}` : "", lastPlace(p)].filter(Boolean).join(" · ")}</span>{nz(p) && <a class="gen-nuzhat" href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}{bg(p) && <a class="gen-nuzhat" href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
-                  {booksOf(p).length > 0 && <span class="gen-books">{booksOf(p).map((b) => <a href={kbPath.book(locale, b.id)}>{b.title}</a>)}</span>}
+                  <a class="gen-name" href={kbPath.scholar(locale, p.slug)}>{shortName(p)}</a>
+                  <span class="gen-line">
+                    <span class="gen-meta">{[yearOf(p) ? `${G.died} ${yearOf(p)}` : "", lastPlace(p)].filter(Boolean).join(" · ")}</span>
+                    {(nz(p) || bg(p)) && (
+                      <span class="gen-tb">
+                        {nz(p) && <a href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}
+                        {bg(p) && <a href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
+                      </span>
+                    )}
+                    {booksOf(p).length > 0 && <span class="gen-books">{booksOf(p).map((b) => <a href={kbPath.book(locale, b.id)}>{b.title}</a>)}</span>}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -127,28 +159,57 @@ const path = kbPath.generations(locale);
       </div>
     </section>
 
-    <section class="kb-section" id="by-century" aria-labelledby="gen-c-h">
-      <div class="kb-head"><div><p class="kb-kicker">{G.byCentury}</p><h2 id="gen-c-h">{G.centuryTitle}</h2></div><p class="kufi" lang="ar">عَلَى القُرُون</p></div>
-      <p class="muted gen-lead">{G.centuryLead}</p>
-      <div class="gen-centuries">
+    <section class="atlas-section gen-by-century" id="by-century" aria-labelledby="gen-c-h">
+      <div class="section-head">
+        <div>
+          <p class="kicker">{G.byCentury}</p>
+          <h2 id="gen-c-h">{G.centuryTitle}</h2>
+          <p class="section-lead">{G.centuryLead}</p>
+        </div>
+        <p class="kufi gen-head-ar" lang="ar">عَلَى القُرُون</p>
+      </div>
+      <div class="gen-columns">
         {centuries.map(({ c, people: ps }) => (
-          <section class="gen-century" id={`c${c}`} aria-labelledby={`gen-c${c}`}>
-            <h3 id={`gen-c${c}`}>{fmt(G.century, { n: ord(c, locale) })}</h3>
-            <p class="muted gen-years">{fmt(ps.length === 1 ? G.yearsOne : G.years, { from: (c - 1) * 100 + 1, to: c * 100, n: fmt(G.grammarians, { n: ps.length }) })}</p>
-            <ol class="gen-names">
+          <section class="gen-col" id={`c${c}`} aria-labelledby={`gen-c${c}`}>
+            <h3 class="gen-col-h" id={`gen-c${c}`}>{fmt(G.century, { n: ord(c, locale) })}</h3>
+            <p class="gen-years">{fmt(ps.length === 1 ? G.yearsOne : G.years, { ...rangeVars((c - 1) * 100 + 1, c * 100, locale), n: fmt(G.grammarians, { n: ps.length }) })}</p>
+            <ol class="gen-names gen-names-ruled">
               {ps.map((p) => (
                 <li>
-                  <a href={kbPath.scholar(locale, p.slug)}><strong>{shortName(p)}</strong></a>
-                  <span class="muted"> · {[yearOf(p) && `${G.died} ${yearOf(p)}`, schoolName[p.school ?? "none"], lastPlace(p)].filter(Boolean).join(" · ")}</span>{nz(p) && <a class="gen-nuzhat" href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}{bg(p) && <a class="gen-nuzhat" href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
+                  <a class="gen-name" href={kbPath.scholar(locale, p.slug)}>{shortName(p)}</a>
+                  <span class="gen-line">
+                    <span class="gen-meta">{[yearOf(p) && `${G.died} ${yearOf(p)}`, schoolName[p.school ?? "none"], lastPlace(p)].filter(Boolean).join(" · ")}</span>
+                    {(nz(p) || bg(p)) && (
+                      <span class="gen-tb">
+                        {nz(p) && <a href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}
+                        {bg(p) && <a href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
+                      </span>
+                    )}
+                  </span>
                 </li>
               ))}
             </ol>
           </section>
         ))}
         {undated.length > 0 && (
-          <section class="gen-century" aria-labelledby="gen-c0">
-            <h3 id="gen-c0">{G.undated}</h3>
-            <ol class="gen-names">{undated.map((p) => <li><a href={kbPath.scholar(locale, p.slug)}><strong>{shortName(p)}</strong></a>{p.died && <span class="muted"> · {p.died}</span>}{nz(p) && <a class="gen-nuzhat" href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}{bg(p) && <a class="gen-nuzhat" href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}</li>)}</ol>
+          <section class="gen-col" aria-labelledby="gen-c0">
+            <h3 class="gen-col-h" id="gen-c0">{G.undated}</h3>
+            <ol class="gen-names gen-names-ruled">
+              {undated.map((p) => (
+                <li>
+                  <a class="gen-name" href={kbPath.scholar(locale, p.slug)}>{shortName(p)}</a>
+                  <span class="gen-line">
+                    {p.died && <span class="gen-meta">{p.died}</span>}
+                    {(nz(p) || bg(p)) && (
+                      <span class="gen-tb">
+                        {nz(p) && <a href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}
+                        {bg(p) && <a href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
+                      </span>
+                    )}
+                  </span>
+                </li>
+              ))}
+            </ol>
           </section>
         )}
       </div>

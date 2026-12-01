@@ -10,6 +10,9 @@ import { kbPath } from "../../lib/kb";
 import { getLibrary, type Primer } from "@nahwi/content";
 import { kbBook } from "../../lib/kb";
 
+import ScienceTag from "../ScienceTag.astro";
+import { MADRASAS, levelCourses } from "../../config/madrasas";
+
 import levelIndexScript from "../../scripts/level-index.js?url";
 /**
  * A primer course (packages/content/primers/<id>.json): the first books of a madrasa path, such as al-Jurjānī's
@@ -31,6 +34,8 @@ const lib = p.library ? getLibrary(locale).find((b) => b.id === p.library) ?? kb
 // The search title: "<book> of al-Jurjānī: a course in Arabic grammar" for his primers, "<book>: a course in Arabic grammar" for the others.
 const title = fmt(p.author.includes("Jurjānī") || p.authorSlug === "jurjani" ? ui.primer.courseTitleJurjani : ui.primer.courseTitle, { book: p.title });
 const path = `/study/${p.id}/`;
+// The science of the book (its lane on the madrasa paths: sarf or nahw), shown as its Arabic tag.
+const subject = MADRASAS.flatMap((m) => m.levels.flatMap((lv) => levelCourses(lv))).find((c) => c.id === p.id && c.subject)?.subject;
 ---
 
 <BaseLayout
@@ -38,6 +43,7 @@ const path = `/study/${p.id}/`;
   description={p.summary}
   path={path}
   locale={locale}
+  wide
   jsonLd={[
     course(locale, place.d, `${p.title} – ${p.author}`, p.summary, `/${locale}${path}`, count),
     breadcrumbs([
@@ -50,7 +56,10 @@ const path = `/study/${p.id}/`;
   <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/study/`}>{ui.kb.nav.study}</a> / {p.title}</p>
 
   <header class="track-head primer-head">
-    <p class="eyebrow">{label}</p>
+    <div class="book-kicker-row">
+      <p class="eyebrow">{label}</p>
+      {subject && <ScienceTag science={subject} locale={locale} />}
+    </div>
     {locale !== "ar" && <p class="ar level-one-ar" lang="ar">{p.arabicTitle}</p>}
     <h1>{p.title} <span class="muted text-by">{p.author}</span></h1>
     <p class="lead">{p.summary}</p>

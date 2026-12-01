@@ -1,746 +1,607 @@
-/* ===== The study portal (phase 2 restyles it in Atlas: docs/redesign-atlas.md, B-Lesson): the madrasa paths and
-   levels, books and lessons, tiles, terms, tests and hearts, tikrar, the texts, diagrams, comments and moderation,
-   progress, the daily goal and reminder, the certificate. Moved here unchanged from the one global.css on 1 December
-   2026 ("Clear glass" before): its glass tokens are plain surfaces and hairlines now, its corners square. ===== */
+/* ===== The study portal in Atlas (phase 2, 1 December 2026; docs/redesign-atlas.md, design B-Lesson; docs/study.md):
+   the madrasa paths and levels, books and their lists of lessons, the lesson pages, terms, tests and hearts, tikrar,
+   the texts, diagrams, comments and moderation, progress, the daily goal and reminder, the certificate.
 
-/* Transliteration can be switched off by the reader (header button). */
+   The portal stands on the soft ground (--soft, global.css), its cards white with a hairline, square. Ink for the
+   structure, one blue for the current item and the main action; a 1px ink rule on top of a list, hairlines between its
+   rows. Numbers where the old house had rotated tiles (.tile is a square now: outlined, ink, or blue for the current).
+   Titles and the names of books, lessons and terms in Noto Kufi Arabic; long vocalised Arabic in the reader's face
+   (.ar). Colours only as tokens, logical properties only. ===== */
+
+/* Transliteration can be switched off by the reader (settings menu). */
 :root[data-translit="off"] .tr { display: none; }
 .translit-toggle span { font-family: var(--font-body); font-size: 1.15rem; font-weight: 700; line-height: 1; }
 .translit-toggle[aria-pressed="false"] span { text-decoration: line-through; text-decoration-thickness: 2px; opacity: 0.8; }
-.term-glossary { margin: -8px 0 16px; font-size: 0.9rem; }
-/* Tiles: the path markers */
-.tile-wrap { width: 52px; height: 52px; flex: none; display: grid; place-items: center; }
+
+/* The way on, with an arrow that points the way the page reads. */
+[dir="rtl"] .arrow { display: inline-block; transform: scaleX(-1); }
+/* An Arabic title on a line of its own stands at the start of the line, as the title above it does (B-Scholar), not
+   at its own right: the box is as wide as its text, and a box sits where the page's direction puts it. */
+:is(.lesson-title-ar, .level-one-ar, .text-title, .track-ar, .continue-ar, .level-dialog .ar) { width: fit-content; max-width: 100%; }
+
+/* ----- Numbers (the old rotated tiles): a square with a number or a letter in the title face ----- */
+.tile-wrap { flex: none; display: grid; place-items: center; min-width: 2.25rem; }
 .tile {
-  width: 36px; height: 36px; display: grid; place-items: center; transform: rotate(45deg);
-  border-radius: 8px; border: 2px solid var(--primary); background: var(--surface); color: var(--primary-ink);
-  font-weight: 700; font-size: 0.95rem;
+  display: grid; place-items: center; min-width: 2rem; height: 2rem; padding-inline: 5px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--ink); font-family: var(--font-head); font-weight: 600; font-size: 0.95rem; line-height: 1;
 }
-.tile > * { transform: rotate(-45deg); }
-.tile-filled { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
-.tile-current { width: 44px; height: 44px; background: var(--red-fill); border-color: var(--red-fill); color: var(--on-red); box-shadow: 0 0 0 5px var(--red-soft); font-family: var(--font-arabic); font-size: 1.05rem; }
+.tile > * { line-height: 1; }
+.tile-filled { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+.tile-current { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.tile-sub > span { font-size: 0.8rem; white-space: nowrap; }
 
-.path { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
-.path a { display: flex; align-items: center; gap: 12px; padding: 4px 10px 4px 0; border-radius: var(--radius-m); text-decoration: none; color: var(--ink); }
-.path a:hover { background: var(--primary-soft); }
+/* ----- A list of lessons or terms (.path; states set in the browser by settings-menu.js): an ink rule on top, a
+   hairline under each row; the number, the name, its Arabic, the stars. The current one (the page itself, or the next
+   to pass on a book's page) in the soft blue with a 3px blue rule at its start (B-Lesson). ----- */
+.path { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.path > li { border-bottom: 1px solid var(--hairline); }
+.path a {
+  display: flex; align-items: center; gap: 10px; min-height: 48px; padding-block: 8px; padding-inline: 9px 12px;
+  border-inline-start: 3px solid transparent; color: var(--ink); text-decoration: none;
+}
+.path a:hover { background: var(--soft); color: var(--ink); }
+.path .tile-wrap { min-width: 2rem; justify-items: start; }
+.path .tile { min-width: 0; height: auto; padding: 0; border: 0; background: none; color: var(--muted); font-size: 0.95rem; }
 .path .name { flex: 1; min-width: 0; }
-.path .name small { color: var(--muted); font-size: 0.88rem; }
-.path .ar { color: var(--primary-ink); font-size: 1.05rem; }
-/* Progress states, set per viewer in the browser (see BaseLayout) */
-.path a[data-state="done"] .tile { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
-.path a[data-state="current"] { background: var(--red-soft); }
-.path a[data-state="current"] .tile { background: var(--red-fill); border-color: var(--red-fill); color: var(--on-red); box-shadow: 0 0 0 4px var(--surface); }
-.path a[data-state="current"] .ar { color: var(--red-ink); }
-.path .state { display: none; font-size: 0.78rem; font-weight: 700; color: var(--red-ink); margin-inline-start: 6px; }
+.path .name strong { font-weight: 600; }
+.path .name small { color: var(--muted); font-size: 0.875rem; }
+.path .ar { font-family: var(--font-kufi); font-weight: 500; color: var(--muted); font-size: 1.05rem; line-height: 1.7; }
+.path .name .ar { margin-inline-start: 4px; }
+.path .state { display: none; margin-inline-start: 8px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); }
+.path a[data-state="done"] .tile { color: var(--ink); }
+.path a:is([data-state="current"], [aria-current="page"]) { background: var(--blue-soft); border-inline-start-color: var(--blue); }
+.path a:is([data-state="current"], [aria-current="page"]) .tile { color: var(--blue); }
+.path a:is([data-state="current"], [aria-current="page"]) :is(.name strong, .lesson-path-title) { font-weight: 700; }
 .path a[data-state="current"] .state { display: inline; }
-
+/* Locked: the muted ink (not opacity), with a small lock after the name. */
+.path a[data-state="locked"], .path a[data-state="locked"] :is(strong, small, span, p) { color: var(--muted); }
+.path a[data-state="locked"] :is(.name strong, .lesson-path-title)::after {
+  content: ""; display: inline-block; width: 11px; height: 11px; margin-inline-start: 6px; background: var(--muted); vertical-align: 0;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+/* Stars of a passed lesson: the blue from two stars (passed) on. */
+.stars { margin-inline-start: 8px; font-size: 0.8rem; letter-spacing: 1px; color: var(--muted); white-space: nowrap; }
+.stars[data-n="2"], .stars[data-n="3"] { color: var(--blue); }
 @media (max-width: 560px) {
   .path a { flex-wrap: wrap; row-gap: 0; }
-  .path .name { flex-basis: calc(100% - 64px); }
-  .path .ar { flex-basis: 100%; padding-inline-start: 64px; text-align: left; font-size: 0.98rem; line-height: 1.6; }
+  .path .name { flex-basis: calc(100% - 3rem); }
+  /* The Arabic of a term on a line of its own, under the name (.ar runs right to left itself, so the sides are named). */
+  .path a > .ar { flex-basis: 100%; font-size: 1rem; text-align: left; padding-left: calc(2rem + 10px); }
+  [dir="rtl"] .path a > .ar { text-align: right; padding-left: 0; padding-right: calc(2rem + 10px); }
 }
-/* Term page */
-.term-hero { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.term-hero .titles { flex: 1; min-width: 12rem; }
-.term-hero .translit { margin: 2px 0 0; color: var(--muted); font-style: italic; }
-.term-hero .ar { font-size: 2.3rem; font-weight: 700; color: var(--red-ink); line-height: 1.5; margin: 0; margin-inline-start: auto; }
-.definition { font-size: 1.2rem; line-height: 1.5; margin: 16px 0 12px; }
 
-.examples { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-.examples li { position: relative; background: var(--glass); border: 1px solid var(--glass-edge); border-radius: var(--radius-m); padding-block: 12px; padding-inline: 36px 18px; box-shadow: inset 0 1px 0 var(--glass-hi), 0 6px 18px var(--dg-shadow); }
-.examples .ar { display: block; font-size: 1.3rem; color: var(--ink); }
+/* ===== The study page (pages/[locale]/study/index.astro): the choice of a madrasa path, then its levels ===== */
+.study-head { margin: 8px 0 22px; }
+.study-head h1 { margin: 0 0 8px; font-size: clamp(1.9rem, 1.3rem + 2.4vw, 2.75rem); }
+.study-head .eyebrow .ar { margin-inline-start: 6px; font-size: 1.05rem; text-transform: none; letter-spacing: 0; }
+.study-head .lead { max-width: 46rem; margin: 0 0 16px; }
+.study-head .btn[hidden] { display: none; }
+.study-head .hero-actions { margin: 0; }
+/* The chosen madrasa path is the page's title; the three cards fold away behind "Change path" (scripts/study-levels.js). */
+.study-title-path { display: none; }
+.study-title-path .ar { margin-inline-start: 12px; font-family: var(--font-kufi); font-size: 0.62em; font-weight: 500; color: var(--muted); }
+@media (max-width: 600px) { .study-title-path .ar { display: block; width: fit-content; margin-inline-start: 0; } }
+html[data-madrasa="indian"] [data-title-path="indian"], html[data-madrasa="ottoman"] [data-title-path="ottoman"], html[data-madrasa="north-african"] [data-title-path="north-african"] { display: inline; }
+html[data-madrasa] .study-title-none, html[data-madrasa] .study-lead-none { display: none; }
+/* In Arabic the path's name is its Arabic name, and a lane's name is its science's tag: shown once. */
+html[lang="ar"] .study-title-path .ar, html[lang="ar"] .lane-head strong { display: none; }
+.study-change { display: none; margin: 0 0 18px; }
+html[data-madrasa] .study-change { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; }
+.study-change-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-size: 0.92rem; font-weight: 600; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.study-change-btn:hover, .study-change-btn[aria-expanded="true"] { color: var(--ink); }
+html[data-madrasa] .madrasas:not([data-open]) { display: none; }
+html[data-madrasa] .madrasas[data-open] { margin-bottom: 32px; }
 
-.next { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
-.next[hidden] { display: none; }
-.figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
-.figures .card { padding: 12px 14px; font-size: 0.92rem; border-radius: var(--radius-m); margin-top: 0; }
-.chapter { margin-top: 18px; }
-.chapter-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.chapter-head h2 { margin: 0; }
-.chapter-head .ar { color: var(--muted); font-size: 1rem; }
+/* The madrasa paths: three white cards, the photo in black and white beside the text; the chosen one with a blue rule
+   at its start and the kicker "Your path". */
+.madrasa-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+@media (min-width: 900px) { .madrasa-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.madrasa-card {
+  display: grid; grid-template-columns: minmax(0, 1fr) 36%; width: 100%; height: 100%; min-height: 300px; padding: 0; overflow: hidden;
+  text-align: start; font: inherit; cursor: pointer; background: var(--surface); color: var(--ink); border: 1px solid var(--hairline); border-radius: 0;
+}
+.madrasa-card:hover, .madrasa-card:focus-visible { border-color: var(--ink); }
+.madrasa-body { display: flex; flex-direction: column; gap: 6px; padding: 22px; min-width: 0; }
+.madrasa-card .ar { align-self: flex-start; font-family: var(--font-kufi); font-weight: 500; font-size: 1.25rem; color: var(--muted); line-height: 1.7; }
+.madrasa-name { font-family: var(--font-head); font-size: 1.25rem; font-weight: 700; line-height: 1.35; color: var(--ink); }
+.madrasa-trad { font-size: 0.875rem; font-weight: 600; color: var(--ink); }
+.madrasa-lead { font-size: 0.95rem; color: var(--ink-2); }
+.madrasa-place { margin-top: auto; padding-top: 12px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.madrasa-photo { position: relative; min-height: 160px; background: var(--soft); }
+.madrasa-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 899px) { .madrasa-card { grid-template-columns: 1fr; min-height: 0; } .madrasa-photo { grid-row: 1; height: 150px; } }
+.madrasa-chosen { display: none; font-size: 0.8125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--blue); }
+html[data-madrasa="indian"] [data-pick="indian"], html[data-madrasa="ottoman"] [data-pick="ottoman"], html[data-madrasa="north-african"] [data-pick="north-african"] { border-color: var(--blue); border-inline-start-width: 3px; }
+html[data-madrasa="indian"] [data-pick="indian"] .madrasa-chosen, html[data-madrasa="ottoman"] [data-pick="ottoman"] .madrasa-chosen, html[data-madrasa="north-african"] [data-pick="north-african"] .madrasa-chosen { display: block; }
+html:not([data-madrasa="indian"]) [data-path="indian"], html:not([data-madrasa="ottoman"]) [data-path="ottoman"], html:not([data-madrasa="north-african"]) [data-path="north-african"] { display: none; }
+html[data-madrasa] .madrasa-none { display: none; }
 
-/* Parts: the introduction, the conceptions and the assents */
-.part { margin-top: 36px; }
-.part-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 4px 0 6px; border-bottom: 2px solid var(--primary); }
-.part-titles { flex: 1; min-width: 14rem; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.part-head h2 { margin: 0; font-size: 1.45rem; }
-.part-label { color: var(--primary-ink); }
-.part-translit { white-space: nowrap; font-family: var(--font-body); font-weight: 400; font-style: italic; font-size: 1rem; color: var(--muted); }
-.part-ar { margin-inline-start: auto; font-size: 1.5rem; font-weight: 700; color: var(--primary-ink); }
-.part-head { cursor: pointer; }
-.part-progress { font-size: 0.85rem; font-weight: 700; }
-.part-toggle { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; border: 2px solid var(--line); background: var(--surface); color: var(--primary-ink); cursor: pointer; }
-.part-toggle:hover { border-color: var(--primary); background: var(--primary-soft); }
-.part-toggle svg { transition: transform 0.2s ease; }
-.part[data-open="false"] .part-toggle svg { transform: rotate(-90deg); }
-.part[data-open="false"] .part-head { border-bottom-color: var(--line); }
-.part-body[hidden] { display: none; }
-@media (prefers-reduced-motion: reduce) { .part-toggle svg { transition: none; } }
-.chapter-head h3 { margin: 0; font-size: 1.15rem; }
-.hero { position: relative; padding: 32px 0 12px; display: grid; gap: 14px; }
-.hero > * { position: relative; }
-.hero h1 { font-size: clamp(2.1rem, 5.5vw, 3.4rem); max-width: 17ch; line-height: 1.04; letter-spacing: -0.02em; hyphens: manual; }
-.hero h1 em { font-style: normal; color: var(--red); }
-.hero .lead { margin: 0; max-width: 44ch; color: var(--muted); }
-.hero .hero-ar { margin: 0; font-size: clamp(2.4rem, 7vw, 3.6rem); font-weight: 700; color: var(--ink); line-height: 1.3; text-align: left; }
+/* The levels: a level is its number and title, then its two lanes (sarf and nahw, each under its Arabic science tag),
+   each lane a column of book cards. The level the reader is on is one wide ink panel; the levels to come are short
+   quiet cards. */
+.levels { margin-top: 32px; }
+.levels > h2 { margin: 0 0 4px; font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem); }
+.level-list { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 14px; align-items: start; }
+@media (min-width: 900px) { .level-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.level-list li:has(> .level-card[data-state="current"]) { grid-column: 1 / -1; }
+.level-card {
+  display: flex; gap: 16px; align-items: flex-start; height: auto; padding: 18px 20px; background: var(--surface);
+  border: 1px solid var(--hairline); color: var(--ink); text-decoration: none;
+}
+a.level-card:hover { border-color: var(--ink); color: var(--ink); }
+a.level-card:hover .level-card-title { color: var(--blue); }
+.level-card .tile-wrap { margin-top: 2px; }
+.level-card .tile { min-width: 2.5rem; height: 2.5rem; font-size: 1.05rem; }
+.level-card-body { display: grid; gap: 4px; min-width: 0; flex: 1; }
+.level-card-title { font-family: var(--font-head); font-size: 1.15rem; font-weight: 700; line-height: 1.4; }
+.level-card-ar { justify-self: start; font-family: var(--font-kufi); font-weight: 500; font-size: 1.15rem; color: var(--muted); line-height: 1.7; }
+.level-card-lead { font-size: 0.95rem; color: var(--ink-2); }
+.level-card-meta { font-size: 0.875rem; font-weight: 600; }
+.level-card[data-state="done"] .tile { background: var(--surface); border-color: var(--ink); color: var(--ink); }
+.level-card[data-state="current"] { padding: 26px 28px; background: var(--deep); color: var(--on-deep); border-color: var(--deep); }
+.level-card[data-state="current"] :is(.level-card-title, .level-card-meta) { color: var(--on-deep); }
+.level-card[data-state="current"] .level-card-title { font-size: 1.45rem; }
+.level-card[data-state="current"] .level-card-lead { color: var(--on-deep-sub); max-width: 44rem; }
+.level-card[data-state="current"] .level-card-ar { color: var(--on-deep-accent); }
+.level-card[data-state="current"] .tile { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+a.level-card[data-state="current"]:hover { border-color: var(--on-deep-accent); }
+a.level-card[data-state="current"]:hover .level-card-title { color: var(--on-deep); text-decoration: underline; text-underline-offset: 4px; }
+/* A level that has not opened, or a book in preparation: one quiet line, its name and when it opens; what it holds
+   is in its window (study-levels.js). */
+:is(.level-card[data-state="locked"], .level-card[data-soon]) { padding-block: 12px; align-items: center; background: transparent; border-style: dashed; border-color: var(--line); }
+:is(.level-card[data-state="locked"], .level-card[data-soon]) :is(.level-card-title, .level-card-ar) { font-size: 1rem; }
+.level-card[data-state="locked"], .level-card[data-soon], :is(.level-card[data-state="locked"], .level-card[data-soon]) :is(strong, span, p, h2, h3) { color: var(--muted); }
+:is(.level-card[data-state="locked"], .level-card[data-soon]) .tile { background: transparent; color: var(--muted); border-style: dashed; border-color: var(--line); }
+:is(.level-card[data-state="locked"], .level-card[data-soon]) .level-card-lead { display: none; }
+.level-card[data-soon] { cursor: pointer; }
+/* A book in preparation has no number yet: its square keeps the place, empty and unseen. */
+.level-card .tile:has(> span:empty) { visibility: hidden; }
+html[lang="ar"] .level-card-ar, html[lang="ar"] .level-one-ar { display: none; }
+/* A level with two lanes: its heading (the number, the title, the Arabic, the lead), then a column per lane. */
+.level-list > li.level-block { grid-column: 1 / -1; display: grid; gap: 14px; margin-top: 18px; }
+.level-block-head { display: flex; gap: 16px; align-items: flex-start; padding-top: 14px; border-top: 1px solid var(--ink); }
+.level-block-head .tile { min-width: 2.5rem; height: 2.5rem; font-size: 1.05rem; }
+.level-block-head > div { display: grid; gap: 2px; min-width: 0; }
+.level-block-head :is(h3, p) { margin: 0; }
+.level-block-title { font-family: var(--font-head); font-size: 1.3rem; line-height: 1.4; }
+.level-block-head .level-card-lead { max-width: 46rem; margin-top: 4px; }
+.level-lanes { display: grid; gap: 18px; align-items: start; }
+@media (min-width: 760px) { .level-lanes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
+.lane { display: grid; gap: 10px; min-width: 0; }
+.lane-head { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.lane-head strong { font-family: var(--font-head); font-size: 1.05rem; font-weight: 700; color: var(--ink); }
+.lane-head .ar { font-family: var(--font-kufi); font-size: 1.05rem; color: var(--muted); }
+.lane-lead { flex-basis: 100%; font-size: 0.875rem; color: var(--muted); }
+.lane-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lane-none { margin: 0; padding: 12px 0; border-top: 1px solid var(--hairline); font-size: 0.92rem; }
+.lane .level-card[data-state="current"] { padding: 22px 22px; }
+.lane .level-card[data-state="current"] .level-card-title { font-size: 1.3rem; }
+html[lang="ar"] .lane-head .ar { display: none; }
+/* The window of a locked level (study-levels.js). */
+.level-dialog { width: min(32rem, calc(100vw - 32px)); margin: auto; padding: 24px 24px 20px; border: 1px solid var(--line); border-top: 2px solid var(--ink); border-radius: 0; background: var(--surface); color: var(--ink); box-shadow: var(--shadow-pop); }
+.level-dialog::backdrop { background: var(--scrim); }
+.level-dialog h2 { margin: 6px 0 2px; font-size: 1.4rem; }
+.level-dialog .ar { font-family: var(--font-kufi); font-size: 1.25rem; color: var(--muted); margin: 0 0 10px; }
+.level-dialog p { margin: 0 0 8px; }
+.level-dialog .hero-actions { margin-top: 14px; }
+
+/* ===== A book's page (components/study/PrimerBook, TermsBook, TrackLevel): its head, then its parts and lessons ===== */
+.track-head, .primer-head { max-width: 52rem; margin: 4px 0 28px; }
+/* The kicker and the science of the book (or lesson) as its Arabic tag, on one line. */
+.book-kicker-row, .lesson-kicker-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.book-kicker-row .eyebrow, .lesson-kicker-row .kicker { margin: 0; }
+.track-head .lead { max-width: 60ch; margin: 10px 0 14px; }
+.track-head h1 { margin: 2px 0 0; }
+.text-by { display: inline-block; font-family: var(--font-body); font-size: 0.55em; font-weight: 400; color: var(--muted); }
+.level-one-ar { margin: 6px 0 2px; font-family: var(--font-kufi); font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 600; line-height: 1.6; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
-.hero-facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 6px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 0.92rem; }
-.hero-facts strong { color: var(--ink); }
+.track-head .source-line + .hero-actions { margin-top: 16px; }
+/* The facts under a book's head as figures: an ink rule on top, the number big in the title face. */
+.hero-facts { display: flex; flex-wrap: wrap; gap: 0 40px; margin: 20px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--hairline); color: var(--muted); font-size: 0.875rem; }
+.hero-facts li { padding: 12px 0; display: flex; flex-direction: column; justify-content: flex-end; }
+.hero-facts strong { display: block; font-family: var(--font-head); font-size: 1.75rem; font-weight: 700; line-height: 1.4; color: var(--ink); font-variant-numeric: tabular-nums; }
+.hero-facts a { font-weight: 600; text-decoration: none; }
+.hero-facts a:hover { text-decoration: underline; }
+.track-locked { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-top: 14px; border-inline-start: 3px solid var(--ink); }
+.track-locked[hidden] { display: none; }
+.track-locked p { display: flex; gap: 8px; align-items: baseline; }
+.badge + .cert-link, .cert-link + .cert-link { margin-inline-start: 12px; }
+.cert-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 0.92rem; font-weight: 600; text-decoration: none; }
+.cert-link:hover { text-decoration: underline; }
+/* The parts of a book side by side, each a white card: its kicker, its title and Arabic, its lessons. */
+.track-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); align-items: start; }
+.track-grid > .card + .card { margin-top: 0; }
+.track-card h2 { margin: 4px 0 0; font-size: 1.3rem; }
+.track-ar { margin: 2px 0 12px; font-family: var(--font-kufi); font-size: 1.3rem; font-weight: 500; color: var(--muted); line-height: 1.7; }
+.track-card .muted { margin: 0 0 12px; }
+.track-path { margin-top: 12px; }
+.track-full { margin: 12px 0 0; }
+html[data-level-locked] .track-path, html[data-level-locked] .track-full { display: none; }
+.primer-edition { margin-top: 18px; }
+.primer-edition h2 { font-size: 1.3rem; }
 
-.home-grid { display: grid; gap: 22px; margin-top: 22px; }
+/* Al-Mabadi (TermsBook): its parts and chapters fold (components/BookStructure.astro, scripts/book-structure.js). */
+.home-grid { display: grid; gap: 24px; margin-top: 22px; }
 @media (min-width: 960px) {
   .home-grid { grid-template-columns: minmax(0, 1fr) 20rem; align-items: start; }
-  .home-aside { position: sticky; top: 16px; }
+  .home-aside { position: sticky; top: 132px; }
+  html[data-app="ios"] .home-aside { top: calc(132px + env(safe-area-inset-top, 0px)); }
 }
 .home-aside { display: grid; gap: 14px; }
 .home-aside .card + .card { margin-top: 0; }
-.home-aside h2 { font-size: 1.15rem; margin: 4px 0 6px; }
+.home-aside h2 { font-size: 1.2rem; margin: 4px 0 6px; }
 .home-aside p { margin: 0 0 12px; }
-.continue-ar { font-size: 1.6rem; font-weight: 700; color: var(--red-ink); margin: 0; }
+.continue-ar { margin: 0; font-family: var(--font-kufi); font-size: 1.5rem; font-weight: 600; line-height: 1.7; }
 .home-grid .part:first-child { margin-top: 0; }
-
-/* The matn */
-.text-head { margin-bottom: 18px; }
-.text-title { margin: 0; font-size: 2.6rem; font-weight: 700; color: var(--primary-ink); text-align: left; }
-.matn-section h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-.matn-seg { position: relative; padding-top: 18px; }
-.seg-no { position: absolute; top: 14px; inset-inline-start: 18px; font-size: 0.8rem; font-weight: 700; color: var(--muted); text-decoration: none; }
-.seg-ar { font-size: clamp(1.2rem, 1rem + 1.2vw, 1.6rem); line-height: 2; margin: 8px 0 10px; text-align: right; }
-.seg-en { margin: 0 0 12px; }
-.text-ref { display: grid; gap: 2px; padding: 10px 0; border-top: 1px solid var(--line); text-decoration: none; color: var(--ink); }
-.text-ref:first-of-type { border-top: 0; }
-.text-ref .ar { font-size: clamp(1.05rem, 0.95rem + 0.6vw, 1.25rem); text-align: right; }
-/* Practice */
-.practice-list { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 12px; }
-.practice-link { display: flex; align-items: center; justify-content: space-between; gap: 12px; text-decoration: none; color: var(--ink); }
-.practice-link:hover { border-color: var(--primary); }
-.practice-link[data-state="done"] { border-color: var(--good); }
-.practice-titles { display: grid; gap: 2px; }
-.practice-link .ar { font-size: 1.1rem; color: var(--primary-ink); }
-.practice-head h1 .ar { font-size: 0.6em; color: var(--primary-ink); margin-inline-start: 8px; white-space: nowrap; }
-.practice-head .muted { margin-top: 4px; }
-.quiz { list-style: none; padding: 0; margin: 20px 0 0; }
-.quiz .question + .question { margin-top: 14px; }
-.question[data-state="right"] { border-color: var(--good); }
-.question[data-state="wrong"] { border-color: var(--bad); }
-.q-prompt { font-size: 1.08rem; font-weight: 700; margin: 6px 0 0; }
-.q-ar { font-size: 1.3rem; margin: 8px 0 0; color: var(--primary-ink); }
-.options { display: grid; gap: 8px; margin-top: 14px; }
-.option { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 10px 14px; border: 1.5px solid var(--line); border-radius: var(--radius-m); background: var(--surface); color: var(--ink); font: inherit; text-align: start; cursor: pointer; }
-.option:hover:not(:disabled) { border-color: var(--primary); background: var(--primary-soft); }
-.option:disabled { cursor: default; }
-.option-key { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 6px; transform: rotate(45deg); border: 1.5px solid var(--line); font-size: 0.8rem; font-weight: 700; color: var(--muted); }
-.option-key > span { transform: rotate(-45deg); line-height: 1; }
-.option[data-state="right"] { border-color: var(--good); background: var(--good-soft); }
-.option[data-state="right"] .option-key { background: var(--good); border-color: var(--good); color: var(--surface); }
-.option[data-state="wrong"] { border-color: var(--bad); background: var(--bad-soft); }
-.option[data-state="wrong"] .option-key { background: var(--bad); border-color: var(--bad); color: var(--on-red); }
-.option:disabled:not([data-state]) { opacity: 0.6; }
-.feedback { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
-.feedback p { margin: 0 0 6px; }
-.verdict { font-weight: 700; }
-.question[data-state="right"] .verdict { color: var(--good); }
-.question[data-state="wrong"] .verdict { color: var(--bad); }
-.practice-end { margin-top: 20px; }
-.chapter-practice { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; font-weight: 700; text-decoration: none; color: var(--primary-ink); }
-.chapter-practice::before { content: ""; width: 10px; height: 10px; transform: rotate(45deg); border: 2px solid var(--primary); border-radius: 2px; }
-
-.seg-page { margin: 4px 0 0; font-size: 0.8rem; }
-.text-head .badges { margin-top: 10px; }
-/* Part complete */
-.complete { text-align: center; padding: 32px 22px; }
-.complete-tile { display: inline-grid; margin-bottom: 16px; }
-.complete-tile .tile { width: 56px; height: 56px; font-size: 1.4rem; box-shadow: 0 0 0 6px var(--primary-soft); }
-.complete h1 { margin: 6px 0 8px; }
-.complete h1 .ar { display: block; font-size: 0.7em; color: var(--primary-ink); margin-top: 4px; }
-.complete-missing, .complete-second { margin-top: 4px; max-width: 52ch; margin-inline: auto; }
-.complete-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 22px; }
-.complete-practice { display: flex; }
-@media (max-width: 720px) { .complete-actions .btn { width: 100%; } }
+.part { margin-top: 32px; }
+.part-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--ink); cursor: pointer; }
+.part-titles { flex: 1; min-width: 14rem; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.part-head h2 { margin: 0; font-size: 1.4rem; }
+.part-head .tile { font-family: var(--font-head); }
+.part-translit { white-space: nowrap; font-family: var(--font-body); font-weight: 400; font-style: italic; font-size: 0.95rem; color: var(--muted); }
+.part-ar { font-family: var(--font-kufi); font-size: 1.35rem; font-weight: 600; color: var(--muted); line-height: 1.6; }
+.part-progress { font-size: 0.85rem; font-weight: 600; }
+.part-toggle { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 0; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.part-toggle:hover { border-color: var(--ink); }
+.part-toggle svg { transition: transform 0.2s ease; }
+.part[data-open="false"] .part-toggle svg { transform: rotate(-90deg); }
+.part[data-open="false"] .part-head { border-top-color: var(--line); }
+.part-body[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .part-toggle svg, .fold-card > summary::after { transition: none; } }
+.chapter { margin-top: 18px; }
+.chapter-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; cursor: pointer; }
+.chapter-head h2, .chapter-head h3 { margin: 0; }
+.chapter-head h3 { flex: 1; min-width: 12rem; font-size: 1.15rem; }
+.chapter-head .ar { font-family: var(--font-kufi); color: var(--muted); font-size: 1.05rem; }
+.chapter-toggle { width: 44px; height: 44px; }
+.chapter[data-open="false"] .chapter-toggle svg { transform: rotate(-90deg); }
+.chapter[data-open="false"] { padding-bottom: 14px; }
+.chapter-body[hidden] { display: none; }
+.chapter[data-open="true"] .chapter-body { margin-top: 12px; }
+/* Opened parts and chapters sit straight on the page: no card behind the list of terms, a hairline between chapters. */
+.part .chapter.card { background: transparent; border-color: transparent; padding-inline: 0; }
+.part .chapter.card + .chapter.card { border-top: 1px solid var(--hairline); }
+.chapter-practice { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; font-weight: 600; text-decoration: none; color: var(--blue); }
+.chapter-practice::before { content: ""; width: 8px; height: 8px; background: var(--blue); }
+.chapter-practice:hover { text-decoration: underline; }
+/* Open or close every part and chapter at once (components/FoldAll.astro). */
+.fold-all-row { display: flex; justify-content: flex-end; margin: 6px 0 -16px; }
+.fold-all { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--ink); font: inherit; font-size: 0.875rem; font-weight: 600; cursor: pointer; }
+.fold-all:hover { border-color: var(--ink); }
+/* In Arabic the part and chapter titles are already Arabic: show them once. */
+html[lang="ar"] .part-ar, html[lang="ar"] .chapter-head > .ar { display: none; }
 @media (max-width: 720px) {
   .part-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "tile titles toggle" "tile ar progress"; column-gap: 12px; row-gap: 2px; align-items: center; }
   .part-head > .tile-wrap { grid-area: tile; }
   .part-head > .part-titles { grid-area: titles; min-width: 0; }
   .part-head > .part-toggle { grid-area: toggle; }
-  .part-head > .part-ar { grid-area: ar; margin: 0; font-size: 1.25rem; text-align: start; }
+  .part-head > .part-ar { grid-area: ar; justify-self: start; margin: 0; font-size: 1.2rem; }
   .part-head > .part-progress { grid-area: progress; justify-self: center; }
   .part-head h2 { font-size: 1.2rem; }
   .part-head .part-translit { display: none; }
   .part-head .part-titles { gap: 8px; flex-wrap: nowrap; }
 }
-/* Diagrams, in "Clear glass": a faint tinted pane with a red glow in one corner; shapes are frosted (a translucent
-   fill, a hairline edge and a soft shadow), the focus is red with a red glow. Labels stay at least 13px. */
-.diagram { margin: 0; padding: 22px clamp(12px, 3vw, 24px) 16px; border-radius: var(--radius-l); border: 1px solid var(--hairline);
-  background: radial-gradient(120% 90% at 100% 0%, var(--bg-glow), transparent 60%), var(--dg-frame); box-shadow: inset 0 1px 0 var(--glass-hi); }
-.diagram .dg { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; overflow: visible; font-family: var(--font-body); }
-.diagram figcaption { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--hairline); color: var(--muted); font-size: 0.93rem; line-height: 1.55; }
-.dg .fill { fill: var(--dg-fill); stroke: var(--dg-stroke); stroke-width: 1.5; filter: drop-shadow(0 4px 10px var(--dg-shadow)); }
-.dg .half { fill-opacity: 0.6; }
-.dg .focus { fill: var(--dg-focus); stroke: var(--red); stroke-width: 2; filter: drop-shadow(0 6px 14px var(--red-glow)); }
-.dg .focus.nostroke { stroke: none; filter: none; }
-.dg .ln { fill: none; stroke: var(--dg-line); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.dg .ln-focus { fill: none; stroke: var(--red); stroke-width: 2.5; stroke-linecap: round; }
-.dg .dash { stroke-dasharray: 6 6; }
-.dg .dot { fill: var(--dg-dot); }
-.dg .dot-red { fill: var(--red); }
-.dg .bg { fill: var(--dg-bg); }
-.dg .t { fill: var(--ink); font-size: 15px; }
-.dg .tm { fill: var(--muted); font-size: 13px; }
-.dg .ts { fill: var(--ink); font-size: 13px; }
-.dg .tb { font-weight: 700; }
-.dg .tf { fill: var(--red-ink); }
-.dg .ta { font-family: var(--font-arabic); font-size: 15px; }
-.dg .dim { opacity: 0.38; }
-.dg .redchip { fill: var(--red-fill); }
-.dg .onred { fill: var(--on-red); }
-.dg .dashed-box { stroke-dasharray: 5 5; }
-.part-head .tile { font-family: var(--font-head); }
-/* Chapters fold inside their part */
-.chapter-head { align-items: center; cursor: pointer; }
-.chapter-head h3 { flex: 1; min-width: 12rem; }
-.chapter-toggle { width: 34px; height: 34px; border-radius: 9px; }
-.chapter[data-open="false"] .chapter-toggle svg { transform: rotate(-90deg); }
-.chapter[data-open="false"] { padding-bottom: 16px; }
-.chapter-body[hidden] { display: none; }
-.chapter[data-open="true"] .chapter-body { margin-top: 12px; }
 
-/* Opened parts and chapters sit straight on the page: no card behind the list of terms. */
-.part .chapter.card { background: transparent; border-color: transparent; box-shadow: none; padding-left: 0; padding-right: 0; }
-.part .chapter.card + .chapter.card { border-top: 1px solid var(--line); border-radius: 0; }
-/* The text, in parts and chapters that fold like the home page */
-.text-title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.text-part { margin-top: 32px; }
-.text-part > summary, .text-chapter > summary { list-style: none; cursor: pointer; }
-.text-part > summary::-webkit-details-marker, .text-chapter > summary::-webkit-details-marker { display: none; }
-.text-part > summary h2 { margin: 0; font-size: 1.45rem; }
-.text-part:not([open]) > summary { border-bottom-color: var(--line); }
-.text-part:not([open]) > summary .part-toggle svg, .text-chapter:not([open]) > summary .part-toggle svg { transform: rotate(-90deg); }
-.text-chapter { margin-top: 20px; }
-.text-chapter > summary { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 6px 0; border-bottom: 1px solid var(--line); }
-.text-chapter > summary h3 { margin: 0; flex: 1; min-width: 12rem; font-size: 1.15rem; }
-.text-chapter > summary .ar { color: var(--muted); }
-.text-chapter-body { display: grid; gap: 14px; margin-top: 14px; }
-.text-chapter-body .card + .card { margin-top: 0; }
-.text-part > summary:focus-visible, .text-chapter > summary:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; border-radius: 6px; }
-/* Right-to-left (ar, ur, fa). Layout flips by itself through flex, grid and
-   logical properties; these are the few places that name a side. */
-[dir="rtl"] .hero .hero-ar, [dir="rtl"] .text-title, [dir="rtl"] .path .ar { text-align: right; }
-[dir="rtl"] .seg-ar, [dir="rtl"] .text-ref .ar { text-align: right; }
-[dir="rtl"] .part[data-open="false"] .part-toggle svg,
-[dir="rtl"] .chapter[data-open="false"] .chapter-toggle svg,
-[dir="rtl"] .text-part:not([open]) > summary .part-toggle svg,
-[dir="rtl"] .text-chapter:not([open]) > summary .part-toggle svg { transform: rotate(90deg); }
-[dir="rtl"] .tr, [dir="rtl"] [lang^="en"] { unicode-bidi: isolate; }
-/* Diagrams keep their drawn geometry in every language: text-anchor start/end
-   would otherwise swap sides in right-to-left pages. Arabic-script labels still
-   run right to left within themselves. */
-[dir="rtl"] svg.dg { direction: ltr; }
-[dir="rtl"] svg.dg text { unicode-bidi: plaintext; }
-/* Step by step: locked terms, stars, the test on a term page */
-.lock-note { display: none; }
+/* ===== A lesson (components/study/LessonFrame.astro; design B-Lesson) ===== */
+/* The bar under the site header: the way back at the start, how far the lesson stands at the end. White across the
+   whole width (a shadow paints the sides, so nothing overflows), a hairline under it. */
+.lesson-bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin: -24px 0 24px; padding-block: 12px;
+  background: var(--ground); box-shadow: 0 0 0 100vmax var(--ground), 0 1px 0 100vmax var(--hairline); clip-path: inset(0 -100vmax -1px);
+  font-size: 0.875rem;
+}
+.lesson-crumbs { flex: 1 1 20rem; min-width: 0; margin: 0; color: var(--muted); }
+.lesson-crumbs a { color: var(--muted); }
+.lesson-crumbs a:hover { color: var(--blue); }
+.lesson-crumbs strong, .lesson-crumbs strong a { color: var(--ink); font-weight: 600; }
+.lesson-count { display: flex; align-items: center; gap: 12px; margin: 0; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lesson-meter { -webkit-appearance: none; appearance: none; display: block; width: 140px; height: 6px; border: 0; background: var(--hairline); color: var(--blue); }
+.lesson-meter::-webkit-progress-bar { background: var(--hairline); }
+.lesson-meter::-webkit-progress-value { background: var(--blue); }
+.lesson-meter::-moz-progress-bar { background: var(--blue); }
+
+/* The columns: the lessons of the book | the lesson | its terms and tikrar. Spacing by margins, not gaps, so a note
+   that is not shown leaves no room. */
+.lesson-layout { display: flex; flex-direction: column; }
+.lesson-notes > *, .lesson-col, .lesson-aside > * { margin: 0 0 20px; }
+.lesson-col { display: grid; gap: 20px; min-width: 0; }
+.lesson-col > * { margin: 0; min-width: 0; }
+.lesson-col > .card + .card, .lesson-notes > .card + .card { margin-top: 0; }
+/* The lesson, its aside and what follows each stand in a .lockable of their own, which has no box. */
+.lesson-layout > .lockable { display: contents; }
+.lesson-aside { display: contents; }
+.lesson-notes { order: 0; }
+.lesson-main { order: 1; }
+.lesson-terms { order: 2; }
+.lesson-more { order: 3; }
+.lesson-tikrar { order: 4; }
+.lesson-nav { order: 5; }
+@media (min-width: 760px) {
+  .lesson-layout { display: grid; grid-template-columns: minmax(0, 1fr) 16rem; grid-template-areas: "notes aside" "main aside" "more aside" "nav aside"; grid-template-rows: auto auto auto 1fr; column-gap: 24px; align-items: start; }
+  .lesson-notes { grid-area: notes; }
+  .lesson-main { grid-area: main; }
+  .lesson-more { grid-area: more; }
+  .lesson-nav { grid-area: nav; }
+  .lesson-aside { grid-area: aside; display: block; }
+}
+@media (min-width: 1100px) {
+  .lesson-layout { grid-template-columns: 15rem minmax(0, 1fr) 17rem; grid-template-areas: "nav notes aside" "nav main aside" "nav more aside"; grid-template-rows: auto auto 1fr; }
+}
+/* The cards of a lesson: white on the soft ground, a hairline, more room than a plain card (B-Lesson). */
+.lesson-col > .card { padding: clamp(20px, 3vw, 28px) clamp(18px, 3vw, 32px); }
+.lesson-col h2 { margin: 0 0 10px; font-size: 1.375rem; }
+/* A small label in capitals above a part of a card or a box ("The text", "Terms in this lesson"). */
+.lesson-label { margin: 0 0 10px; font-family: var(--font-body); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lesson-col h2.lesson-label { margin: 0 0 10px; font-size: 0.8125rem; }
+/* The head: "Lesson 1", the title, its Arabic, where it stands in the book; then the text of the book itself. */
+.lesson-head h1 { margin: 6px 0 4px; font-size: clamp(1.6rem, 1.25rem + 1.3vw, 2.125rem); line-height: 1.3; hyphens: manual; }
+html[lang="ar"] .lesson-head h1 { line-height: 1.6; }
+.lesson-title-ar { margin: 0; font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.65rem); color: var(--ink); }
+.lesson-meta { margin: 6px 0 0; font-size: 0.95rem; }
+.lesson-head .badge-reviewed { margin: 10px 0 0; }
+.lesson-head .source-line { margin-top: 12px; }
+.lesson-text { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--hairline); }
+.lesson-text .seg-ar, .lesson-text .primer-verses { margin: 4px 0 8px; font-size: clamp(1.45rem, 1.1rem + 1.3vw, 2.125rem); line-height: 1.95; }
+.lesson-text .primer-verse { font-size: inherit; }
+.lesson-text-foot { display: grid; gap: 8px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--hairline); }
+.lesson-edition { margin: 0; font-size: 0.85rem; }
+.lesson-text-foot .trlang-line { margin: 0; }
+.lesson-text-all { margin: 0; }
+.lesson-matn + .lesson-matn { margin-top: 10px; padding-top: 12px; border-top: 1px solid var(--hairline); }
+.lesson-matn .seg-page { display: inline-block; }
+.lesson-block + .lesson-block { border-top: 1px solid var(--hairline); padding-top: 10px; margin-top: 10px; }
+/* The explanation, a card that folds (open from the start): its heading is the summary, with a chevron. */
+.fold-card > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
+.fold-card > summary::-webkit-details-marker { display: none; }
+.fold-card > summary h2 { margin: 0; }
+.fold-card > summary::after { content: ""; width: 9px; height: 9px; flex: none; border-inline-end: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); margin: -4px 6px 0; transition: transform 0.15s; }
+.fold-card:not([open]) > summary::after { transform: rotate(-45deg); margin-top: 2px; }
+[dir="rtl"] .fold-card:not([open]) > summary::after { transform: rotate(135deg); }
+.fold-card[open] > summary { margin-bottom: 12px; }
+.primer-body p { line-height: 1.75; }
+/* An example under the paragraph it belongs to: a bordered box, the Arabic large in the reader's face (B-Lesson's
+   "word by word"). */
+.primer-example { margin: 0 0 18px; padding: 12px 16px; border: 1px solid var(--line); background: var(--surface); }
+.primer-example .ar { margin: 0; font-size: 1.6rem; line-height: 1.85; }
+.primer-example .muted { margin: 2px 0 0; font-size: 0.92rem; }
+.primer-body .diagram { margin: 12px 0 24px; }
+.primer-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 4px 0 8px; }
+.primer-tools .seg-page { margin: 0; }
+/* The aside: the terms of the lesson (the transliteration, the Arabic in Kufi, the meaning) and the tikrar box. */
+.lesson-box { padding: 18px; background: var(--surface); border: 1px solid var(--hairline); }
+.term-rows { margin: 0; }
+.term-rows > div { padding: 9px 0; border-bottom: 1px solid var(--hairline); }
+.term-rows > div:first-child { border-top: 1px solid var(--ink); }
+.term-rows dt { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px; }
+.term-rows dt i { font-weight: 600; color: var(--ink); }
+.term-rows dt .kufi { font-size: 1.2rem; font-weight: 600; line-height: 1.7; }
+.term-rows dd { margin: 2px 0 0; font-size: 0.9rem; line-height: 1.5; color: var(--ink-2); }
+.lesson-box.panel-deep { background: var(--deep); border-color: var(--deep); color: var(--on-deep); }
+.lesson-tikrar .kicker { color: var(--on-deep-accent); letter-spacing: 0.08em; }
+.lesson-tikrar p { margin: 6px 0 10px; font-size: 0.95rem; color: var(--on-deep); }
+.lesson-tikrar .more-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--on-deep); text-decoration: underline; text-underline-offset: 3px; }
+.lesson-tikrar .more-link:hover { color: var(--on-deep-accent); }
+/* The lessons of the book: the current part open, the other parts one link each. */
+.lesson-nav { padding: 16px 0 8px; font-size: 0.92rem; }
+.lesson-nav > .lesson-label { margin-inline: 16px; }
+.lesson-nav-part { margin: 14px 16px 6px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lesson-nav .lesson-label + .lesson-nav-part { margin-top: 4px; }
+.lesson-path { border-top: 0; }
+.lesson-path > li { border-bottom: 0; }
+.lesson-path a { min-height: 44px; padding-block: 8px; padding-inline: 13px 16px; gap: 8px; align-items: flex-start; color: var(--ink-2); line-height: 1.45; }
+.lesson-path .tile-wrap { min-width: 1.5rem; padding-top: 2px; }
+.lesson-path .tile { font-size: 0.85rem; }
+.lesson-path .stars { display: block; margin: 2px 0 0; }
+.lesson-path .stars[hidden] { display: none; }
+.lesson-path a[aria-current="page"] { color: var(--ink); }
+.lesson-path a[aria-current="page"] .lesson-path-title { font-weight: 600; }
+/* In the list at the side the page itself is the current one; the next lesson to pass, if another, only gets its
+   number in blue. */
+.lesson-path a[data-state="current"]:not([aria-current]) { background: none; border-inline-start-color: transparent; }
+.lesson-path a[data-state="current"]:not([aria-current]) .lesson-path-title { font-weight: 400; }
+.lesson-nav-other { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 44px; padding: 8px 16px; border-top: 1px solid var(--hairline); color: var(--ink-2); text-decoration: none; font-size: 0.875rem; }
+.lesson-nav-other:hover { background: var(--soft); color: var(--ink); }
+.lesson-nav-all { display: flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 6px; padding: 8px 16px 4px; border-top: 1px solid var(--hairline); font-size: 0.875rem; }
+/* The way on: back outlined, on in blue once the test is passed (B-Lesson). */
+.lesson-pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+/* With no lesson before it and the way on still closed, the row is not there at all. */
+.lesson-pager:not(:has(> *)), :is(html:not([data-passed]), html[data-preview]) .lesson-pager:not(:has(> .lesson-prev)) { display: none; }
+.lesson-next { margin-inline-start: auto; }
+.lesson-done .hero-actions { margin-top: 14px; }
+/* Exercises in writing, each with its model answer behind a fold. */
+.task-list { margin: 8px 0 0; padding-inline-start: 22px; display: grid; gap: 16px; }
+.task-list > li { padding-inline-start: 4px; }
+.task-list > li::marker { font-family: var(--font-head); font-weight: 700; color: var(--ink); }
+.task-prompt { margin: 0 0 4px; }
+.task-ar { margin: 2px 0 6px; font-size: 1.45rem; line-height: 1.9; }
+.task-answer summary { display: flex; align-items: center; min-height: 44px; width: max-content; max-width: 100%; cursor: pointer; font-weight: 600; color: var(--blue); font-size: 0.92rem; }
+.task-answer p { margin: 4px 0 0; padding: 10px 14px; border-inline-start: 3px solid var(--line); background: var(--soft); white-space: pre-line; }
+@media (max-width: 759px) {
+  .lesson-bar { margin-bottom: 18px; padding-block: 10px; }
+  .lesson-meter { width: 96px; }
+  .lesson-pager .btn { flex: 1 1 100%; }
+  .lesson-next { margin-inline-start: 0; }
+}
+
+/* ===== A term of al-Mabadi (pages/[locale]/terms/[slug].astro): the current card, the term's head ===== */
+.card-current > .eyebrow { margin-bottom: 8px; }
+.term-hero { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.term-hero .titles { flex: 1; min-width: 12rem; }
+.term-hero .translit { margin: 2px 0 0; color: var(--muted); font-style: italic; }
+.term-hero .ar { margin: 0; font-family: var(--font-kufi); font-size: 2.2rem; font-weight: 600; color: var(--ink); line-height: 1.6; }
+.term-hero .tile-current { min-width: 2.75rem; height: 2.75rem; font-family: var(--font-kufi); font-size: 1.2rem; }
+.term-glossary { margin: -8px 0 16px; font-size: 0.9rem; }
+.definition { font-size: 1.2rem; line-height: 1.55; margin: 16px 0 12px; }
+/* Examples of a term: rows under an ink rule, the Arabic large. */
+.examples { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--ink); }
+.examples li { padding: 12px 0; border-bottom: 1px solid var(--hairline); }
+.examples .ar { display: block; font-size: 1.4rem; color: var(--ink); }
+.next { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.next[hidden] { display: none; }
+.text-ref { display: grid; gap: 2px; padding: 10px 0; border-top: 1px solid var(--hairline); text-decoration: none; color: var(--ink); }
+.text-ref:first-of-type { border-top: 0; }
+.text-ref .ar { font-size: clamp(1.05rem, 0.95rem + 0.6vw, 1.25rem); text-align: right; }
+.figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.figures .card { padding: 12px 14px; font-size: 0.92rem; margin-top: 0; }
+
+/* ===== Locks and previews ===== */
+.lock-note { display: none; border-inline-start: 3px solid var(--ink); }
 html[data-locked]:not([data-locked="access"]) .lock-note { display: block; }
 html:is([data-locked="term"], [data-locked="access"]) .lockable { display: none; }
-/* The lock note names the page with a heading (role, level 1) in place of the title it hides; the page keeps one h1 tag, in the card under it. */
-.lock-note .lock-title { font-family: var(--font-head); font-weight: 700; line-height: 1.15; margin: 6px 0 10px; font-size: clamp(1.8rem, 6vw, 2.4rem); letter-spacing: -0.01em; overflow-wrap: break-word; hyphens: auto; }
+/* The lock note names the page with a heading (role, level 1) in place of the title it hides. */
+.lock-note .lock-title { font-family: var(--font-head); font-weight: 700; line-height: 1.3; margin: 6px 0 10px; font-size: clamp(1.7rem, 5vw, 2.25rem); overflow-wrap: break-word; hyphens: auto; }
 .lock-glyph { display: inline-block; width: 12px; height: 12px; margin-inline-end: 6px; vertical-align: -1px; background: currentColor;
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z'/%3E%3C/svg%3E") center / contain no-repeat; }
 html:not([data-passed]) [data-gated] { display: none; }
-/* Locked items are greyed with the muted ink, not with opacity, so their text keeps a readable contrast in both themes. */
-.path a[data-state="locked"], .path a[data-state="locked"] :is(strong, small, span, p) { color: var(--muted); }
-.path a[data-state="locked"] .tile { opacity: 0.55; }
-.path a[data-state="locked"] .tile { border-style: dashed; }
-.path a[data-state="locked"] .name strong::after { content: ""; display: inline-block; width: 11px; height: 11px; margin-inline-start: 6px; background: var(--muted); vertical-align: 0;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z'/%3E%3C/svg%3E") center / contain no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z'/%3E%3C/svg%3E") center / contain no-repeat; }
-.stars { margin-inline-start: 6px; font-size: 0.8rem; letter-spacing: 1px; color: var(--muted); white-space: nowrap; }
-.stars[data-n="2"], .stars[data-n="3"] { color: var(--red-ink); }
-.term-quiz .quiz { margin-top: 14px; }
-.term-quiz .question { padding: 14px 0; border-top: 1px solid var(--line); }
-.term-quiz .question:first-child { border-top: 0; padding-top: 4px; }
-.quiz-best { font-size: 0.9rem; }
-.quiz-result { margin-top: 12px; padding: 16px; border-radius: var(--radius-m); background: var(--primary-soft); text-align: center; }
-.quiz-result[data-state="pass"] { background: var(--red-soft, var(--primary-soft)); }
-.quiz-result .hero-actions { justify-content: center; margin: 12px 0 0; }
-.quiz-stars { margin: 0; font-size: 1.8rem; letter-spacing: 4px; color: var(--red-ink); line-height: 1.2; }
-.quiz-score { margin: 4px 0 0; font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; }
-.quiz-verdict { margin: 6px 0 12px; }
 html[data-locked="practice"] main .wrap > :not(.crumbs):not(.lock-note) { display: none; }
-/* The library of texts */
-.library { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
-.library-item { display: flex; flex-direction: column; gap: 4px; height: 100%; color: var(--ink); text-decoration: none; }
-.library-item:hover { border-color: var(--primary); }
-.library-ar { font-size: 2rem; font-weight: 700; color: var(--primary-ink); line-height: 1.6; }
-.library-title { font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; }
-.library-meta { font-size: 0.88rem; }
-.library-go { align-self: flex-start; margin-top: 12px; }
-/* Tikrār: choose passed lessons, shuffle, and review */
-.tikrar-bar { position: sticky; top: 8px; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-block: 12px; }
-.tikrar-bar[hidden] { display: none; }
-.tikrar-count { margin: 0; margin-inline-start: auto; font-weight: 700; }
-.tikrar-bar .btn[disabled] { background: var(--line); color: var(--muted); cursor: not-allowed; filter: none; }
-.tikrar-options { flex-basis: 100%; font-size: 0.92rem; }
-.tikrar-options > summary { cursor: pointer; color: var(--muted); font-weight: 700; width: max-content; }
-.tikrar-options[open] { display: flex; flex-wrap: wrap; gap: 0 18px; align-items: center; }
-.tikrar-options[open] > summary { flex-basis: 100%; }
-.tikrar-steps { list-style: none; padding: 0; margin: 8px 0 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 20px; }
-.tikrar-steps li { display: flex; gap: 12px; align-items: flex-start; font-size: 0.95rem; }
-.tikrar-steps .tile-wrap { flex: none; }
-@media (max-width: 720px) { .tikrar-steps { grid-template-columns: 1fr; gap: 8px; } }
-.tikrar-steps[hidden] { display: none; }
-.lesson-help { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin: 22px 0 0; font-size: 0.92rem; }
-.lesson-help a { font-weight: 700; }
-/* Questions and remarks under a lesson (components/LessonComments.astro, scripts/lesson-comments.ts). */
-.comments { margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--line); }
-.comments-kicker { color: var(--red-ink); }
-.comments-count { color: var(--muted); letter-spacing: 0; text-transform: none; font-weight: 600; }
-.comments h2 { margin: 6px 0 4px; }
-.comments-lead { margin: 0 0 18px; max-width: 46rem; font-size: 0.92rem; }
-.comments-status { margin: 0 0 16px; }
-.comments-status[hidden] { display: none; }
-.comment-list { list-style: none; margin: 0 0 22px; padding: 0; }
-.comment { padding: 14px 0; border-top: 1px solid var(--line); }
-.comment:last-child { border-bottom: 1px solid var(--line); }
-.comment-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; margin: 0 0 6px; font-size: 0.92rem; }
-.comment-head time, .comment-lang { color: var(--muted); }
-.comment-lang { font-size: 0.85rem; }
-.comment-body { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
-/* Messages in a right-to-left language: the Arabic face, with room for its marks above and below. */
-.comment-body:is(:lang(ar), :lang(ur), :lang(fa)), .comment-reply p:is(:lang(ar), :lang(ur), :lang(fa)) { font-family: var(--font-arabic); font-size: 1.05rem; line-height: 2; padding-block: 2px; }
-.comment[data-status] { padding-inline: 14px; border: 1px dashed var(--muted); border-radius: var(--radius-m); margin: 8px 0; }
-.comment[data-status] + .comment { border-top-color: transparent; }
-.comment-note { margin: 8px 0 0; font-size: 0.85rem; color: var(--muted); }
-.comment-reply { margin: 12px 0 0; padding-block: 4px; padding-inline: 14px 0; border-inline-start: 3px solid var(--primary); }
-.comment-reply .eyebrow { margin: 0 0 2px; }
-.comment-reply p:last-child { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
-.comment-remove { margin: 8px 0 0; padding: 4px 0; background: none; border: 0; font: inherit; font-size: 0.85rem; font-weight: 700; color: var(--muted); text-decoration: underline; cursor: pointer; }
-.comment-remove[data-sure] { color: var(--red-ink); }
-.comments-out, .comments-form, .comments-write { display: none; }
-.comments[data-state="out"] .comments-out { display: flex; }
-.comments[data-state="in"]:not([data-writing]) .comments-write { display: inline-flex; }
-.comments[data-state="in"][data-writing] .comments-form { display: block; }
-.comments-out { flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius-m); background: var(--surface); }
-.comments-out p { margin: 0; flex: 1 1 16rem; }
-.comments-form { max-width: 46rem; }
-.comments-who { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin: 0 0 12px; }
-.comments-who .field { flex: 1 1 14rem; margin: 0; }
-.comments-name[data-off="1"] input { color: var(--muted); background: transparent; }
-.comments-anon { flex: 1 1 14rem; }
-.comments-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
-.comments-actions .btn { min-width: 9rem; }
-.comments-actions .btn:disabled { cursor: progress; filter: grayscale(0.4); }
-.comments-form-status { margin: 0; flex: 1 1 14rem; font-size: 0.92rem; }
-.comments-form-status[data-kind="error"] { color: var(--bad); font-weight: 700; }
-.comments-form-status[data-kind="ok"] { font-weight: 700; }
-.comments-note { margin: 14px 0 0; font-size: 0.85rem; }
-@media (max-width: 560px) { .comments-actions .btn, .comments-out .btn { width: 100%; } }
-/* The moderation page (pages/[locale]/moderate.astro, scripts/moderate.ts). */
-.moderate { max-width: 52rem; }
-.moderate-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
-.moderate-tabs button { font: inherit; font-weight: 700; padding: 8px 14px; border: 2px solid var(--line); border-radius: var(--radius-m); background: var(--surface); color: var(--ink); cursor: pointer; }
-.moderate-tabs button[aria-selected="true"] { border-color: var(--primary); background: var(--primary); color: var(--on-primary); }
-.moderate-list { list-style: none; margin: 0; padding: 0; }
-.moderate-item { padding: 16px 0; border-top: 1px solid var(--line); }
-.moderate-item[data-busy] { opacity: 0.6; }
-.moderate-page { display: inline-block; margin: 0 0 8px; font-size: 0.88rem; font-weight: 700; }
-.moderate-item .comment-body { margin: 0 0 4px; }
-.moderate-answer { margin: 12px 0 10px; }
-.moderate-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.moderate-actions .btn { min-height: 40px; padding: 6px 14px; }
-.tikrar-due { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 0 0 16px; border-inline-start: 4px solid var(--primary); }
-.tikrar-due[hidden], .tikrar-due-saved[hidden] { display: none; }
-.tikrar-due-body { flex: 1 1 22rem; min-width: 0; }
-.tikrar-due-body .eyebrow { margin: 0 0 4px; }
-.tikrar-due-text { margin: 0; font-weight: 700; }
-.tikrar-due-how { margin: 6px 0 0; font-size: 0.88rem; }
-.tikrar-due .btn[hidden] { display: none; }
-.tikrar-due-saved { margin: 0 0 12px; text-align: center; }
-.tikrar-empty { text-align: center; padding-block: 28px; }
-.tikrar-empty[hidden] { display: none; }
-.tikrar-empty h2 { margin-top: 0; }
-.tikrar-path { margin-top: 26px; }
-.tikrar-path-head { display: flex; align-items: baseline; gap: 12px; font-size: 1.2rem; margin: 0 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--primary); }
-.tikrar-path-mine { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--red-ink); }
-.tikrar-path-mine[hidden], .tikrar-others-head[hidden] { display: none; }
-.tikrar-others { margin: 34px 0 0; }
-.tikrar-others-head { font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0; padding: 8px 0; cursor: pointer; }
-.tikrar-others-head:hover, .tikrar-others[open] > .tikrar-others-head { color: var(--ink); }
-.tikrar-book { margin: 10px 0 0; padding: 0; overflow: hidden; }
-.tikrar-book > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 4px 16px; padding: 14px 18px; }
-.tikrar-book > summary::-webkit-details-marker { display: none; }
-.tikrar-book > summary::after { content: ""; width: 9px; height: 9px; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; transform: rotate(45deg); margin-top: -4px; grid-column: 3; grid-row: 1 / span 2; }
-.tikrar-book[open] > summary::after { transform: rotate(-135deg); margin-top: 4px; }
-.tikrar-book > summary:focus-visible { outline: 3px solid var(--red); outline-offset: -3px; }
-.tikrar-book-titles { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px; min-width: 0; }
-.tikrar-book-titles .eyebrow { flex-basis: 100%; margin: 0 0 2px; }
-.tikrar-book-titles strong { font-size: 1.1rem; }
-.tikrar-book-ar { font-size: 1.15rem; }
-.tikrar-book-count { grid-column: 1; grid-row: 2; font-size: 0.88rem; color: var(--muted); }
-.tikrar-book[data-open="1"] .tikrar-book-count { color: var(--good); font-weight: 700; }
-.tikrar-book-body { padding: 4px 18px 16px; border-top: 1px solid var(--line); }
-.tikrar-book-all { font-weight: 700; margin-top: 6px; }
-.tikrar-book-all[hidden] { display: none; }
-.tikrar-chapter { border: 0; margin: 10px 0 0; padding: 0; min-width: 0; }
-.tikrar-chapter + .tikrar-chapter { border-top: 1px solid var(--line); padding-top: 8px; }
-.tikrar-chapter-head { font-size: 1rem; }
-.tikrar-chapter-head .ar { font-size: 1.05rem; }
-.tikrar-lessons { list-style: none; margin: 2px 0 0; padding: 0 0 0 0; padding-inline-start: 28px; display: grid; gap: 0; }
-.tikrar-lessons[hidden], .tikrar-lessons li[hidden], .tikrar-rest[hidden] { display: none; }
-.tikrar-lessons .check .ar { color: var(--muted); }
-.tikrar-rest { display: flex; align-items: center; gap: 2px; font-size: 0.85rem; margin: 2px 0 4px; padding-inline-start: 32px; }
-@media (max-width: 560px) {
-  .tikrar-lessons { padding-inline-start: 10px; }
-  .tikrar-lessons .check, .tikrar-chapter-head { flex-wrap: wrap; row-gap: 0; }
-  .tikrar-lessons .check .ar, .tikrar-chapter-head .ar { flex-basis: 100%; text-align: start; margin: 0; }
-  .tikrar-name { flex: 1; min-width: 0; }
-  .tikrar-rest { padding-inline-start: 14px; }
-  .tikrar-book > summary { padding: 12px 14px; gap: 2px 10px; }
-  .tikrar-book-body { padding: 4px 12px 14px; }
-}
-.tikrar-go { margin: 12px 0 0; font-size: 0.92rem; }
-.tikrar-go a { font-weight: 700; text-decoration: none; }
-.tikrar-test .question { margin-top: 14px; }
-.tikrar-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-.tikrar-lessons .check, .tikrar-chapter-head { width: 100%; box-sizing: border-box; }
-.check { display: flex; align-items: center; gap: 10px; cursor: pointer; padding: 6px 4px; border-radius: 8px; }
-.check input { width: 18px; height: 18px; accent-color: var(--primary); flex: none; margin: 0; }
-.check[data-state="locked"], .check[data-state="locked"] :is(strong, span) { cursor: not-allowed; color: var(--muted); }
-.check[data-state="locked"] input { opacity: 0.5; }
-/* .ar is right-to-left itself, so its logical margins flip: push it to the line's end with the page's direction. */
-.tikrar-lessons .check .ar, .tikrar-chapter-head .ar { margin-inline-start: 0; margin-left: auto; }
-[dir="rtl"] .tikrar-lessons .check .ar, [dir="rtl"] .tikrar-chapter-head .ar { margin-left: 0; margin-right: auto; }
-.term-hero .ar, .part-ar { margin-inline-start: 0; margin-left: auto; }
-[dir="rtl"] .term-hero .ar, [dir="rtl"] .part-ar { margin-left: 0; margin-right: auto; }
-/* In Arabic the part and chapter titles are already Arabic: show them once. */
-html[lang="ar"] .part-ar, html[lang="ar"] .chapter-head > .ar { display: none; }
-/* Commentary blocks: the quoted matn in red, then the commentary */
-.sharh-quote { font-size: clamp(1.1rem, 1rem + 0.8vw, 1.4rem); line-height: 2; margin: 8px 0 4px; color: var(--red-ink); font-weight: 700; }
-.sharh-qala { color: var(--muted); font-weight: 700; }
-.sharh-ar, .sharh-block .seg-en { white-space: pre-line; }
-/* A mixed commentary: the matn's own words, woven into the commentary. */
-.matn-in { color: var(--red-ink); font-weight: 700; }
-.text-by { font-size: 0.6em; font-weight: 400; }
-.library-kind { align-self: flex-start; margin-top: 4px; }
-.library-kind { background: var(--primary-soft); color: var(--primary-ink); }
-/* Level 2: tracks per commentary */
-.track-head .lead { max-width: 60ch; }
-.track-locked { display: flex; gap: 8px; align-items: baseline; margin-top: 12px; }
-.track-locked[hidden] { display: none; }
-.track-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); align-items: start; }
-.track-card h2 { margin: 4px 0 0; }
-.track-ar { font-size: 1.5rem; margin: 2px 0 6px; color: var(--primary-ink); }
-.track-path { margin-top: 12px; }
-.track-path .tile span { font-family: var(--font-body); font-weight: 700; font-size: 0.85rem; }
-.track-full { margin: 12px 0 0; }
-.lesson-matn + .lesson-matn { border-top: 1px solid var(--line); padding-top: 8px; }
-.lesson-block + .lesson-block { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 8px; }
-.lesson-matn .seg-page { display: inline-block; margin-bottom: 8px; }
-.lesson-hero .ar { font-size: clamp(1.2rem, 1rem + 1vw, 1.6rem); }
-/* A lesson's head: the tile beside one column of title, Arabic title and the line under it, so a long title is not
-   squeezed beside the Arabic. */
-.lesson-hero { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; row-gap: 2px; align-items: start; }
-.lesson-hero .tile-wrap { grid-row: 1 / span 3; margin-top: 6px; }
-.lesson-hero .titles { display: contents; }
-.lesson-hero h1 { grid-column: 2; grid-row: 1; margin: 0; }
-.lesson-hero .ar, [dir="rtl"] .lesson-hero .ar { grid-column: 2; grid-row: 2; justify-self: start; margin: 4px 0 0; }
-.lesson-hero .titles > .muted { grid-column: 2; grid-row: 3; margin: 6px 0 0; }
-.lesson-hero h1 { hyphens: manual; }
-html[lang="ar"] .lesson-hero h1 { line-height: 1.5; }
-html[lang="ar"] .card-current > .eyebrow { margin-bottom: 12px; }
+/* A preview lesson can be read; its test and the way on stay closed. */
+.preview-note { display: none; border-inline-start: 3px solid var(--blue); }
+html[data-preview] .preview-note { display: block; }
+html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; }
+.preview-note .hero-actions { margin-top: 14px; }
 
-/* "The book": tabs between the books (al-Mabādiʾ, al-Mirqāt, …) */
-.book-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; }
-.book-tabs a { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 14px; border: 1.5px solid var(--line); border-radius: 0; text-decoration: none; color: var(--ink); font-weight: 600; }
-.book-tabs a[aria-current="page"] { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
-.book-tabs .ar { font-size: 1rem; }
-.block-heading { font-weight: 700; font-size: 1.15rem; margin: 0 0 2px; color: var(--primary-ink); }
-/* Chapter heads in a text: title, Arabic under it, the toggle beside both, so long titles never push the toggle onto its own line. */
+/* ===== A test (components/TermQuiz.astro, scripts/term-quiz.js) and its hearts ===== */
+.quiz-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: 12px; }
+.quiz-head h2 { margin: 0; }
+.quiz-head .quiz-hearts { margin: 0; }
+/* Hearts: full in blue, spent as outlines; the info tile explains them. */
+.quiz-hearts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 12px; font-size: 0.92rem; color: var(--muted); }
+.hearts-row { display: inline-flex; gap: 4px; font-size: 1.2rem; line-height: 1; }
+.heart::before { content: "♥"; color: var(--blue); }
+.heart[data-on="0"]::before { content: "♡"; color: var(--muted); }
+.quiz-hearts[hidden], .quiz-stop[hidden], .quiz-start[hidden] { display: none; }
+/* Free refills in hand, beside the hearts; and the note when a run of three stars earns one. */
+.refill-badge { font-size: 0.8rem; font-weight: 600; padding: 2px 8px; border: 1px solid var(--blue); color: var(--blue); white-space: nowrap; }
+.refill-badge[hidden] { display: none; }
+.quiz-earned { margin: 8px 0 0; font-weight: 600; color: var(--blue); }
+/* The start: what the test asks, what it costs, and the one main button. */
+.quiz-start { display: grid; justify-items: start; gap: 10px; margin: 0 0 14px; padding: 18px 20px; background: var(--soft); border: 1px solid var(--hairline); }
+.quiz-cost { margin: 0; font-size: 0.92rem; }
+.btn.quiz-go { gap: 14px; padding: 12px 24px; font-size: 1.05rem; min-width: min(18rem, 100%); }
+.quiz-go-cost { font-size: 0.9rem; font-weight: 500; white-space: nowrap; opacity: 0.9; }
+/* What stands before a test: no hearts left, or the lesson to read again. */
+.quiz-stop { display: grid; gap: 12px; justify-items: start; margin: 0 0 14px; padding: 14px 16px; border: 1px solid var(--hairline); border-inline-start: 3px solid var(--ink); background: var(--soft); }
+.quiz-check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 600; cursor: pointer; }
+.quiz-check input { width: 20px; height: 20px; accent-color: var(--blue); }
+.quiz-best { font-size: 0.9rem; }
+/* The questions: rows between hairlines; the answers bordered, a letter in a square before each ("Check yourself"). */
+.quiz { list-style: none; padding: 0; margin: 20px 0 0; }
+.quiz .question + .question { margin-top: 14px; }
+.term-quiz .quiz { margin-top: 14px; }
+.term-quiz .question { padding: 16px 0; border-top: 1px solid var(--hairline); }
+.term-quiz .question:first-child { border-top: 0; padding-top: 4px; }
+.q-number { color: var(--muted); }
+.q-prompt { font-size: 1.05rem; font-weight: 600; margin: 6px 0 0; }
+.q-ar { font-size: 1.5rem; line-height: 1.9; margin: 8px 0 0; color: var(--ink); }
+.options { display: grid; gap: 8px; margin-top: 14px; }
+.option {
+  display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 11px 14px; border: 1px solid var(--line);
+  border-radius: 0; background: var(--surface); color: var(--ink); font: inherit; text-align: start; cursor: pointer;
+}
+.option:hover:not(:disabled) { border-color: var(--ink); }
+.option:disabled { cursor: default; }
+.option-key { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border: 1px solid var(--line); font-size: 0.8rem; font-weight: 600; color: var(--muted); }
+.option-key > span { line-height: 1; }
+.option[data-state="right"] { border-color: var(--good); background: var(--good-soft); }
+.option[data-state="right"] .option-key { background: var(--good); border-color: var(--good); color: var(--surface); }
+.option[data-state="wrong"] { border-color: var(--bad); background: var(--bad-soft); }
+.option[data-state="wrong"] .option-key { background: var(--bad); border-color: var(--bad); color: var(--surface); }
+.option:disabled:not([data-state]) { color: var(--muted); }
+.question[data-state="right"] { border-color: var(--good); }
+.question[data-state="wrong"] { border-color: var(--bad); }
+/* In a lesson's test the questions are rows: the rule above a question stays a hairline whatever its answer. */
+.term-quiz .question[data-state] { border-color: var(--hairline); }
+.feedback { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--hairline); }
+.feedback p { margin: 0 0 6px; }
+.verdict { font-weight: 600; }
+.question[data-state="right"] .verdict { color: var(--good); }
+.question[data-state="wrong"] .verdict { color: var(--bad); }
+/* The result: the stars, the score in the title face, the verdict, and the way on right under it. */
+.quiz-result { margin-top: 14px; padding: 20px 18px; background: var(--soft); border: 1px solid var(--hairline); border-top: 1px solid var(--ink); text-align: center; }
+.quiz-result[data-state="pass"] { background: var(--blue-soft); }
+.quiz-result .hero-actions { justify-content: center; margin: 12px 0 0; }
+.quiz-stars { margin: 0; font-size: 1.8rem; letter-spacing: 4px; color: var(--blue); line-height: 1.2; }
+.quiz-score { margin: 4px 0 0; font-family: var(--font-head); font-weight: 700; font-size: 1.3rem; }
+.quiz-verdict { margin: 6px 0 12px; }
+
+/* ===== Texts: the library of texts, a text by part and chapter, the matn and the commentaries ===== */
+.text-head { margin-bottom: 20px; }
+.text-head .badges { margin-top: 10px; }
+.text-title { margin: 0; font-family: var(--font-kufi); font-size: clamp(2rem, 5vw, 2.75rem); font-weight: 600; color: var(--ink); line-height: 1.6; }
+.text-title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.text-part { margin-top: 28px; }
+.text-part > summary, .text-chapter > summary { list-style: none; cursor: pointer; }
+.text-part > summary::-webkit-details-marker, .text-chapter > summary::-webkit-details-marker { display: none; }
+.text-part > summary { min-height: 44px; }
+.text-part > summary h2 { margin: 0; font-size: 1.4rem; }
+.text-part > summary .ar { font-family: var(--font-kufi); color: var(--muted); margin-inline-start: 6px; }
+.text-part:not([open]) > summary { border-top-color: var(--line); }
+.text-part:not([open]) > summary .part-toggle svg, .text-chapter:not([open]) > summary .part-toggle svg { transform: rotate(-90deg); }
+.text-part > .card { margin-top: 12px; }
+.text-chapter { margin-top: 18px; }
+.text-chapter > summary { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; min-height: 44px; padding: 6px 0; border-bottom: 1px solid var(--hairline); }
+.text-chapter > summary h3 { margin: 0; flex: 1; min-width: 12rem; font-size: 1.15rem; }
+.text-chapter > summary .ar { color: var(--muted); }
+.text-chapter-body { display: grid; gap: 14px; margin-top: 14px; }
+.text-chapter-body .card + .card { margin-top: 0; }
+.text-part > summary:focus-visible, .text-chapter > summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+/* Chapter heads in a text: title, Arabic under it, the toggle beside both. */
 .text-chapter > .chapter-head { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; row-gap: 2px; }
 .text-chapter > .chapter-head h3 { grid-column: 1; min-width: 0; }
 .text-chapter > .chapter-head .ar { grid-column: 1; grid-row: 2; justify-self: end; }
 .text-chapter > .chapter-head .chapter-toggle { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
-/* Home: the levels, each a card to choose. */
-.levels { margin-top: 28px; }
-.levels > h2 { margin: 0 0 4px; }
-.level-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 12px; }
-@media (min-width: 900px) { .level-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.level-card { display: flex; gap: 16px; align-items: flex-start; height: auto; box-sizing: border-box; text-decoration: none; color: var(--ink); transition: border-color 0.15s; }
-a.level-card:hover { border-color: var(--primary); }
-.level-card .tile-wrap { margin-top: 4px; }
-.tile-sub > span { font-size: 0.74rem; white-space: nowrap; }
-.level-card-body { display: grid; gap: 4px; min-width: 0; flex: 1; }
-.level-card-title { font-family: var(--font-head); font-size: 1.2rem; line-height: 1.25; }
-.level-card-ar { font-size: 1.25rem; color: var(--muted); }
-.level-card-lead { font-size: 0.95rem; color: var(--muted); }
-.level-card-meta { font-size: 0.88rem; font-weight: 700; }
-/* The level you are on spans the width as a dark glass panel; the levels still to come are short, quiet cards below. */
-.level-list { align-items: start; }
-.level-list li:has(> .level-card[data-state="current"]) { grid-column: 1 / -1; }
-.level-card[data-state="current"] { padding: 26px 28px; background: var(--panel); color: var(--panel-ink); border-color: var(--panel-edge); box-shadow: var(--panel-shadow); }
-.level-card[data-state="current"] :is(.level-card-title, .level-card-meta) { color: var(--panel-ink); }
-.level-card[data-state="current"] .level-card-title { font-size: 1.45rem; }
-.level-card[data-state="current"] .level-card-lead { color: var(--panel-sub); max-width: 44rem; }
-.level-card[data-state="locked"] { background: var(--glass-dim); box-shadow: none; }
-:is(.level-card[data-state="locked"], .level-card[data-soon]) { padding-block: 14px; align-items: center; }
-:is(.level-card[data-state="locked"], .level-card[data-soon]) :is(.level-card-title, .level-card-ar) { font-size: 1.05rem; }
-.level-card[data-state="current"] .tile { background: var(--red-fill); border-color: var(--red-fill); color: var(--on-red); }
-.level-card[data-state="current"] .level-card-ar { color: var(--on-dark-red); }
-.level-card[data-state="locked"], .level-card[data-soon], :is(.level-card[data-state="locked"], .level-card[data-soon]) :is(strong, span, p, h2, h3) { color: var(--muted); }
-:is(.level-card[data-state="locked"], .level-card[data-soon]) .tile { opacity: 0.55; }
-.level-card[data-state="locked"] .tile, .level-card[data-soon] .tile { background: transparent; color: var(--ink); border-style: dashed; }
-.level-one-ar { margin: 0; font-size: clamp(2rem, 6vw, 3rem); font-weight: 700; line-height: 1.3; }
-/* A level with two lanes (ṣarf and naḥw side by side): its heading, then a column per lane with the books in order. */
-.level-list > li.level-block { grid-column: 1 / -1; display: grid; gap: 12px; margin-top: 10px; }
-.level-block-head { display: flex; gap: 16px; align-items: flex-start; }
-.level-block-head .tile-wrap { margin-top: 4px; }
-.level-block-head > div { display: grid; gap: 2px; min-width: 0; }
-.level-block-head :is(h3, p) { margin: 0; }
-.level-block-title { font-family: var(--font-head); font-size: 1.25rem; line-height: 1.25; }
-.level-lanes { display: grid; gap: 12px; align-items: start; }
-@media (min-width: 760px) { .level-lanes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.lane { display: grid; gap: 8px; padding: 12px; border: 1.5px solid var(--line); border-radius: var(--radius-l, 22px); background: var(--glass-dim); }
-.lane-head { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding-inline: 4px; }
-.lane-head strong { font-family: var(--font-head); font-size: 1.05rem; color: var(--red-ink); text-transform: uppercase; letter-spacing: 0.06em; }
-.lane-head .ar { font-size: 1.15rem; }
-.lane-lead { flex-basis: 100%; font-size: 0.88rem; }
-.lane-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.lane-none { margin: 0; padding: 10px 6px; font-size: 0.92rem; }
-.lane .level-card[data-state="current"] { padding: 20px 22px; }
-.lane .level-card[data-state="current"] .level-card-title { font-size: 1.3rem; }
-html[lang="ar"] .lane-head .ar { display: none; }
+.matn-seg { position: relative; padding-top: 20px; }
+.seg-no { position: absolute; top: 14px; inset-inline-start: 22px; font-size: 0.8rem; font-weight: 600; color: var(--muted); text-decoration: none; }
+.seg-ar { font-size: clamp(1.25rem, 1rem + 1.2vw, 1.7rem); line-height: 2; margin: 8px 0 10px; text-align: right; }
+.seg-en { margin: 0 0 12px; }
+.seg-page { margin: 4px 0 0; font-size: 0.8rem; }
+.primer-text .eyebrow a { color: inherit; text-decoration: none; }
+.primer-text .eyebrow a:hover { text-decoration: underline; }
+.block-heading { font-weight: 700; font-size: 1.2rem; margin: 0 0 2px; color: var(--ink); }
+/* Commentary blocks: the quoted matn in blue, then the commentary. */
+.sharh-quote { font-size: clamp(1.15rem, 1rem + 0.8vw, 1.45rem); line-height: 2; margin: 8px 0 4px; color: var(--blue-ink); font-weight: 700; }
+.sharh-qala { color: var(--muted); font-weight: 700; }
+.sharh-ar, .sharh-block .seg-en { white-space: pre-line; }
+/* A mixed commentary: the matn's own words, woven into the commentary. */
+.matn-in { color: var(--blue-ink); font-weight: 700; }
+/* The library of texts (/text/): white cards, the Arabic title large in Kufi. */
+.library { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.library-item { display: flex; flex-direction: column; gap: 4px; height: 100%; color: var(--ink); text-decoration: none; }
+.library-item:hover { border-color: var(--ink); }
+.library-ar { align-self: flex-start; font-family: var(--font-kufi); font-size: 1.9rem; font-weight: 600; color: var(--ink); line-height: 1.6; }
+.library-title { font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; }
+.library-meta { font-size: 0.875rem; }
+.library-kind { align-self: flex-start; margin-top: 4px; background: var(--blue-soft); color: var(--blue-ink); }
+.library-go { align-self: flex-start; margin-top: 12px; }
 
-/* Open or close every part and chapter at once. */
-.fold-all-row { display: flex; justify-content: flex-end; margin: 6px 0 -18px; }
-.fold-all { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--primary-ink); font: inherit; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
-.fold-all:hover { border-color: var(--primary); }
-.level-one-ar { text-align: left; }
-[dir="rtl"] .level-one-ar { text-align: right; }
-html[lang="ar"] .level-card-ar, html[lang="ar"] .level-one-ar { display: none; }
-/* Previews and locked levels: a preview lesson can be read, its test and the way on stay closed;
-   a locked level shows what it is, not its list of lessons; a locked level on the study page opens a small window. */
-.preview-note { display: none; border-color: var(--red); }
-html[data-preview] .preview-note { display: block; }
-html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; }
-.preview-note .hero-actions, .level-dialog .hero-actions { margin-top: 14px; }
-html[data-level-locked] .track-path, html[data-level-locked] .track-full { display: none; }
-.track-locked { flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
-.level-dialog { width: min(32rem, calc(100vw - 32px)); margin: auto; padding: 24px 24px 20px; border: 1px solid var(--line); border-radius: var(--radius-l); background: var(--surface); color: var(--ink); box-shadow: 0 24px 60px rgb(0 0 0 / 0.25); }
-.level-dialog::backdrop { background: var(--scrim); }
-.level-dialog h2 { margin: 4px 0 2px; }
-.level-dialog .ar { font-size: 1.3rem; color: var(--muted); margin: 0 0 10px; }
-.level-dialog p { margin: 0 0 8px; }
-.level-card[data-soon] { cursor: pointer; }
-/* Madrasa paths (study page): three cards to choose from; the chosen path's levels are shown (data-madrasa on <html>). */
-.madrasa-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 12px; }
-@media (min-width: 900px) { .madrasa-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.madrasa-card { display: grid; grid-template-columns: minmax(0, 1fr) 38%; width: 100%; height: 100%; min-height: 300px; box-sizing: border-box; padding: 0; overflow: hidden; text-align: start; font: inherit; cursor: pointer; background: var(--header); color: var(--header-ink); border-color: var(--header); transition: border-color 0.15s, box-shadow 0.15s; }
-.madrasa-card:hover, .madrasa-card:focus-visible { border-color: var(--header-sub); }
-.madrasa-body { display: flex; flex-direction: column; gap: 6px; padding: 22px; min-width: 0; }
-.madrasa-card .ar { font-size: 1.3rem; color: var(--header-sub); }
-.madrasa-name { font-family: var(--font-head); font-size: 1.2rem; line-height: 1.25; color: var(--header-ink); }
-.madrasa-trad { font-size: 0.88rem; font-weight: 700; color: var(--header-ink); }
-.madrasa-lead { font-size: 0.95rem; color: var(--header-sub); }
-.madrasa-place { margin-top: auto; padding-top: 10px; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--header-sub); }
-.madrasa-photo { position: relative; min-height: 160px; background: var(--header); }
-.madrasa-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-@media (max-width: 899px) { .madrasa-card { grid-template-columns: 1fr; min-height: 0; } .madrasa-photo { grid-row: 1; height: 170px; } }
-.madrasa-chosen { font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--on-dark-red); display: none; }
-html[data-madrasa="indian"] [data-pick="indian"], html[data-madrasa="ottoman"] [data-pick="ottoman"], html[data-madrasa="north-african"] [data-pick="north-african"] { border-color: var(--red); box-shadow: 0 0 0 3px var(--red-soft); }
-html[data-madrasa="indian"] [data-pick="indian"] .madrasa-chosen, html[data-madrasa="ottoman"] [data-pick="ottoman"] .madrasa-chosen, html[data-madrasa="north-african"] [data-pick="north-african"] .madrasa-chosen { display: block; }
-html:not([data-madrasa="indian"]) [data-path="indian"], html:not([data-madrasa="ottoman"]) [data-path="ottoman"], html:not([data-madrasa="north-african"]) [data-path="north-african"] { display: none; }
-html[data-madrasa] .madrasa-none { display: none; }
-
-/* Primer courses (study/<book>/): a calm head (the facts, the review count and the certificate on one quiet line under
-   the buttons), the terms and examples of a lesson. */
-.primer-head { margin-bottom: 22px; }
-.primer-head .hero-facts { margin-top: 12px; }
-.hero-facts a { color: var(--ink); font-weight: 700; text-decoration: none; }
-.hero-facts a:hover { text-decoration: underline; }
-.primer-body p { line-height: 1.7; }
-/* The key terms as a grid of glass tiles: the Arabic large, the transliteration under it, then the meaning. */
-.primer-terms { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 10px; margin: 0; }
-.primer-terms > div { display: grid; align-content: start; gap: 6px; padding: 14px 16px; border-radius: var(--radius-m); background: var(--glass); border: 1px solid var(--glass-edge); box-shadow: inset 0 1px 0 var(--glass-hi), 0 6px 18px var(--dg-shadow); }
-.primer-terms dt { display: grid; gap: 2px; }
-.primer-terms dt .ar { font-size: 1.4rem; line-height: 1.7; }
-.primer-terms dt i { color: var(--muted); font-size: 0.9rem; }
-.primer-terms dd { margin: 0; color: var(--ink); line-height: 1.5; }
-.primer-edition { margin-top: 18px; }
-.primer-text-note { margin: 12px 0 0; font-size: 0.88rem; }
-.primer-whole { margin-top: 12px; }
-.primer-whole summary { cursor: pointer; font-weight: 700; }
-/* A card that folds (the explanation of a lesson, open from the start): its heading is the summary, with a chevron. */
-.fold-card > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.fold-card > summary::-webkit-details-marker { display: none; }
-.fold-card > summary h2 { margin: 0; }
-.fold-card > summary::after { content: ""; width: 9px; height: 9px; flex: none; border-inline-end: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); margin: -4px 4px 0; transition: transform 0.15s; }
-.fold-card:not([open]) > summary::after { transform: rotate(-45deg); margin-top: 2px; }
-[dir="rtl"] .fold-card:not([open]) > summary::after { transform: rotate(135deg); }
-.fold-card[open] > summary { margin-bottom: 12px; }
-/* An example inside the explanation, right after the paragraph it belongs to. */
-/* An example under its paragraph: a small glass card, marked by a red tile (the house sign for a step). */
-.primer-example { position: relative; margin: -2px 0 16px; padding-block: 12px; padding-inline: 36px 18px; background: var(--glass); border: 1px solid var(--glass-edge); border-radius: var(--radius-m); box-shadow: inset 0 1px 0 var(--glass-hi), 0 6px 18px var(--dg-shadow); }
-.primer-example::before, .examples li::before { content: ""; position: absolute; inset-inline-start: 15px; top: 22px; width: 8px; height: 8px; border-radius: 2px; background: var(--red); transform: rotate(45deg); }
-.primer-example .ar { margin: 0; font-size: 1.3rem; line-height: 1.8; }
-.primer-example .muted { margin: 2px 0 0; font-size: 0.92rem; }
-.primer-body .diagram { margin: 10px 0 22px; }
-.primer-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 4px 0 8px; }
-.primer-tools .seg-page { margin: 0; }
-/* The study page starts with the choice of a madrasa: a short head, no hero. */
-.study-head { margin: 8px 0 18px; }
-.study-head h1 { margin: 2px 0 6px; font-size: clamp(1.9rem, 1.3rem + 2.4vw, 2.8rem); }
-.study-head .eyebrow .ar { margin-inline-start: 6px; font-size: 1.05rem; text-transform: none; letter-spacing: 0; }
-.study-head .lead { max-width: 46rem; margin: 0 0 14px; }
-.study-head .btn[hidden] { display: none; }
-/* The chosen madrasa path is the page's title; the three cards fold away behind "Change path" (scripts/study-levels.js). */
-.study-title-path { display: none; }
-.study-title-path .ar { margin-inline-start: 10px; font-size: 0.7em; color: var(--muted); font-weight: 400; }
-@media (max-width: 600px) { .study-title-path .ar { display: block; margin-inline-start: 0; } }
-html[data-madrasa="indian"] [data-title-path="indian"], html[data-madrasa="ottoman"] [data-title-path="ottoman"], html[data-madrasa="north-african"] [data-title-path="north-african"] { display: inline; }
-html[data-madrasa] .study-title-none, html[data-madrasa] .study-lead-none { display: none; }
-.study-change { display: none; margin: 0 0 16px; }
-html[data-madrasa] .study-change { display: block; }
-.study-change-btn { padding: 0; border: 0; background: none; font: inherit; font-size: 0.92rem; font-weight: 700; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
-.study-change-btn:hover, .study-change-btn[aria-expanded="true"] { color: var(--ink); }
-html[data-madrasa] .madrasas:not([data-open]) { display: none; }
-html[data-madrasa] .madrasas[data-open] { margin-bottom: 28px; }
-/* A level that has not opened shows its name and when it opens; what it holds is in its window (study-levels.js). */
-:is(.level-card[data-state="locked"], .level-card[data-soon]) .level-card-lead { display: none; }
-.study-head .hero-actions { margin: 0; }
-/* Certificate of completion (pages/[locale]/study/[book]/certificate.astro): a framed page, printable */
-.certificate[hidden], .certificate-locked[hidden] { display: none; }
-.cert-link { display: inline-block; margin: 4px 0 10px; font-size: 0.92rem; font-weight: 700; text-decoration: none; }
-.badge + .cert-link, .cert-link + .cert-link { margin-inline-start: 12px; }
-.cert-link:hover { text-decoration: underline; }
-.certificate { margin: 8px 0 0; }
-.certificate-frame { position: relative; text-align: center; padding: clamp(28px, 6vw, 64px) clamp(18px, 6vw, 64px); background: var(--bg); color: var(--ink); border: 2px solid var(--primary); outline: 1px solid var(--primary); outline-offset: -10px; }
-.certificate-brand { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; }
-.certificate-brand .ar { font-size: 1.1rem; color: var(--muted); }
-.certificate-mark { flex: none; color: var(--ink); }
-.certificate-kicker { color: var(--red-ink); margin: 0 0 18px; }
-.certificate-record { margin: 6px 0; color: var(--muted); }
-.certificate-name { margin: 6px auto 10px; max-width: 32rem; }
-.certificate-name input { width: 100%; text-align: center; font: 700 clamp(1.5rem, 4vw, 2.2rem)/1.3 var(--font-head); color: var(--ink); background: transparent; border: 0; border-bottom: 2px solid var(--primary); padding: 4px 8px; border-radius: 0; }
-.certificate-name input:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
-.certificate-name input::placeholder { color: var(--muted); font-weight: 400; }
-.certificate-book { margin: 14px 0 6px; font-size: clamp(1.6rem, 4.5vw, 2.4rem); }
-.certificate-book .ar { display: block; margin-top: 8px; font-size: 0.85em; font-weight: 700; }
-.certificate-meta { margin: 0 0 18px; color: var(--muted); }
-.certificate-score { margin: 0; font-weight: 700; font-size: 1.1rem; }
-.certificate-date { margin: 4px 0 22px; }
-.certificate-note { max-width: 36rem; margin: 6px auto 0; font-size: 0.85rem; color: var(--muted); }
-.certificate-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 18px 0 0; }
-.certificate-hint { text-align: center; font-size: 0.88rem; }
-.certificate-locked { text-align: center; padding-block: 28px; }
-.certificate-locked-title { font-family: var(--font-head); font-weight: 700; font-size: 1.6rem; line-height: 1.2; margin: 0 0 10px; }
-@media print {
-  .site-header, .study-nav, .tabbar, .site-footer, .no-print, .gloss-pop { display: none !important; }
-  main { padding: 0 !important; }
-  .certificate-frame { border-color: #000; outline-color: #000; color: #000; background: #fff; }
-  .certificate-name input { border-bottom-color: #000; color: #000; }
-  .certificate-name input::placeholder { color: transparent; }
-}
-
-/* A daily study reminder for the reader's calendar (components/Reminder.astro) */
-.reminder { margin: 28px 0 0; }
-.reminder > summary { cursor: pointer; font-weight: 700; }
-.reminder-row { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 14px; }
-.reminder-row label { display: grid; gap: 4px; font-size: 0.9rem; font-weight: 700; }
-.reminder-row input { font: inherit; padding: 8px 12px; border: 1px solid var(--control-line); border-radius: var(--radius-m); background: var(--bg); color: var(--ink); }
-.reminder-done[hidden] { display: none; }
-.reminder-done { margin: 10px 0 0; }
-
-/* The study page's "Today" card (components/StudyToday.astro) */
-/* A slim glass bar at the top of the progress page. */
-.study-today { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin: 0 0 22px; border-radius: 0; padding: 12px 26px; }
-@media (max-width: 700px) { .study-today { border-radius: var(--radius-l); padding: 16px 18px; } }
-.study-today[hidden], .study-today [hidden] { display: none; }
-.study-today-main { flex: 1 1 16rem; min-width: 0; }
-.study-today-main .eyebrow { margin: 0 0 8px; }
-.study-today-tiles { display: inline-flex; gap: 10px; margin: 0; margin-inline-end: 12px; padding-inline-start: 4px; vertical-align: middle; }
-.study-today-main > .study-today-tiles + .study-today-count { display: inline; vertical-align: middle; }
-.study-today-tiles .tile { width: 16px; height: 16px; border-radius: 3px; }
-.study-today-count { margin: 0; font-weight: 700; font-size: 1.05rem; }
-.study-today-streak { margin: 4px 0 0; }
-.study-today-side { flex: 1 1 16rem; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; }
-.study-today-due { margin: 0; font-weight: 700; }
-.study-today-due a { text-decoration: underline; text-underline-offset: 3px; }
-.study-today-goal { display: flex; align-items: center; gap: 10px; font-size: 0.92rem; font-weight: 700; }
-.study-today-more { margin: 0; }
-.study-today-more a { text-decoration: underline; text-underline-offset: 3px; }
-
-/* The progress page (pages/[locale]/study/progress.astro, scripts/study-progress.js). */
-.progress-page[hidden], .progress-page [hidden] { display: none; }
-.progress-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 12px; margin: 18px 0 30px; }
-.progress-stats > div { border: 1px solid var(--line); border-radius: var(--radius-m); padding: 14px 16px; background: var(--surface); }
-.progress-stats dt { font-size: 0.85rem; font-weight: 700; color: var(--muted); }
-.progress-stats dd { margin: 6px 0 0; font-family: var(--font-head); font-size: 1.5rem; font-weight: 700; }
-.progress-stats dd a { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
-.progress-activity { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 30px; padding-inline-start: 4px; }
-.progress-activity .tile { width: 14px; height: 14px; border-radius: 3px; }
-.progress-books { list-style: none; margin: 0 0 30px; padding: 0; display: grid; gap: 12px; }
-.progress-book { display: flex; gap: 14px; align-items: flex-start; }
-.progress-book-body { flex: 1; min-width: 0; display: grid; gap: 4px; }
-.progress-book-body .eyebrow { margin: 0; }
-.progress-book-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; }
-.progress-book-title { font-weight: 700; font-size: 1.05rem; color: var(--ink); text-decoration: none; }
-.progress-book-title:hover { text-decoration: underline; }
-.progress-bar { display: block; block-size: 6px; border-radius: 3px; background: var(--primary-soft); overflow: hidden; margin-block: 6px 2px; }
-.progress-bar > span { display: block; block-size: 100%; inline-size: 0; background: var(--primary); }
-.progress-book-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
-.progress-book-links a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
-.progress-book[data-state="current"] .tile { background: var(--red-fill); border-color: var(--red-fill); color: var(--on-red); }
-.progress-book[data-state="current"] .progress-bar > span { background: var(--red-fill); }
-.progress-book[data-state="locked"] .tile { border-color: var(--line); color: var(--muted); }
-.progress-book[data-state="locked"] .progress-book-title { color: var(--muted); }
-/* A closed book is one quiet line: no bar, and its reason only when it differs from the one above. */
-.progress-book[data-state="locked"] { padding-block: 10px; align-items: center; }
-.progress-book[data-state="locked"] :is(.progress-bar, .progress-book-links) { display: none; }
-.progress-book[data-state="locked"] .progress-book-state:empty { display: none; }
-.progress-books .card + .card { margin-top: 0; }
-.progress-weak { margin: 10px 0 14px; padding-inline-start: 1.2rem; display: grid; gap: 6px; }
-.progress-weak a { font-weight: 700; }
-.progress-note { margin-top: 28px; font-size: 0.9rem; }
-.study-today-goal select { font: inherit; padding: 4px 10px; border: 1px solid var(--control-line); border-radius: 0; background: var(--bg); color: var(--ink); }
-.study-today-note { margin: 0; font-size: 0.85rem; }
-/* Hearts above a test (components/TermQuiz.astro): full in ink, spent as an outline. */
-.quiz-hearts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 12px; font-size: 0.92rem; color: var(--muted); }
-.hearts-row { display: inline-flex; gap: 3px; font-size: 1.15rem; line-height: 1; }
-.heart::before { content: "♥"; color: var(--red); }
-.heart[data-on="0"]::before { content: "♡"; color: var(--red); }
-/* What stands before a test: no hearts left, or the lesson to read again. */
-.quiz-stop { display: grid; gap: 12px; justify-items: start; margin: 0 0 14px; padding: 14px 16px; border: 1px solid var(--line); border-inline-start: 3px solid var(--primary); border-radius: var(--radius-m); background: var(--primary-soft); }
-.quiz-check { display: flex; align-items: center; gap: 10px; font-weight: 700; cursor: pointer; }
-.quiz-check input { width: 20px; height: 20px; accent-color: var(--primary); }
-.quiz-stop[hidden], .quiz-hearts[hidden] { display: none; }
-
-/* The start of a test: its own card, hearts in red (spent ones as outlines), an info tile on how they work. */
-.quiz-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: 10px; }
-.quiz-head h2 { margin: 0; }
-.quiz-head .quiz-hearts { margin: 0; }
-.quiz-start { display: grid; justify-items: center; gap: 10px; text-align: center; margin: 4px 0 14px; padding: 22px 18px; border: 1px solid var(--line); border-radius: var(--radius-l); background: var(--primary-soft); }
-.quiz-start[hidden] { display: none; }
-.quiz-cost { margin: 0; font-size: 0.92rem; }
-.btn.quiz-go { display: inline-flex; align-items: center; gap: 12px; padding: 14px 26px; font-size: 1.1rem; min-width: min(18rem, 100%); justify-content: center; }
-.quiz-go-cost { font-size: 0.9rem; white-space: nowrap; }
-
-/* Free refills in hand, beside the hearts; and the note when a run of three stars earns one. */
-.refill-badge { font-size: 0.82rem; font-weight: 700; padding: 2px 9px; border: 1px solid var(--red); color: var(--red); border-radius: 0; white-space: nowrap; }
-.refill-badge[hidden] { display: none; }
-.quiz-earned { margin: 8px 0 0; font-weight: 700; color: var(--red); }
-/* A lesson's exercises in writing, each with its model answer behind a fold. */
-.task-list { margin: 8px 0 0; padding-inline-start: 22px; display: grid; gap: 14px; }
-.task-list > li { padding-inline-start: 4px; }
-.task-list > li::marker { font-weight: 700; color: var(--red-ink); }
-.task-prompt { margin: 0 0 4px; }
-.task-ar { margin: 2px 0 6px; font-size: 1.35rem; line-height: 1.9; }
-.task-answer summary { cursor: pointer; font-weight: 700; color: var(--primary-ink); font-size: 0.92rem; }
-.task-answer p { margin: 6px 0 0; padding: 10px 14px; border-inline-start: 3px solid var(--sky, var(--line)); background: var(--surface); border-radius: 0 var(--radius-m) var(--radius-m) 0; white-space: pre-line; }
-
-/* A lesson's own diagram (LessonFigure.astro): a division tree as in Diagram.astro, or a table of forms. */
+/* ===== Diagrams (components/Diagram.astro, LessonFigure.astro): plain lines on a soft pane, square boxes with a
+   hairline, the focus in blue. Labels stay at least 13px in a 360-wide viewBox. ===== */
+.diagram { margin: 0; padding: 22px clamp(12px, 3vw, 24px) 16px; border: 1px solid var(--hairline); background: var(--soft); }
+.diagram .dg { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; overflow: visible; font-family: var(--font-body); }
+.diagram figcaption { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--hairline); color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
+.dg .fill { fill: var(--surface); stroke: var(--line); stroke-width: 1; }
+.dg .half { fill-opacity: 0.6; }
+.dg .focus { fill: var(--blue-soft); stroke: var(--blue); stroke-width: 2; }
+.dg .ln { fill: none; stroke: var(--muted); stroke-width: 1; stroke-linecap: square; stroke-linejoin: miter; }
+.dg .dash { stroke-dasharray: 5 5; }
+.dg .dot { fill: var(--ink); }
+.dg .bg { fill: var(--soft); }
+.dg .t { fill: var(--ink); font-size: 15px; }
+.dg .tm { fill: var(--muted); font-size: 13px; }
+.dg .ts { fill: var(--ink); font-size: 13px; }
+.dg .tb { font-weight: 600; }
+.dg .tf { fill: var(--blue-ink); }
+.dg .ta { font-family: var(--font-arabic); font-size: 15px; }
+.dg .dim { opacity: 0.4; }
+.dg .onred { fill: var(--on-blue); }
+/* A lesson's own table of forms (LessonFigure.astro): an ink rule under the head, hairlines between the rows. */
 .figure-grid-wrap { overflow-x: auto; }
-.figure-grid { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.95rem; }
+.figure-grid { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: var(--surface); }
 .figure-grid :is(th, td) { padding: 8px 10px; border-bottom: 1px solid var(--hairline); text-align: start; vertical-align: middle; }
-.figure-grid thead th { font-weight: 700; color: var(--muted); font-size: 0.85rem; border-bottom: 1.5px solid var(--line); }
-.figure-grid tbody th { font-weight: 700; }
+.figure-grid thead th { font-weight: 600; color: var(--muted); font-size: 0.8125rem; letter-spacing: 0.04em; border-bottom: 1px solid var(--ink); }
+.figure-grid tbody th { font-weight: 600; }
 .figure-grid .ar { font-size: 1.3rem; line-height: 1.7; text-align: center; white-space: nowrap; }
 .figure-grid thead .ar { font-size: 1.05rem; }
 .figure-grid tbody tr:last-child :is(th, td) { border-bottom: 0; }
@@ -752,5 +613,267 @@ html[data-madrasa] .madrasas[data-open] { margin-bottom: 28px; }
   .figure-grid .ar { font-size: 1.08rem; }
   .figure-grid tbody th { hyphens: auto; }
 }
+/* Diagrams keep their drawn geometry in every language: text-anchor start/end would otherwise swap sides in
+   right-to-left pages. Arabic-script labels still run right to left within themselves. */
+[dir="rtl"] svg.dg { direction: ltr; }
+[dir="rtl"] svg.dg text { unicode-bidi: plaintext; }
+
+/* ===== Tikrar (pages/[locale]/practice/, scripts/practice.js): choose passed lessons, shuffle, and review ===== */
+.tikrar-due { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 0 0 18px; border-inline-start: 3px solid var(--blue); }
+.tikrar-due[hidden], .tikrar-due-saved[hidden] { display: none; }
+.tikrar-due-body { flex: 1 1 22rem; min-width: 0; }
+.tikrar-due-body .eyebrow { margin: 0 0 4px; }
+.tikrar-due-text { margin: 0; font-weight: 600; }
+.tikrar-due-how { margin: 6px 0 0; font-size: 0.875rem; }
+.tikrar-due .btn[hidden] { display: none; }
+.tikrar-due-saved { margin: 0 0 12px; text-align: center; }
+.tikrar-empty { text-align: center; padding-block: 28px; }
+.tikrar-empty[hidden] { display: none; }
+.tikrar-empty h2 { margin-top: 0; }
+.tikrar-steps { list-style: none; padding: 0; margin: 8px 0 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; border-top: 1px solid var(--ink); }
+.tikrar-steps li { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; font-size: 0.95rem; border-bottom: 1px solid var(--hairline); }
+.tikrar-steps .tile-wrap { flex: none; min-width: 0; }
+.tikrar-steps .tile { min-width: 0; height: auto; padding: 0; border: 0; background: none; color: var(--blue); font-size: 1.25rem; }
+@media (max-width: 720px) { .tikrar-steps { grid-template-columns: 1fr; } }
+.tikrar-steps[hidden] { display: none; }
+/* The bar with the count and Start stays in view under the sticky header (104px on phones, 112px from 901px wide, the
+   status bar's height above it in the iPhone app). */
+.tikrar-bar { position: sticky; top: 112px; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-block: 12px; border-top: 1px solid var(--ink); }
+@media (max-width: 900px) { .tikrar-bar { top: 104px; } }
+html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0px)); }
+@media (min-width: 901px) { html[data-app="ios"] .tikrar-bar { top: calc(112px + env(safe-area-inset-top, 0px)); } }
+.tikrar-bar[hidden] { display: none; }
+.tikrar-count { margin: 0; margin-inline-start: auto; font-weight: 600; }
+.tikrar-options { flex-basis: 100%; font-size: 0.92rem; }
+.tikrar-options > summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; color: var(--muted); font-weight: 600; width: max-content; }
+.tikrar-options[open] { display: flex; flex-wrap: wrap; gap: 0 18px; align-items: center; }
+.tikrar-options[open] > summary { flex-basis: 100%; }
+.tikrar-path { margin-top: 28px; }
+.tikrar-path-head { display: flex; align-items: baseline; gap: 12px; font-size: 1.25rem; margin: 0 0 10px; padding-top: 10px; border-top: 1px solid var(--ink); }
+.tikrar-path-mine { font-family: var(--font-body); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--blue); }
+.tikrar-path-mine[hidden], .tikrar-others-head[hidden] { display: none; }
+.tikrar-others { margin: 34px 0 0; }
+.tikrar-others-head { display: flex; align-items: center; min-height: 44px; font-size: 0.875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0; padding: 6px 0; cursor: pointer; }
+.tikrar-others-head:hover, .tikrar-others[open] > .tikrar-others-head { color: var(--ink); }
+.tikrar-book { margin: 10px 0 0; padding: 0; overflow: hidden; }
+.tikrar-book + .tikrar-book { margin-top: 10px; }
+.tikrar-book > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 4px 16px; min-height: 44px; padding: 14px 18px; }
+.tikrar-book > summary::-webkit-details-marker { display: none; }
+.tikrar-book > summary::after { content: ""; width: 9px; height: 9px; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; transform: rotate(45deg); margin-top: -4px; grid-column: 3; grid-row: 1 / span 2; }
+.tikrar-book[open] > summary::after { transform: rotate(-135deg); margin-top: 4px; }
+.tikrar-book > summary:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+.tikrar-book-titles { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; min-width: 0; }
+.tikrar-book-titles .eyebrow { flex-basis: 100%; margin: 0 0 2px; }
+.tikrar-book-titles strong { font-family: var(--font-head); font-size: 1.1rem; font-weight: 700; }
+.tikrar-book-ar { font-family: var(--font-kufi); font-size: 1.1rem; color: var(--muted); }
+.tikrar-book-count { grid-column: 1; grid-row: 2; font-size: 0.875rem; color: var(--muted); }
+.tikrar-book[data-open="1"] .tikrar-book-count { color: var(--good); font-weight: 600; }
+.tikrar-book-body { padding: 4px 18px 16px; border-top: 1px solid var(--hairline); }
+.tikrar-book-all { font-weight: 600; margin-top: 6px; }
+.tikrar-book-all[hidden] { display: none; }
+.tikrar-chapter { border: 0; margin: 10px 0 0; padding: 0; min-width: 0; }
+.tikrar-chapter + .tikrar-chapter { border-top: 1px solid var(--hairline); padding-top: 8px; }
+.tikrar-chapter-head { font-size: 1rem; font-weight: 600; }
+.tikrar-chapter-head .ar { font-size: 1.05rem; }
+.tikrar-lessons { list-style: none; margin: 2px 0 0; padding: 0; padding-inline-start: 28px; display: grid; gap: 0; }
+.tikrar-lessons[hidden], .tikrar-lessons li[hidden], .tikrar-rest[hidden] { display: none; }
+.tikrar-lessons .check .ar { color: var(--muted); }
+.tikrar-rest { display: flex; align-items: center; gap: 2px; font-size: 0.85rem; margin: 2px 0 4px; padding-inline-start: 32px; }
+.tikrar-go { margin: 12px 0 0; font-size: 0.92rem; }
+.tikrar-go a { font-weight: 600; text-decoration: none; }
+.tikrar-test .question { margin-top: 14px; }
+.tikrar-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.tikrar-lessons .check, .tikrar-chapter-head { width: 100%; }
+/* A box to tick: a whole row to tap, at least 44px. */
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; padding: 6px 4px; border-radius: 0; }
+.check input { width: 18px; height: 18px; accent-color: var(--blue); flex: none; margin: 0; }
+.check[data-state="locked"], .check[data-state="locked"] :is(strong, span) { cursor: not-allowed; color: var(--muted); }
+.check[data-state="locked"] input { opacity: 0.5; }
+/* .ar is right-to-left itself, so its logical margins flip: push it to the line's end with the page's direction. */
+.tikrar-lessons .check .ar, .tikrar-chapter-head .ar { margin-inline-start: 0; margin-left: auto; }
+[dir="rtl"] .tikrar-lessons .check .ar, [dir="rtl"] .tikrar-chapter-head .ar { margin-left: 0; margin-right: auto; }
+@media (max-width: 560px) {
+  .tikrar-lessons { padding-inline-start: 10px; }
+  .tikrar-lessons .check, .tikrar-chapter-head { flex-wrap: wrap; row-gap: 0; }
+  .tikrar-lessons .check .ar, .tikrar-chapter-head .ar { flex-basis: 100%; text-align: start; margin: 0; }
+  .tikrar-name { flex: 1; min-width: 0; }
+  .tikrar-rest { padding-inline-start: 14px; }
+  .tikrar-book > summary { padding: 12px 14px; gap: 2px 10px; }
+  .tikrar-book-body { padding: 4px 12px 14px; }
+}
+
+/* ===== The end of a part (pages/[locale]/complete/[part].astro) ===== */
+.complete { text-align: center; padding: 32px 22px; border-top: 1px solid var(--ink); }
+.complete-tile { display: inline-grid; margin-bottom: 14px; }
+.complete-tile .tile { min-width: 3.25rem; height: 3.25rem; font-size: 1.3rem; }
+.complete h1 { margin: 6px 0 8px; }
+.complete h1 .ar { display: block; font-family: var(--font-kufi); font-size: 0.7em; color: var(--muted); margin-top: 4px; }
+.complete-missing { margin-top: 4px; max-width: 52ch; margin-inline: auto; }
+.complete-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 22px; }
+.complete-practice { display: flex; justify-content: center; }
+@media (max-width: 720px) { .complete-actions .btn { width: 100%; } }
+
+/* ===== Progress (pages/[locale]/study/progress.astro, scripts/study-progress.js) and the daily goal ===== */
+.progress-page[hidden], .progress-page [hidden] { display: none; }
+/* The figures: an ink rule on top, a hairline under; the label small, the number big in the title face. */
+.progress-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0 24px; margin: 18px 0 32px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--hairline); }
+.progress-stats > div { padding: 14px 0; }
+.progress-stats dt { font-size: 0.8125rem; color: var(--muted); }
+.progress-stats dd { margin: 4px 0 0; font-family: var(--font-head); font-size: 1.75rem; font-weight: 700; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.progress-stats dd a { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+/* The last 30 days: a strip of squares, filled on a day with a test. */
+.progress-activity { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 32px; }
+.progress-activity .tile, .study-today-tiles .tile { min-width: 0; width: 16px; height: 16px; padding: 0; border-color: var(--line); background: var(--surface); }
+.progress-activity .tile-filled, .study-today-tiles .tile-filled { background: var(--blue); border-color: var(--blue); }
+.progress-books { list-style: none; margin: 0 0 32px; padding: 0; border-top: 1px solid var(--ink); }
+.progress-books .card + .card { margin-top: 0; }
+.progress-book { display: flex; gap: 14px; align-items: flex-start; border-width: 0 0 1px; border-color: var(--hairline); background: transparent; padding: 16px 0; }
+.progress-book-body { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.progress-book-body .eyebrow { margin: 0; color: var(--muted); }
+.progress-book-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; }
+.progress-book-head .ar { font-family: var(--font-kufi); color: var(--muted); }
+.progress-book-title { font-family: var(--font-head); font-weight: 700; font-size: 1.1rem; color: var(--ink); text-decoration: none; }
+.progress-book-title:hover { color: var(--blue); text-decoration: underline; }
+.progress-bar { display: block; block-size: 6px; background: var(--hairline); overflow: hidden; margin-block: 6px 2px; }
+.progress-bar > span { display: block; block-size: 100%; inline-size: 0; background: var(--ink); }
+.progress-book-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.progress-book-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.progress-book[data-state="current"] { padding-inline: 13px 16px; border-inline-start: 3px solid var(--blue); background: var(--blue-soft); }
+.progress-book[data-state="current"] .tile { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.progress-book[data-state="current"] .progress-bar > span { background: var(--blue); }
+.progress-book[data-state="locked"] .tile { border-style: dashed; color: var(--muted); }
+.progress-book[data-state="locked"] .progress-book-title { color: var(--muted); }
+/* A closed book is one quiet line: no bar, and its reason only when it differs from the one above. */
+.progress-book[data-state="locked"] { padding-block: 10px; align-items: center; }
+.progress-book[data-state="locked"] :is(.progress-bar, .progress-book-links) { display: none; }
+.progress-book[data-state="locked"] .progress-book-state:empty { display: none; }
+.progress-weak { margin: 10px 0 14px; padding-inline-start: 1.2rem; display: grid; gap: 6px; }
+.progress-weak a { font-weight: 600; }
+.progress-note { margin-top: 28px; font-size: 0.9rem; }
+/* The "Today" bar at the top of the progress page (components/StudyToday.astro, scripts/study-today.js). */
+.study-today { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin: 18px 0 24px; padding: 14px 22px; border-inline-start: 3px solid var(--blue); }
+.study-today[hidden], .study-today [hidden] { display: none; }
+.study-today-main { flex: 1 1 16rem; min-width: 0; }
+.study-today-main .eyebrow { margin: 0 0 8px; }
+.study-today-tiles { display: inline-flex; gap: 6px; margin: 0; margin-inline-end: 12px; vertical-align: middle; }
+.study-today-main > .study-today-tiles + .study-today-count { display: inline; vertical-align: middle; }
+.study-today-count { margin: 0; font-weight: 600; font-size: 1.05rem; }
+.study-today-streak { margin: 4px 0 0; }
+.study-today-side { flex: 1 1 16rem; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; }
+.study-today-due { margin: 0; font-weight: 600; }
+.study-today-due a { text-decoration: underline; text-underline-offset: 3px; }
+.study-today-goal { display: flex; align-items: center; gap: 10px; font-size: 0.92rem; font-weight: 600; }
+.study-today-goal select { min-height: 44px; padding: 6px 10px; }
+/* A daily study reminder for the reader's calendar, or the app's notification (components/Reminder.astro). */
+.reminder { margin: 28px 0 0; }
+.reminder > summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font-weight: 600; }
+.reminder-row { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 14px; }
+.reminder-row label { display: grid; gap: 4px; font-size: 0.9rem; font-weight: 600; }
+.reminder-done[hidden] { display: none; }
+.reminder-done { margin: 10px 0 0; }
+
+/* ===== The certificate (pages/[locale]/study/[book]/certificate.astro): a framed page, printable ===== */
+.certificate[hidden], .certificate-locked[hidden] { display: none; }
+.certificate { margin: 8px 0 0; }
+.certificate-frame { position: relative; text-align: center; padding: clamp(28px, 6vw, 64px) clamp(18px, 6vw, 64px); background: var(--surface); color: var(--ink); border: 1px solid var(--ink); outline: 1px solid var(--hairline); outline-offset: -10px; }
+.certificate-brand { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; }
+.certificate-brand .ar { font-family: var(--font-kufi); font-size: 1.1rem; color: var(--muted); }
+.certificate-mark { flex: none; color: var(--ink); }
+.certificate-kicker { margin: 0 0 18px; }
+.certificate-record { margin: 6px 0; color: var(--muted); }
+.certificate-name { margin: 6px auto 10px; max-width: 32rem; }
+.certificate-name input { width: 100%; text-align: center; font: 700 clamp(1.5rem, 4vw, 2.2rem)/1.4 var(--font-head); color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--ink); padding: 4px 8px; border-radius: 0; }
+.certificate-name input:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.certificate-name input::placeholder { color: var(--muted); font-weight: 400; }
+.certificate-book { margin: 14px 0 6px; font-size: clamp(1.6rem, 4.5vw, 2.4rem); }
+.certificate-book .ar { display: block; margin-top: 8px; font-size: 0.85em; }
+.certificate-meta { margin: 0 0 18px; color: var(--muted); }
+.certificate-score { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; }
+.certificate-date { margin: 4px 0 22px; }
+.certificate-note { max-width: 36rem; margin: 6px auto 0; font-size: 0.85rem; color: var(--muted); }
+.certificate-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 18px 0 0; }
+.certificate-hint { text-align: center; font-size: 0.875rem; }
+.certificate-locked { text-align: center; padding-block: 28px; }
+.certificate-locked-title { font-family: var(--font-head); font-weight: 700; font-size: 1.6rem; line-height: 1.3; margin: 0 0 10px; }
+.certificate-exam > .card + .term-quiz { margin-top: 14px; }
+@media print {
+  .site-header, .study-nav, .tabbar, .site-footer, .no-print, .gloss-pop { display: none !important; }
+  main { padding: 0 !important; }
+  .certificate-frame { border-color: #000; outline-color: #000; color: #000; background: #fff; }
+  .certificate-name input { border-bottom-color: #000; color: #000; }
+  .certificate-name input::placeholder { color: transparent; }
+}
+
+/* ===== Questions and remarks under a lesson (components/LessonComments.astro, scripts/lesson-comments.ts) ===== */
+.lesson-help { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; margin: 0; font-size: 0.92rem; }
+.lesson-help a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.comments { margin: 20px 0 0; padding: 18px 0 0; border-top: 1px solid var(--ink); }
+.lesson-more > .comments { margin-top: 12px; }
+.comments-count { color: var(--muted); letter-spacing: 0; text-transform: none; font-weight: 600; }
+.comments h2 { margin: 6px 0 4px; }
+.comments-lead { margin: 0 0 18px; max-width: 46rem; font-size: 0.92rem; }
+.comments-status { margin: 0 0 16px; }
+.comments-status[hidden] { display: none; }
+.comment-list { list-style: none; margin: 0 0 22px; padding: 0; }
+.comment { padding: 14px 0; border-top: 1px solid var(--hairline); }
+.comment:last-child { border-bottom: 1px solid var(--hairline); }
+.comment-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; margin: 0 0 6px; font-size: 0.92rem; }
+.comment-head time, .comment-lang { color: var(--muted); }
+.comment-lang { font-size: 0.85rem; }
+.comment-body { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+/* Messages in a right-to-left language: the Arabic face, with room for its marks above and below. */
+.comment-body:is(:lang(ar), :lang(ur), :lang(fa)), .comment-reply p:is(:lang(ar), :lang(ur), :lang(fa)) { font-family: var(--font-arabic); font-size: 1.05rem; line-height: 2; padding-block: 2px; }
+.comment[data-status] { margin: 8px 0; padding-inline: 14px; border: 1px dashed var(--line); background: var(--surface); }
+.comment[data-status] + .comment { border-top-color: transparent; }
+.comment-note { margin: 8px 0 0; font-size: 0.85rem; color: var(--muted); }
+.comment-reply { margin: 12px 0 0; padding-block: 4px; padding-inline: 14px 0; border-inline-start: 3px solid var(--blue); }
+.comment-reply .eyebrow { margin: 0 0 2px; }
+.comment-reply p:last-child { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.comment-remove { display: inline-flex; align-items: center; min-height: 44px; margin: 0; padding: 0; background: none; border: 0; font: inherit; font-size: 0.85rem; font-weight: 600; color: var(--muted); text-decoration: underline; cursor: pointer; }
+.comment-remove[data-sure] { color: var(--bad); }
+.comments-out, .comments-form, .comments-write { display: none; }
+.comments[data-state="out"] .comments-out { display: flex; }
+.comments[data-state="in"]:not([data-writing]) .comments-write { display: inline-flex; }
+.comments[data-state="in"][data-writing] .comments-form { display: block; }
+.comments-out { flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 16px 18px; border: 1px solid var(--hairline); background: var(--surface); }
+.comments-out p { margin: 0; flex: 1 1 16rem; }
+.comments-form { max-width: 46rem; }
+.comments-who { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin: 0 0 12px; }
+.comments-who .field { flex: 1 1 14rem; margin: 0; }
+.comments-name[data-off="1"] input { color: var(--muted); background: transparent; }
+.comments-anon { flex: 1 1 14rem; }
+.comments-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.comments-actions .btn { min-width: 9rem; }
+.comments-actions .btn:disabled { cursor: progress; }
+.comments-form-status { margin: 0; flex: 1 1 14rem; font-size: 0.92rem; }
+.comments-form-status[data-kind="error"] { color: var(--bad); font-weight: 600; }
+.comments-form-status[data-kind="ok"] { font-weight: 600; }
+.comments-note { margin: 14px 0 0; font-size: 0.85rem; }
+@media (max-width: 560px) { .comments-actions .btn, .comments-out .btn { width: 100%; } }
+/* The moderation page (pages/[locale]/moderate.astro, scripts/moderate.ts). */
+.moderate { max-width: 52rem; }
+.moderate-tabs { display: flex; flex-wrap: wrap; gap: 0; margin: 18px 0; border-bottom: 1px solid var(--hairline); }
+.moderate-tabs button { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 0; background: none; color: var(--muted); font: inherit; font-weight: 600; cursor: pointer; box-shadow: inset 0 -2px 0 transparent; }
+.moderate-tabs button:hover { color: var(--ink); }
+.moderate-tabs button[aria-selected="true"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--blue); }
+.moderate-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.moderate-item { padding: 16px 0; border-bottom: 1px solid var(--hairline); }
+.moderate-item[data-busy] { color: var(--muted); }
+.moderate-page { display: inline-block; margin: 0 0 8px; font-size: 0.875rem; font-weight: 600; }
+.moderate-item .comment-body { margin: 0 0 4px; }
+.moderate-answer { margin: 12px 0 10px; }
+.moderate-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* ===== Right to left (ar, ur, fa): layout flips by itself through flex, grid and logical properties; these are the
+   few places that name a side. ===== */
+[dir="rtl"] .seg-ar, [dir="rtl"] .text-ref .ar { text-align: right; }
+[dir="rtl"] .part[data-open="false"] .part-toggle svg,
+[dir="rtl"] .chapter[data-open="false"] .chapter-toggle svg,
+[dir="rtl"] .text-part:not([open]) > summary .part-toggle svg,
+[dir="rtl"] .text-chapter:not([open]) > summary .part-toggle svg { transform: rotate(90deg); }
+/* The Arabic at the end of a row: pushed to the line's end with the page's direction. */
+.term-hero .ar, .part-ar { margin-inline-start: 0; margin-left: auto; }
+[dir="rtl"] .term-hero .ar, [dir="rtl"] .part-ar { margin-left: 0; margin-right: auto; }
+
 /* Phones: the buttons of a head or a result take the whole width. */
 @media (max-width: 900px) { .hero-actions .btn { width: 100%; } }

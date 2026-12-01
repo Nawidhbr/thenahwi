@@ -1,6 +1,7 @@
 ---
 import Photo from "../../../components/Photo.astro";
 import LevelCard from "../../../components/study/LevelCard.astro";
+import ScienceTag from "../../../components/ScienceTag.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { localTerms } from "../../../lib/localize";
 import { tracks, primers, primerLessons, primerPath, levelNumber, bookName } from "../../../lib/course";
@@ -31,7 +32,13 @@ const allPreviews = previews();
 // own, numbered 2a, 2b … across the level (levelNumber), with its name, Arabic title and first sentence; a book in
 // preparation is a quiet card. A locked card names what to pass first (`prev`): the card before it in its lane, or the
 // level before.
-const firstSentence = (text: string) => text.split(/(?<=[.!?۔])\s+/)[0];
+// The first sentence of a summary; a short abbreviation ("d. 723 AH") does not end it.
+const firstSentence = (text: string) => {
+  const parts = text.split(/(?<=[.!?۔])\s+/);
+  let out = parts[0];
+  for (let k = 1; k < parts.length && /(^|[\s(])\p{L}{1,2}\.$/u.test(out); k++) out += ` ${parts[k]}`;
+  return out;
+};
 const soonBooks = M.soonBooks as Record<string, { title: string; arabic: string }>;
 const lanesText = M.lanes as Record<Subject, { name: string; arabic: string; lead: string }>;
 const stages = M.stages as Record<string, string>;
@@ -163,7 +170,8 @@ const previewsFor = (books: string[]) => allPreviews.filter((p) => books.include
                     {b.lanes!.map((lane) => (
                       <section class={`lane lane-${lane.subject}`} data-lane={lane.subject} aria-label={`${lanesText[lane.subject].name}: ${b.heading}`}>
                         <p class="lane-head">
-                          <strong>{lanesText[lane.subject].name}</strong> <span class="ar" lang="ar">{lanesText[lane.subject].arabic}</span>
+                          <ScienceTag science={lane.subject} locale={locale} />
+                          <strong>{lanesText[lane.subject].name}</strong>
                           <span class="lane-lead muted">{lanesText[lane.subject].lead}</span>
                         </p>
                         {lane.cards.length > 0 ? (

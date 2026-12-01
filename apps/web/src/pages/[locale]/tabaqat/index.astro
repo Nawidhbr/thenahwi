@@ -1,23 +1,26 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import KbHero from "../../../components/KbHero.astro";
-import { fmt, localePaths, t } from "../../../i18n";
+import { dirOf, fmt, localePaths, t } from "../../../i18n";
 import { KB_SECTIONS, kbPath } from "../../../lib/kb";
 import { breadcrumbs } from "../../../lib/structured-data";
 import { BOOK_SIZE, bookText, tabaqatBooks } from "../../../lib/tabaqat";
 /**
- * The ṭabaqāt of the grammarians (/<locale>/tabaqat/): the overview of the ṭabaqāt works on the site whole, Ibn
- * al-Anbārī's Nuzhat al-alibbāʾ and al-Suyūṭī's Bughyat al-wuʿāt, each with its author, print, order and number of
- * entries, and a word on how the two fit together. Each book has its page ([book]/index.astro).
+ * The ṭabaqāt of the grammarians (/<locale>/tabaqat/; Atlas): the overview of the ṭabaqāt works on the site whole, Ibn
+ * al-Anbārī's Nuzhat al-alibbāʾ and al-Suyūṭī's Bughyat al-wuʿāt, as a table (the book, its author, order, print and
+ * number of entries), and a word on how the two fit together. Each book has its page ([book]/index.astro).
  */
 export const getStaticPaths = localePaths;
 const { locale } = Astro.params as { locale: string };
 const ui = t(locale);
 const T = ui.kb.tabaqat;
 const O = T.overview;
+const C = O.columns;
+const rtl = dirOf(locale) === "rtl";
+const num = (n: number) => new Intl.NumberFormat(locale).format(n);
 const books = tabaqatBooks().map((b) => {
   const size = BOOK_SIZE[b.id] ?? b.entries.length;
-  const count = b.entries.length === 0 ? T.inPreparation : b.entries.length < size * 0.98 ? fmt(O.progress, { n: b.entries.length, m: size }) : fmt(T.count, { n: b.entries.length });
+  const count = b.entries.length === 0 ? T.inPreparation : b.entries.length < size * 0.98 ? fmt(O.progress, { n: num(b.entries.length), m: num(size) }) : num(b.entries.length);
   return { b, text: bookText(locale, b), count };
 });
 const path = kbPath.tabaqat(locale);
@@ -25,32 +28,45 @@ const path = kbPath.tabaqat(locale);
 
 <BaseLayout image={KB_SECTIONS.tabaqat.photo} title={O.title} description={O.description} path="/tabaqat/" locale={locale} bleed jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: ui.kb.scholars.title, path: kbPath.scholars(locale) }, { name: O.title, path }])]}>
   <KbHero locale={locale} photo={KB_SECTIONS.tabaqat.photo} crumbs={[{ label: ui.nav.home, href: kbPath.home(locale) }, { label: ui.kb.scholars.title, href: kbPath.scholars(locale) }]} kicker={O.kicker} arabic={KB_SECTIONS.tabaqat.arabic} title={O.title} sub={O.lead} />
-  <div class="kb-wrap">
-    <section class="kb-section" aria-labelledby="tb-books-h">
-      <div class="kb-head"><div><p class="kb-kicker">{O.booksKicker}</p><h2 id="tb-books-h">{O.booksTitle}</h2></div><p class="kufi" lang="ar">كُتُبُ الطَّبَقَاتِ</p></div>
-      <ol class="tb-books">
-        {books.map(({ b, text, count }, i) => (
-          <li>
-            <a class="tb-book" href={kbPath.tabaqat(locale, b.id)}>
-              <span class="tb-n" aria-hidden="true"><span>{i + 1}</span></span>
-              <span class="tb-book-text">
-                <span class="kufi tb-book-ar" lang="ar">{b.arabicTitle}</span>
-                <strong>{b.title}</strong>
-                <span class="muted">{[`${b.author} (${b.died})`, O.order[b.order], b.edition.place + " " + b.edition.year, count].join(" · ")}</span>
-                <span>{text.summary}</span>
-                <span class="tb-book-open">{O.open} →</span>
-              </span>
-            </a>
-          </li>
-        ))}
-      </ol>
+  <div class="atlas-wrap">
+    <section class="atlas-section" aria-labelledby="tb-books-h">
+      <div class="section-head">
+        <div>
+          <p class="kicker">{O.booksKicker}</p>
+          <h2 id="tb-books-h">{O.booksTitle}</h2>
+        </div>
+        <p class="kufi tb-head-ar" lang="ar">كُتُبُ الطَّبَقَاتِ</p>
+      </div>
+      <div class="table-scroll">
+        <table class="atlas-table tb-books">
+          <thead>
+            <tr><th scope="col">{C.book}</th><th scope="col">{C.author}</th><th scope="col">{C.order}</th><th scope="col">{C.print}</th><th scope="col" class="end">{C.entries}</th></tr>
+          </thead>
+          <tbody>
+            {books.map(({ b, text, count }) => (
+              <tr>
+                <td class="tb-books-book">
+                  <a class="name" href={kbPath.tabaqat(locale, b.id)}>{b.short ?? b.title}</a>
+                  <span class="kufi tb-books-ar" lang="ar">{b.arabicTitle}</span>
+                  <span class="sub">{text.summary}</span>
+                  <a class="more-link tb-books-open" href={kbPath.tabaqat(locale, b.id)}>{O.open} {rtl ? "←" : "→"}</a>
+                </td>
+                <td class="tb-books-author"><a href={kbPath.scholar(locale, b.authorSlug)}>{b.author}</a><span class="sub num">{b.died}</span></td>
+                <td class="tb-books-order">{O.order[b.order]}</td>
+                <td class="tb-books-print">{b.edition.place}<span class="sub num">{b.edition.year}</span></td>
+                <td class="num end k tb-books-n">{count}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </section>
 
-    <section class="kb-section" aria-labelledby="tb-together-h">
-      <p class="kb-kicker">{O.togetherKicker}</p>
+    <section class="atlas-section tb-together" aria-labelledby="tb-together-h">
+      <p class="kicker">{O.togetherKicker}</p>
       <h2 id="tb-together-h">{O.togetherTitle}</h2>
-      <p>{O.together}</p>
-      <p><a class="kb-link" href={kbPath.generations(locale)}>{O.generations} →</a></p>
+      <p class="lead">{O.together}</p>
+      <p><a class="more-link" href={kbPath.generations(locale)}>{O.generations} {rtl ? "←" : "→"}</a></p>
     </section>
   </div>
 </BaseLayout>

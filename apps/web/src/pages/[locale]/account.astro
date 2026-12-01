@@ -11,7 +11,7 @@ import { APPLE_SIGN_IN } from "../../config/site";
  * itself is static. A Google (or, with APPLE_SIGN_IN, Apple) sign-in and a mailed link come back here with ?code=. An access code can be redeemed here
  * once signed in (redeem_code in Supabase); a link with ?redeem=<code> fills it in, also across the sign-in. Not
  * indexed, not in the sitemap.
- * Laid out like the knowledge base: a black panel (what an account is, or who is signed in) beside the form.
+ * Laid out in Atlas (account.css): a soft panel (what an account is, or who is signed in) beside the form.
  */
 export const getStaticPaths = localePaths;
 const { locale } = Astro.params as { locale: string };
@@ -34,9 +34,9 @@ const privacyLink = `<a href="/${locale}/privacy/">${A.privacyLink}</a>`;
 <BaseLayout title={A.title} description={A.description} path="/account/" locale={locale} noindex bleed>
   <section class="account" data-account data-state="loading" data-locale={locale} data-texts={JSON.stringify(texts)}>
     <div class="account-panel">
-      <p class="kb-crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {A.title}</p>
+      <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {A.title}</p>
       <div data-show="loading out code offline">
-        <p class="kb-kicker">{A.kicker}</p>
+        <p class="kicker">{A.kicker}</p>
         <h1>{A.heroTitle}</h1>
         <ul class="account-perks">
           {(A.perks as string[]).map((p) => <li>{p}</li>)}
@@ -44,7 +44,7 @@ const privacyLink = `<a href="/${locale}/privacy/">${A.privacyLink}</a>`;
         <p class="account-panel-note">{A.lead}</p>
       </div>
       <div data-show="in" hidden>
-        <p class="kb-kicker">{A.signedInKicker}</p>
+        <p class="kicker">{A.signedInKicker}</p>
         <p class="account-id"><span class="account-initial" aria-hidden="true" data-initial></span><span><strong class="account-email" data-email></strong><span class="account-how" data-how></span></span></p>
       </div>
     </div>
@@ -111,10 +111,10 @@ const privacyLink = `<a href="/${locale}/privacy/">${A.privacyLink}</a>`;
       <div data-show="in" hidden>
         <p class="account-welcome" data-welcome hidden>{A.welcome}</p>
         <h2 class="account-h">{A.progressTitle}</h2>
-        <div class="account-stats">
-          <p><span class="account-num" data-stat-tests>–</span><span>{A.statTests}</span></p>
-          <p><span class="account-num" data-stat-steps>–</span><span>{A.statSteps}</span></p>
-        </div>
+        <dl class="account-stats">
+          <div><dt>{A.statTests}</dt><dd class="account-num" data-stat-tests>–</dd></div>
+          <div><dt>{A.statSteps}</dt><dd class="account-num" data-stat-steps>–</dd></div>
+        </dl>
         <p class="account-fine" data-saved-at></p>
         <a class="account-primary" href={`/${locale}/study/`}>{A.continue}</a>
         <p class="account-links">

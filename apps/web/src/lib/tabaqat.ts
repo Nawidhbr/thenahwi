@@ -1,5 +1,5 @@
 import { getBackground, getTabaqat, tabaqatEntriesOf, type BackgroundPerson, type TabaqatBook, type TabaqatEntry } from "@nahwi/content";
-import { t } from "../i18n";
+import { RTL, t } from "../i18n";
 import { diedHijri, hijriCentury, kbPath, lastPlace } from "./kb";
 
 /**
@@ -85,5 +85,100 @@ export const scanHref = (b: TabaqatBook, page: string | number) => {
   return b.edition.pageUrl ? b.edition.pageUrl.replace("{leaf}", String(pdf - 1)) : `${b.edition.scan}#page=${pdf}`;
 };
 
+/**
+ * A run of numbers ("53–57") kept left to right inside right-to-left text, where the dash between them would turn it
+ * round ("57–53"): wrapped in the Unicode isolates LRI … PDI on a right-to-left page. `rangeVars` does the same for the
+ * {from} and {to} of a template whose dash stands between them ("AH {from}–{to}").
+ */
+export const ltrRun = (s: string | number, locale: string) => (RTL.has(locale) ? `\u2066${s}\u2069` : String(s));
+export const rangeVars = (from: string | number, to: string | number, locale: string) => (RTL.has(locale) ? { from: `\u2066${from}`, to: `${to}\u2069` } : { from, to });
+
 /** The first page of an entry. */
 export const firstPage = (e: TabaqatEntry) => e.pages.split("–")[0];
+/** The last page of an entry. */
+export const lastPage = (e: TabaqatEntry) => e.pages.split("–").at(-1) ?? e.pages;
+
+/**
+ * The sections of an alphabetical book (the Bughya: "بَابُ الْمُحَمَّدِينَ", then the letters), each on a page of its own
+ * (/<locale>/tabaqat/<book>/section/<n>/, `[book]/section/[n].astro`), so that the book's page stays light: its page
+ * has the index of the sections and a search of all the entries (`[book]/entries.json.ts`, scripts/tabaqat-search.js).
+ * `tr` is the heading's transliteration and `short` the letter shown in the index (data, like the headings themselves).
+ */
+const SECTION_NAMES: Record<string, { tr: string; short: string }> = {
+  "بَابُ الْمُحَمَّدِينَ": { tr: "Bāb al-Muḥammadīn", short: "مُحَمَّد" },
+  "بَابُ الْأَحْمَدِينَ": { tr: "Bāb al-Aḥmadīn", short: "أَحْمَد" },
+  "حَرْفُ الْهَمْزَةِ": { tr: "Ḥarf al-hamza", short: "أ" },
+  "حَرْفُ الْبَاءِ": { tr: "Ḥarf al-bāʾ", short: "ب" },
+  "حَرْفُ التَّاءِ": { tr: "Ḥarf al-tāʾ", short: "ت" },
+  "حَرْفُ الثَّاءِ": { tr: "Ḥarf al-thāʾ", short: "ث" },
+  "حَرْفُ الْجِيمِ": { tr: "Ḥarf al-jīm", short: "ج" },
+  "حَرْفُ الْحَاءِ": { tr: "Ḥarf al-ḥāʾ", short: "ح" },
+  "حَرْفُ الْخَاءِ": { tr: "Ḥarf al-khāʾ", short: "خ" },
+  "حَرْفُ الدَّالِ": { tr: "Ḥarf al-dāl", short: "د" },
+  "حَرْفُ الذَّالِ": { tr: "Ḥarf al-dhāl", short: "ذ" },
+  "حَرْفُ الرَّاءِ": { tr: "Ḥarf al-rāʾ", short: "ر" },
+  "حَرْفُ الزَّايِ": { tr: "Ḥarf al-zāy", short: "ز" },
+  "حَرْفُ السِّينِ": { tr: "Ḥarf al-sīn", short: "س" },
+  "بَابُ الشِّينِ": { tr: "Bāb al-shīn", short: "ش" },
+  "بَابُ الصَّادِ": { tr: "Bāb al-ṣād", short: "ص" },
+  "حَرْفُ الضَّادِ": { tr: "Ḥarf al-ḍād", short: "ض" },
+  "حَرْفُ الطَّاءِ": { tr: "Ḥarf al-ṭāʾ", short: "ط" },
+  "بَابُ الظَّاءِ": { tr: "Bāb al-ẓāʾ", short: "ظ" },
+  "بَابُ الْعَيْنِ": { tr: "Bāb al-ʿayn", short: "ع" },
+  "بَابُ الْغَيْنِ الْمُعْجَمَةِ": { tr: "Bāb al-ghayn al-muʿjama", short: "غ" },
+  "بَابُ الْفَاءِ": { tr: "Bāb al-fāʾ", short: "ف" },
+  "بَابُ الْقَافِ": { tr: "Bāb al-qāf", short: "ق" },
+  "بَابُ الْكَافِ": { tr: "Bāb al-kāf", short: "ك" },
+  "بَابُ اللَّامِ": { tr: "Bāb al-lām", short: "ل" },
+  "بَابُ الْمِيمِ": { tr: "Bāb al-mīm", short: "م" },
+  "بَابُ النُّونِ": { tr: "Bāb al-nūn", short: "ن" },
+  "بَابُ الْوَاوِ": { tr: "Bāb al-wāw", short: "و" },
+  "بَابُ الْهَاءِ": { tr: "Bāb al-hāʾ", short: "ه" },
+  "بَابُ الْيَاءِ": { tr: "Bāb al-yāʾ", short: "ي" },
+};
+export interface TabaqatSection {
+  /** Its number in the book's order, from 1: its address. */
+  n: number;
+  arabic: string;
+  tr: string;
+  short: string;
+  entries: TabaqatEntry[];
+  /** The numbers of its first and last entry, and the pages of the print it fills. */
+  from: number;
+  to: number;
+  pages: string;
+}
+const sectionCache = new WeakMap<TabaqatBook, TabaqatSection[]>();
+/** The sections of a book, in its order; none for a book in order of death. */
+export function bookSections(b: TabaqatBook): TabaqatSection[] {
+  if (b.order !== "alphabetical") return [];
+  const cached = sectionCache.get(b);
+  if (cached) return cached;
+  const out: TabaqatSection[] = [];
+  for (const e of b.entries) {
+    const arabic = e.section ?? "";
+    const last = out[out.length - 1];
+    if (last && last.arabic === arabic) last.entries.push(e);
+    else out.push({ n: out.length + 1, arabic, tr: SECTION_NAMES[arabic]?.tr ?? "", short: SECTION_NAMES[arabic]?.short ?? arabic, entries: [e], from: 0, to: 0, pages: "" });
+  }
+  for (const s of out) {
+    s.from = s.entries[0].n;
+    s.to = s.entries[s.entries.length - 1].n;
+    const p1 = firstPage(s.entries[0]);
+    const p2 = lastPage(s.entries[s.entries.length - 1]);
+    s.pages = p1 === p2 ? p1 : `${p1}–${p2}`;
+  }
+  sectionCache.set(b, out);
+  return out;
+}
+/** The address of a section's page. */
+export const sectionHref = (locale: string, b: Pick<TabaqatBook, "id">, n: number) => `/${locale}/tabaqat/${b.id}/section/${n}/`;
+/** The address of a part after the entries (the Bughya's lists and its chapter of hadiths: `[book]/appendix/[part].astro`). */
+export const appendixHref = (locale: string, b: Pick<TabaqatBook, "id">, id: string) => `/${locale}/tabaqat/${b.id}/appendix/${id}/`;
+/** The section an entry stands in. */
+export const sectionOf = (b: TabaqatBook, e: Pick<TabaqatEntry, "n">) => bookSections(b).find((s) => e.n >= s.from && e.n <= s.to);
+/** Where an entry stands in its book's list: its row on the section's page, or on the book's page. */
+export const entryInList = (b: TabaqatBook, e: Pick<TabaqatEntry, "n" | "id">, locale: string) => {
+  const s = sectionOf(b, e);
+  return `${s ? sectionHref(locale, b, s.n) : kbPath.tabaqat(locale, b.id)}#e-${e.id}`;
+};

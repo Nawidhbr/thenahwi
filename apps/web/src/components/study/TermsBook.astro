@@ -35,7 +35,7 @@ const own = (ui.track.levels as Record<string, { title: string; lead: string }>)
 >
   <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {fmt(ui.track.trackName, { track: "1" })}</p>
   <header class="track-head level-one-head">
-    <p class="ar level-one-ar" lang="ar">إِيساغُوجِي</p>
+    <p class="level-one-ar" lang="ar">{getMatn().arabicTitle}</p>
     <h1>{own.title}</h1>
     <p class="lead">{own.lead}</p>
     <SourceNote info={matnSource(locale)} locale={locale} variant="line" />

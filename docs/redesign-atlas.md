@@ -87,11 +87,11 @@ wins a tie): `atlas/base.css`, `atlas/chrome.css`, `atlas/kb.css`, `atlas/schola
 | `base.css` | phase 1 (ask before changing) | type, links, buttons, fields, tables, science tags, cards, panels, the shared Atlas patterns, the widgets used everywhere (info tile and pop-up, word pop-up, search marks, source note, translation fold, verse, utilities `u-…`) |
 | `chrome.css` | phase 1 (ask before changing) | header, menu, second row, tab bar and menu sheet, settings and account menus, search window, footer, social links, the apps |
 | `home.css` | phase 1 | the home page |
-| `kb.css` | phase 2, knowledge base | KbHero, KbBand and the `kb-…` frame (rows, links, aside, body, toc, sources, pager, filters, toolbar, select), the library (`lib-…`), handbook pages, catalogue (`cat-…`, `tree`), articles, glossary list, news (`kb-news`, `news-tabs`), updates, about, contact |
+| `kb.css` | phase 2, knowledge base | KbHero, KbBand and the `kb-…` frame (head, tabs, sections, body and aside, toc, tables `kb-table`, lists `kb-index` and `kb-link-list`, sources, pager, note, filters, toolbar, select), the library (`lib-…`), handbook pages, catalogue (`cat-…`, `tree`), articles, glossary (`gl-…`), news (`kb-news`), updates, about, contact |
 | `scholars.css` | phase 2, scholars | scholars list and page (`kb-people`, `kb-person`, `kb-works`, `kb-places`), generations (`gen-…`), the ṭabaqāt (`tb-…`) |
-| `study.css` | phase 2, study portal | paths and levels (`madrasa-…`, `level-…`, `lane-…`), tiles and the path, terms, tests and hearts (`quiz-…`, `option`), tikrār, texts and matn, diagrams (`dg`), lessons (`lesson-hero`, `primer-…`, `fold-card`), comments, moderation, progress, today, reminder, certificate, complete |
+| `study.css` | phase 2, study portal | paths and levels (`madrasa-…`, `level-…`, `lane-…`), tiles and the path, terms, tests and hearts (`quiz-…`, `option`), tikrār, texts and matn, diagrams (`dg`), lessons (`lesson-bar`, `lesson-layout`, `lesson-nav`, `lesson-box`, `term-rows`, `lesson-pager`, `primer-…`, `fold-card`), comments, moderation, progress, today, reminder, certificate, complete |
 | `account.css` | phase 2, account and prices | account page, prices and legal pages, subscribe and support windows, the access note, the App Store window, Paddle's overlay |
-| `tools.css` | phase 2 | the conjugation tool (`tasrif-…`) and the old checker form |
+| `tools.css` | phase 2 | the conjugation tool (`tasrif-…`) |
 
 The legacy rules were moved into these files unchanged on 1 December 2026 (the order inside each file is the old order);
 only the shared parts were rewritten. A new colour is a new token in `global.css` (light and dark): ask the lead, so
@@ -227,3 +227,213 @@ Done (1 December 2026, not committed):
 
 Next: phase 2, one agent per file of the table above (kb, scholars, study, account with tools), each reading B-Scholar,
 B-Entry or B-Lesson; then the end of the list "Everywhere, at the end".
+
+## Phase 2 — the account and the tools: done / next
+
+Done (1 December 2026, not committed; `atlas/account.css`, `atlas/tools.css`, after B-Home's tables, buttons and soft
+band). Only the look changed: what is sold, the prices, the Paddle and RevenueCat calls and what `data-app` hides are
+as they were.
+
+- **Account page**: the soft panel beside the form, its text on the Atlas grid under the logo (the panel bleeds to the
+  edge of the page); what an account gives as a list under an ink rule with a blue check before each line; signed in,
+  the initial on an ink square under an ink rule. The form: Google and Apple outlined, the "Code by email / Password"
+  bar with the chosen half blue-soft on a blue rule, fields with the label above, the main action a square blue button,
+  the other actions blue links of 44px; the progress as two figures (`<dl>`, label above, the number in Kufi); each later
+  part (access, code, password, data) under an ink rule; messages with an amber or green rule at their start.
+- **Prices**: a soft band with crumbs, kicker, h1 and lead (`.price-hero`, B-Scholar's head); the three levels side by
+  side under an ink rule with hairlines between them, plan names and prices in Kufi, what each gives as hairline rows
+  with a blue check, full access on the soft ground under a 3px blue rule; the two parts below each under an ink rule;
+  the questions as rows that open with a blue +/−.
+- **Legal pages** (terms, refunds, privacy): `bleed` now, the same soft band (`.legal-head`: crumbs, h1, the date or the
+  lead), then the text in a reading column with each part under a hairline (`.legal`).
+- **Windows** (subscribe, support, App Store): square, a hairline and `--shadow-pop`, the soft panel beside the steps;
+  the plans as bordered answers (B-Lesson), the chosen one blue-soft with a 4px blue rule at its start; the close button
+  44px; on phones a sheet from the bottom whose last line keeps clear of the home indicator
+  (`env(safe-area-inset-bottom)`), the close button at the sheet's top corner.
+- **Access note**: an ink panel, now with the class `.panel-deep` itself; the kicker light blue, the title in Kufi, the
+  main action blue, the other links white.
+- The components use the base classes `.crumbs`, `.kicker` and `.atlas-wrap` instead of `kb-crumbs`, `kb-kicker` and
+  `kb-wrap`, so they no longer depend on `kb.css`.
+- **Conjugation tool** (`pages/en/tools/tasrif.astro`, `bleed`): a soft band with the crumbs, the h1, its Arabic in Kufi
+  under it, the lead and the form (three fields with the label above; root and pattern side by side on a phone); then
+  one table per tense in a grid of four, three, two or one: the title above an ink rule, hairlines between the rows,
+  the person with its pronoun in muted text, the form at the end of the row (a span of its own, so the cell keeps the
+  page's direction). A missing form is a muted note, not Arabic. The script's own caption "naṣb" is written "nasb" (the
+  bundled script does not pass through the middleware). The old checker rules (`.checker`, `.row`, `.premise`, `.result`,
+  The Mantiqi's syllogism form) were used only by this page and are gone; the missing spaces before the glossary links
+  in the note are fixed.
+- `docs/accounts-payments.md` describes the new look (account page, prices and windows, legal pages).
+- Checked: `npm test -w @nahwi/web` (146 tests); a normal build, `check-site.mjs` (12,253 pages, 0 errors), Playwright
+  `layout.spec` for the account, prices, terms and tool pages (desktop, phone, 360px), `account.spec`, `app-ios.spec`,
+  `tools.spec` (23 passed, 3 skipped); screenshots at 1440 and 390, light and dark, `/en/` and `/ar/`.
+- `npm run check:payments` stops before it checks anything: `scripts/check-payments.mjs` still looks for The Mantiqi's
+  al-Kātī (`dist/en/study/kati`). A copy pointed at al-ʿIzzī (outside the repository) passes every check of the prices,
+  the subscribe window, Paddle's checkout, the hearts refill, the access note, the Android app and the iPhone app's App
+  Store window; its three failures are the script's own Mantiqi leftovers (an exact `class="lockable"`, the page
+  `/en/scholars/abhari/`, al-ʿIzzī's first lesson locked by the order of lessons for a paid reader).
+
+Next: the script `check-payments.mjs` made The Nahwi's (the coordinator's: it is outside this area); the eight other
+languages need no new keys from this area (no interface text was added).
+
+## Phase 2 — the study portal: done / next
+
+Done (1 December 2026, not committed; `atlas/study.css`, `components/study/`, the study pages, after B-Lesson). Only
+the look changed: the study rules (`lib/progress.js`), the scripts, `routes.ts`, offline and `study-data.js` are as they
+were; no new page type.
+
+- **Lessons as B-Lesson** (`components/study/LessonFrame.astro`, new, used by `PrimerLesson` and `TrackLesson`; the
+  pages are `wide` now): a white bar under the site header (study portal / path and level / the book in bold; "3 of 35"
+  with a 140px `<progress>`), then the lessons of the book at the side (the parts, the current part open as a `.path`,
+  the page in `--blue-soft` with a 3px blue rule at its start; states and stars from `settings-menu.js` as on a book's
+  page), the lesson in white cards (the head with "Lesson n", the book's science as its Arabic tag, the title, its
+  Arabic in Kufi, then the text of the book in the reader's face, large; the explanation with its examples as bordered
+  boxes; exercises; the test; "Previous lesson" outlined and "Next lesson: <name>" blue once passed; the conversation),
+  and the aside ("Terms in this lesson": transliteration, Arabic in Kufi, meaning, under an ink rule; the tikrār box as
+  an ink panel leading to the practice page). From 760px two columns (the list of lessons under the lesson); on phones
+  one column in the order lesson, terms, exercises and test, way on, conversation, tikrār, list. The notes (preview,
+  access, lock) stand above the lesson; the lesson parts each sit in a `<div class="lockable">` with no box
+  (`display: contents`), so `class="lockable"` and the structured data's `.lockable` stay as they were.
+- **The study page**: the madrasa cards white with a hairline, the photo beside the text, the chosen one with a blue rule
+  at its start; each level under an ink rule with its number in a square; the lanes under their science tags
+  (`ScienceTag`, صَرْف / نَحْو) with name and lead; the current level the ink panel; a locked level or a book in
+  preparation a dashed quiet line (an empty number is not drawn); the window of a locked level square with an ink rule
+  and `--shadow-pop`. In Arabic the path's Arabic name and the lane's name are not repeated.
+- **Lists of lessons and terms** (`.path`): rows under an ink rule with hairlines, the number in the title face, the
+  Arabic in Kufi, stars in blue from two; current in the soft blue with the blue rule, locked muted with a lock. `.tile` is
+  a square now (outlined, ink when filled, blue for the current), not a rotated tile; `BookCatalogue` (kb) uses it too.
+- **A book's page** (`PrimerBook`, `TrackLevel` `wide`; `TermsBook`): the kicker with the science tag, the Arabic title
+  in Kufi, h1 with the author, the lead, the facts as figures under an ink rule, the parts as white cards two side by
+  side. Al-Mabadi's parts and chapters fold under ink rules, the toggles square 44px.
+- **Tests and hearts**: the start a soft panel with the main button ("Start the test −1 ♥"); answers bordered with the
+  letter in a square, right green and wrong red (the only red), a question's rule stays a hairline; the result a soft
+  panel under an ink rule, stars in blue, the score in Kufi; hearts blue, spent ones muted outlines.
+- **Tikrār, texts, progress, certificate, comments, moderation**: square and hairlined; the practice steps as numbers
+  under an ink rule; the sticky bar of the practice page now stays below the sticky header (104px, 112px from 901px,
+  plus the status bar in the iPhone app); texts' Arabic titles in Kufi at the start of the line; progress figures under
+  an ink rule, the current book blue-soft with a blue rule, the 30 days as squares; the certificate framed in ink;
+  moderation tabs as the second row's tabs. Touch targets of 44px for the folds, toggles, "Model answer", the help and
+  comment links.
+- **Diagrams**: square boxes with a 1px line (`rx` removed in `Diagram.astro` and `LessonFigure.astro`), plain 1px
+  lines, no shadows, the focus blue-soft with a blue line and blue-ink text, on a soft pane with a hairline.
+- Fixed on the way: Mantiqi leftovers in the portal's files (al-Mabadi's page showed إِيساغُوجِي, the certificate's Arabic author
+  al-Abhari); the study page's first sentence of a summary no longer stops at "(d."; `primer.textLead` no longer
+  promises Google Translate.
+- New keys in `en.json` under `lesson` (nav, allLessons, previous, nextLesson, termsHere, tikrar, tikrarBody,
+  tikrarGo), for the translators.
+- `docs/study.md` describes the new look (the study page, the frame of a lesson, diagrams, examples, progress, hearts).
+- Checked: `npm test -w @nahwi/web` (150 tests); with the dev server: no page of the portal scrolls sideways at 360 or
+  1440 and none has a script error (17 pages in en, ar, ur); screenshots in `/tmp/study-shots/` (`f-…`, `r1-…`–`r3-…`):
+  1440, 800 and 390, light and dark, `/en/` and `/ar/`, the iPhone app (`?source=ios`), a locked lesson, a preview, a
+  test in progress and its result, the window of a locked level.
+
+Next: the term page (`pages/[locale]/terms/[slug].astro`, the lessons of al-Mabadi) still has its own frame, now only
+restyled (`.card-current`, `.term-hero`): it could use `LessonFrame` too; the complete page, the practice page and the
+text pages are restyled through `study.css` only. A full build and the Playwright specs (`learning`, `layout`,
+`app-ios`, `comments`) are for the coordinator's `npm run check`.
+
+## Phase 2 — the scholars and the ṭabaqāt: done / next
+
+Done (1 December 2026, not committed; styles in `atlas/scholars.css`, the heads are the knowledge base's KbHero):
+
+- **A scholar** (`scholars/[slug].astro`) as B-Scholar: KbHero with the roles as kicker, the name, the Arabic, the
+  summary and the full name, and the facts (died, place, from, school linked to the generations); the works as a table
+  (work, kind, science, Arabic at the row's end), a work linked to its page and tagged with its sciences when a handbook
+  or library book by him has the same Arabic title (`workSciences`); the life, the uncertain (a soft panel), "Written on
+  his works" as a table, the reception, the sources under an ink rule; the aside as cards: "In the ṭabaqāt" link cards,
+  "Taught on The Nahwi", the school, his places down an ink line with blue dots, his books. On a phone the tables
+  become blocks.
+- **The scholars** (`scholars/index.astro`): KbHero with the photo, the generations and the two books as link cards,
+  the filters (the knowledge base's `.kb-toolbar`), then each century under an ink rule, a row per scholar (the name a
+  link over the whole row, the year, roles and summary, the full Arabic name at the end, his ṭabaqāt entries as small
+  outlined links).
+- **The generations** (`scholars/generations.astro`): the intro beside a soft panel (the ṭabaqāt works, two outlined
+  buttons to the two views); al-Zubaydī's lists under an ink rule, each generation a row with its number in Kufi (the
+  rotated tiles are gone), each name with its Arabic and, on one line under it, year, city, entry, his ṭabaqāt entries
+  and his books; the later schools and the centuries in columns under ink rules.
+- **The ṭabaqāt overview** (`tabaqat/index.astro`): the two books as a table (book with Arabic and summary, author,
+  order, print, entries), blocks on a phone.
+- **A book** (`tabaqat/[book]/index.astro`): KbHero with photo and facts (author, died, printed, entries); our
+  introduction beside the print's details; folds with an ink rule and a plus; the Nuzha's entries as rows by century.
+  **The Bughya is split**: its book page (3.1 MB of HTML before) is now 107 KB: the index of its 30 sections (letter,
+  transliteration, Arabic, entries, numbers) and a search of all 2,205 entries (`scripts/tabaqat-search.js`, reading
+  `/<locale>/tabaqat/bughya/entries.json`, 0.7 MB, 147 KB gzipped, only when the reader searches; first 100 matches,
+  marked with `window.__hl`; `#century=c9` kept). Each section has a page, `/tabaqat/bughya/section/<n>/` (at most
+  0.5 MB: Bab al-Muhammadin, 529 entries): the letters as square links, its rows with a search and a century dropdown,
+  previous and next. The parts after the entries (the lists of kunyas and nisbas, the chapter of hadiths: 0.8 MB of the
+  old page) have a page each, `/tabaqat/bughya/appendix/<id>/`. Every entry keeps its address; `#s3`, `#section=s3`
+  and `#kuna` on the book page lead to the new pages. Section names: `bookSections` in `lib/tabaqat.ts` (with their
+  transliteration and the index letter, as data).
+- **An entry** (`tabaqat/[book]/[id].astro`) as B-Entry: crumbs (with the section), "Entry 224 of 2,205" in Kufi
+  (linked to its row in its section), the name, the Arabic heading; `TabaqatParagraphs` no longer borrows the lesson
+  classes: paragraphs under an ink rule, between hairlines, the page above each (linked to the scan) with the copy
+  button, our English shown under the Arabic (decisions 2026-12-01); outlined previous and next; the aside with the facts
+  (died, place, pages of the print, section), the soft "Scholar page" card, the other book's entry and the note on the
+  print. Number ranges stay left to right in Arabic, Urdu and Persian (`ltrRun`, `rangeVars`).
+- Interface text: new keys in `en.json` under `kb.scholar` (died, place, from, work, kind, science, arabic, by,
+  inTabaqat, entryCard, taught), `kb.tabaqat` (sectionN, partN, sectionsTitle, sectionsLead, searchBook, searchMore,
+  searchOffline, prevSection, nextSection, sectionLead, entries, numbers, range, rangeOne, printPages, died, place,
+  scholarPage, printNote), `kb.tabaqat.overview.columns`, `kb.tabaqat.bughya` (sectionTitle, sectionDescription,
+  appendixTitle, appendixDescription): for the translators. No longer used: `kb.tabaqat.bughya.entriesTitle`,
+  `entriesLead`, `allSections`.
+- Tests: `e2e/tabaqat.spec.ts` (the Bughya's search by name, Arabic and century; the old addresses; a section's filter;
+  an entry's way back to its row). Checked: `npm test -w @nahwi/web` (146), a build (12,316 pages), `check-site.mjs`
+  (0 errors, 0 warnings), Playwright `tabaqat.spec`, `app-ios.spec`, and `layout.spec` and `tools.spec` for the
+  scholars and ṭabaqāt pages on desktop, phone and 360px (39 passed, 2 skipped). Screenshots at 1440 and 390, light
+  and dark, `/en/` and `/ar/` (`/tmp/sch/`).
+- Docs: `knowledge-base.md` (scholars, generations, ṭabaqāt), `architecture.md` (a long list on pages of its own),
+  `decisions.md` (the Bughya's split; the English shown on an entry).
+
+Next: the translators' keys above; an entry in `config/updates.ts` once this is live ("The Bughya by section"); the
+language menu of a Bughya entry in another language could lead to its section's page instead of the book's
+(`englishOnlyFallback` in `i18n/index.ts`, outside this area).
+
+## Phase 2 — the knowledge base: done / next
+
+Done (1 December 2026, not committed; `atlas/kb.css` rewritten, after B-Scholar's head and B-Home's tables). Only the
+look and the layout changed: the content, the addresses, the filters and their hash, the search marks and the scripts
+are as they were.
+
+- **The head** (`components/KbHero.astro`), used by every knowledge-base page and by the scholars' and ṭabaqāt pages: a
+  soft band with the crumbs (blue links), a blue kicker, the h1 in Kufi (up to 52px), its Arabic under it (Kufi, muted,
+  at the start of the line), the lead, and facts in two columns under an ink rule (`facts` prop, or `<dl class="facts"
+  slot="facts">`, rendered first so an empty slot leaves no column; `.facts-wide` spans both). The photo is optional:
+  with one it stands at the end of the band as tall as the text (the facts then under the text), without one the facts
+  stand beside the text (B-Scholar). On phones the photo comes last at 2:1. `KbBand` is the same soft band with a photo
+  at its end (no page uses it now).
+- **The frame**: `.atlas-wrap` everywhere (`.kb-wrap` kept as its alias for pages that still use it); sections with the
+  title at the start and the Arabic heading muted at the end (`.kb-head`; the Arabic keeps the page's direction as a
+  box, so it stays at the end when it wraps on a phone); the body (`.kb-body`, 46rem) beside its aside of link cards and
+  lists; contents numbered under an ink rule; sources under an ink rule; previous and next outlined (`.kb-pager`); notes
+  on the soft ground with a blue rule (`.kb-note`); the filters a search field under an ink line beside square
+  dropdowns whose chevron is a mask (it points down in both directions), a chosen one blue-soft; `.kb-table` turns an
+  `.atlas-table` into blocks on a phone; `.kb-index` (numbered articles), `.kb-link-list`, `.kb-century`, `.kb-chip`.
+- **Library** (`books/index.astro`): one table by century (work, author, died, kind, science, Arabic) built from list
+  items, because `scripts/scholars-filter.js` hides `li`; the whole row is the link; the six handbooks with a blue rule
+  at their start. The sciences come from `lib/work-sciences.ts` (new; `test/work-sciences.test.ts`; the scholar page
+  uses it too). **Handbook page**: the facts in the head (full title, author, died, science, catalogue), a row of links
+  to its parts, "Taught on The Nahwi" as a table, articles numbered, the commentaries and the scholars as tables, the
+  catalogue as figures with its button. **Library book**: the facts in the head (the author line under the title is
+  gone, the facts carry it), what was written on it as a table, the other works as a list, link cards at the side.
+  **Catalogue**: plain fields, the tree under an ink rule with thin lines, square labels; the tile before the matn's
+  title is gone (a "matn" kicker instead); a dimmed item is greyed with `--muted`, not opacity.
+- **Articles**, the two section pages, **glossary** (a table by letter, `.gl-…`; its e2e selector is now `.gl-list li`),
+  the **glossary entry** (examples under an ink rule, a lesson card, related concepts and handbooks as lists with their
+  Arabic), **news** (the head's button, the date in a column), **updates**, **About** and **contact** (now `bleed`, with
+  the head without a photo; About's people at the side, contact's address on a soft panel).
+- `kb.css` no longer overrides `.kufi` (weight and line height now from `base.css` on every page) nor `.field` (the
+  account's fields follow `base.css`: a 1px line). Its unused legacy rules are gone (rows with photos, the old cards,
+  `news-tabs`, `kb-latest`, `kb-cta`, the glossary's old list, the rotated update markers).
+- `home.css`: the home page's handbooks table set its Arabic cells (right-to-left boxes) to the left under a right-hand
+  head; they keep the page's direction now and stand at the end in both directions.
+- New keys in `en.json`: `kb.columns` (the column heads) and `kb.books.taught`; the eight other languages get them from
+  the translators.
+- `docs/knowledge-base.md` describes the pages and the knowledge-base frame.
+- Checked: `npm test -w @nahwi/web` (150 tests, 4 of them new); Playwright `layout.spec` (desktop, phone, 360px) for the
+  library, handbooks, library books, articles, curricula, glossary, news, updates, About, contact, scholars and ṭabaqāt,
+  the glossary, contact and news tests of `learning.spec` and `tools.spec`, against the dev server (the glossary test
+  fails there only on the dev toolbar's own h1s); screenshots at 1440, 390 and 360, light and dark, `/en/` and `/ar/`.
+  Not run: a full build and `npm run check`.
+
+Next: `BookStructure.astro` (the parts of al-Mabādiʾ in the study portal) still shows its rotated tile, styled in
+`study.css`; it changes with the study portal's tiles. The library has no science per work: a `sciences` field in
+`library.json` would fill the empty cells.

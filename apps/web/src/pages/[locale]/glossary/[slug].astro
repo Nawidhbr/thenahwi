@@ -48,7 +48,7 @@ const isAr = locale === "ar";
     title={isAr ? c.transliteration : c.name}
     sub={isAr ? undefined : c.transliteration}
   />
-  <div class="kb-wrap">
+  <div class="atlas-wrap">
     <div class="kb-layout">
       <article class="kb-body">
         <p class="kb-lead" set:html={gloss(c.definition, locale, c.term, "kb")} />
@@ -57,38 +57,40 @@ const isAr = locale === "ar";
         {c.examples.length > 0 && (
           <>
             <h2>{G.examples}</h2>
-            <ul class="kb-works">
+            <ul class="rule-list gl-examples">
               {c.examples.map((x) => (
                 <li>
-                  <span>
-                    {x.arabic && <><span class="ar" lang="ar">{x.arabic}</span><br /></>}
-                    <span>{x.text}</span>
-                  </span>
+                  {x.arabic && <p class="ar gl-example-ar" lang="ar">{x.arabic}</p>}
+                  <p class="gl-example-text">{x.text}</p>
                 </li>
               ))}
             </ul>
           </>
         )}
-        <p><a href={kbPath.glossary(locale)}>← {G.all}</a></p>
+        <p class="kb-back"><a href={kbPath.glossary(locale)}>← {G.all}</a></p>
       </article>
       <aside class="kb-aside">
         {term && (
-          <div class="kb-aside-dark">
-            <p class="kb-kicker u-273e41">{G.lesson}</p>
-            <p>{G.lessonText}</p>
-            <p><a href={`/${locale}/terms/${term.slug}/`}>{G.lessonLink}: {term.english} →</a></p>
+          <div class="link-card kb-lesson-card">
+            <p class="kicker">{G.lesson}</p>
+            <p class="link-card-sub">{G.lessonText}</p>
+            <p class="kb-lesson-link"><a href={`/${locale}/terms/${term.slug}/`}>{G.lessonLink}: {term.english} →</a></p>
           </div>
         )}
         {related.length > 0 && (
-          <div>
-            <p class="kb-kicker u-c7486a">{G.related}</p>
-            <div class="kb-chips">{related.map((x) => <a class="kb-chip" href={kbPath.glossary(locale, x.slug)}>{x.name} <span class="ar" lang="ar">{x.arabic}</span></a>)}</div>
+          <div class="kb-aside-block">
+            <p class="kicker kb-aside-label">{G.related}</p>
+            <ul class="rule-list kb-link-list">
+              {related.map((x) => <li><a href={kbPath.glossary(locale, x.slug)}><span class="k">{x.name}</span><span class="kufi" lang="ar">{x.arabic}</span></a></li>)}
+            </ul>
           </div>
         )}
         {books.length > 0 && (
-          <div>
-            <p class="kb-kicker u-c7486a">{G.books}</p>
-            <div class="kb-chips">{books.map((b) => <a class="kb-chip" href={kbPath.book(locale, b.id)}>{b.title}</a>)}</div>
+          <div class="kb-aside-block">
+            <p class="kicker kb-aside-label">{G.books}</p>
+            <ul class="rule-list kb-link-list">
+              {books.map((b) => <li><a href={kbPath.book(locale, b.id)}><span class="k">{b.title}</span><span class="kufi" lang="ar">{b.arabic}</span></a></li>)}
+            </ul>
           </div>
         )}
       </aside>

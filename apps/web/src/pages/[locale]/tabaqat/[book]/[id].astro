@@ -1,19 +1,19 @@
 ---
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
-import KbHero from "../../../../components/KbHero.astro";
 import TabaqatParagraphs from "../../../../components/TabaqatParagraphs.astro";
 import type { TabaqatBook, TabaqatEntry } from "@nahwi/content";
-import { fmt, LIVE_LOCALES, t } from "../../../../i18n";
+import { dirOf, fmt, LIVE_LOCALES, t } from "../../../../i18n";
 import { kbPath, scholarPhoto, shortName } from "../../../../lib/kb";
 import { breadcrumbs, tabaqatChapter } from "../../../../lib/structured-data";
-import { BOOK_PHOTO, bookText, entryDied, entryHref, entryPerson, entryPlace, firstPage, scanHref, tabaqatBooks, tabaqatEntriesFor } from "../../../../lib/tabaqat";
+import { BOOK_PHOTO, bookText, ltrRun, entryDied, entryHref, entryInList, entryPerson, entryPlace, firstPage, scanHref, sectionHref, sectionOf, tabaqatBooks, tabaqatEntriesFor } from "../../../../lib/tabaqat";
 
 import copyTextScript from "../../../../scripts/copy-text.js?url";
 /**
- * An entry of a ṭabaqāt book (/<locale>/tabaqat/<book>/<id>/): the Arabic of the print paragraph by paragraph, each with
- * its page (linked to the scan) and our English behind a fold, the notes on doubtful readings, the scholar's page it is
- * tied to and his entry in the other book, and the entries before and after it. A book with `entryLanguages: "en"` (the
- * Bughya, until it is translated) has its entry pages in English only; the other languages link to them.
+ * An entry of a ṭabaqāt book (/<locale>/tabaqat/<book>/<id>/; Atlas, B-Entry): the crumbs, "Entry 224 of 2,205", the
+ * name and the Arabic heading; the Arabic of the print paragraph by paragraph under an ink rule, each with its page
+ * (linked to the scan) and our English; the notes on doubtful readings; the entries before and after. At the side: the
+ * facts (died, place, pages of the print, section), the scholar's page, his entry in the other book, and a word on the
+ * print. A book with `entryLanguages: "en"` (the Bughya, until it is translated) has its entry pages in English only.
  */
 export function getStaticPaths() {
   return tabaqatBooks().flatMap((book) =>
@@ -33,11 +33,12 @@ const { book, entry: e, prev, next } = Astro.props;
 const ui = t(locale);
 const T = ui.kb.tabaqat;
 const B = bookText(locale, book);
+const rtl = dirOf(locale) === "rtl";
+const num = (n: number) => new Intl.NumberFormat(locale).format(n);
 const person = entryPerson(e, locale);
 const died = entryDied(e, person);
 const place = entryPlace(e, person);
 const path = kbPath.tabaqat(locale, book.id, e.id);
-const pagesLabel = fmt(e.pages.includes("–") ? ui.primer.pages : ui.primer.page, { pages: e.pages });
 // The title names the man and the book; a long name goes alone.
 const withBook = fmt(B.entryTitle, { name: e.name });
 const title = withBook.length <= 65 ? withBook : e.name;
@@ -45,64 +46,79 @@ const description = fmt(B.entryDescription, { name: e.name, died: died ? fmt(T.d
 const photo = person ? scholarPhoto(person) : BOOK_PHOTO[book.id] ?? BOOK_PHOTO.nuzhat;
 // His entries in the other ṭabaqāt books, through his scholar page.
 const others = person ? tabaqatEntriesFor(person.slug, locale).filter((x) => x.book.id !== book.id) : [];
-// The section of an alphabetical book, linked to its place in the book's list.
-const sections = book.order === "alphabetical" ? [...new Set(book.entries.map((x) => x.section ?? ""))] : [];
-const sectionHref = e.section ? `${kbPath.tabaqat(locale, book.id)}#s${sections.indexOf(e.section) + 1}` : undefined;
+// The section of an alphabetical book, with its own page.
+const section = sectionOf(book, e);
+const ed = book.edition;
 ---
 
 <BaseLayout image={photo} title={title} description={description} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[tabaqatChapter(book, e, locale, description), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: book.title, path: kbPath.tabaqat(locale, book.id) }, { name: e.name, path }])]}>
-  <KbHero
-    locale={locale}
-    photo={photo}
-    crumbs={[{ label: ui.nav.home, href: kbPath.home(locale) }, { label: book.short ?? book.title, href: kbPath.tabaqat(locale, book.id) }]}
-    kicker={[fmt(T.entryOf, { n: e.n, m: book.entries.length }), pagesLabel].join(" · ")}
-    arabic={e.heading}
-    title={e.name}
-    sub={[died && `${ui.kb.generations.died} ${died}`, place].filter(Boolean).join(" · ") || undefined}
-  />
-  <div class="kb-wrap">
-    <div class="kb-layout">
-      <article class="kb-body tb-body">
-        <TabaqatParagraphs book={book} paragraphs={e.paragraphs} locale={locale} />
-        {e.notes && (
-          <details class="kb-note tb-notes">
-            <summary class="kb-kicker">{T.notes}</summary>
-            <p>{e.notes}</p>
-          </details>
+  <div class="atlas-wrap tb-entry-page">
+    <article class="tb-entry-main">
+      <p class="crumbs tb-entry-crumbs">
+        <a href={kbPath.tabaqat(locale)}>{ui.kb.nav.tabaqat}</a>
+        <span aria-hidden="true"> / </span>
+        <a href={kbPath.tabaqat(locale, book.id)}>{book.short ?? book.title}</a>
+        {section && (
+          <>
+            <span aria-hidden="true"> / </span>
+            <a href={sectionHref(locale, book, section.n)}>{section.tr || section.arabic}</a>
+          </>
         )}
-      </article>
-      <aside class="kb-aside">
-        <div class="kb-aside-dark">
-          <p class="kb-kicker u-273e41">{T.scholar}</p>
-          {person ? (
-            <p class="u-m0"><a href={kbPath.scholar(locale, person.slug)}><strong>{shortName(person)}</strong></a><br /><span class="muted">{T.scholarLead}</span></p>
-          ) : (
-            <p class="u-m0 muted">{T.noScholar}</p>
-          )}
-        </div>
-        {others.map((x) => (
-          <div>
-            <p class="kb-kicker u-c7486a">{x.book.short ?? x.book.title}</p>
-            <p class="u-m0"><a href={x.href}>{fmt(ui.kb.scholar.nuzhatEntry, { n: x.entry.n, pages: fmt(x.entry.pages.includes("–") ? ui.primer.pages : ui.primer.page, { pages: x.entry.pages }) })}</a></p>
-          </div>
-        ))}
-        <div>
-          <p class="kb-kicker u-c7486a">{T.scanPage}</p>
-          <p class="u-m0"><a href={scanHref(book, firstPage(e))} rel="noopener">{fmt(T.scanPageLead, { page: firstPage(e) })}</a></p>
-          <p class="muted u-m0">{book.edition.place}, {book.edition.year}</p>
-        </div>
-        <div>
-          <p class="kb-kicker u-c7486a">{book.short ?? book.title}</p>
-          {sectionHref && <p class="u-m0"><a href={sectionHref} class="kufi" lang="ar">{e.section}</a></p>}
-          <p class="u-m0"><a href={kbPath.tabaqat(locale, book.id)}>{T.all}</a> <span class="muted">· {fmt(T.count, { n: book.entries.length })}</span></p>
-        </div>
-      </aside>
-    </div>
+      </p>
+      <p class="tb-entry-k"><a href={entryInList(book, e, locale)}>{fmt(T.entryOf, { n: num(e.n), m: num(book.entries.length) })}</a></p>
+      <h1>{e.name}</h1>
+      <p class="kufi tb-entry-ar" lang="ar">{e.heading}</p>
 
-    <nav class="kb-pager u-pb64" aria-label={book.title}>
-      {prev ? <a href={entryHref(book, prev, locale)}><span class="kb-kicker">← {T.prev}</span><br /><strong>{prev.name}</strong> <span class="muted">· {fmt(T.entryN, { n: prev.n })}</span></a> : <span />}
-      {next && <a href={entryHref(book, next, locale)} class="u-end"><span class="kb-kicker">{T.next} →</span><br /><strong>{next.name}</strong> <span class="muted">· {fmt(T.entryN, { n: next.n })}</span></a>}
-    </nav>
+      <TabaqatParagraphs book={book} paragraphs={e.paragraphs} locale={locale} />
+      {e.notes && (
+        <details class="tb-notes">
+          <summary>{T.notes}</summary>
+          <p>{e.notes}</p>
+        </details>
+      )}
+
+      <nav class="tb-pager" aria-label={book.short ?? book.title}>
+        {prev ? (
+          <a class="tb-pager-prev" href={entryHref(book, prev, locale)}>
+            <span class="tb-pager-label">{rtl ? "→" : "←"} {T.prev}</span>
+            <span class="tb-pager-name">{prev.name}</span>
+          </a>
+        ) : <span />}
+        {next && (
+          <a class="tb-pager-next" href={entryHref(book, next, locale)}>
+            <span class="tb-pager-label">{T.next} {rtl ? "←" : "→"}</span>
+            <span class="tb-pager-name">{next.name}</span>
+          </a>
+        )}
+      </nav>
+    </article>
+
+    <aside class="tb-entry-aside">
+      <dl class="tb-facts">
+        {died && <div><dt>{T.died}</dt><dd class="num">{died}</dd></div>}
+        {place && <div><dt>{T.place}</dt><dd>{place}</dd></div>}
+        <div><dt>{T.printPages}</dt><dd class="num"><a href={scanHref(book, firstPage(e))} rel="noopener" title={fmt(T.scanPageLead, { page: firstPage(e) })}>{ltrRun(e.pages, locale)}</a></dd></div>
+        {section && <div><dt>{T.bughya.sectionLabel}</dt><dd><a class="kufi" lang="ar" href={entryInList(book, e, locale)}>{section.arabic}</a></dd></div>}
+      </dl>
+      {person ? (
+        <a class="tb-scholar-card" href={kbPath.scholar(locale, person.slug)}>
+          <span class="kicker">{T.scholarPage}</span>
+          <span class="tb-scholar-name">{shortName(person)} {rtl ? "←" : "→"}</span>
+          <span class="muted">{T.scholarLead}</span>
+        </a>
+      ) : (
+        <p class="tb-scholar-card tb-scholar-none muted">{T.noScholar}</p>
+      )}
+      {others.map((x) => (
+        <a class="link-card" href={x.href} hreflang={x.href.startsWith(`/${locale}/`) ? undefined : "en"}>
+          <span class="kicker">{x.book.short ?? x.book.title}</span>
+          <span class="link-card-title">{fmt(ui.kb.scholar.nuzhatEntry, { n: x.entry.n, pages: fmt(x.entry.pages.includes("–") ? ui.primer.pages : ui.primer.page, { pages: ltrRun(x.entry.pages, locale) }) })}</span>
+          <span class="kufi" lang="ar">{x.book.arabicTitle}</span>
+        </a>
+      ))}
+      <p class="tb-print-note">{fmt(T.printNote, { place: ed.place, year: ed.year })}</p>
+      <p class="tb-print-note"><a href={kbPath.tabaqat(locale, book.id)}>{T.all}</a> · {fmt(T.count, { n: num(book.entries.length) })}</p>
+    </aside>
   </div>
   <script is:inline src={copyTextScript}></script>
 </BaseLayout>

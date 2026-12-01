@@ -1,9 +1,9 @@
 ---
 /**
  * Diagrams that show a term or a lesson at a glance: the divisions of ṣarf and naḥw as trees of boxes, each with its
- * Arabic name. Drawn as inline SVG with the site's colour tokens, so they follow the light and
- * dark theme and the "Clear glass" look (global.css, "Diagrams"). The `focus` marks what the current term or lesson
- * is about, in red (the house colour for the current item). Every focus a term or lesson uses has its own caption in
+ * Arabic name. Drawn as inline SVG with the site's colour tokens, so they follow the light and dark theme: Atlas, plain
+ * lines and square boxes on a soft pane (styles/atlas/study.css, "Diagrams"). The `focus` marks what the current term
+ * or lesson is about, in blue (the one colour for the current item). Every focus a term or lesson uses has its own caption in
  * `diagram.cap` of the UI dictionaries (test/diagrams.test.ts).
  */
 import type { DiagramType } from "@nahwi/content";
@@ -34,7 +34,7 @@ const two = (label: string): [string, string] => {
   const at = spaces.reduce((a, b) => (Math.abs(b - mid) < Math.abs(a - mid) ? b : a));
   return [label.slice(0, at), label.slice(at + 1)];
 };
-// The tree diagrams: a box with its label (and a second line, an example or a gloss), red when it is the focus.
+// The tree diagrams: a box with its label (and a second line, an example or a gloss), blue when it is the focus.
 const box = (x: number, y: number, w: number, h: number, label: string, sub: string, on: boolean) => ({ x, y, w, h, label, sub, on });
 const kn = (keys: string[]) => !!focus && keys.includes(focus);
 
@@ -50,7 +50,7 @@ const wrap = (text: string, max: number): string[] => {
 };
 const on = (...keys: string[]) => !!focus && keys.includes(focus);
 
-/* The box diagrams added with "Clear glass" share one drawing: boxes (a label, lines under it, an Arabic name), the
+/* The box diagrams share one drawing: boxes (a label, lines under it, an Arabic name), the
    lines that join them, and for some a figure of their own drawn below in the template. */
 type Node = { x: number; y: number; w: number; h: number; label: string; sub?: string; ar?: string; on?: boolean; soft?: boolean; quiet?: boolean };
 type Tree = { h: number; lines: string; dashed?: string; nodes: Node[] };
@@ -171,7 +171,7 @@ const noteLine = false;
           if (ar) out.push({ text: ar, y: y + 4, cls: noteLine ? "tm" + (b.on ? " tf" : "") : "ta" + (b.on ? " tf" : "") });
           return (
             <>
-              {!b.quiet && <rect x={b.x} y={b.y} width={b.w} height={b.h} rx="14" class={b.on ? "focus" : "fill"} />}
+              {!b.quiet && <rect x={b.x} y={b.y} width={b.w} height={b.h} class={b.on ? "focus" : "fill"} />}
               {out.map((o) => (
                 <text x={b.x + b.w / 2} y={o.y} class={o.cls} text-anchor="middle" data-fit={b.w - 10}>{o.text}</text>
               ))}

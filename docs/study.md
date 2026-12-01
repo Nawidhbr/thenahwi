@@ -27,7 +27,18 @@ How a learner moves through the course. The content behind it is in `docs/conten
   below).
 - The header shows a second "study" row in the portal (levels, text, practice; on phones a strip that scrolls sideways);
   the header and the phone tab bar are the same as in the knowledge base (Atlas, `docs/knowledge-base.md`). The portal stands
-  on the soft ground (`--soft`), its cards white on it.
+  on the soft ground (`--soft`), its cards white on it, square, with a hairline (`styles/atlas/study.css`).
+- **The look of the study page** (Atlas, since 1 December 2026): the three madrasa paths are white cards with the photo
+  in black and white beside the text, the chosen one with a blue rule at its start and the kicker "Your path". A level
+  is its number (a square in the title face), its title, Arabic and lead under an ink rule; its two lanes stand side by
+  side, each under its science as an Arabic tag (`components/ScienceTag.astro`: صَرْف orange, نَحْو blue) with its name and
+  lead, the books as white cards. The level the reader is on is one wide ink panel (`--deep`); a locked level or a book
+  in preparation is a quiet dashed line. A list of lessons or terms (`.path`) is rows under an ink rule with hairlines
+  between them: the number, the name, its Arabic in Kufi, the stars; the current one in the soft blue with a 3px blue
+  rule at its start; a locked one in the muted ink with a lock. Where the old house had rotated tiles, Atlas has
+  numbers: `.tile` is a square (outlined; ink when filled; blue for the current). A book's page shows its kicker with the
+  science tag, its Arabic and English title, the lead, its facts as figures under an ink rule, and its parts as white
+  cards side by side.
 
 ## The rules (`apps/web/src/lib/progress.js`)
 
@@ -53,7 +64,7 @@ in `progress.js`, plain JS sent inside `study-data.js` to the head script and te
 - The madrasa choice is `madrasa` in localStorage (`data-madrasa` on `<html>`); a learner with term scores and no
   choice keeps the Ottoman path. Only the chosen path's levels show.
 - **A test** (`components/TermQuiz.astro`, `scripts/term-quiz.js`) starts with its own card: what the test asks, the
-  hearts (red; spent ones as outlines; an info tile explains them) and "Start the test −1 ♥", which takes the heart and
+  hearts (in the blue of Atlas; spent ones as outlines; an info tile explains them) and "Start the test −1 ♥", which takes the heart and
   opens the questions. Every question of the lesson is in the page; one
   test asks `askOf` of them (a lesson's own `ask`, else all of a pool under seven and two kept in reserve from seven
   on), picked and ordered at random with their answers shuffled (`pickQuestions`, `shuffled`); a retry brings in the
@@ -105,6 +116,21 @@ score.
   where its form mostly has another sense: "rhetoric" (en, nl, fr, ru) there usually means balāgha, not khaṭāba, and
   in Urdu and Persian «مشہور»/«مشهور» means famous and «مسلم» Muslim (the widely-accepted and conceded premises).
   Both are tested in `test/gloss.test.ts`.
+- **The frame of a lesson** (Atlas, design B-Lesson; `components/study/LessonFrame.astro`, used by both kinds of lesson):
+  under the site header a white bar with the way back (study portal / path and level / the book in bold) and how far the
+  lesson stands in its book ("3 of 35" and a thin bar, a `<progress>`); then three columns on wide screens (from 1100px):
+  the lessons of the book at the side (`.lesson-nav`: the parts, the current part open with its lessons as a `.path`,
+  the page itself in the soft blue with a blue rule at its start, the others' states and stars from the browser), the
+  lesson in white cards, and an aside with "Terms in this lesson" (the transliteration, the Arabic in Kufi, the meaning)
+  and the tikrār box (an ink panel that leads to the practice page; no counts, so a lesson stays only the lesson). From
+  760px the list of lessons goes under the lesson; on phones one column: the lesson, its terms, the exercises and the
+  test, the way on and the conversation, the tikrār box, the list of lessons last. The notes (preview, access, lock)
+  stand above the lesson; the lesson, its terms and what follows are `.lockable`, the list of lessons is not, so a locked
+  lesson shows where it stands. The way on is a row: "Previous lesson" outlined, and "Next lesson: <name>" in blue,
+  shown once the test is passed (`data-gated`); after the last lesson, the card with the next book and the certificate.
+  The lesson's head card holds "Lesson n" with the book's science as its Arabic tag, the title, its Arabic in Kufi, the
+  part and pages, the review and source lines, and under a hairline the text of the book itself, in the reader's face
+  and large.
 - **The layout of a lesson** (primers `components/study/PrimerLesson.astro`, commentaries `TrackLesson.astro`): first
   the text itself (Arabic, Persian, …) with a "Copy text" button; the translation (the reader's language, else
   English) sits under it behind a fold that starts closed, with "Copy translation". Then the explanation, a card that
@@ -114,19 +140,20 @@ score.
   `components/Translation.astro`: folded. That it was made with the help of AI and that the original is what counts
   is said once, in the "Translation" row of the source note (`lib/sources.ts`), not under every passage.
 - **Diagrams**: every term, primer lesson and commentary lesson's explanation sets `diagram: { type, focus?, after? }`;
-  the SVGs live in `components/Diagram.astro`, drawn with the colour tokens (`--dg-…` in `global.css`: a soft pane,
-  plain shapes with a line, the focus in blue; the rules in `styles/atlas/study.css`, "Diagrams"; to be redrawn in Atlas in
-  phase 2 of the redesign, `docs/redesign-atlas.md`). They are division trees drawn from one
+  the SVGs live in `components/Diagram.astro`, drawn with the colour tokens (Atlas: a soft pane, square boxes with a
+  hairline, plain 1px lines, the focus in blue; the rules in `styles/atlas/study.css`, "Diagrams"). They are division trees drawn from one
   data table (`trees`: `sciences` ṣarf and naḥw, `kalima` the three kinds of word, `mizan` the root and the pattern
   فَعَلَ, `fil` the past, present and imperative, `sahih` sound and weak, `mushtaqq` the derived nouns, `irab` the four
   states and bināʾ, `jumla` the nominal and verbal sentence); the conjugation tables are not diagrams but come from
   the engine (`/tools/tasrif/`). Every type and focus used has its own caption in `diagram.cap` of the UI dictionaries, and every
   explanation has a diagram: both are tested in `test/diagrams.test.ts`. In Arabic the extra Arabic names in a
   figure are left out, since the labels are the Arabic terms. Keep labels at least 13px in a 360-wide viewBox so they
-  stay legible on phones; examples and key terms are tiles (`.primer-example`, `.primer-terms`, `.examples`).
+  stay legible on phones. An example under its paragraph is a bordered box with the Arabic large (`.primer-example`, as
+  B-Lesson's "word by word"); a term's examples are rows under an ink rule (`.examples`); the key terms of a lesson are
+  in the aside (`.term-rows`).
   A primer lesson may instead carry a diagram of its own (`LessonDiagram` in the schema, drawn by
   `components/LessonFigure.astro`): a division `tree` (boxes in rows up to four leaves, an indented outline beyond,
-  its `focus` node in copper) or a `grid` (an HTML table of forms, Arabic cells from the print or the engine), with a
+  its `focus` node in blue) or a `grid` (an HTML table of forms, Arabic cells from the print or the engine), with a
   `caption`.
 - **Exercises in writing** (`tasks` of a primer lesson): after the terms and before the test, each a task, the Arabic
   it is about and a model answer behind a fold. They are not scored.
@@ -174,9 +201,9 @@ and the lessons due for review, with a link to tikrār. Every finished test adds
 
 `/<locale>/study/progress/` (`pages/[locale]/study/progress.astro`, `scripts/study-progress.js`; noindex, not in the
 sitemap, saved for offline use) shows the reader's madrasa path book by book: the steps passed with a bar, the
-average stars, the way on (the current book's tile and bar in orange), the certificate once a book is done, and for a
+average stars, the way on (the current book in the soft blue with a blue rule, its number and bar in blue), the certificate once a book is done, and for a
 book not yet open what must be passed first. Above it: lessons passed on the path, the average score, the days with
-a test in the last 30 (a strip of 30 tiles) and the lessons due for review; below it, up to five passed lessons with
+a test in the last 30 (a strip of 30 squares, blue on a day with a test) and the lessons due for review; below it, up to five passed lessons with
 fewer than three stars, the lowest first, each linking to its test (the best score is kept). The rules (`average`,
 `weakest`, `activity`) are in `progress.js`, tested; the page reads only what the browser already keeps and stores
 nothing. The "Today" card stands at the top of it. The book list behind it and tikrār comes from `lib/study-books.ts`.

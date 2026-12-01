@@ -30,7 +30,7 @@ const privacyLink = `<a href="/${locale}/privacy/">${A.privacyLink}</a>`;
 {CHECKOUT && (
   <dialog class="sub-dialog" data-sub-dialog data-locale={locale} data-vars={JSON.stringify(vars)} aria-labelledby="sub-title">
     <div class="sub-panel">
-      <p class="kb-kicker">{S.kicker}</p>
+      <p class="kicker">{S.kicker}</p>
       <h2 id="sub-title">{S.title}</h2>
       <ul class="account-perks">{(S.perks as string[]).map((p) => <li>{p}</li>)}</ul>
       <p class="sub-fine">{S.fine}</p>

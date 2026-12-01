@@ -15,14 +15,14 @@ const list = articlesOf(locale, "curricula");
 
 <BaseLayout image={KB_SECTIONS.curricula.photo} title={S.title} description={S.lead} path="/curricula/" locale={locale} bleed jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: S.title, path: kbPath.curricula(locale) }])]}>
   <KbHero locale={locale} photo={KB_SECTIONS.curricula.photo} crumbs={[{ label: ui.nav.home, href: kbPath.home(locale) }]} arabic={KB_SECTIONS.curricula.arabic} title={S.title} sub={S.lead} />
-  <div class="kb-wrap">
+  <div class="atlas-wrap">
     <section class="kb-section">
-      <ol class="kb-rows u-23868a">
+      <ol class="rule-list kb-index">
         {list.map((a, n) => (
           <li>
-            <a class="kb-link u-1c508b" href={articleHref(locale, a)}>
-              <span class="kb-kicker u-ac43ea">{n + 1}</span>
-              <span><strong>{a.title}</strong><span class="muted">{a.summary}</span></span>
+            <a href={articleHref(locale, a)}>
+              <span class="kb-index-n">{n + 1}</span>
+              <span class="kb-index-text"><strong>{a.title}</strong><span class="muted">{a.summary}</span></span>
             </a>
           </li>
         ))}

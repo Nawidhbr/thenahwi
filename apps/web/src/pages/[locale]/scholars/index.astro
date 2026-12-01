@@ -2,23 +2,27 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import KbHero from "../../../components/KbHero.astro";
 import { getBackground } from "@nahwi/content";
-import { fmt, localePaths, t } from "../../../i18n";
+import { dirOf, fmt, localePaths, t } from "../../../i18n";
 import { century, diedYear, KB_BOOKS, KB_SECTIONS, kbPath, shortDied, shortName } from "../../../lib/kb";
-import { ROLE_ORDER } from "../../../lib/background";
 import type { BackgroundPerson } from "@nahwi/content";
 import { breadcrumbs } from "../../../lib/structured-data";
-import { BUGHYA_ID, NUZHAT_ID, tabaqatEntriesFor } from "../../../lib/tabaqat";
+import { BUGHYA_ID, NUZHAT_ID, tabaqatBook, tabaqatEntriesFor } from "../../../lib/tabaqat";
 
 import scholarsFilterScript from "../../../scripts/scholars-filter.js?url";
-/** Every scholar, grouped by the century they died in, with filters by period, role and handbook, and a text search. */
+/**
+ * Every scholar (Atlas): the generations and the two ṭabaqāt books as link cards, a text search and dropdowns for period,
+ * role and handbook; then the scholars grouped by the century they died in, a row each under an ink rule (the name in
+ * the title face, the year of death, the roles and the summary, his Arabic name, and his entries in the ṭabaqāt).
+ */
 export const getStaticPaths = localePaths;
 const { locale } = Astro.params as { locale: string };
 const ui = t(locale);
 const S = ui.kb.scholars;
+const rtl = dirOf(locale) === "rtl";
 const people = [...getBackground(locale).people].sort((a, b) => diedYear(a) - diedYear(b));
 const ord = (n: number) => (locale === "en" ? `${n}${n % 10 === 1 && n !== 11 ? "st" : n % 10 === 2 && n !== 12 ? "nd" : n % 10 === 3 && n !== 13 ? "rd" : "th"}` : String(n));
 // From the 7th century CE on, the Hijri century too ("7th/13th century"); scripts/calendar.js orders them by the reader's setting.
-const label = (c: number | null) => (c === null ? S.undated : c < 0 ? fmt(S.centuryBce, { n: ord(-c, locale) }) : fmt(S.century, { n: locale === "en" && c >= 7 ? `${ord(c - 6)}/${ord(c)}` : ord(c, locale) }));
+const label = (c: number | null) => (c === null ? S.undated : c < 0 ? fmt(S.centuryBce, { n: ord(-c) }) : fmt(S.century, { n: locale === "en" && c >= 7 ? `${ord(c - 6)}/${ord(c)}` : ord(c) }));
 const groups: { c: number | null; people: typeof people }[] = [];
 for (const p of people) {
   const c = century(p);
@@ -41,17 +45,31 @@ const roleGroups = (p: BackgroundPerson) => Object.keys(ROLE_GROUPS).filter((g) 
 const roleList = Object.keys(ROLE_GROUPS).filter((g) => people.some((p) => roleGroups(p).includes(g)));
 const RG = S.roleGroups as Record<string, string>;
 const bookList = KB_BOOKS.filter((b) => people.some((p) => p.books.includes(b.id)));
+const arrow = rtl ? "←" : "→";
+const links = [
+  { href: kbPath.generations(locale), kicker: ui.kb.generations.bySchool, title: S.generationsLink, arabic: KB_SECTIONS.generations.arabic, sub: S.generationsLead },
+  { href: kbPath.tabaqat(locale, NUZHAT_ID), kicker: ui.kb.nav.tabaqat, title: S.tabaqatLink, arabic: tabaqatBook(NUZHAT_ID)?.arabicTitle, sub: S.tabaqatLead },
+  { href: kbPath.tabaqat(locale, BUGHYA_ID), kicker: ui.kb.nav.tabaqat, title: S.bughyaLink, arabic: tabaqatBook(BUGHYA_ID)?.arabicTitle, sub: S.bughyaLead },
+];
 ---
 
 <BaseLayout image={KB_SECTIONS.scholars.photo} title={S.title} description={S.lead} path="/scholars/" locale={locale} bleed jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: S.title, path: kbPath.scholars(locale) }])]}>
   <KbHero locale={locale} photo={KB_SECTIONS.scholars.photo} crumbs={[{ label: ui.nav.home, href: kbPath.home(locale) }]} kicker={fmt(S.count, { n: people.length })} arabic={KB_SECTIONS.scholars.arabic} title={S.title} sub={S.lead} />
-  <div class="kb-wrap">
-    <section class="kb-section">
-      <div class="gen-link-row">
-        <a class="kb-link gen-link" href={kbPath.generations(locale)}><strong>{S.generationsLink} →</strong><span class="muted">{S.generationsLead}</span></a>
-        <a class="kb-link gen-link" href={kbPath.tabaqat(locale, NUZHAT_ID)}><strong>{S.tabaqatLink} →</strong><span class="muted">{S.tabaqatLead}</span></a>
-        <a class="kb-link gen-link" href={kbPath.tabaqat(locale, BUGHYA_ID)}><strong>{S.bughyaLink} →</strong><span class="muted">{S.bughyaLead}</span></a>
-      </div>
+  <div class="atlas-wrap">
+    <ul class="sch-links">
+      {links.map((x) => (
+        <li>
+          <a class="link-card" href={x.href}>
+            <span class="kicker">{x.kicker}</span>
+            <span class="link-card-title">{x.title} {arrow}</span>
+            {x.arabic && <span class="kufi" lang="ar">{x.arabic}</span>}
+            <span class="link-card-sub">{x.sub}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <section class="sch-list" aria-label={S.title}>
       <div class="kb-toolbar" role="search">
         <input type="search" class="kb-filter" placeholder={S.filter} aria-label={S.filter} data-kb-filter />
         <label class="kb-select"><span class="visually-hidden">{S.period}</span>
@@ -66,18 +84,19 @@ const bookList = KB_BOOKS.filter((b) => people.some((p) => p.books.includes(b.id
       </div>
       <p class="muted kb-shown"><span data-kb-shown data-tpl={S.shown} aria-live="polite"></span> <button type="button" class="kb-clear" data-kb-clear hidden>{S.clear}</button></p>
       <p class="muted" data-kb-none hidden>{S.none}</p>
-      {groups.map((g) => (
-        <section data-kb-group>
-          <h2 class="kb-century">{label(g.c)}</h2>
-          <ul class="kb-people">
+      {groups.map((g, i) => (
+        <section data-kb-group class="sch-group" aria-labelledby={`sch-c${i}`}>
+          <h2 class="sch-group-h" id={`sch-c${i}`}>{label(g.c)} <span class="sch-group-n">{g.people.length}</span></h2>
+          <ul class="rule-list sch-rows">
             {g.people.map((p) => (
-              <li data-q={[p.name, p.known, p.arabic, p.summary, ...p.places].filter(Boolean).join(" ").toLowerCase()} data-period={periodOf(p)} data-role={roleGroups(p).join(" ")} data-book={p.books.join(" ")}>
-                <a class="kb-person" href={kbPath.scholar(locale, p.slug)}>
-                  <strong>{shortName(p)}{p.died && <span class="muted u-fw400"> · {shortDied(p.died, locale)}</span>}</strong>
-                  {p.arabic && <span class="kufi" lang="ar">{p.arabic.split(" ").slice(0, 3).join(" ")}</span>}
-                  <span class="muted">{p.roles.map((r) => roles[r] ?? r).join(" · ")} — {p.summary}</span>
-                </a>
-                {tabaqatEntriesFor(p.slug, locale).map((x) => <a class="kb-person-nuzhat" href={x.href}>{fmt(x.book.id === NUZHAT_ID ? S.inNuzhat : S.inBughya, { n: x.entry.n })}</a>)}
+              <li class="sch-row" data-q={[p.name, p.known, p.arabic, p.summary, ...p.places].filter(Boolean).join(" ").toLowerCase()} data-period={periodOf(p)} data-role={roleGroups(p).join(" ")} data-book={p.books.join(" ")}>
+                <a class="sch-row-name" href={kbPath.scholar(locale, p.slug)}>{shortName(p)}</a>
+                {p.died && <span class="sch-row-died num">{shortDied(p.died, locale)}</span>}
+                <span class="sch-row-sub">{p.roles.map((r) => roles[r] ?? r).join(" · ")} — {p.summary}</span>
+                {p.arabic && <span class="kufi sch-row-ar" lang="ar">{p.arabic}</span>}
+                {tabaqatEntriesFor(p.slug, locale).length > 0 && (
+                  <span class="sch-row-tb">{tabaqatEntriesFor(p.slug, locale).map((x) => <a href={x.href}>{fmt(x.book.id === NUZHAT_ID ? S.inNuzhat : S.inBughya, { n: x.entry.n })}</a>)}</span>
+                )}
               </li>
             ))}
           </ul>

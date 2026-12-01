@@ -27,7 +27,7 @@ const vars = {
 {APP_STORE_KEY && (
   <dialog class="sub-dialog" data-store-dialog data-ios-only data-locale={locale} data-vars={JSON.stringify(vars)} aria-labelledby="store-title">
     <div class="sub-panel">
-      <p class="kb-kicker">{S.kicker}</p>
+      <p class="kicker">{S.kicker}</p>
       <h2 id="store-title">{S.title}</h2>
       <ul class="account-perks">{(S.perks as string[]).map((p) => <li>{p}</li>)}</ul>
     </div>

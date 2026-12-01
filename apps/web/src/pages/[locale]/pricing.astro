@@ -5,7 +5,8 @@ import { CHECKOUT, LOW_COUNTRIES, PADDLE, PRICES } from "../../config/pricing";
 
 /**
  * Prices and access (config/pricing.ts): without an account, a free account (the whole al-Mabādiʾ), full access.
- * Laid out like the knowledge base: a black band, then the three levels side by side, full access inverted.
+ * Laid out in Atlas (account.css): a soft band with the h1, then the three levels side by side under an ink rule, full
+ * access on the soft ground under a blue rule.
  * Full access is a subscription, monthly or yearly. With CHECKOUT on, it opens Paddle's checkout (scripts/checkout.ts),
  * and the prices show the reader's own country's; otherwise full access shows "opens soon".
  */
@@ -21,15 +22,15 @@ const plans = P.plans;
 
 <BaseLayout title={P.title} description={P.description} path="/pricing/" locale={locale} bleed>
   <section class="price-hero">
-    <div class="kb-wrap">
-      <p class="kb-crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {P.title}</p>
-      <p class="kb-kicker">{P.kicker}</p>
+    <div class="atlas-wrap">
+      <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {P.title}</p>
+      <p class="kicker">{P.kicker}</p>
       <h1>{P.heroTitle}</h1>
       <p class="price-hero-sub">{P.heroSub}</p>
     </div>
   </section>
 
-  <section class="kb-wrap price-plans-wrap">
+  <section class="atlas-wrap price-plans-wrap">
     <div class="price-plans">
     <article class="price-plan">
       <h2>{plans.anon.name}</h2>
@@ -63,7 +64,7 @@ const plans = P.plans;
     </div>
   </section>
 
-  <section class="kb-wrap price-more">
+  <section class="atlas-wrap price-more">
     <div>
       <h2>{P.regionalTitle}</h2>
       <p>{fmt(P.regionalBody, { uk: pounds(PRICES.uk.monthly), middle: money(PRICES.middle.monthly), middleYear: money(PRICES.middle.yearly), low: money(PRICES.low.yearly) })}</p>
@@ -75,7 +76,7 @@ const plans = P.plans;
     </div>
   </section>
 
-  <section class="kb-wrap">
+  <section class="atlas-wrap">
     <div class="price-faq">
     <h2>{P.faqTitle}</h2>
     {(P.faq as string[][]).map(([q, a]) => (

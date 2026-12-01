@@ -1,0 +1,75 @@
+---
+import BaseLayout from "../../../../../layouts/BaseLayout.astro";
+import KbHero from "../../../../../components/KbHero.astro";
+import TabaqatParagraphs from "../../../../../components/TabaqatParagraphs.astro";
+import type { TabaqatAppendix, TabaqatBook } from "@nahwi/content";
+import { dirOf, fmt, LIVE_LOCALES, t } from "../../../../../i18n";
+import { kbPath } from "../../../../../lib/kb";
+import { breadcrumbs } from "../../../../../lib/structured-data";
+import { appendixHref, BOOK_PHOTO, ltrRun, tabaqatBooks } from "../../../../../lib/tabaqat";
+
+import copyTextScript from "../../../../../scripts/copy-text.js?url";
+/**
+ * A part of a ṭabaqāt book after its entries (/<locale>/tabaqat/<book>/appendix/<id>/: the Bughya's lists of kunyas,
+ * nicknames and nisbas, of names shared and names written alike, and its chapter of hadiths), each on a page of its
+ * own: together they were most of the book page's weight. The Arabic paragraph by paragraph with our English, as on an
+ * entry's page, and the parts before and after.
+ */
+export function getStaticPaths() {
+  return LIVE_LOCALES.flatMap((locale) =>
+    tabaqatBooks().flatMap((book) => book.appendix.map((part, i) => ({ params: { locale, book: book.id, part: part.id }, props: { book, part, i } }))),
+  );
+}
+interface Props {
+  book: TabaqatBook;
+  part: TabaqatAppendix;
+  i: number;
+}
+const { locale } = Astro.params as { locale: string };
+const { book, part, i } = Astro.props;
+const ui = t(locale);
+const T = ui.kb.tabaqat;
+const rtl = dirOf(locale) === "rtl";
+const prev = book.appendix[i - 1];
+const next = book.appendix[i + 1];
+const p1 = part.paragraphs[0].page;
+const p2 = part.paragraphs[part.paragraphs.length - 1].page;
+const pages = p1 === p2 ? p1 : `${p1}–${p2}`;
+const path = appendixHref(locale, book, part.id);
+const withBook = fmt(T.bughya.appendixTitle, { part: part.en, book: book.short ?? book.title });
+const title = withBook.length <= 65 ? withBook : part.en;
+const description = fmt(T.bughya.appendixDescription, { part: part.en, book: book.short ?? book.title, author: book.author, place: book.edition.place, year: book.edition.year });
+---
+
+<BaseLayout image={BOOK_PHOTO[book.id] ?? BOOK_PHOTO.nuzhat} title={title} description={description} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: T.overview.title, path: kbPath.tabaqat(locale) }, { name: book.title, path: kbPath.tabaqat(locale, book.id) }, { name: part.en, path }])]}>
+  <KbHero locale={locale} crumbs={[{ label: ui.kb.nav.tabaqat, href: kbPath.tabaqat(locale) }, { label: book.short ?? book.title, href: kbPath.tabaqat(locale, book.id) }]} kicker={`${T.bughya.appendix} · ${fmt(T.partN, { n: i + 1, m: book.appendix.length })}`} arabic={part.title} title={part.en}>
+    <dl class="facts" slot="facts">
+      <div><dt>{T.printPages}</dt><dd class="num">{ltrRun(pages, locale)}</dd></div>
+      <div><dt>{T.facts.author}</dt><dd><a href={kbPath.scholar(locale, book.authorSlug)}>{book.author}</a></dd></div>
+    </dl>
+  </KbHero>
+
+  <div class="atlas-wrap tb-appendix-page">
+    <TabaqatParagraphs book={book} paragraphs={part.paragraphs} locale={locale} />
+    <nav class="tb-pager" aria-label={T.bughya.appendix}>
+      {prev ? (
+        <a class="tb-pager-prev" href={appendixHref(locale, book, prev.id)}>
+          <span class="tb-pager-label">{rtl ? "→" : "←"} {prev.en}</span>
+          <span class="tb-pager-name"><span class="kufi" lang="ar">{prev.title}</span></span>
+        </a>
+      ) : <span />}
+      {next ? (
+        <a class="tb-pager-next" href={appendixHref(locale, book, next.id)}>
+          <span class="tb-pager-label">{next.en} {rtl ? "←" : "→"}</span>
+          <span class="tb-pager-name"><span class="kufi" lang="ar">{next.title}</span></span>
+        </a>
+      ) : (
+        <a class="tb-pager-next" href={`${kbPath.tabaqat(locale, book.id)}#after`}>
+          <span class="tb-pager-label">{book.short ?? book.title} {rtl ? "←" : "→"}</span>
+          <span class="tb-pager-name">{T.bughya.appendix}</span>
+        </a>
+      )}
+    </nav>
+  </div>
+  <script is:inline src={copyTextScript}></script>
+</BaseLayout>

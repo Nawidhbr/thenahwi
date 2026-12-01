@@ -17,8 +17,10 @@ placeholders, and no Stripe link is set. `docs/setup-new-site.md` says in which 
 - `/<locale>/account/` (noindex, not in the sitemap; `scripts/account-page.ts`) signs in with a mail (a link and a
   6-digit code, so it works in the installed app too) or with Google (PKCE; both come back to the account page with
   `?code=`). It offers save now, a password to set, sign out (progress stays on the device), download my data and
-  delete my account. It is laid out like the knowledge base: an orange panel (what an account gives, or the initial and address of who is
-  signed in) beside the form or the progress as two figures, with square buttons.
+  delete my account. It is laid out in Atlas (`atlas/account.css`, since 1 December 2026): a soft panel (what an account
+  gives as a list under an ink rule, or the initial on an ink square and the address of who is signed in) beside the
+  form, or the progress as two figures; each later part under an ink rule; square buttons, the main one blue, Google and
+  Apple outlined.
 - The session is in localStorage (`nahwi-auth`, no cookie). `components/AccountSync.astro` on every page loads
   `lib/account-sync.ts` only when that key exists, so other readers download nothing more. It merges scores, seen
   steps and the madrasa path with the account (`merge_scores`, `merge_visited`; the rules in `lib/sync-merge.js`,
@@ -102,6 +104,11 @@ paywall goes on together with the checkout, once Paddle has approved the site.
   the mailed code) and goes on to Paddle's overlay (the window closes first, since the overlay sits under the top
   layer) with `custom_data.user_id`. After paying, Paddle returns to `/account/?paid=1`, which thanks and waits for the
   licence. The pricing page's own prices are localised by `scripts/checkout.ts`.
+- The look (Atlas, `atlas/account.css`): the pricing page has a soft band with the h1, then the three levels side by
+  side under an ink rule, full access on the soft ground under a blue rule; the questions are rows that open. The
+  subscribe, support and App Store windows are square with a hairline and one shadow, a soft panel beside the steps (a
+  sheet from the bottom on phones, clear of the home indicator), the plans as bordered answers, the chosen one blue-soft
+  with a blue rule at its start. The access note is an ink panel (`.panel-deep`) with the main action blue.
 - Paddle.js loads from cdn.paddle.com, allowed in the CSP (script, style, img, frame buy.paddle.com, connect
   *.paddle.com; `payment` allowed for buy.paddle.com; the opener policy is same-origin-allow-popups for the payment
   pop-ups), with the public client-side token in `pricing.json`.
@@ -222,7 +229,9 @@ month, then 60 days after "Not now" and 180 days after a gift. The count is kept
 ## Legal pages
 
 `/<locale>/pricing/` (under About), `/terms-of-service/` and `/refunds/` are drafts (text in `pricing` and `legal` of
-the UI dictionaries): prices under About, the terms and refunds in the footer. Paddle is the merchant of record. There are no refunds of our own:
+the UI dictionaries): prices under About, the terms and refunds in the footer. The legal pages and the privacy page have
+the pricing page's soft band (crumbs, h1, the date or the lead) and their text in a reading column, each part under a
+hairline (`.legal-head`, `.legal`). Paddle is the merchant of record. There are no refunds of our own:
 refunds follow Paddle's refund policy, which keeps the legal right of withdrawal (Paddle does not accept the words "no
 refunds"). The privacy page (`privacy` in the UI dictionaries) must stay in step with what is measured or stored. With the
 checkout on it says what Paddle handles and what the account keeps of a subscription (`privacy.payments`), and with a

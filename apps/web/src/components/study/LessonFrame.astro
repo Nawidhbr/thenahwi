@@ -1,0 +1,126 @@
+---
+/**
+ * The frame of a lesson page (Atlas, design B-Lesson; styles/atlas/study.css, "A lesson"): a white bar under the site
+ * header with the way back and how far the lesson stands in its book (n of m, a thin bar), then three columns on wide
+ * screens: the lessons of the book at the side (the current part open, the current lesson in the soft blue with a
+ * blue rule at its start), the lesson itself in white cards on the soft ground, and an aside with the terms of the
+ * lesson and the tikrār box (an ink panel). On phones one column: the lesson, its terms, the test and the rest, the
+ * tikrār box and the list of lessons last.
+ *
+ * Slots: `notes` (the preview, access and lock notes, shown above the lesson), the default slot (the head, the text
+ * and the explanation), `more` (exercises, the test, the way on, the conversation). Everything but the notes and the
+ * list of lessons stands in a `<div class="lockable">` (no box of its own: `display: contents`), so a locked lesson
+ * shows only its note and where it stands, and the page marks its paid part as `.lockable` (lib/structured-data.ts).
+ */
+import { fmt, t } from "../../i18n";
+
+interface NavLesson { n: number | string; title: string; href: string; slug: string; here: boolean }
+interface NavPart { label: string; title: string; href: string; count: number; lessons?: NavLesson[] }
+interface Props {
+  locale: string;
+  /** The way back, from the study portal to the book; the last is the book, in bold. */
+  crumbs: { name: string; href?: string }[];
+  /** The lesson's place in its book. */
+  n: number;
+  m: number;
+  /** The parts of the book: the current one with its lessons, the others as one link each. */
+  parts: NavPart[];
+  bookHref: string;
+  terms: { arabic: string; transliteration: string; en: string }[];
+}
+const { locale, crumbs, n, m, parts, bookHref, terms } = Astro.props;
+const ui = t(locale);
+const L = ui.lesson;
+---
+
+<div class="lesson-bar">
+  <p class="lesson-crumbs">
+    {crumbs.map((c, k) => {
+      const last = k === crumbs.length - 1;
+      const inner = c.href ? <a href={c.href}>{c.name}</a> : c.name;
+      return <>{k > 0 && <span class="lesson-crumbs-sep" aria-hidden="true"> / </span>}{last ? <strong>{inner}</strong> : inner}</>;
+    })}
+  </p>
+  <p class="lesson-count">
+    <span aria-hidden="true">{fmt(ui.term.nOfM, { n: String(n), m: String(m) })}</span>
+    <progress class="lesson-meter" max={m} value={n} aria-label={fmt(ui.track.lessonOf, { n: String(n), m: String(m) })}></progress>
+  </p>
+</div>
+
+<div class="lesson-layout">
+  <div class="lesson-notes">
+    <slot name="notes" />
+  </div>
+
+  <div class="lockable">
+    <div class="lesson-col lesson-main">
+      <slot />
+    </div>
+  </div>
+
+  <div class="lockable">
+  <aside class="lesson-aside">
+    {
+      terms.length > 0 && (
+        <section class="lesson-box lesson-terms" aria-labelledby="lesson-terms-title">
+          <h2 class="lesson-label" id="lesson-terms-title">{L.termsHere}</h2>
+          <dl class="term-rows">
+            {terms.map((x) => (
+              <div>
+                <dt>
+                  <i>{x.transliteration}</i>
+                  <span class="kufi" lang="ar">{x.arabic}</span>
+                </dt>
+                <dd>{x.en}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )
+    }
+    <section class="lesson-box panel-deep lesson-tikrar">
+      <p class="kicker">{L.tikrar}</p>
+      <p>{L.tikrarBody}</p>
+      <a class="more-link" href={`/${locale}/practice/`}>{L.tikrarGo} <span class="arrow" aria-hidden="true">→</span></a>
+    </section>
+  </aside>
+  </div>
+
+  <div class="lockable">
+    <div class="lesson-col lesson-more">
+      <slot name="more" />
+    </div>
+  </div>
+
+  <nav class="lesson-box lesson-nav" aria-labelledby="lesson-nav-title">
+    <h2 class="lesson-label" id="lesson-nav-title">{L.nav}</h2>
+    {
+      parts.map((part) =>
+        part.lessons ? (
+          <>
+            <p class="lesson-nav-part">{part.label} · {part.title}</p>
+            <ol class="path lesson-path">
+              {part.lessons.map((l) => (
+                <li>
+                  <a href={l.href} data-slug={l.slug} aria-current={l.here ? "page" : undefined}>
+                    <span class="tile-wrap" aria-hidden="true"><span class="tile"><span>{l.n}</span></span></span>
+                    <span class="name">
+                      <span class="lesson-path-title">{l.title}</span>
+                      <span class="stars" hidden data-label={ui.quiz.starsLabel} />
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </>
+        ) : (
+          <a class="lesson-nav-other" href={part.href}>
+            <span>{part.label} · {part.title}</span>
+            <span class="muted">{part.count}</span>
+          </a>
+        ),
+      )
+    }
+    <a class="more-link lesson-nav-all" href={bookHref}>{L.allLessons} <span class="arrow" aria-hidden="true">→</span></a>
+  </nav>
+</div>

@@ -12,6 +12,7 @@ import TermQuiz from "../TermQuiz.astro";
 import Translation from "../Translation.astro";
 import { getLessonExplain, getLessonQuiz, getMatn } from "@nahwi/content";
 import Diagram from "../Diagram.astro";
+import LessonFrame from "./LessonFrame.astro";
 import { LIVE_LOCALES, dirOf, fmt, t } from "../../i18n";
 import { tracks, lessonPath, lessonTitle, bookName, bookPath, pathLevel, placeOfBook, primerPath, type TrackInfo } from "../../lib/course";
 import { MADRASAS } from "../../config/madrasas";
@@ -64,13 +65,29 @@ const hub = `/${locale}/study/${book.id}/`;
 const name = bookName(book, locale);
 // In Arabic the chapter title is already Arabic, so it is shown once (in red).
 const chapterLine = locale === "ar" ? "" : chapter.english;
+const prev = x.lessons[i - 1];
+const lessonOf = fmt(ui.track.lessonOf, { n: lesson.index, m: x.lessons.length });
+// The list of lessons at the side (LessonFrame): a book of a later level is one list.
+const parts = [{
+  label: trackLabel,
+  title: name.title,
+  href: lessonPath(locale, x.lessons[0], book.id, x.level),
+  count: x.lessons.length,
+  lessons: x.lessons.map((l) => ({ n: l.index, title: lessonTitle(l, locale, topics), href: lessonPath(locale, l, book.id, x.level), slug: l.id, here: l.id === lesson.id })),
+}];
+const crumbs = [
+  { name: ui.kb.nav.study, href: `/${locale}/study/` },
+  { name: trackLabel },
+  { name: name.title, href: hub },
+];
 ---
 
 <BaseLayout
   title={`${title} – ${name.title} (${trackLabel})`}
-  description={`${title} – ${name.title}${dirOf(locale) === "rtl" ? "، " : ", "}${fmt(ui.track.lessonOf, { n: lesson.index, m: x.lessons.length })}.${explain ? ` ${explain.body[0].replace(/<[^>]+>/g, "").split(/(?<=\.)\s/)[0]}` : ""}`}
+  description={`${title} – ${name.title}${dirOf(locale) === "rtl" ? "، " : ", "}${lessonOf}.${explain ? ` ${explain.body[0].replace(/<[^>]+>/g, "").split(/(?<=\.)\s/)[0]}` : ""}`}
   path={path}
   locale={locale}
+  wide
   jsonLd={[
     ...paywalledLesson(locale, path, title),
     breadcrumbs([
@@ -80,58 +97,52 @@ const chapterLine = locale === "ar" ? "" : chapter.english;
     ]),
   ]}
 >
-  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={hub}>{trackLabel}</a> / {fmt(ui.track.lessonOf, { n: lesson.index, m: x.lessons.length })}</p>
+  <LessonFrame locale={locale} crumbs={crumbs} n={i + 1} m={x.lessons.length} parts={parts} bookHref={hub} terms={explain?.terms ?? []}>
+    <Fragment slot="notes">
+      <AccessNote locale={locale} book={book.id} title={title} previewsHref={previewsOfBook(book.id)[0]?.href(locale)} />
 
-  <div data-visit={lesson.id} hidden></div>
+      <section class="card lock-note" data-lock-note>
+        <p class="eyebrow"><span class="lock-glyph" aria-hidden="true"></span>{ui.lock.title}</p>
+        <p class="lock-title" role="heading" aria-level="1">{title}</p>
+        <p data-lock-text-base={ui.track.lockBase} data-lock-text-lesson={ui.track.lockPage} data-lock-text-level={ui.track.lockLevel} data-lock-text-book={ui.track.lockBook}></p>
+        <a class="btn btn-red" data-lock-go data-label={ui.lock.cta} href={hub}>{fmt(ui.track.back, { level: String(place.d) })}</a>
+      </section>
 
-  <AccessNote locale={locale} book={book.id} title={title} previewsHref={previewsOfBook(book.id)[0]?.href(locale)} />
+      <section class="card preview-note" data-preview-note>
+        <p class="eyebrow">{ui.preview.eyebrow}</p>
+        <p class="u-m0">{fmt(ui.preview.note, { n: String(lesson.index), level: String(place.d), prev: String(place.d - 1) })}</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href={startHref}>{startLabel}</a>
+          <a class="btn btn-outline" href={`/${locale}/study/`}>{ui.preview.levels}</a>
+        </div>
+      </section>
+    </Fragment>
 
-  <section class="card lock-note" data-lock-note>
-    <p class="eyebrow"><span class="lock-glyph" aria-hidden="true"></span>{ui.lock.title}</p>
-    <p class="lock-title" role="heading" aria-level="1">{title}</p>
-    <p data-lock-text-base={ui.track.lockBase} data-lock-text-lesson={ui.track.lockPage} data-lock-text-level={ui.track.lockLevel} data-lock-text-book={ui.track.lockBook}></p>
-    <a class="btn btn-red" data-lock-go data-label={ui.lock.cta} href={hub}>{fmt(ui.track.back, { level: String(place.d) })}</a>
-  </section>
+    <div data-visit={lesson.id} hidden></div>
 
-  <section class="card preview-note" data-preview-note>
-    <p class="eyebrow">{ui.preview.eyebrow}</p>
-    <p class="u-m0">{fmt(ui.preview.note, { n: String(lesson.index), level: String(place.d), prev: String(place.d - 1) })}</p>
-    <div class="hero-actions">
-      <a class="btn btn-red" href={startHref}>{startLabel}</a>
-      <a class="btn btn-outline" href={`/${locale}/study/`}>{ui.preview.levels}</a>
-    </div>
-  </section>
-
-  <div class="lockable">
-    <section class="card card-current">
-      <p class="eyebrow">{trackLabel} · {name.title} · {fmt(ui.track.lessonOf, { n: lesson.index, m: x.lessons.length })}</p>
+    <section class="card lesson-head">
+      <p class="kicker">{fmt(ui.track.lessonN, { n: String(lesson.index) })}</p>
+      <h1>{title}</h1>
+      {chapter.arabic && chapter.arabic !== title && <p class="kufi lesson-title-ar" lang="ar">{chapter.arabic}</p>}
+      {(chapterLine || segs.length > 0) && <p class="muted lesson-meta">{chapterLine}{segs.length > 0 && <>{chapterLine && " · "}{fmt(ui.track.matnRange, { range })}</>}</p>}
       <ReviewBadge review={getReview(lesson.id)} locale={locale} />
-      <div class="term-hero lesson-hero">
-        <span class="tile-wrap" aria-hidden="true">
-          <span class="tile tile-current"><span>{lesson.index}</span></span>
-        </span>
-        <div class="titles">
-          <h1>{title}</h1>
-          {(chapterLine || segs.length > 0) && <p class="muted">{chapterLine}{segs.length > 0 && <>{chapterLine && " · "}{fmt(ui.track.matnRange, { range })}</>}</p>}
-        </div>
-        <p class="ar" lang="ar">{chapter.arabic}</p>
-      </div>
       <SourceNote info={bookSource(book, locale)} locale={locale} variant="line" />
-    </section>
-
-    {segs.length > 0 && <section class="card">
-      <h2>{ui.track.theMatn}</h2>
-      {segs.map((g) => (
-        <div class="lesson-matn">
-          <p class="ar seg-ar" lang="ar">{g.arabic}</p>
-          <p class="primer-tools">
-            <button type="button" class="btn btn-outline btn-small" data-copy={g.arabic} data-done={ui.primer.copied}>{ui.primer.copyText}</button>
-            <a class="seg-page muted" href={`/${locale}/text/mabadi/#s${g.id}`}>{fmt(ui.text.sentence, { n: g.id })}</a>
-          </p>
-          {g.english && locale !== "ar" && <Translation locale={locale} html={gloss(g.english, locale)} copy={g.english} />}
+      {segs.length > 0 && (
+        <div class="lesson-text">
+          <h2 class="lesson-label">{ui.track.theMatn}</h2>
+          {segs.map((g) => (
+            <div class="lesson-matn">
+              <p class="ar seg-ar" lang="ar">{g.arabic}</p>
+              <p class="primer-tools">
+                <button type="button" class="btn btn-outline btn-small" data-copy={g.arabic} data-done={ui.primer.copied}>{ui.primer.copyText}</button>
+                <a class="seg-page muted" href={`/${locale}/text/mabadi/#s${g.id}`}>{fmt(ui.text.sentence, { n: g.id })}</a>
+              </p>
+              {g.english && locale !== "ar" && <Translation locale={locale} html={gloss(g.english, locale)} copy={g.english} />}
+            </div>
+          ))}
         </div>
-      ))}
-    </section>}
+      )}
+    </section>
 
     <section class="card">
       <h2>{book.kind === "matn" ? ui.track.theText : ui.track.theCommentary} <span class="muted text-by">{name.author}</span></h2>
@@ -191,58 +202,41 @@ const chapterLine = locale === "ar" ? "" : chapter.english;
       )
     }
 
-    {
-      explain && explain.terms.length > 0 && (
-        <section class="card">
-          <h2>{P.terms}</h2>
-          <dl class="primer-terms">
-            {explain.terms.map((x) => (
-              <div>
-                <dt>
-                  <span class="ar" lang="ar">{x.arabic}</span> <i>{x.transliteration}</i>
-                </dt>
-                <dd>{x.en}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      )
-    }
+    <Fragment slot="more">
+      {
+        quiz && (
+          <TermQuiz
+            quiz={quiz}
+            slug={lesson.id}
+            locale={locale}
+            intro={ui.track.quizIntro}
+            passed={next ? ui.track.passed : fmt(ui.track.trackDone, { track: String(place.d) })}
+            failed={ui.track.failed}
+          />
+        )
+      }
 
-    {
-      quiz && (
-        <TermQuiz
-          quiz={quiz}
-          slug={lesson.id}
-          locale={locale}
-          intro={ui.track.quizIntro}
-          passed={next ? ui.track.passed : fmt(ui.track.trackDone, { track: String(place.d) })}
-          failed={ui.track.failed}
-        />
-      )
-    }
-
-    {
-      next ? (
-        <section class="card next" data-gated>
-          <p class="u-m0">
-            <strong>{ui.track.next}</strong> {lessonTitle(next, locale, topics)}
-          </p>
-          <a class="btn btn-red" href={lessonPath(locale, next, book.id, x.level)}>{ui.term.continue}</a>
-        </section>
-      ) : (
-        <section class="card next" data-gated>
-          <p class="u-m0">
-            <strong>{fmt(ui.track.trackDone, { track: String(place.d) })}</strong>
-          </p>
-          <a class="btn btn-red" href={hub}>{fmt(ui.track.back, { level: String(place.d) })}</a>
-          <a class="btn btn-outline" href={`${bookPath(locale, book.id)}certificate/`}>{ui.certificate.link}</a>
-        </section>
-      )
-    }
-    <LessonComments locale={locale} />
-    <LessonHelp locale={locale} />
-  </div>
+      <div class="lesson-pager">
+        {prev && <a class="btn btn-outline lesson-prev" href={lessonPath(locale, prev, book.id, x.level)}><span class="arrow" aria-hidden="true">←</span> {ui.lesson.previous}</a>}
+        {next && <a class="btn btn-main lesson-next" data-gated href={lessonPath(locale, next, book.id, x.level)}>{fmt(ui.lesson.nextLesson, { name: lessonTitle(next, locale, topics) })} <span class="arrow" aria-hidden="true">→</span></a>}
+      </div>
+      {
+        !next && (
+          <section class="card next lesson-done" data-gated>
+            <p class="u-m0">
+              <strong>{fmt(ui.track.trackDone, { track: String(place.d) })}</strong>
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-red" href={hub}>{fmt(ui.track.back, { level: String(place.d) })}</a>
+              <a class="btn btn-outline" href={`${bookPath(locale, book.id)}certificate/`}>{ui.certificate.link}</a>
+            </div>
+          </section>
+        )
+      }
+      <LessonComments locale={locale} />
+      <LessonHelp locale={locale} />
+    </Fragment>
+  </LessonFrame>
 
   <script is:inline src={lessonLockScript}></script>
   <script is:inline src={copyTextScript}></script>

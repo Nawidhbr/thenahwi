@@ -1,16 +1,22 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import KbHero from "../../../components/KbHero.astro";
+import ScienceTag from "../../../components/ScienceTag.astro";
 import { getBackground, getLibrary, type BackgroundPerson } from "@nahwi/content";
-import { fmt, LIVE_LOCALES, t } from "../../../i18n";
+import { dirOf, fmt, LIVE_LOCALES, t } from "../../../i18n";
 import { ord } from "../../../lib/ord";
 import { gloss } from "../../../lib/gloss";
-import { KB_BOOKS, kbBook, kbPath, scholarPhoto, shortDied, shortName } from "../../../lib/kb";
+import { KB_BOOKS, kbBook, kbPath, lastPlace, scholarPhoto, shortDied, shortName } from "../../../lib/kb";
 import { bookPath, coursesOn, pathLevel } from "../../../lib/course";
 import { breadcrumbs, person } from "../../../lib/structured-data";
-import { NUZHAT_ID, tabaqatEntriesFor } from "../../../lib/tabaqat";
+import { ltrRun, tabaqatEntriesFor } from "../../../lib/tabaqat";
+import { workSciences } from "../../../lib/work-sciences";
 
-/** A scholar: life, works, what others wrote on them, what is uncertain, and the sources. */
+/**
+ * A scholar (Atlas, B-Scholar): the head with his facts (died, place, from, school), his works as a table with their
+ * sciences, his life, what others wrote on his works, and the sources; at the side, link cards to his entries in the
+ * ṭabaqāt, the courses that teach his books, his school and generation, his places and his books on the site.
+ */
 export function getStaticPaths() {
   return LIVE_LOCALES.flatMap((locale) => {
     const { people } = getBackground(locale);
@@ -28,10 +34,13 @@ const B = ui.book;
 const K = ui.kb.scholar;
 const G = ui.kb.generations;
 const kinds = B.kinds as Record<string, string>;
+const rtl = dirOf(locale) === "rtl";
 const roles = B.roles as Record<string, string>;
 const target = (on: string) => {
   const book = kbBook(on);
   if (book) return { label: book.title, href: kbPath.book(locale, on) };
+  const lib = getLibrary(locale).find((b) => b.id === on);
+  if (lib) return { label: lib.title, href: kbPath.book(locale, on) };
   const x = people.find((y) => y.slug === on);
   return x ? { label: shortName(x), href: kbPath.scholar(locale, on) } : { label: on, href: undefined };
 };
@@ -40,6 +49,20 @@ const about = people.flatMap((x) => x.works.filter((w) => w.on === p.slug).map((
 const books = p.books.map(kbBook).filter((b) => b !== undefined);
 // The books of the library by this scholar, each with a page of its own.
 const inLibrary = getLibrary(locale).filter((b) => b.authorSlug === p.slug);
+// A work of his list that has a page here (a handbook or a book of the library by him, the same Arabic title): its link
+// and its sciences (lib/work-sciences.ts: only from the data).
+const fold = (s = "") => s.replace(/[ً-ٰٟـ]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي").replace(/^ال/, "").trim();
+const pages = [...KB_BOOKS.filter((b) => b.authorSlug === p.slug).map((b) => ({ id: b.id, ar: fold(b.arabic) })), ...inLibrary.map((b) => ({ id: b.id, ar: fold(b.arabic) }))];
+const pageOf = (arabic?: string) => {
+  const a = fold(arabic);
+  if (a.length < 3) return undefined;
+  return pages.find((x) => x.ar === a) ?? pages.find((x) => x.ar.length >= 3 && (x.ar.startsWith(a) || a.startsWith(x.ar)));
+};
+const works = p.works.map((w) => {
+  const page = pageOf(w.arabic);
+  return { w, href: page ? kbPath.book(locale, page.id) : undefined, sciences: page ? workSciences(page.id) : [], on: w.on ? target(w.on) : undefined };
+});
+const withSciences = works.some((x) => x.sciences.length > 0);
 // The courses of the study portal on this scholar's works (a handbook or a library entry), each once.
 const courses = [...new Map([...KB_BOOKS.filter((b) => b.authorSlug === p.slug).map((b) => b.id), ...inLibrary.map((b) => b.id)].flatMap((id) => coursesOn(id, false)).map((c) => [c.id, c])).values()];
 // His entries in the ṭabaqāt works on the site whole (/tabaqat/<book>/): Ibn al-Anbārī's Nuzhat al-alibbāʾ and
@@ -51,111 +74,150 @@ const path = kbPath.scholar(locale, p.slug);
 const diedShort = p.died ? shortDied(p.died, locale) : "";
 const withDate = diedShort ? `${shortName(p)} (${B.died} ${diedShort})` : "";
 const pageTitle = withDate && withDate.length <= 51 ? withDate : shortName(p);
+const diedFact = p.died ? (locale === "en" ? p.died.split(/ \(/)[0] : diedShort) : "";
+const place = lastPlace(p);
+const from = p.places.length > 1 ? p.places[0].replace(/\s*\(.*\)\s*$/, "") : "";
+const schoolName = p.school ? (G.schools as Record<string, string>)[p.school] : "";
+const schoolHref = p.school ? kbPath.generations(locale, p.tabaqa ? p.tabaqa.list : `school-${p.school}`) : "";
+const pagesLabel = (x: string) => fmt(x.includes("–") ? ui.primer.pages : ui.primer.page, { pages: ltrRun(x, locale) });
 ---
 
 <BaseLayout image={scholarPhoto(p)} title={pageTitle} description={p.summary} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[person(p, locale), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: ui.kb.scholars.title, path: kbPath.scholars(locale) }, { name: shortName(p), path }])]}>
   <KbHero
     locale={locale}
-    photo={scholarPhoto(p)}
     crumbs={[{ label: ui.nav.home, href: kbPath.home(locale) }, { label: ui.kb.scholars.title, href: kbPath.scholars(locale) }]}
-    kicker={[p.roles.map((r) => roles[r] ?? r).join(" · "), p.died && `${B.died} ${locale === "en" ? p.died.split(/ \(/)[0] : shortDied(p.died, locale)}`].filter(Boolean).join(" · ")}
+    kicker={p.roles.map((r) => roles[r] ?? r).join(" · ")}
     arabic={p.arabic}
     title={shortName(p)}
-    sub={p.name}
-  />
-  <div class="kb-wrap">
-    <div class="kb-layout">
-      <article class="kb-body">
-        <p class="kb-lead">{p.summary}</p>
-        <h2>{K.life}</h2>
+    sub={p.summary}
+  >
+    {p.name !== shortName(p) && <p class="sch-fullname">{p.name}</p>}
+    {(diedFact || place || schoolName) && (
+      <dl class="facts" slot="facts">
+        {diedFact && <div><dt>{K.died}</dt><dd class="num">{diedFact}</dd></div>}
+        {place && <div><dt>{K.place}</dt><dd>{place}</dd></div>}
+        {from && <div><dt>{K.from}</dt><dd>{from}</dd></div>}
+        {schoolName && <div><dt>{K.school}</dt><dd><a href={schoolHref}>{schoolName}</a></dd></div>}
+      </dl>
+    )}
+  </KbHero>
+
+  <div class="atlas-wrap sch-layout">
+    <article class="sch-main">
+      {works.length > 0 && (
+        <section aria-labelledby="sch-works-h">
+          <h2 id="sch-works-h">{K.works}</h2>
+          <div class="table-scroll">
+            <table class="atlas-table sch-table sch-works">
+              <thead>
+                <tr><th scope="col">{K.work}</th><th scope="col">{K.kind}</th>{withSciences && <th scope="col">{K.science}</th>}<th scope="col" class="end">{K.arabic}</th></tr>
+              </thead>
+              <tbody>
+                {works.map(({ w, href, sciences, on }) => (
+                  <tr>
+                    <td class="sch-work">
+                      {href ? <a class="name" href={href}>{w.title}</a> : <span class="name">{w.title}</span>}
+                      {on && <span class="sub">{B.on} {on.href ? <a href={on.href}>{on.label}</a> : on.label}</span>}
+                      {w.note && <span class="sub">{w.note}</span>}
+                    </td>
+                    <td class="sch-kind">{kinds[w.kind] ?? w.kind}</td>
+                    {withSciences && <td class="sch-sci">{sciences.length > 0 && <span class="sci-tags">{sciences.map((s) => <ScienceTag science={s} locale={locale} />)}</span>}</td>}
+                    <td class="end sch-ar">{w.arabic && <span class="kufi" lang="ar">{w.arabic}</span>}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      <section class="sch-text" aria-labelledby="sch-life-h">
+        <h2 id="sch-life-h">{K.life}</h2>
         {p.bio.map((x) => <p set:html={gloss(x, locale, undefined, "kb")} />)}
         {p.uncertain.length > 0 && (
-          <div class="kb-note">
-            <p class="kb-kicker u-mb8">{K.uncertain}</p>
+          <div class="sch-note">
+            <p class="kicker">{K.uncertain}</p>
             <ul>{p.uncertain.map((x) => <li>{x}</li>)}</ul>
           </div>
         )}
-        {p.works.length > 0 && (
-          <>
-            <h2>{K.works}</h2>
-            <ul class="kb-works">
-              {p.works.map((w) => {
-                const on = w.on ? target(w.on) : undefined;
-                return (
-                  <li>
-                    <span>
-                      <strong>{w.title}</strong>
-                      {w.arabic && <span class="ar" lang="ar"> {w.arabic}</span>}
-                      {on && <span class="muted"> — {B.on} {on.href ? <a href={on.href}>{on.label}</a> : on.label}</span>}
-                      {w.note && <span class="muted u-cd9b9c">{w.note}</span>}
-                    </span>
-                    <span class="k">{kinds[w.kind] ?? w.kind}</span>
-                  </li>
-                );
-              })}
-            </ul>
-          </>
-        )}
-        {p.reception.length > 0 && (
-          <>
-            <h2>{K.reception}</h2>
-            {p.reception.map((x) => <p set:html={gloss(x, locale, undefined, "kb")} />)}
-          </>
-        )}
-        <section class="kb-sources">
-          <p class="kb-kicker u-ink">{K.sources} ({p.sources.length})</p>
-          <ol>{p.sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.title}</a></li>)}</ol>
+      </section>
+
+      {about.length > 0 && (
+        <section aria-labelledby="sch-about-h">
+          <h2 id="sch-about-h">{K.writtenOn}</h2>
+          <div class="table-scroll">
+            <table class="atlas-table sch-table sch-about">
+              <thead>
+                <tr><th scope="col">{K.work}</th><th scope="col">{K.by}</th><th scope="col" class="end">{K.died}</th></tr>
+              </thead>
+              <tbody>
+                {about.map((w) => (
+                  <tr>
+                    <td><span class="name">{w.title}</span><span class="sub">{kinds[w.kind] ?? w.kind}</span></td>
+                    <td><a class="name" href={kbPath.scholar(locale, w.by.slug)}>{shortName(w.by)}</a></td>
+                    <td class="num end">{w.by.died ? (locale === "en" ? w.by.died.split(/ \(/)[0] : shortDied(w.by.died, locale)) : ""}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
-      </article>
-      <aside class="kb-aside">
-        {about.length > 0 && (
-          <div class="kb-aside-dark">
-            <p class="kb-kicker u-273e41">{K.writtenOn}</p>
-            <ul class="u-4fa7d2">
-              {about.map((w) => (
-                <li><span class="muted">{kinds[w.kind] ?? w.kind}:</span> <a href={kbPath.scholar(locale, w.by.slug)}>{shortName(w.by)}</a>{w.by.died && <span class="muted"> ({locale === "en" ? w.by.died.split(/ \(/)[0] : shortDied(w.by.died, locale)})</span>}</li>
-              ))}
-            </ul>
-          </div>
-        )}
-        {p.school && (
-          <div>
-            <p class="kb-kicker u-c7486a">{K.school}</p>
-            <p class="u-m0"><a href={kbPath.generations(locale, p.tabaqa ? p.tabaqa.list : `school-${p.school}`)}>{(G.schools as Record<string, string>)[p.school]}</a></p>
-            {p.tabaqa && <p class="muted u-m0">{K.tabaqa}: {fmt(G.inGeneration, { list: (G.lists as Record<string, string>)[p.tabaqa.list], n: ord(p.tabaqa.n, locale) })}{p.tabaqa.entry ? ` (${fmt(G.entry, { n: p.tabaqa.entry })})` : ""}</p>}
-          </div>
-        )}
-        {tabaqatEntries.map((x) => (
-          <div>
-            <p class="kb-kicker u-c7486a">{x.book.id === NUZHAT_ID ? K.inNuzhat : K.inBughya}</p>
-            <p class="u-m0"><a href={x.href}>{fmt(K.nuzhatEntry, { n: x.entry.n, pages: fmt(x.entry.pages.includes("–") ? ui.primer.pages : ui.primer.page, { pages: x.entry.pages }) })}</a></p>
-          </div>
-        ))}
-        {p.places.length > 0 && (
-          <div>
-            <p class="kb-kicker u-c7486a">{K.places}</p>
-            <ol class="kb-places">{p.places.map((x) => <li>{x}</li>)}</ol>
-          </div>
-        )}
-        {books.length > 0 && (
-          <div>
-            <p class="kb-kicker u-c7486a">{K.books}</p>
-            <div class="kb-chips">{books.map((b) => <a class="kb-chip" href={kbPath.book(locale, b.id)}>{b.title}</a>)}</div>
-          </div>
-        )}
-        {inLibrary.length > 0 && (
-          <div>
-            <p class="kb-kicker u-c7486a">{ui.kb.library.inLibrary}</p>
-            <div class="kb-chips">{inLibrary.map((b) => <a class="kb-chip" href={kbPath.book(locale, b.id)}>{b.title}</a>)}</div>
-          </div>
-        )}
-        {courses.length > 0 && (
-          <div>
-            <p class="kb-kicker u-c7486a">{ui.primer.course}</p>
-            <div class="kb-chips">{courses.map((c) => <a class="kb-chip" href={bookPath(locale, c.id)}>{c.title} <span class="muted">· {pathLevel(ui, c.id)}</span></a>)}</div>
-          </div>
-        )}
-      </aside>
-    </div>
+      )}
+
+      {p.reception.length > 0 && (
+        <section class="sch-text" aria-labelledby="sch-rec-h">
+          <h2 id="sch-rec-h">{K.reception}</h2>
+          {p.reception.map((x) => <p set:html={gloss(x, locale, undefined, "kb")} />)}
+        </section>
+      )}
+
+      <section class="sch-sources" aria-labelledby="sch-src-h">
+        <h2 id="sch-src-h" class="kicker">{K.sources} ({p.sources.length})</h2>
+        <ol>{p.sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.title}</a></li>)}</ol>
+      </section>
+    </article>
+
+    <aside class="sch-aside">
+      {tabaqatEntries.map((x) => (
+        <a class="link-card sch-card" href={x.href} hreflang={x.href.startsWith(`/${locale}/`) ? undefined : "en"}>
+          <span class="kicker">{K.inTabaqat}</span>
+          <span class="link-card-title">{x.book.short ?? x.book.title}</span>
+          <span class="kufi" lang="ar">{x.book.arabicTitle}</span>
+          <span class="link-card-sub">{fmt(K.entryCard, { n: x.entry.n, pages: pagesLabel(x.entry.pages), place: x.book.edition.place })} {rtl ? "←" : "→"}</span>
+        </a>
+      ))}
+      {courses.length > 0 && (
+        <div class="sch-card">
+          <p class="kicker sch-card-k">{K.taught}</p>
+          <ul class="sch-card-list">
+            {courses.map((c) => (
+              <li><a class="sch-card-link" href={bookPath(locale, c.id)}>{c.title} · {fmt(ui.primer.lessons, { n: c.lessons })}</a><span class="muted">{pathLevel(ui, c.id)}</span></li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {p.school && (
+        <div class="sch-card">
+          <p class="kicker sch-card-k">{K.school}</p>
+          <a class="sch-card-link" href={schoolHref}>{schoolName}</a>
+          {p.tabaqa && <p class="muted sch-card-sub">{K.tabaqa}: {fmt(G.inGeneration, { list: (G.lists as Record<string, string>)[p.tabaqa.list], n: ord(p.tabaqa.n, locale) })}{p.tabaqa.entry ? ` (${fmt(G.entry, { n: p.tabaqa.entry })})` : ""}</p>}
+        </div>
+      )}
+      {p.places.length > 0 && (
+        <div class="sch-card">
+          <p class="kicker sch-card-k">{K.places}</p>
+          <ol class="sch-places">{p.places.map((x) => <li>{x}</li>)}</ol>
+        </div>
+      )}
+      {(books.length > 0 || inLibrary.length > 0) && (
+        <div class="sch-card">
+          <p class="kicker sch-card-k">{ui.kb.library.inLibrary}</p>
+          <ul class="sch-card-list">
+            {books.map((b) => <li><a class="sch-card-link" href={kbPath.book(locale, b.id)}>{b.title}</a><span class="muted">{ui.kb.library.handbookOfSix}</span></li>)}
+            {inLibrary.filter((b) => !books.some((x) => x.id === b.id)).map((b) => <li><a class="sch-card-link" href={kbPath.book(locale, b.id)}>{b.title}</a></li>)}
+          </ul>
+        </div>
+      )}
+    </aside>
   </div>
 </BaseLayout>

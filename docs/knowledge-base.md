@@ -15,25 +15,56 @@ pipeline is in `docs/news.md`.
 - **Articles**: `/nahw/` (About naḥw and ṣarf: what each is, why ṣarf comes first, the stories of the grammarians,
   the ṭabaqāt of the grammarians, Basra and Kufa) and `/curricula/` (articles
   with `book: "nahw"` or `"curricula"`). A curriculum article
-  with `madrasa` ends with the books of that study path (`pathBooks` in `lib/course.ts`).
+  with `madrasa` ends with the books of that study path (`pathBooks` in `lib/course.ts`). The two section pages list
+  their articles numbered under an ink rule (`.kb-index`: the number in blue Kufi, the title, the summary). An article
+  (`components/KbArticle.astro`) has the knowledge-base head (kicker "section · article 2 of 5", the title, the
+  section's Arabic, the summary, the photo) and, below it, its contents numbered under an ink rule and the people in
+  it at the side, the text (each heading with its number in blue), a photo halfway in long articles, the books of the
+  study path as a list, the sources under an ink rule and the previous and next article as outlined boxes.
 - **Library** `/books/`: the six handbooks of `lib/kb.ts` `KB_BOOKS` and the works of `background/library.json` in one
-  list by century, the handbooks standing out, with a search field and dropdowns for period, kind, language and
-  handbook (through `scripts/scholars-filter.js`). A handbook has its page `/books/<id>/`
-  (`components/HandbookPage.astro`) with articles (`/books/<id>/<article>/`) and a catalogue of commentaries
-  (`/books/<id>/catalogue/`); a library work has a short page at the same `/books/<id>/`
-  (`components/LibraryBookPage.astro`), linked from its author's scholar page. The summaries are translated in
+  table by century (work with its first sentence, author, died, kind, science, Arabic; Atlas, B-Home), the column
+  heads once above the centuries; with a search field and dropdowns for period, kind, language and handbook (through
+  `scripts/scholars-filter.js`, which hides list items: so the rows are list items laid out on one grid, `.lib-…` in
+  `atlas/kb.css`). The whole row is the link. The handbooks stand out with a blue rule at their start, the kicker "One
+  of the six handbooks", their whole summary and the size of their catalogue. A work's sciences are tags, only from the
+  data (`workSciences` in `lib/work-sciences.ts`, tested in `test/work-sciences.test.ts`): a handbook's own `sciences`
+  (`config/kb-books.json`), else the lane a work is read in on the study paths (`curriculum.json`), else the sciences
+  of the work it is `on`, through the chain; the rest have none until the library gets a science per work. On a phone
+  and an upright tablet each row is a block (the title and the Arabic, the summary, then author · died · kind and the
+  tags). A handbook has its page `/books/<id>/` (`components/HandbookPage.astro`): the head with "Book I", the title,
+  the Arabic, the lead and the facts (full title, author, died, science, the catalogue's size), the photo beside it;
+  under the head a row of links to its parts (and "Read the text"); "Taught on The Nahwi" (the courses on it, as a
+  table, where there are any), its articles (`/books/<id>/<article>/`) numbered, the commentaries as a table (work,
+  author, died, the glosses on it), the catalogue in figures with its button, and its scholars as a table (the author
+  marked). The catalogue of commentaries (`/books/<id>/catalogue/`, `components/BookCatalogue.astro`) has the same
+  head, the filters as plain fields and the tree under an ink rule, its lines thin, the kinds and tags as small square
+  labels. A library work has a short page at the same `/books/<id>/` (`components/LibraryBookPage.astro`), linked from
+  its author's scholar page: the head with its kind and century, the title, the Arabic and the facts (full title,
+  author, died, language, science, what it is written on), the summary, its editions, what was written on it (a
+  table), the author's other works, the sources and the outlined previous and next; at the side link cards to the
+  whole book on the site (a ṭabaqāt book) and to the courses that teach it. The summaries are translated in
   `i18n/<code>/background/library.json` (`getLibrary(locale)`; `docs/i18n.md`).
-- **Scholars** `/scholars/` and `/scholars/<slug>/` (`background/people/`): a search field and three dropdowns, kept
-  in the hash (`#period=pre&role=translator`): period (before Islam, died before 632; early, to 1200; post-classical,
-  1200–1500; later madrasa, 1500–1900; modern), six broad role groups, and handbook.
+- **Scholars** `/scholars/` and `/scholars/<slug>/` (`background/people/`; Atlas, styles in `atlas/scholars.css`). The
+  list: link cards to the generations and the two ṭabaqāt books, a search field and three dropdowns, kept in the hash
+  (`#period=pre&role=translator`): period (before Islam, died before 632; early, to 1200; post-classical, 1200–1500;
+  later madrasa, 1500–1900; modern), six broad role groups, and handbook; then the scholars by the century they died
+  in, a row each under an ink rule (the name in Kufi over the whole row, the year, the roles and summary, his Arabic
+  name at the end, his ṭabaqāt entries as small outlined links). A scholar's page is B-Scholar: the head (KbHero) with
+  the roles as kicker, the name, the Arabic, the summary and the full name, and his facts (died, place of death, where
+  he came from: the first of his `places`, and his school, linked to the generations); his works as a table (work, kind,
+  science, Arabic), a work linked to its page and given its sciences as tags when a handbook or library book by him has
+  the same Arabic title (`workSciences` in `lib/work-sciences.ts`); his life, what is uncertain (a soft panel), what
+  others wrote on his works (a table), the reception and the sources; at the side link cards to his entries in the
+  ṭabaqāt, the courses that teach his books, his school and generation, his places down a line, and his books here.
 - **Generations of the grammarians** `/scholars/generations/` (`pages/[locale]/scholars/generations.astro`, text in
   `kb.generations`, styles `.gen-…`): the backbone of the scholars, after the idea of Hanafiatlas's scholars by century
   and region. An introduction on the ṭabaqāt works (with links to them in the library, kind `biography`); then
   al-Zubaydī's lists (Ṭabaqāt al-naḥwiyyīn wa-l-lughawiyyīn: the grammarians and lexicographers of Basra and Kufa, the
-  Egyptians, the men of Qayrawān, the Andalusians), each generation a tile with its scholars in the order of his
-  entries; then the later grammarians by `school`; then everyone by the hijri century of his death. Beside each name the
+  Egyptians, the men of Qayrawān, the Andalusians), each list under an ink rule and each generation a row with its
+  number in Kufi (no tiles) and its scholars in the order of his entries; then the later grammarians by `school`, and
+  everyone by the hijri century of his death, in columns. Beside each name his Arabic name, and under it on one line the
   hijri year of death (`diedHijri` in `lib/kb.ts`), his city (the last of his `places`: list a scholar's places in the
-  order of his life, the place of death last) and his books with a page. Each person has `school` (`SCHOOLS` in the
+  order of his life, the place of death last), his ṭabaqāt entries and his books with a page. Each person has `school` (`SCHOOLS` in the
   schema: basra, kufa, baghdad, egypt-sham, andalus, maghrib, hijaz-yemen, persia-central-asia, ottoman, india) and,
   where al-Zubaydī lists him, `tabaqa` `{ list, n, entry }`; `loadBackground` checks that the generation exists in the
   list, that the list fits the school, and that every Basran and Kufan has his place (`TABAQA_GENERATIONS`). Linked
@@ -41,31 +72,46 @@ pipeline is in `docs/news.md`.
   person's `name` is his full name and `known` the short one the lists show (`shortName`).
 - **The ṭabaqāt** `/tabaqat/` (`pages/[locale]/tabaqat/`, data in `packages/content/tabaqat/<book>.json`, schema
   `TabaqatBook` checked by `loadTabaqat`, bundle `generated/tabaqat.json` through `getTabaqat()`; helpers in
-  `lib/tabaqat.ts`, styles `.tb-…`; how the books are made: `docs/tabaqat-pipeline.md`): two classical histories of the
-  grammarians, each on the site whole, as the backbone of the scholars. `/tabaqat/` is the overview of the books (their
-  author, print, order and number of entries, and how they fit together); each book has `/tabaqat/<book>/` and each
-  entry `/tabaqat/<book>/<id>/` (`[book]/index.astro`, `[book]/[id].astro`, one template for both books, the book's own
-  texts through `bookText`). The Nuzha's old addresses `/tabaqat/<id>/` redirect permanently to `/tabaqat/nuzhat/<id>/`
+  `lib/tabaqat.ts`, styles `.tb-…` in `atlas/scholars.css`; how the books are made: `docs/tabaqat-pipeline.md`): two
+  classical histories of the grammarians, each on the site whole, as the backbone of the scholars. `/tabaqat/` is the
+  overview of the books, a table (the book with its Arabic title and summary, its author, order, print and number of
+  entries) and how they fit together; each book has `/tabaqat/<book>/` and each entry `/tabaqat/<book>/<id>/`
+  (`[book]/index.astro`, `[book]/[id].astro`, one template for both books, the book's own texts through `bookText`). The Nuzha's old addresses `/tabaqat/<id>/` redirect permanently to `/tabaqat/nuzhat/<id>/`
   (`vercel.json`).
   - **Nuzhat al-alibbāʾ** `/tabaqat/nuzhat/` (`nuzhat.json`, `order: "death"`): Ibn al-Anbārī's history of the
     grammarians, 181 entries, every entry under the hijri century in which its man died.
   - **Bughyat al-wuʿāt** `/tabaqat/bughya/` (`bughya.json`, `order: "alphabetical"`): al-Suyūṭī's dictionary of the
-    grammarians, about 2,200 entries, merged chunk by chunk as they are finished (`staging/bughya/`). The list keeps the
-    book's order under its sections (each entry's `section`: "بَابُ الْمُحَمَّدِينَ", "حَرْفُ الْهَمْزَةِ" …) with a section
-    dropdown and a century dropdown (`#section=s3`, `#century=c9`); the lists of kunyas and nisbas and the chapter of
-    hadiths after the entries are folds (`appendix`), then the author's closing. Because it is so large, its **entry
+    grammarians, 2,205 entries (`staging/bughya/`). One page for them all came to 2.5 MB, so since 1 December 2026 each of
+    its 30 sections (each entry's `section`: "بَابُ الْمُحَمَّدِينَ", "حَرْفُ الْهَمْزَةِ" …) has a page of its own,
+    `/tabaqat/bughya/section/<n>/` (`[book]/section/[n].astro`, `bookSections` in `lib/tabaqat.ts`, which also gives
+    each section its transliteration and the letter of the index): the letters as square links, its entries in the
+    book's order with a search field and a century dropdown, the sections before and after. The book's page has the
+    index of the sections (letter, transliteration, Arabic, entries and their numbers) and a search of all the entries
+    (`scripts/tabaqat-search.js`: it reads `/<locale>/tabaqat/bughya/entries.json`, `[book]/entries.json.ts`, when the
+    reader first types or picks a century, and shows the first 100 matches as rows; `#century=c9` still works, and the
+    old `#s3` and `#section=s3` lead to the section's page). An entry's kicker ("Entry 224 of 2,205") and its section
+    in the aside lead back to its row in its section (`entryInList`, `#e-<id>`). The parts after the entries (`appendix`:
+    the lists of kunyas, nicknames and nisbas, of names shared and names written alike, and the chapter of hadiths, some
+    830 KB of the page's HTML) each have a page too, `/tabaqat/bughya/appendix/<id>/` (`[book]/appendix/[part].astro`;
+    the old `#kuna` … lead there), listed on the book's page under "After the entries"; the author's closing stays a fold. Because it is so large, its **entry
     pages are built in English only** (`entryLanguages: "en"`): the other languages show the book's page, link to the
     English entries (`entryHref`), and their language menu leads from an entry to their own book page
     (`ENGLISH_ONLY`, `englishOnlyFallback` in `i18n/index.ts`); its entries in the site search carry the name, the year
     of death and the id only. Its scan is the Internet Archive's, and its pages link to the archive's page viewer
     (`edition.pageUrl`, "{leaf}" = PDF page − 1).
-  - Both: the book page has our introduction, the print and its scan (the source note, `tabaqatSource` in
-    `lib/sources.ts`), the author's preface behind a fold, every entry with its number, year, city (`place`, else his
-    last place) and pages, a search field (`scripts/scholars-filter.js`, `window.__hl`). An entry page shows the Arabic
-    paragraph by paragraph (verse as hemistichs side by side; `components/TabaqatParagraphs.astro`), each with a copy
-    button and its page linked to that page of the scan (PDF page = print page + `edition.offset`), our English behind a
-    fold (`Translation.astro`), the notes on doubtful readings, the scholar's page, his entry in the other book, and the
-    entries before and after. Entries are numbered 1, 2, 3 … in the book's order; `person` ties an entry to
+  - Both: the book page has its head (KbHero with the author, his death, the print and the number of entries), our
+    introduction beside the details of the print and its scan, the source note (`tabaqatSource` in `lib/sources.ts`),
+    the author's preface behind a fold (folds have an ink rule above and a plus that turns to a minus), and the entries
+    as rows: number, name in Kufi, year, city (`place`, else his last place) and pages, the heading of the print at the
+    end of the row (under the name on a phone), with a search field (`scripts/scholars-filter.js`, `window.__hl`). An
+    entry page is B-Entry: the crumbs (Ṭabaqāt, the book, the section), "Entry 21 of 181" in Kufi, the name and the
+    Arabic heading; the Arabic paragraph by paragraph under an ink rule and between hairlines
+    (`components/TabaqatParagraphs.astro`: verse as hemistichs side by side), each with its page above it, linked to
+    that page of the scan (PDF page = print page + `edition.offset`), a button that copies it, and our English under it
+    (shown, no longer behind a fold); the notes on doubtful readings in a fold; the entries before and after as
+    outlined links. At the side the facts (died, place, the pages of the print linked to the scan, the section), the
+    scholar's page as a soft card, his entry in the other book as a link card, and a word on the print. Number ranges
+    stay left to right on right-to-left pages (`ltrRun`, `rangeVars`). Entries are numbered 1, 2, 3 … in the book's order; `person` ties an entry to
     `background/people/<slug>.json` (the validation fails on a slug without a page). Each scholar page shows "In Nuzhat
     al-alibbāʾ" and "In Bughyat al-wuʿāt" with his entries; the scholars list and the generations page put links to them
     beside his name ("Nuzhat 15", "Bughya 1104"); the home page (under the masters), the scholars page, the library
@@ -77,25 +123,30 @@ pipeline is in `docs/news.md`.
   of ṣarf and naḥw, free to read without an account, as the knowledge base's way into search: one page per concept with its
   vocalised Arabic and transliteration, a one-sentence definition, an explanation, examples, related concepts, the
   handbooks that treat it and, through `term`, the lesson of the study path that teaches it (which may ask for an
-  account). The A–Z list has a search field and a topic dropdown (`category`, through `scripts/scholars-filter.js`); the
+  account). The A–Z list is a table by letter (the term with its transliteration and definition, its topic, its Arabic;
+  `.gl-…`, list items on one grid as in the library) with a search field and a topic dropdown (`category`, through
+  `scripts/scholars-filter.js`). An entry has the head (topic as kicker, name, Arabic, transliteration, the glossary's
+  photo), the definition as lead, the explanation, the examples under an ink rule (the Arabic in the reader's face), and
+  at the side a card for its lesson and the related concepts and handbooks as lists with their Arabic; the
   category `jargon` holds the words of the commentaries and of the Baṣran–Kūfan debate (samāʿ, qiyās, ʿilla, taqdīr,
   maḥall, wa-fīhi naẓar, fa-in qīla … qultu …). A verb form in an example comes from the engine
   (`scripts/tasrif.ts`) or is found in a transcribed print (`primers/`), never typed by hand.
   Each term lesson links to its free entry. The header has Glossary as a main item; on a phone it takes the place of
   the Home tab (the logo leads home). It is the site's only A–Z list: `/terms/` redirects here, the term lessons are
   `noindex`, and the word pop-ups link here.
-- **News** `/news/` (+ `feed.xml`, from `background/news.json`): three sections from each item's `kind`
-  (`newsSection` in `lib/news.ts`): Academic (`study`), Publications (`edition`, `translation`, `digital`), Talks &
-  media (`event`, `media`), as tabs on the news page (`#section=academic&field=sarf`) and columns on the home page;
-  filterable by `field`. The cards show the `headline`, the `gist` and "Read at <site> ↗"; the original `title` and
-  our `summary` sit behind "More". `newsSeen` in localStorage (set on a first visit and on every visit to the news
-  page) puts a "new" tile on later items and a red dot on News in the menu.
+- **News** `/news/`: The Nahwi gathers no news of its own; the page reads The Mantiqi's field `nahw` from its feed in
+  the browser (`scripts/parent-news.js`, `docs/news.md`) and lists the items under an ink rule, the date in a column
+  at the start, the headline in Kufi and the gist; the head has the button to all the news at The Mantiqi. The home
+  page shows the latest three the same way.
 - **About**: naḥw and ṣarf, the site (`/about/` names the reviewing teacher, once there is one, and the site owner, `src/config/about.ts`, text
   in `about` of the UI dictionaries), updates (`/updates/`, from `config/updates.ts`), contact and privacy; prices
-  and the legal pages are in `docs/accounts-payments.md`.
+  and the legal pages are in `docs/accounts-payments.md`. `/about/` has the knowledge-base head without a photo (the
+  site's Arabic name under the title, the introduction as lead), the two parts of the site as a list, the text, and at
+  the side the people as cards and a link card to the contact page.
 - **Updates** `/updates/`: a log of what was added (texts, courses, languages, encyclopedia, site), newest first, by
-  month. Add an entry to `config/updates.ts` whenever something a reader would notice goes live.
-- **Contact** `/contact/`: a form (name, email, subject, page, message; `#topic=` and `page=` fill it in, as a fragment or a query) posted to
+  month: the head, then each month under an ink rule, each entry a row with its date and kind (in blue) in a column at
+  the start. Add an entry to `config/updates.ts` whenever something a reader would notice goes live.
+- **Contact** `/contact/` (the head, the form beside a soft panel with the address and what to write about): a form (name, email, subject, page, message; `#topic=` and `page=` fill it in, as a fragment or a query) posted to
   `api/contact.js`, which mails it through Resend to `SITE.email` (info@themantiqi.com, The Mantiqi's address) with the writer as Reply-To
   (env `RESEND_API_KEY`, optional `CONTACT_FROM`, `CONTACT_TO`). Without a key, or on an error, the reader's own mail
   program opens with the message filled in. A hidden field and a minimum time keep robots out; nothing is stored,
@@ -140,6 +191,21 @@ the knowledge base and the study portal look the same.
 - **Buttons**: square, at least 44px; the main action blue (`.btn-main`, `.btn-red` is the older name), the others
   outlined (`.btn-outline`), `.btn-ink` for the search button. Fields have a 1px line and a blue focus ring; the search
   bar is field and button under one ink line (`.search-field`).
+- **A knowledge-base page** (B-Scholar; `components/KbHero.astro`, `atlas/kb.css`) opens with its head: a soft band
+  across the page with the crumbs, a blue kicker, the title in Kufi, its Arabic under it in Kufi and muted (at the start
+  of the line, as the title), the lead, and the facts in two columns under an ink rule (`facts`, or a `<dl
+  class="facts">` in the slot "facts"; `.facts-wide` spans both). The page's photo stands at the end of the band, as tall
+  as the text, in black and white; without a photo (About, contact, updates, a scholar) the facts stand beside the text.
+  On a phone the photo comes last in the band, at 2:1. Under the head the content sits in the same 1280px grid
+  (`.atlas-wrap`; `.kb-wrap` is its older name): sections with the title at the start and the Arabic heading muted at
+  the end (`.kb-head`), lists and tables under a 1px ink rule with hairlines between rows (`.atlas-table` with
+  `.kb-table`, which turns each row into a block on a phone; `.rule-list` with `.kb-index`, `.kb-link-list`), the body
+  (`.kb-body`, at most 46rem) beside its aside (`.kb-aside`: link cards, lists), sources under an ink rule, outlined
+  previous and next (`.kb-pager`), notes on the soft ground with a blue rule at the start (`.kb-note`), filters as a
+  search field under an ink line beside square dropdowns (`.kb-toolbar`, `.kb-select`: a chosen one in blue soft).
+  The old turquoise panels, the square-Kufic numbers and the rotated tiles are gone from these pages: numbers and rules
+  mark the order. An Arabic title in a table cell sits in a span of its own (`<td class="end"><span class="kufi">`), so
+  the cell keeps the page's direction and "end" is the page's end in both directions.
 - **The header** is one white row under a hairline that stays at the top: the logo (an ink tile with the square-Kufic
   nūn, the name in Kufi), the menu (Library, Scholars, Ṭabaqāt, Curricula, Glossary, News, About), the tools (search,
   settings, support and account when on) and the study portal as the blue button. About and the study portal show their

@@ -305,7 +305,7 @@ test.skip("a lesson with seven questions asks five, and a new try brings in the 
 
 test("the glossary is free to read and finds a concept by its Arabic, its transliteration or its topic", async ({ page }) => {
   await page.goto("/en/glossary/");
-  const shown = page.locator(".kb-people li:not([hidden])");
+  const shown = page.locator(".gl-list li:not([hidden])");
   const total = await shown.count();
   // Other entries mention the maṣdar too (the absolute object): the verbal noun must be among what is found.
   await page.locator("[data-kb-filter]").fill("المصدر");

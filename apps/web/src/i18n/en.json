@@ -999,6 +999,7 @@
       "scholars": "Scholars",
       "readText": "Read the text",
       "study": "Study it on level {n}",
+      "taught": "Taught on The Nahwi",
       "treeLead": "The commentaries most read in the madrasas, with the glosses written on them.",
       "catalogueLead": "Everything written on this book that we could trace, with editions and sources.",
       "openCatalogue": "Open the catalogue",
@@ -1014,6 +1015,21 @@
       "died": "Died",
       "allScholars": "All scholars of the book",
       "more": "{n} more"
+    },
+    "columns": {
+      "work": "Work",
+      "author": "Author",
+      "died": "Died",
+      "kind": "Kind",
+      "science": "Science",
+      "arabic": "Arabic",
+      "course": "Course",
+      "level": "Path and level",
+      "lessons": "Lessons",
+      "scholar": "Scholar",
+      "glosses": "Glosses on it",
+      "term": "Term",
+      "topic": "Topic"
     },
     "article": {
       "of": "{section} · article {n} of {m}",
@@ -1080,7 +1096,18 @@
       "tabaqa": "In al-Zubaydī's Ṭabaqāt",
       "inNuzhat": "In Nuzhat al-alibbāʾ",
       "nuzhatEntry": "Entry {n}, {pages}",
-      "inBughya": "In Bughyat al-wuʿāt"
+      "inBughya": "In Bughyat al-wuʿāt",
+      "died": "Died",
+      "place": "Place",
+      "from": "From",
+      "work": "Work",
+      "kind": "Kind",
+      "science": "Science",
+      "arabic": "Arabic",
+      "by": "By",
+      "inTabaqat": "In the ṭabaqāt",
+      "entryCard": "Entry {n}, {pages} of the {place} print, with our English",
+      "taught": "Taught on The Nahwi"
     },
     "news": {
       "title": "News of naḥw and ṣarf",
@@ -1328,6 +1355,25 @@
       "facet": "Century",
       "years": "AH {from}–{to}",
       "pageInScan": "p. {page} in the scan",
+      "sectionN": "Section {n} of {m}",
+      "partN": "Part {n} of {m}",
+      "sectionsTitle": "The sections of the book",
+      "sectionsLead": "The book's own order, section by section: those named Muḥammad and Aḥmad first, then the letters of the alphabet. Open a section, or search all the entries by name, city or year.",
+      "searchBook": "Search the whole book",
+      "searchMore": "{n} entries match; the first {max} are shown.",
+      "searchOffline": "The search of the whole book needs a connection.",
+      "prevSection": "Previous section",
+      "nextSection": "Next section",
+      "sectionLead": "Entries {from}–{to} of {m}: {n} grammarians and lexicographers in the book's own order, each with the year of his death, his city and the pages of the print.",
+      "entries": "Entries",
+      "numbers": "Numbers",
+      "range": "nos. {from}–{to}",
+      "rangeOne": "no. {n}",
+      "printPages": "Pages of the print",
+      "died": "Died",
+      "place": "Place",
+      "scholarPage": "Scholar page",
+      "printNote": "The Arabic of the {place} print of {year}, vocalised; the English is our translation. Each page number opens that page of the scan.",
       "overview": {
         "title": "The ṭabaqāt of the grammarians, entry by entry",
         "description": "Two classical histories of the grammarians, whole: Ibn al-Anbārī's Nuzhat al-alibbāʾ and al-Suyūṭī's Bughyat al-wuʿāt, in vocalised Arabic with our English.",
@@ -1342,6 +1388,13 @@
           "alphabetical": "In order of name"
         },
         "nuzhatSummary": "Ibn al-Anbārī (d. 577/1181): the story of the grammarians from Abū al-Aswad al-Duʾalī to his own teachers, in order of death, in 181 short entries.",
+        "columns": {
+          "book": "Book",
+          "author": "Author",
+          "order": "Order",
+          "print": "Print",
+          "entries": "Entries"
+        },
         "togetherKicker": "Two books, one encyclopedia",
         "togetherTitle": "The story and the reference",
         "together": "The Nuzha is the story of the first six centuries, short enough to read through; the Bughya is the reference for the whole tradition up to al-Suyūṭī's time, to look a grammarian up in. Every scholar's page links to his entries in both, and the generations page sets the scholars in al-Zubaydī's lists.",
@@ -1361,6 +1414,10 @@
         "readBookLead": "Every entry of the Bughya in Arabic and English, tied to the scholars' pages.",
         "sectionLabel": "Section",
         "allSections": "All sections",
+        "sectionTitle": "{section}: Bughyat al-wuʿāt, entries {from}–{to}",
+        "appendixTitle": "{part}: {book}",
+        "appendixDescription": "{part}, after the entries of {author}'s {book}: the Arabic of the {place} print of {year}, vocalised, with our English.",
+        "sectionDescription": "{section} of al-Suyūṭī's Bughyat al-wuʿāt: entries {from}–{to}, {n} grammarians, each in vocalised Arabic with our English.",
         "appendix": "After the entries",
         "englishOnly": "The entries open in English, beside the Arabic: their pages are not yet translated into this language."
       }
@@ -1660,7 +1717,7 @@
     "copied": "Copied",
     "textTitle": "{title}: the {language} text",
     "textDescription": "{title} of {author}: the {language} original, transcribed from a public-domain print, with English (and Arabic) translations to open under each passage.",
-    "textLead": "The {language} original, in {n} passages, transcribed from the print. Under each passage you can open our translation, copy the text, or send it to Google Translate.",
+    "textLead": "The {language} original, in {n} passages, transcribed from the print. Under each passage you can copy the text and open our translation.",
     "studyCourse": "Study it as a course ({level})",
     "englishTranslation": "English translation",
     "readText": "Read the whole {language} text",
@@ -1763,6 +1820,16 @@
     "lead": "Rather write privately?",
     "ask": "Ask a question",
     "mistake": "Report a mistake"
+  },
+  "lesson": {
+    "nav": "Lessons of the book",
+    "allLessons": "All lessons of the book",
+    "previous": "Previous lesson",
+    "nextLesson": "Next lesson: {name}",
+    "termsHere": "Terms in this lesson",
+    "tikrar": "Tikrar",
+    "tikrarBody": "The lessons you have passed come back here for review, each on its own day.",
+    "tikrarGo": "Review now"
   },
   "certificate": {
     "title": "Certificate: {book}",

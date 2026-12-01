@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import KbHero from "../../components/KbHero.astro";
 import { localePaths, t } from "../../i18n";
 import { UPDATES } from "../../config/updates";
 import { newsDateHTML } from "../../lib/news";
@@ -14,24 +15,24 @@ const kinds = U.kinds as Record<string, string>;
 const months = [...new Set(UPDATES.map((u) => u.date.slice(0, 7)))];
 ---
 
-<BaseLayout title={U.title} description={U.description} path="/updates/" locale={locale} jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: U.title, path: `/${locale}/updates/` }])]}>
-  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {U.title}</p>
-  <header class="updates-head">
-    <h1>{U.title}</h1>
-    <p class="lead">{U.lead}</p>
-  </header>
-  {months.map((m) => (
-    <section class="updates-month">
-      <h2><Fragment set:html={newsDateHTML(m, locale)} /></h2>
-      <ol class="updates-list">
-        {UPDATES.filter((u) => u.date.startsWith(m)).map((u) => (
-          <li data-kind={u.kind}>
-            <p class="updates-meta"><Fragment set:html={newsDateHTML(u.date, locale)} /> · <span class="updates-kind">{kinds[u.kind] ?? u.kind}</span></p>
-            <h3>{u.href ? <a href={`/${locale}${u.href}`}>{u.title}</a> : u.title}</h3>
-            <p>{u.body}</p>
-          </li>
-        ))}
-      </ol>
-    </section>
-  ))}
+<BaseLayout title={U.title} description={U.description} path="/updates/" locale={locale} bleed jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: U.title, path: `/${locale}/updates/` }])]}>
+  <KbHero locale={locale} crumbs={[{ label: ui.nav.home, href: `/${locale}/` }]} title={U.title} sub={U.lead} />
+  <div class="atlas-wrap updates">
+    {months.map((m) => (
+      <section class="updates-month">
+        <h2><Fragment set:html={newsDateHTML(m, locale)} /></h2>
+        <ol class="updates-list">
+          {UPDATES.filter((u) => u.date.startsWith(m)).map((u) => (
+            <li data-kind={u.kind}>
+              <p class="updates-meta"><span class="updates-date"><Fragment set:html={newsDateHTML(u.date, locale)} /></span><span class="updates-kind">{kinds[u.kind] ?? u.kind}</span></p>
+              <div class="updates-text">
+                <h3>{u.href ? <a href={`/${locale}${u.href}`}>{u.title}</a> : u.title}</h3>
+                <p>{u.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </div>
 </BaseLayout>

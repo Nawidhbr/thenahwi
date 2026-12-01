@@ -1,49 +1,84 @@
 ---
 import Photo from "./Photo.astro";
-import { photoSrc } from "../config/photos";
 import { photoInfo } from "../lib/kb";
-import { t } from "../i18n";
 
-/** The "Split" header of a knowledge-base page: a photo beside an orange panel with the titles. */
+/**
+ * The head of a knowledge-base page (Atlas, B-Scholar): a soft band across the page with the crumbs, a kicker, the
+ * title, its Arabic and a lead; facts in two columns under an ink rule (`facts`, or a `<dl class="facts">` in the slot
+ * "facts"); and the page's photo beside the text, in black and white, never behind it. Without a photo the facts stand
+ * beside the text, as in B-Scholar. The default slot comes after the lead (a button, a search).
+ */
+interface Fact {
+  label: string;
+  value: string;
+  /** Spans both columns (a long value: a full title). */
+  wide?: boolean;
+  /** The value is HTML (a link). */
+  html?: boolean;
+}
 interface Props {
   locale: string;
-  photo: string;
+  /** A photo of config/photos.ts; a page without one (About, contact) leaves it out. */
+  photo?: string;
   crumbs?: { label: string; href?: string }[];
   kicker?: string;
   arabic?: string;
-  /** The title; may hold <em> for the red accent. */
+  /** The title; may hold <em>. */
   title: string;
   sub?: string;
+  /** A taller photo. */
   big?: boolean;
   /** A long Arabic line (a full name) is set smaller. */
   arabicSmall?: boolean;
+  facts?: Fact[];
 }
-const { locale, photo, crumbs = [], kicker, arabic, title, sub, big = false, arabicSmall = (arabic ?? "").length > 22 } = Astro.props;
-const ui = t(locale);
-const info = photoInfo(photo);
+const { photo, crumbs = [], kicker, arabic, title, sub, big = false, arabicSmall = (arabic ?? "").length > 22, facts = [] } = Astro.props;
+const info = photo ? photoInfo(photo) : undefined;
+// The slot "facts" is rendered first, so a slot that renders nothing (a condition that is false) leaves no empty column.
+const factsSlot = Astro.slots.has("facts") ? (await Astro.slots.render("facts")).trim() : "";
+const hasFacts = facts.length > 0 || factsSlot.length > 0;
 ---
 
-<section class:list={["kb-hero", { "kb-hero-big": big }]}>
-  <figure class="kb-hero-photo">
-    {/* The hero opens every knowledge-base page, so its photo is the largest thing on screen: load it first. */}
-    <Photo slug={photo} sizes="(max-width: 840px) 100vw, 50vw" alt={info?.alt ?? ""} loading="eager" fetchpriority="high" />
-    {info?.place && <figcaption class="kb-credit">{info.place}</figcaption>}
-  </figure>
-  <div class="kb-hero-panel">
-    {crumbs.length > 0 && (
-      <p class="kb-crumbs">
-        {crumbs.map((c, i) => (
-          <>
-            {i > 0 && " / "}
-            {c.href ? <a href={c.href}>{c.label}</a> : c.label}
-          </>
-        ))}
-      </p>
+<section class:list={["kb-hero", { "kb-hero-big": big, "has-photo": !!photo, "has-facts": hasFacts }]}>
+  <div class="atlas-wrap kb-hero-in">
+    <div class="kb-hero-main">
+      {crumbs.length > 0 && (
+        <p class="kb-crumbs">
+          {crumbs.map((c, i) => (
+            <>
+              {i > 0 && <span class="kb-crumbs-sep" aria-hidden="true"> / </span>}
+              {c.href ? <a href={c.href}>{c.label}</a> : c.label}
+            </>
+          ))}
+        </p>
+      )}
+      {kicker && <p class="kicker kb-kicker">{kicker}</p>}
+      <h1 set:html={title} />
+      {arabic && <p class:list={["kufi kb-hero-ar", { "kb-hero-ar-sm": arabicSmall }]} lang="ar">{arabic}</p>}
+      {sub && <p class="kb-hero-sub">{sub}</p>}
+      <slot />
+    </div>
+    {hasFacts && (
+      <div class="kb-hero-facts">
+        {facts.length > 0 && (
+          <dl class="facts">
+            {facts.map((f) => (
+              <div class:list={{ "facts-wide": f.wide }}>
+                <dt>{f.label}</dt>
+                {f.html ? <dd set:html={f.value} /> : <dd>{f.value}</dd>}
+              </div>
+            ))}
+          </dl>
+        )}
+        {factsSlot && <Fragment set:html={factsSlot} />}
+      </div>
     )}
-    {kicker && <p class="kb-kicker">{kicker}</p>}
-    {arabic && <p class:list={["kufi kb-hero-ar", { "kb-hero-ar-sm": arabicSmall }]} lang="ar">{arabic}</p>}
-    <h1 set:html={title} />
-    {sub && <p class="kb-hero-sub">{sub}</p>}
-    <slot />
+    {photo && (
+      <figure class="kb-hero-photo">
+        {/* The head opens every knowledge-base page, so its photo is among the first things on screen: load it first. */}
+        <Photo slug={photo} sizes="(max-width: 900px) 100vw, 480px" alt={info?.alt ?? ""} loading="eager" fetchpriority="high" />
+        {info?.place && <figcaption class="kb-credit">{info.place}</figcaption>}
+      </figure>
+    )}
   </div>
 </section>

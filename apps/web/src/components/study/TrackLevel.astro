@@ -34,6 +34,7 @@ const blurb = (id: string) => (ui.track.blurbs as Record<string, string>)[id] ??
   description={lead}
   path={`/study/${all[0].book.id}/`}
   locale={locale}
+  wide
   jsonLd={[course(locale, level, title, lead, `/${locale}/study/${all[0].book.id}/`, all.reduce((k, x) => k + x.lessons.length, 0)), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: fmt(ui.track.trackName, { track: n }), path: `/${locale}/study/${all[0].book.id}/` }])]}
 >
   <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {fmt(ui.track.trackName, { track: n })}</p>

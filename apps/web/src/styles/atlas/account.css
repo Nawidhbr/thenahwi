@@ -1,184 +1,241 @@
-/* ===== The account, the prices and legal pages, the subscribe and support windows, the access note (phase 2
-   restyles them in Atlas: docs/redesign-atlas.md). Moved here from the one global.css on 1 December 2026. ===== */
+/* ===== The account, the prices and legal pages, the subscribe and support windows, the access note, in Atlas (phase 2,
+   1 December 2026; docs/redesign-atlas.md, B-Home's tables, buttons and soft band). A soft panel or band for the head,
+   an ink rule over the plans and lists, hairlines between rows, square blue main actions, outlined others; the access
+   note is an ink panel. Only the look: what is sold, the prices and the scripts are untouched. ===== */
 
-/* The account page (pages/[locale]/account.astro): a black panel beside the form, like the knowledge base. */
-.account { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); min-height: min(760px, calc(100dvh - 64px)); }
+/* A check in the blue before what an account, a plan or full access gives (a mask, so it takes the colour of a token). */
+.account-perks li::before, .price-plan li::before {
+  content: ""; position: absolute; inset-inline-start: 0; top: calc(var(--check-top, 0px) + 0.75em - 8px); width: 16px; height: 16px; background: var(--blue);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* ----- The account page (pages/[locale]/account.astro): a soft panel beside the form. The panel's text starts on the
+   Atlas grid, under the logo; the form keeps a narrow column. ----- */
+.account { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); min-height: min(760px, calc(100dvh - 64px)); border-bottom: 1px solid var(--hairline); }
 .account [hidden] { display: none !important; }
-.account-panel { background: var(--header); color: var(--header-ink); padding: 48px clamp(24px, 4vw, 64px) 56px; display: flex; flex-direction: column; gap: 18px; }
-.account-panel > div { display: flex; flex-direction: column; gap: 18px; flex: 1; }
-.account-panel a { color: var(--header-sub); }
-.account-panel .kb-kicker { color: var(--on-dark-red); margin-top: 24px; }
-.account-panel h1 { margin: 0; color: var(--header-ink); font-size: clamp(2rem, 1.4rem + 2.4vw, 3.1rem); line-height: 1.06; max-width: 12em; hyphens: manual; }
-.account-perks { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 14px; max-width: 30em; }
-.account-perks li { position: relative; padding-inline-start: 28px; color: var(--header-sub); font-size: 1.05rem; line-height: 1.5; }
-.account-perks li::before { content: ""; position: absolute; inset-inline-start: 3px; top: 0.55em; width: 9px; height: 9px; background: var(--on-dark-red); transform: rotate(45deg); }
-.account-panel-note { margin: auto 0 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--header-sub); font-size: 0.92rem; line-height: 1.6; max-width: 34em; }
-.account-id { display: flex; align-items: center; gap: 18px; margin: 4px 0 0; }
-.account-initial { width: 64px; height: 64px; flex: none; display: grid; place-items: center; background: var(--header-ink); color: var(--header); font-family: var(--font-head); font-weight: 700; font-size: 2rem; }
-.account-email { display: block; font-size: 1.25rem; color: var(--header-ink); overflow-wrap: anywhere; }
-.account-how { display: block; margin-top: 2px; color: var(--header-sub); font-size: 0.92rem; }
-.account-main { padding: 64px clamp(24px, 4vw, 64px) 56px; width: 100%; max-width: 520px; box-sizing: border-box; }
-.account-h { margin: 0 0 22px; font-size: 1.35rem; }
-.account-h-small { margin: 44px 0 4px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 1.05rem; }
-.account-google { width: 100%; min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 12px; border: 1.5px solid var(--ink); border-radius: 0; background: var(--surface); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
-.account-google:hover { background: var(--primary-soft); }
+.account-panel {
+  background: var(--soft); border-inline-end: 1px solid var(--hairline); display: flex; flex-direction: column; gap: 16px;
+  padding-block: 40px 56px;
+  padding-inline: max(clamp(16px, 2.6vw, 32px), calc((100vw - var(--wide)) / 2 + clamp(16px, 2.6vw, 32px))) clamp(24px, 4vw, 64px);
+}
+.account-panel > div { display: flex; flex-direction: column; gap: 14px; flex: 1; }
+.account-panel .crumbs { margin: 0 0 20px; }
+.account-panel h1 { margin: 0; font-size: clamp(2rem, 1.4rem + 2vw, 3rem); line-height: 1.25; max-width: 13em; hyphens: manual; }
+.account-perks { list-style: none; padding: 0; margin: 10px 0 0; max-width: 32em; border-top: 1px solid var(--ink); }
+.account-perks li { position: relative; padding-block: 12px; padding-inline-start: 28px; border-bottom: 1px solid var(--hairline); color: var(--ink-2); line-height: 1.5; --check-top: 12px; }
+.account-panel-note { margin: auto 0 0; padding-top: 16px; border-top: 1px solid var(--hairline); color: var(--muted); font-size: 0.92rem; line-height: 1.6; max-width: 34em; }
+.account-id { display: flex; align-items: center; gap: 16px; margin: 4px 0 0; padding-block: 16px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--hairline); }
+.account-initial { width: 64px; height: 64px; flex: none; display: grid; place-items: center; background: var(--ink); color: var(--ground); font-family: var(--font-head); font-weight: 700; font-size: 2rem; line-height: 1; }
+.account-email { display: block; font-size: 1.2rem; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
+.account-how { display: block; margin-top: 2px; color: var(--muted); font-size: 0.92rem; }
+
+.account-main { padding: 56px clamp(24px, 4vw, 64px); width: 100%; max-width: 560px; }
+.account-h { margin: 0 0 20px; font-size: clamp(1.35rem, 1.2rem + 0.5vw, 1.6rem); }
+/* Each later part of the signed-in page under an ink rule, as the lists and tables are. */
+.account-h-small { margin: 48px 0 6px; padding-top: 18px; border-top: 1px solid var(--ink); font-size: 1.2rem; }
+/* Google and Apple: outlined, like every action that is not the main one (Google's "G" keeps its own colours). */
+.account-google {
+  width: 100%; min-height: 48px; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 10px 16px;
+  border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer;
+}
+.account-google:hover { border-color: var(--ink); }
 .account-apple { margin-top: 10px; }
 .account-google .g-red { fill: var(--google-red); }
 .account-google .g-blue { fill: var(--google-blue); }
 .account-google .g-yellow { fill: var(--google-yellow); }
 .account-google .g-green { fill: var(--google-green); }
-.account-or { display: flex; align-items: center; gap: 14px; margin: 26px 0; color: var(--muted); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; }
-.account-or::before, .account-or::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
-/* Code by email or a password (lib/email-signin.ts): two halves of one bar, the chosen one filled with ink. */
-.account-modes { display: flex; margin: 0 0 18px; border: 1.5px solid var(--ink); }
-.account-modes button { flex: 1; min-height: 44px; padding: 8px 12px; border: 0; background: var(--surface); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
-.account-modes button + button { border-inline-start: 1.5px solid var(--ink); }
-.account-modes button[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); }
-.account-modes button:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.account-or { display: flex; align-items: center; gap: 14px; margin: 24px 0; color: var(--muted); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.account-or::before, .account-or::after { content: ""; flex: 1; border-top: 1px solid var(--hairline); }
+/* Code by email or a password (lib/email-signin.ts): two halves of one bar, the chosen one blue-soft on a blue rule. */
+.account-modes { display: flex; margin: 0 0 18px; border: 1px solid var(--line); }
+.account-modes button { flex: 1; min-height: 44px; padding: 8px 12px; border: 0; background: var(--surface); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
+.account-modes button + button { border-inline-start: 1px solid var(--line); }
+.account-modes button:hover { background: var(--soft); }
+.account-modes button[aria-pressed="true"] { background: var(--blue-soft); color: var(--blue-ink); box-shadow: inset 0 -2px 0 var(--blue); }
+.account-modes button:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
 .account-pw-hint { margin: -6px 0 4px; }
-.account-field { display: flex; flex-direction: column; gap: 8px; margin: 0 0 14px; }
-.account-field > span { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-.account-field input { font: inherit; font-size: 1.05rem; padding: 14px; border: 1.5px solid var(--muted); border-radius: 0; background: var(--surface); color: var(--ink); }
-.account-field input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px var(--primary-soft); }
+.account-field { display: flex; flex-direction: column; gap: 6px; margin: 0 0 14px; }
+.account-field > span { font-size: 0.9rem; font-weight: 600; color: var(--ink); }
+.account-field input { width: 100%; min-height: 48px; font: inherit; font-size: 1rem; padding: 11px 14px; border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--ink); }
+.account-field input:hover { border-color: var(--muted); }
+.account-field input:focus-visible { border-color: var(--blue); outline: 2px solid var(--blue); outline-offset: 0; }
 .account-code { font-size: 1.6rem !important; letter-spacing: 0.35em; font-variant-numeric: tabular-nums; max-width: 11ch; }
-.account-primary { width: 100%; min-height: 54px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 0; background: var(--red-fill); color: var(--on-red); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
-.account-primary:hover { color: var(--on-red); filter: brightness(1.08); }
-.account-primary[disabled] { cursor: progress; filter: grayscale(0.4); }
-.account-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 18px 0 6px; }
-.account-links button { padding: 0; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; cursor: pointer; }
+/* The main action: square, blue, white text. */
+.account-primary {
+  width: 100%; min-height: 48px; display: flex; align-items: center; justify-content: center; padding: 10px 18px;
+  border: 1px solid var(--blue); border-radius: 0; background: var(--blue); color: var(--on-blue); font: inherit; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer;
+}
+.account-primary:hover { background: var(--blue-ink); border-color: var(--blue-ink); color: var(--on-blue); text-decoration: none; }
+.account-primary[disabled] { cursor: progress; background: var(--soft); border-color: var(--hairline); color: var(--muted); }
+.account-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; margin: 14px 0 4px; }
+.account-links :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--blue); font: inherit; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; cursor: pointer; }
+.account-links :is(a, button):hover { color: var(--blue-ink); text-decoration-thickness: 2px; }
 .account-links button[disabled] { color: var(--muted); cursor: default; }
-.account-links .account-danger { color: var(--bad); }
-.account-links a { font-weight: 700; color: var(--ink); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.account-links .account-danger, .account-links .account-danger:hover { color: var(--bad); }
+.account-links a[hidden] { display: none; }
 .account-fine { margin: 10px 0; color: var(--muted); font-size: 0.9rem; line-height: 1.55; }
-.account-stats { display: grid; grid-template-columns: 1fr 1fr; margin: 0 0 6px; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); }
-.account-stats p { margin: 0; padding: 18px 0; display: flex; flex-direction: column; gap: 6px; }
-.account-stats p + p { padding-inline-start: 22px; border-inline-start: 1px solid var(--line); }
-.account-num { font-family: var(--font-head); font-size: 2.6rem; font-weight: 700; line-height: 1; }
-.account-stats p > span:last-child { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+/* The progress as two figures (B-Home's figures): an ink rule on top, the label small, the number big in Kufi. */
+.account-stats { display: grid; grid-template-columns: 1fr 1fr; margin: 0 0 6px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--hairline); }
+.account-stats > div { padding: 16px 0; }
+.account-stats > div + div { padding-inline-start: 20px; border-inline-start: 1px solid var(--hairline); }
+.account-stats dt { font-size: 0.8125rem; color: var(--muted); }
+.account-stats dd { margin: 0; }
+.account-num { font-family: var(--font-head); font-size: 2.25rem; font-weight: 700; line-height: 1.5; font-variant-numeric: tabular-nums; }
 .account-main .account-primary { margin-top: 18px; }
-.account-status { margin: 0 0 18px; padding: 12px 14px; background: var(--warn-soft); color: var(--warn-ink); font-weight: 700; }
-.account-status[data-kind="ok"], .account-welcome { margin: 0 0 18px; padding: 12px 14px; background: var(--good-soft); color: var(--ink); font-weight: 700; }
-.account-confirm { margin-top: 14px; padding: 16px; border: 1.5px solid var(--ink); }
+/* Messages: a soft fill with a rule at their start; amber for what went wrong, green for what went well. */
+.account-status { margin: 0 0 18px; padding: 12px 14px; border-inline-start: 3px solid var(--warn-ink); background: var(--warn-soft); color: var(--warn-ink); font-weight: 600; }
+.account-status[data-kind="ok"], .account-welcome { margin: 0 0 18px; padding: 12px 14px; border-inline-start: 3px solid var(--good); background: var(--good-soft); color: var(--ink); font-weight: 600; }
+.account-confirm { margin-top: 14px; padding: 16px 18px; border: 1px solid var(--bad); background: var(--surface); }
 .account-confirm p:first-child { margin-top: 0; }
 @media (max-width: 860px) {
   .account { grid-template-columns: 1fr; min-height: 0; }
-  .account-panel { padding: 20px 16px 30px; }
-  .account-panel .kb-kicker { margin-top: 8px; }
-  .account-perks { gap: 8px; margin-top: 2px; }
-  .account-perks li { font-size: 0.98rem; }
+  .account-panel { padding: 20px 16px 24px; border-inline-end: 0; border-bottom: 1px solid var(--hairline); gap: 12px; }
+  .account-panel .crumbs { margin-bottom: 8px; }
+  .account-panel h1 { font-size: clamp(1.75rem, 1.3rem + 2.4vw, 2.25rem); }
+  .account-perks { margin-top: 2px; }
+  .account-perks li { padding-block: 9px; --check-top: 9px; font-size: 0.98rem; }
   .account-panel-note { display: none; }
   .account-main { padding: 28px 16px 44px; max-width: none; }
 }
 
-/* Prices (pages/[locale]/pricing.astro) and the legal pages. */
-.price-hero { background: var(--header); color: var(--header-ink); padding: 40px 0 56px; }
-.price-hero a { color: var(--header-sub); }
-.price-hero .kb-kicker { color: var(--on-dark-red); margin-top: 28px; }
-.price-hero h1 { margin: 12px 0 0; color: var(--header-ink); font-size: clamp(2rem, 1.4rem + 2.4vw, 3.2rem); line-height: 1.06; max-width: 16em; hyphens: manual; }
-.price-hero-sub { margin: 18px 0 0; max-width: 40em; color: var(--header-sub); font-size: 1.12rem; line-height: 1.6; }
-.price-plans-wrap { margin-top: -28px; margin-bottom: 8px; }
-.price-plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1.5px solid var(--ink); background: var(--surface); }
-.price-plan { padding: 30px 28px 32px; display: flex; flex-direction: column; gap: 10px; }
-.price-plan + .price-plan { border-inline-start: 1px solid var(--line); }
-.price-plan h2 { margin: 0; font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
-.price-plans { font-family: var(--font-body); }
-.price-amount { margin: 6px 0 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
-.price-num { font-family: var(--font-head); font-size: 2.6rem; font-weight: 700; line-height: 1; letter-spacing: -0.01em; }
+/* ----- Prices (pages/[locale]/pricing.astro) and the legal pages: a soft band with the crumbs and the h1 (B-Scholar's
+   head), then the plans side by side under an ink rule, full access marked by a blue rule and the soft ground. ----- */
+.price-hero, .legal-head { background: var(--soft); border-bottom: 1px solid var(--hairline); padding-block: 36px 40px; }
+.price-hero .crumbs, .legal-head .crumbs { margin: 0 0 24px; }
+.price-hero h1, .legal-head h1 { margin: 10px 0 0; font-size: clamp(2rem, 1.4rem + 2vw, 3rem); line-height: 1.25; max-width: 20em; hyphens: manual; }
+.legal-head h1 { margin-top: 0; }
+.price-hero-sub { margin: 14px 0 0; max-width: 40rem; color: var(--ink-2); font-size: 1.125rem; line-height: 1.6; }
+.legal-updated { margin: 12px 0 0; max-width: 44rem; color: var(--muted); font-size: 0.95rem; }
+.legal-lead { margin: 14px 0 0; max-width: 40rem; }
+.price-plans-wrap { padding-block: 48px 0; }
+.price-plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--hairline); }
+.price-plan { padding: 26px 28px 30px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.price-plan + .price-plan { border-inline-start: 1px solid var(--hairline); }
+.price-plan h2 { margin: 0; font-size: 1.3rem; line-height: 1.4; }
+.price-amount { margin: 8px 0 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
+.price-num { font-family: var(--font-head); font-size: clamp(2.25rem, 1.9rem + 1vw, 2.75rem); font-weight: 700; line-height: 1.3; font-variant-numeric: tabular-nums; }
 .price-unit { font-size: 1rem; color: var(--muted); }
-.price-plan-full .price-unit { color: var(--header-sub); }
 .price-alt { margin: 0; min-height: 1.5em; color: var(--muted); font-size: 0.95rem; }
-.price-plan ul { list-style: none; margin: 14px 0 18px; padding: 0; display: grid; gap: 10px; }
-.price-plan li { position: relative; padding-inline-start: 24px; line-height: 1.5; }
-.price-plan li::before { content: ""; position: absolute; inset-inline-start: 3px; top: 0.6em; width: 8px; height: 8px; background: var(--ink); transform: rotate(45deg); }
-.price-plan-full { background: var(--header); color: var(--header-ink); }
-.price-plan-full h2, .price-plan-full .price-alt, .price-plan-full .price-fine { color: var(--header-sub); }
-.price-plan-full li::before { background: var(--on-dark-red); }
-.price-cta { margin-top: auto; min-height: 52px; display: flex; align-items: center; justify-content: center; padding: 0 18px; border: 0; background: var(--red-fill); color: var(--on-red); font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
-.price-cta:hover { color: var(--on-red); filter: brightness(1.08); }
-.price-cta-outline { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
-.price-cta-outline:hover { color: var(--ink); background: var(--primary-soft); filter: none; }
-.price-cta-soon { background: transparent; color: var(--header-sub); border: 1.5px dashed var(--line); cursor: default; }
-.price-cta-soon:hover { color: var(--header-sub); filter: none; }
-.price-checkout { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+.price-plan ul { list-style: none; margin: 14px 0 22px; padding: 0; border-top: 1px solid var(--hairline); }
+.price-plan li { position: relative; padding-block: 10px; padding-inline-start: 26px; border-bottom: 1px solid var(--hairline); line-height: 1.5; --check-top: 10px; }
+/* Full access: the soft ground and a blue rule over the ink one. */
+.price-plan-full { background: var(--soft); box-shadow: inset 0 3px 0 var(--blue); }
+.price-plan-full li { border-bottom-color: var(--line); }
+.price-plan-full ul { border-top-color: var(--line); }
+.price-cta {
+  margin-top: auto; min-height: 48px; display: flex; align-items: center; justify-content: center; padding: 10px 18px;
+  border: 1px solid var(--blue); background: var(--blue); color: var(--on-blue); font: inherit; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer;
+}
+.price-cta:hover { background: var(--blue-ink); border-color: var(--blue-ink); color: var(--on-blue); text-decoration: none; }
+.price-cta-outline { background: var(--surface); border-color: var(--line); color: var(--ink); }
+.price-cta-outline:hover { background: var(--surface); border-color: var(--ink); color: var(--ink); }
+.price-cta-soon, .price-cta-soon:hover { background: transparent; border: 1px dashed var(--line); color: var(--muted); cursor: default; }
+.price-checkout { margin-top: auto; display: flex; flex-direction: column; gap: 4px; }
 .price-checkout .price-cta { margin-top: 0; }
-.price-cta-text { padding: 6px 0; color: var(--header-ink); font-weight: 700; text-align: center; text-underline-offset: 4px; }
-.price-cta-text:hover { color: var(--header-ink); }
+.price-cta-text { display: flex; align-items: center; justify-content: center; min-height: 44px; color: var(--blue); font-weight: 600; text-align: center; text-underline-offset: 4px; }
+.price-cta-text:hover { color: var(--blue-ink); }
 .price-checkout[data-low] .price-cta-text[data-subscribe="monthly"] { display: none; }
 :root[data-signed-in] .price-signin-note { display: none; }
-.price-cta-in { display: none; margin-top: auto; font-weight: 700; }
+.price-cta-in { display: none; margin-top: auto; font-weight: 600; }
 :root[data-signed-in] .price-cta-out { display: none; }
 :root[data-signed-in] .price-cta-in { display: block; }
-.price-fine { margin: 6px 0 0; font-size: 0.9rem; color: var(--muted); }
-.price-more { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 56px; padding-block: 48px 8px; }
-.price-more h2 { margin: 0 0 8px; font-size: 1.3rem; }
+.price-fine { margin: 6px 0 0; font-size: 0.875rem; color: var(--muted); line-height: 1.55; }
+/* Below the plans: two parts side by side, each under an ink rule; then the questions as rows. */
+.price-more { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 48px; padding-block: 56px 8px; }
+.price-more > div { border-top: 1px solid var(--ink); padding-top: 16px; }
+.price-more h2 { margin: 0 0 8px; font-size: 1.35rem; }
 .price-more h2 + p { margin-top: 0; }
 .price-more div > h2:not(:first-child) { margin-top: 28px; }
-.price-more p { line-height: 1.65; }
-.price-link { font-weight: 700; }
-.price-faq { padding: 32px 0 56px; max-width: 760px; }
-.price-faq > h2 { font-size: 1.3rem; margin: 0 0 8px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
-.price-faq details { border-bottom: 1px solid var(--line); padding: 14px 0; }
-.price-faq summary { cursor: pointer; font-weight: 700; }
-.price-faq details p { margin: 10px 0 0; line-height: 1.6; }
-.price-legal { margin-top: 24px; color: var(--muted); }
-.legal h2 { font-size: 1.15rem; margin-top: 26px; }
-.legal p { line-height: 1.65; }
+.price-more p { line-height: 1.65; color: var(--ink-2); }
+.price-link { font-weight: 600; }
+.price-faq { padding: 48px 0 24px; max-width: var(--measure); }
+.price-faq > h2 { font-size: 1.35rem; margin: 0 0 14px; }
+.price-faq details { border-bottom: 1px solid var(--hairline); }
+.price-faq > h2 + details { border-top: 1px solid var(--ink); }
+.price-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; padding-block: 12px; font-weight: 600; cursor: pointer; list-style: none; }
+.price-faq summary::-webkit-details-marker { display: none; }
+.price-faq summary::after { content: "+"; flex: none; width: 1em; color: var(--blue); font-size: 1.4rem; font-weight: 400; line-height: 1; text-align: center; }
+.price-faq details[open] > summary::after { content: "\2212"; }
+.price-faq summary:hover { color: var(--blue); }
+.price-faq details p { margin: 0 0 16px; line-height: 1.65; color: var(--ink-2); }
+.price-legal { margin-top: 28px; color: var(--muted); }
+/* The legal pages: the text in a reading column, each part under a hairline. */
+.legal { max-width: var(--measure); padding-block: 8px 24px; }
+.legal > p:first-child { margin-top: 32px; }
+.legal h2 { margin: 36px 0 10px; padding-top: 18px; border-top: 1px solid var(--hairline); font-size: 1.3rem; }
+.legal > h2:first-child { margin-top: 32px; border-top-color: var(--ink); }
+.legal p { line-height: 1.7; }
 @media (max-width: 860px) {
-  .price-hero { padding: 20px 0 48px; }
+  .price-hero, .legal-head { padding-block: 20px 28px; }
+  .price-hero .crumbs, .legal-head .crumbs { margin-bottom: 14px; }
+  .price-plans-wrap { padding-top: 28px; }
   .price-plans { grid-template-columns: 1fr; }
-  .price-plan + .price-plan { border-inline-start: 0; border-top: 1px solid var(--line); }
-  .price-more { grid-template-columns: 1fr; padding-top: 36px; }
+  .price-plan { padding: 22px 16px 26px; }
+  .price-plan + .price-plan { border-inline-start: 0; border-top: 1px solid var(--hairline); }
+  .price-more { grid-template-columns: 1fr; padding-top: 40px; }
+  .price-faq { padding-top: 40px; }
 }
 
-/* The access note (components/AccessNote.astro): a lesson the reader's access does not open, once payments are on. */
-.access-note { display: none; margin: 8px 0 24px; padding: 36px clamp(20px, 4vw, 48px) 40px; background: var(--panel); color: var(--header-ink); border-radius: var(--radius-l); border: 1px solid var(--panel-edge); box-shadow: var(--panel-shadow); }
+/* ----- The access note (components/AccessNote.astro): a lesson the reader's access does not open, once payments are
+   on. An ink panel (.panel-deep): white text, the kicker light blue, the main action blue. ----- */
+.access-note { display: none; margin: 8px 0 24px; padding: 32px clamp(20px, 4vw, 44px) 36px; background: var(--deep); color: var(--on-deep); border: 0; border-radius: 0; box-shadow: none; }
 html[data-locked="access"] .access-note { display: block; }
 html[data-access="free"] .access-note .access-signin { display: none; }
-.access-note .kb-kicker { color: var(--on-dark-red); }
-.access-title { margin: 12px 0 0; font-family: var(--font-head); font-weight: 700; font-size: clamp(1.8rem, 1.3rem + 2vw, 2.6rem); line-height: 1.1; color: var(--header-ink); overflow-wrap: break-word; }
-.access-body { margin: 14px 0 0; max-width: 38em; color: var(--header-sub); font-size: 1.05rem; line-height: 1.6; }
+.access-note .kicker { color: var(--on-deep-accent); }
+.access-title { margin: 10px 0 0; font-family: var(--font-head); font-weight: 700; font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem); line-height: 1.3; color: var(--on-deep); overflow-wrap: break-word; }
+.access-body { margin: 12px 0 0; max-width: 38em; color: var(--on-deep-sub); font-size: 1.05rem; line-height: 1.6; }
 .access-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 24px; }
-.access-cta { min-height: 52px; display: inline-flex; align-items: center; padding: 0 26px; border-radius: 0; background: var(--red-fill); color: var(--on-red); font-weight: 700; text-decoration: none; }
-.access-cta:hover { color: var(--on-red); filter: brightness(1.08); }
-.access-alt { color: var(--header-ink); font-weight: 700; text-underline-offset: 4px; }
+.access-cta { min-height: 48px; display: inline-flex; align-items: center; padding: 10px 24px; border-radius: 0; background: var(--blue); color: var(--on-blue); font-weight: 600; text-decoration: none; }
+.access-cta:hover { background: var(--blue-ink); color: var(--on-blue); text-decoration: none; }
+.access-alt { display: inline-flex; align-items: center; min-height: 44px; color: var(--on-deep); font-weight: 600; text-underline-offset: 4px; }
+.access-alt:hover { color: var(--on-deep-accent); }
 
-/* The subscribe window (components/SubscribeDialog.astro): the black panel beside the steps, like the account page. */
-.sub-dialog { width: min(860px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; border-radius: var(--radius-l); background: var(--surface); color: var(--ink); box-shadow: 0 30px 80px rgb(0 0 0 / 0.35); overflow: auto; }
+/* ----- The windows: subscribe (components/SubscribeDialog.astro), support (SupportDialog.astro) and the App Store
+   (AppStoreDialog.astro). Square, a hairline and the one shadow; a soft panel beside the steps, like the account page.
+   On phones a sheet from the bottom that keeps clear of the home indicator. ----- */
+.sub-dialog { width: min(880px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 1px solid var(--hairline); border-radius: 0; background: var(--surface); color: var(--ink); box-shadow: var(--shadow-pop); overflow: auto; }
 .sub-dialog[open] { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
 .sub-dialog::backdrop { background: var(--scrim); }
 .sub-dialog [hidden] { display: none !important; }
-.sub-panel { background: var(--header); color: var(--header-ink); padding: 36px 32px; display: flex; flex-direction: column; gap: 14px; }
-.sub-panel .kb-kicker { color: var(--on-dark-red); margin: 0; }
-.sub-panel h2 { margin: 0; color: var(--header-ink); font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.2rem); line-height: 1.1; }
-.sub-fine { margin: auto 0 0; padding-top: 14px; border-top: 1px solid var(--line); color: var(--header-sub); font-size: 0.9rem; }
-.sub-main { position: relative; padding: 36px 32px 30px; }
-.sub-close { position: absolute; inset-block-start: 12px; inset-inline-end: 12px; width: 38px; height: 38px; display: grid; place-items: center; border: 0; background: none; color: var(--muted); cursor: pointer; }
-.sub-close:hover { color: var(--ink); }
-.sub-plans { margin: 0 0 6px; padding: 0; border: 0; display: grid; gap: 10px; }
-.sub-plans legend { margin-bottom: 12px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-.sub-plan { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 4px 12px; padding: 16px; border: 1.5px solid var(--line); cursor: pointer; }
-.sub-plan:has(input:checked) { border-color: var(--ink); box-shadow: inset 4px 0 0 var(--red-fill); }
-.sub-plan input { width: 18px; height: 18px; margin: 0; accent-color: var(--red-fill); }
-.sub-plan-name { font-weight: 700; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-.sub-save { padding: 2px 8px; background: var(--red-fill); color: var(--on-red); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; }
+.sub-panel { background: var(--soft); border-inline-end: 1px solid var(--hairline); padding: 32px 28px; display: flex; flex-direction: column; gap: 12px; }
+.sub-panel .kicker { margin: 0; }
+.sub-panel h2 { margin: 0; font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.3; }
+.sub-panel .account-perks { margin-top: 6px; }
+.sub-fine { margin: auto 0 0; padding-top: 14px; border-top: 1px solid var(--hairline); color: var(--muted); font-size: 0.875rem; line-height: 1.55; }
+.sub-main { position: relative; padding: 32px 28px 28px; }
+.sub-close { position: absolute; inset-block-start: 8px; inset-inline-end: 8px; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid transparent; border-radius: 0; background: none; color: var(--muted); cursor: pointer; }
+.sub-close:hover { color: var(--ink); border-color: var(--line); }
+/* The plans as bordered answers (B-Lesson's "Check yourself"); the chosen one blue-soft with a blue rule at its start. */
+.sub-plans { margin: 0 0 6px; padding: 0; border: 0; display: grid; gap: 8px; min-width: 0; }
+.sub-plans legend { margin-bottom: 12px; padding-inline-end: 44px; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.sub-plan { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 4px 12px; min-height: 60px; padding: 12px 16px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; }
+.sub-plan:hover { border-color: var(--ink); }
+.sub-plan:has(input:checked) { border-color: var(--blue); border-inline-start-width: 4px; padding-inline-start: 13px; background: var(--blue-soft); }
+.sub-plan input { width: 20px; height: 20px; margin: 0; accent-color: var(--blue); }
+.sub-plan-name { font-weight: 600; display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; }
+.sub-save { padding: 1px 8px; background: var(--blue); color: var(--on-blue); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.02em; }
 .sub-plan-price { color: var(--muted); white-space: nowrap; }
-.sub-plan-price strong { color: var(--ink); font-family: var(--font-head); font-size: 1.35rem; }
+.sub-plan-price strong { color: var(--ink); font-family: var(--font-head); font-size: 1.35rem; font-weight: 700; }
 .sub-main .account-primary { margin-top: 14px; }
 @media (max-width: 760px) {
-  .sub-dialog { width: 100vw; max-width: none; max-height: 92dvh; margin: auto 0 0; }
+  .sub-dialog { width: 100vw; max-width: none; max-height: 92dvh; margin: auto 0 0; border-inline: 0; border-bottom: 0; }
   .sub-dialog[open] { grid-template-columns: 1fr; }
-  .sub-panel { padding: 22px 16px 18px; gap: 8px; }
+  .sub-panel { padding: 20px 16px 16px; gap: 6px; border-inline-end: 0; border-bottom: 1px solid var(--hairline); }
+  .sub-panel h2 { padding-inline-end: 40px; font-size: 1.4rem; }
   .sub-panel .account-perks, .sub-fine { display: none; }
-  .sub-main { padding: 22px 16px 26px; }
+  .sub-main { position: static; padding: 20px 16px calc(24px + env(safe-area-inset-bottom, 0px)); }
+  .sub-plans legend { padding-inline-end: 0; }
 }
-/* The support window and its header button (components/SupportDialog.astro). */
-.support-body { margin: 0; color: var(--header-sub); line-height: 1.6; }
-.support-way + .support-way { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line); }
-.support-way .account-h { margin-bottom: 4px; }
-.support-soon { margin: 10px 0 0; padding: 12px; border: 1.5px dashed var(--line); color: var(--muted); font-weight: 700; text-align: center; }
-/* The App Store window (components/AppStoreDialog.astro): its legal links on one line, and the email way in. */
-.store-legal { display: flex; flex-wrap: wrap; gap: 4px 14px; }
-.store-email { display: block; margin-top: 10px; text-align: center; text-decoration: none; }
+/* The support window: the gift as one way, under the panel's few words. */
+.support-body { margin: 0; color: var(--ink-2); line-height: 1.6; }
+.support-way + .support-way { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--hairline); }
+.support-way .account-h { margin-bottom: 4px; padding-inline-end: 44px; }
+.support-soon { margin: 10px 0 0; padding: 12px; border: 1px dashed var(--line); color: var(--muted); font-weight: 600; text-align: center; }
+/* The App Store window: its legal links on one line, and the email way in. */
+.store-legal { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.store-legal a { display: inline-flex; align-items: center; min-height: 44px; }
+.store-email { margin-top: 10px; }
 /* Paddle's checkout window: Paddle sizes it with a style attribute, which browsers without CSP style-src-attr would
    refuse; this keeps it full screen there too (Paddle removes the frame when it closes). */
 .paddle-frame-overlay { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 2147483647; border: 0; background: transparent; }

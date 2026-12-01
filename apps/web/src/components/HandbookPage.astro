@@ -2,11 +2,13 @@
 import { bookPath, coursesOn, pathLevel, primers, primerHasText } from "../lib/course";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import KbHero from "../components/KbHero.astro";
+import ScienceTag from "../components/ScienceTag.astro";
 import { getBackground, getCommentaries } from "@nahwi/content";
 import { fmt, t } from "../i18n";
 import { articleHref, articlesOf, catalogueCounts, KB_BOOKS, kbPath, ROMAN, shortDied, shortName, diedYear, type KbBook } from "../lib/kb";
 import { textTree } from "../lib/background";
 import { book as bookLd, breadcrumbs } from "../lib/structured-data";
+import { workSciences } from "../lib/work-sciences";
 
 /** One handbook: overview, articles, the commentaries with their glosses, the catalogue in numbers, and its scholars. */
 interface Props { locale: string; book: KbBook }
@@ -26,6 +28,9 @@ const hasText = book.id === "mabadi" || getCommentaries().some((c) => c.id === b
 const lead = (ui.kb.books_meta as Record<string, string>)[book.id];
 const kinds = ui.book.kinds as Record<string, string>;
 const path = kbPath.book(locale, book.id);
+const Col = ui.kb.columns;
+const sciences = workSciences(book.id);
+const countKinds = (["sharh", "hashiya", "other", "translation", "modern"] as const).filter((k) => counts[k] > 0);
 ---
 
 <BaseLayout image={book.photo} title={book.title} description={lead} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[bookLd({ ...book, summary: lead }, locale, { photo: book.photo }), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: B.title, path: kbPath.books(locale) }, { name: book.title, path }])]}>
@@ -36,92 +41,108 @@ const path = kbPath.book(locale, book.id);
     kicker={fmt(B.kicker, { n: ROMAN[n] })}
     arabic={book.arabic}
     title={book.title}
-    sub={fmt(B.by, { author: book.author, died: book.died })}
-  />
+    sub={lead}
+  >
+    <dl class="facts" slot="facts">
+      <div class="facts-wide"><dt>{B.fullTitle}</dt><dd>{book.fullTitle}</dd></div>
+      <div><dt>{B.author}</dt><dd><a href={kbPath.scholar(locale, book.authorSlug)}>{book.author}</a></dd></div>
+      <div><dt>{B.died}</dt><dd class="num">{book.died}</dd></div>
+      {sciences.length > 0 && <div><dt>{Col.science}</dt><dd><span class="sci-tags">{sciences.map((s) => <ScienceTag science={s} locale={locale} />)}</span></dd></div>}
+      {counts.all > 0 && <div><dt>{B.catalogue}</dt><dd><a href={kbPath.catalogue(locale, book.id)}>{counts.all === 1 ? ui.kb.home.worksOne : fmt(ui.kb.home.works, { n: counts.all })}</a></dd></div>}
+    </dl>
+  </KbHero>
   <nav class="kb-tabs" aria-label={book.title}>
-    <div class="kb-wrap">
-      <a href="#overview" aria-current="true">{B.overview}</a>
-      {articles.length > 0 && <a href="#articles">{B.articles} ({articles.length})</a>}
+    <div class="atlas-wrap">
+      {studyCourses.length > 0 && <a href="#study">{B.taught}</a>}
+      {articles.length > 0 && <a href="#articles">{B.articles} <span class="muted">{articles.length}</span></a>}
       {tree.length > 0 && <a href="#tree">{B.tree}</a>}
-      {counts.all > 0 && <a href="#catalogue">{B.catalogue} ({counts.all})</a>}
+      {counts.all > 0 && <a href="#catalogue">{B.catalogue} <span class="muted">{counts.all}</span></a>}
       {scholars.length > 0 && <a href="#scholars">{B.scholars}</a>}
-      {hasText && <a href={`/${locale}/text/${book.id}/`}>{B.readText} →</a>}
+      {hasText && <a href={`/${locale}/text/${book.id}/`} class="kb-tabs-out">{B.readText} →</a>}
     </div>
   </nav>
-  <div class="kb-wrap">
-    <section class="kb-section kb-overview" id="overview">
-      <p>{lead}</p>
-      <dl class="kb-facts">
-        <dt>{B.fullTitle}</dt><dd>{book.fullTitle}</dd>
-        <dt>{B.author}</dt><dd><a href={kbPath.scholar(locale, book.authorSlug)}>{book.author}</a></dd>
-        <dt>{B.died}</dt><dd>{book.died}</dd>
+  <div class="atlas-wrap kb-page">
+    {(studyCourses.length > 0 || hasText) && (
+      <section class="kb-section" id="study" aria-labelledby="study-h">
+        <div class="kb-head"><h2 id="study-h">{B.taught}</h2><p class="kufi" lang="ar">الدُّرُوس</p></div>
         {studyCourses.length > 0 && (
-          <>
-            <dt>{ui.kb.nav.study}</dt>
-            <dd>
-              {studyCourses.map((c) => (
-                <span class="u-block"><a href={bookPath(locale, c.id)}>{c.commentary ? c.title : ui.primer.course}</a> <span class="muted">· {pathLevel(ui, c.id)} · {fmt(ui.primer.lessons, { n: String(c.lessons) })}</span></span>
-              ))}
-            </dd>
-          </>
+          <div class="table-scroll">
+            <table class="atlas-table kb-table">
+              <thead><tr><th scope="col">{Col.course}</th><th scope="col">{Col.level}</th><th scope="col" class="end">{Col.lessons}</th></tr></thead>
+              <tbody>
+                {studyCourses.map((c) => (
+                  <tr>
+                    <td class="kb-cell-name"><a class="name" href={bookPath(locale, c.id)}>{c.commentary ? c.title : ui.primer.course}</a></td>
+                    <td class="kb-cell-meta">{pathLevel(ui, c.id)}</td>
+                    <td class="num end kb-cell-meta">{c.lessons}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         )}
-      </dl>
-    </section>
+        {hasText && <p class="kb-actions"><a class="btn btn-outline" href={`/${locale}/text/${book.id}/`}>{B.readText} →</a></p>}
+      </section>
+    )}
 
     {articles.length > 0 && (
-      <section class="kb-section" id="articles">
-        <div class="kb-head"><h2>{B.articles}</h2><p class="kufi" lang="ar">مَقالات</p></div>
-        <ol class="kb-grid u-d1e74e">
+      <section class="kb-section" id="articles" aria-labelledby="articles-h">
+        <div class="kb-head"><h2 id="articles-h">{B.articles}</h2><p class="kufi" lang="ar">مَقالات</p></div>
+        <ol class="rule-list kb-index">
           {articles.map((a, i) => (
-            <li><a class="kb-link" href={articleHref(locale, a)}><span class="kb-kicker u-2e513f">{i + 1}</span><strong>{a.title}</strong><span class="muted">{a.summary.length > 140 ? `${a.summary.slice(0, 140).replace(/\s+\S*$/, "")} …` : a.summary}</span></a></li>
+            <li><a href={articleHref(locale, a)}><span class="kb-index-n">{i + 1}</span><span class="kb-index-text"><strong>{a.title}</strong><span class="muted">{a.summary.length > 160 ? `${a.summary.slice(0, 160).replace(/\s+\S*$/, "")} …` : a.summary}</span></span></a></li>
           ))}
         </ol>
       </section>
     )}
 
     {tree.length > 0 && (
-      <section class="kb-section" id="tree">
-        <div class="kb-head"><h2>{B.tree}</h2><p class="kufi" lang="ar">الشُّرُوح والحَواشِي</p></div>
-        <p class="muted u-f00aba">{B.treeLead}</p>
-        <div class="kb-tree">
-          {tree.map((c) => (
-            <div>
-              <p class="kb-kicker">{kinds[c.kind] ?? c.kind}{c.by.died && ` · ${shortDied(c.by.died, locale)}`}</p>
-              <p class="u-efd631"><a href={kbPath.scholar(locale, c.by.slug)} class="u-nodeco">{shortName(c.by)}</a></p>
-              {c.title && <p class="muted u-fs95">{c.title}</p>}
-              {c.glosses.length > 0 && (
-                <p class="gl"><span class="muted">{kinds.hashiya}:</span> {c.glosses.slice(0, 3).map((g, i) => <>{i > 0 && ", "}<a href={kbPath.scholar(locale, g.by.slug)}>{shortName(g.by)}</a></>)}</p>
-              )}
-            </div>
-          ))}
+      <section class="kb-section" id="tree" aria-labelledby="tree-h">
+        <div class="kb-head"><div><h2 id="tree-h">{B.tree}</h2><p class="section-lead">{B.treeLead}</p></div><p class="kufi" lang="ar">الشُّرُوح والحَواشِي</p></div>
+        <div class="table-scroll">
+          <table class="atlas-table kb-table">
+            <thead><tr><th scope="col">{Col.work}</th><th scope="col">{Col.author}</th><th scope="col">{Col.died}</th><th scope="col">{Col.glosses}</th></tr></thead>
+            <tbody>
+              {tree.map((c) => (
+                <tr>
+                  <td class="kb-cell-name"><span class="name">{c.title || kinds[c.kind] || c.kind}</span><span class="sub">{kinds[c.kind] ?? c.kind}</span>{c.arabic && <span class="kufi kb-name-ar" lang="ar">{c.arabic}</span>}</td>
+                  <td><a class="kb-person-link" href={kbPath.scholar(locale, c.by.slug)}>{shortName(c.by)}</a></td>
+                  <td class="num kb-cell-meta">{c.by.died ? shortDied(c.by.died, locale) : ""}</td>
+                  <td class="kb-cell-meta">{c.glosses.slice(0, 3).map((g, i) => <>{i > 0 && ", "}<a href={kbPath.scholar(locale, g.by.slug)}>{shortName(g.by)}</a></>)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </section>
     )}
 
     {counts.all > 0 && (
-      <section class="kb-section kb-overview" id="catalogue">
-        <div>
-          <div class="kb-head u-cfd4b5"><h2>{B.catalogue}</h2><p class="kufi" lang="ar">الفِهْرِس</p></div>
-          <p class="muted u-8c195f">{B.catalogueLead}</p>
-          <a class="kb-btn kb-btn-ink" href={kbPath.catalogue(locale, book.id)}>{B.openCatalogue} ({counts.all})</a>
-        </div>
-        <table class="kb-counts">
-          <tbody>
-            {(["sharh", "hashiya", "other", "translation", "modern"] as const).filter((k) => counts[k] > 0).map((k) => (
-              <tr><td>{(B.counts as Record<string, string>)[k]}</td><td>{counts[k]}</td></tr>
-            ))}
-          </tbody>
-        </table>
+      <section class="kb-section" id="catalogue" aria-labelledby="catalogue-h">
+        <div class="kb-head"><div><h2 id="catalogue-h">{B.catalogue}</h2><p class="section-lead">{B.catalogueLead}</p></div><p class="kufi" lang="ar">الفِهْرِس</p></div>
+        <dl class="figures-row kb-figures">
+          {countKinds.map((k) => <div><dt>{(B.counts as Record<string, string>)[k]}</dt><dd>{counts[k]}</dd></div>)}
+        </dl>
+        <p class="kb-actions"><a class="btn btn-main" href={kbPath.catalogue(locale, book.id)}>{B.openCatalogue} ({counts.all})</a></p>
       </section>
     )}
 
     {scholars.length > 0 && (
-      <section class="kb-section" id="scholars">
-        <div class="kb-head"><h2>{B.scholars}</h2><p class="kufi" lang="ar">الأَعْلام</p></div>
-        <div class="kb-chips u-mt14">
-          {scholars.map((p) => (
-            <a class:list={["kb-chip", { "is-main": p.slug === book.authorSlug }]} href={kbPath.scholar(locale, p.slug)}>{shortName(p)}{p.died && <span class="muted"> · {shortDied(p.died, locale)}</span>}</a>
-          ))}
+      <section class="kb-section" id="scholars" aria-labelledby="scholars-h">
+        <div class="kb-head"><h2 id="scholars-h">{B.scholars}</h2><p class="kufi" lang="ar">الأَعْلام</p></div>
+        <div class="table-scroll">
+          <table class="atlas-table kb-table">
+            <thead><tr><th scope="col">{Col.scholar}</th><th scope="col">{Col.died}</th><th scope="col" class="end">{Col.arabic}</th></tr></thead>
+            <tbody>
+              {scholars.map((p) => (
+                <tr>
+                  <td class="kb-cell-name"><a class="name" href={kbPath.scholar(locale, p.slug)}>{shortName(p)}</a>{p.slug === book.authorSlug && <span class="sub">{B.author}</span>}</td>
+                  <td class="num kb-cell-meta">{p.died ? shortDied(p.died, locale) : ""}</td>
+                  <td class="end kb-cell-ar">{p.arabic && <span class="kufi" lang="ar">{p.arabic}</span>}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </section>
     )}

@@ -24,7 +24,7 @@ export function getStaticPaths() {
     const matn = getMatn();
     const terms = getTerms();
     const books: Book[] = [
-      { id: "mabadi", title: locale === "ar" ? matn.arabicTitle : matn.title, arabic: matn.arabicTitle, author: locale === "ar" ? "أَثِيرُ الدِّينِ الأَبْهَرِيّ" : diedIn(matn.author, locale), lessons: terms.length, reviewed: terms.filter((x) => x.review?.status === "reviewed").length, pool: terms.flatMap((x) => getQuiz(x.slug, locale)?.items ?? []) },
+      { id: "mabadi", title: locale === "ar" ? matn.arabicTitle : matn.title, arabic: matn.arabicTitle, author: diedIn(matn.author, locale), lessons: terms.length, reviewed: terms.filter((x) => x.review?.status === "reviewed").length, pool: terms.flatMap((x) => getQuiz(x.slug, locale)?.items ?? []) },
       ...primers()
         .map((p) => primerIn(p, locale))
         .map((p) => {
