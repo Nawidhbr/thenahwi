@@ -124,9 +124,10 @@ for Arabic-script interface text), `--font-head` = `--font-title` (Noto Kufi Ara
 ### Fonts
 
 `@fontsource-variable/inter` and `@fontsource-variable/noto-kufi-arabic` (variable woff2, every subset by
-`unicode-range`), imported in `BaseLayout`; the Latin files of both are preloaded. Atkinson, Bricolage, Literata and
-Noto Sans are no longer loaded by the site (their packages stay: `make-og.cjs` uses Literata for the share images).
-Naskh and Amiri stay in `fonts-alt.css` for the settings.
+`unicode-range`), imported in `BaseLayout`; the Latin files of both are preloaded (`make-og.cjs` draws the share images
+with the same two). Atkinson, Bricolage, Literata, Noto Sans and the static Noto Kufi Arabic are no longer loaded, and
+their packages were removed on 2 December 2026. Naskh and Amiri (`@fontsource/noto-naskh-arabic`, `@fontsource/amiri`)
+stay in `fonts-alt.css` for the settings.
 
 ### Classes and components for the page groups
 
@@ -472,7 +473,74 @@ Done (1 December 2026, not committed), the loose ends of the phase agents:
   the address in blue; the photo in black and white); the 19 images are made again, `default.jpg` from the home page's
   photo (`painted-vault-allah`, which had none before).
 
+Done (2 December 2026, not committed), the leftovers:
+
+- **Copying a translation in another language**: its button (`Translation.astro`) has no `data-copy`, which the
+  middleware served with the page's letters ("gore" for "göre" on /en/), but `data-copy-shown`: `scripts/copy-text.js`
+  copies the text its block shows (`.seg-en`); the English block keeps `data-copy` (its text without the word
+  pop-ups). Tested in `e2e/tools.spec.ts`.
+- **Language names in an English sentence** carry their `lang` (and `dir` for Arabic script), so "Türkçe" keeps its
+  letters: the source note's list of translations (`primerSource` in `lib/sources.ts`, HTML) and the update of
+  2026-11-27 (`config/updates.ts`; an update's `body` is set as HTML now).
+- **Fonts**: the packages nothing imports are gone (`@fontsource/atkinson-hyperlegible`, `bricolage-grotesque`,
+  `literata`, `noto-sans` and the static `noto-kufi-arabic`; Inter and Noto Kufi Arabic come from
+  `@fontsource-variable`, Naskh and Amiri stay for the settings).
+- **Logical CSS** (`atlas/study.css`): an Arabic name pushed to the end of a row (a term's head, a part's head, the
+  tikrār rows) keeps the page's direction in its box (`direction: inherit`, its Arabic `unicode-bidi: plaintext`) and
+  takes `margin-inline-start: auto`, without a rule for right-to-left pages (on a phone in Urdu or Persian a part's
+  Arabic now stands under its title, as in English, no longer at the far end); the Arabic of a term on its own line in
+  a list of lessons likewise (`text-align: start`, `padding-inline-start`); `.seg-ar` and `.text-ref .ar` align to
+  their own `start`. What still names a side: the iPhone app's safe areas (`chrome.css`), which are physical.
+- **Tests of level 2** (`e2e/learning.spec.ts`) run again, on al-Amthila (the Ottoman path's first ṣarf book, open
+  once every term is passed) and al-ʿIzzī for level 3; the way on after a passed lesson is the pager's "Next lesson".
+- **Interface keys**: 57 of the 98 candidates removed from all nine dictionaries (with the rest of `kb.news.kinds`);
+  the other 41 are read through data (`books_meta`, the glossary's categories, the generations' lists and schools,
+  the library's languages, the ṭabaqāt's order, the madrasa traditions, the contact topics) or by the iPhone app's
+  `make-assets.mjs` (`app.offline…`, `app.retry`).
+
 Left: the app icons, the iPhone app's launch screen and notification colour (the owner decides); the store screenshots
-(`public/screenshots/`); the fonts the site no longer loads (Atkinson, Bricolage, Literata, Noto Sans) are still in
-`apps/web/package.json`; the library has no science per work (`library.json`, content); the skipped tests of level 2 in
-`e2e/learning.spec.ts` still name The Mantiqi's al-Kātī.
+(`public/screenshots/`); the library has no science per work (`library.json`, content).
+
+## Apps and icons: done / left
+
+Done (2 December 2026, not committed), after the owner allowed the icons, the iPhone app's launch screen and its
+notification colour to change:
+
+- **One mark for every icon**: the header's mark (an ink square with the letter nūn in white, as BaseLayout's
+  `.brand-mark` draws it in light mode), drawn once in `apps/web/scripts/make-icons.mjs` (sharp only) with the colours
+  read from the tokens of `global.css`. The letter is fitted to a 16-pixel grid (every edge on a multiple of 32 in the
+  512 box; strokes a little heavier than the header's), so the favicon is sharp at 16 and 32 pixels; the header, the
+  certificate and the share images keep their own drawing, and the script stops if the header's mark changes. Square
+  corners and full bleed everywhere (iOS and Google Play round the corners themselves). It writes `public/favicon.svg`,
+  `public/icons/apple-touch-icon.png` (180), `icon-192.png`, `icon-512.png` (also the logo in the structured data and
+  the Google Play icon), `icon-maskable-512.png` (the letter at 80%, inside the safe circle of 40%), and the iPhone
+  app's `AppIcon-512@2x.png` (1024, opaque).
+- **The iPhone app's launch screen**: `Splash.imageset` is the mark (256 of 2732) in the middle of the white ground, and
+  in dark mode (a dark variant in its `Contents.json`) on `#0b1220` as the dark header draws it (a light square, the
+  letter dark); under it the new `SplashBackground.colorset` (white, `#0b1220` in dark mode), which
+  `LaunchScreen.storyboard` now uses instead of the system background. `SplashScreen.backgroundColor` (`#0a0a0a`) is
+  gone from `capacitor.config.json`: the plug-in takes one colour for both modes, so the launch screen's own colour
+  stays. `ios.backgroundColor` stays `#ffffff` (the header).
+- **Notification colour**: `LocalNotifications.iconColor` is `#0f5e9c` (was The Mantiqi's `#c8102e`); the plug-in uses
+  it on Android only. There is no Android equivalent: the Android app (a Trusted Web Activity) sends no notifications.
+- **The offline page** (`store/ios/www/offline.html`): its mark was still the copper tile (`--red: #c2410c`); now the
+  header's mark (ink, light in dark mode), and it has all nine languages (the file had last been made before the
+  translations). `make-assets.mjs` writes only `www/` now; the icon and launch image moved to `make-icons.mjs`.
+- **Manifest**: `theme_color` and `background_color` stay `#ffffff` (the white header); its text is plain (sarf, nahw,
+  tikrar), as the middleware served it already.
+- **Screenshots**: `apps/web/scripts/make-screenshots.mjs` makes them from the built site (the same pages as before:
+  home, study, the term al-kalam, the conjugation tool, progress, the glossary's al-masdar, Ibn Malik), as a reader some
+  weeks in (al-Mabadi passed on the Indian path, five lessons due, a test on most days), with no request outside the
+  build: the manifest's `public/screenshots/` (three 540×960, two 1280×720), `store/android/screenshots/` (seven
+  1080×1920, two 1280×720; `?source=android`), `store/android/feature-graphic.png` (1024×500, in Atlas) and, new, the App
+  Store's `store/ios/screenshots/` (seven iPhone 6.9" at 1320×2868 and seven iPad 13" at 2064×2752; `?source=ios`).
+  Taken from the build of 1 December (the live site).
+- Docs: `store/ios/README.md` ("The look"), `store/android/README.md`.
+- Checked: `npm test -w @nahwi/web` (164 passed); `e2e/app-ios.spec.ts` (6 passed, 1 skipped); the manifest loaded
+  through Vite, its icons and screenshots at the sizes it states; the offline page light and dark, left to right and
+  right to left.
+
+Left: the iPhone app needs a new build on the owner's Mac and a new version in the App Store for the icon and the launch
+screen (`store/ios/README.md`, "The look"); the Android package, when it is made, takes the new icons from the
+manifest. Not changed: `store/android/listing/en.md` still writes ṣarf and naḥw with marks, and
+`docs/setup-new-site.md` (step 11) names only `make-assets.mjs` for the app's own files.

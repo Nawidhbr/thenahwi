@@ -27,7 +27,7 @@ const months = [...new Set(UPDATES.map((u) => u.date.slice(0, 7)))];
               <p class="updates-meta"><span class="updates-date"><Fragment set:html={newsDateHTML(u.date, locale)} /></span><span class="updates-kind">{kinds[u.kind] ?? u.kind}</span></p>
               <div class="updates-text">
                 <h3>{u.href ? <a href={`/${locale}${u.href}`}>{u.title}</a> : u.title}</h3>
-                <p>{u.body}</p>
+                <p set:html={u.body} />
               </div>
             </li>
           ))}

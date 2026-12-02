@@ -129,36 +129,38 @@ test("choosing a madrasa path is kept and shows that path's levels", async ({ pa
   await expect(html(page)).toHaveAttribute("data-madrasa", "indian");
 });
 
-// The tests of level 2 and later (their locks, previews, and lessons of a book with a matn) wait for the first lesson
-// book (docs/content.md, "Adding a book"): they are skipped until then, and their book and lesson numbers changed to it.
-test.skip("level 2 stays locked until the first reading is passed", async ({ page }) => {
-  await page.goto("/en/study/kati/2/");
+// Level 2 and later: al-Amthila al-mukhtalifa, the first book of ṣarf on the Ottoman path's level 2 (the path a learner
+// with term scores and no choice keeps), opens once every term of al-Mabādiʾ is passed (docs/content.md, the paths).
+test("level 2 stays locked until the first reading is passed", async ({ page }) => {
+  await page.goto("/en/study/amthila/1/");
   await expect(html(page)).toHaveAttribute("data-locked", "term");
-  await page.goto("/en/study/kati/");
+  await page.goto("/en/study/amthila/");
   await expect(html(page)).toHaveAttribute("data-level-locked", "");
 });
 
-test.skip("with every term passed, the first lesson of level 2 opens and the second stays locked", async ({ page }) => {
+test("with every term passed, the first lesson of level 2 opens and the second stays locked", async ({ page }) => {
   await passAllTerms(page);
-  // al-Kātī's lessons start at 2 (lesson group 1 is the matn's opening, with no lesson of its own).
-  await page.goto("/en/study/kati/2/");
+  await page.goto("/en/study/amthila/1/");
   await expect(html(page)).not.toHaveAttribute("data-locked", /.*/);
-  await page.goto("/en/study/kati/3/");
+  await page.goto("/en/study/amthila/");
+  await expect(html(page)).not.toHaveAttribute("data-level-locked", /.*/);
+  await page.goto("/en/study/amthila/2/");
   await expect(html(page)).toHaveAttribute("data-locked", "term");
 });
 
-// Every book offers three previews spread through it (config/previews.ts): for al-Kātī lessons 5, 10 and 15.
-test.skip("a preview lesson can be read while its level is locked", async ({ page }) => {
-  await page.goto("/en/study/kati/5/?preview");
+// Every book offers three previews spread through it (config/previews.ts): for al-Amthila's 20 lessons 5, 11 and 16.
+test("a preview lesson can be read while its level is locked", async ({ page }) => {
+  await page.goto("/en/study/amthila/5/?preview");
   await expect(html(page)).toHaveAttribute("data-preview", "");
   await expect(html(page)).not.toHaveAttribute("data-locked", /.*/);
   await expect(page.locator(".term-quiz")).toBeHidden();
-  await page.goto("/en/study/kati/6/?preview");
+  await page.goto("/en/study/amthila/6/?preview");
   await expect(html(page)).toHaveAttribute("data-locked", "term");
 });
 
-test.skip("a primer of a later level has previews too", async ({ page }) => {
-  await page.goto("/en/study/bajuri/10/?preview");
+// Level 3: al-ʿIzzī (32 lessons; previews 7, 17 and 26).
+test("a primer of a later level has previews too", async ({ page }) => {
+  await page.goto("/en/study/izzi/7/?preview");
   await expect(html(page)).toHaveAttribute("data-preview", "");
   await expect(page.locator("[data-preview-note]")).toBeVisible();
   await expect(page.locator(".term-quiz")).toBeHidden();
@@ -286,9 +288,9 @@ test("the progress page with the first reading done: its certificate, and nothin
   await expect(page.locator("[data-weak-none]")).toBeVisible();
 });
 
-test.skip("a lesson with seven questions asks five, and a new try brings in the two kept in reserve", async ({ page }) => {
-  await page.addInitScript(() => { if (!sessionStorage.getItem("m")) { localStorage.setItem("madrasa", "indian"); sessionStorage.setItem("m", "1"); } });
-  await page.goto("/en/study/sughra/1/");
+test("a lesson with seven questions asks five, and a new try brings in the two kept in reserve", async ({ page }) => {
+  await passAllTerms(page);
+  await page.goto("/en/study/amthila/1/");
   const asked = page.locator(".term-quiz .question:not([hidden])");
   await expect(page.locator(".term-quiz .question")).toHaveCount(7);
   await page.locator(".term-quiz [data-quiz-go]").click();
@@ -324,15 +326,17 @@ test("the glossary is free to read and finds a concept by its Arabic, its transl
   await expect(page.locator(".term-glossary a")).toHaveAttribute("href", "/en/glossary/masdar/");
 });
 
-test.skip("passing a lesson's test opens the next lesson on the page, without a lock", async ({ page }) => {
-  await page.addInitScript(() => { if (!sessionStorage.getItem("m")) { localStorage.setItem("madrasa", "indian"); sessionStorage.setItem("m", "1"); } });
-  await page.goto("/en/study/sughra/1/");
+test("passing a lesson's test opens the next lesson on the page, without a lock", async ({ page }) => {
+  await passAllTerms(page);
+  await page.goto("/en/study/amthila/1/");
+  // The way on of a lesson (B-Lesson, docs/study.md): "Next lesson: <name>" beside "Previous lesson", once passed.
+  const go = page.locator(".lesson-pager a.lesson-next");
+  await expect(go).toBeHidden();
   await answerQuiz(page, true);
-  const go = page.locator(".quiz-result [data-quiz-next]");
-  await expect(go).toHaveAttribute("href", /\/study\/sughra\/2\/$/);
-  await expect(page.locator(".next[data-gated]")).toBeHidden();
+  await expect(go).toBeVisible();
+  await expect(go).toHaveAttribute("href", /\/study\/amthila\/2\/$/);
   await go.click();
-  await expect(page).toHaveURL(/\/study\/sughra\/2\/$/);
+  await expect(page).toHaveURL(/\/study\/amthila\/2\/$/);
   await expect(page.locator("html")).not.toHaveAttribute("data-locked", /.*/);
 });
 

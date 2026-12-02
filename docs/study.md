@@ -68,7 +68,9 @@ in `progress.js`, plain JS sent inside `study-data.js` to the head script and te
   opens the questions. Every question of the lesson is in the page; one
   test asks `askOf` of them (a lesson's own `ask`, else all of a pool under seven and two kept in reserve from seven
   on), picked and ordered at random with their answers shuffled (`pickQuestions`, `shuffled`); a retry brings in the
-  questions left out last time (`nahwi-asked`). After passing, "Continue" stands right under the score.
+  questions left out last time (`nahwi-asked`). After passing a term (or a book's last lesson), "Continue" stands right
+  under the score; in a book's other lessons the way on is the row under the test, "Next lesson: <name>" (see "Inside a
+  lesson").
 - **Re-reading**: a failed test marks the lesson (`nahwi-reread`); its test opens again only after the reader ticks
   "I have read the whole lesson again" above it. Not for the exam.
 - **Hearts** (since 18 November 2026, for everyone, subscribers too): five; a lesson test or an exam takes one (on the

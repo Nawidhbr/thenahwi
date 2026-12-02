@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Nahwi</title>
 <style>
-  :root { color-scheme: light dark; --bg: #ffffff; --ink: #0b1220; --muted: #5b6474; --red: #c2410c; --blue: #0f5e9c; --on-blue: #ffffff; }
+  :root { color-scheme: light dark; --bg: #ffffff; --ink: #0b1220; --muted: #5b6474; --blue: #0f5e9c; --on-blue: #ffffff; }
   @media (prefers-color-scheme: dark) { :root { --bg: #0b1220; --ink: #e8ecf2; --muted: #9aa6b8; --blue: #5aa9e6; --on-blue: #0b1220; } }
   html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); }
   body { font: 17px/1.5 -apple-system, system-ui, sans-serif; display: grid; place-items: center; padding: max(24px, env(safe-area-inset-top)) 24px max(24px, env(safe-area-inset-bottom)); box-sizing: border-box; }
   main { max-width: 26rem; }
-  svg { color: var(--red); display: block; margin-bottom: 28px; }
-  svg .ink { fill: #ffffff; }
+  svg { display: block; margin-bottom: 28px; }
+  svg .square { fill: var(--ink); }
+  svg .letter { fill: var(--bg); }
   h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 12px; }
   p { margin: 0 0 28px; color: var(--muted); }
   a { display: inline-block; background: var(--blue); color: var(--on-blue); text-decoration: none; font-weight: 600; padding: 14px 22px; }
@@ -19,13 +20,13 @@
 </head>
 <body>
 <main>
-  <svg aria-hidden="true" width="56" height="56" viewBox="0 0 512 512"><rect width="512" height="512" fill="currentColor"/><g transform="translate(0 10)"><path d="M150 200H194V328H318V200H362V372H150Z" class="ink" fill-rule="evenodd"/><rect x="232" y="120" width="48" height="48" fill="#ffffff"/></g></svg>
+  <svg aria-hidden="true" width="56" height="56" viewBox="0 0 512 512"><rect width="512" height="512" class="square"/><g transform="translate(0 10)" class="letter"><path d="M150 200H194V328H318V200H362V372H150Z" fill-rule="evenodd"/><rect x="232" y="120" width="48" height="48"/></g></svg>
   <h1 id="title"></h1>
   <p id="body"></p>
   <a id="retry" href="https://thenahwi.com/en/study/?app=start"></a>
 </main>
 <script>
-  const T = {"en":{"title":"No connection","body":"The Nahwi needs the internet the first time it opens. After that, the course, the terms and the practice open without it.","retry":"Try again","dir":"ltr"}};
+  const T = {"ar":{"title":"لا اتصال","body":"يحتاج موقع النَّحْوِيّ إلى الإنترنت في أول فتح له. وبعد ذلك تُفتَح الدورة والمصطلحات والتمارين بدونه.","retry":"حاوِل مرة أخرى","dir":"rtl"},"en":{"title":"No connection","body":"The Nahwi needs the internet the first time it opens. After that, the course, the terms and the practice open without it.","retry":"Try again","dir":"ltr"},"fa":{"title":"اتصال برقرار نیست","body":"The Nahwi نخستین بار که باز می‌شود به اینترنت نیاز دارد. پس از آن، دوره، اصطلاحات و تمرین‌ها بی اینترنت هم باز می‌شوند.","retry":"دوباره بیازمایید","dir":"rtl"},"fr":{"title":"Pas de connexion","body":"The Nahwi a besoin d'Internet la première fois qu'il s'ouvre. Ensuite, le cours, les termes et les exercices s'ouvrent sans connexion.","retry":"Réessayer","dir":"ltr"},"id":{"title":"Tidak ada koneksi","body":"The Nahwi memerlukan internet saat pertama kali dibuka. Sesudah itu, kursus, istilah dan latihan terbuka tanpa internet.","retry":"Coba lagi","dir":"ltr"},"nl":{"title":"Geen verbinding","body":"The Nahwi heeft de eerste keer dat hij opent internet nodig. Daarna openen de cursus, de begrippen en de oefeningen ook zonder.","retry":"Opnieuw proberen","dir":"ltr"},"ru":{"title":"Нет подключения","body":"При первом запуске The Nahwi нужен интернет. После этого курс, термины и упражнения открываются и без него.","retry":"Ещё раз","dir":"ltr"},"tr":{"title":"Bağlantı yok","body":"The Nahwi ilk açılışta internete ihtiyaç duyar. Ondan sonra kurs, terimler ve alıştırmalar internetsiz de açılır.","retry":"Yeniden dene","dir":"ltr"},"ur":{"title":"کنکشن نہیں","body":"The Nahwi کو پہلی بار کھلنے پر انٹرنیٹ درکار ہے۔ اس کے بعد کورس، اصطلاحات اور مشق اس کے بغیر کھلتی ہیں۔","retry":"دوبارہ کوشش کریں","dir":"rtl"}};
   const want = (navigator.languages || [navigator.language || "en"]).map((l) => String(l).slice(0, 2).toLowerCase());
   const code = want.find((l) => T[l]) || "en";
   const t = T[code];

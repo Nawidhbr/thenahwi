@@ -66,9 +66,9 @@
 @media (max-width: 560px) {
   .path a { flex-wrap: wrap; row-gap: 0; }
   .path .name { flex-basis: calc(100% - 3rem); }
-  /* The Arabic of a term on a line of its own, under the name (.ar runs right to left itself, so the sides are named). */
-  .path a > .ar { flex-basis: 100%; font-size: 1rem; text-align: left; padding-left: calc(2rem + 10px); }
-  [dir="rtl"] .path a > .ar { text-align: right; padding-left: 0; padding-right: calc(2rem + 10px); }
+  /* The Arabic of a term on a line of its own, under the name, at the start of the line: its box keeps the page's
+     direction (.ar would make it right to left, and its start the right), the Arabic inside still reads right to left. */
+  .path a > .ar { flex-basis: 100%; font-size: 1rem; direction: inherit; text-align: start; padding-inline-start: calc(2rem + 10px); }
 }
 
 /* ===== The study page (pages/[locale]/study/index.astro): the choice of a madrasa path, then its levels ===== */
@@ -441,7 +441,7 @@ html[lang="ar"] .lesson-head h1 { line-height: 1.6; }
 .next[hidden] { display: none; }
 .text-ref { display: grid; gap: 2px; padding: 10px 0; border-top: 1px solid var(--hairline); text-decoration: none; color: var(--ink); }
 .text-ref:first-of-type { border-top: 0; }
-.text-ref .ar { font-size: clamp(1.05rem, 0.95rem + 0.6vw, 1.25rem); text-align: right; }
+.text-ref .ar { font-size: clamp(1.05rem, 0.95rem + 0.6vw, 1.25rem); text-align: start; }
 .figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
 .figures .card { padding: 12px 14px; font-size: 0.92rem; margin-top: 0; }
 
@@ -554,7 +554,7 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 .text-chapter > .chapter-head .chapter-toggle { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
 .matn-seg { position: relative; padding-top: 20px; }
 .seg-no { position: absolute; top: 14px; inset-inline-start: 22px; font-size: 0.8rem; font-weight: 600; color: var(--muted); text-decoration: none; }
-.seg-ar { font-size: clamp(1.25rem, 1rem + 1.2vw, 1.7rem); line-height: 2; margin: 8px 0 10px; text-align: right; }
+.seg-ar { font-size: clamp(1.25rem, 1rem + 1.2vw, 1.7rem); line-height: 2; margin: 8px 0 10px; text-align: start; }
 .seg-en { margin: 0 0 12px; }
 .seg-page { margin: 4px 0 0; font-size: 0.8rem; }
 .primer-text .eyebrow a { color: inherit; text-decoration: none; }
@@ -689,9 +689,8 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .check input { width: 18px; height: 18px; accent-color: var(--blue); flex: none; margin: 0; }
 .check[data-state="locked"], .check[data-state="locked"] :is(strong, span) { cursor: not-allowed; color: var(--muted); }
 .check[data-state="locked"] input { opacity: 0.5; }
-/* .ar is right-to-left itself, so its logical margins flip: push it to the line's end with the page's direction. */
-.tikrar-lessons .check .ar, .tikrar-chapter-head .ar { margin-inline-start: 0; margin-left: auto; }
-[dir="rtl"] .tikrar-lessons .check .ar, [dir="rtl"] .tikrar-chapter-head .ar { margin-left: 0; margin-right: auto; }
+/* The Arabic at the line's end in the page's direction (see "The Arabic at the end of a row" below). */
+.tikrar-lessons .check .ar, .tikrar-chapter-head .ar { direction: inherit; unicode-bidi: plaintext; margin-inline-start: auto; }
 @media (max-width: 560px) {
   .tikrar-lessons { padding-inline-start: 10px; }
   .tikrar-lessons .check, .tikrar-chapter-head { flex-wrap: wrap; row-gap: 0; }
@@ -866,14 +865,14 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 
 /* ===== Right to left (ar, ur, fa): layout flips by itself through flex, grid and logical properties; these are the
    few places that name a side. ===== */
-[dir="rtl"] .seg-ar, [dir="rtl"] .text-ref .ar { text-align: right; }
 [dir="rtl"] .part[data-open="false"] .part-toggle svg,
 [dir="rtl"] .chapter[data-open="false"] .chapter-toggle svg,
 [dir="rtl"] .text-part:not([open]) > summary .part-toggle svg,
 [dir="rtl"] .text-chapter:not([open]) > summary .part-toggle svg { transform: rotate(90deg); }
-/* The Arabic at the end of a row: pushed to the line's end with the page's direction. */
-.term-hero .ar, .part-ar { margin-inline-start: 0; margin-left: auto; }
-[dir="rtl"] .term-hero .ar, [dir="rtl"] .part-ar { margin-left: 0; margin-right: auto; }
+/* The Arabic at the end of a row, pushed to the line's end with the page's direction. Logical margins follow the
+   element's own direction, and .ar is right to left (its start is the right on every page), so the box takes the
+   page's direction back and the Arabic inside takes its own from its letters (plaintext: a ﴿ at its start stays there). */
+.term-hero .ar, .part-ar { direction: inherit; unicode-bidi: plaintext; margin-inline-start: auto; }
 
 /* Phones: the buttons of a head or a result take the whole width. */
 @media (max-width: 900px) { .hero-actions .btn { width: 100%; } }

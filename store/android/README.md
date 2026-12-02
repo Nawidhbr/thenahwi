@@ -14,11 +14,15 @@ Everything here is ready except what needs the owner's Google Play account. Deci
 | `listing/<code>.md` | the store listing in nine languages: title (max. 30), short description (max. 80), full description (max. 4,000), with their lengths |
 | `screenshots/phone-*.png` | seven phone screenshots, 1080×1920 (9:16), for "Phone screenshots" |
 | `screenshots/wide-*.png` | two 1280×720 shots, for "Chromebook" or tablet screenshots if wanted |
-| `feature-graphic.png` | the feature graphic, 1024×500 |
-| the app icon | `apps/web/public/icons/icon-512.png` (512×512) |
+| `feature-graphic.png` | the feature graphic, 1024×500: the icon, the name in Noto Kufi Arabic with النَّحْوِيّ, one line in Inter |
+| the app icon | `apps/web/public/icons/icon-512.png` (512×512, a full square: Google Play rounds the corners itself) for the listing; PWABuilder takes it and `icon-maskable-512.png` from the manifest for the package |
 
-The screenshots are made from the built site with Playwright, as a reader some weeks in (the first reading passed);
-make them again after a visible change.
+All of it is in the house style "Atlas" (since 2 December 2026; `docs/redesign-atlas.md`, "Apps and icons"): the icon
+is the header's mark, an ink square with the letter in white, made with the site's other icons by
+`apps/web/scripts/make-icons.mjs`. The screenshots and the feature graphic are made from the built site with
+Playwright, as a reader some weeks in (al-Mabadi passed on the Indian path, five lessons due for review), opened as in
+the app (`?source=android`): `node apps/web/scripts/make-screenshots.mjs` from the repository root after
+`npm run build` (it also makes the iPhone's and the manifest's). Make them again after a visible change.
 
 ## The steps (owner)
 
@@ -28,8 +32,11 @@ make them again after a visible change.
 2. **Make the package** at pwabuilder.com: enter `https://thenahwi.com/en/`, choose Android → "Google Play", and set:
    - package ID `com.thenahwi.app`, app name `The Nahwi`, launcher name `The Nahwi`;
    - start URL `/en/?source=android` (the site then leaves out every payment, see below);
-   - theme (status bar) and navigation colour `#ffffff`, and for dark mode `#0b1220`, background `#ffffff`, display
-     "standalone" (the colours of the site's header in the "Atlas" look, decisions 2026-12-01);
+   - theme (status bar) and navigation colour `#ffffff`, and for dark mode `#0b1220`, background `#ffffff` (the splash
+     screen: the icon on white), display "standalone" (the colours of the site's header in the "Atlas" look, decisions
+     2026-12-01). The icons come from the manifest (`icon-512.png`, `icon-maskable-512.png`). The app sends no
+     notifications of its own (the daily reminder is a calendar file there, `components/Reminder.astro`), so there is
+     no notification colour or icon to set;
    - signing key: "Create new". Keep the downloaded `signing.keystore` and its passwords somewhere safe (a password
      manager), never in the repository: without it no update can be signed.
 3. **Upload** the `.aab` from the download to a new app in the Play Console (internal testing first), with Play App

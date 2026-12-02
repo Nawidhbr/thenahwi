@@ -29,12 +29,40 @@ the native bridge) and part 7 and 8 of `npm run check:payments` (buying through 
 | Path | What |
 | --- | --- |
 | `package.json` | Capacitor and the plug-ins, at exact versions (the site calls them by name: keep the versions when updating, or check their methods) |
-| `capacitor.config.json` | the start address, the hosts allowed in the web view, the user agent, the launch screen |
-| `ios/App/` | the Xcode project (Swift Package Manager, no CocoaPods): `App.xcodeproj`, `App/` with the Swift files, `Info.plist`, `App.entitlements` and the icon |
+| `capacitor.config.json` | the start address, the hosts allowed in the web view, the user agent, how long the launch screen stays, the notification colour |
+| `ios/App/` | the Xcode project (Swift Package Manager, no CocoaPods): `App.xcodeproj`, `App/` with the Swift files, `Info.plist`, `App.entitlements`, the launch screen (`Base.lproj/LaunchScreen.storyboard`) and `Assets.xcassets` (the icon, the launch image and its colour) |
 | `www/` | `offline.html` and a fallback `index.html`; made by `scripts/make-assets.mjs` |
-| `scripts/make-assets.mjs` | writes `www/` and the icon (1024×1024) and launch image from the logo; run it from the repository root after a change to the logo or the offline text |
+| `scripts/make-assets.mjs` | writes `www/`; run it from the repository root after a change to the offline text |
+| `screenshots/` | the App Store screenshots: `iphone-*.jpg` (6.9", 1320×2868) and `ipad-*.jpg` (13", 2064×2752), seven each |
 
 `ios/App/App/public` and `ios/App/App/capacitor.config.json` are made by `npx cap sync ios` and are not in git.
+
+## The look ("Atlas", since 2 December 2026)
+
+The app has the site's look, so the parts that are the app's own follow the house style "Atlas" (white ground, ink, one
+blue; `docs/redesign-atlas.md`, "Apps and icons"):
+
+- **The icon** is the site's: the header's mark, an ink square (`#0b1220`) with the letter nūn in white, full bleed
+  (iOS rounds the corners). It is made with the site's icons and favicon by `apps/web/scripts/make-icons.mjs` (from the
+  repository root: `node apps/web/scripts/make-icons.mjs`), which writes `AppIcon.appiconset/AppIcon-512@2x.png`
+  (1024×1024, no transparency). iOS makes the dark and tinted versions itself; the icon is dark already.
+- **The launch screen** (`LaunchScreen.storyboard`, also shown for 1.5 s by `@capacitor/splash-screen`): the launch
+  image `Splash.imageset` (2732×2732, shown cropped to the screen) is the mark small in the middle of the white ground,
+  and in dark mode on `#0b1220` the mark as the dark header draws it (a light square, the letter dark); the colour under
+  it is `SplashBackground.colorset` (white, `#0b1220` in dark mode). Both are made by `make-icons.mjs` from the tokens
+  in `global.css`. `capacitor.config.json` gives the splash screen no colour of its own, so the launch screen's colour
+  with its dark variant stays (the plug-in takes only one colour for both modes).
+- **The web view** is white under the page (`ios.backgroundColor`), the colour of the header.
+- **The status bar**: the page reaches up behind it and the clock is dark over the white header, light over the dark
+  one (`lib/app-ios.ts`, `e2e/app-ios.spec.ts`).
+- **Notifications**: `LocalNotifications.iconColor` is the Atlas blue `#0f5e9c`. iOS itself shows a notification with
+  the app's icon and does not use this colour (the plug-in uses it on Android only); it is set so the config has no
+  colour of the old look.
+- **The offline page** (`www/offline.html`) has the Atlas colours and the header's mark, light and dark.
+
+After a change to the icon or the launch screen the app needs a new build (step 6) and, for readers, a new version in
+the App Store. iOS keeps a copy of the launch screen: on a test phone delete the app and install it again (or restart
+the phone) to see a new one.
 
 ## The steps (owner)
 
@@ -87,9 +115,12 @@ What only the owner can do (accounts, keys, the Mac, paying) is marked; the rest
   subscriptions") giving that person access; a thenahwi.com link from Notes opening the app; flight mode after the first
    start (the course opens offline).
 8. **The listing** (to come, as for Android in `store/android/`): name, subtitle, description and keywords in nine
-   languages, screenshots for a 6.9" iPhone (1320×2868) and a 13" iPad (2064×2752), the App Privacy answers (from the
-   privacy page, with RevenueCat for purchases), age rating, and for App Review a test account and a note on where full
-   access is bought.
+   languages, the App Privacy answers (from the privacy page, with RevenueCat for purchases), age rating, and for App
+   Review a test account and a note on where full access is bought. The screenshots are ready in `screenshots/`: seven
+   for a 6.9" iPhone (1320×2868) and seven for a 13" iPad (2064×2752), as a reader some weeks in, opened as in the app
+   (`?source=ios`). They are made from the built site by `apps/web/scripts/make-screenshots.mjs` (with the store
+   screenshots for Android and the manifest's: `node apps/web/scripts/make-screenshots.mjs` after `npm run build`);
+   make them again after a visible change to those pages.
 
 ## Before sending it for review
 

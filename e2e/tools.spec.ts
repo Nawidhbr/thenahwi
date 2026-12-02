@@ -48,6 +48,33 @@ test("Arabic pages run right to left", async ({ page }) => {
   await expect(page.locator("html")).toHaveAttribute("lang", "ar");
 });
 
+test("a translation in another language is copied as it is shown, with its own letters", async ({ page }) => {
+  // The Turkish translation on an English page: its copy button is the page's interface, but the text it copies keeps
+  // the Turkish letters (göre, not gore; Translation.astro, scripts/copy-text.js). The clipboard is caught in the page.
+  await page.addInitScript(() => {
+    localStorage.setItem("trlang", "tr");
+    Object.defineProperty(navigator, "clipboard", { value: { writeText: async (s: string) => { (window as unknown as { copied: string }).copied = s; } } });
+  });
+  // The address of the first lesson's passage opens its part.
+  await page.goto("/en/text/awamil/#l1");
+  const copied = () => page.evaluate(() => (window as unknown as { copied?: string }).copied);
+  const fold = page.locator("#l1 details.primer-tr").first();
+  await fold.locator("summary").click();
+  const turkish = fold.locator('.tr-v[data-tr-lang="tr"]');
+  await expect(turkish).toBeVisible();
+  const shown = ((await turkish.locator(".seg-en").textContent()) ?? "").trim();
+  expect(shown).toMatch(/[ıüşöçğ]/);
+  await turkish.getByRole("button").click();
+  await expect.poll(copied).toBe(shown);
+  await expect(turkish.getByRole("button")).toHaveText("Copied");
+  // The English one, behind the setting, still copies its plain text (`data-copy`, without the word pop-ups).
+  await page.evaluate(() => { delete document.documentElement.dataset.trlang; });
+  const english = fold.locator('.tr-v[data-tr-lang="en"]');
+  await expect(english).toBeVisible();
+  await english.getByRole("button").click();
+  await expect.poll(copied).toBe(await english.getByRole("button").getAttribute("data-copy"));
+});
+
 test("the support window opens by itself only now and then, and 'Not now' puts it off", async ({ page }) => {
   test.skip(!SUPPORT, "no donate link yet (config/site.ts SUPPORT)");
   // As if five pages had been read already: the next quiet page asks once the reader has read most of it.

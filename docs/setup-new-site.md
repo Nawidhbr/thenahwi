@@ -89,12 +89,15 @@ themselves once a part is on.
     Apple key and from it the client secret for Supabase's Apple provider (anew every six months); register
     thenahwi.com, login@ and info@ for Apple's private relay. Then `APPLE_SIGN_IN = true`. For the iPhone app:
     `store/ios/README.md` step by step (App Store Connect app, the two subscriptions, RevenueCat project "The Nahwi"
-    with its webhook `https://thenahwi.com/api/revenuecat/`, `revenueCatKey` in `config/app.ts`), and the app's own
-    files with `node store/ios/scripts/make-assets.mjs`.
+    with its webhook `https://thenahwi.com/api/revenuecat/`, `revenueCatKey` in `config/app.ts`). The app's icon and
+    launch screen are made with the site's icons by `node apps/web/scripts/make-icons.mjs`; `node
+    store/ios/scripts/make-assets.mjs` only writes the app's web files (`store/ios/www`). The App Store screenshots
+    (`store/ios/screenshots/`) are made from the built site by `node apps/web/scripts/make-screenshots.mjs`.
 12. **Google Play.** `store/android/README.md`: the package `com.thenahwi.app` from PWABuilder, the signing key's
     fingerprint in `apps/web/public/.well-known/assetlinks.json` (not there yet: make it from the README), the English
     listing in `store/android/listing/en.md`. The screenshots in `store/android/screenshots/` and
-    `apps/web/public/screenshots/` are The Nahwi's first pages; make them again once there is more to show.
+    `apps/web/public/screenshots/` are The Nahwi's first pages, made by `node apps/web/scripts/make-screenshots.mjs`;
+    make them again once there is more to show.
 13. **Social accounts.** The Mantiqi's (`SITE.social`); The Nahwi has none of its own.
 14. **News.** Gathered by The Mantiqi (`docs/news.md`); nothing to set up here.
 15. **Uptime.** Once the domain answers: remove the # before the schedule in `.github/workflows/uptime.yml`.

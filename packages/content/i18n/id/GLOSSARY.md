@@ -376,7 +376,7 @@ keep that file in step with this list. The layout follows the English source lis
 - Encyclopedia (articles, concepts, library, scholars; 2026-12-01): names in running text in their pesantren form
   (ش sy, ص sh, ض dh, ط th, ظ zh, ذ dz, ث ts; ay = ai, aw = au; the article assimilated; bin between names, Ibnu
   before a name, joined before al-: Ibnul Anbari, Ibnus Sarraj, Ibnun Nazhim, Ibnusy Syajari; Abu + al- joined: Abul
-  Aswad, Abuth Thayyib; -uddin: Radhiyuddin, Badruddin, Saifuddaulah); as-Suyuthi, as-Sirafi, az-Zubaidi, az-Zajjaj,
+  Aswad, Abuth Thayyib; -uddin: Radhiyuddin, Badruddin, Saifuddaulah); al-Suyuti (the one exception, the owner's choice of 2026-12-02; his book: Bughyat al-Wu'at), as-Sirafi, az-Zubaidi, az-Zajjaj,
   az-Zajjaji, al-Mubarrad, Tsa'lab, al-Kisa'i, al-Asymuni, ash-Shabban, Ibnu 'Ushfur, Ibnu Mu'thi, Ibnu Ya'isy. The
   name and known fields of the scholars' pages and the library's titles and bylines stay in the source spelling
   (id is in SOURCE_SPELLING in packages/content/src/index.ts), given only where the English has English words
