@@ -9,14 +9,17 @@ import type { TabaqatBook, TabaqatParagraphIn } from "@nahwi/content";
  * the Arabic; the vocalised Arabic in the reader's face (verse as hemistichs side by side), and under it the
  * translation in the reader's language where there is one (`lang`, from tabaqatIn), else our English, marked as English.
  * On an Arabic page the Arabic stands alone (`arabicAlone`). A sub-heading of the print stands out as one. The page
- * loads scripts/copy-text.js.
+ * loads scripts/copy-text.js. With `notes` (the preface's, a part's after the entries, the closing's: one line for each
+ * place) the notes on the reading follow in a fold, as on an entry's page, in English until translated (`notesLang`).
  */
 interface Props {
   book: TabaqatBook;
   paragraphs: TabaqatParagraphIn[];
   locale: string;
+  notes?: string;
+  notesLang?: string;
 }
-const { book, paragraphs, locale } = Astro.props;
+const { book, paragraphs, locale, notes, notesLang = "en" } = Astro.props;
 const alone = arabicAlone(locale);
 const rtl = dirOf(locale) === "rtl";
 // The language of the text under the Arabic, set on it where it is not the page's own (English on a page in another language).
@@ -59,3 +62,9 @@ const runs = (ar: string) => {
     ))
   }
 </div>
+{notes && (
+  <details class="tb-notes">
+    <summary>{T.notes}</summary>
+    {notes.split("\n").map((line) => <p lang={notesLang === locale ? undefined : notesLang} dir={notesLang === locale || !rtl ? undefined : "ltr"}>{line}</p>)}
+  </details>
+)}

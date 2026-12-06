@@ -721,6 +721,11 @@ export const TabaqatAppendix = z.object({
   /** Our English for the heading. */
   en: z.string().min(1),
   paragraphs: z.array(TabaqatParagraph).min(1),
+  /**
+   * Doubtful readings and misprints of the part, as an entry's `notes`: one line for each place ("p. 444: the print
+   * reads «…»; read …"), lines separated by "\n"; never shown as part of the text.
+   */
+  notes: z.string().min(1).optional(),
 });
 export const TabaqatBook = z.object({
   id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
@@ -770,11 +775,15 @@ export const TabaqatBook = z.object({
   introduction: z.array(z.string().min(1)).min(1),
   /** The author's preface (khuṭba). */
   preface: z.array(TabaqatParagraph).default([]),
+  /** Doubtful readings and misprints of the preface (as an appendix part's `notes`). */
+  prefaceNotes: z.string().min(1).optional(),
   entries: z.array(TabaqatEntry).default([]),
   /** The parts after the entries (lists, a chapter of hadiths), in the print's order. */
   appendix: z.array(TabaqatAppendix).default([]),
   /** The author's closing: the Nuzha's chain of teachers back to ʿAlī; the Bughya's word on its sources. */
   closing: z.array(TabaqatParagraph).default([]),
+  /** Doubtful readings and misprints of the closing (as an appendix part's `notes`). */
+  closingNotes: z.string().min(1).optional(),
 });
 export type TabaqatParagraph = z.infer<typeof TabaqatParagraph>;
 export type TabaqatAppendix = z.infer<typeof TabaqatAppendix>;
@@ -805,12 +814,16 @@ export const TabaqatTranslation = z.object({
   introduction: TabaqatText.optional(),
   /** The author's preface. */
   preface: TabaqatText.optional(),
+  /** The notes on the preface's readings, line for line as the English (shown in English while absent). */
+  prefaceNotes: z.string().trim().min(1).optional(),
   /** The entries, by id. */
   entries: z.record(z.string(), TabaqatEntryTranslation).default({}),
-  /** The parts after the entries, by id: their heading (our English `en`) and paragraphs. */
-  appendix: z.record(z.string(), z.object({ title: z.string().trim().min(1), paragraphs: TabaqatText }).strict()).default({}),
+  /** The parts after the entries, by id: their heading (our English `en`) and paragraphs, and the notes on their readings (line for line). */
+  appendix: z.record(z.string(), z.object({ title: z.string().trim().min(1), paragraphs: TabaqatText, notes: z.string().trim().min(1).optional() }).strict()).default({}),
   /** The author's closing. */
   closing: TabaqatText.optional(),
+  /** The notes on the closing's readings, line for line as the English. */
+  closingNotes: z.string().trim().min(1).optional(),
   /** The cities of the entries (`place`), once for the whole book: the English name → this language's. */
   places: z.record(z.string(), z.string().trim().min(1)).default({}),
 }).strict();

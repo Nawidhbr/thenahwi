@@ -403,3 +403,45 @@ keep that file in step with this list. The layout follows the English source lis
   Kanpur, Lucknow. The calendar of the dates (privacy page) = “sistem penanggalan”.
 - Level 0 (2026-12-06, interface translator): the stage Introduction = Pendahuluan (“Tingkat 0 · Pendahuluan”), in prose
   “al-Mabadi', pendahuluan (tingkat 0)”; “Before the madrasa” = “Sebelum madrasah”.
+- Nuzhat al-Alibba', entries 100–181 (2026-12-06, ṭabaqāt translator): “As for X, …” = “Adapun X, …”; “X the
+  grammarian” = “X, ahli nahwu,”; lexicographer = ahli bahasa; man of letters = sastrawan, adab = sastra; “took from” =
+  “belajar kepada” (“X belajar kepadanya”); “transmitted from” = “meriwayatkan dari”; trustworthy = terpercaya, weak =
+  lemah, truthful = jujur; ḥadīth scholars = ahli hadis; jurist = ahli fikih; Qurʾān teacher (muqriʾ) = guru bacaan
+  Al-Qur'an; secretary (kātib) = juru tulis; read with X = membaca kepada X; hearing (samāʿ) = sama'; by licence =
+  dengan ijazah. “In the caliphate of” = “pada masa kekhalifahan”; caliphs: ar-Radhi, al-Muthi' lillah, ath-Tha'i'
+  lillah, al-Qadir billah, al-Qa'im bi-amrillah, al-Muqtadi bi-amrillah, al-Mustazhhir billah, al-Mustarsyid billah,
+  al-Muqtafi li-amrillah. Months: Muharram, Shafar, Rabi'ul Awwal, Rabi'ul Akhir, Jumadil Ula, Jumadil Akhirah, Rajab,
+  Sya'ban, Ramadhan, Syawwal, Dzulqa'dah, Dzulhijjah; days: Ahad, Senin, Selasa, Rabu, Kamis, Jumat, Sabtu (“the eve
+  of Friday” = “malam Jumat”). The Prophet's blessing = “(shallallahu 'alaihi wa sallam)”, “peace be upon him/her” =
+  “semoga salam atasnya”, “God have mercy on him” = “semoga Allah merahmatinya”, “God, mighty and majestic” = “Allah
+  'Azza wa Jalla”. Qurʾān references as [QS 53:50]. Names: Abu 'Abdillah, 'Ubaidullah, Hibatullah, 'Abdurrahman,
+  'Abdussalam, 'Abdul Wahid; Mu'izzuddaulah, Fakhruddaulah, Ruknuddaulah; “ibn” between names = bin, “Ibnu” where
+  “Ibn X” is the man's by-name (Abu Bakr Ibnu Duraid, Abul Karam Ibnud Dabbas, Ibnus Sam'ani, Ibnuts Tsallaj; but Abu
+  Bakr bin Syadzan); a daughter's son (sibṭ) = “putra dari putri …” / “cucu … dari pihak putrinya”; the Master (Ibnul
+  'Amid) = sang Ustadz; marshal (naqīb) = naqib; the Ṭālibids = keturunan Abu Thalib; the ʿAlids = keturunan 'Ali;
+  doctrine of justice (the Mu'tazila) = paham 'adl, ahlul 'adl. Places: Babuth Thaq, Bab Harb, Bab Abraz, Zamakhsyar,
+  Hamadan (nisba al-Hamadzani), Rayy, Isfahan, Aleppo, Himsh, Wasith, Gaza, Sungai Tigris. Notes on the print: p. =
+  hlm.; “the margin heading reads” = “Judul di pinggir halaman berbunyi”; “as printed” = “sebagaimana tercetak”;
+  “evidently for” = “jelas maksudnya”; “vocalisation ours” = “harakatnya dari kami”; “the English” (our translation) =
+  “terjemahan”; “died:” = “Wafat:”; hemistich = separuh bait; scansion = taqthi'; foot (of a metre) = taf'ilah. The word
+  āl, which looks like the article without marks, is written “al (آل)” at its first mention.
+- Nuzhat al-Alibba', entries 1–33, preface, introduction and places (2026-12-06, ṭabaqāt translator): the full title
+  Nuzhat al-Alibba' fi Thabaqat al-Udaba' (“Kesenangan orang-orang yang cerdas: tentang generasi-generasi para
+  sastrawan”); “To proceed” = “Amma ba'du”; “God, exalted is He” = “Allah Ta'ala”; “God be pleased with him” =
+  “semoga Allah meridainya”; Commander of the Faithful = Amirul Mukminin; “God knows best” = “Allah lebih mengetahui”.
+  The patrons of a client = tuan-tuan; confederate = sekutu; traditions (āthār) = atsar; dictation = imla'; study
+  circle = halaqah; rare words = kata-kata gharib; kunya = kunyah; chamberlain = hajib (pengurus istana); tutor =
+  pendidik; copyist = penyalin; quire = kurrasah; heir apparent = putra mahkota; relative adjective (nisba) = isim
+  nisbah; Qurʾān reading, the science and a reading = qira'at; the ʿarabiyya = 'arabiyyah; Sībawayh's Book = al-Kitab
+  karya Sibawaih; the Jāhiliyya = masa Jahiliah; the ancients / moderns (poets) = para penyair lama / baru; “followers
+  of sectarian views” = penganut aliran-aliran, “people of the Sunna” = ahlus sunnah; emir = Amir; So-and-so = Si
+  Fulan (Fulanah, Bani Fulan); the Sweeping Plague = wabah al-Jarif; a prayer recited aloud = shalat jahriyyah; the
+  Opening Sūra = Surah al-Fatihah; prosody: 'ashb, ma'shub, bahar wafir. A gate translated in the English (the
+  Elephant Gate) = “Gerbang …”, never “bab”; one kept as a name = Babut Tibn (like Babuth Thaq). Names: Yahya bin
+  Ya'mur (the print's vowelling and the scholar page; the English has Yaʿmar), Abud Darda', Ibnud Dauraqi, Ibnu Abil
+  'Atahiyah, Abul 'Aina', Quthrub, Ka'b al-Ahbar; Sa'id bin Abi al-'Arubah keeps the article apart where the story
+  turns on it. In examples ت or س before ه is split by a hyphen like سْه (ja'at-hu, farat-ha, ajda'at-hu, mus-hatan).
+  Places: Merv = Marw; Isfahan, Rayy, Jurjan, Dinawar and Khurasan as in English. Notes on the print: the index =
+  daftar isi; misprint = salah cetak; handwritten marginal glosses = catatan tulisan tangan di pinggir halaman; the
+  people file = berkas halaman ulama; vowelled = diberi harakat; dittography = pengulangan yang tidak disengaja; first
+  person = dhamir mutakallim; passive = fi'il majhul; form IV = bab if'al.

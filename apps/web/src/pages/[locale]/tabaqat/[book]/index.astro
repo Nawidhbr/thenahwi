@@ -17,7 +17,8 @@ import tabaqatSearchScript from "../../../../scripts/tabaqat-search.js?url";
 import copyTextScript from "../../../../scripts/copy-text.js?url";
 /**
  * A ṭabaqāt book (/<locale>/tabaqat/<book>/; Atlas): the head with its facts, our introduction beside the print, the
- * source note and the author's preface, the entries, the parts after the entries and the closing.
+ * source note and the author's preface, the entries, the parts after the entries and the closing (the preface and the
+ * closing each with the notes on the print's readings in a fold, as an entry's).
  * A book in order of death (the Nuzha, 181 entries) lists every entry here under the hijri century of death, with a
  * search field (window.__hl, through scripts/scholars-filter.js) and a century dropdown. An alphabetical book (the
  * Bughya, 2,205 entries) is too long for one page: here it has the index of its sections, each a page of its own
@@ -119,7 +120,7 @@ const searchVars = alphabetical
       {book.preface.length > 0 && (
         <details class="tb-fold">
           <summary><span class="tb-fold-title">{T.preface}</span> <span class="kufi" lang="ar">خُطْبَةُ الْكِتَابِ</span></summary>
-          <TabaqatParagraphs book={book} paragraphs={book.preface} locale={locale} />
+          <TabaqatParagraphs book={book} paragraphs={book.preface} locale={locale} notes={book.prefaceNotes} notesLang={book.prefaceNotesLang} />
         </details>
       )}
     </section>
@@ -221,7 +222,7 @@ const searchVars = alphabetical
         {book.closing.length > 0 && (
           <details class="tb-fold" id="closing">
             <summary><span class="tb-fold-title">{B.closing}</span></summary>
-            <TabaqatParagraphs book={book} paragraphs={book.closing} locale={locale} />
+            <TabaqatParagraphs book={book} paragraphs={book.closing} locale={locale} notes={book.closingNotes} notesLang={book.closingNotesLang} />
           </details>
         )}
       </section>

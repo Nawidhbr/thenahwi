@@ -373,3 +373,34 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
 - Level 0 (6 December 2026, interface translator): the stage Introduction مقدمه ("سطح 0 · مقدمه", before the stage
   مقدّماتی of level 1; not درآمد, which reads as income); "Before the madrasa" «پیش از مسیرهای مدرسه», not «پیش از
   مدرسه», which reads as before school.
+
+## The ṭabaqāt: Nuzhat al-alibbāʾ (added by the translator of entries 34–99, 6 December 2026)
+
+- Formulas of the entries: “As for X:” = «و امّا X:»; learned from / took from (أخذ عن) = «از … فرا گرفت»; transmitted
+  from = «از … روایت کرد»; trustworthy = ثقه; client (mawlā) = مولا; “The author says” = «مؤلّف می‌گوید»; the Prophet's
+  blessing = «صلّی الله علیه و سلّم»; Most High / mighty and glorious = «خدای تعالی» / «خدای عزّ و جلّ»; died in the year
+  N = «در سال N درگذشت»; N nights before the end of a month = «N شب مانده از …».
+- Grammarians named “the grammarian” = «…ِ نحوی» (سلمة بن عاصمِ نحوی); a misreading (taṣḥīf) = تصحیف; letters (adab) =
+  ادب; the lexicon / language (lugha) = لغت; the ʿarabiyya = عربیّت; Sībawayh's Kitāb = «الکتابِ سیبویه».
+- Words the English gives only in transliteration are written in vocalised Arabic script in « » (کنیز «رَجُلًا» را
+  منصوب خواند); a Qurʾān verse is translated as the English renders it, with the reference «[قرآن 30:36]».
+- Book titles the English translates are given by their Arabic titles in Persian script (کتاب معانی القرآن، اصلاح
+  المنطق), with a short Persian gloss in brackets where the English explains the title.
+- Notes on the reading: p. / pp. = ص / صص; as printed = «چنان‌که در چاپ آمده است»; written / read = «نوشته شد» /
+  «خوانده شد»; vocalised = «حرکت‌گذاری شد»; margin heading = عنوان حاشیه; a reader's note in the margin = «یادداشت
+  خواننده‌ای در حاشیه»; misprint = غلط چاپی; hemistich = مصراع; PDF = پی‌دی‌اف; “the English follows …” = «ترجمه از …
+  پیروی می‌کند»; died: not in the entry = «درگذشت: در مدخل نیامده است»; c. = حدود.
+
+## The ṭabaqāt: Nuzhat al-alibbāʾ (added by the translator of entries 1–33, preface, introduction and places, 6 December 2026)
+
+- Blessings, as the Prophet's above: «علیه السلام»، «رضی الله عنه»؛ “God have mercy on him” = «خدای تعالی رحمتش کند».
+  Commander of the Faithful = امیرالمؤمنین; the governor = والی, and «امیر» where he is addressed («ای امیر»).
+- Isnāds: “X told us/me” (ḥaddathanā) = «X برای ما/برایم روایت کرد»; “X reported” (ḥakā) = «X گزارش کرده است»; “it is
+  related” = «روایت شده است». Qurʾān reading / reader = قرائت / قاری; copyists (warrāqūn) = ورّاقان; the moderns
+  (muḥdathūn) = محدَثان; the battle-days of the Arabs = ایّام عرب; reports, history (akhbār) = اخبار.
+- Reserved words in narrative: no «در حالی که» or «احوال» (حال), no «خبر داد» (خبر): «و»، «با آنکه»، «آگاهی داد»،
+  «از روزگارش پرسید»; a word in general = واژه (also “a mistake in a word”).
+- Years as the English gives them: in words where it writes them in words («در سال صد و شصت و نه»), in digits where it
+  gives digits. The title: Nuzhat al-alibbāʾ fī ṭabaqāt al-udabāʾ = «تفرّج خردمندان در طبقات ادیبان».
+- Notes: handwritten marginal glosses = «حاشیه‌نویسی‌های دست‌نوشته»; the people file = «صفحهٔ او در دانشنامه»; the
+  index = فهرست; cf. = «مقایسه کنید با»; our introduction's “our English under each paragraph” = «ترجمهٔ ما زیر هر بند».

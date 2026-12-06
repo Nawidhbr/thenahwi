@@ -104,6 +104,12 @@ const tabaqatDone: string[] = [];
     const t = tt.translations[code]?.[b.id];
     const name = `i18n/${code}/tabaqat/${b.id}.json`;
     const texts = (where: string, mine: string[] | undefined, en: { en: string }[] | string[]) => mine?.forEach((x, i) => { const e = en[i]; if (e !== undefined) check(`${name} ${where} paragraph ${i + 1}`, x, typeof e === "string" ? e : e.en); });
+    // The notes on the readings of the preface, a part after the entries and the closing, line by line (counts reported above).
+    const noteLines = (where: string, mine: string | undefined, en: string | undefined) => {
+      if (!mine || !en) return;
+      const [a, z] = [mine.split("\n"), en.split("\n")];
+      if (a.length === z.length) a.forEach((x, i) => check(`${name} ${where} line ${i + 1}`, x, z[i]));
+    };
     if (t) {
       texts("introduction", t.introduction, b.introduction);
       texts("preface", t.preface, b.preface);
@@ -118,7 +124,10 @@ const tabaqatDone: string[] = [];
       for (const [id, ta] of Object.entries(t.appendix)) {
         const a = b.appendix.find((x) => x.id === id);
         if (a && ta.paragraphs.length === a.paragraphs.length) texts(`appendix ${id}`, ta.paragraphs, a.paragraphs);
+        if (a) noteLines(`appendix ${id} notes`, ta.notes, a.notes);
       }
+      noteLines("prefaceNotes", t.prefaceNotes, b.prefaceNotes);
+      noteLines("closingNotes", t.closingNotes, b.closingNotes);
       for (const [k, v] of Object.entries(t.places)) { const m = marks(v); if (m.length) errors.push(`${name} places "${k}": Latin letters with marks ${m.join(" ")}`); }
     }
     if (code === TABAQAT_ORIGINAL) { tabaqatDone.push(`${b.id}: the print's Arabic (not translated); introduction ${t?.introduction ? "done" : "in English"}`); continue; }

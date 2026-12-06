@@ -408,3 +408,49 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
 - **Niveau 0** (2026-12-06, interfacevertaler): al-Mabadi' staat als "niveau 0, de inleiding" voor de madrasapaden, die
   bij niveau 1 beginnen; de stage Introduction = "Inleiding" ("Niveau 0 · Inleiding"), "Before the madrasa" = "Voor de
   madrasa" (zonder accent: het Nederlands van de site houdt ó niet). De stage "Grondslagen" is vervallen.
+- **Nuzhat al-alibba', lemma's 34–99** (2026-12-06, tabaqatvertaler nl-2): God Most High = "God de Verhevene"
+  (exalted is He = "verheven is Hij"); Koranverwijzingen als "(Koran 4:176)" of "[Koran 34:19]", zoals het Engels
+  haakjes zet; the lexicon, language (lugha) = "de taal", letters (adab) = "de letteren", a man of letters =
+  "letterkundige", a philologist = "filoloog"; the Book of Sibawayh = "de Kitab van Sibawayh"; grammar = "de nahw",
+  a grammarian = "grammaticus"; in de verhalen over de i'rab nominative / accusative / genitive = "de raf' / de nasb /
+  de jarr", jussive / subjunctive = "de jazm / de nasb", governing words = "regeerders", a notion (ma'na) = "iets
+  abstracts", inception (ibtida') = "de ibtida' (het beginnen)", the predicate of inna, kana = "de khabar van inna";
+  misreading (tashif) = "verlezing"; proof-verse = "bewijsvers"; the Inquisition = "de inquisitie"; Mu'tazilis =
+  "Mu'tazilieten"; theologians = "theologen"; Magians = "magiërs"; the City of Peace = "de Stad van de Vrede", the City
+  of al-Mansur = "de Stad van al-Mansur"; the repeater (mustamli) = "de herhaler (mustamli)"; tutor = "leermeester";
+  the author says = "De auteur zegt"; Oman, Samarkand, Tiberias, Damascus, Mosul, Merv, Herat. Een boektitel die het
+  Engels als omschrijving geeft, wordt vertaald (De zeldzame woorden van de hadith; De vorming van de secretarissen
+  (Adab al-kuttab)). Mensen spreken elkaar aan met "je", ook een kalief of emir (zoals Ziyad in het lemma van Abu
+  al-Aswad); God in gebed en Koran met "U", "Uw". Directe rede tussen “…” waar het Engels aanhalingstekens zet,
+  daarbinnen ‘…’. In de noten: as printed = "zoals gedrukt", the margin heading = "het kopje in de marge", died: not
+  in the entry = "Sterfjaar: niet in het lemma", the English (onze vertaling) = "de vertaling", misprint =
+  "drukfout", a reader's note = "een lezersnotitie".
+- **Nuzhat al-alibba', inleiding en lemma's 3–33** (2026-12-06, tabaqatvertaler nl-1; verder als nl-2 hierboven):
+  As for X = "Wat X betreft:"; it is related = "er wordt overgeleverd", it is reported = "er wordt bericht"; took
+  from = "nam over van"; read the Qur'an with = "las de Koran bij"; learned in Arabic = "kundig in het Arabisch";
+  client / patron (mawla) = "cliënt" / "beschermheer"; Qur'an reader / reading = "Koranlezer" / "de Koranlezing", a
+  reading (qira'a) = "leeswijze"; weak (da'if) over een overleveraar = "onbetrouwbaar" en truthful = "waarachtig"
+  (zoals nl-3 hieronder), sound (sahih) over een hadith, een verzameling of een overlevering = "deugdelijk" ("gaaf" en
+  "zwak" blijven gereserveerd; weak van het lichaam = "broos", a weakness at the heart = "een flauwte", weakness =
+  "onmacht"; talents = "talenten", niet "gaven"); Kharijites = "Kharidjieten" (een Kharidjiet), Azraqites = "Azraqieten"; divorced
+  (talaq) = "verstoten", one divorce = "één verstoting"; ihram = "de staat van wijding (ihram)"; lexicography = "de
+  lexicografie", prosody = "de metriek"; the battle-days of the Arabs = "de strijddagen van de Arabieren"; quire /
+  leaf = "katern" / "blad"; jinn = "djinn", ghoul = "ghoel"; Marw (lemma 26) = "Merv"; Canaan = "Kanaan" (de site
+  houdt ä niet). Waar s en sad zonder tekens samenvallen in een woordspel (lemma 26): "met de s" / "met de zware s",
+  en [met sad] bij de vorm (masaha [met sad], sirat [met sad]).
+- **Nuzhat al-alibba', lemma's 100–181** (2026-12-06, tabaqatvertaler nl-3): weak (da'if) als oordeel over een
+  overleveraar = "onbetrouwbaar", declared him weak = "verklaarde hem onbetrouwbaar" ("zwak" blijft voor mu'tall),
+  trustworthy (thiqa) = "betrouwbaar", truthful = "waarachtig"; sound (een afschrift, een aantekening van het horen) =
+  "deugdelijk" (niet "gaaf"); a gift = "geschenk" (niet "gave", dat de pop-up van gaaf treft); other subjects = "andere
+  zaken" (niet "onderwerpen"); hadith scholars = "hadithgeleerden"; the Qur'an reader / teacher = "Koranlezer" /
+  "Koranleraar"; qadi waar het Engels qadi schrijft, judge = "rechter"; the Shi'a / Shi'ism / a Shi'i = "de sjiieten /
+  het sjiisme / sjiiet"; a Hanbali, Hanafi, Maliki = "Hanbaliet, Hanafiet, Malikiet", the Shafi'i school = "de
+  Shafi'itische school"; the marshal (naqib) = "het hoofd (naqib)", daarna "de naqib"; by licence (ijaza) = "bij wijze
+  van ijaza"; morphology (tasrif) = "de sarf (tasrif)"; indeclinable = "mabni (met vaste uitgang)", declinable as a
+  diptote = "als diptoot verbogen"; the origin of a word (asl) = "de oorspronkelijke vorm"; the past / the imperfect of a
+  verb = "de madi / de mudari'"; miscopying = "verschrijving"; "As for X, he ..." = "Wat X betreft: hij ..."; Merv,
+  Isfahan, Nishapur, Khwarazm, Rayy, Jurjan, Hamadhan, Jemen, Gaza, Balkh. In de noten: the print's index = "het
+  register van de druk", a reader's hand = "een lezershand", the vocalisation is ours = "de vocalisatie is van ons",
+  the English name = "de naam van het lemma", died: usually given as = "Sterfjaar: … gewoonlijk opgegeven als …",
+  pp. = "p." (p. 490–491); de Arabische citaten tussen «…» zoals in het Engels. Geen "óf … óf" (de site houdt ó niet):
+  "ofwel … ofwel".

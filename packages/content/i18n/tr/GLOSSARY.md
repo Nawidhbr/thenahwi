@@ -347,3 +347,61 @@ file in step with this list. The layout follows the English source list, `packag
   Cambridge, İstanbul (for the Ottoman prints of Constantinople, as TDV cites them), Kanpur, Leknev (TDV).
 - Level 0 (6 December 2026, interface translator): the stage Introduction “Giriş” (“0. seviye · Giriş”), in prose
   “giriş olan Mebadi (0. seviye)”; “Before the madrasa” “Medreseden önce”.
+
+## Choices added in the ṭabaqāt round (Nuzhat al-alibbāʾ, entries 34–99)
+
+- An entry opens “X'e gelince, …” (“As for X”); “The author says” is “Müellif der ki:”; reported speech “şöyle dedi:”
+  or “Dedi ki: … / Dedim ki: …”; the formulas “sallallahu aleyhi ve sellem”, “aleyhisselam”, “Allah Teala”, “aziz ve
+  celil olan Allah”. Names in the text as on the people pages: “b.” for ibn inside a chain, “Ebu'l-”, the article
+  after a kunya or name (Ebu Osman el-Mazini) but not before a nisba used alone (Mazini, Asmai, Kisai).
+- ʿarabiyya “Arabiyye”; lexicon/language “lügat” / “dil”; letters (adab) “edebiyat”, a man of letters “edip”;
+  trustworthy “güvenilir”; a client (mawlā) “mevla”; a circle “halka”; a session “meclis”; a stipend “maaş”; the
+  rare words (gharīb) “garip sözcükler” (never “kelime” in that sense), rarities (nawādir) “nadir sözler”; reports
+  “rivayetler (ahbar)”; a statement (khabar, in a reading) “haberiyye söz”; news “havadis”, “bildirildi”, never
+  “haber”; a state or situation “durum”, never “hal”/“halde”; deposed “tahttan indirildi”.
+- Months and places as in TDV: Cemaziyelevvel, Cemaziyelahir, Rebiülevvel, Rebiülahir, Zilkade, Zilhicce, Şevval,
+  Safer, Recep, Şaban; Bağdat, Kufe, Basra, Dımaşk, Musul, Semerkant, Dinever, Enbar, Sürre men Re'a,
+  Medinetü's-Selam, Medinetü'l-Mansur. Caliphs without article: Me'mun, Mu'tasım(-Billah), Vasık, Mütevekkil(-Alellah),
+  Muntasır, Mu'tez(-Billah), Mu'temid, Mu'tazıd(-Billah), Müktefi, Muktedir(-Billah), Kahir-Billah, Razi-Billah.
+- Titles the English translates are translated (Kur'an'ın Anlamları, Hadisin Garip Sözcükleri); those it leaves in
+  Arabic stay in the medrese spelling (Kitabü'n-Nevadir, Islahu'l-mantık, el-Muktedab); “Words Ending in Short and
+  Long Alif” is “Maksur ve Memdud”, “The Masculine and the Feminine” “Müzekker ve Müennes”.
+- Letters named in a reading: “noktasız ha” / “noktalı hı”, “ya harfi”, “be”, “he”, “tı”, “zel”, “zı”; where ح and خ
+  give the same Latin form, a bracket tells them apart (hallen [ha ile], hallen [hı ile]).
+
+## Choices added in the ṭabaqāt round (Nuzhat al-alibbāʾ, entries 100–181)
+
+- Later caliphs and titles, hyphenated as in TDV: Muti'-Lillah, Tai'-Lillah, Kadir-Billah, Kaim-Biemrillah,
+  Muktedi-Biemrillah, Müstazhir-Billah, Müsterşid-Billah, Muktefi-Liemrillah, Razi (al-Rāḍī); Seyfüddevle,
+  Muizzüddevle, Adudüddevle, Rüknüddevle, Fahrüddevle; Reisü'r-rüesa; Büveyh (Būya), İhşidiler.
+- Places: Rey, Hemedan, Nişabur, Harezm, Zemahşer, İsfahan, Cürcan, Ahvaz, Hıms, Halep, Vasıt, Merv, Belh, Gazze,
+  Şiraz, Kerh, Harim, Bab-ı Harb, Bab-ı Ebrez, Babü't-Tak, Nizamiye medresesi, Kuba Mescidi.
+- A grammarian's nisba in his own name stays “en-Nahvi” (“… en-Nahvi'ye gelince”); elsewhere “nahivci”. A reader of
+  the Qurʾān “kurra”; the variant readings “kıraat vecihleri”; inheritance shares “feraiz”; miscopying “tashif”;
+  a fair copy “temize çekmek”; metres “tavil bahri”, “meczuü'l-kamil bahri”, feet “tef'ile”, “kabz”; diptote /
+  indeclinable “gayr-i munsarif” / “mebni”, declinable “mu'reb”; the causes of diptosis “ta'rif, te'nis, adl”.
+- Notes on the print: “Kenar başlığı”, “baskıdaki gibidir”, “… diye okundu”, “hareke bizimdir”; “the English”
+  is “çevirimiz”; “died:” is “Vefat:”.
+
+## Choices added in the ṭabaqāt round (Nuzhat al-alibbāʾ, entries 1–33, preface, introduction, places)
+
+- Formulas: “radıyallahu anh”, set off by dashes after a name (“Ali b. Ebu Talib'den –radıyallahu anh– aldı”); the
+  Commander of the Faithful “Emirü'l-mü'minin” (“ey Emirü'l-mü'minin”); “We belong to God, and to Him we return”
+  “Biz Allah'a aitiz ve O'na döneceğiz”; “God have mercy on him” “Allah ona rahmet etsin”.
+- Banū X “X-oğulları” (Kuşeyroğulları, Temimoğulları, Esedoğulları, Ümeyyeoğulları), a long name “Haris b. Ka'b
+  oğulları”. Ibn Abī X “b. Ebu X” / “b. Ebu'l-X”, as the people pages write Ali b. Ebu Talib (İbn Ebu'l-Atahiye, Said
+  b. Ebu'l-Aruba). Hasan-ı Basri, İmruülkays, Ka'bü'l-Ahbar, Ziyad b. Ebih, Şarki b. el-Kutami.
+- The Seven Long Poems “Yedi Uzun Kaside”; the Jāhiliyya “Cahiliye”; the red-faced people (al-ḥamrāʾ) “kızıl
+  yüzlüler”; the Testamentary Heir “Vasi”; a tutor (muʾaddib) “mürebbi”; tithe-collectors “öşür memurları”; the chief
+  judge “kadılkudat”; brother-in-law (silf) “bacanak”; Palm Sunday “Palmiye Pazarı”; the City of Peace
+  “Medinetü's-Selam”.
+- The book's places (`places`): İskenderiye, Mısır, Horasan, İsfahan, Cürcan, Harezm, Merv (for Marw and Merv), Nişabur,
+  Rey, Semerkant, Dinever, Enbar, Bağdat, Kufe; in the text also Medine, Şam (al-Shām), Dımaşk, Rusafa, Rakka, Ahvaz,
+  Save, Şiraz, Fergana, Meysan, Necid, Hicaz, Tihame.
+- Quoted Arabic in brackets in translit2's form (qtr_tl.py), in pause and without a word-initial ʿayn (ur'ura,
+  azzezna, irkatehüm); where s and ṣ give one Latin form, a bracket tells them apart (sakar ve sakar [sin ile], Ebu
+  Salih [sin ile]). Prosody: vafir bahri, asb, me'sub, müfa'aletün, mefa'ilün, fe'ulün; to scan “takti' etmek”.
+- Plain-Latin traps rephrased: kâr “kazanç”; âlâ “ne güzel”; hâlâ “yine de”; “o halde” “öyleyse”; to send word
+  “birini gönderip çağırtmak”, “bildirmek”.
+- Notes on the print: “as printed” “baskıdaki gibidir”, the index “fihrist”, handwritten marginal glosses “el yazısı
+  kenar notları”, “p.” “s.”, the people file “alimin sayfası”.

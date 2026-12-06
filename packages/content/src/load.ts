@@ -710,8 +710,9 @@ export function loadReviews(keys: Set<string>): { reviews: Reviews | null; error
  * The ṭabaqāt works (tabaqat/<id>.json; docs/tabaqat-pipeline.md): each validated against TabaqatBook, with its entries
  * numbered 1, 2, 3 … in order, ids unique, every `person` and the author a scholar page, the library entry existing,
  * every paragraph's page inside its entry's pages, every entry of an alphabetical book in a section, and the parts
- * after the entries (appendix, closing) on the pages after them. The Arabic must be Arabic and vocalised (a paragraph with few vowel
- * marks is reported), the English free of Arabic script.
+ * after the entries (appendix, closing) on the pages after them, with the notes on the readings of the preface, those
+ * parts and the closing on their pages. The Arabic must be Arabic and vocalised (a paragraph with few vowel marks is
+ * reported), the English free of Arabic script.
  */
 export function loadTabaqat(peopleSlugs: Set<string>, libraryIds: Set<string>): { books: TabaqatBook[]; errors: string[]; notes: string[] } {
   const dir = new URL("../tabaqat/", import.meta.url);
@@ -767,6 +768,22 @@ export function loadTabaqat(peopleSlugs: Set<string>, libraryIds: Set<string>): 
       });
     });
     b.closing.forEach((p, i) => checkParagraph(`closing ${i + 1}`, p, lastPage, 999));
+    // The notes on the readings of the preface, the parts after the entries and the closing: one line for each place,
+    // and a line that begins with its page ("p. 444: …") names a page of that part (or the page its last paragraph runs on to).
+    const checkNotes = (where: string, text: string | undefined, ps: { page: string }[]) => {
+      if (text === undefined) return;
+      if (ps.length === 0) { errors.push(`${label} ${where}: notes, but no paragraphs`); return; }
+      const lo = Number(ps[0].page);
+      const hi = Math.max(...ps.map((p) => Number(p.page))) + 1;
+      text.split("\n").forEach((line, i) => {
+        if (!line.trim()) errors.push(`${label} ${where} line ${i + 1}: empty`);
+        const page = /^pp?\. (\d{1,3})/.exec(line)?.[1];
+        if (page && (Number(page) < lo || Number(page) > hi)) errors.push(`${label} ${where} line ${i + 1}: page ${page} is outside ${lo}–${hi}`);
+      });
+    };
+    checkNotes("prefaceNotes", b.prefaceNotes, b.preface);
+    b.appendix.forEach((a) => checkNotes(`appendix ${a.id} notes`, a.notes, a.paragraphs));
+    checkNotes("closingNotes", b.closingNotes, b.closing);
     if (b.edition.pageUrl && !b.edition.pageUrl.includes("{leaf}")) errors.push(`${label}: edition.pageUrl has no {leaf}`);
     const linked = b.entries.filter((e) => e.person).length;
     notes.push(`ṭabaqāt ${b.id}: ${b.entries.length} entries, ${linked} tied to a scholar page`);
@@ -779,8 +796,9 @@ export function loadTabaqat(peopleSlugs: Set<string>, libraryIds: Set<string>): 
  * The translations of the ṭabaqāt books (i18n/<code>/tabaqat/<book>.json, schema TabaqatTranslation;
  * docs/tabaqat-pipeline.md, "Translating the ṭabaqāt"): a file may hold any part of its book (a translator delivers in
  * parts; the rest stays in English), but every part it holds must be a part of the book with as many paragraphs as the
- * English, and every city in `places` one the book names. Arabic holds no paragraphs: an Arabic page shows the print.
- * `notes` says per book and language how far it is. `root` is the i18n folder (another one in the tests).
+ * English (and the notes on a part's readings as many lines), and every city in `places` one the book names. Arabic
+ * holds no paragraphs: an Arabic page shows the print. `notes` says per book and language how far it is. `root` is the
+ * i18n folder (another one in the tests).
  */
 export function loadTabaqatTranslations(books: TabaqatBook[], codes: readonly string[], root = new URL("../i18n/", import.meta.url)): { translations: Record<string, Record<string, TabaqatTranslation>>; errors: string[]; notes: string[] } {
   const translations: Record<string, Record<string, TabaqatTranslation>> = {};
@@ -803,9 +821,19 @@ export function loadTabaqatTranslations(books: TabaqatBook[], codes: readonly st
         if (english.length === 0) errors.push(`${name} ${where}: the book has none`);
         else if (mine.length !== english.length) errors.push(`${name} ${where}: ${mine.length} paragraph${mine.length === 1 ? "" : "s"}, the English has ${english.length}`);
       };
+      // The notes on the readings of the preface, a part after the entries and the closing: one line for each line of the English.
+      const lines = (where: string, mine: string | undefined, english: string | undefined) => {
+        if (mine === undefined) return;
+        const n = mine.split("\n").length;
+        const m = english?.split("\n").length ?? 0;
+        if (!english) errors.push(`${name} ${where}: the book has none`);
+        else if (n !== m) errors.push(`${name} ${where}: ${n} line${n === 1 ? "" : "s"}, the English has ${m}`);
+      };
       count("introduction", t.introduction, book.introduction);
       count("preface", t.preface, book.preface);
+      lines("prefaceNotes", t.prefaceNotes, book.prefaceNotes);
       count("closing", t.closing, book.closing);
+      lines("closingNotes", t.closingNotes, book.closingNotes);
       for (const [id, te] of Object.entries(t.entries)) {
         const e = book.entries.find((x) => x.id === id);
         if (!e) errors.push(`${name}: no entry "${id}" in ${book.id}`);
@@ -814,11 +842,14 @@ export function loadTabaqatTranslations(books: TabaqatBook[], codes: readonly st
       for (const [id, ta] of Object.entries(t.appendix)) {
         const a = book.appendix.find((x) => x.id === id);
         if (!a) errors.push(`${name}: no part "${id}" after the entries of ${book.id}`);
-        else count(`appendix ${id}`, ta.paragraphs, a.paragraphs);
+        else {
+          count(`appendix ${id}`, ta.paragraphs, a.paragraphs);
+          lines(`appendix ${id} notes`, ta.notes, a.notes);
+        }
       }
       const cities = new Set(book.entries.map((e) => e.place).filter(Boolean));
       for (const p of Object.keys(t.places)) if (!cities.has(p)) errors.push(`${name} places: "${p}" is not the place of any entry`);
-      if (code === TABAQAT_ORIGINAL && (t.preface || t.closing || Object.keys(t.entries).length || Object.keys(t.appendix).length))
+      if (code === TABAQAT_ORIGINAL && (t.preface || t.prefaceNotes || t.closing || t.closingNotes || Object.keys(t.entries).length || Object.keys(t.appendix).length))
         errors.push(`${name}: the Arabic is the print's own text and is not translated (an Arabic file holds only introduction and places)`);
       const done = Object.keys(t.entries).length;
       notes.push(`ṭabaqāt ${book.id} ${code}: ${done} of ${book.entries.length} entries translated`);

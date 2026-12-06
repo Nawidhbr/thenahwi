@@ -81,6 +81,12 @@ above hold, with these differences:
   merges with `staging/bughya/_merge.py` (renumbering, the Common Era years, stable ids in `ids.json`, scholar ties in
   `person.json`), which writes `tabaqat/bughya.json`. Chunk 18 holds the lists after the entries and chunk 19 the
   chapter of hadiths and the closing, both as `appendix` (schema `TabaqatAppendix`).
+- **The notes outside the entries (6 December):** since the scan check the Arabic is written as the print has it,
+  misprints included, the English keeps the intended reading, and the notes say what the print reads. The preface, the
+  parts after the entries and the closing have such notes too, as an entry's: `prefaceNotes` and `closingNotes` on the
+  book, `notes` on a part, one line for each place ("p. 444: the print reads «…»; read …"), separated by `\n`; a line
+  that begins with its page must name a page of its part (`loadTabaqat`). Shown in a fold under the paragraphs, as on an
+  entry's page (`TabaqatParagraphs`, `notes`).
 
 # Translating the ṭabaqāt (from 6 December 2026)
 
@@ -96,13 +102,15 @@ schema `TabaqatTranslation` in `src/schema.ts`, checked by `loadTabaqatTranslati
 ```json
 {
   "preface": ["…the first paragraph of the preface…", "…the second…"],
+  "prefaceNotes": "…the first line of the notes…\n…the second…",
   "entries": {
     "abu-al-aswad": { "paragraphs": ["…", "…", "…"], "notes": "…" },
     "anbasa-al-fil": { "paragraphs": ["…", "…", "…", "…"] }
   },
   "places": { "Baghdad": "Bagdad", "Egypt": "Egypte" },
-  "appendix": { "kuna": { "title": "…our heading of the part…", "paragraphs": ["…"] } },
+  "appendix": { "kuna": { "title": "…our heading of the part…", "paragraphs": ["…"], "notes": "…\n…" } },
   "closing": ["…"],
+  "closingNotes": "…",
   "introduction": ["…our introduction to the book…"]
 }
 ```
@@ -112,11 +120,15 @@ schema `TabaqatTranslation` in `src/schema.ts`, checked by `loadTabaqatTranslati
   notes on the reading; shown in English while absent), `place` (only where `places` does not give it), `name` (only in
   a language whose glossary gives names a form of their own: tr, ru, ur, fa; else the transliteration stays).
 - **The book's other parts**: `preface` and `closing` (the author's), `appendix` (the parts after the entries, by id,
-  each with its `title`, our heading, and its paragraphs), `introduction` (ours, on the book's page).
+  each with its `title`, our heading, and its paragraphs), `introduction` (ours, on the book's page). Optional, as an
+  entry's `notes`: `prefaceNotes`, `closingNotes` and a part's `notes`, the notes on the print's readings, only where
+  the book has them; they hold one line for each place, separated by `\n`, and the translation keeps the lines (as many
+  as the English, each the translation of its line; "p. 444" as the language writes a page).
 - **`places`**: the cities of the entries (`place`, as the rows and the entry's facts show them), once for the whole
   book: the English name as the book has it → the language's. A city the language writes the same needs no line.
-- Every part present must be complete: as many paragraphs as the English, no empty string. A count that does not match,
-  an id that is not in the book or a city it does not name is an error of the build (`npm run validate`).
+- Every part present must be complete: as many paragraphs as the English (and notes as many lines), no empty string. A
+  count that does not match, notes where the book has none, an id that is not in the book or a city it does not name is
+  an error of the build (`npm run validate`).
 - An Arabic file (`i18n/ar/tabaqat/<book>.json`) holds only `introduction` and `places`.
 
 ## Partial delivery

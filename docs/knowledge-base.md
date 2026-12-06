@@ -95,7 +95,10 @@ pipeline is in `docs/news.md`.
     in the aside lead back to its row in its section (`entryInList`, `#e-<id>`). The parts after the entries (`appendix`:
     the lists of kunyas, nicknames and nisbas, of names shared and names written alike, and the chapter of hadiths, some
     830 KB of the page's HTML) each have a page too, `/tabaqat/bughya/appendix/<id>/` (`[book]/appendix/[part].astro`;
-    the old `#kuna` … lead there), listed on the book's page under "After the entries"; the author's closing stays a fold. Because it is so large, its **entry
+    the old `#kuna` … lead there), listed on the book's page under "After the entries"; the author's closing stays a fold.
+    The notes on the print's readings of a part (`notes`), of the preface (`prefaceNotes`) and of the closing
+    (`closingNotes`), one line for each place, follow their paragraphs in a fold as an entry's notes do (`TabaqatParagraphs`
+    with `notes`; in English until translated). Because it is so large, its **entry
     pages are built only in English, in Arabic and in the languages an entry is translated into** (`entryLanguages:
     "en"`, `entryLocale`): the other languages show the book's page, link to the English entries (`entryHref`, the
     rows, the search's `entries.json`), and their language menu leads from an entry to its row in their section page

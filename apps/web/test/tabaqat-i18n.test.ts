@@ -18,8 +18,9 @@ const book = {
   id: "demo",
   introduction: ["Our introduction."],
   preface: [par("2", "The preface.")],
+  prefaceNotes: "p. 2: the print reads «ابو»; read أبو.\np. 2: a second place.",
   closing: [],
-  appendix: [{ id: "kuna", title: "الْكُنَى", en: "The kunyas", paragraphs: [par("9", "A list."), par("9", "More of it.")] }],
+  appendix: [{ id: "kuna", title: "الْكُنَى", en: "The kunyas", paragraphs: [par("9", "A list."), par("9", "More of it.")], notes: "p. 9: the print reads «ابن»." }],
   entries: [
     { n: 1, id: "first", name: "First", heading: "الْأَوَّلُ", pages: "3", place: "Baghdad", paragraphs: [par("3", "One."), par("3", "Two.")] },
     { n: 2, id: "second", name: "Second", heading: "الثَّانِي", pages: "4", place: "Basra", paragraphs: [par("4", "Three.")] },
@@ -59,6 +60,14 @@ describe("the translation files", () => {
     ]);
     expect(load("id", {}, "other.json").errors[0]).toMatch(/no ṭabaqāt book "other"/);
   });
+  it("take the notes on the readings line for line, and only where the book has them", () => {
+    expect(load("fa", { prefaceNotes: "ص. ۲: یک.\nص. ۲: دو.", appendix: { kuna: { title: "کنیه‌ها", paragraphs: ["فهرست.", "بیشتر."], notes: "ص. ۹: یک." } } }).errors).toEqual([]);
+    expect(load("fa", { prefaceNotes: "ص. ۲: یک.", closingNotes: "ص. ۳: یک.", appendix: { kuna: { title: "کنیه‌ها", paragraphs: ["فهرست.", "بیشتر."], notes: "ص. ۹: یک.\nص. ۹: دو." } } }).errors).toEqual([
+      "i18n/fa/tabaqat/demo.json prefaceNotes: 1 line, the English has 2",
+      "i18n/fa/tabaqat/demo.json closingNotes: the book has none",
+      "i18n/fa/tabaqat/demo.json appendix kuna notes: 2 lines, the English has 1",
+    ]);
+  });
   it("refuse empty strings and unknown fields", () => {
     expect(load("ru", { entries: { second: { paragraphs: ["  "] } } }).errors[0]).toMatch(/entries\.second\.paragraphs\.0/);
     expect(load("ur", { entries: { second: { paragraphs: ["تین"], en: "x" } } }).errors[0]).toMatch(/entries\.second/);
@@ -66,6 +75,9 @@ describe("the translation files", () => {
   it("translate nothing of the print into Arabic, only our introduction and the cities", () => {
     expect(load("ar", { introduction: ["مقدمتنا."], places: { Basra: "البصرة" } }).errors).toEqual([]);
     expect(load("ar", { entries: { second: { paragraphs: ["ثلاثة"] } } }).errors).toEqual([
+      "i18n/ar/tabaqat/demo.json: the Arabic is the print's own text and is not translated (an Arabic file holds only introduction and places)",
+    ]);
+    expect(load("ar", { prefaceNotes: "ص ٢: واحد.\nص ٢: اثنان." }).errors).toEqual([
       "i18n/ar/tabaqat/demo.json: the Arabic is the print's own text and is not translated (an Arabic file holds only introduction and places)",
     ]);
   });

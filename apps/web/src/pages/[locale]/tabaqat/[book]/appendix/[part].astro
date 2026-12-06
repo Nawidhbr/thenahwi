@@ -15,7 +15,7 @@ import copyTextScript from "../../../../../scripts/copy-text.js?url";
  * nicknames and nisbas, of names shared and names written alike, and its chapter of hadiths), each on a page of its
  * own: together they were most of the book page's weight. The Arabic paragraph by paragraph with the translation in the
  * reader's language where the part is translated, else our English, and in Arabic the print alone, as on an entry's
- * page; the parts before and after.
+ * page; the notes on the print's readings in a fold, as an entry's; the parts before and after.
  */
 export function getStaticPaths() {
   return LIVE_LOCALES.flatMap((locale) =>
@@ -56,7 +56,7 @@ const description = fmt(alone ? T.bughya.appendixDescriptionArabic : part.lang ?
   </KbHero>
 
   <div class="atlas-wrap tb-appendix-page">
-    <TabaqatParagraphs book={book} paragraphs={part.paragraphs} locale={locale} />
+    <TabaqatParagraphs book={book} paragraphs={part.paragraphs} locale={locale} notes={part.notes} notesLang={part.notesLang} />
     <nav class="tb-pager" aria-label={T.bughya.appendix}>
       {prev ? (
         <a class="tb-pager-prev" href={appendixHref(locale, book, prev.id)}>

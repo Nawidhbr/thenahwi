@@ -277,7 +277,8 @@ export function tabaqatEntriesOf(slug: string): { book: TabaqatBook; entry: Taba
 export type TabaqatParagraphIn = TabaqatParagraph & { lang?: string };
 /** An entry in a language: `lang` is set when its paragraphs are translated, `notesLang` when its notes are. */
 export type TabaqatEntryIn = Omit<TabaqatEntry, "paragraphs"> & { paragraphs: TabaqatParagraphIn[]; lang?: string; notesLang?: string };
-export type TabaqatAppendixIn = TabaqatBook["appendix"][number] & { paragraphs: TabaqatParagraphIn[]; lang?: string };
+/** A part after the entries in a language: `lang` as an entry's, `notesLang` when its notes are translated. */
+export type TabaqatAppendixIn = TabaqatBook["appendix"][number] & { paragraphs: TabaqatParagraphIn[]; lang?: string; notesLang?: string };
 export type TabaqatBookIn = Omit<TabaqatBook, "entries" | "appendix" | "preface" | "closing"> & {
   entries: TabaqatEntryIn[];
   appendix: TabaqatAppendixIn[];
@@ -285,6 +286,9 @@ export type TabaqatBookIn = Omit<TabaqatBook, "entries" | "appendix" | "preface"
   closing: TabaqatParagraphIn[];
   /** The language of the introduction shown ("en" until it is translated). */
   introLang: string;
+  /** The language of the notes on the preface's and the closing's readings, where translated (else English). */
+  prefaceNotesLang?: string;
+  closingNotesLang?: string;
 };
 
 let tabaqatI18n: Record<string, Record<string, TabaqatTranslation>> | undefined;
@@ -318,7 +322,8 @@ const inCache = new WeakMap<TabaqatBook, Map<string, TabaqatBookIn>>();
  * A ṭabaqāt book in a language, laid over the English as primerIn does: each translated paragraph's `en` holds the
  * translation and `lang` its language; a translated entry also its name (where the language has its own forms), its
  * city and its notes; the cities of the other entries from the book's `places`; the introduction, preface, closing and
- * parts after the entries where translated. Everything else stays as it is: the Arabic, the pages, the ids, the numbers.
+ * parts after the entries (and the notes on their readings) where translated. Everything else stays as it is: the
+ * Arabic, the pages, the ids, the numbers.
  */
 export function tabaqatIn(b: TabaqatBook, code = "en"): TabaqatBookIn {
   let byCode = inCache.get(b);
@@ -334,9 +339,12 @@ export function tabaqatIn(b: TabaqatBook, code = "en"): TabaqatBookIn {
     introLang: t?.introduction ? code : "en",
     preface: pars(b.preface, t?.preface),
     closing: pars(b.closing, t?.closing),
+    // The notes on the readings, where translated (else the English stays).
+    ...(t?.prefaceNotes ? { prefaceNotes: t.prefaceNotes, prefaceNotesLang: code } : {}),
+    ...(t?.closingNotes ? { closingNotes: t.closingNotes, closingNotesLang: code } : {}),
     appendix: b.appendix.map((a) => {
       const ta = t?.appendix[a.id];
-      return ta ? { ...a, en: ta.title, paragraphs: pars(a.paragraphs, ta.paragraphs), lang: code } : a;
+      return ta ? { ...a, en: ta.title, notes: ta.notes ?? a.notes, paragraphs: pars(a.paragraphs, ta.paragraphs), lang: code, ...(ta.notes ? { notesLang: code } : {}) } : a;
     }),
     entries: b.entries.map((e) => {
       const te = t?.entries[e.id];

@@ -363,3 +363,29 @@ follows the English source list, `packages/content/i18n/GLOSSARY.md`.
   (Каир)»): Каир, Калькутта, Кембридж, Константинополь, Канпур, Лакхнау.
 - Level 0 (6 December 2026, interface translator): the stage Introduction «Введение» («Уровень 0 · Введение»), in prose
   «„аль-Мабади“ — введение (уровень 0)»; "Before the madrasa" «Перед медресе».
+- Nuzhat al-alibbāʾ (tabaqat, 6 December 2026, part 3): "As for X:" «Что же касается X, то …»; "the grammarian" after a
+  name «грамматист» (ан-Нахви only in the `name`); "took from" «учился у», "took it from" (the chain of the last entry)
+  «перенял её от»; "transmitted from him" «от него передавал»; thiqa «надёжный»; "the ḥadīth scholars" «мухаддисы»; "man
+  of letters" «литератор», "lexicographer" «лексикограф»; the muqriʾ «учитель чтения Корана», the Qurʾān reader «чтец
+  Корана»; "in the caliphate of" «в халифат …»; the months in lower case, Рамадан capitalised (мухаррам, сафар, раби
+  аль-авваль, раби аль-ахир, джумада аль-уля, джумада аль-ахира, раджаб, шаабан, шавваль, зу-ль-када, зу-ль-хиджа);
+  "Q 53:50" «[Коран 53:50]»; "by licence" (ijāza) «по разрешению»; the notes: "Heading in the margin" «Заголовок на
+  полях», "as printed" «так в издании», (sic) «(так!)», "died:" «Дата смерти:», "the English" «перевод».
+- Nuzhat al-alibbāʾ (tabaqat, 6 December 2026, part 1: entries 1–33, preface, introduction, places): the title
+  «Нузхат аль-алибба фи табакат аль-удаба» («Услада проницательных: о поколениях литераторов»); "Commander of the
+  Faithful" «повелитель правоверных»; "governor" (amīr, wālī) «наместник»; "God, exalted is He" «Аллах Всевышний»,
+  "mighty and majestic is He" «Могуч Он и Велик»; «мир ему», «да будет доволен им Аллах», «да благословит его Аллах и
+  приветствует», «да помилует его Аллах»; kunya «кунья»; a scholar's ṣāḥib "companion" «спутник» («сподвижник» only for
+  the Companions); Basran / Kufan «басриец / куфиец»; "the lexicon" «лексика»; al-ʿarabiyya «арабийя»; "prosody"
+  «стихотворные размеры» («аруд» where the English names ʿarūḍ); "letters" (adab) «словесность»; Sībawayh's Book
+  «„аль-Китаб“ Сибавейхи» throughout; ibn Abī «ибн Аби» (Али ибн Аби Талиб), by the script; Najd «Неджд», Kisrā «Кисра».
+  Where Cyrillic loses a distinction the story turns on (masaḥa / maṣaḥa, Abū Ṣāliḥ / Sāliḥ), the letters are named
+  «через син / через сад», as the Arabic says بالسين / بالصاد; jadhaʿ / jadiʿ «джазаъ / джадиъ», the final ʿayn kept by
+  hand so that «джаза» (jazāʾ) is not matched. The cities of the entries: Александрия, Багдад, Басра, Динавар, Египет,
+  Исфахан, Джурджан, Хорасан, Хорезм, Куфа, Мерв (Marw and Merv), Нишапур, Рей, Самарканд, Анбар.
+- Nuzhat al-alibbāʾ (tabaqat, 6 December 2026, part 2: entries 34–99, following parts 1 and 3 above): "Arabic" «арабский
+  язык» (the ʿarabiyya «арабийя»); the dhimmī «зимми»; the Magians «маджусы»; the miḥna «михна»; "mighty and glorious /
+  majestic" «Могуч Он и Велик»; the caliphs' titles undeclined («в халифат аль-Мутасима би-ллах», «аль-Мутаваккилю
+  аля-ллах»); in the grammar anecdotes "nominative / accusative / genitive / jussive / subjunctive" «рафъ / насб / джарр /
+  джазм / насб» (the rule above); names: Шуба (Shuʿba, as the people page), Кааб (Kaʿb, like Саадан), Ибн аль-Хаййат,
+  Хамдавейх, Рахавейх (-awayh as -авейх).
