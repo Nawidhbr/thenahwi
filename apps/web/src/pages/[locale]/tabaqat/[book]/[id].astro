@@ -1,12 +1,13 @@
 ---
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import TabaqatParagraphs from "../../../../components/TabaqatParagraphs.astro";
-import type { TabaqatBook, TabaqatEntry } from "@nahwi/content";
+import type { TabaqatBookIn, TabaqatEntryIn } from "@nahwi/content";
+import { SITE } from "../../../../config/site";
 import { dirOf, fmt, LIVE_LOCALES, t } from "../../../../i18n";
 import { placeName } from "../../../../lib/localize";
 import { kbPath, scholarPhoto, shortName } from "../../../../lib/kb";
 import { breadcrumbs, tabaqatChapter } from "../../../../lib/structured-data";
-import { BOOK_PHOTO, bookText, ltrRun, entryDied, entryHref, entryInList, entryPerson, entryPlace, firstPage, scanHref, sectionHref, sectionOf, tabaqatBooks, tabaqatEntriesFor } from "../../../../lib/tabaqat";
+import { arabicAlone, BOOK_PHOTO, bookText, ltrRun, entryDied, entryHref, entryInList, entryLocale, entryPerson, entryPlace, firstPage, scanHref, sectionHref, sectionOf, tabaqatBooks, tabaqatEntriesFor } from "../../../../lib/tabaqat";
 
 import copyTextScript from "../../../../scripts/copy-text.js?url";
 /**
@@ -14,20 +15,24 @@ import copyTextScript from "../../../../scripts/copy-text.js?url";
  * name and the Arabic heading; the Arabic of the print paragraph by paragraph under an ink rule, each with its page
  * (linked to the scan) and our English; the notes on doubtful readings; the entries before and after. At the side: the
  * facts (died, place, pages of the print, section), the scholar's page, his entry in the other book, and a word on the
- * print. A book with `entryLanguages: "en"` (the Bughya, until it is translated) has its entry pages in English only.
+ * print. In a language the entry is translated into (i18n/<code>/tabaqat/<book>.json) its translation stands under the
+ * Arabic, else our English; in Arabic the print's Arabic stands alone, with a link to the English page (decisions
+ * 2026-12-06). The note on the print says whose text is shown. A book with `entryLanguages: "en"` (the Bughya) has an
+ * entry's page only in English, Arabic and the languages it is translated into (`entryLocale`); the others link to the
+ * English page.
  */
 export function getStaticPaths() {
-  return tabaqatBooks().flatMap((book) =>
-    (book.entryLanguages === "en" ? ["en"] : LIVE_LOCALES).flatMap((locale) =>
-      book.entries.map((entry, i) => ({ params: { locale, book: book.id, id: entry.id }, props: { book, entry, prev: book.entries[i - 1], next: book.entries[i + 1] } })),
+  return LIVE_LOCALES.flatMap((locale) =>
+    tabaqatBooks(locale).flatMap((book) =>
+      book.entries.flatMap((entry, i) => (entryLocale(book, locale, entry) === locale ? [{ params: { locale, book: book.id, id: entry.id }, props: { book, entry, prev: book.entries[i - 1], next: book.entries[i + 1] } }] : [])),
     ),
   );
 }
 interface Props {
-  book: TabaqatBook;
-  entry: TabaqatEntry;
-  prev?: TabaqatEntry;
-  next?: TabaqatEntry;
+  book: TabaqatBookIn;
+  entry: TabaqatEntryIn;
+  prev?: TabaqatEntryIn;
+  next?: TabaqatEntryIn;
 }
 const { locale } = Astro.params as { locale: string };
 const { book, entry: e, prev, next } = Astro.props;
@@ -40,16 +45,30 @@ const person = entryPerson(e, locale);
 const died = entryDied(e, person);
 const place = entryPlace(e, person);
 const path = kbPath.tabaqat(locale, book.id, e.id);
-// The title names the man and the book; a long name goes alone.
-const withBook = fmt(B.entryTitle, { name: e.name });
-const title = withBook.length <= 65 ? withBook : e.name;
-const description = fmt(B.entryDescription, { name: e.name, died: died ? fmt(T.diedIn, { died }) : "", n: e.n });
+// Whose text stands under the Arabic: none in Arabic (the print alone), the reader's language where the entry is
+// translated, else our English.
+const alone = arabicAlone(locale);
+const own = !!e.lang;
+// The title names the man and the book; a long name goes alone. An Arabic page names him as the print heads him.
+const name = alone ? e.heading : e.name;
+const withBook = fmt(B.entryTitle, { name });
+const title = withBook.length <= 65 ? withBook : name;
+const diedText = died ? fmt(T.diedIn, { died }) : "";
+const ed = book.edition;
+const description = alone
+  ? fmt(T.entryDescriptionArabic, { name, died: diedText, book: book.arabicTitle, n: e.n, place: placeName(ed.place, locale), year: ed.year })
+  : own
+    ? fmt(T.entryDescriptionTranslated, { name, died: diedText, book: book.short ?? book.title, author: book.author, n: e.n, place: placeName(ed.place, locale), year: ed.year })
+    : fmt(B.entryDescription, { name, died: diedText, n: e.n });
+const textNote = alone ? T.printNoteArabic : own ? T.printNoteTranslated : T.printNote;
+// The notes on the reading, in English until translated.
+const notesLang = e.notesLang ?? "en";
+const away = (href: string) => (href.startsWith(`/${locale}/`) ? undefined : "en");
 const photo = person ? scholarPhoto(person) : BOOK_PHOTO[book.id] ?? BOOK_PHOTO.nuzhat;
 // His entries in the other ṭabaqāt books, through his scholar page.
 const others = person ? tabaqatEntriesFor(person.slug, locale).filter((x) => x.book.id !== book.id) : [];
 // The section of an alphabetical book, with its own page.
 const section = sectionOf(book, e);
-const ed = book.edition;
 ---
 
 <BaseLayout image={photo} title={title} description={description} path={path.slice(locale.length + 1)} locale={locale} bleed langFallback={section ? entryInList(book, e, locale).slice(locale.length + 1) : undefined} jsonLd={[tabaqatChapter(book, e, locale, description), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: book.title, path: kbPath.tabaqat(locale, book.id) }, { name: e.name, path }])]}>
@@ -67,26 +86,35 @@ const ed = book.edition;
         )}
       </p>
       <p class="tb-entry-k"><a href={entryInList(book, e, locale)}>{fmt(T.entryOf, { n: num(e.n), m: num(book.entries.length) })}</a></p>
-      <h1>{e.name}</h1>
-      <p class="kufi tb-entry-ar" lang="ar">{e.heading}</p>
+      {alone ? (
+        <>
+          <h1 class="tb-entry-h-ar">{e.heading}</h1>
+          <p class="tb-entry-tr">{e.name}</p>
+        </>
+      ) : (
+        <>
+          <h1>{e.name}</h1>
+          <p class="kufi tb-entry-ar" lang="ar">{e.heading}</p>
+        </>
+      )}
 
       <TabaqatParagraphs book={book} paragraphs={e.paragraphs} locale={locale} />
       {e.notes && (
         <details class="tb-notes">
           <summary>{T.notes}</summary>
-          <p>{e.notes}</p>
+          <p lang={notesLang === locale ? undefined : notesLang} dir={notesLang === locale || !rtl ? undefined : "ltr"}>{e.notes}</p>
         </details>
       )}
 
       <nav class="tb-pager" aria-label={book.short ?? book.title}>
         {prev ? (
-          <a class="tb-pager-prev" href={entryHref(book, prev, locale)}>
+          <a class="tb-pager-prev" href={entryHref(book, prev, locale)} hreflang={away(entryHref(book, prev, locale))}>
             <span class="tb-pager-label">{rtl ? "→" : "←"} {T.prev}</span>
             <span class="tb-pager-name">{prev.name}</span>
           </a>
         ) : <span />}
         {next && (
-          <a class="tb-pager-next" href={entryHref(book, next, locale)}>
+          <a class="tb-pager-next" href={entryHref(book, next, locale)} hreflang={away(entryHref(book, next, locale))}>
             <span class="tb-pager-label">{T.next} {rtl ? "←" : "→"}</span>
             <span class="tb-pager-name">{next.name}</span>
           </a>
@@ -117,7 +145,13 @@ const ed = book.edition;
           <span class="kufi" lang="ar">{x.book.arabicTitle}</span>
         </a>
       ))}
-      <p class="tb-print-note">{fmt(T.printNote, { place: placeName(ed.place, locale), year: ed.year })}</p>
+      {alone && (
+        <a class="link-card" href={kbPath.tabaqat("en", book.id, e.id)} hreflang="en">
+          <span class="kicker" lang="en">{SITE.languages.find((l) => l.code === "en")?.name}</span>
+          <span class="link-card-title">{T.withEnglish} {rtl ? "←" : "→"}</span>
+        </a>
+      )}
+      <p class="tb-print-note">{fmt(textNote, { place: placeName(ed.place, locale), year: ed.year })}</p>
       <p class="tb-print-note"><a href={kbPath.tabaqat(locale, book.id)}>{T.all}</a> · {fmt(T.count, { n: num(book.entries.length) })}</p>
     </aside>
   </div>

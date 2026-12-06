@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { live } from "./flags";
 
 // The Bughya (2,205 entries) is too long for one page: its page has the index of its sections and a search of all the
 // entries (scripts/tabaqat-search.js, reading entries.json); each section has its own page; every entry keeps its own
@@ -50,4 +51,52 @@ test("a section lists its entries with a filter, and an entry leads back to its 
   await page.click(".tb-entry-k a");
   await expect(page).toHaveURL(/\/en\/tabaqat\/bughya\/section\/1\/#e-ibn-malik$/);
   await expect(page.locator("#e-ibn-malik")).toBeVisible();
+});
+
+// The ṭabaqāt in the other languages (i18n/<code>/tabaqat/<book>.json; docs/tabaqat-pipeline.md, "Translating the
+// ṭabaqāt"): a translated entry shows its translation under the Arabic, an untranslated one our English, and an Arabic
+// page the print's Arabic alone (decisions 2026-12-06). The Dutch sample: the Nuzha's preface and first two entries.
+test("a translated Nuzha entry shows Dutch on /nl/ and English on /fr/", async ({ page }) => {
+  test.skip(!live("nl") || !live("fr"), "Dutch or French is not live in this build");
+  await page.goto("/nl/tabaqat/nuzhat/abu-al-aswad/");
+  const nl = page.locator(".tb-par .tb-en");
+  await expect(nl.first()).toContainText("Leider der Gelovigen");
+  await expect(nl.first()).not.toHaveAttribute("lang", /.+/);
+  await expect(page.locator(".tb-par .tb-en[lang='en']")).toHaveCount(0);
+  await expect(page.locator(".tb-par .tb-ar").first()).toBeVisible();
+  await expect(page.locator("link[rel='canonical']")).toHaveAttribute("href", /\/nl\/tabaqat\/nuzhat\/abu-al-aswad\/$/);
+  await expect(page.locator("link[rel='alternate'][hreflang='nl']")).toHaveCount(1);
+
+  await page.goto("/fr/tabaqat/nuzhat/abu-al-aswad/");
+  const fr = page.locator(".tb-par .tb-en").first();
+  await expect(fr).toContainText("Commander of the Faithful");
+  await expect(fr).toHaveAttribute("lang", "en");
+  await expect(page.locator("link[rel='canonical']")).toHaveAttribute("href", /\/en\/tabaqat\/nuzhat\/abu-al-aswad\/$/);
+
+  // An entry not yet translated stays in English on the Dutch page too.
+  await page.goto("/nl/tabaqat/nuzhat/ibn-abi-ishaq/");
+  await expect(page.locator(".tb-par .tb-en").first()).toHaveAttribute("lang", "en");
+});
+
+test("an Arabic entry shows the print alone and links to our English", async ({ page }) => {
+  test.skip(!live("ar"), "Arabic is not live in this build");
+  await page.goto("/ar/tabaqat/nuzhat/abu-al-aswad/");
+  await expect(page.locator("h1")).toContainText("أَبُو الْأَسْوَدِ");
+  await expect(page.locator(".tb-par .tb-ar").first()).toBeVisible();
+  await expect(page.locator(".tb-par .tb-en")).toHaveCount(0);
+  await expect(page.locator(".tb-entry-aside a[href='/en/tabaqat/nuzhat/abu-al-aswad/']")).toHaveCount(1);
+  // The Bughya's entries are built in Arabic too; in Dutch only those translated, the others lead to the English.
+  const res = await page.goto("/ar/tabaqat/bughya/ibn-malik/");
+  expect(res?.status()).toBe(200);
+  await expect(page.locator(".tb-par .tb-en")).toHaveCount(0);
+});
+
+test("an untranslated Bughya entry leads other languages to the English, and its menu to their section", async ({ page }) => {
+  test.skip(!live("nl"), "Dutch is not live in this build");
+  await page.goto("/nl/tabaqat/bughya/section/1/");
+  await expect(page.locator("#e-ibn-malik a")).toHaveAttribute("href", "/en/tabaqat/bughya/ibn-malik/");
+  await expect(page.locator("#e-ibn-malik a")).toHaveAttribute("hreflang", "en");
+  await page.goto("/en/tabaqat/bughya/ibn-malik/");
+  await expect(page.locator("a[hreflang='nl'][lang='nl']").first()).toHaveAttribute("href", "/nl/tabaqat/bughya/section/1/#e-ibn-malik");
+  if (live("ar")) await expect(page.locator("a[hreflang='ar'][lang='ar']").first()).toHaveAttribute("href", "/ar/tabaqat/bughya/ibn-malik/");
 });

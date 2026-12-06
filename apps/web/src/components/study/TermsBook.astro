@@ -1,7 +1,8 @@
 ---
 import SourceNote from "../SourceNote.astro";
 import { matnSource } from "../../lib/sources";
-import { levelPath } from "../../lib/course";
+import { introLevel } from "../../lib/course";
+import ScienceTag from "../ScienceTag.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import BookStructure from "../BookStructure.astro";
 import FoldAll from "../FoldAll.astro";
@@ -12,7 +13,10 @@ import { bookStructure } from "../../lib/structure";
 import { localTerms } from "../../lib/localize";
 import { fmt, localePaths, t } from "../../i18n";
 
-/** Level 1: al-Mabādiʾ term by term, grouped by part and chapter. */
+/**
+ * Level 0, the introduction: al-Mabādiʾ term by term, grouped by part and chapter, read before and outside every madrasa
+ * path (config/madrasas.ts INTRODUCTION); once it is passed, level 1 of every path opens.
+ */
 
 interface Props { locale: string }
 const { locale } = Astro.props;
@@ -22,7 +26,10 @@ const parts = bookStructure(terms, locale);
 const chapterCount = parts.reduce((n, p) => n + p.chapters.filter((c) => c.number > 0).length, 0);
 const first = terms[0];
 const hasText = getMatn().sections.some((s) => s.segments.length > 0);
-const own = (ui.track.levels as Record<string, { title: string; lead: string }>)["1"];
+const M = ui.madrasa;
+const label = introLevel(ui);
+const own = { title: M.intro.pageTitle, lead: M.intro.book };
+const title = locale === "ar" ? getMatn().arabicTitle : getMatn().title;
 ---
 
 <BaseLayout
@@ -31,16 +38,20 @@ const own = (ui.track.levels as Record<string, { title: string; lead: string }>)
   path="/study/mabadi/"
   locale={locale}
   wide
-  jsonLd={[course(locale, 1, (ui.track.levels as Record<string, { title: string; lead: string }>)["1"].title, (ui.track.levels as Record<string, { title: string; lead: string }>)["1"].lead, `/${locale}/study/mabadi/`, terms.length), glossary(locale), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: fmt(ui.track.trackName, { track: "1" }), path: `/${locale}/study/mabadi/` }])]}
+  jsonLd={[course(locale, 0, `${label}: ${getMatn().title}`, own.lead, `/${locale}/study/mabadi/`, terms.length), glossary(locale), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: ui.kb.nav.study, path: `/${locale}/study/` }, { name: getMatn().title, path: `/${locale}/study/mabadi/` }])]}
 >
-  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {fmt(ui.track.trackName, { track: "1" })}</p>
+  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/study/`}>{ui.kb.nav.study}</a> / {title}</p>
   <header class="track-head level-one-head">
-    <p class="level-one-ar" lang="ar">{getMatn().arabicTitle}</p>
-    <h1>{own.title}</h1>
-    <p class="lead">{own.lead}</p>
+    <div class="book-kicker-row">
+      <p class="eyebrow">{label} · {M.intro.title}</p>
+      <span class="sci-tags"><ScienceTag science="sarf" locale={locale} /><ScienceTag science="nahw" locale={locale} /></span>
+    </div>
+    {locale !== "ar" && <p class="level-one-ar" lang="ar">{getMatn().arabicTitle}</p>}
+    <h1>{title}</h1>
+    <p class="lead">{own.lead} {M.intro.lead}</p>
     <SourceNote info={matnSource(locale)} locale={locale} variant="line" />
     <div class="hero-actions">
-      {first && <a class="btn btn-red" href={`/${locale}/terms/${first.slug}/`} data-continue data-label={ui.home.continueTo}>{ui.home.start}</a>}
+      {first && <a class="btn btn-red" href={`/${locale}/terms/${first.slug}/`} data-continue data-label={ui.home.continueTo}>{M.intro.start}</a>}
       {hasText && <a class="btn btn-outline" href={`/${locale}/text/mabadi/`}>{ui.home.readText}</a>}
     </div>
     <ul class="hero-facts">
@@ -57,7 +68,8 @@ const own = (ui.track.levels as Record<string, { title: string; lead: string }>)
       <BookStructure parts={parts} locale={locale} />
     </div>
     <aside class="home-aside" aria-label={ui.home.yourStudy}>
-      <section class="card" id="continue-card" data-studied={ui.home.termsStudied} data-l2-href={levelPath(locale, 2)} data-l2-name={(ui.track.levels as Record<string, { title: string }>)["2"]?.title ?? ui.track.title} data-l2-ar="شَرْحُ الكاتِي" hidden>
+      {/* With al-Mabādiʾ passed, "Continue" leads to the study page: level 1 of the reader's path, or the choice of one. */}
+      <section class="card" id="continue-card" data-studied={ui.home.termsStudied} data-l2-href={`/${locale}/study/`} data-l2-name={M.intro.onward} data-l2-ar="" hidden>
         <p class="eyebrow">{ui.home.continue}</p>
         <p class="ar continue-ar" lang="ar" id="continue-ar"></p>
         <h2 id="continue-name"></h2>

@@ -60,13 +60,15 @@
     if (!open) { const all = b.querySelector("[data-book-all]"); all.disabled = true; all.closest(".check").hidden = true; }
   }
 
-  // The reader's own madrasa path first; the other paths after it, under their own heading.
+  // Al-Mabādiʾ (level 0, before every path) first, then the reader's own madrasa path; the other paths after it, under
+  // their own heading.
   const mine = study?.madrasa || document.documentElement.dataset.madrasa || "";
   const wrap = form.querySelector(".tikrar-paths");
+  const intro = wrap.querySelector("[data-tikrar-intro]");
   const own = mine && wrap.querySelector(`[data-tikrar-path="${CSS.escape(mine)}"]`);
   const others = wrap.querySelector(".tikrar-others-head");
   if (own) {
-    wrap.prepend(own);
+    if (intro) intro.after(own); else wrap.prepend(own);
     own.querySelector(".tikrar-path-mine").hidden = false;
     // The other paths fold away under their heading; they start open only when the reader's own path has nothing
     // passed yet and another path has.

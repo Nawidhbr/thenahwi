@@ -804,10 +804,9 @@
     }
   },
   "track": {
-    "nav": "2. seviye",
     "title": "Mebadi'den sonraki seviyeler",
     "lead": "Mebadi'den sonra medrese yolunuzun kitaplarını ders ders okuyun: metin, örnekler ve şemalarla açıklamamız ve kısa bir test.",
-    "lockedNote": "2. seviye, ilk okumanın bütün terimlerini geçtiğinizde açılır.",
+    "lockedIntro": "Bu kitap, giriş olan Mebadi'nin (0. seviye) bütün terimlerini geçtiğinizde açılır.",
     "trackName": "{track}. seviye",
     "lessons": "{n} ders",
     "lessonOf": "Ders {n} / {m}",
@@ -821,7 +820,7 @@
     "next": "Sıradaki ders:",
     "trackDone": "Bu, {track}. seviyenin son dersiydi.",
     "back": "{level}. seviyeye dön",
-    "lockBase": "2. seviye, ilk okumanın tamamından sonra açılır. Şu an bulunduğunuz yer: {name}.",
+    "lockIntro": "Bu kitap, giriş olan Mebadi'den (0. seviye) sonra açılır. Şu an bulunduğunuz yer: {name}.",
     "lockLesson": "Dersler sırayla açılır. Önce {name} dersinin testinde en az iki yıldız (10 üzerinden 6) alın.",
     "lockPage": "Dersler sırayla açılır: bir dersin testinde en az iki yıldız (10 üzerinden 6) alınca sonraki açılır.",
     "readAsTrack": "Ders ders çalış: {track}. seviye",
@@ -829,12 +828,7 @@
     "blurbs": {},
     "topics": {},
     "lockLevel": "{level}. seviye, {prev}. seviyenin bütün derslerini geçtiğinizde açılır.",
-    "levels": {
-      "1": {
-        "title": "1. seviye: Mebadi",
-        "lead": "Sarf ve nahvin temelleri, terim terim: her terim Arapçası, sade bir açıklaması ve kısa bir testiyle."
-      }
-    },
+    "levels": {},
     "theText": "Metin",
     "lessonN": "Ders {n}",
     "lockBook": "Bu kitap, {book} kitabının bütün derslerini geçtiğinizde açılır."
@@ -862,7 +856,7 @@
     "partsTitle": "İki bölüm",
     "parts": [
       "Ansiklopedi: sarf ve nahvin el kitapları ve yüzyıllara göre bir eserler kütüphanesi, onları yazan ve okutan alimler, medrese müfredatları ve dil ilimlerinden havadis.",
-      "Çalışma portalı: seviye seviye okunan ve hepsi Mebadi ile başlayan üç medrese yolu. Hint yolu Ders-i Nizami'nin Farsça ilk kitaplarıyla, Osmanlı yolu Emsile ve Birgivi ile, Kuzey Afrika yolu Acurrumiyye ile devam eder. Her ders kısa bir testle biter; onu geçtiğinizde sonraki ders açılır."
+      "Çalışma portalı: medreseden önceki giriş olan Mebadi (0. seviye), ardından seviye seviye okunan üç medrese yolu. Hint yolu Ders-i Nizami'nin Farsça ilk kitaplarıyla, Osmanlı yolu Emsile ve Birgivi ile, Kuzey Afrika yolu Acurrumiyye ile başlar. Her ders kısa bir testle biter; onu geçtiğinizde sonraki ders açılır."
     ],
     "nameTitle": "Neden bu isim",
     "nameBody": "en-Nahvi (النَّحْوِيّ) “nahivci” demektir: tabakat yazarlarının, {sibawayh}'ten {ibnHisham}'a kadar nahiv alimlerine verdiği unvan; nahivcilerin klasik biyografi sözlüklerinde, Tabakatü'n-nahviyyin'de olduğu gibi.",
@@ -937,7 +931,7 @@
         "arabic": "Arapça"
       },
       "pathsTitle": "Bir medrese yolunda çalışın",
-      "pathsLead": "{lessons} derste {books} kitap, üç medrese geleneğinin yollarında seviye seviye okunur.",
+      "pathsLead": "{lessons} derste {books} kitap: giriş olan Mebadi (0. seviye), ardından üç medrese geleneğinin yollarında seviye seviye.",
       "pathMeta": "{levels} seviye · {books} kitap",
       "tabaqatTitle": "Nahivcilerin tabakatı",
       "tabaqatLead": "Nahivcilerin iki klasik tarihi, her biri sitede eksiksiz, madde madde, ilk baskısının Arapçasıyla ve bizim İngilizce çevirimizle.",
@@ -1318,6 +1312,11 @@
       "place": "Yer",
       "scholarPage": "Alim sayfası",
       "printNote": "{year} {place} baskısının harekeli Arapçası; İngilizcesi bizim çevirimizdir. Her sayfa numarası taramanın o sayfasını açar.",
+      "printNoteTranslated": "{year} {place} baskısının harekeli Arapçası; altındaki çeviri bizimdir: Arapçadan ve İngilizcemizden yapılmış bir taslak. Her sayfa numarası taramanın o sayfasını açar.",
+      "printNoteArabic": "{year} {place} baskısının harekeli Arapçası. Her sayfa numarası taramanın o sayfasını açar.",
+      "withEnglish": "Bu madde İngilizce çevirimizle",
+      "entryDescriptionTranslated": "{book} ({author}) eserinde {name}{died} (madde {n}): {year} {place} baskısının harekeli Arapçası, bizim çevirimizle.",
+      "entryDescriptionArabic": "{book} eserinde {name}{died} (madde {n}): {year} {place} baskısının harekeli Arapçası.",
       "overview": {
         "title": "Nahivcilerin tabakatı, madde madde",
         "description": "Nahivcilerin iki klasik tarihi, eksiksiz: İbnü'l-Enbari'nin Nüzhetü'l-elibba'sı ve Süyuti'nin Buğyetü'l-vuat'ı, harekeli Arapçasıyla ve bizim İngilizce çevirimizle.",
@@ -1360,9 +1359,12 @@
         "sectionTitle": "{section}: Buğyetü'l-vuat, maddeler {from}–{to}",
         "appendixTitle": "{part}: {book}",
         "appendixDescription": "{part}, {book} ({author}) maddelerinden sonra: {year} {place} baskısının harekeli Arapçası, bizim İngilizce çevirimizle.",
+        "appendixDescriptionTranslated": "{part}, {book} ({author}) maddelerinden sonra: {year} {place} baskısının harekeli Arapçası, bizim çevirimizle.",
+        "appendixDescriptionArabic": "{part}, {book} maddelerinden sonra: {year} {place} baskısının harekeli Arapçası.",
         "sectionDescription": "Süyuti'nin Buğyetü'l-vuat'ından {section}: maddeler {from}–{to}, {n} nahivci, her biri harekeli Arapçasıyla ve bizim İngilizce çevirimizle.",
         "appendix": "Maddelerden sonra",
-        "englishOnly": "Maddeler Arapçanın yanında İngilizce açılır: sayfaları henüz bu dile çevrilmedi."
+        "englishOnly": "Maddeler Arapçanın yanında İngilizce açılır: sayfaları henüz bu dile çevrilmedi.",
+        "someTranslated": "{m} maddeden {n} tanesi bu dile çevrildi; diğerleri Arapçanın yanında İngilizce açılır."
       }
     }
   },
@@ -1420,7 +1422,17 @@
   },
   "madrasa": {
     "title": "Medresenizi seçin",
-    "lead": "Büyük medreselerin okuduğu kitapları izleyen, sarf ve nahiv boyunca seviye seviye üç yol. Üçü de Mebadi ile başlar; ondan sonra her seviyede yan yana iki kol vardır, sarf ve nahiv. Başlamak için birini seçin; istediğiniz zaman değiştirebilirsiniz ve geçtikleriniz geçilmiş kalır.",
+    "startTitle": "Mebadi ile başlayın, sonra medresenizi seçin",
+    "startLead": "Mebadi 0. seviyedir: her yoldan önce sarf ve nahve giriş. Ondan sonra, seviye seviye okunan ve sarf ile nahvin yan yana yürüdüğü üç medrese yolu gelir.",
+    "chooseLead": "Her yol, kendi medreselerinin okuduğu kitapları izler. Birini şimdi ya da Mebadi'den sonra seçin; istediğiniz zaman değiştirebilirsiniz ve geçtikleriniz geçilmiş kalır.",
+    "intro": {
+      "title": "Medreseden önce",
+      "lead": "Üç yolun hepsi için tek bir adım, bir hesapla ücretsiz: medresenizi seçmeden önce ya da seçtikten sonra okuyun. Onu geçtiğinizde her yolun 1. seviyesi açılır.",
+      "book": "Sarf ve nahvin ilk terimleri, terim terim: kelime ve çeşitleri, kök ve vezin, zamanlar, i'rab ve cümle.",
+      "start": "İlk terimle başla",
+      "pageTitle": "Mebadi: sarf ve nahvin ilk terimleri",
+      "onward": "Medrese yolunuzun 1. seviyesi"
+    },
     "choose": "Bu yolu seç",
     "chosen": "Yolunuz",
     "none": "Seviyelerini görmek için yukarıdan bir yol seçin.",
@@ -1462,73 +1474,57 @@
       "shinqiti": "Şinkit",
       "barelwi": "Bareli"
     },
-    "levels": {
+    "pathLevels": {
       "indian-1": {
-        "title": "Mebadi",
-        "arabic": "المَبَادِئ",
-        "lead": "Sarf ve nahvin temelleri, terim terim, bir hesapla ücretsiz: kelime ve çeşitleri, kök ve vezin, zamanlar, i'rab ve cümle."
-      },
-      "ottoman-1": {
-        "title": "Mebadi",
-        "arabic": "المَبَادِئ",
-        "lead": "Sarf ve nahvin temelleri, terim terim, bir hesapla ücretsiz: kelime ve çeşitleri, kök ve vezin, zamanlar, i'rab ve cümle."
-      },
-      "north-african-1": {
-        "title": "Mebadi",
-        "arabic": "المَبَادِئ",
-        "lead": "Sarf ve nahvin temelleri, terim terim, bir hesapla ücretsiz: kelime ve çeşitleri, kök ve vezin, zamanlar, i'rab ve cümle."
-      },
-      "indian-2": {
         "title": "Mizanü's-sarf ve Nahv-i Mir",
         "arabic": "مِيزَانُ الصَّرْفِ · نَحْوِ مِير",
         "lead": "Ders-i Nizami'nin ilk yılda yan yana okunan Farsça ilk kitapları: fe'ale mizanı ve fiilin vezinleri; Abdülkahir el-Cürcani'nin yüz amiliyle kelimenin çeşitleri, i'rab ve cümle."
       },
-      "indian-3": {
+      "indian-2": {
         "title": "Hidayetü'n-nahv",
         "arabic": "هِدَايَةُ النَّحْوِ",
         "lead": "Ders-i Nizami'de Kafiye'den önce okunan Arapça nahiv el kitabı: isim, fiil ve harf, i'rablarıyla, Kafiye'nin sırasıyla."
       },
-      "indian-4": {
+      "indian-3": {
         "title": "Kafiye, Molla Cami ve Şafiye",
         "arabic": "الْكَافِيَةُ · شَرْحُ جَامِي · الشَّافِيَةُ",
         "lead": "İbnü'l-Hacib'in nahiv ve sarfın zirvesi olan iki el kitabı, Kafiye üzerine Molla Cami'nin şerhiyle."
       },
-      "ottoman-2": {
+      "ottoman-1": {
         "title": "Emsile, Bina ve Maksud",
         "arabic": "الْأَمْثِلَةُ · الْبِنَاءُ · الْمَقْصُودُ",
         "lead": "Osmanlı medresesinin ilk kitapları olan Emsile, Bina ve Maksud, hepsi sarf: nasara'nın sigalarının dizilişi, fiillerin binası ve mücerred ile mezid fiilin vezinleri."
       },
-      "ottoman-3": {
+      "ottoman-2": {
         "title": "İzzi, Merah, Avamil ve İzhar",
         "arabic": "الْعِزِّيُّ · الْمَرَاحُ · الْعَوَامِلُ · الْإِظْهَارُ",
         "lead": "Sarf, mu'tel fiiller de dahil olmak üzere İzzi ve Merah ile devam eder; yanında nahiv, İmam Birgivi'nin Avamil'i ve İzhar'ı ile başlar: amiller, ma'muller ve i'rab."
       },
-      "ottoman-4": {
+      "ottoman-3": {
         "title": "Molla Cami ile Kafiye",
         "arabic": "الْكَافِيَةُ · مُلَّا جَامِي",
         "lead": "İbnü'l-Hacib'in Kafiye'si, Osmanlı medresesinde okunduğu gibi Molla Cami'nin şerhiyle."
       },
-      "north-african-2": {
+      "north-african-1": {
         "title": "Acurrumiyye",
         "arabic": "الْآجُرُّومِيَّةُ",
         "lead": "İbn Acurrum'un Mağrib'den Cava'ya ezberlenen kısa ilk nahiv kitabı: kelam, i'rab ve alametleri, fiiller, merfu, mansub ve mahfuz isimler."
       },
-      "north-african-3": {
+      "north-african-2": {
         "title": "Katrü'n-neda, İzzi ve Lamiyyetü'l-ef'al",
         "arabic": "قَطْرُ النَّدَى · الْعِزِّيُّ · لَامِيَّةُ الْأَفْعَالِ",
         "lead": "İbn Hişam'ın orta seviye nahvi, yanında Zencani'nin sarfı ve İbn Malik'in fiil üzerine manzumesi."
       },
-      "north-african-4": {
+      "north-african-3": {
         "title": "Elfiyye",
         "arabic": "الْأَلْفِيَّةُ",
         "lead": "İbn Malik'in bin beyti, yolun zirvesi."
       }
     },
     "startWith": "Başla: {name}",
-    "leadShort": "Sarf ve nahvin yan yana okunduğu, seviye seviye üç medrese yolu. Kitaplarını okumak istediğinizi seçin; istediğiniz zaman değiştirebilirsiniz ve geçtikleriniz geçilmiş kalır.",
     "change": "Yolu değiştir",
     "stages": {
-      "foundations": "Temeller",
+      "introduction": "Giriş",
       "beginner": "Başlangıç",
       "intermediate": "Orta",
       "advanced": "İleri"

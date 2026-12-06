@@ -4,9 +4,9 @@ import LevelCard from "../../../components/study/LevelCard.astro";
 import ScienceTag from "../../../components/ScienceTag.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { localTerms } from "../../../lib/localize";
-import { tracks, primers, primerLessons, primerPath, levelNumber, bookName } from "../../../lib/course";
-import { primerIn } from "@nahwi/content";
-import { MADRASAS, levelCourses, type Subject } from "../../../config/madrasas";
+import { tracks, primers, primerLessons, primerPath, levelNumber, bookName, introLevel } from "../../../lib/course";
+import { getMatn, primerIn } from "@nahwi/content";
+import { INTRODUCTION, MADRASAS, levelCourses, type Subject } from "../../../config/madrasas";
 import { PHOTOS, photoSrc } from "../../../config/photos";
 import { fmt, localePaths, t } from "../../../i18n";
 import { previews } from "../../../config/previews";
@@ -20,18 +20,19 @@ const ui = t(locale);
 const terms = localTerms(locale);
 const M = ui.madrasa;
 const photoOf = (slug: string) => PHOTOS.find((x) => x.slug === slug);
-const levelText = M.levels as Record<string, { title: string; arabic: string; lead: string }>;
+const levelText = M.pathLevels as Record<string, { title: string; arabic: string; lead: string }>;
 const pathText = M.paths as Record<string, { name: string; short: string; arabic: string; lead: string }>;
 const traditions = M.traditions as Record<string, string>;
-// Each madrasa path with its four levels (config/madrasas.ts): the first reading of the terms, primer courses,
-// books read lesson by lesson, or a book in preparation. A level whose books do not exist yet counts as in preparation.
+// First the introduction, level 0: al-Mabādiʾ's terms, read before and outside every path, open whether or not a path
+// is chosen (config/madrasas.ts INTRODUCTION). Then each madrasa path with its levels 1, 2, 3: primer courses, books
+// read lesson by lesson, or a book in preparation. A level whose books do not exist yet counts as in preparation.
 const havePrimers = primers();
 const haveTracks = tracks();
 const allPreviews = previews();
-// A level after the first has two lanes side by side, ṣarf and naḥw (config/madrasas.ts): each book is a card of its
-// own, numbered 2a, 2b … across the level (levelNumber), with its name, Arabic title and first sentence; a book in
+// A level of a path has two lanes side by side, ṣarf and naḥw (config/madrasas.ts): each book is a card of its own,
+// numbered 1a, 1b … across the level (levelNumber), with its name, Arabic title and first sentence; a book in
 // preparation is a quiet card. A locked card names what to pass first (`prev`): the card before it in its lane, or the
-// level before.
+// level before (level 0, al-Mabādiʾ, for the first books of level 1).
 // The first sentence of a summary; a short abbreviation ("d. 723 AH") does not end it.
 const firstSentence = (text: string) => {
   const parts = text.split(/(?<=[.!?۔])\s+/);
@@ -43,6 +44,23 @@ const soonBooks = M.soonBooks as Record<string, { title: string; arabic: string 
 const lanesText = M.lanes as Record<Subject, { name: string; arabic: string; lead: string }>;
 const stages = M.stages as Record<string, string>;
 type Card = { n: number; label: string; title: string; arabic: string; lead: string; href: string; kind: string; books: string[]; count: string; lessons: number; soon: boolean; prev: string };
+// Level 0, the introduction: al-Mabādiʾ, one card for both sciences (in Arabic named by its Arabic title, as the books).
+const matn = getMatn();
+const introHeading = introLevel(ui);
+const introCard: Card = {
+  n: INTRODUCTION.n,
+  label: String(INTRODUCTION.n),
+  title: locale === "ar" ? matn.arabicTitle : matn.title,
+  arabic: matn.arabicTitle,
+  lead: M.intro.book,
+  href: `/${locale}/study/mabadi/`,
+  kind: "terms",
+  books: [],
+  count: fmt(ui.home.termsCount, { n: terms.length }),
+  lessons: terms.length,
+  soon: false,
+  prev: "",
+};
 const bookCard = (id: string, n: number, label: string, prev: string): Card => {
   const pr = havePrimers.find((x) => x.id === id);
   const tr = haveTracks.find((x) => x.book.id === id);
@@ -56,15 +74,12 @@ const bookCard = (id: string, n: number, label: string, prev: string): Card => {
   return { n, label, title: name.title, arabic: name.arabic, lead: "", href: "", kind: "soon", books: [], count: "", lessons: 0, soon: true, prev };
 };
 const paths = MADRASAS.map((m) => {
-  let before = ""; // the label of the last level that has courses, for the locked cards of the next
+  // The label of the last level that has courses, for the locked cards of the next: level 0, al-Mabādiʾ, to begin with.
+  let before = introCard.label;
   const blocks = m.levels.map((lv) => {
     const text = levelText[`${m.id}-${lv.n}`] ?? { title: fmt(ui.track.trackName, { track: String(lv.n) }), arabic: "", lead: "" };
     const heading = lv.stage ? fmt(M.levelStage, { n: String(lv.n), stage: stages[lv.stage] ?? lv.stage }) : fmt(M.levelN, { n: String(lv.n) });
     const base = { n: lv.n, label: String(lv.n), title: `${heading}: ${text.title}`, arabic: text.arabic, lead: text.lead };
-    if (lv.terms) {
-      before = String(lv.n);
-      return { n: lv.n, heading, text, single: { ...base, href: `/${locale}/study/mabadi/`, kind: "terms", books: [] as string[], count: fmt(ui.home.termsCount, { n: terms.length }), lessons: terms.length, soon: false, prev: "" } as Card };
-    }
     if (!lv.lanes) {
       const single: Card = lv.soon || !(lv.primers?.length || lv.books?.length)
         ? { ...base, href: "", kind: "soon", books: [], count: "", lessons: 0, soon: true, prev: before }
@@ -95,8 +110,11 @@ const paths = MADRASAS.map((m) => {
   const cards = blocks.flatMap((b) => (b.single ? [b.single] : b.lanes!.flatMap((l) => l.cards)));
   return { m, blocks, cards };
 });
-// The levels as courses for search engines (those in preparation left out).
-const courses = paths.flatMap(({ m, cards }) => cards.filter((c) => !c.soon).map((c) => course(locale, c.n, `${pathText[m.id].name}: ${c.title}`, c.lead, c.href, c.lessons)));
+// The levels as courses for search engines (those in preparation left out): the introduction, then each path's.
+const courses = [
+  course(locale, introCard.n, `${introHeading}: ${matn.title}`, introCard.lead, introCard.href, introCard.lessons),
+  ...paths.flatMap(({ m, cards }) => cards.filter((c) => !c.soon).map((c) => course(locale, c.n, `${pathText[m.id].name}: ${c.title}`, c.lead, c.href, c.lessons))),
+];
 // Preview lessons of the later levels: the hero's button picks one at random, a locked level's window offers those of its books.
 const previewHrefs = allPreviews.map((p) => p.href(locale));
 const previewsFor = (books: string[]) => allPreviews.filter((p) => books.includes(p.slug.replace(/-\d+$/, ""))).map((p) => p.href(locale));
@@ -104,21 +122,43 @@ const previewsFor = (books: string[]) => allPreviews.filter((p) => books.include
 
 <BaseLayout title={ui.kb.nav.study} description={ui.meta.homeDescription} path="/study/" locale={locale} wide jsonLd={[courseList(courses)]}>
   <header class="study-head">
-    {/* Before a path is chosen: "Choose your madrasa" and the three cards. After: the chosen path as the title, with
-        a quiet "Change path" that opens the cards again (scripts/study-levels.js). */}
+    {/* Before a path is chosen: "Begin with al-Mabādiʾ, then choose your madrasa". After: the chosen path as the
+        title, with a quiet "Change path" that opens the three cards again (scripts/study-levels.js). */}
     <h1 id="madrasa-title">
-      <span class="study-title-none">{M.title}</span>
+      <span class="study-title-none">{M.startTitle}</span>
       {MADRASAS.map((m) => <span class="study-title-path" data-title-path={m.id}>{pathText[m.id].name} <span class="ar" lang="ar">{pathText[m.id].arabic}</span></span>)}
     </h1>
-    <p class="lead study-lead-none">{M.leadShort}</p>
+    <p class="lead study-lead-none">{M.startLead}</p>
     <p class="study-change"><button type="button" class="study-change-btn" aria-expanded="false" aria-controls="madrasa" data-change-path>{M.change}</button> <span class="muted" aria-hidden="true">·</span> <a class="study-change-btn" href={`/${locale}/study/progress/`}>{ui.overview.title}</a></p>
     <div class="hero-actions">
-      <a class="btn btn-red" hidden href="#levels-title" id="home-continue" data-label={ui.home.continueTo} data-start-label={M.startWith}>{ui.home.start}</a>
+      <a class="btn btn-red" hidden href="#level-zero-title" id="home-continue" data-label={ui.home.continueTo} data-start-label={M.startWith} data-choose-label={M.title}>{ui.home.start}</a>
       {previewHrefs.length > 0 && <a class="btn btn-outline" href={previewHrefs[0]} data-previews={JSON.stringify(previewHrefs)}>{ui.preview.button}</a>}
     </div>
   </header>
 
-  <section class="levels madrasas" id="madrasa" aria-labelledby="madrasa-title">
+  {/* Level 0, the introduction: the first step for every reader, before and outside the madrasa paths; it stays here,
+      done or in progress, once a path is chosen. */}
+  <section class="levels level-zero" aria-labelledby="level-zero-title" data-intro>
+    <div class="level-block-head">
+      <span class="tile-wrap" aria-hidden="true">
+        <span class="tile tile-filled"><span>{introCard.label}</span></span>
+      </span>
+      <div>
+        <h2 class="level-block-title" id="level-zero-title">{introHeading}: {M.intro.title}</h2>
+        <p class="level-card-lead">{M.intro.lead}</p>
+      </div>
+      <span class="sci-tags level-zero-tags"><ScienceTag science="sarf" locale={locale} /><ScienceTag science="nahw" locale={locale} /></span>
+    </div>
+    <ol class="level-list">
+      <li>
+        <LevelCard c={introCard} ui={ui} previews={[]} />
+      </li>
+    </ol>
+  </section>
+
+  <section class="levels madrasas" id="madrasa" aria-labelledby="madrasa-choose-title">
+    <h2 id="madrasa-choose-title">{M.title}</h2>
+    <p class="muted madrasa-choose-lead">{M.chooseLead}</p>
     <ul class="madrasa-list">
       {
         MADRASAS.map((m) => (

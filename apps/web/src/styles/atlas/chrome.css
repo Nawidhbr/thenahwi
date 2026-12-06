@@ -112,6 +112,8 @@
   /* A long menu scrolls inside itself, between the header and the bottom of the screen (or the phone tab bar). */
   max-height: calc(100dvh - 64px - 16px); overflow-y: auto; overscroll-behavior: contain;
 }
+/* The safe area is physical: on right-to-left pages the menu's end is the left edge (a phone in landscape). */
+[dir="rtl"] .lang-menu { inset-inline-end: max(16px, env(safe-area-inset-left, 0px)); }
 @media (max-width: 900px) { .lang-menu { top: 56px; max-height: calc(100dvh - 56px - 64px - 12px - env(safe-area-inset-bottom, 0px)); } }
 .lang-menu .eyebrow { color: var(--muted); }
 .lang-menu ul { list-style: none; margin: 6px 0 10px; padding: 0; display: grid; gap: 0; }

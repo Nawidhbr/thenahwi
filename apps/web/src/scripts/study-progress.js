@@ -37,54 +37,53 @@
 
   const today = P.dayOf(Date.now());
   const days = read("nahwi-days", {});
+  // Al-Mabādiʾ, level 0, stands before every path and shows with a path or without; then the chosen path's books.
+  const intro = document.querySelector('.progress-books[data-path="intro"]');
   const list = s.madrasa ? document.querySelector(`.progress-books[data-path="${s.madrasa}"]`) : null;
-
-  // The path's books, one card each: how many steps are passed, the average stars, and the way on.
-  let total = 0, done = 0, current = false, lastLock = "";
   if (list) {
     list.hidden = false;
     page.querySelector("[data-path-note]").textContent = fill(v.pathNote, { path: v.paths[s.madrasa] ?? s.madrasa });
-    for (const li of list.querySelectorAll("[data-book]")) {
-      const id = li.dataset.book;
-      const b = bookOf(id);
-      if (!b) { li.hidden = true; continue; }
-      const n = b.lessons.filter((l) => b.done.has(l.s)).length;
-      const m = b.lessons.length;
-      total += m;
-      done += n;
-      li.querySelector("[data-bar]").style.inlineSize = `${m ? Math.round((n / m) * 100) : 0}%`;
-      const state = li.querySelector("[data-book-state]");
-      const tile = li.querySelector(".tile");
-      if (!b.opened) {
-        const blk = s.blocker(id);
-        const book = blk?.terms ? v.titles.mabadi : v.titles[blk?.id] ?? blk?.nm ?? "";
-        // The same reason under every closed book says nothing new: it is given once, under the first.
-        const why = fill(v.lockBook, { book });
-        state.textContent = why === lastLock ? "" : why;
-        lastLock = why;
-        li.dataset.state = "locked";
-        continue;
-      }
-      const avg = P.average(s.scores, b.lessons.filter((l) => l.q && b.done.has(l.s)).map((l) => l.s));
-      state.textContent = fill(v.passedOf, { n: num(n), total: num(m) }) + (avg != null ? ` · ${starText(s.stars(avg))} ${num(avg)}` : "");
-      if (b.finished) {
-        li.dataset.state = "done";
-        tile.classList.add("tile-filled");
-        li.querySelector("[data-book-cert]").hidden = false;
-      } else if (b.next) {
-        const next = li.querySelector("[data-book-next]");
-        next.href = b.next;
-        next.hidden = false;
-        if (!current) { current = true; li.dataset.state = "current"; }
-      }
+  } else page.querySelector("[data-no-path]").hidden = false;
+
+  // The books, one card each: how many steps are passed, the average stars, and the way on.
+  let total = 0, done = 0, current = false, lastLock = "";
+  for (const li of [...(intro ? intro.querySelectorAll("[data-book]") : []), ...(list ? list.querySelectorAll("[data-book]") : [])]) {
+    const id = li.dataset.book;
+    const b = bookOf(id);
+    if (!b) { li.hidden = true; continue; }
+    const n = b.lessons.filter((l) => b.done.has(l.s)).length;
+    const m = b.lessons.length;
+    total += m;
+    done += n;
+    li.querySelector("[data-bar]").style.inlineSize = `${m ? Math.round((n / m) * 100) : 0}%`;
+    const state = li.querySelector("[data-book-state]");
+    const tile = li.querySelector(".tile");
+    if (!b.opened) {
+      const blk = s.blocker(id);
+      const book = blk?.terms ? v.titles.mabadi : v.titles[blk?.id] ?? blk?.nm ?? "";
+      // The same reason under every closed book says nothing new: it is given once, under the first.
+      const why = fill(v.lockBook, { book });
+      state.textContent = why === lastLock ? "" : why;
+      lastLock = why;
+      li.dataset.state = "locked";
+      continue;
     }
-  } else {
-    page.querySelector("[data-no-path]").hidden = false;
-    page.querySelector("[data-books-section]").hidden = true;
+    const avg = P.average(s.scores, b.lessons.filter((l) => l.q && b.done.has(l.s)).map((l) => l.s));
+    state.textContent = fill(v.passedOf, { n: num(n), total: num(m) }) + (avg != null ? ` · ${starText(s.stars(avg))} ${num(avg)}` : "");
+    if (b.finished) {
+      li.dataset.state = "done";
+      tile.classList.add("tile-filled");
+      li.querySelector("[data-book-cert]").hidden = false;
+    } else if (b.next) {
+      const next = li.querySelector("[data-book-next]");
+      next.href = b.next;
+      next.hidden = false;
+      if (!current) { current = true; li.dataset.state = "current"; }
+    }
   }
 
-  // The figures at the top.
-  page.querySelector("[data-stat-passed]").textContent = list ? fill(v.of, { n: num(done), total: num(total) }) : num(passed.length);
+  // The figures at the top: the steps passed of al-Mabādiʾ and the path's books.
+  page.querySelector("[data-stat-passed]").textContent = fill(v.of, { n: num(done), total: num(total) });
   const avg = P.average(s.scores, passed);
   page.querySelector("[data-stat-average]").textContent = avg == null ? "–" : `${starText(s.stars(avg))} ${num(avg)}`;
   const month = P.activity(days, today, 30);

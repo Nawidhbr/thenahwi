@@ -45,7 +45,7 @@ const blurb = (id: string) => (ui.track.blurbs as Record<string, string>)[id] ??
     <p class="badge u-ib">{fmt(ui.term.reviewedCount, { n: String(all.flatMap((x) => x.lessons).filter((l) => getReview(l.id).status === "reviewed").length), m: String(all.flatMap((x) => x.lessons).length) })}</p>
     {all.map((x) => <a class="cert-link" href={`/${locale}/study/${x.book.id}/certificate/`}>{ui.certificate.link}{all.length > 1 && <> · {bookName(x.book, locale).title}</>} →</a>)}
     <div class="card track-locked" data-l2-locked hidden>
-      <p class="u-m0" data-lock-book={ui.track.lockBook}><span class="lock-glyph" aria-hidden="true"></span>{prev ? fmt(ui.track.lockLevel, { level: n, prev: String(prev) }) : ui.track.lockedNote}</p>
+      <p class="u-m0" data-lock-book={ui.track.lockBook}><span class="lock-glyph" aria-hidden="true"></span>{prev ? fmt(ui.track.lockLevel, { level: n, prev: String(prev) }) : ui.track.lockedIntro}</p>
       {previewHrefs.length > 0 && <a class="btn btn-outline" href={previewHrefs[0]} data-previews={JSON.stringify(previewHrefs)}>{ui.preview.button}</a>}
     </div>
   </header>

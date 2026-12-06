@@ -15,10 +15,11 @@ import { MADRASAS, levelCourses } from "../../config/madrasas";
 
 import levelIndexScript from "../../scripts/level-index.js?url";
 /**
- * A primer course (packages/content/primers/<id>.json): the first books of a madrasa path, such as al-Jurjānī's
- * Ṣughrā, taught in our own lessons in the order of the book. The page shows the book, the edition followed and its
- * parts with their lessons. A level with two books (Ṣughrā and Kubrā) is shown as level 1a and 1b, each book on its
- * own page and card, so the page names only its own level.
+ * A primer course (packages/content/primers/<id>.json): a book of a madrasa path, such as Mīzān al-ṣarf or
+ * al-Ājurrūmiyya, taught in our own lessons in the order of the book. The page shows the book, the edition followed and
+ * its parts with their lessons. A level with several books (the Ottoman level 1: al-Amthila, Bināʾ, al-Maqṣūd) is shown
+ * as level 1a, 1b, 1c, each book on its own page and card, so the page names only its own level. Until al-Mabādiʾ
+ * (level 0) or the book before it is passed, the head says what opens it (scripts/level-index.js).
  */
 
 interface Props { locale: string; p: Primer }
@@ -64,7 +65,7 @@ const subject = MADRASAS.flatMap((m) => m.levels.flatMap((lv) => levelCourses(lv
     <h1>{p.title} <span class="muted text-by">{p.author}</span></h1>
     <p class="lead">{p.summary}</p>
     <div class="card track-locked" data-l2-locked hidden>
-      <p class="u-m0" data-lock-book={ui.track.lockBook}><span class="lock-glyph" aria-hidden="true"></span>{ui.track.lockedNote}</p>
+      <p class="u-m0" data-lock-book={ui.track.lockBook}><span class="lock-glyph" aria-hidden="true"></span>{ui.track.lockedIntro}</p>
     </div>
     <div class="hero-actions">
       <a class="btn btn-red" href={primerLessonPath(locale, p.id, 1)}>{fmt(ui.track.lessonN, { n: "1" })}: {p.parts[0].lessons[0].title}</a>

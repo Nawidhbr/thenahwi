@@ -401,3 +401,5 @@ keep that file in step with this list. The layout follows the English source lis
   to fifteen are joined by a no-break space: dua belas, tiga belas, empat belas, lima belas.
 - The cities of the prints (interface `places`, 2026-12-01), after “cetakan”: Kairo, Kalkuta, Cambridge, Konstantinopel,
   Kanpur, Lucknow. The calendar of the dates (privacy page) = “sistem penanggalan”.
+- Level 0 (2026-12-06, interface translator): the stage Introduction = Pendahuluan (“Tingkat 0 · Pendahuluan”), in prose
+  “al-Mabadi', pendahuluan (tingkat 0)”; “Before the madrasa” = “Sebelum madrasah”.

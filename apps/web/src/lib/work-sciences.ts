@@ -2,13 +2,14 @@ import { getLibrary } from "@nahwi/content";
 import { MADRASAS, levelCourses } from "../config/madrasas";
 import { primers, tracks } from "./course";
 import { KB_BOOKS } from "./kb";
-import { SCIENCE_ORDER, isScience, type Science } from "./sciences";
+import { SCIENCE_ORDER, type Science } from "./sciences";
 
 /**
- * The sciences of a work of the library, for its tags (Atlas: the library as a table, a library book's head). Only from
- * the data, never guessed: a handbook has its own `sciences` (config/kb-books.json); a work taught in the study portal
- * takes the lane it is read in (ṣarf or naḥw, curriculum.json); a commentary or a gloss takes the sciences of the work
- * it is on (`on`), through its chain. Any other work has none yet (the library has no science per work).
+ * The sciences of a work of the library, for its tags (Atlas: the library as a table, a library book's head, a
+ * scholar's works). Only from the data, never guessed: first the work's own `sciences` in the library
+ * (background/library.json, set from what the work is); then a handbook's own `sciences` (config/kb-books.json); then
+ * the lane a work is read in on the study paths (ṣarf or naḥw, curriculum.json); then the sciences of the work it is on
+ * (`on`), through its chain. A ṭabaqāt of the grammarians has none: the site does not tag them.
  */
 let lanes: Map<string, Set<Science>> | undefined;
 function laneSciences(): Map<string, Set<Science>> {
@@ -26,12 +27,30 @@ function laneSciences(): Map<string, Set<Science>> {
   return lanes;
 }
 
+let library: Map<string, { sciences?: string[]; on?: string }> | undefined;
+const libraryWork = (id: string) => (library ??= new Map(getLibrary().map((b) => [b.id, b]))).get(id);
+
+/** Sciences in the order the tables show them (naḥw first), only those the site knows. */
+const inOrder = (xs: Iterable<string>): Science[] => {
+  const set = new Set<string>(xs);
+  return SCIENCE_ORDER.filter((s) => set.has(s));
+};
+
 export function workSciences(id: string, depth = 0): Science[] {
-  const own = (xs: Iterable<string>) => SCIENCE_ORDER.filter((s) => [...xs].includes(s) && isScience(s));
+  const own = libraryWork(id)?.sciences;
+  if (own?.length) return inOrder(own);
+  return derivedSciences(id, depth);
+}
+
+/**
+ * The sciences of a work without its own `sciences` in the library: a handbook's, the lane it is read in, or those of
+ * the work it is on (which may have its own). The fallbacks of `workSciences`, and the check of the library's field.
+ */
+export function derivedSciences(id: string, depth = 0): Science[] {
   const handbook = KB_BOOKS.find((b) => b.id === id);
-  if (handbook) return own(handbook.sciences);
+  if (handbook) return inOrder(handbook.sciences);
   const laned = laneSciences().get(id);
-  if (laned?.size) return own(laned);
-  const on = getLibrary().find((b) => b.id === id)?.on;
+  if (laned?.size) return inOrder(laned);
+  const on = libraryWork(id)?.on;
   return on && depth < 6 ? workSciences(on, depth + 1) : [];
 }

@@ -29,11 +29,10 @@ Analytics → Enable).
 | Paywall and checkout | `PAYWALL`, `CHECKOUT` not set in Vercel; the Paddle ids in `config/pricing.json` are placeholders (`pri_replace_…`), the amounts The Mantiqi's | step 9 |
 | The gift window | `SUPPORT.donateUrl` empty | step 10 |
 | The iPhone app's purchases | `revenueCatKey` and `appStoreId` empty in `config/app.ts` | step 11 |
-| The uptime check | its `schedule:` lines commented out in `.github/workflows/uptime.yml` | step 15 |
 | The teacher on the About page, reviews | `TEACHER = null` in `config/about.ts`; `reviews.json` empty | step 1 |
-| Languages other than English | no `src/i18n/<code>.json`, no `packages/content/i18n/<code>/` | step 16 |
 
-The e2e tests of these parts are skipped while they are off (`e2e/flags.ts`), not deleted: they run again by
+On since then: the uptime check (6 December 2026; it skips the accounts while Supabase is not set up) and the eight
+languages besides English (27 November). The e2e tests of the parts still off are skipped while they are off (`e2e/flags.ts`), not deleted: they run again by
 themselves once a part is on.
 
 ## The steps
@@ -100,9 +99,9 @@ themselves once a part is on.
     make them again once there is more to show.
 13. **Social accounts.** The Mantiqi's (`SITE.social`); The Nahwi has none of its own.
 14. **News.** Gathered by The Mantiqi (`docs/news.md`); nothing to set up here.
-15. **Uptime.** Once the domain answers: remove the # before the schedule in `.github/workflows/uptime.yml`.
-16. **More content.** The first lesson book of level 2 (`docs/content.md`, "The books": a public-domain print first),
-    then the skipped e2e tests of level 2 in `e2e/learning.spec.ts` get its book and lesson numbers and run again.
+15. **Uptime.** On since 6 December 2026 (`.github/workflows/uptime.yml`, every three hours); once Supabase is set up (step 6), the accounts are checked too, without a change.
+16. **More content.** The books still in preparation on the paths, level 3 above all (al-Kāfiya, Sharḥ Jāmī,
+    al-Shāfiya, the Alfiyya; `docs/content.md`, "The paths and their books": a public-domain print first).
     Translations follow in their own pass (`docs/i18n.md`), each language from its `GLOSSARY.md`.
 
 ## Shared with The Mantiqi

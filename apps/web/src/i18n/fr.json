@@ -804,10 +804,9 @@
     }
   },
   "track": {
-    "nav": "Niveau 2",
     "title": "Les niveaux après al-Mabâdi'",
     "lead": "Après al-Mabâdi', lisez les livres de votre cursus de madrasa leçon par leçon : le texte, notre explication avec des exemples et des schémas, et un court test.",
-    "lockedNote": "Le niveau 2 s'ouvre une fois que vous avez réussi tous les termes de la première lecture.",
+    "lockedIntro": "Ce livre s'ouvre une fois que vous avez réussi tous les termes d'al-Mabâdi', l'introduction (niveau 0).",
     "trackName": "Niveau {track}",
     "lessons": "{n} leçons",
     "lessonOf": "Leçon {n} sur {m}",
@@ -821,7 +820,7 @@
     "next": "Leçon suivante :",
     "trackDone": "C'était la dernière leçon du parcours {track}.",
     "back": "Retour au niveau {level}",
-    "lockBase": "Le niveau 2 s'ouvre après toute la première lecture. Vous en êtes à {name}.",
+    "lockIntro": "Ce livre s'ouvre après al-Mabâdi', l'introduction (niveau 0). Vous en êtes à {name}.",
     "lockLesson": "Les leçons s'ouvrent une par une. Obtenez d'abord au moins deux étoiles (6 sur 10) au test de la leçon {name}.",
     "lockPage": "Les leçons s'ouvrent une par une : obtenez au moins deux étoiles (6 sur 10) au test d'une leçon pour ouvrir la suivante.",
     "readAsTrack": "L'étudier leçon par leçon : niveau {track}",
@@ -829,12 +828,7 @@
     "blurbs": {},
     "topics": {},
     "lockLevel": "Le niveau {level} s'ouvre une fois que vous avez réussi toutes les leçons du niveau {prev}.",
-    "levels": {
-      "1": {
-        "title": "Niveau 1 : al-Mabâdi'",
-        "lead": "Les fondements du sarf et du nahw, terme par terme : chaque terme avec son arabe, une explication simple et un court test."
-      }
-    },
+    "levels": {},
     "theText": "Le texte",
     "lessonN": "Leçon {n}",
     "lockBook": "Ce livre s'ouvre une fois que vous avez réussi toutes les leçons de {book}."
@@ -862,7 +856,7 @@
     "partsTitle": "Deux parties",
     "parts": [
       "L'encyclopédie : les manuels de sarf et de nahw et une bibliothèque des œuvres par siècle, les savants qui les ont écrits et enseignés, les cursus des madrasas, et des actualités des sciences de la langue.",
-      "L'espace d'étude : trois cursus de madrasa, lus niveau par niveau, qui s'ouvrent tous avec al-Mabâdi'. Le cursus indien continue avec les manuels persans du Dars-i Nizâmî, le cursus ottoman avec al-Amthila et Birgivî, et le cursus nord-africain avec al-Âjurrûmiyya. Chaque leçon se termine par un court test ; la suivante s'ouvre quand vous le réussissez."
+      "L'espace d'étude : al-Mabâdi', l'introduction avant la madrasa (niveau 0), puis trois cursus de madrasa, lus niveau par niveau. Le cursus indien commence avec les manuels persans du Dars-i Nizâmî, le cursus ottoman avec al-Amthila et Birgivî, et le cursus nord-africain avec al-Âjurrûmiyya. Chaque leçon se termine par un court test ; la suivante s'ouvre quand vous le réussissez."
     ],
     "nameTitle": "Pourquoi ce nom",
     "nameBody": "al-Nahwî (النَّحْوِيّ) signifie « le grammairien » : le titre que les biographes donnent aux savants du nahw, de {sibawayh} à {ibnHisham}, comme dans les dictionnaires classiques des grammairiens, les Tabaqât al-nahwiyyîn.",
@@ -937,7 +931,7 @@
         "arabic": "Arabe"
       },
       "pathsTitle": "Suivez un cursus de madrasa",
-      "pathsLead": "{books} livres en {lessons} leçons, lus niveau par niveau selon les cursus de trois traditions de madrasa.",
+      "pathsLead": "{books} livres en {lessons} leçons : al-Mabâdi', l'introduction (niveau 0), puis niveau par niveau selon les cursus de trois traditions de madrasa.",
       "pathMeta": "{levels} niveaux · {books} livres",
       "tabaqatTitle": "Les tabaqat des grammairiens",
       "tabaqatLead": "Deux histoires classiques des grammairiens, chacune en entier sur le site, notice par notice, dans l'arabe de sa première édition avec notre traduction anglaise.",
@@ -1318,6 +1312,11 @@
       "place": "Lieu",
       "scholarPage": "Page du savant",
       "printNote": "L'arabe de l'édition ({place}, {year}), vocalisé ; l'anglais est notre traduction. Chaque numéro de page ouvre cette page du scan.",
+      "printNoteTranslated": "L'arabe de l'édition ({place}, {year}), vocalisé ; la traduction en dessous est la nôtre, faite sur l'arabe et sur notre anglais, encore à l'état de brouillon. Chaque numéro de page ouvre cette page du scan.",
+      "printNoteArabic": "L'arabe de l'édition ({place}, {year}), vocalisé. Chaque numéro de page ouvre cette page du scan.",
+      "withEnglish": "Cette notice avec notre traduction anglaise",
+      "entryDescriptionTranslated": "{name}{died} : notice {n} de {book} ({author}), en arabe vocalisé d'après l'édition ({place}, {year}), avec notre traduction.",
+      "entryDescriptionArabic": "{name}{died} : notice {n} de {book}, en arabe vocalisé d'après l'édition ({place}, {year}).",
       "overview": {
         "title": "Les tabaqât des grammairiens, notice par notice",
         "description": "Deux histoires classiques des grammairiens, en entier : la Nuzhat al-alibbâ' d'Ibn al-Anbârî et la Bughyat al-wu'ât d'al-Suyûtî, en arabe vocalisé avec notre anglais.",
@@ -1360,9 +1359,12 @@
         "sectionTitle": "{section} : Bughyat al-wu'at, notices {from}–{to}",
         "appendixTitle": "{part} : {book}",
         "appendixDescription": "{part}, après les notices de {book} ({author}) : l'arabe de l'édition ({place}, {year}), vocalisé, avec notre traduction anglaise.",
+        "appendixDescriptionTranslated": "{part}, après les notices de {book} ({author}) : l'arabe de l'édition ({place}, {year}), vocalisé, avec notre traduction.",
+        "appendixDescriptionArabic": "{part}, après les notices de {book} : l'arabe de l'édition ({place}, {year}), vocalisé.",
         "sectionDescription": "{section} de la Bughyat al-wu'at d'al-Suyuti : notices {from}–{to}, {n} grammairiens, chacun en arabe vocalisé avec notre traduction anglaise.",
         "appendix": "Après les notices",
-        "englishOnly": "Les notices s'ouvrent en anglais, à côté de l'arabe : leurs pages ne sont pas encore traduites dans cette langue."
+        "englishOnly": "Les notices s'ouvrent en anglais, à côté de l'arabe : leurs pages ne sont pas encore traduites dans cette langue.",
+        "someTranslated": "{n} des {m} notices sont traduites dans cette langue ; les autres s'ouvrent en anglais, à côté de l'arabe."
       }
     }
   },
@@ -1420,7 +1422,17 @@
   },
   "madrasa": {
     "title": "Choisissez votre madrasa",
-    "lead": "Trois cursus à travers le sarf et le nahw, niveau par niveau, selon les livres que lisaient les grandes madrasas. Tous trois s'ouvrent avec al-Mabâdi' ; ensuite, chaque niveau a deux voies côte à côte, le sarf et le nahw. Choisissez-en un pour commencer ; vous pouvez en changer à tout moment, et ce que vous avez réussi reste réussi.",
+    "startTitle": "Commencez par al-Mabâdi', puis choisissez votre madrasa",
+    "startLead": "Al-Mabâdi' est le niveau 0, l'introduction au sarf et au nahw avant tout cursus. Viennent ensuite les trois cursus de madrasa, lus niveau par niveau, avec le sarf et le nahw côte à côte.",
+    "chooseLead": "Chaque cursus suit les livres que lisaient ses madrasas. Choisissez-en un maintenant ou après al-Mabâdi' ; vous pouvez en changer à tout moment, et ce que vous avez réussi reste réussi.",
+    "intro": {
+      "title": "Avant la madrasa",
+      "lead": "Une seule étape pour les trois cursus, gratuite avec un compte : lisez-la avant de choisir votre madrasa ou après. Quand vous l'avez réussie, le niveau 1 de chaque cursus s'ouvre.",
+      "book": "Les premiers termes du sarf et du nahw, terme par terme : le mot et ses sortes, la racine et le schème, les temps, l'i'râb et la phrase.",
+      "start": "Commencer par le premier terme",
+      "pageTitle": "al-Mabâdi' : les premiers termes du sarf et du nahw",
+      "onward": "Niveau 1 de votre cursus de madrasa"
+    },
     "choose": "Choisir ce cursus",
     "chosen": "Votre cursus",
     "none": "Choisissez un cursus ci-dessus pour voir ses niveaux.",
@@ -1462,73 +1474,57 @@
       "shinqiti": "Shinqît",
       "barelwi": "Barelî"
     },
-    "levels": {
+    "pathLevels": {
       "indian-1": {
-        "title": "al-Mabâdi'",
-        "arabic": "المَبَادِئ",
-        "lead": "Les fondements du sarf et du nahw, terme par terme, gratuits avec un compte : le mot et ses sortes, la racine et le schème, les temps, l'i'râb et la phrase."
-      },
-      "ottoman-1": {
-        "title": "al-Mabâdi'",
-        "arabic": "المَبَادِئ",
-        "lead": "Les fondements du sarf et du nahw, terme par terme, gratuits avec un compte : le mot et ses sortes, la racine et le schème, les temps, l'i'râb et la phrase."
-      },
-      "north-african-1": {
-        "title": "al-Mabâdi'",
-        "arabic": "المَبَادِئ",
-        "lead": "Les fondements du sarf et du nahw, terme par terme, gratuits avec un compte : le mot et ses sortes, la racine et le schème, les temps, l'i'râb et la phrase."
-      },
-      "indian-2": {
         "title": "Mîzân al-sarf et Nahw-i Mîr",
         "arabic": "مِيزَانُ الصَّرْفِ · نَحْوِ مِير",
         "lead": "Les manuels persans du Dars-i Nizâmî, lus côte à côte la première année : la balance fa'ala et les schèmes du verbe ; les parties du discours, l'i'râb et la phrase, avec les cent régissants de 'Abd al-Qâhir al-Jurjânî."
       },
-      "indian-3": {
+      "indian-2": {
         "title": "Hidâyat al-nahw",
         "arabic": "هِدَايَةُ النَّحْوِ",
         "lead": "Le manuel arabe de nahw lu avant al-Kâfiya dans le Dars-i Nizâmî : le nom, le verbe et la particule, avec leur i'râb, dans l'ordre d'al-Kâfiya."
       },
-      "indian-4": {
+      "indian-3": {
         "title": "al-Kâfiya, le Sharh Jâmî et al-Shâfiya",
         "arabic": "الْكَافِيَةُ · شَرْحُ جَامِي · الشَّافِيَةُ",
         "lead": "Les deux manuels d'Ibn al-Hâjib, sommets du nahw et du sarf, avec le commentaire de Jâmî sur al-Kâfiya."
       },
-      "ottoman-2": {
+      "ottoman-1": {
         "title": "al-Amthila, Binâ' al-af'âl et al-Maqsûd",
         "arabic": "الْأَمْثِلَةُ · الْبِنَاءُ · الْمَقْصُودُ",
         "lead": "Emsile, Binâ et Maksûd, les premiers livres de la madrasa ottomane, tous de sarf : les formes de nasara exposées, la construction des verbes, et les schèmes du verbe nu et augmenté."
       },
-      "ottoman-3": {
+      "ottoman-2": {
         "title": "al-'Izzî, Marâh al-arwâh, al-'Awâmil et Izhâr",
         "arabic": "الْعِزِّيُّ · الْمَرَاحُ · الْعَوَامِلُ · الْإِظْهَارُ",
         "lead": "Le sarf se poursuit avec al-'Izzî et Marâh al-arwâh, verbes faibles compris ; à côté commence le nahw, avec al-'Awâmil et Izhâr al-asrâr de l'imam Birgivî : les régissants, les régis et l'i'râb."
       },
-      "ottoman-4": {
+      "ottoman-3": {
         "title": "al-Kâfiya avec Molla Câmî",
         "arabic": "الْكَافِيَةُ · مُلَّا جَامِي",
         "lead": "Al-Kâfiya d'Ibn al-Hâjib avec le commentaire de Jâmî, telle qu'on la lisait dans la madrasa ottomane."
       },
-      "north-african-2": {
+      "north-african-1": {
         "title": "al-Âjurrûmiyya",
         "arabic": "الْآجُرُّومِيَّةُ",
         "lead": "Le court premier livre de nahw d'Ibn Âjurrûm, appris par cœur du Maghreb à Java : le discours, l'i'râb et ses signes, les verbes, et les noms au raf', au nasb et au khafd."
       },
-      "north-african-3": {
+      "north-african-2": {
         "title": "Qatr al-nadâ, al-'Izzî et la Lâmiyyat al-af'âl",
         "arabic": "قَطْرُ النَّدَى · الْعِزِّيُّ · لَامِيَّةُ الْأَفْعَالِ",
         "lead": "Le nahw intermédiaire d'Ibn Hishâm à côté du sarf d'al-Zanjânî et du poème d'Ibn Mâlik sur le verbe."
       },
-      "north-african-4": {
+      "north-african-3": {
         "title": "al-Alfiyya",
         "arabic": "الْأَلْفِيَّةُ",
         "lead": "Les mille vers d'Ibn Mâlik, sommet du cursus."
       }
     },
     "startWith": "Commencer : {name}",
-    "leadShort": "Trois cursus de madrasa, lus niveau par niveau, avec le sarf et le nahw côte à côte. Choisissez celui dont vous voulez lire les livres ; vous pouvez en changer à tout moment, et ce que vous avez réussi reste réussi.",
     "change": "Changer de cursus",
     "stages": {
-      "foundations": "Fondements",
+      "introduction": "Introduction",
       "beginner": "Débutant",
       "intermediate": "Intermédiaire",
       "advanced": "Avancé"

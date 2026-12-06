@@ -12,7 +12,7 @@ import SubscribeDialog from "../components/SubscribeDialog.astro";
 import SupportDialog from "../components/SupportDialog.astro";
 import { ACCOUNTS, ANALYTICS, PARENT, SITE, SITE_URL, SUPPORT } from "../config/site";
 import { getMatn, getNews } from "@nahwi/content";
-import { LIVE_LOCALES, ENGLISH_ONLY, englishOnlyFallback, dirOf, fmt, t } from "../i18n";
+import { LIVE_LOCALES, pageIn, englishOnlyFallback, dirOf, fmt, t } from "../i18n";
 // Fonts are served from this site (no requests to Google; they work offline, in the apps and under the CSP).
 // Atlas (decisions 2026-12-01): Inter for running text and Noto Kufi Arabic for titles, names and Arabic, both variable.
 import "@fontsource-variable/inter/wght.css";
@@ -48,7 +48,7 @@ interface Props {
   wide?: boolean;
   /** Full-bleed content (knowledge-base pages lay out their own columns). */
   bleed?: boolean;
-  /** For a page in English only: where the other languages go instead (a path without the locale; englishOnlyFallback). */
+  /** For a page not built in every language: where the others go instead (a path without the locale; englishOnlyFallback). */
   langFallback?: string;
 }
 
@@ -89,9 +89,9 @@ const studyNav = [
   ...(hasText ? [{ href: `/${locale}/text/`, label: K.text, current: here.startsWith(`/${locale}/text/`) }] : []),
   { href: `/${locale}/practice/`, label: K.practice, current: here.startsWith(`/${locale}/practice/`) },
 ];
-// The same page in another language (the settings menu and the footer): an English-only page leads to its nearest page
-// in that language.
-const langHref = (code: string) => (ENGLISH_ONLY(seo.path) && code !== "en" ? `/${code}${englishOnlyFallback(seo.path, langFallback)}` : seo.path === "/404/" ? `/${code}/` : `/${code}${seo.path}`);
+// The same page in another language (the settings menu and the footer): a page not built in that language (the tools, an
+// untranslated entry of the Bughya: pageIn) leads to its nearest page there.
+const langHref = (code: string) => (!pageIn(seo.path, code) ? `/${code}${englishOnlyFallback(seo.path, langFallback)}` : seo.path === "/404/" ? `/${code}/` : `/${code}${seo.path}`);
 // The deployed commit, sent with error reports so a report can be matched to a version.
 const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "local";
 ---
@@ -302,7 +302,7 @@ const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "l
         <p class="footer-fine"><span>© {SITE.name}</span><a href={`/${locale}/terms-of-service/`}>{ui.footer.terms}</a><a href={`/${locale}/refunds/`} data-store-hide>{ui.footer.refunds}</a><a href={`/${locale}/privacy/`}>{ui.footer.privacy}</a><a href={`/${locale}/contact/`}>{K.contact}</a></p>
       </div>
     </footer>
-    <div id="gloss-pop" class="gloss-pop" popover role="dialog" aria-labelledby="gloss-plain" data-src={`/${locale}/glossary.json`} data-label={ui.gloss.label} data-lock-title={ui.lock.title} data-lock-body={ui.lock.linkBody} data-lock-practice={ui.lock.practiceBody} data-lock-cta={ui.lock.cta} data-lock-level2={ui.track.lockBase} data-lock-lesson={ui.track.lockLesson} data-lock-level={ui.track.lockLevel} data-lock-book={ui.track.lockBook}>
+    <div id="gloss-pop" class="gloss-pop" popover role="dialog" aria-labelledby="gloss-plain" data-src={`/${locale}/glossary.json`} data-label={ui.gloss.label} data-lock-title={ui.lock.title} data-lock-body={ui.lock.linkBody} data-lock-practice={ui.lock.practiceBody} data-lock-cta={ui.lock.cta} data-lock-level2={ui.track.lockIntro} data-lock-lesson={ui.track.lockLesson} data-lock-level={ui.track.lockLevel} data-lock-book={ui.track.lockBook}>
       <button type="button" class="gloss-close" aria-label={ui.gloss.close} data-close>×</button>
       <p class="gloss-word"></p>
       <p class="gloss-plain" id="gloss-plain"></p>

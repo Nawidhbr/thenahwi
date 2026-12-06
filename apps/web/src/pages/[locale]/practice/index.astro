@@ -4,13 +4,15 @@ import Reminder from "../../../components/Reminder.astro";
 import { fmt, localePaths, t } from "../../../i18n";
 import { studyBooks, levelOfBook, type StudyBook } from "../../../lib/study-books";
 import { MADRASAS } from "../../../config/madrasas";
+import { introLevel, pathBooks } from "../../../lib/course";
 
 import practiceScript from "../../../scripts/practice.js?url";
 
 /**
- * Tikrār: review tests over the lessons already passed. The books are grouped by madrasa path (the reader's own
- * path first, the others folded under it), each book a fold with its passed lessons by chapter or part; lessons
- * not yet passed are not listed one by one but counted on one line, with the way to the book.
+ * Tikrār: review tests over the lessons already passed. Al-Mabādiʾ, level 0, the introduction before every path, comes
+ * first; then the books grouped by madrasa path (the reader's own path first, the others folded under it), each book a
+ * fold with its passed lessons by chapter or part; lessons not yet passed are not listed one by one but counted on one
+ * line, with the way to the book.
  */
 export const getStaticPaths = localePaths;
 const { locale } = Astro.params as { locale: string };
@@ -20,11 +22,20 @@ const letters = "ABCDEFG";
 const all = studyBooks(locale);
 const levelOf = levelOfBook;
 type Book = StudyBook;
-const paths = MADRASAS.map((m) => ({
-  id: m.id,
-  name: (ui.madrasa.paths as Record<string, { name: string; short: string }>)[m.id],
-  books: all.filter((b) => b.madrasa === m.id).sort((a, b) => levelOf(a.id) - levelOf(b.id)),
-})).filter((m) => m.books.length > 0);
+const paths = [
+  // The introduction (al-Mabādiʾ, on no path: `madrasa` ""), then the paths.
+  { id: "", name: { name: `${introLevel(ui)}: ${ui.madrasa.intro.title}`, short: "" }, books: all.filter((b) => b.madrasa === "") },
+  ...MADRASAS.map((m) => ({
+    id: m.id as string,
+    name: (ui.madrasa.paths as Record<string, { name: string; short: string }>)[m.id],
+    // In the order the path reads them (level 1a, 1b, …; lib/course.ts pathBooks).
+    books: all.filter((b) => b.madrasa === m.id).sort((a, b) => levelOf(a.id) - levelOf(b.id) || order(m.id, a.id) - order(m.id, b.id)),
+  })),
+].filter((m) => m.books.length > 0);
+function order(m: string, id: string) {
+  const i = pathBooks(m).findIndex((x) => x.id === id);
+  return i === -1 ? 99 : i;
+}
 const lessonCount = (b: Book) => b.groups.reduce((n, g) => n + g.lessons.length, 0);
 ---
 
@@ -84,10 +95,10 @@ const lessonCount = (b: Book) => b.groups.reduce((n, g) => n + g.lessons.length,
     <div class="tikrar-paths">
       {
         paths.map((m) => (
-          <section class="tikrar-path" data-tikrar-path={m.id}>
+          <section class={m.id ? "tikrar-path" : "tikrar-path tikrar-intro"} data-tikrar-path={m.id || undefined} data-tikrar-intro={m.id ? undefined : ""}>
             <h2 class="tikrar-path-head">
               <span>{m.name.name}</span>
-              <span class="tikrar-path-mine" hidden>{P.yourPath}</span>
+              {m.id && <span class="tikrar-path-mine" hidden>{P.yourPath}</span>}
             </h2>
             {m.books.map((b) => (
               <details class="card tikrar-book" data-book={b.id}>

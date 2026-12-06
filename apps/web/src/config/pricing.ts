@@ -1,6 +1,6 @@
 /**
  * Access and prices. Three levels: without an account (the encyclopedia and three preview lessons in every
- * book), a free account (also the whole al-Mabādiʾ course, the first reading of the Ottoman path), and full access
+ * book), a free account (also the whole al-Mabādiʾ course, level 0, the introduction before every path), and full access
  * (every path, level and lesson; a subscription by the month or by the year). Payments run through Paddle, the merchant of record (it sells, charges and pays the
  * VAT of every country); a licence is written to Supabase by api/paddle.js. Prices are in euro (in pounds in the UK),
  * lower outside the West: the amounts and country lists are in pricing.json, which scripts/paddle-prices.mjs writes into

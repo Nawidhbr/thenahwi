@@ -10,9 +10,10 @@
     const visited = new Set(read("visited", []));
     // The rules of the path (lib/progress.js, sent in study-data.js): open, passed and next terms and lessons.
     const { stars } = window.__progress;
-    // The madrasa path chosen on the study page (config/madrasas.ts); before a choice, a learner who already
-    // studies the terms keeps the path they started on. A book on several paths opens by the reader's own path.
-    const madrasa = localStorage.getItem("madrasa") || (path.some((p) => scores[p.s] != null) ? "ottoman" : "");
+    // The madrasa path chosen on the study page (config/madrasas.ts); al-Mabādiʾ, level 0, comes before the paths, so
+    // its terms choose none, and a reader without a choice who already studies a book keeps the Ottoman path
+    // (lib/progress.js pathOf). A book on several paths opens by the reader's own path.
+    const madrasa = window.__progress.pathOf({ path, tracks }, scores, visited, localStorage.getItem("madrasa"));
     // Moderators and the teacher (staff: the account is in public.moderators, kept by lib/account-sync.ts) skip the
     // path: every lesson is open and every book readable. Only for the signed-in reader of this browser.
     const staff = !!localStorage.getItem("nahwi-auth") && localStorage.getItem("nahwi-moderator") === "1";

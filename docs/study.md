@@ -5,16 +5,26 @@ How a learner moves through the course. The content behind it is in `docs/conten
 
 ## Addresses
 
-- The portal is `/<locale>/study/`: first the choice of madrasa path, then that path's levels as cards (progress and
-  lock from the head script's `__study`). A locked level's card shows only its name and when it opens, and opens a
-  small window (what it is, when it opens, a preview) instead of its page. Once a path is chosen the page is calm:
-  the path's name is the title, the three madrasa cards fold away behind "Change path", the "Preview a lesson" button
-  goes once the reader has started; the level the reader is on is one wide ink panel, the levels to come short
-  cards below it. A level that holds several books (the Indian path's level 1: al-Jurjānī's Ṣughrā, then his
-  Kubrā) is one card per book, numbered 1a and 1b (`levelNumber` in `lib/course.ts`; the letter per language in
+- The portal is `/<locale>/study/`: first **level 0, the introduction** ("Level 0 · Introduction: Before the
+  madrasa"): al-Mabādiʾ, one card for both sciences, before and outside the madrasa paths and open to every reader,
+  whether or not a path is chosen (since 6 December 2026; `INTRODUCTION` in `config/madrasas.ts`, the `[data-intro]`
+  section). Then "Choose your madrasa" with the three path cards, then the chosen path's levels 1, 2, 3 as cards
+  (progress and lock from the head script's `__study`; `scripts/study-levels.js` renders level 0 first, then the
+  path). Before a choice the title is "Begin with al-Mabādiʾ, then choose your madrasa" and the main button starts
+  al-Mabādiʾ; with al-Mabādiʾ passed and no path yet it leads to the choice (`#madrasa`). A locked level's card shows
+  only its name and when it opens ("Opens after level 0" for the first books of level 1), and opens a small window
+  (what it is, when it opens, a preview) instead of its page. Once a path is chosen the page is calm: the path's name
+  is the title, level 0 stays above its levels as the first step (done or in progress), the three madrasa cards fold
+  away behind "Change path" (they open under level 0), the "Preview a lesson" button goes once the reader has
+  started; the level the reader is on is one wide ink panel, the levels to come short cards below it. A level that
+  holds several books (the Ottoman path's level 1: al-Amthila, Bināʾ al-afʿāl, al-Maqṣūd) is one card per book,
+  numbered 1a, 1b, 1c across its lanes (`levelNumber` in `lib/course.ts`; the letter per language in
   `madrasa.subLetters`), and a locked card names the card before it ("Opens after level 1a"). Every page that names a
-  book's level says 1a or 1b too (`pathLevel`), so a book's own page shows only its own level, not the other book. The Today card is not here but on the progress page, so the study page and the lessons stay
-  free of goals and counts.
+  book's level says 1a or 1b too (`pathLevel`), so a book's own page shows only its own level, not the other book;
+  for al-Mabādiʾ it says "Level 0 · Introduction" (`introLevel`), on its book page, its term lessons' way back, its
+  certificate, tikrār and the progress page. No address holds a level number, so renumbering the levels moved no
+  page. The Today card is not here but on the progress page, so the study page and the lessons stay free of goals and
+  counts.
 - Every book has one address whatever the path, `/<locale>/study/<book>/` (`bookPath`; `mabadi` for the
   terms of al-Mabādiʾ), and every lesson `/<locale>/study/<book>/<n>/` (score key `<book>-<n>`). The routes
   `pages/[locale]/study/[book]/index.astro` and `[lesson].astro` dispatch to `components/study/` (TermsBook,
@@ -28,7 +38,10 @@ How a learner moves through the course. The content behind it is in `docs/conten
 - The header shows a second "study" row in the portal (levels, text, practice; on phones a strip that scrolls sideways);
   the header and the phone tab bar are the same as in the knowledge base (Atlas, `docs/knowledge-base.md`). The portal stands
   on the soft ground (`--soft`), its cards white on it, square, with a hairline (`styles/atlas/study.css`).
-- **The look of the study page** (Atlas, since 1 December 2026): the three madrasa paths are white cards with the photo
+- **The look of the study page** (Atlas, since 1 December 2026): level 0 is a level of its own above everything
+  (its number 0, "Level 0 · Introduction: Before the madrasa", its lead and the two science tags under an ink rule),
+  with al-Mabādiʾ as one full-width card: an ink panel while it is the reader's current level, a white card once
+  passed (`.level-zero` in `styles/atlas/study.css`). The three madrasa paths are white cards with the photo
   in black and white beside the text, the chosen one with a blue rule at its start and the kicker "Your path". A level
   is its number (a square in the title face), its title, Arabic and lead under an ink rule; its two lanes stand side by
   side, each under its science as an Arabic tag (`components/ScienceTag.astro`: صَرْف orange, نَحْو blue) with its name and
@@ -53,16 +66,21 @@ in `progress.js`, plain JS sent inside `study-data.js` to the head script and te
   `lib/account-sync.ts` from `is_moderator()`, which also shows the moderation link in the account menu). It is a
   convenience in the browser, like every lock of the path.
 - Stars from a score out of 10: 1 star from 3, 2 from 6, 3 from 8.5.
-- A book opens when everything in its `a` is passed (for the first book after the terms: every term). Each next level
-  opens once every lesson of the level before it is passed; inside a level the ṣarf and naḥw lanes are read side by
-  side, each book after the one before it in its lane (`a` from `lib/course.ts` `needsOn`, `docs/content.md`). Lock
-  texts name the book to pass first (`track.lockBook`).
+- A book opens when everything in its `a` is passed: for the first books of a path's level 1, every term of
+  al-Mabādiʾ (`"terms"`), whichever path is chosen, or none. Each next level opens once every lesson of the level
+  before it is passed; inside a level the ṣarf and naḥw lanes are read side by side, each book after the one before it
+  in its lane (`a` from `lib/course.ts` `needsOn`, `docs/content.md`). Lock texts name what to pass first: al-Mabādiʾ
+  (`track.lockedIntro`, `track.lockIntro`) or the book (`track.lockBook`).
 - "Up next" skips level-2 terms, if any are ever added.
 - Scores stay in the browser (`scores` in localStorage). The head script in `BaseLayout` sets `data-locked` and
   `data-passed` on `<html>` before paint. Locked terms, related-term links and pop-up links show a lock and name the
   lesson to pass first. An account copies the scores to the server, but locks still come from the browser.
-- The madrasa choice is `madrasa` in localStorage (`data-madrasa` on `<html>`); a learner with term scores and no
-  choice keeps the Ottoman path. Only the chosen path's levels show.
+- The madrasa choice is `madrasa` in localStorage (`data-madrasa` on `<html>`); the reader's path is `pathOf` in
+  `progress.js` (tested): the choice, else none. Studying al-Mabādiʾ chooses no path. A reader without a choice who
+  already has a score in a book of a path is on that book's path (the Ottoman one if the book's path is unknown): until
+  6 December 2026 every term counted as level 1 of a path and such a reader was shown the Ottoman path. Only the chosen
+  path's levels show; level 0 always does. Nothing stored holds a level number: scores are by term or `<book>-<n>`,
+  the account keeps the path's id (`profiles.madrasa`), comments are keyed by address.
 - **A test** (`components/TermQuiz.astro`, `scripts/term-quiz.js`) starts with its own card: what the test asks, the
   hearts (in the blue of Atlas; spent ones as outlines; an info tile explains them) and "Start the test −1 ♥", which takes the heart and
   opens the questions. Every question of the lesson is in the page; one
@@ -90,8 +108,8 @@ study page has a "Preview a lesson" button (one at random). A locked book's page
 
 ## Practice (tikrār)
 
-`/<locale>/practice/` groups the passed lessons by madrasa path (the reader's own first, the others under "Other
-paths"); each book is a fold (`.tikrar-book`, "n of m passed", open when it has passed lessons) with its chapters or
+`/<locale>/practice/` groups the passed lessons: al-Mabādiʾ first, as level 0 on its own, then by madrasa path (the
+reader's own next, the others under "Other paths"; a path's books in the order it reads them); each book is a fold (`.tikrar-book`, "n of m passed", open when it has passed lessons) with its chapters or
 parts. Only passed lessons are listed; the rest are counted on one line per chapter. With nothing passed the page
 shows only a note and the way to the study portal. The learner picks passed lessons (by chapter, book or all),
 shuffles questions and answers, and takes a review test. The pool is `/<locale>/practice/questions.json`: the term
@@ -164,7 +182,9 @@ score.
 - Arabic is always vocalised and shown with its transliteration. In Arabic the term name is the Arabic term itself,
   so it is shown once.
 - The last term of each part leads to `/en/complete/<part>/` (noindex, not in the sitemap): progress for the first
-  reading and the choice to continue, practise or go home.
+  reading and the choice to continue, practise or go home; after the last part, the certificate and the way on to
+  level 1 of the reader's madrasa path (the study page). Al-Mabādiʾ's book page does the same once it is passed: its
+  "Continue" leads to the study page.
 - **Questions and remarks** (`components/LessonComments.astro`, `scripts/lesson-comments.ts`): every lesson and term
   ends with a conversation, one per lesson across all languages (keyed by the address without the locale:
   `terms/jins`, `level-2/kati/3`). Anyone reads the published messages (the view `comments_public`, fetched with a
@@ -204,7 +224,8 @@ and the lessons due for review, with a link to tikrār. Every finished test adds
 ## Progress
 
 `/<locale>/study/progress/` (`pages/[locale]/study/progress.astro`, `scripts/study-progress.js`; noindex, not in the
-sitemap, saved for offline use) shows the reader's madrasa path book by book: the steps passed with a bar, the
+sitemap, saved for offline use) shows al-Mabādiʾ (level 0, also before a path is chosen, with a link to choose one)
+and then the reader's madrasa path book by book: the steps passed with a bar, the
 average stars, the way on (the current book in the soft blue with a blue rule, its number and bar in blue), the certificate once a book is done, and for a
 book not yet open what must be passed first. Above it: lessons passed on the path, the average score, the days with
 a test in the last 30 (a strip of 30 squares, blue on a day with a test) and the lessons due for review; below it, up to five passed lessons with
@@ -227,7 +248,8 @@ they are (`heartsFullAt` in `lib/progress.js`), if notifications are allowed; it
 ## Texts
 
 `/<locale>/text/` is a library. Al-Mabādiʾ is at `/text/mabadi/`: our own text, with no print behind it, so its page
-lists the terms in book order (ṣarf first) rather than segments of a matn. A book with a matn (none yet) is grouped
+lists the terms in book order (ṣarf first) rather than segments of a matn. A book with a matn (a commentary of
+`commentaries/`, none yet) is grouped
 by part and chapter in `<details>` that start folded (a `#s<n>` link opens them), with the edition behind an info
 tile. The primers with a transcribed original are texts too, at `/text/<id>/` (`components/PrimerText.astro`;
 `text/[book].astro` dispatches to it or to `CommentaryText.astro`): the whole original by part and lesson in folds,

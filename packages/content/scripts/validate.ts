@@ -1,5 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-import { TRANSLATION_LOCALES, loadExercises, loadGlossary, loadLocale, loadMatn, loadQuizTranslations, loadQuizzes, loadTerms, loadCommentaries, loadBackground, loadCatalogue, loadNews, loadLibrary, loadLibraryTranslations, loadPrimers, loadPrimerTranslations, loadCurriculum, loadReviews, loadTabaqat } from "../src/load.ts";
+import { TRANSLATION_LOCALES, loadExercises, loadGlossary, loadLocale, loadMatn, loadQuizTranslations, loadQuizzes, loadTerms, loadCommentaries, loadBackground, loadCatalogue, loadNews, loadLibrary, loadLibraryTranslations, loadPrimers, loadPrimerTranslations, loadCurriculum, loadReviews, loadTabaqat, loadTabaqatTranslations } from "../src/load.ts";
 
 const { terms, errors: termErrors } = loadTerms();
 const { matn, errors: matnErrors } = loadMatn(terms);
@@ -17,6 +17,10 @@ const { news, errors: newsErrors } = loadNews();
 const { library, errors: libraryErrors, notes: libraryNotes } = loadLibrary(new Set(background.people.map((p) => p.slug)), ["kafiya", "shafiya", "izzi", "alfiyya", "ajurrumiyya", "qatr"]);
 const { translations: libraryTranslations, errors: libraryTrErrors } = loadLibraryTranslations(library, TRANSLATION_LOCALES);
 const { books: tabaqat, errors: tabaqatErrors, notes: tabaqatNotes } = loadTabaqat(new Set(background.people.map((p) => p.slug)), new Set(library.map((b) => b.id)));
+// The ṭabaqāt in the other languages: any part of a book, every part complete (docs/tabaqat-pipeline.md).
+const { translations: tabaqatTranslations, errors: tabaqatTrErrors, notes: tabaqatTrNotes } = loadTabaqatTranslations(tabaqat, TRANSLATION_LOCALES);
+tabaqatErrors.push(...tabaqatTrErrors);
+tabaqatNotes.push(...tabaqatTrNotes);
 const { primers, errors: primerErrors } = loadPrimers();
 const { translations: primerTranslations, errors: primerTrErrors, notes: primerTrNotes } = loadPrimerTranslations(primers);
 const { curriculum, errors: curriculumErrors } = loadCurriculum([{ id: "mabadi", kind: "first reading" }, ...primers.map((p) => ({ id: p.id, kind: "primer", subject: p.subject })), ...commentaries.filter((c) => c.track).map((c) => ({ id: c.id, kind: "book" }))]);
@@ -53,6 +57,7 @@ for (const n of primerTrNotes) console.log(`  ${n}`);
 writeFileSync(new URL("curriculum.json", out), `${JSON.stringify(curriculum)}\n`);
 writeFileSync(new URL("reviews.json", out), `${JSON.stringify(reviews)}\n`);
 writeFileSync(new URL("tabaqat.json", out), `${JSON.stringify(tabaqat)}\n`);
+writeFileSync(new URL("tabaqat-i18n.json", out), `${JSON.stringify(tabaqatTranslations)}\n`);
 for (const n of tabaqatNotes) console.log(`  ${n}`);
 for (const n of libraryNotes) console.log(`  ${n}`);
 for (const n of catalogueNotes) console.log(`  ${n}`);

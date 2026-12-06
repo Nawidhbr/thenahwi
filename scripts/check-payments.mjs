@@ -27,8 +27,9 @@ const results = [];
 const sd = readFileSync(`${ROOT}/apps/web/dist/en/study-data.js`, "utf8");
 const study = new Function("window", `${sd};return window.__studyVars;`)({});
 const MADRASA = "ottoman";
-// A book behind the paywall that opens as soon as al-Mabādiʾ's terms are passed (the first such book in the study data,
-// Mīzān al-ṣarf), so its first lesson is locked only by access, never by the order of lessons.
+// The paid book that opens straight after al-Mabādiʾ (level 0, the introduction before every path): a first book of a
+// path's level 1, the first such book in the study data, so its first lesson is locked only by access, never by the
+// order of lessons.
 const needs = (k) => (k.ap && k.ap[MADRASA]) || k.a;
 const BOOK = study.tracks.find((k) => k.id !== study.freeBook && needs(k).join() === "terms").id;
 const FIRST = readdirSync(`${ROOT}/apps/web/dist/en/study/${BOOK}`).filter((d) => /^\d+$/.test(d)).map(Number).sort((a, b) => a - b)[0];

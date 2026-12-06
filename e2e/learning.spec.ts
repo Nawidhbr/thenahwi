@@ -1,8 +1,9 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 
-// The study path as a learner meets it: terms open one at a time, a test with two stars opens the next,
-// later levels and their lessons stay locked until what comes before is passed, previews can be read while locked.
+// The study path as a learner meets it: al-Mabādiʾ is level 0, before the madrasa paths; its terms open one at a time,
+// a test with two stars opens the next, the paths' levels and their lessons stay locked until what comes before is
+// passed, previews can be read while locked.
 // Scores live in localStorage; each test starts in a fresh browser context, so with nothing passed.
 
 const bundle = JSON.parse(readFileSync(new URL("../packages/content/generated/terms.json", import.meta.url), "utf8"));
@@ -129,16 +130,54 @@ test("choosing a madrasa path is kept and shows that path's levels", async ({ pa
   await expect(html(page)).toHaveAttribute("data-madrasa", "indian");
 });
 
-// Level 2 and later: al-Amthila al-mukhtalifa, the first book of ṣarf on the Ottoman path's level 2 (the path a learner
-// with term scores and no choice keeps), opens once every term of al-Mabādiʾ is passed (docs/content.md, the paths).
-test("level 2 stays locked until the first reading is passed", async ({ page }) => {
+// Level 0 on the study page: al-Mabādiʾ first, before the choice of a path; it can be studied without a path, and passing
+// its terms chooses none (lib/progress.js pathOf); once a path is chosen, level 0 stays above its levels.
+test("al-Mabādiʾ is level 0, before the madrasa: studied without a path, it stays above the path once one is chosen", async ({ page }) => {
+  await page.goto("/en/study/");
+  const intro = page.locator('[data-intro] [data-level-card="0"]');
+  await expect(intro).toHaveAttribute("data-state", "current");
+  await expect(page.locator("#madrasa")).toBeVisible();
+  await expect(page.locator("#home-continue")).toHaveAttribute("href", "/en/study/mabadi/");
+  await page.goto(`/en/terms/${first}/`);
+  await answerQuiz(page, true);
+  await page.goto("/en/study/");
+  await expect(html(page)).not.toHaveAttribute("data-madrasa", /.*/);
+  await expect(intro.locator("[data-level-state]")).toContainText(`1 of ${terms.length} passed`);
+  await expect(page.locator("#home-continue")).toHaveAttribute("href", `/en/terms/${second}/`);
+  await page.locator('[data-pick="ottoman"]').click();
+  await expect(html(page)).toHaveAttribute("data-madrasa", "ottoman");
+  await expect(intro).toBeVisible();
+  await expect(intro).toHaveAttribute("data-state", "current");
+  await expect(page.locator("#madrasa")).toBeHidden();
+  const first1 = page.locator('[data-path="ottoman"] [data-level-card="1a"]');
+  await expect(first1).toHaveAttribute("data-state", "locked");
+  await expect(first1.locator("[data-level-state]")).toContainText("Opens after level 0");
+});
+
+test("with al-Mabādiʾ passed and no path chosen, the study page leads to the choice, and level 1 of every path is open", async ({ page }) => {
+  await passAllTerms(page);
+  await page.goto("/en/study/");
+  await expect(page.locator('[data-intro] [data-level-card="0"]')).toHaveAttribute("data-state", "done");
+  await expect(page.locator("#home-continue")).toHaveAttribute("href", "#madrasa");
+  for (const book of ["mizan", "amthila", "ajurrumiyya"]) {
+    await page.goto(`/en/study/${book}/1/`);
+    await expect(html(page), book).not.toHaveAttribute("data-locked", /.*/);
+  }
+  await page.goto("/en/study/");
+  await page.locator('[data-pick="north-african"]').click();
+  await expect(page.locator('[data-path="north-african"] [data-level-card="1"]')).toHaveAttribute("data-state", "current");
+});
+
+// Level 1 and later: al-Amthila al-mukhtalifa, the first book of ṣarf on the Ottoman path's level 1, opens once every
+// term of al-Mabādiʾ (level 0) is passed (docs/content.md, the paths).
+test("level 1 stays locked until al-Mabādiʾ, level 0, is passed", async ({ page }) => {
   await page.goto("/en/study/amthila/1/");
   await expect(html(page)).toHaveAttribute("data-locked", "term");
   await page.goto("/en/study/amthila/");
   await expect(html(page)).toHaveAttribute("data-level-locked", "");
 });
 
-test("with every term passed, the first lesson of level 2 opens and the second stays locked", async ({ page }) => {
+test("with every term passed, the first lesson of level 1 opens and the second stays locked", async ({ page }) => {
   await passAllTerms(page);
   await page.goto("/en/study/amthila/1/");
   await expect(html(page)).not.toHaveAttribute("data-locked", /.*/);
@@ -158,7 +197,7 @@ test("a preview lesson can be read while its level is locked", async ({ page }) 
   await expect(html(page)).toHaveAttribute("data-locked", "term");
 });
 
-// Level 3: al-ʿIzzī (32 lessons; previews 7, 17 and 26).
+// Level 2: al-ʿIzzī (32 lessons; previews 7, 17 and 26).
 test("a primer of a later level has previews too", async ({ page }) => {
   await page.goto("/en/study/izzi/7/?preview");
   await expect(html(page)).toHaveAttribute("data-preview", "");

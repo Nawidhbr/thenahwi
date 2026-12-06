@@ -804,10 +804,9 @@
     }
   },
   "track": {
-    "nav": "Tingkat 2",
     "title": "Tingkat-tingkat sesudah al-Mabadi'",
     "lead": "Sesudah al-Mabadi', bacalah kitab-kitab jalur madrasah Anda pelajaran demi pelajaran: teksnya, penjelasan kami dengan contoh dan diagram, serta tes singkat.",
-    "lockedNote": "Tingkat 2 terbuka setelah Anda meluluskan semua istilah bacaan pertama.",
+    "lockedIntro": "Kitab ini terbuka setelah Anda meluluskan semua istilah al-Mabadi', pendahuluan (tingkat 0).",
     "trackName": "Tingkat {track}",
     "lessons": "{n} pelajaran",
     "lessonOf": "Pelajaran {n} dari {m}",
@@ -821,7 +820,7 @@
     "next": "Pelajaran berikutnya:",
     "trackDone": "Ini pelajaran terakhir lajur {track}.",
     "back": "Kembali ke Tingkat {level}",
-    "lockBase": "Tingkat 2 terbuka setelah seluruh bacaan pertama. Anda sekarang di {name}.",
+    "lockIntro": "Kitab ini terbuka setelah al-Mabadi', pendahuluan (tingkat 0). Anda sekarang di {name}.",
     "lockLesson": "Pelajaran terbuka satu per satu. Raih dulu minimal dua bintang (6 dari 10) pada tes pelajaran {name}.",
     "lockPage": "Pelajaran terbuka satu per satu: raih minimal dua bintang (6 dari 10) pada tes sebuah pelajaran untuk membuka yang berikutnya.",
     "readAsTrack": "Kaji pelajaran demi pelajaran: Tingkat {track}",
@@ -829,12 +828,7 @@
     "blurbs": {},
     "topics": {},
     "lockLevel": "Tingkat {level} terbuka setelah Anda lulus semua pelajaran tingkat {prev}.",
-    "levels": {
-      "1": {
-        "title": "Tingkat 1: al-Mabadi'",
-        "lead": "Dasar-dasar sharaf dan nahwu, istilah demi istilah: setiap istilah beserta lafazh Arabnya, penjelasan yang sederhana, dan tes singkat."
-      }
-    },
+    "levels": {},
     "theText": "Teks",
     "lessonN": "Pelajaran {n}",
     "lockBook": "Kitab ini terbuka setelah Anda meluluskan setiap pelajaran {book}."
@@ -862,7 +856,7 @@
     "partsTitle": "Dua bagian",
     "parts": [
       "Ensiklopedia: kitab-kitab pegangan sharaf dan nahwu dan perpustakaan karya per abad, para ulama yang menulis dan mengajarkannya, kurikulum madrasah, serta berita dari ilmu-ilmu bahasa.",
-      "Portal belajar: tiga jalur madrasah, dibaca tingkat demi tingkat, semuanya dibuka dengan al-Mabadi'. Jalur India berlanjut dengan kitab-kitab dasar berbahasa Persia dari Dars-i Nizami, jalur Utsmani dengan al-Amtsilah dan Imam Birgivi, dan jalur Afrika Utara dengan al-Ajurrumiyyah. Setiap pelajaran diakhiri tes singkat; pelajaran berikutnya terbuka setelah Anda lulus."
+      "Portal belajar: al-Mabadi', pendahuluan sebelum madrasah (tingkat 0), lalu tiga jalur madrasah, dibaca tingkat demi tingkat. Jalur India dimulai dengan kitab-kitab dasar berbahasa Persia dari Dars-i Nizami, jalur Utsmani dengan al-Amtsilah dan Imam Birgivi, dan jalur Afrika Utara dengan al-Ajurrumiyyah. Setiap pelajaran diakhiri tes singkat; pelajaran berikutnya terbuka setelah Anda lulus."
     ],
     "nameTitle": "Mengapa nama ini",
     "nameBody": "An-Nahwi (النَّحْوِيّ) berarti “ahli nahwu”: gelar yang diberikan para penulis biografi kepada ulama nahwu, dari {sibawayh} sampai {ibnHisham}, seperti dalam kamus-kamus klasik para ahli nahwu, Thabaqat an-Nahwiyyin.",
@@ -937,7 +931,7 @@
         "arabic": "Arab"
       },
       "pathsTitle": "Belajar di jalur madrasah",
-      "pathsLead": "{books} kitab dalam {lessons} pelajaran, dibaca tingkat demi tingkat di jalur tiga tradisi madrasah.",
+      "pathsLead": "{books} kitab dalam {lessons} pelajaran: al-Mabadi', pendahuluan (tingkat 0), lalu tingkat demi tingkat di jalur tiga tradisi madrasah.",
       "pathMeta": "{levels} tingkat · {books} kitab",
       "tabaqatTitle": "Thabaqat para ahli nahwu",
       "tabaqatLead": "Dua sejarah klasik para ahli nahwu, masing-masing lengkap di situs ini, entri demi entri, dalam bahasa Arab cetakan pertamanya dengan terjemahan Inggris kami.",
@@ -1318,6 +1312,11 @@
       "place": "Tempat",
       "scholarPage": "Halaman ulama",
       "printNote": "Bahasa Arab cetakan {place} tahun {year}, berharakat; bahasa Inggrisnya terjemahan kami. Setiap nomor halaman membuka halaman itu dalam pindaian.",
+      "printNoteTranslated": "Bahasa Arab cetakan {place} tahun {year}, berharakat; terjemahan di bawahnya buatan kami, dari bahasa Arab dan bahasa Inggris kami, dan masih berupa draf. Setiap nomor halaman membuka halaman itu dalam pindaian.",
+      "printNoteArabic": "Bahasa Arab cetakan {place} tahun {year}, berharakat. Setiap nomor halaman membuka halaman itu dalam pindaian.",
+      "withEnglish": "Entri ini dengan terjemahan Inggris kami",
+      "entryDescriptionTranslated": "{name}{died} dalam {book} karya {author} (entri {n}): bahasa Arab cetakan {place} tahun {year}, berharakat, dengan terjemahan kami.",
+      "entryDescriptionArabic": "{name}{died} dalam {book} (entri {n}): bahasa Arab cetakan {place} tahun {year}, berharakat.",
       "overview": {
         "title": "Thabaqat para ahli nahwu, entri demi entri",
         "description": "Dua sejarah klasik para ahli nahwu, lengkap: Nuzhatul Alibba' karya Ibnul Anbari dan Bughyat al-Wu'at karya al-Suyuti, dalam bahasa Arab berharakat.",
@@ -1360,9 +1359,12 @@
         "sectionTitle": "{section}: Bughyat al-Wu'at, entri {from}–{to}",
         "appendixTitle": "{part}: {book}",
         "appendixDescription": "{part}, sesudah entri-entri {book} karya {author}: bahasa Arab cetakan {place} tahun {year}, berharakat, dengan terjemahan Inggris kami.",
+        "appendixDescriptionTranslated": "{part}, sesudah entri-entri {book} karya {author}: bahasa Arab cetakan {place} tahun {year}, berharakat, dengan terjemahan kami.",
+        "appendixDescriptionArabic": "{part}, sesudah entri-entri {book}: bahasa Arab cetakan {place} tahun {year}, berharakat.",
         "sectionDescription": "{section} dalam Bughyat al-Wu'at karya al-Suyuti: entri {from}–{to}, {n} ahli nahwu, masing-masing dalam bahasa Arab berharakat dengan terjemahan Inggris kami.",
         "appendix": "Sesudah entri-entri",
-        "englishOnly": "Entri-entri terbuka dalam bahasa Inggris, di samping bahasa Arab: halaman-halamannya belum diterjemahkan ke bahasa ini."
+        "englishOnly": "Entri-entri terbuka dalam bahasa Inggris, di samping bahasa Arab: halaman-halamannya belum diterjemahkan ke bahasa ini.",
+        "someTranslated": "{n} dari {m} entri sudah diterjemahkan ke bahasa ini; selebihnya terbuka dalam bahasa Inggris, di samping bahasa Arab."
       }
     }
   },
@@ -1420,7 +1422,17 @@
   },
   "madrasa": {
     "title": "Pilih madrasah Anda",
-    "lead": "Tiga jalur melalui sharaf dan nahwu, tingkat demi tingkat, mengikuti kitab-kitab yang dibaca di madrasah-madrasah besar. Ketiganya dibuka dengan al-Mabadi'; sesudahnya, setiap tingkat punya dua lajur berdampingan, sharaf dan nahwu. Pilih satu untuk memulai; Anda dapat menggantinya kapan saja, dan apa yang sudah Anda luluskan tetap lulus.",
+    "startTitle": "Mulailah dengan al-Mabadi', lalu pilih madrasah Anda",
+    "startLead": "Al-Mabadi' adalah tingkat 0, pendahuluan sharaf dan nahwu sebelum setiap jalur. Sesudahnya datang tiga jalur madrasah, dibaca tingkat demi tingkat, dengan sharaf dan nahwu berdampingan.",
+    "chooseLead": "Setiap jalur mengikuti kitab-kitab yang dibaca di madrasah-madrasahnya. Pilih satu sekarang atau sesudah al-Mabadi'; Anda dapat menggantinya kapan saja, dan apa yang sudah Anda luluskan tetap lulus.",
+    "intro": {
+      "title": "Sebelum madrasah",
+      "lead": "Satu langkah untuk ketiga jalur, gratis dengan akun: bacalah sebelum atau sesudah Anda memilih madrasah. Setelah Anda lulus, tingkat 1 setiap jalur terbuka.",
+      "book": "Istilah-istilah pertama sharaf dan nahwu, istilah demi istilah: kalimah dan macam-macamnya, huruf asli dan wazan, zaman-zaman fi'il, i'rab dan jumlah.",
+      "start": "Mulai dengan istilah pertama",
+      "pageTitle": "al-Mabadi': istilah-istilah pertama sharaf dan nahwu",
+      "onward": "Tingkat 1 jalur madrasah Anda"
+    },
     "choose": "Pilih jalur ini",
     "chosen": "Jalur Anda",
     "none": "Pilih jalur di atas untuk melihat tingkat-tingkatnya.",
@@ -1462,73 +1474,57 @@
       "shinqiti": "Syinqith",
       "barelwi": "Bareli"
     },
-    "levels": {
+    "pathLevels": {
       "indian-1": {
-        "title": "al-Mabadi'",
-        "arabic": "المَبَادِئ",
-        "lead": "Dasar-dasar sharaf dan nahwu, istilah demi istilah, gratis dengan akun: kalimah dan macam-macamnya, huruf asli dan wazan, zaman-zaman fi'il, i'rab dan jumlah."
-      },
-      "ottoman-1": {
-        "title": "al-Mabadi'",
-        "arabic": "المَبَادِئ",
-        "lead": "Dasar-dasar sharaf dan nahwu, istilah demi istilah, gratis dengan akun: kalimah dan macam-macamnya, huruf asli dan wazan, zaman-zaman fi'il, i'rab dan jumlah."
-      },
-      "north-african-1": {
-        "title": "al-Mabadi'",
-        "arabic": "المَبَادِئ",
-        "lead": "Dasar-dasar sharaf dan nahwu, istilah demi istilah, gratis dengan akun: kalimah dan macam-macamnya, huruf asli dan wazan, zaman-zaman fi'il, i'rab dan jumlah."
-      },
-      "indian-2": {
         "title": "Mizan ash-Sharf dan Nahw-i Mir",
         "arabic": "مِيزَانُ الصَّرْفِ · نَحْوِ مِير",
         "lead": "Kitab-kitab dasar berbahasa Persia dari Dars-i Nizami, dibaca berdampingan di tahun pertama: mizan fa'ala dan wazan-wazan fi'il; macam-macam kalimah, i'rab dan jumlah, bersama seratus 'amil karya 'Abdul Qahir al-Jurjani."
       },
-      "indian-3": {
+      "indian-2": {
         "title": "Hidayatun Nahwi",
         "arabic": "هِدَايَةُ النَّحْوِ",
         "lead": "Kitab pegangan nahwu berbahasa Arab yang dibaca sebelum al-Kafiyah di Dars-i Nizami: isim, fi'il dan huruf, beserta i'rabnya, dengan urutan al-Kafiyah."
       },
-      "indian-4": {
+      "indian-3": {
         "title": "al-Kafiyah, Syarh Jami dan asy-Syafiyah",
         "arabic": "الْكَافِيَةُ · شَرْحُ جَامِي · الشَّافِيَةُ",
         "lead": "Dua kitab pegangan Ibnul Hajib, puncak nahwu dan sharaf, dengan syarah al-Jami atas al-Kafiyah."
       },
-      "ottoman-2": {
+      "ottoman-1": {
         "title": "al-Amtsilah, Bina' al-Af'al dan al-Maqshud",
         "arabic": "الْأَمْثِلَةُ · الْبِنَاءُ · الْمَقْصُودُ",
         "lead": "Emsile, Bina dan Maksud, kitab-kitab pertama madrasah Utsmani, semuanya sharaf: bentuk-bentuk nashara yang dijabarkan, pembentukan fi'il, dan wazan-wazan fi'il mujarrad dan mazid."
       },
-      "ottoman-3": {
+      "ottoman-2": {
         "title": "al-'Izzi, Marah al-Arwah, al-'Awamil dan Izhar",
         "arabic": "الْعِزِّيُّ · الْمَرَاحُ · الْعَوَامِلُ · الْإِظْهَارُ",
         "lead": "Sharaf berlanjut dengan al-'Izzi dan Marah al-Arwah, termasuk fi'il-fi'il mu'tal; di sampingnya nahwu dimulai, dengan al-'Awamil dan Izhar al-Asrar karya Imam Birgivi: 'amil, ma'mul dan i'rab."
       },
-      "ottoman-4": {
+      "ottoman-3": {
         "title": "al-Kafiyah dengan Mulla Jami",
         "arabic": "الْكَافِيَةُ · مُلَّا جَامِي",
         "lead": "Al-Kafiyah karya Ibnul Hajib dengan syarah al-Jami, sebagaimana dibaca di madrasah Utsmani."
       },
-      "north-african-2": {
+      "north-african-1": {
         "title": "al-Ajurrumiyyah",
         "arabic": "الْآجُرُّومِيَّةُ",
         "lead": "Kitab nahwu pertama yang ringkas karya Ibnu Ajurrum, dihafal dari Maghrib sampai Jawa: kalam, i'rab dan tanda-tandanya, fi'il-fi'il, serta isim-isim yang marfu', manshub dan makhfudh."
       },
-      "north-african-3": {
+      "north-african-2": {
         "title": "Qathrun Nada, al-'Izzi dan Lamiyatul Af'al",
         "arabic": "قَطْرُ النَّدَى · الْعِزِّيُّ · لَامِيَّةُ الْأَفْعَالِ",
         "lead": "Nahwu tingkat menengah karya Ibnu Hisyam berdampingan dengan sharaf az-Zanjani dan nazham Ibnu Malik tentang fi'il."
       },
-      "north-african-4": {
+      "north-african-3": {
         "title": "Alfiyah",
         "arabic": "الْأَلْفِيَّةُ",
         "lead": "Seribu bait Ibnu Malik, puncak jalur ini."
       }
     },
     "startWith": "Mulai: {name}",
-    "leadShort": "Tiga jalur madrasah, dibaca tingkat demi tingkat, dengan sharaf dan nahwu berdampingan. Pilih jalur yang kitab-kitabnya ingin Anda baca; Anda dapat menggantinya kapan saja, dan apa yang sudah Anda luluskan tetap lulus.",
     "change": "Ganti jalur",
     "stages": {
-      "foundations": "Dasar",
+      "introduction": "Pendahuluan",
       "beginner": "Pemula",
       "intermediate": "Menengah",
       "advanced": "Lanjutan"

@@ -57,6 +57,8 @@ const hasText = getMatn().sections.some((s) => s.segments.length > 0);
         ) : (
           <>
             <a class="btn btn-red" href={`/${locale}/study/mabadi/certificate/`}>{ui.certificate.link}</a>
+            {/* Al-Mabādiʾ is level 0: the way on is level 1 of the reader's madrasa path (or the choice of one). */}
+            <a class="btn btn-outline" href={`/${locale}/study/`}>{ui.madrasa.intro.onward} <span class="arrow" aria-hidden="true">→</span></a>
             {hasText && <a class="btn btn-outline" href={`/${locale}/text/mabadi/`}>{ui.complete.readWhole}</a>}
           </>
         )

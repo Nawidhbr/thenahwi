@@ -74,7 +74,8 @@ const handbooks = [...KB_BOOKS].sort((a, b) => parseInt(a.died, 10) - parseInt(b
 const sciencesOf = (xs: string[]) => SCIENCE_ORDER.filter((s) => xs.includes(s) && isScience(s));
 
 // The three madrasa paths: their first and last book, their traditions, and how many levels and books, from the
-// curriculum; each card leads to the article on its path.
+// curriculum (the path's own levels 1, 2, 3 and books; al-Mabādiʾ, level 0, comes before all three and is named in the
+// section's lead); each card leads to the article on its path.
 const traditionNames = ui.madrasa.traditions as Record<string, string>;
 const pathArticles = articlesOf(locale, "curricula");
 const paths = MADRASAS.map((m) => {
@@ -87,7 +88,7 @@ const paths = MADRASAS.map((m) => {
     arabic: P.arabic,
     route: books.length > 1 ? `${books[0].title} → ${books.at(-1)!.title}` : (books[0]?.title ?? ""),
     traditions: m.traditions.map((x) => traditionNames[x] ?? x).join(" · "),
-    meta: fmt(H.pathMeta, { levels: num(m.levels.length), books: num(books.length + 1) }),
+    meta: fmt(H.pathMeta, { levels: num(m.levels.length), books: num(books.length) }),
     href: article ? articleHref(locale, article) : kbPath.study(locale),
   };
 });

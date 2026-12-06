@@ -3,7 +3,8 @@
 // [book]/entries.json.ts) once the reader types or picks a century, and lists the first matches in the same rows as the
 // sections' pages. Matching and the marks follow the site search (window.__hl, see HighlightLib). The old addresses of a
 // section on this page (#s3, #section=s3) and of the parts after the entries (#kuna) lead to their own pages;
-// #century=c9 still picks a century.
+// #century=c9 still picks a century. An entry whose page is not built in the page's language (a Bughya entry not yet
+// translated into it) leads to its English page.
 (() => {
   const V = JSON.parse(document.currentScript.dataset.vars);
   const box = document.querySelector("[data-tb-search]");
@@ -36,7 +37,7 @@
     try {
       const res = await fetch(V.src);
       if (!res.ok) throw new Error(String(res.status));
-      // [n, id, name, heading, year, century, place, pages, section, other names]
+      // [n, id, name, heading, year, century, place, pages, section, other names, 1 when its page is in this language]
       rows = (await res.json()).map((r) => ({ r, q: [r[2], r[3], r[6], r[4], r[1].replace(/-/g, " "), r[9]].join(" ").toLowerCase() }));
     } catch {
       failed = true;
@@ -50,11 +51,11 @@
     if (text) e.textContent = text;
     return e;
   };
-  const row = ([n, id, name, heading, year, , place, pages]) => {
+  const row = ([n, id, name, heading, year, , place, pages, , , own]) => {
     const li = el("li");
     const a = el("a", "tb-row");
-    a.href = V.entry.replace("{id}", id);
-    if (V.english) a.hreflang = "en";
+    a.href = (own ? V.entry : V.entryEn).replace("{id}", id);
+    if (!own) a.hreflang = "en";
     // The name isolated (<bdi>), so a final apostrophe stays with it on a right-to-left page (lib/rtl-latin.ts).
     a.append(el("span", "tb-row-n", String(n)), el("bdi", "tb-row-name", name));
     // A page range stays left to right on a right-to-left page (lib/tabaqat.ts, ltrRun).

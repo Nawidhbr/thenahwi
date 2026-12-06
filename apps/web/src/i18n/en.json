@@ -804,10 +804,9 @@
     }
   },
   "track": {
-    "nav": "Level 2",
     "title": "The levels after al-Mabādiʾ",
     "lead": "After al-Mabādiʾ, read the books of your madrasa path lesson by lesson: the text, our explanation with examples and diagrams, and a short test.",
-    "lockedNote": "Level 2 opens once you have passed every term of the first reading.",
+    "lockedIntro": "This book opens once you have passed every term of al-Mabadi', the introduction (level 0).",
     "trackName": "Level {track}",
     "lessons": "{n} lessons",
     "lessonOf": "Lesson {n} of {m}",
@@ -821,7 +820,7 @@
     "next": "Next lesson:",
     "trackDone": "This was the last lesson of track {track}.",
     "back": "Back to level {level}",
-    "lockBase": "Level 2 opens after the whole first reading. You are now at {name}.",
+    "lockIntro": "This book opens after al-Mabadi', the introduction (level 0). You are now at {name}.",
     "lockLesson": "Lessons open one by one. First earn at least two stars (6 out of 10) on the test of lesson {name}.",
     "lockPage": "Lessons open one by one: earn at least two stars (6 out of 10) on a lesson's test to open the next.",
     "readAsTrack": "Study it lesson by lesson: level {track}",
@@ -829,12 +828,7 @@
     "blurbs": {},
     "topics": {},
     "lockLevel": "Level {level} opens once you have passed every lesson of level {prev}.",
-    "levels": {
-      "1": {
-        "title": "Level 1: al-Mabādiʾ",
-        "lead": "The foundations of ṣarf and naḥw, term by term: every term with its Arabic, a plain explanation and a short test."
-      }
-    },
+    "levels": {},
     "theText": "The text",
     "lessonN": "Lesson {n}",
     "lockBook": "This book opens once you have passed every lesson of {book}."
@@ -862,7 +856,7 @@
     "partsTitle": "Two parts",
     "parts": [
       "The encyclopedia: the handbooks of ṣarf and naḥw and a library of works by century, the scholars who wrote and taught them, the madrasa curricula, and news from the language sciences.",
-      "The study portal: three madrasa paths, read level by level, all opening with al-Mabādiʾ. The Indian path continues with the Persian primers of the Dars-i Niẓāmī, the Ottoman path with al-Amthila and Birgivī, and the North-African path with al-Ājurrūmiyya. Every lesson ends with a short test; the next one opens when you pass it."
+      "The study portal: al-Mabadi', the introduction before the madrasa (level 0), then three madrasa paths, read level by level. The Indian path begins with the Persian primers of the Dars-i Nizami, the Ottoman path with al-Amthila and Birgivi, and the North-African path with al-Ajurrumiyya. Every lesson ends with a short test; the next one opens when you pass it."
     ],
     "nameTitle": "Why the name",
     "nameBody": "al-Naḥwī (النَّحْوِيّ) means “the grammarian”: the title the biographers give to the scholars of naḥw, from {sibawayh} to {ibnHisham}, as in the classic dictionaries of grammarians, the Ṭabaqāt al-naḥwiyyīn.",
@@ -937,7 +931,7 @@
         "arabic": "Arabic"
       },
       "pathsTitle": "Study a madrasa path",
-      "pathsLead": "{books} books in {lessons} lessons, read level by level along the paths of three madrasa traditions.",
+      "pathsLead": "{books} books in {lessons} lessons: al-Mabadi', the introduction (level 0), then level by level along the paths of three madrasa traditions.",
       "pathMeta": "{levels} levels · {books} books",
       "tabaqatTitle": "The tabaqat of the grammarians",
       "tabaqatLead": "Two classical histories of the grammarians, each on the site whole, entry by entry, in the Arabic of its first print with our English.",
@@ -1318,6 +1312,11 @@
       "place": "Place",
       "scholarPage": "Scholar page",
       "printNote": "The Arabic of the {place} print of {year}, vocalised; the English is our translation. Each page number opens that page of the scan.",
+      "printNoteTranslated": "The Arabic of the {place} print of {year}, vocalised; the translation under it is ours, made from the Arabic and our English, a draft. Each page number opens that page of the scan.",
+      "printNoteArabic": "The Arabic of the {place} print of {year}, vocalised. Each page number opens that page of the scan.",
+      "withEnglish": "This entry with our English translation",
+      "entryDescriptionTranslated": "{name}{died} in {author}'s {book} (entry {n}): the Arabic of the {place} print of {year}, vocalised, with our translation.",
+      "entryDescriptionArabic": "{name}{died} in {book} (entry {n}): the Arabic of the {place} print of {year}, vocalised.",
       "overview": {
         "title": "The ṭabaqāt of the grammarians, entry by entry",
         "description": "Two classical histories of the grammarians, whole: Ibn al-Anbārī's Nuzhat al-alibbāʾ and al-Suyūṭī's Bughyat al-wuʿāt, in vocalised Arabic with our English.",
@@ -1360,9 +1359,12 @@
         "sectionTitle": "{section}: Bughyat al-wuʿāt, entries {from}–{to}",
         "appendixTitle": "{part}: {book}",
         "appendixDescription": "{part}, after the entries of {author}'s {book}: the Arabic of the {place} print of {year}, vocalised, with our English.",
+        "appendixDescriptionTranslated": "{part}, after the entries of {author}'s {book}: the Arabic of the {place} print of {year}, vocalised, with our translation.",
+        "appendixDescriptionArabic": "{part}, after the entries of {book}: the Arabic of the {place} print of {year}, vocalised.",
         "sectionDescription": "{section} of al-Suyūṭī's Bughyat al-wuʿāt: entries {from}–{to}, {n} grammarians, each in vocalised Arabic with our English.",
         "appendix": "After the entries",
-        "englishOnly": "The entries open in English, beside the Arabic: their pages are not yet translated into this language."
+        "englishOnly": "The entries open in English, beside the Arabic: their pages are not yet translated into this language.",
+        "someTranslated": "{n} of the {m} entries are translated into this language; the others open in English, beside the Arabic."
       }
     }
   },
@@ -1420,7 +1422,17 @@
   },
   "madrasa": {
     "title": "Choose your madrasa",
-    "lead": "Three paths through ṣarf and naḥw, level by level, following the books that the great madrasas read. All three open with al-Mabādiʾ; after it, every level has two lanes side by side, ṣarf and naḥw. Choose one to begin; you can change it at any time, and what you have passed stays passed.",
+    "startTitle": "Begin with al-Mabadi', then choose your madrasa",
+    "startLead": "Al-Mabadi' is level 0, the introduction to sarf and nahw before every path. After it come the three madrasa paths, read level by level, sarf and nahw side by side.",
+    "chooseLead": "Each path follows the books its madrasas read. Choose one now or after al-Mabadi'; you can change it at any time, and what you have passed stays passed.",
+    "intro": {
+      "title": "Before the madrasa",
+      "lead": "One step for all three paths, free with an account: read it before you choose your madrasa or after. When it is passed, level 1 of every path opens.",
+      "book": "The first terms of sarf and nahw, term by term: the word and its kinds, root and pattern, the tenses, i'rab and the sentence.",
+      "start": "Start with the first term",
+      "pageTitle": "al-Mabadi': the first terms of sarf and nahw",
+      "onward": "Level 1 of your madrasa path"
+    },
     "choose": "Choose this path",
     "chosen": "Your path",
     "none": "Choose a path above to see its levels.",
@@ -1462,73 +1474,57 @@
       "shinqiti": "Shinqīṭ",
       "barelwi": "Barelī"
     },
-    "levels": {
+    "pathLevels": {
       "indian-1": {
-        "title": "al-Mabādiʾ",
-        "arabic": "المَبَادِئ",
-        "lead": "The foundations of ṣarf and naḥw, term by term, free with an account: the word and its kinds, root and pattern, the tenses, iʿrāb and the sentence."
-      },
-      "ottoman-1": {
-        "title": "al-Mabādiʾ",
-        "arabic": "المَبَادِئ",
-        "lead": "The foundations of ṣarf and naḥw, term by term, free with an account: the word and its kinds, root and pattern, the tenses, iʿrāb and the sentence."
-      },
-      "north-african-1": {
-        "title": "al-Mabādiʾ",
-        "arabic": "المَبَادِئ",
-        "lead": "The foundations of ṣarf and naḥw, term by term, free with an account: the word and its kinds, root and pattern, the tenses, iʿrāb and the sentence."
-      },
-      "indian-2": {
         "title": "Mīzān al-ṣarf and Naḥw-i Mīr",
         "arabic": "مِيزَانُ الصَّرْفِ · نَحْوِ مِير",
         "lead": "The Persian primers of the Dars-i Niẓāmī, read in the first year side by side: the scale faʿala and the patterns of the verb; the parts of speech, iʿrāb and the sentence, with ʿAbd al-Qāhir al-Jurjānī's hundred governors."
       },
-      "indian-3": {
+      "indian-2": {
         "title": "Hidāyat al-naḥw",
         "arabic": "هِدَايَةُ النَّحْوِ",
         "lead": "The Arabic handbook of naḥw read before al-Kāfiya in the Dars-i Niẓāmī: the noun, the verb and the particle, with their iʿrāb, in the order of al-Kāfiya."
       },
-      "indian-4": {
+      "indian-3": {
         "title": "al-Kāfiya, Sharḥ Jāmī and al-Shāfiya",
         "arabic": "الْكَافِيَةُ · شَرْحُ جَامِي · الشَّافِيَةُ",
         "lead": "Ibn al-Ḥājib's two handbooks, the summits of naḥw and ṣarf, with Jāmī's commentary on al-Kāfiya."
       },
-      "ottoman-2": {
+      "ottoman-1": {
         "title": "al-Amthila, Bināʾ al-afʿāl and al-Maqṣūd",
         "arabic": "الْأَمْثِلَةُ · الْبِنَاءُ · الْمَقْصُودُ",
         "lead": "Emsile, Binâ and Maksûd, the first books of the Ottoman madrasa, all ṣarf: the forms of naṣara set out, the building of the verbs, and the patterns of the bare and augmented verb."
       },
-      "ottoman-3": {
+      "ottoman-2": {
         "title": "al-ʿIzzī, Marāḥ al-arwāḥ, al-ʿAwāmil and Iẓhār",
         "arabic": "الْعِزِّيُّ · الْمَرَاحُ · الْعَوَامِلُ · الْإِظْهَارُ",
         "lead": "Ṣarf goes on with al-ʿIzzī and Marāḥ al-arwāḥ, the weak verbs included; beside it naḥw begins, with Imām Birgivī's al-ʿAwāmil and Iẓhār al-asrār: the governors, the governed and iʿrāb."
       },
-      "ottoman-4": {
+      "ottoman-3": {
         "title": "al-Kāfiya with Molla Câmî",
         "arabic": "الْكَافِيَةُ · مُلَّا جَامِي",
         "lead": "Ibn al-Ḥājib's al-Kāfiya with Jāmī's commentary, as read in the Ottoman madrasa."
       },
-      "north-african-2": {
+      "north-african-1": {
         "title": "al-Ājurrūmiyya",
         "arabic": "الْآجُرُّومِيَّةُ",
         "lead": "Ibn Ājurrūm's short first book of naḥw, learnt by heart from the Maghrib to Java: speech, iʿrāb and its signs, the verbs, and the nouns in the nominative, accusative and genitive."
       },
-      "north-african-3": {
+      "north-african-2": {
         "title": "Qaṭr al-nadā, al-ʿIzzī and Lāmiyyat al-afʿāl",
         "arabic": "قَطْرُ النَّدَى · الْعِزِّيُّ · لَامِيَّةُ الْأَفْعَالِ",
         "lead": "Ibn Hishām's intermediate naḥw beside the ṣarf of al-Zanjānī and Ibn Mālik's poem on the verb."
       },
-      "north-african-4": {
+      "north-african-3": {
         "title": "al-Alfiyya",
         "arabic": "الْأَلْفِيَّةُ",
         "lead": "Ibn Mālik's thousand verses, the summit of the path."
       }
     },
     "startWith": "Start: {name}",
-    "leadShort": "Three madrasa paths, read level by level, with ṣarf and naḥw side by side. Pick the one whose books you want to read; you can change it at any time, and what you have passed stays passed.",
     "change": "Change path",
     "stages": {
-      "foundations": "Foundations",
+      "introduction": "Introduction",
       "beginner": "Beginner",
       "intermediate": "Intermediate",
       "advanced": "Advanced"

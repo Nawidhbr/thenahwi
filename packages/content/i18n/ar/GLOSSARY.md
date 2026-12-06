@@ -350,3 +350,6 @@ column "Persian of the books" gives the word of the Persian primers that each Ar
   (ثَلَاثَةُ … عَشَرَةُ, compounds joined by a no-break space), before «قُرُونٍ».
 - The cities of the prints (interface `places`, 1 December 2026), unvocalised as in the other print notes: القاهرة،
   كلكتا، كامبريدج، القسطنطينية، كانبور، لكهنؤ (as Indian prints and Nadwa write it, not لكناو).
+- Level 0 (6 December 2026, interface translator): the stage Introduction «التَّمْهِيدُ» («المستوى 0 · التَّمْهِيد»; in
+  prose «المبادئ»، وهي التمهيد (المستوى 0)); “Before the madrasa” «قَبْلَ مَسَالِكِ المَدَارِسِ», not «قبل المدرسة», which
+  reads as pre-school. The stage Foundations «الأُسُسُ» above is no longer used; «المُقَدِّمَةُ» stays a book's introduction.

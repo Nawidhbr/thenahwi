@@ -1,16 +1,19 @@
 import { describe, expect, it } from "vitest";
-import { levelNumber, needsOn, pathLevel, subOf } from "../src/lib/course";
+import { levelNumber, needsOn, pathBooks, pathLevel, subOf, trackSteps } from "../src/lib/course";
 import { t } from "../src/i18n";
-import { MADRASAS } from "../src/config/madrasas";
+import { INTRODUCTION, MADRASAS, levelCourses } from "../src/config/madrasas";
 
 // A book's level as its madrasa path counts it (lib/course.ts pathLevel); a level that holds several books is shown as
-// 1a, 1b (levelNumber). Al-Mabādiʾ opens all three paths.
+// 1a, 1b (levelNumber). Al-Mabādiʾ is level 0, the introduction before and outside the three paths.
 describe("the level a page names", () => {
-  it("names al-Mabādiʾ level 1 on every path", () => {
-    const named = pathLevel(t("en"), "mabadi");
-    expect(named).toContain("Indian path · level 1");
-    expect(named).toContain("Ottoman path · level 1");
-    expect(named).toContain("North-African path · level 1");
+  it("names al-Mabādiʾ level 0, the introduction, on no path", () => {
+    expect(pathLevel(t("en"), "mabadi")).toBe("Level 0 · Introduction");
+  });
+  it("names the first books of the paths level 1", () => {
+    expect(pathLevel(t("en"), "mizan")).toBe("Indian path · level 1a");
+    expect(pathLevel(t("en"), "amthila")).toBe("Ottoman path · level 1a");
+    expect(pathLevel(t("en"), "ajurrumiyya")).toBe("North-African path · level 1");
+    expect(pathLevel(t("en"), "hidaya")).toBe("Indian path · level 2");
   });
   it("leaves a book alone on its level without a letter", () => {
     expect(subOf("mabadi", "indian")).toBeUndefined();
@@ -27,25 +30,61 @@ describe("the level a page names", () => {
 // preparation are skipped; a book in preparation counts for nothing.
 describe("the lanes of a level", () => {
   const levels = [
-    { n: 1, terms: true as const },
-    { n: 2, lanes: [{ subject: "sarf" as const, items: [{ id: "s1", kind: "primer" as const }, { id: "s2", kind: "primer" as const }] }, { subject: "nahw" as const, items: [{ id: "soon1", kind: "soon" as const }, { id: "n1", kind: "primer" as const }] }] },
-    { n: 3, lanes: [{ subject: "nahw" as const, items: [{ id: "soon2", kind: "soon" as const }] }] },
-    { n: 4, lanes: [{ subject: "sarf" as const, items: [{ id: "s3", kind: "primer" as const }] }, { subject: "nahw" as const, items: [{ id: "n2", kind: "primer" as const }] }] },
+    { n: 1, lanes: [{ subject: "sarf" as const, items: [{ id: "s1", kind: "primer" as const }, { id: "s2", kind: "primer" as const }] }, { subject: "nahw" as const, items: [{ id: "soon1", kind: "soon" as const }, { id: "n1", kind: "primer" as const }] }] },
+    { n: 2, lanes: [{ subject: "nahw" as const, items: [{ id: "soon2", kind: "soon" as const }] }] },
+    { n: 3, lanes: [{ subject: "sarf" as const, items: [{ id: "s3", kind: "primer" as const }] }, { subject: "nahw" as const, items: [{ id: "n2", kind: "primer" as const }] }] },
   ];
-  it("opens the first book of each lane after the level before", () => {
-    expect(needsOn(levels, "s1")).toEqual({ d: 2, a: ["terms"] });
-    expect(needsOn(levels, "n1")).toEqual({ d: 2, a: ["terms"] });
+  it("opens the first book of each lane of level 1 after the introduction, al-Mabādiʾ", () => {
+    expect(needsOn(levels, "s1")).toEqual({ d: 1, a: ["terms"] });
+    expect(needsOn(levels, "n1")).toEqual({ d: 1, a: ["terms"] });
   });
   it("opens a later book of a lane after the one before it in the same lane", () => {
-    expect(needsOn(levels, "s2")).toEqual({ d: 2, a: ["s1"] });
+    expect(needsOn(levels, "s2")).toEqual({ d: 1, a: ["s1"] });
   });
   it("skips a level only in preparation and asks for every course of the last level that has some", () => {
-    expect(needsOn(levels, "s3")).toEqual({ d: 4, a: ["s1", "s2", "n1"] });
-    expect(needsOn(levels, "n2")).toEqual({ d: 4, a: ["s1", "s2", "n1"] });
+    expect(needsOn(levels, "s3")).toEqual({ d: 3, a: ["s1", "s2", "n1"] });
+    expect(needsOn(levels, "n2")).toEqual({ d: 3, a: ["s1", "s2", "n1"] });
   });
-  it("leaves the first reading open and knows no book that is not on the path", () => {
-    expect(needsOn(levels, "mabadi")).toEqual({ d: 1, a: [] });
+  it("goes back to the introduction over levels only in preparation", () => {
+    const later = [{ n: 1, lanes: [{ subject: "sarf" as const, items: [{ id: "soon1", kind: "soon" as const }] }] }, ...levels.slice(2).map((l) => ({ ...l, n: 2 }))];
+    expect(needsOn(later, "s3")).toEqual({ d: 2, a: ["terms"] });
+  });
+  it("knows no book that is not on the path, al-Mabādiʾ included", () => {
+    expect(needsOn(levels, "mabadi")).toBeNull();
     expect(needsOn(levels, "x")).toBeNull();
+  });
+});
+
+// The course as it is (curriculum.json): al-Mabādiʾ before and outside the paths, the paths numbered from 1, and every
+// first book of a lane on level 1 opening straight after al-Mabādiʾ.
+describe("the introduction and the paths", () => {
+  it("are level 0 and levels 1, 2, 3 …", () => {
+    expect(INTRODUCTION.n).toBe(0);
+    for (const m of MADRASAS) expect(m.levels.map((l) => l.n)).toEqual(m.levels.map((_, i) => i + 1));
+  });
+  it("put al-Mabādiʾ on no path", () => {
+    for (const m of MADRASAS) for (const l of m.levels) expect(levelCourses(l).map((c) => c.id)).not.toContain("mabadi");
+    expect(trackSteps().map((k) => k.id)).not.toContain("mabadi");
+  });
+  it("open every path's level 1 after al-Mabādiʾ alone", () => {
+    const steps = new Map(trackSteps().map((k) => [k.id, k]));
+    for (const m of MADRASAS) {
+      const lv = m.levels[0];
+      for (const lane of lv.lanes ?? []) {
+        const first = lane.items.find((i) => i.kind !== "soon");
+        if (!first) continue;
+        const k = steps.get(first.id)!;
+        expect((k.ap?.[m.id] ?? k.a), `${m.id} ${first.id}`).toEqual(["terms"]);
+        expect(k.d).toBe(1);
+      }
+    }
+  });
+  it("walk a path from al-Mabādiʾ, level 0", () => {
+    for (const m of MADRASAS) {
+      const books = pathBooks(m.id);
+      expect(books[0]).toMatchObject({ id: "mabadi", level: 0 });
+      expect(books.slice(1).every((b) => b.level >= 1)).toBe(true);
+    }
   });
 });
 

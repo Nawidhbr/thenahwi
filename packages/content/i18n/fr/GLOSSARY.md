@@ -347,3 +347,5 @@ list when it is made. The layout follows the English source list, `packages/cont
 - The cities of the prints (interface `places`, 1 December 2026): Le Caire, Calcutta, Cambridge, Constantinople, Kanpur,
   Lucknow. Since « de » + « Le Caire » would need « du Caire », a template names the city in brackets: « l'édition
   (Le Caire, 1908) », never « l'édition de {place} ».
+- Level 0 (6 December 2026, interface translator): the stage Introduction « Introduction » (« Niveau 0 · Introduction »),
+  in prose « al-Mabâdi', l'introduction (niveau 0) »; "Before the madrasa" « Avant la madrasa ».

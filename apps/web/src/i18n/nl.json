@@ -804,10 +804,9 @@
     }
   },
   "track": {
-    "nav": "Niveau 2",
     "title": "De niveaus na al-Mabadi'",
     "lead": "Lees na al-Mabadi' de boeken van je madrasapad les voor les: de tekst, onze uitleg met voorbeelden en schema's, en een korte toets.",
-    "lockedNote": "Niveau 2 gaat open zodra je elk begrip van de eerste lezing hebt gehaald.",
+    "lockedIntro": "Dit boek gaat open zodra je elk begrip van al-Mabadi', de inleiding (niveau 0), hebt gehaald.",
     "trackName": "Niveau {track}",
     "lessons": "{n} lessen",
     "lessonOf": "Les {n} van {m}",
@@ -821,7 +820,7 @@
     "next": "Volgende les:",
     "trackDone": "Dit was de laatste les van spoor {track}.",
     "back": "Terug naar niveau {level}",
-    "lockBase": "Niveau 2 gaat open na de hele eerste lezing. Je bent nu bij {name}.",
+    "lockIntro": "Dit boek gaat open na al-Mabadi', de inleiding (niveau 0). Je bent nu bij {name}.",
     "lockLesson": "Lessen gaan één voor één open. Haal eerst minstens twee sterren (6 van de 10) op de toets van les {name}.",
     "lockPage": "Lessen gaan één voor één open: haal minstens twee sterren (6 van de 10) op de toets van een les om de volgende te openen.",
     "readAsTrack": "Bestudeer het les voor les: niveau {track}",
@@ -829,12 +828,7 @@
     "blurbs": {},
     "topics": {},
     "lockLevel": "Niveau {level} gaat open zodra je elke les van niveau {prev} hebt gehaald.",
-    "levels": {
-      "1": {
-        "title": "Niveau 1: al-Mabadi'",
-        "lead": "De grondslagen van sarf en nahw, begrip voor begrip: elk begrip met zijn Arabisch, een heldere uitleg en een korte toets."
-      }
-    },
+    "levels": {},
     "theText": "De tekst",
     "lessonN": "Les {n}",
     "lockBook": "Dit boek gaat open zodra je elke les van {book} hebt gehaald."
@@ -862,7 +856,7 @@
     "partsTitle": "Twee delen",
     "parts": [
       "De encyclopedie: de handboeken van sarf en nahw en een bibliotheek van werken per eeuw, de geleerden die ze schreven en onderwezen, de leerplannen van de madrasa, en nieuws uit de taalwetenschappen.",
-      "Het studieportaal: drie madrasapaden, niveau voor niveau gelezen, die alle drie beginnen met al-Mabadi'. Het Indiase pad gaat verder met de Perzische beginnersboeken van de Dars-i Nizami, het Ottomaanse pad met al-Amthila en Birgivi, en het Noord-Afrikaanse pad met al-Ajurrumiyya. Elke les eindigt met een korte toets; de volgende gaat open als je die haalt."
+      "Het studieportaal: al-Mabadi', de inleiding die aan de madrasa voorafgaat (niveau 0), daarna drie madrasapaden, niveau voor niveau gelezen. Het Indiase pad begint met de Perzische beginnersboeken van de Dars-i Nizami, het Ottomaanse pad met al-Amthila en Birgivi, en het Noord-Afrikaanse pad met al-Ajurrumiyya. Elke les eindigt met een korte toets; de volgende gaat open als je die haalt."
     ],
     "nameTitle": "Waarom deze naam",
     "nameBody": "al-Nahwi (النَّحْوِيّ) betekent “de grammaticus”: de titel die de biografen geven aan de geleerden van de nahw, van {sibawayh} tot {ibnHisham}, zoals in de klassieke woordenboeken van grammatici, de Tabaqat al-nahwiyyin.",
@@ -937,7 +931,7 @@
         "arabic": "Arabisch"
       },
       "pathsTitle": "Volg een madrasapad",
-      "pathsLead": "{books} boeken in {lessons} lessen, niveau voor niveau gelezen langs de paden van drie madrasatradities.",
+      "pathsLead": "{books} boeken in {lessons} lessen: al-Mabadi', de inleiding (niveau 0), daarna niveau voor niveau langs de paden van drie madrasatradities.",
       "pathMeta": "{levels} niveaus · {books} boeken",
       "tabaqatTitle": "De tabaqat van de grammatici",
       "tabaqatLead": "Twee klassieke geschiedenissen van de grammatici, elk volledig op de site, vermelding voor vermelding, in het Arabisch van zijn eerste druk met ons Engels.",
@@ -1318,6 +1312,11 @@
       "place": "Plaats",
       "scholarPage": "Pagina van de geleerde",
       "printNote": "Het Arabisch van de druk van {place} uit {year}, gevocaliseerd; het Engels is onze vertaling. Elk bladzijdenummer opent die bladzijde in de scan.",
+      "printNoteTranslated": "Het Arabisch van de druk van {place} uit {year}, gevocaliseerd; de vertaling eronder is van ons, gemaakt uit het Arabisch en ons Engels, en nog een concept. Elk bladzijdenummer opent die bladzijde in de scan.",
+      "printNoteArabic": "Het Arabisch van de druk van {place} uit {year}, gevocaliseerd. Elk bladzijdenummer opent die bladzijde in de scan.",
+      "withEnglish": "Deze vermelding met onze Engelse vertaling",
+      "entryDescriptionTranslated": "{name}{died} in {book} van {author} (vermelding {n}): het Arabisch van de druk van {place} uit {year}, gevocaliseerd, met onze vertaling.",
+      "entryDescriptionArabic": "{name}{died} in {book} (vermelding {n}): het Arabisch van de druk van {place} uit {year}, gevocaliseerd.",
       "overview": {
         "title": "De tabaqat van de grammatici, vermelding voor vermelding",
         "description": "Twee klassieke geschiedenissen van de grammatici, volledig: Ibn al-Anbari's Nuzhat al-alibba' en al-Suyuti's Bughyat al-wu'at, in gevocaliseerd Arabisch.",
@@ -1360,9 +1359,12 @@
         "sectionTitle": "{section}: Bughyat al-wu'at, vermeldingen {from}–{to}",
         "appendixTitle": "{part}: {book}",
         "appendixDescription": "{part}, na de vermeldingen in {book} van {author}: het Arabisch van de druk van {place} uit {year}, gevocaliseerd, met ons Engels.",
+        "appendixDescriptionTranslated": "{part}, na de vermeldingen in {book} van {author}: het Arabisch van de druk van {place} uit {year}, gevocaliseerd, met onze vertaling.",
+        "appendixDescriptionArabic": "{part}, na de vermeldingen in {book}: het Arabisch van de druk van {place} uit {year}, gevocaliseerd.",
         "sectionDescription": "{section} van al-Suyuti's Bughyat al-wu'at: vermeldingen {from}–{to}, {n} grammatici, elk in gevocaliseerd Arabisch met ons Engels.",
         "appendix": "Na de vermeldingen",
-        "englishOnly": "De vermeldingen openen in het Engels, naast het Arabisch: hun pagina's zijn nog niet in deze taal vertaald."
+        "englishOnly": "De vermeldingen openen in het Engels, naast het Arabisch: hun pagina's zijn nog niet in deze taal vertaald.",
+        "someTranslated": "{n} van de {m} vermeldingen zijn in deze taal vertaald; de andere openen in het Engels, naast het Arabisch."
       }
     }
   },
@@ -1420,7 +1422,17 @@
   },
   "madrasa": {
     "title": "Kies je madrasa",
-    "lead": "Drie paden door sarf en nahw, niveau voor niveau, volgens de boeken die de grote madrasa's lazen. Alle drie beginnen met al-Mabadi'; daarna heeft elk niveau twee banen naast elkaar, sarf en nahw. Kies er een om te beginnen; je kunt altijd wisselen, en wat je gehaald hebt, blijft gehaald.",
+    "startTitle": "Begin met al-Mabadi', kies dan je madrasa",
+    "startLead": "Al-Mabadi' is niveau 0: de inleiding tot sarf en nahw die aan elk pad voorafgaat. Daarna komen de drie madrasapaden, niveau voor niveau gelezen, met sarf en nahw naast elkaar.",
+    "chooseLead": "Elk pad volgt de boeken die zijn madrasa's lazen. Kies er nu een of na al-Mabadi'; je kunt altijd wisselen, en wat je gehaald hebt, blijft gehaald.",
+    "intro": {
+      "title": "Voor de madrasa",
+      "lead": "Eén stap voor alle drie de paden, gratis met een account: lees hem voordat je je madrasa kiest of daarna. Als je hem gehaald hebt, gaat niveau 1 van elk pad open.",
+      "book": "De eerste begrippen van sarf en nahw, begrip voor begrip: het woord en zijn soorten, wortel en patroon, de tijden, de i'rab en de zin.",
+      "start": "Begin met het eerste begrip",
+      "pageTitle": "al-Mabadi': de eerste begrippen van sarf en nahw",
+      "onward": "Niveau 1 van je madrasapad"
+    },
     "choose": "Kies dit pad",
     "chosen": "Jouw pad",
     "none": "Kies hierboven een pad om de niveaus te zien.",
@@ -1462,73 +1474,57 @@
       "shinqiti": "Shinqit",
       "barelwi": "Bareli"
     },
-    "levels": {
+    "pathLevels": {
       "indian-1": {
-        "title": "al-Mabadi'",
-        "arabic": "المَبَادِئ",
-        "lead": "De grondslagen van sarf en nahw, begrip voor begrip, gratis met een account: het woord en zijn soorten, wortel en patroon, de tijden, de i'rab en de zin."
-      },
-      "ottoman-1": {
-        "title": "al-Mabadi'",
-        "arabic": "المَبَادِئ",
-        "lead": "De grondslagen van sarf en nahw, begrip voor begrip, gratis met een account: het woord en zijn soorten, wortel en patroon, de tijden, de i'rab en de zin."
-      },
-      "north-african-1": {
-        "title": "al-Mabadi'",
-        "arabic": "المَبَادِئ",
-        "lead": "De grondslagen van sarf en nahw, begrip voor begrip, gratis met een account: het woord en zijn soorten, wortel en patroon, de tijden, de i'rab en de zin."
-      },
-      "indian-2": {
         "title": "Mizan al-sarf en Nahw-i Mir",
         "arabic": "مِيزَانُ الصَّرْفِ · نَحْوِ مِير",
         "lead": "De Perzische beginnersboeken van de Dars-i Nizami, in het eerste jaar naast elkaar gelezen: de weegschaal fa'ala en de patronen van het werkwoord; de woordsoorten, de i'rab en de zin, met de honderd regeerders van 'Abd al-Qahir al-Jurjani."
       },
-      "indian-3": {
+      "indian-2": {
         "title": "Hidayat al-nahw",
         "arabic": "هِدَايَةُ النَّحْوِ",
         "lead": "Het Arabische handboek van de nahw dat in de Dars-i Nizami voor al-Kafiya gelezen wordt: het naamwoord, het werkwoord en het partikel, met hun i'rab, in de volgorde van al-Kafiya."
       },
-      "indian-4": {
+      "indian-3": {
         "title": "al-Kafiya, Sharh Jami en al-Shafiya",
         "arabic": "الْكَافِيَةُ · شَرْحُ جَامِي · الشَّافِيَةُ",
         "lead": "De twee handboeken van Ibn al-Hajib, de hoogtepunten van nahw en sarf, met het commentaar van Jami op al-Kafiya."
       },
-      "ottoman-2": {
+      "ottoman-1": {
         "title": "al-Amthila, Bina' al-af'al en al-Maqsud",
         "arabic": "الْأَمْثِلَةُ · الْبِنَاءُ · الْمَقْصُودُ",
         "lead": "Emsile, Bina en Maksud, de eerste boeken van de Ottomaanse madrasa, allemaal sarf: de vormen van nasara op een rij, de bouw van de werkwoorden, en de patronen van het kale en het vermeerderde werkwoord."
       },
-      "ottoman-3": {
+      "ottoman-2": {
         "title": "al-'Izzi, Marah al-arwah, al-'Awamil en Izhar",
         "arabic": "الْعِزِّيُّ · الْمَرَاحُ · الْعَوَامِلُ · الْإِظْهَارُ",
         "lead": "De sarf gaat verder met al-'Izzi en Marah al-arwah, de zwakke werkwoorden inbegrepen; daarnaast begint de nahw, met al-'Awamil en Izhar al-asrar van Imam Birgivi: de regeerders, het geregeerde en de i'rab."
       },
-      "ottoman-4": {
+      "ottoman-3": {
         "title": "al-Kafiya met Molla Cami",
         "arabic": "الْكَافِيَةُ · مُلَّا جَامِي",
         "lead": "Al-Kafiya van Ibn al-Hajib met het commentaar van Jami, zoals gelezen in de Ottomaanse madrasa."
       },
-      "north-african-2": {
+      "north-african-1": {
         "title": "al-Ajurrumiyya",
         "arabic": "الْآجُرُّومِيَّةُ",
         "lead": "Het korte eerste boek van de nahw van Ibn Ajurrum, uit het hoofd geleerd van de Maghreb tot Java: de kalam, de i'rab en zijn tekens, de werkwoorden, en de naamwoorden in raf', nasb en khafd."
       },
-      "north-african-3": {
+      "north-african-2": {
         "title": "Qatr al-nada, al-'Izzi en Lamiyyat al-af'al",
         "arabic": "قَطْرُ النَّدَى · الْعِزِّيُّ · لَامِيَّةُ الْأَفْعَالِ",
         "lead": "De nahw voor gevorderde beginners van Ibn Hisham, naast de sarf van al-Zanjani en het gedicht van Ibn Malik over het werkwoord."
       },
-      "north-african-4": {
+      "north-african-3": {
         "title": "al-Alfiyya",
         "arabic": "الْأَلْفِيَّةُ",
         "lead": "De duizend verzen van Ibn Malik, het hoogtepunt van het pad."
       }
     },
     "startWith": "Begin: {name}",
-    "leadShort": "Drie madrasapaden, niveau voor niveau gelezen, met sarf en nahw naast elkaar. Kies het pad waarvan je de boeken wilt lezen; je kunt altijd wisselen, en wat je gehaald hebt, blijft gehaald.",
     "change": "Ander pad kiezen",
     "stages": {
-      "foundations": "Grondslagen",
+      "introduction": "Inleiding",
       "beginner": "Beginner",
       "intermediate": "Gevorderd",
       "advanced": "Ver gevorderd"

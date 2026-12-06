@@ -143,7 +143,7 @@ stay in `fonts-alt.css` for the settings.
   `.rule-list`, `.figures-row` (dt label, dd number in Kufi), `.facts` (two columns, B-Scholar).
 - Sciences: `components/ScienceTag.astro` (`science`, `locale`) in a `.sci-tags` row; `lib/sciences.ts` has the Arabic
   names and the order; their names in the reader's language are `sciences` in the UI dictionaries. The six handbooks
-  carry `sciences` in `config/kb-books.json`; the library (`background/library.json`) has no science per work yet.
+  carry `sciences` in `config/kb-books.json`; the library (`background/library.json`) gives each work its `sciences` (since 6 December).
 - Cards: `.card` (square, hairline; `.card-current` with a blue rule at its start), `.link-card` (kicker,
   `.link-card-title`, `.kufi`, `.link-card-sub`, and `.link-card-meta` from `home.css`), `.panel-soft`, `.panel-deep`.
   `.chips`, `.badge`, `.badges` are square now.
@@ -437,8 +437,8 @@ are as they were.
   Not run: a full build and `npm run check`.
 
 Next: `BookStructure.astro` (the parts of al-Mabādiʾ in the study portal) still shows its rotated tile, styled in
-`study.css`; it changes with the study portal's tiles. The library has no science per work: a `sciences` field in
-`library.json` would fill the empty cells.
+`study.css`; it changes with the study portal's tiles. The library's empty science cells were filled on 6
+December by a `sciences` field in `library.json`.
 
 ## End round: done / left
 
@@ -498,8 +498,8 @@ Done (2 December 2026, not committed), the leftovers:
   the library's languages, the ṭabaqāt's order, the madrasa traditions, the contact topics) or by the iPhone app's
   `make-assets.mjs` (`app.offline…`, `app.retry`).
 
-Left: the app icons, the iPhone app's launch screen and notification colour (the owner decides); the store screenshots
-(`public/screenshots/`); the library has no science per work (`library.json`, content).
+Left: nothing of this round. The app icons, the launch screen, the notification colour and the store screenshots
+were done on 2 December ("Apps and icons" below); the library's sciences per work followed on 6 December.
 
 ## Apps and icons: done / left
 
@@ -542,5 +542,5 @@ notification colour to change:
 
 Left: the iPhone app needs a new build on the owner's Mac and a new version in the App Store for the icon and the launch
 screen (`store/ios/README.md`, "The look"); the Android package, when it is made, takes the new icons from the
-manifest. Not changed: `store/android/listing/en.md` still writes ṣarf and naḥw with marks, and
-`docs/setup-new-site.md` (step 11) names only `make-assets.mjs` for the app's own files.
+manifest. The Play listing (`store/android/listing/en.md`) is written without marks, and `docs/setup-new-site.md` (step 11) names
+`make-icons.mjs` and `make-screenshots.mjs` (2 December).

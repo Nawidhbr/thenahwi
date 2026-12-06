@@ -27,9 +27,11 @@ pipeline is in `docs/news.md`.
   `scripts/scholars-filter.js`, which hides list items: so the rows are list items laid out on one grid, `.lib-…` in
   `atlas/kb.css`). The whole row is the link. The handbooks stand out with a blue rule at their start, the kicker "One
   of the six handbooks", their whole summary and the size of their catalogue. A work's sciences are tags, only from the
-  data (`workSciences` in `lib/work-sciences.ts`, tested in `test/work-sciences.test.ts`): a handbook's own `sciences`
-  (`config/kb-books.json`), else the lane a work is read in on the study paths (`curriculum.json`), else the sciences
-  of the work it is `on`, through the chain; the rest have none until the library gets a science per work. On a phone
+  data (`workSciences` in `lib/work-sciences.ts`, tested in `test/work-sciences.test.ts`): first the work's own
+  `sciences` in `background/library.json` (set from what it is, one science unless it really treats more; only in the
+  English file, the translations take it from there; empty for the ṭabaqāt, which the site does not tag), else a
+  handbook's own `sciences` (`config/kb-books.json`), else the lane a work is read in on the study paths
+  (`curriculum.json`), else the sciences of the work it is `on`, through the chain. On a phone
   and an upright tablet each row is a block (the title and the Arabic, the summary, then author · died · kind and the
   tags). A handbook has its page `/books/<id>/` (`components/HandbookPage.astro`): the head with "Book I", the title,
   the Arabic, the lead and the facts (full title, author, died, science, the catalogue's size), the photo beside it;
@@ -94,9 +96,10 @@ pipeline is in `docs/news.md`.
     the lists of kunyas, nicknames and nisbas, of names shared and names written alike, and the chapter of hadiths, some
     830 KB of the page's HTML) each have a page too, `/tabaqat/bughya/appendix/<id>/` (`[book]/appendix/[part].astro`;
     the old `#kuna` … lead there), listed on the book's page under "After the entries"; the author's closing stays a fold. Because it is so large, its **entry
-    pages are built in English only** (`entryLanguages: "en"`): the other languages show the book's page, link to the
-    English entries (`entryHref`), and their language menu leads from an entry to their own book page
-    (`ENGLISH_ONLY`, `englishOnlyFallback` in `i18n/index.ts`); its entries in the site search carry the name, the year
+    pages are built only in English, in Arabic and in the languages an entry is translated into** (`entryLanguages:
+    "en"`, `entryLocale`): the other languages show the book's page, link to the English entries (`entryHref`, the
+    rows, the search's `entries.json`), and their language menu leads from an entry to its row in their section page
+    (`pageIn`, `englishOnlyFallback` in `i18n/index.ts`); its entries in the site search carry the name, the year
     of death and the id only. Its scan is the Internet Archive's, and its pages link to the archive's page viewer
     (`edition.pageUrl`, "{leaf}" = PDF page − 1).
   - Both: the book page has its head (KbHero with the author, his death, the print and the number of entries), our
@@ -107,8 +110,10 @@ pipeline is in `docs/news.md`.
     entry page is B-Entry: the crumbs (Ṭabaqāt, the book, the section), "Entry 21 of 181" in Kufi, the name and the
     Arabic heading; the Arabic paragraph by paragraph under an ink rule and between hairlines
     (`components/TabaqatParagraphs.astro`: verse as hemistichs side by side), each with its page above it, linked to
-    that page of the scan (PDF page = print page + `edition.offset`), a button that copies it, and our English under it
-    (shown, no longer behind a fold); the notes on doubtful readings in a fold; the entries before and after as
+    that page of the scan (PDF page = print page + `edition.offset`), a button that copies it, and under it the
+    translation in the page's language where the entry is translated, else our English (marked `lang="en"`); on an
+    Arabic page the Arabic alone, the print's heading as the h1 with the transliteration under it, and a link card to
+    the English page (decisions 2026-12-06); the notes on doubtful readings in a fold; the entries before and after as
     outlined links. At the side the facts (died, place, the pages of the print linked to the scan, the section), the
     scholar's page as a soft card, his entry in the other book as a link card, and a word on the print. Number ranges
     stay left to right on right-to-left pages (`ltrRun`, `rangeVars`). The Gregorian year beside an entry's Hijri year
@@ -121,7 +126,9 @@ pipeline is in `docs/news.md`.
     entries `nuzhat-al-alibba` and `bughyat-al-wuat` and the menu (Ṭabaqāt, the overview) link to the books;
     the entries are in the site search. Interface text in `kb.tabaqat` (the Bughya's own in `kb.tabaqat.bughya`, the
     overview's in `kb.tabaqat.overview`). The pages are English (our translation) in every language until translated
-    (`lib/translated.ts`).
+    (`i18n/<code>/tabaqat/<book>.json`, laid over the English by `tabaqatIn`; `docs/tabaqat-pipeline.md`, "Translating
+    the ṭabaqāt"); a translated page counts as the language's own (`lib/translated.ts`), and the note on the print
+    says whose text is shown (`printNote`, `printNoteTranslated`, `printNoteArabic`).
 - **Glossary** `/glossary/` and `/glossary/<slug>/` (`background/concepts/`, schema `BackgroundConcept`): every concept
   of ṣarf and naḥw, free to read without an account, as the knowledge base's way into search: one page per concept with its
   vocalised Arabic and transliteration, a one-sentence definition, an explanation, examples, related concepts, the

@@ -10,6 +10,7 @@ import { tracks, lessonTitle, bookName, primers, pathLevel, placeOfBook, primerP
  * (pages/[locale]/practice/) and the progress page (pages/[locale]/study/progress.astro).
  */
 export interface StudyGroup { key: string; title: string; arabic?: string; lessons: { slug: string; name: string; arabic?: string }[] }
+/** `madrasa`: the path the book belongs to first; "" for al-Mabādiʾ, the introduction, which stands before every path. */
 export interface StudyBook { id: string; madrasa: string; label: string; title: string; arabic: string; author?: string; href: string; groups: StudyGroup[] }
 
 export function studyBooks(locale: string): StudyBook[] {
@@ -19,10 +20,10 @@ export function studyBooks(locale: string): StudyBook[] {
   const matn = getMatn();
   const chapterOf = new Map(matn.sections.flatMap((s) => s.segments.map((g) => [g.id, s.chapter] as const)));
 
-  // Al-Mabādiʾ terms, by chapter.
+  // Al-Mabādiʾ terms, by chapter: the introduction, level 0, on no path.
   const mabadi: StudyBook = {
     id: "mabadi",
-    madrasa: "ottoman",
+    madrasa: "",
     label: pathLevel(ui, "mabadi"),
     title: matn.title,
     arabic: matn.arabicTitle,
@@ -76,5 +77,5 @@ export function studyBooks(locale: string): StudyBook[] {
   return [mabadi, ...primerBooks, ...trackBooks];
 }
 
-/** A book's level on its own path (1 for al-Mabādiʾ). */
-export const levelOfBook = (id: string) => (id === "mabadi" ? 1 : placeOfBook(id).d);
+/** A book's level on its own path (0 for al-Mabādiʾ, the introduction before every path). */
+export const levelOfBook = (id: string) => (id === "mabadi" ? 0 : placeOfBook(id).d);

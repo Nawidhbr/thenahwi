@@ -2,10 +2,10 @@ import { getLibrary, getPrimers, getQuiz, getTerms, getTracks, type Chapter, typ
 import { MADRASAS, levelCourses, type MadrasaLevel } from "../config/madrasas";
 
 /**
- * The study path. Terms open one at a time: first every term of the first
- * reading (level 1) in book order, then the terms from the commentaries
- * (level 2). A term opens when the one before it is passed: at least two stars,
- * i.e. 6 out of 10 on its test (or, while a term has no test yet, a visit).
+ * The study path of al-Mabādiʾ, the introduction (level 0, before every madrasa path). Terms open one at a time:
+ * first every term of the first reading (a term's own `level` 1) in book order, then the terms from the commentaries
+ * (a term's `level` 2, none yet). A term opens when the one before it is passed: at least two stars, i.e. 6 out of 10
+ * on its test (or, while a term has no test yet, a visit).
  */
 export interface Step {
   /** Term slug. */
@@ -45,12 +45,12 @@ export function nextStep(slug: string): string | undefined {
 export const starsFor = (score: number) => (score >= 8.5 ? 3 : score >= 6 ? 2 : score >= 3 ? 1 : 0);
 
 /**
- * The levels after the first reading (al-Mabādiʾ): books read lesson by lesson, a ṣarf lane and a naḥw lane on
- * every level (on the Indian path: Mīzān al-ṣarf and Naḥw-i Mīr first). Level 2 opens once
- * the whole study path above (first reading and the terms from the commentaries) is passed; each
- * further level opens once every lesson of the level before it is passed. Lessons open one at a time,
- * like the terms. Lesson URLs: /<locale>/study/<book>/<n>/ (one address per book, whatever the path); n is the lesson group
- * (lessons.json for a commentary on al-Mabādiʾ).
+ * The levels of the madrasa paths, after the introduction (al-Mabādiʾ, level 0): books read lesson by lesson, a ṣarf
+ * lane and a naḥw lane on every level (on the Indian path: Mīzān al-ṣarf and Naḥw-i Mīr first). A path's level 1 opens
+ * once the whole study path above (the terms of al-Mabādiʾ) is passed; each further level opens once every lesson of
+ * the level before it is passed. Lessons open one at a time, like the terms. Lesson URLs: /<locale>/study/<book>/<n>/
+ * (one address per book, whatever the path; no level in the address); n is the lesson group (lessons.json for a
+ * commentary on al-Mabādiʾ).
  */
 export interface TrackStep {
   /** Lesson id, e.g. izzi-2 (also the key of its score). */
@@ -63,9 +63,9 @@ export interface TrackStep {
 
 export interface TrackInfo {
   book: Commentary;
-  /** "2", or "2A" if a level offers a choice. */
+  /** The book's track number ("2", or "2A" if a level offers a choice): an id, not the level shown on its path. */
   track: string;
-  /** The level number (2, 3, …). */
+  /** The track number as a number (2, 3, …). */
   level: number;
   lessons: (Lesson & { index: number })[];
 }
@@ -89,14 +89,21 @@ export const primerLessonPath = (locale: string, id: string, n: number) => `/${l
 
 /** The primer's lessons with their part, and the madrasa level a book stands on (for the pages). */
 export const placeOfBook = (id: string) => placeOf(id);
-/** "Indian path · level 2": a book's level as its madrasa path counts it (each path it stands on, its own first). */
-export function pathLevel(ui: LevelUi & { madrasa: { pathLevel: string; paths: Record<string, { short: string }> } }, id: string): string {
+/**
+ * "Indian path · level 1": a book's level as its madrasa path counts it (each path it stands on, its own first); for
+ * al-Mabādiʾ, which stands before every path, "Level 0 · Introduction" (introLevel).
+ */
+export function pathLevel(ui: LevelUi & { madrasa: { pathLevel: string; levelStage: string; stages: Record<string, string>; paths: Record<string, { short: string }> } }, id: string): string {
+  if (id === "mabadi") return introLevel(ui);
   return placesOf(id)
     .map((p) => ui.madrasa.pathLevel.replace("{path}", ui.madrasa.paths[p.m]?.short ?? p.m).replace("{n}", levelNumber(ui, p.d, subOf(id, p.m))))
     .join(" · ");
 }
 
 type LevelUi = { madrasa: { subLevel: string; subLetters: string } };
+/** "Level 0 · Introduction": the name of al-Mabādiʾ's place, before and outside the madrasa paths. */
+export const introLevel = (ui: { madrasa: { levelStage: string; stages: Record<string, string> } }) =>
+  ui.madrasa.levelStage.replace("{n}", "0").replace("{stage}", ui.madrasa.stages.introduction ?? "");
 /** A level's number as the pages show it: "2", or "1a", "1b" for each book of a level that holds several. */
 export function levelNumber(ui: LevelUi, d: number, sub?: number): string {
   if (sub === undefined) return String(d);
@@ -112,8 +119,9 @@ export function subOf(id: string, m: string): number | undefined {
   return items.length > 1 ? items.indexOf(id) : undefined;
 }
 
-/** Where a book (a primer or a book read lesson by lesson) stands in its madrasa path: the level shown, and what must be passed first; for a book on several paths, the path it belongs to (a primer's `madrasa`) or the first. */
+/** Where a book (a primer or a book read lesson by lesson) stands in its madrasa path: the level shown, and what must be passed first; for a book on several paths, the path it belongs to (a primer's `madrasa`) or the first. Al-Mabādiʾ stands before every path: level 0, needing nothing, on no path. */
 function placeOf(id: string): { d: number; a: string[]; m: string; ap?: Record<string, string[]> } {
+  if (id === "mabadi") return { d: 0, a: [], m: "" };
   const all = placesOf(id);
   if (!all.length) return { d: 1, a: ["terms"], m: "ottoman" };
   const home = primers().find((p) => p.id === id)?.madrasa;
@@ -123,25 +131,24 @@ function placeOf(id: string): { d: number; a: string[]; m: string; ap?: Record<s
 
 /**
  * What a book needs first on one path (the rule of curriculum.json): the book before it in its lane of the same
- * level; for the first book of a lane, every course of the level before (the first reading as "terms"), going back
- * over levels that are still only in preparation; nothing on the path's first level. Exported for the tests.
+ * level; for the first book of a lane, every course of the level before, going back over levels that are still only in
+ * preparation; on the path's level 1 (or with only levels in preparation before it), the introduction: every term of
+ * al-Mabādiʾ ("terms"), which stands before every path. Exported for the tests.
  */
 export function needsOn(levels: MadrasaLevel[], id: string): { d: number; a: string[] } | null {
-  const k = levels.findIndex((lv) => (id === "mabadi" && lv.terms) || levelCourses(lv).some((c) => c.id === id));
+  const k = levels.findIndex((lv) => levelCourses(lv).some((c) => c.id === id));
   if (k === -1) return null;
   const lv = levels[k];
-  if (id !== "mabadi") {
-    const courses = levelCourses(lv);
-    const subject = courses.find((c) => c.id === id)?.subject;
-    const lane = courses.filter((c) => c.subject === subject);
-    const at = lane.findIndex((c) => c.id === id);
-    if (at > 0) return { d: lv.n, a: [lane[at - 1].id] };
-  }
+  const courses = levelCourses(lv);
+  const subject = courses.find((c) => c.id === id)?.subject;
+  const lane = courses.filter((c) => c.subject === subject);
+  const at = lane.findIndex((c) => c.id === id);
+  if (at > 0) return { d: lv.n, a: [lane[at - 1].id] };
   for (let j = k - 1; j >= 0; j--) {
-    const a = [...(levels[j].terms ? ["terms"] : []), ...levelCourses(levels[j]).map((c) => c.id)];
+    const a = levelCourses(levels[j]).map((c) => c.id);
     if (a.length) return { d: lv.n, a };
   }
-  return { d: lv.n, a: [] };
+  return { d: lv.n, a: ["terms"] };
 }
 
 /** Every place of a book in the madrasa paths (a book may stand on several, at different levels). */
@@ -156,8 +163,9 @@ function placesOf(id: string): { d: number; a: string[]; m: string }[] {
 }
 
 /**
- * The books for the head script: { id, t: track, v: level in the URL, d: level shown in its madrasa path,
- * a: what must be passed first ("terms" for the first reading, or book ids; `ap` per path for a book on several paths),
+ * The books for the head script: { id, t: track, v: track number (the level of the old addresses), d: level shown in
+ * its madrasa path (1, 2, 3 …), a: what must be passed first ("terms" for al-Mabādiʾ, the introduction, or book ids;
+ * `ap` per path for a book on several paths),
  * l: steps }. Primers come first; lib/progress.js puts each book after the ones it needs.
  */
 export function trackSteps(): { id: string; t: string; v: number; d: number; a: string[]; ap?: Record<string, string[]>; nm: string; l: TrackStep[] }[] {
@@ -183,20 +191,23 @@ export function coursesOn(id: string, withCommentaries = true): { id: string; ti
     const l = x.book.library ?? x.book.id;
     if (own(l) || onIt(l)) out.push({ id: x.book.id, title: x.book.title, lessons: x.lessons.length, commentary: !own(l) });
   }
-  // The work itself first, then the commentaries in the order of their levels.
+  // The work itself first, then the commentaries in the order of their levels (al-Mabādiʾ, level 0, first).
   return out.sort((a, b) => Number(a.commentary) - Number(b.commentary) || placeOf(a.id).d - placeOf(b.id).d);
 }
 
-/** The books of a madrasa path, level by level, with their titles (for links from the knowledge base). */
+/**
+ * The books of a madrasa path as a reader walks it, with their titles (for links from the knowledge base, the progress
+ * page): al-Mabādiʾ, the introduction (level 0, before every path), then the path's levels 1, 2, 3 ….
+ */
 export function pathBooks(m: string): { id: string; title: string; level: number }[] {
   const path = MADRASAS.find((x) => x.id === m);
   if (!path) return [];
   const title = (id: string) => (id === "mabadi" ? "al-Mabādiʾ" : primers().find((p) => p.id === id)?.title ?? tracks().find((x) => x.book.id === id)?.book.title ?? id);
-  return path.levels.flatMap((l) => [...(l.terms ? ["mabadi"] : []), ...levelCourses(l).map((c) => c.id)].map((id) => ({ id, title: title(id), level: l.n })));
+  return [{ id: "mabadi", title: title("mabadi"), level: 0 }, ...path.levels.flatMap((l) => levelCourses(l).map((c) => ({ id: c.id, title: title(c.id), level: l.n })))];
 }
 
-/** The page of a level: level 1 is al-Mabādiʾ's terms; a later level is the page of its book. */
-export const levelPath = (locale: string, level: number) => bookPath(locale, level === 1 ? "mabadi" : tracks().find((x) => x.level === level)?.book.id ?? "mabadi");
+/** The page of a book by its track number (a book read lesson by lesson); 0 is al-Mabādiʾ, the introduction. */
+export const levelPath = (locale: string, level: number) => bookPath(locale, level === 0 ? "mabadi" : tracks().find((x) => x.level === level)?.book.id ?? "mabadi");
 export const lessonPath = (locale: string, lesson: Lesson, book: string, _level?: number) => `/${locale}/study/${book}/${lesson.n}/`;
 
 /** A lesson's title in a language: its own (a standalone text's lesson plan), else the shared topic of its group. */

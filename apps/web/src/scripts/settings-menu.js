@@ -139,10 +139,11 @@ translitButton?.addEventListener("click", () => {
       starsEl.hidden = false;
     }
   }
-  // The whole path passed: "continue" leads to level 2.
+  // Al-Mabādiʾ (level 0) passed: "continue" leads on to level 1 of the reader's madrasa path (the study page).
   const l2 = document.getElementById("continue-card");
   if (study.baseDone && l2 && l2.dataset.l2Href) {
     document.getElementById("continue-ar").textContent = l2.dataset.l2Ar || "";
+    document.getElementById("continue-ar").hidden = !l2.dataset.l2Ar;
     document.getElementById("continue-name").textContent = l2.dataset.l2Name || "";
     document.getElementById("continue-count").textContent = (l2.dataset.studied || "{n} of {total}").replace("{n}", study.done.size).replace("{total}", study.path.length);
     document.getElementById("continue-link").href = l2.dataset.l2Href;

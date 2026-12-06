@@ -532,6 +532,12 @@ export const LibraryBook = z.object({
   kind: z.enum(["handbook", "commentary", "gloss", "treatise", "encyclopedia", "verse", "refutation", "modern", "translation", "biography"]),
   /** What it comments on: a handbook id, another library id, or a plain title. */
   on: z.string().optional(),
+  /**
+   * The sciences the work treats, shown as tags (the site's `SCIENCES`, apps/web/src/lib/sciences.ts): one where it is
+   * about one, more only where it really treats them all. Empty for a ṭabaqāt (the site does not tag them) and where it
+   * is unclear. Only in the English file: the translations take it from there.
+   */
+  sciences: z.array(z.enum(["nahw", "sarf", "lugha", "balagha"])).refine((xs) => new Set(xs).size === xs.length, "a science is named twice").default([]),
   language: z.enum(["ar", "fa", "ot", "ur", "other"]).default("ar"),
   summary: z.string().min(1),
   editions: z.array(z.string()).default([]),
@@ -627,31 +633,33 @@ export type PrimerTranslation = z.infer<typeof PrimerTranslation>;
 export type PrimerLesson = z.infer<typeof PrimerLesson>;
 
 /**
- * The madrasa paths of the study portal (curriculum.json): which books are read on which level of which path.
- * A book is named by id: "mabadi" (the al-Mabādiʾ term by term), a primer, or a book of commentaries/.
+ * The study portal's course (curriculum.json): the introduction, read before and outside every path, and the madrasa
+ * paths, which books are read on which level of which path. A book is named by id: "mabadi" (al-Mabādiʾ term by
+ * term), a primer, or a book of commentaries/.
  */
 // The editing screen writes empty values ("", []) for what is left blank; they count as absent.
 const BookId = z.string().regex(/^[a-z][a-z0-9-]*$/);
 /**
- * A level of a madrasa path. `books` are read by both sciences (al-Mabādiʾ); a later level has two lanes side by side,
- * `sarf` and `nahw`, each in reading order, which may name books still in preparation (ids that are no course yet);
- * `soon` is the older form of a level that is only in preparation. `stage` is the level's name on the cards.
+ * A level of a madrasa path, numbered from 1: two lanes side by side, `sarf` and `nahw`, each in reading order, which
+ * may name books still in preparation (ids that are no course yet); `soon` is the older form of a level that is only in
+ * preparation. `stage` is the level's name on the cards.
  */
 export const CurriculumLevel = z.object({
   n: z.number().int().min(1),
-  stage: z.enum(["foundations", "beginner", "intermediate", "advanced"]).optional(),
-  books: z.array(BookId).optional(),
+  stage: z.enum(["beginner", "intermediate", "advanced"]).optional(),
   sarf: z.array(BookId).optional(),
   nahw: z.array(BookId).optional(),
   soon: z.union([z.literal(""), BookId]).optional(),
-}).refine((l) => Boolean(l.books?.length || l.sarf?.length || l.nahw?.length || l.soon), { message: "a level needs books, a lane or soon" });
+}).strict().refine((l) => Boolean(l.sarf?.length || l.nahw?.length || l.soon), { message: "a level needs a lane or soon" });
 export const CurriculumPath = z.object({
   id: z.enum(["indian", "ottoman", "north-african"]),
   traditions: z.array(z.string()).min(1),
   photo: z.string(),
   levels: z.array(CurriculumLevel).min(1),
 });
-export const Curriculum = z.object({ note: z.string().optional(), paths: z.array(CurriculumPath).min(1) });
+/** Level 0, the introduction: the books read before and outside every path, for both sciences (al-Mabādiʾ). */
+export const CurriculumIntroduction = z.object({ books: z.array(BookId).min(1) });
+export const Curriculum = z.object({ note: z.string().optional(), introduction: CurriculumIntroduction, paths: z.array(CurriculumPath).min(1) });
 export type Curriculum = z.infer<typeof Curriculum>;
 export type CurriculumPath = z.infer<typeof CurriculumPath>;
 
@@ -772,3 +780,39 @@ export type TabaqatParagraph = z.infer<typeof TabaqatParagraph>;
 export type TabaqatAppendix = z.infer<typeof TabaqatAppendix>;
 export type TabaqatEntry = z.infer<typeof TabaqatEntry>;
 export type TabaqatBook = z.infer<typeof TabaqatBook>;
+
+/**
+ * A translation of a ṭabaqāt book into one language (i18n/<code>/tabaqat/<book>.json; docs/tabaqat-pipeline.md,
+ * "Translating the ṭabaqāt"): made from our English and the Arabic, never into Arabic (an Arabic page shows the print's
+ * Arabic alone). Per part of the book the translated paragraphs, one string for each of the English `paragraphs`, in
+ * their order (a sub-heading of the print counts as one); a file may hold any part of the book, and what it does not
+ * hold stays in English. Checked by loadTabaqatTranslations: every id a part of the book, every count the English one.
+ */
+const TabaqatText = z.array(z.string().trim().min(1)).min(1);
+/** The language of the books' own text: its pages show the print's Arabic alone, and nothing is translated into it. */
+export const TABAQAT_ORIGINAL = "ar";
+export const TabaqatEntryTranslation = z.object({
+  paragraphs: TabaqatText,
+  /** The name, only in a language whose glossary gives names a form of its own (tr, ru, ur, fa); else the transliteration stays. */
+  name: z.string().trim().min(1).optional(),
+  /** The entry's city, where the book-wide `places` does not give it. */
+  place: z.string().trim().min(1).optional(),
+  /** The notes on doubtful readings (shown in English while absent). */
+  notes: z.string().trim().min(1).optional(),
+}).strict();
+export const TabaqatTranslation = z.object({
+  /** Our introduction to the book (the book's page). */
+  introduction: TabaqatText.optional(),
+  /** The author's preface. */
+  preface: TabaqatText.optional(),
+  /** The entries, by id. */
+  entries: z.record(z.string(), TabaqatEntryTranslation).default({}),
+  /** The parts after the entries, by id: their heading (our English `en`) and paragraphs. */
+  appendix: z.record(z.string(), z.object({ title: z.string().trim().min(1), paragraphs: TabaqatText }).strict()).default({}),
+  /** The author's closing. */
+  closing: TabaqatText.optional(),
+  /** The cities of the entries (`place`), once for the whole book: the English name → this language's. */
+  places: z.record(z.string(), z.string().trim().min(1)).default({}),
+}).strict();
+export type TabaqatEntryTranslation = z.infer<typeof TabaqatEntryTranslation>;
+export type TabaqatTranslation = z.infer<typeof TabaqatTranslation>;

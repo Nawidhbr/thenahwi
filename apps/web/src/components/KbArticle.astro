@@ -8,7 +8,7 @@ import { gloss } from "../lib/gloss";
 import { article as articleLd, breadcrumbs } from "../lib/structured-data";
 import { articleHref, articlePhoto, kbPath, shortName } from "../lib/kb";
 import { photoFor, photoInfo } from "../lib/kb";
-import { bookPath, pathBooks } from "../lib/course";
+import { bookPath, introLevel, pathBooks } from "../lib/course";
 
 /** One article of the knowledge base (About naḥw and ṣarf, Curricula, or a book), with its contents, people, sources and neighbours. */
 interface Props {
@@ -82,7 +82,7 @@ const pageTitle = sameTitle ? `${article.title} – ${section.label}` : article.
             <h2 class="kb-subhead">{fmt(K.article.studyPath, { path: (ui.madrasa.paths as Record<string, { short: string }>)[article.madrasa]?.short ?? article.madrasa })}</h2>
             <ol class="rule-list kb-link-list">
               {pathBooks(article.madrasa).map((b) => (
-                <li><a href={bookPath(locale, b.id)}><span class="k">{b.title}</span><span class="muted">{fmt(ui.madrasa.levelN, { n: String(b.level) })}</span></a></li>
+                <li><a href={bookPath(locale, b.id)}><span class="k">{b.title}</span><span class="muted">{b.level === 0 ? introLevel(ui) : fmt(ui.madrasa.levelN, { n: String(b.level) })}</span></a></li>
               ))}
             </ol>
           </section>

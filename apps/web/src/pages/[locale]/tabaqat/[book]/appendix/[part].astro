@@ -2,28 +2,29 @@
 import BaseLayout from "../../../../../layouts/BaseLayout.astro";
 import KbHero from "../../../../../components/KbHero.astro";
 import TabaqatParagraphs from "../../../../../components/TabaqatParagraphs.astro";
-import type { TabaqatAppendix, TabaqatBook } from "@nahwi/content";
+import type { TabaqatAppendixIn, TabaqatBookIn } from "@nahwi/content";
 import { dirOf, fmt, LIVE_LOCALES, t } from "../../../../../i18n";
 import { placeName } from "../../../../../lib/localize";
 import { kbPath } from "../../../../../lib/kb";
 import { breadcrumbs } from "../../../../../lib/structured-data";
-import { appendixHref, BOOK_PHOTO, ltrRun, tabaqatBooks } from "../../../../../lib/tabaqat";
+import { appendixHref, arabicAlone, BOOK_PHOTO, ltrRun, tabaqatBooks } from "../../../../../lib/tabaqat";
 
 import copyTextScript from "../../../../../scripts/copy-text.js?url";
 /**
  * A part of a ṭabaqāt book after its entries (/<locale>/tabaqat/<book>/appendix/<id>/: the Bughya's lists of kunyas,
  * nicknames and nisbas, of names shared and names written alike, and its chapter of hadiths), each on a page of its
- * own: together they were most of the book page's weight. The Arabic paragraph by paragraph with our English, as on an
- * entry's page, and the parts before and after.
+ * own: together they were most of the book page's weight. The Arabic paragraph by paragraph with the translation in the
+ * reader's language where the part is translated, else our English, and in Arabic the print alone, as on an entry's
+ * page; the parts before and after.
  */
 export function getStaticPaths() {
   return LIVE_LOCALES.flatMap((locale) =>
-    tabaqatBooks().flatMap((book) => book.appendix.map((part, i) => ({ params: { locale, book: book.id, part: part.id }, props: { book, part, i } }))),
+    tabaqatBooks(locale).flatMap((book) => book.appendix.map((part, i) => ({ params: { locale, book: book.id, part: part.id }, props: { book, part, i } }))),
   );
 }
 interface Props {
-  book: TabaqatBook;
-  part: TabaqatAppendix;
+  book: TabaqatBookIn;
+  part: TabaqatAppendixIn;
   i: number;
 }
 const { locale } = Astro.params as { locale: string };
@@ -37,13 +38,17 @@ const p1 = part.paragraphs[0].page;
 const p2 = part.paragraphs[part.paragraphs.length - 1].page;
 const pages = p1 === p2 ? p1 : `${p1}–${p2}`;
 const path = appendixHref(locale, book, part.id);
-const withBook = fmt(T.bughya.appendixTitle, { part: part.en, book: book.short ?? book.title });
-const title = withBook.length <= 65 ? withBook : part.en;
-const description = fmt(T.bughya.appendixDescription, { part: part.en, book: book.short ?? book.title, author: book.author, place: placeName(book.edition.place, locale), year: book.edition.year });
+// An Arabic page heads the part as the print does; elsewhere by our heading (translated with the part).
+const alone = arabicAlone(locale);
+const heading = alone ? part.title : part.en;
+const withBook = fmt(T.bughya.appendixTitle, { part: heading, book: alone ? book.arabicTitle : book.short ?? book.title });
+const title = withBook.length <= 65 ? withBook : heading;
+const vars = { part: heading, book: alone ? book.arabicTitle : book.short ?? book.title, author: book.author, place: placeName(book.edition.place, locale), year: book.edition.year };
+const description = fmt(alone ? T.bughya.appendixDescriptionArabic : part.lang ? T.bughya.appendixDescriptionTranslated : T.bughya.appendixDescription, vars);
 ---
 
-<BaseLayout image={BOOK_PHOTO[book.id] ?? BOOK_PHOTO.nuzhat} title={title} description={description} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: T.overview.title, path: kbPath.tabaqat(locale) }, { name: book.title, path: kbPath.tabaqat(locale, book.id) }, { name: part.en, path }])]}>
-  <KbHero locale={locale} crumbs={[{ label: ui.kb.nav.tabaqat, href: kbPath.tabaqat(locale) }, { label: book.short ?? book.title, href: kbPath.tabaqat(locale, book.id) }]} kicker={`${T.bughya.appendix} · ${fmt(T.partN, { n: i + 1, m: book.appendix.length })}`} arabic={part.title} title={part.en}>
+<BaseLayout image={BOOK_PHOTO[book.id] ?? BOOK_PHOTO.nuzhat} title={title} description={description} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: T.overview.title, path: kbPath.tabaqat(locale) }, { name: book.title, path: kbPath.tabaqat(locale, book.id) }, { name: heading, path }])]}>
+  <KbHero locale={locale} crumbs={[{ label: ui.kb.nav.tabaqat, href: kbPath.tabaqat(locale) }, { label: book.short ?? book.title, href: kbPath.tabaqat(locale, book.id) }]} kicker={`${T.bughya.appendix} · ${fmt(T.partN, { n: i + 1, m: book.appendix.length })}`} arabic={alone ? undefined : part.title} title={heading}>
     <dl class="facts" slot="facts">
       <div><dt>{T.printPages}</dt><dd class="num">{ltrRun(pages, locale)}</dd></div>
       <div><dt>{T.facts.author}</dt><dd><a href={kbPath.scholar(locale, book.authorSlug)}>{book.author}</a></dd></div>
@@ -55,13 +60,13 @@ const description = fmt(T.bughya.appendixDescription, { part: part.en, book: boo
     <nav class="tb-pager" aria-label={T.bughya.appendix}>
       {prev ? (
         <a class="tb-pager-prev" href={appendixHref(locale, book, prev.id)}>
-          <span class="tb-pager-label">{rtl ? "→" : "←"} {prev.en}</span>
+          <span class="tb-pager-label">{rtl ? "→" : "←"} {alone ? prev.title : prev.en}</span>
           <span class="tb-pager-name"><span class="kufi" lang="ar">{prev.title}</span></span>
         </a>
       ) : <span />}
       {next ? (
         <a class="tb-pager-next" href={appendixHref(locale, book, next.id)}>
-          <span class="tb-pager-label">{next.en} {rtl ? "←" : "→"}</span>
+          <span class="tb-pager-label">{alone ? next.title : next.en} {rtl ? "←" : "→"}</span>
           <span class="tb-pager-name"><span class="kufi" lang="ar">{next.title}</span></span>
         </a>
       ) : (

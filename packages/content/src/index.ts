@@ -16,6 +16,11 @@ import libraryI18n from "../generated/library-i18n.json" with { type: "json" };
 import curriculumData from "../generated/curriculum.json" with { type: "json" };
 import reviewData from "../generated/reviews.json" with { type: "json" };
 import tabaqatData from "../generated/tabaqat.json" with { type: "json" };
+// The translations of the ṭabaqāt are read as text and parsed on first use: as a JSON module, a fully translated Bughya
+// in seven languages (some 17 MB) made the build run out of memory before it began (docs/tabaqat-pipeline.md, "The cost
+// of the build"); as one string it costs little more than its size.
+import tabaqatI18nText from "../generated/tabaqat-i18n.json?raw";
+import { TABAQAT_ORIGINAL, type TabaqatParagraph, type TabaqatTranslation } from "./schema.ts";
 
 export * from "./schema.ts";
 
@@ -260,4 +265,86 @@ export function getTabaqat(): TabaqatBook[] {
 /** The entries of the ṭabaqāt works on a scholar (by his page's slug), each with its book. */
 export function tabaqatEntriesOf(slug: string): { book: TabaqatBook; entry: TabaqatEntry }[] {
   return getTabaqat().flatMap((book) => book.entries.filter((e) => e.person === slug).map((entry) => ({ book, entry })));
+}
+
+/**
+ * The ṭabaqāt in the other languages (i18n/<code>/tabaqat/<book>.json, bundle generated/tabaqat-i18n.json;
+ * docs/tabaqat-pipeline.md, "Translating the ṭabaqāt"). The books' own language is Arabic: an Arabic page shows the
+ * print's Arabic alone, so every part counts as there in Arabic, and only our introduction and the cities are translated
+ * into it. Elsewhere a part counts once its translation exists; until then it is shown in English.
+ */
+/** A paragraph in a language: `en` holds the text shown under the Arabic, `lang` its language when it is a translation. */
+export type TabaqatParagraphIn = TabaqatParagraph & { lang?: string };
+/** An entry in a language: `lang` is set when its paragraphs are translated, `notesLang` when its notes are. */
+export type TabaqatEntryIn = Omit<TabaqatEntry, "paragraphs"> & { paragraphs: TabaqatParagraphIn[]; lang?: string; notesLang?: string };
+export type TabaqatAppendixIn = TabaqatBook["appendix"][number] & { paragraphs: TabaqatParagraphIn[]; lang?: string };
+export type TabaqatBookIn = Omit<TabaqatBook, "entries" | "appendix" | "preface" | "closing"> & {
+  entries: TabaqatEntryIn[];
+  appendix: TabaqatAppendixIn[];
+  preface: TabaqatParagraphIn[];
+  closing: TabaqatParagraphIn[];
+  /** The language of the introduction shown ("en" until it is translated). */
+  introLang: string;
+};
+
+let tabaqatI18n: Record<string, Record<string, TabaqatTranslation>> | undefined;
+/** A book's translation into one language, as delivered so far (undefined: none). */
+export function getTabaqatTranslation(code: string, book: string): TabaqatTranslation | undefined {
+  tabaqatI18n ??= JSON.parse(tabaqatI18nText) as Record<string, Record<string, TabaqatTranslation>>;
+  return tabaqatI18n[code]?.[book];
+}
+/** Whether an entry is there in a language: always in English and Arabic, elsewhere once it is translated. */
+export function hasTabaqatEntry(code: string, book: string, id: string): boolean {
+  return code === "en" || code === TABAQAT_ORIGINAL || !!getTabaqatTranslation(code, book)?.entries[id];
+}
+/** Whether a part after the entries is there in a language (as hasTabaqatEntry). */
+export function hasTabaqatAppendix(code: string, book: string, id: string): boolean {
+  return code === "en" || code === TABAQAT_ORIGINAL || !!getTabaqatTranslation(code, book)?.appendix[id];
+}
+/** Whether a book's own page is in a language: our introduction, and (except in Arabic) the preface and closing it has. */
+export function hasTabaqatBookTexts(code: string, b: TabaqatBook): boolean {
+  if (code === "en") return true;
+  const t = getTabaqatTranslation(code, b.id);
+  if (!t?.introduction) return false;
+  return code === TABAQAT_ORIGINAL || ((b.preface.length === 0 || !!t.preface) && (b.closing.length === 0 || !!t.closing));
+}
+/** The ids of the entries translated into a language. */
+export function tabaqatTranslatedIds(code: string, book: string): Set<string> {
+  return new Set(Object.keys(getTabaqatTranslation(code, book)?.entries ?? {}));
+}
+
+const inCache = new WeakMap<TabaqatBook, Map<string, TabaqatBookIn>>();
+/**
+ * A ṭabaqāt book in a language, laid over the English as primerIn does: each translated paragraph's `en` holds the
+ * translation and `lang` its language; a translated entry also its name (where the language has its own forms), its
+ * city and its notes; the cities of the other entries from the book's `places`; the introduction, preface, closing and
+ * parts after the entries where translated. Everything else stays as it is: the Arabic, the pages, the ids, the numbers.
+ */
+export function tabaqatIn(b: TabaqatBook, code = "en"): TabaqatBookIn {
+  let byCode = inCache.get(b);
+  if (!byCode) inCache.set(b, (byCode = new Map()));
+  const cached = byCode.get(code);
+  if (cached) return cached;
+  const t = code === "en" ? undefined : getTabaqatTranslation(code, b.id);
+  const pars = (ps: TabaqatParagraph[], tr?: string[]): TabaqatParagraphIn[] => (tr ? ps.map((p, i) => ({ ...p, en: tr[i], lang: code })) : ps);
+  const places = t?.places ?? {};
+  const out: TabaqatBookIn = {
+    ...b,
+    introduction: t?.introduction ?? b.introduction,
+    introLang: t?.introduction ? code : "en",
+    preface: pars(b.preface, t?.preface),
+    closing: pars(b.closing, t?.closing),
+    appendix: b.appendix.map((a) => {
+      const ta = t?.appendix[a.id];
+      return ta ? { ...a, en: ta.title, paragraphs: pars(a.paragraphs, ta.paragraphs), lang: code } : a;
+    }),
+    entries: b.entries.map((e) => {
+      const te = t?.entries[e.id];
+      const place = te?.place ?? (e.place ? places[e.place] ?? e.place : undefined);
+      if (!te) return place === e.place ? e : { ...e, place };
+      return { ...e, name: te.name ?? e.name, place, notes: te.notes ?? e.notes, paragraphs: pars(e.paragraphs, te.paragraphs), lang: code, ...(te.notes ? { notesLang: code } : {}) };
+    }),
+  };
+  byCode.set(code, out);
+  return out;
 }

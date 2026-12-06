@@ -235,8 +235,9 @@ export function course(locale: string, level: number, name: string, description:
         : { "@type": "Offer", category: "Partially Free", price: PRICES.base.monthly, priceCurrency: PRICES.currency },
     ],
     ...(lessons ? { hasCourseInstance: [{ "@type": "CourseInstance", courseMode: "Online", courseWorkload: workload(lessons) }] } : {}),
-    educationalLevel: level === 1 ? "Beginner" : level === 2 ? "Intermediate" : "Advanced",
-    ...(level > 1 ? { coursePrerequisites: `Level ${level - 1} of The Nahwi` } : {}),
+    // Level 0 is al-Mabādiʾ, the introduction before every madrasa path; a path's levels are numbered 1, 2, 3.
+    educationalLevel: level <= 1 ? "Beginner" : level === 2 ? "Intermediate" : "Advanced",
+    ...(level === 1 ? { coursePrerequisites: "al-Mabadi', the introduction (level 0) of The Nahwi" } : level > 1 ? { coursePrerequisites: `Level ${level - 1} of The Nahwi` } : {}),
   };
 }
 

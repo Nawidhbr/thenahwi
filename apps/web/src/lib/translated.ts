@@ -1,4 +1,4 @@
-import { getBackground, getLibrary, hasBackgroundTranslation, hasLibraryTranslation } from "@nahwi/content";
+import { getBackground, getLibrary, getTabaqat, hasBackgroundTranslation, hasLibraryTranslation, hasTabaqatAppendix, hasTabaqatBookTexts, hasTabaqatEntry } from "@nahwi/content";
 
 /**
  * Whether a page exists in its own language, or still shows the English text (the knowledge base is translated later).
@@ -28,7 +28,23 @@ export function isTranslated(locale: string, path: string): boolean {
   // A book of the library, once its summary is translated; the books page once every book on it is.
   if (parts[0] === "books" && parts.length === 2 && getLibrary().some((b) => b.id === parts[1])) return hasLibraryTranslation(locale, parts[1]);
   if (parts[0] === "books" && parts.length === 1) return getLibrary().every((b) => hasLibraryTranslation(locale, b.id)) && [...handbooks()].every((h) => isTranslated(locale, `/books/${h}/`));
-  return false; // catalogues, the commentaries' editions pages, news and the ṭabaqāt (our English, translated later): English
+  if (parts[0] === "tabaqat") return tabaqatTranslated(locale, parts.slice(1));
+  return false; // catalogues, the commentaries' editions pages and news: English
+}
+
+/**
+ * The ṭabaqāt (docs/tabaqat-pipeline.md, "Translating the ṭabaqāt"): an entry or a part after the entries once it is
+ * translated (in Arabic, the print's own language, always); a book's page and its sections once our introduction and the
+ * author's preface and closing are; the overview once both books' pages are.
+ */
+function tabaqatTranslated(locale: string, [book, part, id]: string[]): boolean {
+  const books = getTabaqat();
+  if (!book) return books.length > 0 && books.every((b) => hasTabaqatBookTexts(locale, b));
+  const b = books.find((x) => x.id === book);
+  if (!b) return false;
+  if (!part || part === "section") return hasTabaqatBookTexts(locale, b);
+  if (part === "appendix") return !!id && hasTabaqatAppendix(locale, book, id);
+  return hasTabaqatEntry(locale, book, part);
 }
 
 type En = ReturnType<typeof getBackground>;

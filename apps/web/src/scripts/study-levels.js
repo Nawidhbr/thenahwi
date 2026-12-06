@@ -17,7 +17,12 @@
     if (open) chooser.dataset.open = ""; else delete chooser.dataset.open;
     change?.setAttribute("aria-expanded", String(open));
   };
-  change?.addEventListener("click", () => fold(!("open" in chooser.dataset)));
+  // The cards open under level 0, which may be below the screen on a phone: bring them into view.
+  change?.addEventListener("click", () => {
+    const open = !("open" in chooser.dataset);
+    fold(open);
+    if (open) chooser.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
   // The preview button is for those who have not started; a reader on the path has the Continue button.
   if (started) document.querySelector(".study-head [data-previews]")?.setAttribute("hidden", "");
   for (const b of document.querySelectorAll("[data-pick]")) {
@@ -35,13 +40,15 @@
     });
   }
 
-  // Each level's progress and state from this browser's scores; the main button leads to where you are.
+  // Each level's progress and state from this browser's scores, level 0 (al-Mabādiʾ, before every path) first, then
+  // the chosen path's levels; the main button leads to where you are.
   function render() {
     const btn = document.getElementById("home-continue");
-    const list = document.querySelector(`[data-path="${s.madrasa}"]`);
-    if (!list) return;
+    const intro = document.querySelector("[data-intro]");
+    const list = s.madrasa ? document.querySelector(`[data-path="${s.madrasa}"]`) : null;
+    const cards = [...(intro ? intro.querySelectorAll("[data-level-card]") : []), ...(list ? list.querySelectorAll("[data-level-card]") : [])];
     let current = null;
-    for (const c of list.querySelectorAll("[data-level-card]")) {
+    for (const c of cards) {
       const state = c.querySelector("[data-level-state]");
       delete c.dataset.state;
       if (c.hasAttribute("data-soon")) continue;
@@ -69,14 +76,19 @@
       if (done >= total) c.dataset.state = "done";
       else if (!current) { current = c; c.dataset.state = "current"; }
     }
-    // The main button: the next term or lesson of the level you are in; before you start, the path's first level.
+    // The main button: the next term or lesson of the level you are in; before you start, al-Mabādiʾ; with al-Mabādiʾ
+    // passed and no path chosen yet, the choice of a path.
     if (!btn) return;
-    const name = (current || list.querySelector("[data-level-card]"))?.querySelector(".level-card-title")?.textContent || "";
+    const name = current?.querySelector(".level-card-title")?.textContent || "";
     if (current) {
       btn.href = (started && current.dataset.next) || current.getAttribute("href");
       btn.textContent = ((started ? btn.dataset.label : btn.dataset.startLabel) || "{name}").replace("{name}", name);
       btn.hidden = false;
-    }
+    } else if (!s.madrasa) {
+      btn.href = "#madrasa";
+      btn.textContent = btn.dataset.chooseLabel || "";
+      btn.hidden = false;
+    } else btn.hidden = true;
   }
   render();
 

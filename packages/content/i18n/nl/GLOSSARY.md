@@ -405,3 +405,6 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
   wetenschappen bij de Arabische labels: nahw (zinsleer), sarf (vormleer), lugha (lexicografie), balagha (retorica).
 - **Drukplaatsen** (interface `places`, 2026-12-01): Caïro, Calcutta, Cambridge, Constantinopel, Kanpur, Lucknow; "de
   druk van {plaats}" werkt voor elke stad.
+- **Niveau 0** (2026-12-06, interfacevertaler): al-Mabadi' staat als "niveau 0, de inleiding" voor de madrasapaden, die
+  bij niveau 1 beginnen; de stage Introduction = "Inleiding" ("Niveau 0 · Inleiding"), "Before the madrasa" = "Voor de
+  madrasa" (zonder accent: het Nederlands van de site houdt ó niet). De stage "Grondslagen" is vervallen.

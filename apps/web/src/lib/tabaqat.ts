@@ -1,19 +1,30 @@
-import { getBackground, getTabaqat, tabaqatEntriesOf, type BackgroundPerson, type TabaqatBook, type TabaqatEntry } from "@nahwi/content";
-import { RTL, t } from "../i18n";
+import { getBackground, getTabaqat, hasTabaqatEntry, tabaqatEntriesOf, tabaqatIn, TABAQAT_ORIGINAL, type BackgroundPerson, type TabaqatBook, type TabaqatBookIn, type TabaqatEntry } from "@nahwi/content";
+import { LIVE_LOCALES, RTL, t } from "../i18n";
 import { diedHijri, hijriCentury, honestDied, kbPath, lastPlace } from "./kb";
 
 /**
  * The ṭabaqāt works on the site whole (packages/content/tabaqat/<id>.json; docs/tabaqat-pipeline.md): Ibn al-Anbārī's
  * Nuzhat al-alibbāʾ and al-Suyūṭī's Bughyat al-wuʿāt. The overview at /<locale>/tabaqat/, each book at
- * /<locale>/tabaqat/<book>/, each entry at /<locale>/tabaqat/<book>/<id>/ (the Bughya's in English only until it is
- * translated: `entryLanguages`), and the links from the scholars to their entries.
+ * /<locale>/tabaqat/<book>/, each entry at /<locale>/tabaqat/<book>/<id>/ (the Bughya's only in English, in Arabic and
+ * in the languages it is translated into: `entryLanguages`, `entryLocale`), and the links from the scholars to their
+ * entries. A book in a language is the English with that language's translation laid over it (`tabaqatIn`,
+ * i18n/<code>/tabaqat/<book>.json); in Arabic, the print's own language, the pages show the Arabic alone (`arabicAlone`).
  */
 export const NUZHAT_ID = "nuzhat";
 export const BUGHYA_ID = "bughya";
-/** The books in the order the site shows them: the story of the first centuries, then the full reference. */
-export const tabaqatBooks = (): TabaqatBook[] => [NUZHAT_ID, BUGHYA_ID].map((id) => getTabaqat().find((b) => b.id === id)).filter((b): b is TabaqatBook => !!b);
-export const tabaqatBook = (id: string): TabaqatBook | undefined => getTabaqat().find((b) => b.id === id);
-export const nuzhat = (): TabaqatBook | undefined => tabaqatBook(NUZHAT_ID);
+/**
+ * The books in the order the site shows them (the story of the first centuries, then the full reference), in a language:
+ * what is translated into it laid over the English (`tabaqatIn`), the rest in English.
+ */
+export const tabaqatBooks = (locale = "en"): TabaqatBookIn[] =>
+  [NUZHAT_ID, BUGHYA_ID].map((id) => getTabaqat().find((b) => b.id === id)).filter((b): b is TabaqatBook => !!b).map((b) => tabaqatIn(b, locale));
+export const tabaqatBook = (id: string, locale = "en"): TabaqatBookIn | undefined => {
+  const b = getTabaqat().find((x) => x.id === id);
+  return b && tabaqatIn(b, locale);
+};
+export const nuzhat = (): TabaqatBookIn | undefined => tabaqatBook(NUZHAT_ID);
+/** Whether a page shows the print's Arabic alone: in Arabic, which needs no translation of it (decisions 2026-12-06). */
+export const arabicAlone = (locale: string) => locale === TABAQAT_ORIGINAL;
 
 /** The photo of a book's pages (each book its own, from config/photos.ts). */
 export const BOOK_PHOTO: Record<string, string> = { [NUZHAT_ID]: "zellij-glazed-inscription", [BUGHYA_ID]: "stucco-script-interlace" };
@@ -39,10 +50,16 @@ export function bookText(locale: string, b: TabaqatBook) {
   };
 }
 
-/** The language an entry's page is in: the reader's, or English for a book whose entries are not yet built in his. */
-export const entryLocale = (b: TabaqatBook, locale: string) => (b.entryLanguages === "en" ? "en" : locale);
-/** The address of an entry's page. */
-export const entryHref = (b: TabaqatBook, e: Pick<TabaqatEntry, "id">, locale: string) => kbPath.tabaqat(entryLocale(b, locale), b.id, e.id);
+/**
+ * The language an entry's page is in: the reader's; for a book built in English only (`entryLanguages: "en"`, the
+ * Bughya) the reader's only where the entry is there in it (Arabic, or translated: hasTabaqatEntry), else English.
+ */
+export const entryLocale = (b: Pick<TabaqatBook, "id" | "entryLanguages">, locale: string, e?: Pick<TabaqatEntry, "id">) =>
+  b.entryLanguages !== "en" || (e && hasTabaqatEntry(locale, b.id, e.id)) ? locale : "en";
+/** The languages an entry's page is built in. */
+export const entryLanguagesOf = (b: Pick<TabaqatBook, "id" | "entryLanguages">, e: Pick<TabaqatEntry, "id">) => LIVE_LOCALES.filter((l) => entryLocale(b, l, e) === l);
+/** The address of an entry's page: in the reader's language where it is built in it, else in English. */
+export const entryHref = (b: Pick<TabaqatBook, "id" | "entryLanguages">, e: Pick<TabaqatEntry, "id">, locale: string) => kbPath.tabaqat(entryLocale(b, locale, e), b.id, e.id);
 
 /** The scholar page an entry is tied to, in the reader's language. */
 export function entryPerson(e: TabaqatEntry, locale: string): BackgroundPerson | undefined {
@@ -63,7 +80,7 @@ export const entryCentury = (e: TabaqatEntry, person?: BackgroundPerson) => hijr
 export const entryPlace = (e: TabaqatEntry, person?: BackgroundPerson) => e.place ?? (person ? lastPlace(person) : "");
 
 /** A scholar's entries in the ṭabaqāt works, one per book (the first, should a book have more), in the site's order of the books. */
-export function tabaqatEntriesFor(slug: string, locale: string): { book: TabaqatBook; entry: TabaqatEntry; href: string }[] {
+export function tabaqatEntriesFor(slug: string, locale: string): { book: TabaqatBookIn; entry: TabaqatEntry; href: string }[] {
   const hits = tabaqatEntriesOf(slug);
   return tabaqatBooks().flatMap((book) => {
     const hit = hits.find((x) => x.book.id === book.id);

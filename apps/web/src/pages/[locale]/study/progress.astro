@@ -2,7 +2,7 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { localePaths, t } from "../../../i18n";
 import { MADRASAS } from "../../../config/madrasas";
-import { pathBooks } from "../../../lib/course";
+import { introLevel, pathBooks } from "../../../lib/course";
 import { studyBooks } from "../../../lib/study-books";
 
 import StudyToday from "../../../components/StudyToday.astro";
@@ -23,14 +23,18 @@ const byId = new Map(books.map((b) => [b.id, b]));
 const pathNames = ui.madrasa.paths as Record<string, { name: string }>;
 // In Arabic a book is named by its Arabic title, as on the certificate.
 const titleOf = (b: { title: string; arabic: string }) => (locale === "ar" ? b.arabic : b.title);
-// Each path's books in level order, with the title and address of each (books not built yet are left out).
+// Al-Mabādiʾ, level 0, before every path: shown to every reader, with a path or without. Then each path's books in
+// level order, with the title and address of each (books not built yet are left out).
+const toItem = (x: { id: string; level: number }, b: { title: string; arabic: string }) => ({ id: x.id, level: x.level, label: x.level === 0 ? introLevel(ui) : ui.madrasa.levelN.replace("{n}", String(x.level)), title: titleOf(b), arabic: b.arabic, href: `/${locale}/study/${x.id}/` });
+const intro = [toItem({ id: "mabadi", level: 0 }, byId.get("mabadi")!)];
 const paths = MADRASAS.map((m) => ({
   id: m.id,
   name: pathNames[m.id]?.name ?? m.id,
   books: pathBooks(m.id)
+    .filter((x) => x.id !== "mabadi")
     .map((x) => ({ ...x, b: byId.get(x.id) }))
     .filter((x) => x.b)
-    .map((x) => ({ id: x.id, level: x.level, title: titleOf(x.b!), arabic: x.b!.arabic, href: `/${locale}/study/${x.id}/` })),
+    .map((x) => toItem(x, x.b!)),
 }));
 // The name of every lesson with a test, for the list of lessons to strengthen; and every book's title, for lock texts.
 const names = Object.fromEntries(books.flatMap((b) => b.groups.flatMap((g) => g.lessons.map((l) => [l.slug, `${b.id === "mabadi" ? "" : `${titleOf(b)} · `}${l.name}`]))));
@@ -63,7 +67,6 @@ const vars = {
 
   <div class="progress-page" data-progress hidden>
     <p class="muted" data-path-note></p>
-    <p class="muted" data-no-path hidden><a href={`/${locale}/study/#madrasa`}>{O.noPath}</a></p>
 
     <dl class="progress-stats">
       <div><dt>{O.passed}</dt><dd data-stat-passed></dd></div>
@@ -80,13 +83,13 @@ const vars = {
     <section aria-labelledby="progress-books-title" data-books-section>
       <h2 id="progress-books-title">{O.booksTitle}</h2>
       {
-        paths.map((p) => (
-          <ol class="progress-books" data-path={p.id} hidden>
+        [{ id: "intro", books: intro }, ...paths].map((p) => (
+          <ol class={p.id === "intro" ? "progress-books progress-intro" : "progress-books"} data-path={p.id} hidden={p.id !== "intro"}>
             {p.books.map((b) => (
               <li class="card progress-book" data-book={b.id}>
                 <span class="tile-wrap" aria-hidden="true"><span class="tile"><span>{b.level}</span></span></span>
                 <span class="progress-book-body">
-                  <span class="eyebrow">{ui.madrasa.levelN.replace("{n}", String(b.level))}</span>
+                  <span class="eyebrow">{b.label}</span>
                   <span class="progress-book-head">
                     <a class="progress-book-title" href={b.href}>{b.title}</a>
                     {locale !== "ar" && <span class="ar" lang="ar">{b.arabic}</span>}
@@ -103,6 +106,7 @@ const vars = {
           </ol>
         ))
       }
+      <p class="muted" data-no-path hidden><a href={`/${locale}/study/#madrasa`}>{O.noPath}</a></p>
     </section>
 
     <section aria-labelledby="progress-weak-title">

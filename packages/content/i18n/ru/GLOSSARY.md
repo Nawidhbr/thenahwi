@@ -361,3 +361,5 @@ follows the English source list, `packages/content/i18n/GLOSSARY.md`.
   «балага (риторика)»; a column or field of Arabic names "Arabic" «По-арабски»; "AH" after a year «г. х.».
 - The cities of the prints (interface `places`, 1 December 2026), always in the nominative in brackets («издания
   (Каир)»): Каир, Калькутта, Кембридж, Константинополь, Канпур, Лакхнау.
+- Level 0 (6 December 2026, interface translator): the stage Introduction «Введение» («Уровень 0 · Введение»), in prose
+  «„аль-Мабади“ — введение (уровень 0)»; "Before the madrasa" «Перед медресе».

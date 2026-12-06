@@ -47,6 +47,8 @@
 .path .name small { color: var(--muted); font-size: 0.875rem; }
 .path .ar { font-family: var(--font-kufi); font-weight: 500; color: var(--muted); font-size: 1.05rem; line-height: 1.7; }
 .path .name .ar { margin-inline-start: 4px; }
+/* .ar is right to left, so its own start is its right side: on a left-to-right page the gap before it is its end. */
+[dir="ltr"] .path .name .ar { margin-inline: 0 4px; }
 .path .state { display: none; margin-inline-start: 8px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); }
 .path a[data-state="done"] .tile { color: var(--ink); }
 .path a:is([data-state="current"], [aria-current="page"]) { background: var(--blue-soft); border-inline-start-color: var(--blue); }
@@ -178,6 +180,18 @@ html[lang="ar"] .level-card-ar, html[lang="ar"] .level-one-ar { display: none; }
 .lane .level-card[data-state="current"] { padding: 22px 22px; }
 .lane .level-card[data-state="current"] .level-card-title { font-size: 1.3rem; }
 html[lang="ar"] .lane-head .ar { display: none; }
+/* Level 0, the introduction (al-Mabadi'): the first step, before and outside the madrasa paths, as a level of its own
+   (the number, the title, the lead and the two science tags under an ink rule), its one card the full width: an ink
+   panel while it is the reader's current level, a white card once passed. */
+.level-zero { margin-top: 8px; }
+.level-zero .level-block-head { flex-wrap: wrap; }
+.level-zero .level-block-head > div { flex: 1 1 16rem; }
+.level-zero .level-block-head h2 { margin: 0; }
+.level-zero-tags { margin-inline-start: auto; align-self: center; }
+.level-zero .level-list { grid-template-columns: minmax(0, 1fr); margin-top: 14px; }
+/* The choice of a path, under level 0: its heading and a line on what choosing means. */
+.madrasa-choose-lead { max-width: 46rem; margin: 0 0 16px; }
+
 /* The window of a locked level (study-levels.js). */
 .level-dialog { width: min(32rem, calc(100vw - 32px)); margin: auto; padding: 24px 24px 20px; border: 1px solid var(--line); border-top: 2px solid var(--ink); border-radius: 0; background: var(--surface); color: var(--ink); box-shadow: var(--shadow-pop); }
 .level-dialog::backdrop { background: var(--scrim); }
@@ -726,6 +740,9 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .progress-activity .tile-filled, .study-today-tiles .tile-filled { background: var(--blue); border-color: var(--blue); }
 .progress-books { list-style: none; margin: 0 0 32px; padding: 0; border-top: 1px solid var(--ink); }
 .progress-books .card + .card { margin-top: 0; }
+/* Al-Mabadi', level 0, heads the list; the chosen path's books follow it as one list. */
+.progress-intro:has(~ .progress-books:not([hidden])) { margin-bottom: 0; }
+.progress-intro ~ .progress-books { border-top: 0; }
 .progress-book { display: flex; gap: 14px; align-items: flex-start; border-width: 0 0 1px; border-color: var(--hairline); background: transparent; padding: 16px 0; }
 .progress-book-body { flex: 1; min-width: 0; display: grid; gap: 4px; }
 .progress-book-body .eyebrow { margin: 0; color: var(--muted); }

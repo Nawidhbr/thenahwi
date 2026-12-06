@@ -6,27 +6,34 @@ What is taught, where each piece of content lives, and the rules for the texts. 
 
 ## The paths and their books
 
-The study portal offers three madrasa paths (`curriculum.json`, validated; `apps/web/src/config/madrasas.ts` reads
-it). The reader chooses one at the start: first the path (the tradition), then within each level the science. Level 1
-is al-Mabādiʾ, read for both sciences; every later level has **two lanes side by side, ṣarf and naḥw**
-(`"sarf"`, `"nahw"`), each with its books in reading order, and a `stage` (beginner, intermediate, advanced). A lane may
+The study portal begins with **level 0, the introduction**: al-Mabādiʾ, read for both sciences before and outside
+the madrasa paths (`curriculum.json` `"introduction": { "books": ["mabadi"] }`; since 6 December 2026, the owner's
+request: before, it was level 1 of each path). Then come the three madrasa paths (`curriculum.json`, validated;
+`apps/web/src/config/madrasas.ts` reads it, `INTRODUCTION` and `MADRASAS`). The reader chooses a path at any time,
+before al-Mabādiʾ or after it: first the path (the tradition), then within each level the science. A path's levels
+are numbered 1, 2, 3; every level has **two lanes side by side, ṣarf and naḥw** (`"sarf"`, `"nahw"`), each with its
+books in reading order, and a `stage` (beginner, intermediate, advanced). A lane may
 name a book that is not a course yet: it shows as "in preparation" (its name in `madrasa.soonBooks` of the UI
 dictionary, tested in `test/levels.test.ts`) and counts for nothing until `primers/<id>.json` exists; then it appears
 by itself. A primer's `subject` must match its lane (checked by the validation).
 
-| Path | 1 | 2 · beginner | 3 · intermediate | 4 · advanced |
+| Path | 0 · introduction (all paths) | 1 · beginner | 2 · intermediate | 3 · advanced |
 | --- | --- | --- | --- | --- |
 | Indian | `mabadi` | ṣarf: Mīzān al-ṣarf (`mizan`) · naḥw: Naḥw-i Mīr (`nahwmir`), al-ʿAwāmil al-miʾa (`awamilmia`) | naḥw: Hidāyat al-naḥw (`hidaya`) | ṣarf: al-Shāfiya · naḥw: al-Kāfiya, Sharḥ Jāmī |
 | Ottoman | `mabadi` | ṣarf: al-Amthila (`amthila`), Bināʾ al-afʿāl (`bina`), al-Maqṣūd (`maqsud`) | ṣarf: al-ʿIzzī (`izzi`), Marāḥ al-arwāḥ (`marah`) · naḥw: Birgivī's al-ʿAwāmil (`awamil`), Iẓhār al-asrār (`izhar`) | naḥw: al-Kāfiya, Sharḥ Jāmī |
 | North-African | `mabadi` | naḥw: al-Ājurrūmiyya (`ajurrumiyya`) | ṣarf: al-ʿIzzī, Lāmiyyat al-afʿāl (`lamiyya`) · naḥw: Qaṭr al-nadā (`qatr`) | naḥw: the Alfiyya |
 
 The Ottoman path reads ṣarf first, as its madrasas did (the five books of the *ṣarf cümlesi* before naḥw: its naḥw
-lane begins on level 3); the North-African path begins with naḥw (al-Ājurrūmiyya). A book may stand on several paths
+lane begins on level 2); the North-African path begins with naḥw (al-Ājurrūmiyya). A book may stand on several paths
 (al-ʿIzzī); its prerequisites per path are in `ap`. The rule (`lib/course.ts` `needsOn`, tested in
 `test/levels.test.ts` and `test/progress.test.js`): a book needs the book before it in its lane; the first book of a
-lane needs every course of the level before (the first reading as "terms"), going back over levels that are still
-only in preparation. Pages number the courses of a level across both lanes, ṣarf first (2a, 2b …, `pathLevel`).
-Level texts are in `madrasa.levels` of the UI dictionary.
+lane needs every course of the level before, going back over levels that are still only in preparation; on level 1
+(or with only levels in preparation before it) it needs the introduction, every term of al-Mabādiʾ (`"terms"`), so
+level 1 of every path opens once al-Mabādiʾ is passed, whichever path is chosen. The validation refuses al-Mabādiʾ on
+a path, and a path level with any other key than `n`, `stage`, `sarf`, `nahw` or `soon`. Pages number the courses of a
+level across both lanes, ṣarf first (1a, 1b …, `pathLevel`), and name al-Mabādiʾ "Level 0 · Introduction"
+(`introLevel`). Level texts are in `madrasa.pathLevels` (`<path>-<n>`) of the UI dictionary, the introduction's in
+`madrasa.intro`.
 
 ## The books
 
@@ -34,7 +41,7 @@ Level texts are in `madrasa.levels` of the UI dictionary.
 | --- | --- | --- | --- |
 | `mabadi` | al-Mabādiʾ: the first terms of ṣarf and naḥw (27 terms, ṣarf first) | terms | none: our own text (`matn/mabadi.json`, `edition: null`) |
 
-The madrasa books of levels 2 and 3 are made by the pipeline in `docs/books-pipeline.md` (transcription from a
+The madrasa books of the paths (levels 1 and 2) are made by the pipeline in `docs/books-pipeline.md` (transcription from a
 public-domain print, translation, lessons), each a primer course (`primers/<id>.json`) with the whole original, its
 translation into English and (`i18n/<code>/primers/<id>.json`, `text` only) Indonesian, Turkish, Urdu and Persian — or
 Arabic instead of Persian for a Persian original — and per lesson an explanation, terms, examples, a diagram, written
@@ -68,19 +75,21 @@ exists, the lessons follow its order and the page names it, but its text is not 
 - **Terms** (`terms/<slug>.json`): each term of al-Mabādiʾ on its own page, in book order. Every term names its
   `subject` (`sarf` or `nahw`) and its `chapter` (foundations, the kinds of word, root and pattern, the verb, sound and
   weak, derived nouns, iʿrāb and bināʾ, the sentence); the bundle is sorted ṣarf first, then by chapter and `order`.
-  Every term has a `level` (all are 1: the first reading) and a `source` (`matn`); a term may set
+  Every term has a `level` (its reading, not a level of the paths: all are 1, the first reading; 2 would be a term
+  from the commentaries) and a `source` (`matn`); a term may set
   `diagram: { type, focus? }` (`docs/study.md`). Each has a 3-question test, `quizzes/<slug>.json`. The engine
   generates more questions (`packages/engine/src/exercises.ts`: the person of a form, the imperative, the participles
   and maṣdar of the augmented forms, and the bāb of a verb), used by the practice page.
-- **Texts read lesson by lesson** (`commentaries/<id>/`; none yet): `text.json` (the edition and `track`), the Arabic
+- **Texts read lesson by lesson** (`commentaries/<id>/`: a commentary whose own text is read lesson by lesson; none
+  is one yet, since every madrasa book on the paths is a primer that carries its original passage by passage): `text.json` (the edition and `track`), the Arabic
   blocks, `<code>.json` per translation (`en.json` is the English), `lessons.json` and, for a standalone text,
   `outline.json` (parts holding runs of lessons, shown as the text's chapters). Tests: `quizzes/<n>.json`. Our
   explanation of each lesson: `explain/<n>.json` (schema `LessonExplain`: `body`, `examples` with `after`, an optional
   `diagram`, `terms`). No lesson should show only the book's text and its translation. A mixed commentary
   (`mixed: true`, sharḥ mamzūj, as most commentaries on the Ājurrūmiyya and the Alfiyya are) marks the matn's words
   with {…} in the Arabic and every translation; pages show them in orange bold.
-- **Primers** (`primers/<id>.json`, schema `Primer`; none yet): a book taught in our own lessons in the order of an
-  edition: body, terms with Arabic, examples (each with `after`, the paragraph it is shown under), an optional
+- **Primers** (`primers/<id>.json`, schema `Primer`; the 14 books of the table above): a book taught in our own
+  lessons in the order of an edition: body, terms with Arabic, examples (each with `after`, the paragraph it is shown under), an optional
   `diagram`, a test (quiz ids `<id>-<n>-<k>`). Where a public-domain print exists (`textEdition`), each lesson carries
   its passage of the original (`text`: original, page, English). The Persian primers of the Indian path (Mīzān al-ṣarf,
   Naḥw-i Mīr) are taught in English lessons with the Persian original; they are never put into Arabic by us. Verse (the

@@ -276,6 +276,9 @@
 .tb-entry-k a:hover { color: var(--blue-ink); text-decoration: underline; }
 .tb-entry-main h1 { margin: 4px 0 0; font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem); line-height: 1.25; }
 .tb-entry-ar { margin: 6px 0 0; font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem); line-height: 1.7; }
+/* An Arabic entry page: the print's heading is the title, its transliteration under it. */
+.tb-entry-main h1.tb-entry-h-ar { line-height: 1.7; }
+.tb-entry-tr { margin: 4px 0 0; font-size: 1.0625rem; color: var(--ink-2); }
 /* The paragraphs (components/TabaqatParagraphs.astro): under an ink rule, between hairlines, the page above each. */
 .tb-pars { margin-top: 28px; border-top: 1px solid var(--ink); }
 .tb-par { padding: 22px 0; border-bottom: 1px solid var(--hairline); }

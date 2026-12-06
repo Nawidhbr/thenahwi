@@ -1,18 +1,19 @@
 import { getCurriculum, getPrimers, getTracks } from "@nahwi/content";
 
 /**
- * The three madrasa paths of the study portal, chosen at the start, following the madrasa curricula described in the
- * knowledge base (/curricula/). The paths are content (packages/content/curriculum.json, validated): this module sorts
- * each level into the first reading of al-Mabādiʾ (`terms`) or two lanes side by side, ṣarf and naḥw (`lanes`), each
- * with its books in reading order: a primer course (packages/content/primers/), a book read lesson by lesson
- * (commentaries/), or a book still in preparation (its name in `madrasa.soonBooks` of the UI dictionaries). `primers`
- * and `books` list the courses of the level that exist, lane by lane. A level opens when every course of the level
- * before it in the same path is passed; inside a level each lane is read in order (lib/course.ts placesOf); a book
- * shared by two paths counts in both.
+ * The study portal's course (packages/content/curriculum.json, validated): first the introduction, level 0, al-Mabādiʾ
+ * read for both sciences before and outside every path (`INTRODUCTION`); then the three madrasa paths, chosen by the
+ * reader at any time, following the madrasa curricula described in the knowledge base (/curricula/). Each path's levels
+ * are numbered from 1; this module sorts each level into two lanes side by side, ṣarf and naḥw (`lanes`), each with its
+ * books in reading order: a primer course (packages/content/primers/), a book read lesson by lesson (commentaries/), or a
+ * book still in preparation (its name in `madrasa.soonBooks` of the UI dictionaries). `primers` and `books` list the
+ * courses of the level that exist, lane by lane. A path's level 1 opens when the introduction is passed, a later level
+ * when every course of the level before it in the same path is passed; inside a level each lane is read in order
+ * (lib/course.ts needsOn); a book shared by two paths counts in both.
  */
 export type MadrasaId = "indian" | "ottoman" | "north-african";
 export type Subject = "sarf" | "nahw";
-export type Stage = "foundations" | "beginner" | "intermediate" | "advanced";
+export type Stage = "introduction" | "beginner" | "intermediate" | "advanced";
 
 export interface LaneItem {
   id: string;
@@ -25,8 +26,10 @@ export interface Lane {
 }
 
 export interface MadrasaLevel {
+  /** 0 for the introduction (al-Mabādiʾ), 1, 2, 3 … for the levels of a path. */
   n: number;
   stage?: Stage;
+  /** The introduction: al-Mabādiʾ's terms (only INTRODUCTION has it). */
   terms?: true;
   primers?: string[];
   books?: string[];
@@ -49,6 +52,9 @@ const primerIds = new Set(getPrimers().map((p) => p.id));
 const bookIds = new Set(getTracks().map((b) => b.id));
 const kindOf = (id: string): LaneItem["kind"] => (primerIds.has(id) ? "primer" : bookIds.has(id) ? "book" : "soon");
 
+/** Level 0, the introduction: al-Mabādiʾ's terms, read for both sciences before and outside every path. */
+export const INTRODUCTION: MadrasaLevel & { terms: true } = { n: 0, stage: "introduction", terms: true };
+
 export const MADRASAS: Madrasa[] = getCurriculum().paths.map((p) => ({
   id: p.id,
   traditions: p.traditions,
@@ -56,18 +62,16 @@ export const MADRASAS: Madrasa[] = getCurriculum().paths.map((p) => ({
   levels: p.levels.map((l) => {
     const level: MadrasaLevel = { n: l.n };
     if (l.stage) level.stage = l.stage;
-    const books = l.books ?? [];
-    if (books.includes("mabadi")) level.terms = true;
     const lanes: Lane[] = (["sarf", "nahw"] as const)
       .map((subject) => ({ subject, items: (l[subject] ?? []).map((id) => ({ id, kind: kindOf(id) })) }))
       .filter((x) => x.items.length > 0);
     if (lanes.length) level.lanes = lanes;
-    const ready = [...books.filter((b) => b !== "mabadi"), ...lanes.flatMap((x) => x.items.filter((i) => i.kind !== "soon").map((i) => i.id))];
+    const ready = lanes.flatMap((x) => x.items.filter((i) => i.kind !== "soon").map((i) => i.id));
     const primers = ready.filter((b) => primerIds.has(b));
     const read = ready.filter((b) => !primerIds.has(b));
     if (primers.length) level.primers = primers;
     if (read.length) level.books = read;
-    if (l.soon && !books.length && !lanes.length) level.soon = l.soon;
+    if (l.soon && !lanes.length) level.soon = l.soon;
     return level;
   }),
 }));

@@ -1,20 +1,26 @@
 ---
-import { fmt, t } from "../i18n";
-import { scanHref } from "../lib/tabaqat";
-import type { TabaqatBook, TabaqatParagraph } from "@nahwi/content";
+import { dirOf, fmt, t } from "../i18n";
+import { arabicAlone, scanHref } from "../lib/tabaqat";
+import type { TabaqatBook, TabaqatParagraphIn } from "@nahwi/content";
 
 /**
  * Paragraphs of a ṭabaqāt book (an entry, the preface, the appendix, the closing; Atlas, B-Entry): under an ink rule,
  * each between hairlines, with its page of the print above it (linked to that page of the scan) and a button that copies
- * the Arabic; the vocalised Arabic in the reader's face (verse as hemistichs side by side), and our English under it. A
- * sub-heading of the print stands out as one. The page loads scripts/copy-text.js.
+ * the Arabic; the vocalised Arabic in the reader's face (verse as hemistichs side by side), and under it the
+ * translation in the reader's language where there is one (`lang`, from tabaqatIn), else our English, marked as English.
+ * On an Arabic page the Arabic stands alone (`arabicAlone`). A sub-heading of the print stands out as one. The page
+ * loads scripts/copy-text.js.
  */
 interface Props {
   book: TabaqatBook;
-  paragraphs: TabaqatParagraph[];
+  paragraphs: TabaqatParagraphIn[];
   locale: string;
 }
 const { book, paragraphs, locale } = Astro.props;
+const alone = arabicAlone(locale);
+const rtl = dirOf(locale) === "rtl";
+// The language of the text under the Arabic, set on it where it is not the page's own (English on a page in another language).
+const langOf = (x: TabaqatParagraphIn) => x.lang ?? "en";
 const ui = t(locale);
 const P = ui.primer;
 const T = ui.kb.tabaqat;
@@ -48,7 +54,7 @@ const runs = (ar: string) => {
         <div class="tb-ar" lang="ar" dir="rtl">
           {runs(x.ar).map((r) => ("prose" in r ? <p class="ar tb-prose">{r.prose}</p> : <div class="ar primer-verses">{r.verse.map(([a, b]) => <p class="primer-verse"><span>{a}</span><span>{b}</span></p>)}</div>))}
         </div>
-        {x.en && <p class="tb-en" lang={locale === "en" ? undefined : "en"} dir={locale === "en" ? undefined : "ltr"}>{x.en}</p>}
+        {x.en && !alone && <p class="tb-en" lang={langOf(x) === locale ? undefined : langOf(x)} dir={langOf(x) !== locale && rtl ? "ltr" : undefined}>{x.en}</p>}
       </div>
     ))
   }

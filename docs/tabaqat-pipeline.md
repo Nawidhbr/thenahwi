@@ -81,3 +81,99 @@ above hold, with these differences:
   merges with `staging/bughya/_merge.py` (renumbering, the Common Era years, stable ids in `ids.json`, scholar ties in
   `person.json`), which writes `tabaqat/bughya.json`. Chunk 18 holds the lists after the entries and chunk 19 the
   chapter of hadiths and the closing, both as `appendix` (schema `TabaqatAppendix`).
+
+# Translating the ṭabaqāt (from 6 December 2026)
+
+Both books are translated from our English, with the Arabic beside it, into nl, ur, fa, tr, id, ru and fr. **Not into
+Arabic**: an Arabic page shows the print's Arabic alone (its heading as the title, the transliteration under it, a link
+to the English page for our translation; decisions 2026-12-06), so nothing of the print is translated into Arabic.
+
+## The format
+
+One file per book and language, `packages/content/i18n/<code>/tabaqat/<book>.json` (`nuzhat.json`, `bughya.json`),
+schema `TabaqatTranslation` in `src/schema.ts`, checked by `loadTabaqatTranslations` in `src/load.ts`:
+
+```json
+{
+  "preface": ["…the first paragraph of the preface…", "…the second…"],
+  "entries": {
+    "abu-al-aswad": { "paragraphs": ["…", "…", "…"], "notes": "…" },
+    "anbasa-al-fil": { "paragraphs": ["…", "…", "…", "…"] }
+  },
+  "places": { "Baghdad": "Bagdad", "Egypt": "Egypte" },
+  "appendix": { "kuna": { "title": "…our heading of the part…", "paragraphs": ["…"] } },
+  "closing": ["…"],
+  "introduction": ["…our introduction to the book…"]
+}
+```
+
+- **Per entry id** (the `id` in `tabaqat/<book>.json`): `paragraphs`, one string for each of the entry's English
+  `paragraphs`, in their order; a sub-heading of the print (`"sub": true`) is a paragraph too. Optional: `notes` (the
+  notes on the reading; shown in English while absent), `place` (only where `places` does not give it), `name` (only in
+  a language whose glossary gives names a form of their own: tr, ru, ur, fa; else the transliteration stays).
+- **The book's other parts**: `preface` and `closing` (the author's), `appendix` (the parts after the entries, by id,
+  each with its `title`, our heading, and its paragraphs), `introduction` (ours, on the book's page).
+- **`places`**: the cities of the entries (`place`, as the rows and the entry's facts show them), once for the whole
+  book: the English name as the book has it → the language's. A city the language writes the same needs no line.
+- Every part present must be complete: as many paragraphs as the English, no empty string. A count that does not match,
+  an id that is not in the book or a city it does not name is an error of the build (`npm run validate`).
+- An Arabic file (`i18n/ar/tabaqat/<book>.json`) holds only `introduction` and `places`.
+
+## Partial delivery
+
+A file may hold any part of its book, and a translator delivers in parts: add entries to the file as they are done
+(in the book's order or not). What the file does not hold stays in English: an untranslated entry shows our English
+under the Arabic, as before. The Nuzha's entries are built in every language; the Bughya's (`entryLanguages: "en"`)
+only in English, in Arabic and in the languages the entry is translated into: elsewhere the rows, the search and the
+scholar pages link to the English entry, and the language menu leads to the entry's row in its section. A translated
+entry counts as the language's own page (canonical, hreflang, sitemap: `lib/translated.ts`); the book's page once its
+introduction, preface and closing are translated.
+
+## Per entry
+
+- Translate from our English, with the Arabic beside it: the English decides the reading, the Arabic the nuance; where
+  they seem to differ, follow the English and say so in the hand-over, never in the text.
+- Names as our English gives them, written as the language's `GLOSSARY.md` says (nl, fr, id: the transliteration
+  without marks; tr, ru, ur, fa: the forms of their scholar pages); the same man always the same way.
+- Verse as prose, as the English has it; no commentary, nothing added or left out; Qurʾān quotations as the English
+  quotes them.
+- The terms from the language's `packages/content/i18n/<code>/GLOSSARY.md` (in Dutch an entry is a "lemma" in the text,
+  a "vermelding" in the interface); its Style for quotation marks, dates ("d." as the language writes it), and Latin
+  letters: no marks the language does not write (ā ṣ ḥ ʿ ʾ become a i h and an apostrophe; French keeps â î û).
+- The Arabic is never translated or changed: a reading that seems wrong goes to the hand-over, for the scan.
+- A translation is a draft until a teacher has reviewed it (the About page says so; the entry's note on the print
+  says the translation is ours).
+
+## Checking
+
+From `packages/content`:
+
+```sh
+node --experimental-strip-types scripts/check-locale.ts nl            # errors and how far the language is
+node --experimental-strip-types scripts/check-locale.ts nl --tabaqat  # also every entry and part still in English
+```
+
+It reports, without writing anything (so it runs while others build): counts and ids as the build checks them, a
+paragraph left in English (the same text, or English words in it), and Latin letters with marks the language does not
+write. A file it passes builds. `npm run validate` (under `flock /tmp/nahwi-gen.lock`) writes the bundle
+`generated/tabaqat-i18n.json`.
+
+## The cost of the build
+
+Measured on 6 December 2026 on the 2-CPU, 8 GB machine (`/usr/bin/time -v npm run build -w @nahwi/web`; Vercel's
+Hobby build machine has the same 2 CPUs and 8 GB, and 45 minutes):
+
+| Build | Pages | Time | Peak memory |
+| --- | --- | --- | --- |
+| Before (Bughya entries in English only) | 12,316 | 1:39 | 3.5 GB |
+| Now (Bughya entries also in Arabic; Dutch sample) | 15,340 | 1:39 | 3.2 GB |
+| Now, Node's default heap (about 2 GB on 8 GB, as on Vercel) | 15,340 | 2:00 | 2.9 GB |
+| Whole Bughya translated into seven languages (dummy files), default heap | 30,775 | 2:23 | 3.0 GB |
+
+(The peak memory with the shell's `--max-old-space-size=8192` follows how lazily the collector runs, not what the
+build needs; the default heap shows the need.) A fully translated Bughya in seven languages adds about 15,400 pages and
+about 45 seconds, and fits in the default heap, because the bundle of the translations (`generated/tabaqat-i18n.json`,
+some 17 MB then) is imported as text and parsed on first use (`?raw` in `packages/content/src/index.ts`): imported as a
+JSON module it ran out of a 2 GB heap while the build loaded its config, before any page was made. Keep it so; if the
+build grows past what fits, build the Bughya's translated entries of one language per deployment or split the bundle
+per language, rather than leaving entries out.

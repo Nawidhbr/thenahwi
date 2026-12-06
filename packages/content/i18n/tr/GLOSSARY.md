@@ -345,3 +345,5 @@ file in step with this list. The layout follows the English source list, `packag
   is “Aslen”; a year AH is “H. {y}”; an entry number “no.”.
 - The cities of the prints (interface `places`, 1 December 2026), in the nominative before “baskısı”: Kahire, Kalküta,
   Cambridge, İstanbul (for the Ottoman prints of Constantinople, as TDV cites them), Kanpur, Leknev (TDV).
+- Level 0 (6 December 2026, interface translator): the stage Introduction “Giriş” (“0. seviye · Giriş”), in prose
+  “giriş olan Mebadi (0. seviye)”; “Before the madrasa” “Medreseden önce”.

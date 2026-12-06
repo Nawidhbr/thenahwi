@@ -3,14 +3,14 @@ import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import KbHero from "../../../../components/KbHero.astro";
 import SourceNote from "../../../../components/SourceNote.astro";
 import TabaqatParagraphs from "../../../../components/TabaqatParagraphs.astro";
-import type { TabaqatBook } from "@nahwi/content";
+import type { TabaqatBookIn } from "@nahwi/content";
 import { fmt, LIVE_LOCALES, t } from "../../../../i18n";
 import { placeName } from "../../../../lib/localize";
 import { kbPath } from "../../../../lib/kb";
 import { ord } from "../../../../lib/ord";
 import { tabaqatSource } from "../../../../lib/sources";
 import { breadcrumbs, tabaqatEdition } from "../../../../lib/structured-data";
-import { appendixHref, BOOK_PHOTO, BOOK_SIZE, bookSections, ltrRun, rangeVars, bookText, entryCentury, entryDied, entryHijri, entryHref, entryPerson, entryPlace, sectionHref, tabaqatBooks } from "../../../../lib/tabaqat";
+import { appendixHref, BOOK_PHOTO, BOOK_SIZE, bookSections, ltrRun, rangeVars, bookText, entryCentury, entryDied, entryHijri, entryHref, entryLocale, entryPerson, entryPlace, sectionHref, tabaqatBooks } from "../../../../lib/tabaqat";
 
 import scholarsFilterScript from "../../../../scripts/scholars-filter.js?url";
 import tabaqatSearchScript from "../../../../scripts/tabaqat-search.js?url";
@@ -22,13 +22,15 @@ import copyTextScript from "../../../../scripts/copy-text.js?url";
  * search field (window.__hl, through scripts/scholars-filter.js) and a century dropdown. An alphabetical book (the
  * Bughya, 2,205 entries) is too long for one page: here it has the index of its sections, each a page of its own
  * (section/[n].astro), and a search of all its entries (scripts/tabaqat-search.js, reading entries.json). Each entry has
- * its own page ([book]/[id].astro), in English only for a book with `entryLanguages: "en"`.
+ * its own page ([book]/[id].astro); for a book with `entryLanguages: "en"` only in English, Arabic and the languages an
+ * entry is translated into, the others leading to the English. The book's texts (introduction, preface, closing, the
+ * parts after the entries, the cities) in the reader's language where translated (`tabaqatBooks(locale)`).
  */
 export function getStaticPaths() {
-  return LIVE_LOCALES.flatMap((locale) => tabaqatBooks().map((book) => ({ params: { locale, book: book.id }, props: { book } })));
+  return LIVE_LOCALES.flatMap((locale) => tabaqatBooks(locale).map((book) => ({ params: { locale, book: book.id }, props: { book } })));
 }
 interface Props {
-  book: TabaqatBook;
+  book: TabaqatBookIn;
 }
 const { locale } = Astro.params as { locale: string };
 const { book } = Astro.props;
@@ -57,14 +59,18 @@ const sections = bookSections(book);
 const yearOf = (x: Item) => (x.hijri !== null ? x.died.split(/[,;(]/)[0].replace(/^ca\. /, `${ui.book.circa} `).trim() : "");
 const path = kbPath.tabaqat(locale, book.id);
 const e = book.edition;
-const englishEntries = book.entryLanguages === "en" && locale !== "en";
+// A book built in English only: how many of its entries have their page in this language (the rest open in English).
+const ownEntries = book.entryLanguages === "en" ? book.entries.filter((x) => entryLocale(book, locale, x) === locale).length : book.entries.length;
+const englishEntries = ownEntries < book.entries.length;
+const away = (href: string) => (href.startsWith(`/${locale}/`) ? undefined : "en");
 const size = BOOK_SIZE[book.id] ?? book.entries.length;
 const kicker = book.entries.length === 0 ? T.kicker : book.entries.length < size * 0.98 ? fmt(T.overview.progress, { n: num(book.entries.length), m: num(size) }) : book.entries.length === 1 ? T.countOne : fmt(T.count, { n: num(book.entries.length) });
 // The search of the whole alphabetical book (scripts/tabaqat-search.js): where its entries are, how to show them.
 const searchVars = alphabetical
   ? JSON.stringify({
       src: `/${locale}/tabaqat/${book.id}/entries.json`,
-      entry: entryHref(book, { id: "{id}" }, locale),
+      entry: kbPath.tabaqat(locale, book.id, "{id}"),
+      entryEn: kbPath.tabaqat("en", book.id, "{id}"),
       section: sectionHref(locale, book, 0).replace("/0/", "/{n}/"),
       appendix: appendixHref(locale, book, "{id}"),
       parts: book.appendix.map((x) => x.id),
@@ -95,7 +101,7 @@ const searchVars = alphabetical
       <div class="tb-intro-text">
         <p class="kicker">{T.introKicker}</p>
         <h2 id="tb-intro-h">{B.introTitle}</h2>
-        {book.introduction.map((x) => <p>{x}</p>)}
+        {book.introduction.map((x) => <p lang={book.introLang === locale ? undefined : book.introLang}>{x}</p>)}
       </div>
       <dl class="tb-print">
         {book.printTitle && <div><dt>{T.facts.printTitle}</dt><dd class="kufi tb-print-title" lang="ar">{book.printTitle}</dd></div>}
@@ -127,7 +133,7 @@ const searchVars = alphabetical
         </div>
         <p class="kufi tb-head-ar" lang="ar">التَّرَاجِمُ</p>
       </div>
-      {englishEntries && entries.length > 0 && <p class="tb-note">{T.bughya.englishOnly}</p>}
+      {englishEntries && entries.length > 0 && <p class="tb-note">{ownEntries === 0 ? T.bughya.englishOnly : fmt(T.bughya.someTranslated, { n: num(ownEntries), m: num(book.entries.length) })}</p>}
       {entries.length === 0 && <p class="tb-note">{T.inPreparation}</p>}
 
       {entries.length > 0 && !alphabetical && (
@@ -146,7 +152,7 @@ const searchVars = alphabetical
               <ol class="rule-list tb-rows">
                 {g.items.map((x) => (
                   <li id={`e-${x.e.id}`} data-q={[x.e.name, x.e.heading, x.place, x.died, x.e.id.replace(/-/g, " "), x.person?.known, x.person?.name].filter(Boolean).join(" ").toLowerCase()} data-century={x.century === null ? "" : `c${x.century}`}>
-                    <a class="tb-row" href={entryHref(book, x.e, locale)} hreflang={englishEntries ? "en" : undefined}>
+                    <a class="tb-row" href={entryHref(book, x.e, locale)} hreflang={away(entryHref(book, x.e, locale))}>
                       <span class="tb-row-n">{x.e.n}</span>
                       <span class="tb-row-name">{x.e.name}</span>
                       <span class="tb-row-meta">{[yearOf(x) && `${G.died} ${yearOf(x)}`, x.place, pagesLabel(x.e.pages)].filter(Boolean).join(" · ")}</span>

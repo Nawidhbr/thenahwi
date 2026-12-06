@@ -45,7 +45,7 @@ export function studyData(locale: string): { body: string; v: string } {
   };
   // The rules themselves travel with the data, from lib/progress.js (one source for the browser and the tests).
   const rules = progressSource.replace(/^export /gm, "");
-  const body = `window.__studyVars=${JSON.stringify(data)};\nwindow.__progress=(()=>{${rules}\nreturn { progress, stars, canRead, accessOf, reviewFirst, reviewAfter, reviewQueue, nextReview, dayOf, REVIEW_DAYS, logDay, streak, average, weakest, activity, HEARTS_MAX, HEART_MS, FREE_REFILLS, RUN_FOR_REFILL, heartsNow, heartsFullAt, spendHeart, refillHearts, useFreeRefill, countTest, mergeHearts, askOf, shuffled, pickQuestions, EXAM_SIZE, EXAM_PASS, examKey, examScore, examPassed };})();\n`;
+  const body = `window.__studyVars=${JSON.stringify(data)};\nwindow.__progress=(()=>{${rules}\nreturn { progress, pathOf, PATHS, stars, canRead, accessOf, reviewFirst, reviewAfter, reviewQueue, nextReview, dayOf, REVIEW_DAYS, logDay, streak, average, weakest, activity, HEARTS_MAX, HEART_MS, FREE_REFILLS, RUN_FOR_REFILL, heartsNow, heartsFullAt, spendHeart, refillHearts, useFreeRefill, countTest, mergeHearts, askOf, shuffled, pickQuestions, EXAM_SIZE, EXAM_PASS, examKey, examScore, examPassed };})();\n`;
   const out = { body, v: createHash("sha256").update(body).digest("hex").slice(0, 10) };
   memo.set(locale, out);
   return out;

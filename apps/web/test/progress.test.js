@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { accessOf, activity, addDays, askOf, countTest, FREE_REFILLS, RUN_FOR_REFILL, useFreeRefill, average, canRead, dayOf, EXAM_SIZE, examKey, examPassed, examScore, HEART_MS, HEARTS_MAX, heartsFullAt, heartsNow, logDay, mergeHearts, nextReview, pickQuestions, progress, refillHearts, REVIEW_DAYS, reviewAfter, reviewFirst, reviewQueue, shuffled, spendHeart, stars, streak, weakest } from "../src/lib/progress.js";
+import { accessOf, activity, addDays, askOf, countTest, FREE_REFILLS, RUN_FOR_REFILL, useFreeRefill, average, canRead, dayOf, EXAM_SIZE, examKey, examPassed, examScore, HEART_MS, HEARTS_MAX, heartsFullAt, heartsNow, logDay, mergeHearts, nextReview, pathOf, PATHS, pickQuestions, progress, refillHearts, REVIEW_DAYS, reviewAfter, reviewFirst, reviewQueue, shuffled, spendHeart, stars, streak, weakest } from "../src/lib/progress.js";
 
 // The rules of the study path (src/lib/progress.js), on a small made-up course: three terms (the second without a
 // test), a book A that opens after the terms, and a book B that opens after A.
@@ -381,5 +381,65 @@ describe("ṣarf and naḥw side by side", () => {
   it("opens the next level only when both lanes are passed", () => {
     expect(go({ t1: 10, "s1-1": 10, "s2-1": 10 }).tracks.x.opened).toBe(false);
     expect(go({ t1: 10, "s1-1": 10, "s2-1": 10, "n1-1": 10 }).tracks.x.opened).toBe(true);
+  });
+});
+
+// Al-Mabādiʾ is level 0, the introduction before and outside the madrasa paths (curriculum.json "introduction"): every
+// path's level 1 needs only its terms ("terms", what lib/course.ts needsOn gives), so a reader who has chosen no path
+// can study it, and once it is passed the first books of every path open, whichever path is chosen later.
+describe("al-Mabādiʾ, level 0, before every path", () => {
+  const course = {
+    path: [{ s: "t1", q: 3 }, { s: "t2", q: 3 }],
+    tracks: [
+      { id: "mizan", m: "indian", a: ["terms"], v: 1, d: 1, l: [{ s: "mizan-1", q: 3 }] },
+      { id: "amthila", m: "ottoman", a: ["terms"], v: 1, d: 1, l: [{ s: "amthila-1", q: 3 }] },
+      { id: "bina", m: "ottoman", a: ["amthila"], v: 1, d: 1, l: [{ s: "bina-1", q: 3 }] },
+      { id: "ajurrumiyya", m: "north-african", a: ["terms"], v: 1, d: 1, l: [{ s: "ajurrumiyya-1", q: 3 }] },
+      // A book on two paths, on level 2 of each, after the level 1 of the path it is read on.
+      { id: "izzi", m: "ottoman", a: ["amthila", "bina"], ap: { ottoman: ["amthila", "bina"], "north-african": ["ajurrumiyya"] }, v: 1, d: 2, l: [{ s: "izzi-1", q: 3 }] },
+    ],
+  };
+  const terms = { t1: 10, t2: 10 };
+  it("opens its first term to a reader with no path, and no book of a path before its last term", () => {
+    const p = progress(course, {}, new Set(), "");
+    expect([...p.open]).toEqual(["t1"]);
+    expect(["mizan", "amthila", "ajurrumiyya"].map((id) => p.tracks[id].opened)).toEqual([false, false, false]);
+    expect(p.blocker("izzi")).toEqual({ terms: true });
+    expect(progress(course, { t1: 10 }, new Set(), "").tracks.amthila.opened).toBe(false);
+  });
+  it("once passed, opens level 1 of every path, with or without a path chosen", () => {
+    for (const m of ["", ...PATHS]) {
+      const p = progress(course, terms, new Set(), m);
+      expect(p.baseDone).toBe(true);
+      expect(["mizan", "amthila", "ajurrumiyya"].map((id) => p.tracks[id].opened)).toEqual([true, true, true]);
+      expect(p.tracks.bina.opened).toBe(false);
+    }
+  });
+  it("a book of level 2 still waits for the level 1 of the reader's own path", () => {
+    expect(progress(course, { ...terms, "ajurrumiyya-1": 10 }, new Set(), "north-african").tracks.izzi.opened).toBe(true);
+    expect(progress(course, { ...terms, "ajurrumiyya-1": 10 }, new Set(), "ottoman").tracks.izzi.opened).toBe(false);
+    expect(progress(course, { ...terms, "amthila-1": 10, "bina-1": 10 }, new Set(), "ottoman").tracks.izzi.opened).toBe(true);
+  });
+
+  describe("the reader's path (pathOf)", () => {
+    it("is the path chosen", () => {
+      for (const m of PATHS) expect(pathOf(course, terms, new Set(), m)).toBe(m);
+    });
+    it("is none before a choice, also for a reader who studies al-Mabādiʾ", () => {
+      expect(pathOf(course, {}, new Set(), null)).toBe("");
+      expect(pathOf(course, terms, new Set(["t1"]), null)).toBe("");
+      expect(pathOf(course, { ...terms, "exam-mabadi": 9 }, new Set(), "")).toBe("");
+    });
+    it("keeps a reader who studied a book before the introduction left the paths on that book's path", () => {
+      // Until 6 December 2026 a reader with scores and no choice was on the Ottoman path and read its books.
+      expect(pathOf(course, { ...terms, "amthila-1": 7 }, new Set(), null)).toBe("ottoman");
+      expect(pathOf(course, { ...terms, "mizan-1": 4 }, new Set(), null)).toBe("indian");
+      // A book whose path is not known counts as the Ottoman path.
+      expect(pathOf({ ...course, tracks: [{ id: "x", a: ["terms"], v: 1, d: 1, l: [{ s: "x-1", q: 3 }] }] }, { "x-1": 8 }, new Set(), null)).toBe("ottoman");
+    });
+    it("ignores a stored value that is no path", () => {
+      expect(pathOf(course, terms, new Set(), "level-1")).toBe("");
+      expect(pathOf(course, { "bina-1": 10 }, new Set(), "foundations")).toBe("ottoman");
+    });
   });
 });

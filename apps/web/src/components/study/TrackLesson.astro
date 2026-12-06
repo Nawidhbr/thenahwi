@@ -14,8 +14,7 @@ import { getLessonExplain, getLessonQuiz, getMatn } from "@nahwi/content";
 import Diagram from "../Diagram.astro";
 import LessonFrame from "./LessonFrame.astro";
 import { LIVE_LOCALES, dirOf, fmt, t } from "../../i18n";
-import { tracks, lessonPath, lessonTitle, bookName, bookPath, pathLevel, placeOfBook, primerPath, type TrackInfo } from "../../lib/course";
-import { MADRASAS } from "../../config/madrasas";
+import { tracks, lessonPath, lessonTitle, bookName, bookPath, pathLevel, placeOfBook, type TrackInfo } from "../../lib/course";
 import { chapterTitle, localMatn } from "../../lib/localize";
 import { gloss } from "../../lib/gloss";
 import { breadcrumbs, paywalledLesson } from "../../lib/structured-data";
@@ -57,10 +56,9 @@ const path = `/study/${book.id}/${lesson.n}/`;
 // The level as the book's madrasa path counts it ("Indian path · level 3"), not the number in its address.
 const trackLabel = pathLevel(ui, book.id);
 const place = placeOfBook(book.id);
-// Where the book's path begins, for a preview reader: the first reading of the terms, or the path's first primer.
-const firstLevel = MADRASAS.find((m) => m.id === place.m)?.levels[0];
-const startHref = firstLevel?.terms ? `/${locale}/study/mabadi/` : firstLevel?.primers?.[0] ? primerPath(locale, firstLevel.primers[0]) : `/${locale}/study/`;
-const startLabel = firstLevel?.terms ? ui.preview.start : fmt(ui.madrasa.startWith, { name: (ui.madrasa.levels as Record<string, { title: string }>)[`${place.m}-1`]?.title ?? "" });
+// Where every path begins, for a preview reader: al-Mabādiʾ, the introduction (level 0).
+const startHref = `/${locale}/study/mabadi/`;
+const startLabel = ui.preview.start;
 const hub = `/${locale}/study/${book.id}/`;
 const name = bookName(book, locale);
 // In Arabic the chapter title is already Arabic, so it is shown once (in red).
@@ -104,7 +102,7 @@ const crumbs = [
       <section class="card lock-note" data-lock-note>
         <p class="eyebrow"><span class="lock-glyph" aria-hidden="true"></span>{ui.lock.title}</p>
         <p class="lock-title" role="heading" aria-level="1">{title}</p>
-        <p data-lock-text-base={ui.track.lockBase} data-lock-text-lesson={ui.track.lockPage} data-lock-text-level={ui.track.lockLevel} data-lock-text-book={ui.track.lockBook}></p>
+        <p data-lock-text-base={ui.track.lockIntro} data-lock-text-lesson={ui.track.lockPage} data-lock-text-level={ui.track.lockLevel} data-lock-text-book={ui.track.lockBook}></p>
         <a class="btn btn-red" data-lock-go data-label={ui.lock.cta} href={hub}>{fmt(ui.track.back, { level: String(place.d) })}</a>
       </section>
 

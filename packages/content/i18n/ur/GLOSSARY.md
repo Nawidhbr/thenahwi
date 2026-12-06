@@ -362,3 +362,5 @@ with this list. The concepts and their order follow the English source list, `pa
   بلاغت (the tags themselves stay Arabic)؛ "From" (a scholar's origin) وطن، "Place" مقام؛ a ṭabaqāt entry stays ترجمہ in the
   interface, as in the existing ṭabaqāt keys (تراجم، ترجمہ بہ ترجمہ)؛ the appendix "Part {n}" جز؛ the column "Print" طبع؛ "Menu" مینو.
 - The cities of the prints (interface `places`, 1 December 2026): قاہرہ، کلکتہ، کیمبرج، قسطنطنیہ، کانپور، لکھنؤ.
+- Level 0 (6 December 2026, interface translator): the stage Introduction تمہید ("مرحلہ 0 · تمہید"; in prose "المبادی،
+  یعنی تمہید (مرحلہ 0)")؛ "Before the madrasa" مدرسے سے پہلے؛ مقدمہ stays a book's introduction.

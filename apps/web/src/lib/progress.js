@@ -81,6 +81,24 @@ export function progress(data, scores, visited, madrasa, opts = {}) {
   return { i, open, done, next: path[i]?.s, tracks: tr, baseDone, levelDone, info, blocker, bookDone, passed };
 }
 
+/** The three madrasa paths (curriculum.json), the only values of the reader's choice. */
+export const PATHS = ["indian", "ottoman", "north-african"];
+
+/**
+ * The reader's madrasa path: the one chosen (localStorage "madrasa"); "" for none. Al-Mabādiʾ is level 0, the
+ * introduction before and outside the paths (since 6 December 2026), so studying its terms chooses no path. A reader
+ * without a choice who already studies a book is on the path of the first such book (a book's `m`), else on the
+ * Ottoman path: until 6 December 2026 every term counted as level 1 of a path and a reader with scores but no choice
+ * was shown the Ottoman path, whose books they then read. data: { path, tracks } as for progress().
+ */
+export function pathOf(data, scores, visited, chosen) {
+  if (PATHS.includes(chosen)) return chosen;
+  const studied = (p) => (scores && scores[p.s] != null) || (visited && visited.has(p.s));
+  const book = data.tracks.find((k) => k.l.some(studied));
+  if (!book) return "";
+  return PATHS.includes(book.m) ? book.m : "ottoman";
+}
+
 /**
  * Access (config/pricing.ts), when payments are on: without an account ("anon") only the preview lessons, with a free
  * account ("free") also the whole free book (al-Mabādiʾ), with full access ("paid") everything.

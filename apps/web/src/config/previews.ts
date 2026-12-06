@@ -25,7 +25,7 @@ export function previews(): Preview[] {
     ...tracks().map((x) => ({ book: x.book.id, level: x.level, lessons: x.lessons.filter((l) => l.quiz).map((l) => ({ slug: l.id, n: l.n, index: l.index })) })),
   ];
   const lessons = books.flatMap((b) => spread(b.lessons).map((l) => ({ slug: l.slug, book: b.book, level: b.level, index: l.index, href: (locale: string) => `/${locale}/study/${b.book}/${l.n}/?preview` })));
-  // Al-Mabādiʾ's terms (the first reading of the Ottoman path) are a book too: three terms with a test, spread.
+  // Al-Mabādiʾ's terms (level 0, the introduction before every path) are a book too: three terms with a test, spread.
   const terms = studyPath().filter((p) => p.q).map((p, i) => ({ slug: p.s, index: i + 1 }));
   const termPreviews = spread(terms).map((t) => ({ slug: t.slug, book: "mabadi", level: 1, index: t.index, href: (locale: string) => `/${locale}/terms/${t.slug}/?preview` }));
   return [...termPreviews, ...lessons];

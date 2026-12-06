@@ -96,7 +96,7 @@ const subject = MADRASAS.flatMap((m) => m.levels.flatMap((lv) => levelCourses(lv
     <Fragment slot="notes">
       <section class="card preview-note" data-preview-note>
         <p class="eyebrow">{ui.preview.eyebrow}</p>
-        <p class="u-m0">{fmt(ui.preview.note, { n: String(lesson.n), level: String(place.d), prev: String(Math.max(1, place.d - 1)) })}</p>
+        <p class="u-m0">{fmt(ui.preview.note, { n: String(lesson.n), level: String(place.d), prev: String(Math.max(0, place.d - 1)) })}</p>
         <div class="hero-actions">
           <a class="btn btn-red" href={`/${locale}/study/`}>{ui.preview.levels}</a>
         </div>
@@ -107,7 +107,7 @@ const subject = MADRASAS.flatMap((m) => m.levels.flatMap((lv) => levelCourses(lv
       <section class="card lock-note" data-lock-note>
         <p class="eyebrow"><span class="lock-glyph" aria-hidden="true"></span>{ui.lock.title}</p>
         <p class="lock-title" role="heading" aria-level="1">{lesson.title}</p>
-        <p data-lock-text-base={ui.track.lockBase} data-lock-text-lesson={ui.track.lockPage} data-lock-text-level={ui.track.lockLevel} data-lock-text-book={ui.track.lockBook}></p>
+        <p data-lock-text-base={ui.track.lockIntro} data-lock-text-lesson={ui.track.lockPage} data-lock-text-level={ui.track.lockLevel} data-lock-text-book={ui.track.lockBook}></p>
         <a class="btn btn-red" data-lock-go data-label={ui.lock.cta} href={hub}>{fmt(P.back, { book: p.title })}</a>
       </section>
     </Fragment>

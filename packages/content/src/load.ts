@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { z } from "zod";
 import { BackgroundArticle, TABAQA_GENERATIONS, BackgroundConcept, BackgroundPerson, CatalogueEntry, Curriculum, Reviews, CHAPTER_ORDER, Commentary, ExerciseSet, ExerciseTranslation, Glossary, LessonExplain, LessonExplainTranslation, LessonGroup, LessonPlan, LessonQuiz, Matn, LibraryBook, NewsItem, Outline, Primer, PrimerTranslation, Quiz, type Lesson, Term, TermTranslation, type LocaleBundle, TabaqatBook } from "./schema.ts";
+import { TABAQAT_ORIGINAL, TabaqatTranslation } from "./schema.ts";
 
 /** Node-only loader used by the content build script. The site imports the generated bundle instead. */
 
@@ -653,7 +654,10 @@ export function loadPrimerTranslations(primers: Primer[]): { translations: Recor
   return { translations, errors, notes };
 }
 
-/** The madrasa paths (curriculum.json): every book named must exist, and every course must stand on some path. */
+/**
+ * The study portal's course (curriculum.json): the introduction (level 0, before and outside every path) and the madrasa
+ * paths. Every book of the introduction must exist and stand on no path; every course must stand somewhere.
+ */
 export function loadCurriculum(books: { id: string; kind: string; subject?: string }[]): { curriculum: Curriculum | null; errors: string[] } {
   const subjects = new Map(books.filter((b) => b.subject).map((b) => [b.id, b.subject!]));
   const errors: string[] = [];
@@ -662,13 +666,16 @@ export function loadCurriculum(books: { id: string; kind: string; subject?: stri
   if (!parsed.success) return { curriculum: null, errors: parsed.error.issues.map((i) => `curriculum.json ${i.path.join(".")}: ${i.message}`) };
   const known = new Set(books.map((b) => b.id));
   const named = new Set<string>();
+  const intro = new Set(parsed.data.introduction.books);
+  for (const b of intro) {
+    named.add(b);
+    if (!known.has(b)) errors.push(`curriculum.json introduction: no book "${b}" (known: ${[...known].join(", ")})`);
+  }
   for (const p of parsed.data.paths) {
     p.levels.forEach((l, i) => {
       if (l.n !== i + 1) errors.push(`curriculum.json ${p.id}: levels must be numbered 1, 2, 3 … in order`);
-      for (const b of l.books ?? []) {
-        named.add(b);
-        if (!known.has(b)) errors.push(`curriculum.json ${p.id} level ${l.n}: no book "${b}" (known: ${[...known].join(", ")})`);
-      }
+      // The introduction stands before every path, never on one.
+      for (const b of [...(l.sarf ?? []), ...(l.nahw ?? []), ...(l.soon ? [l.soon] : [])]) if (intro.has(b)) errors.push(`curriculum.json ${p.id} level ${l.n}: "${b}" is the introduction (level 0), read before the paths`);
       // A lane may name a book still in preparation; what exists counts as placed.
       for (const b of [...(l.sarf ?? []), ...(l.nahw ?? [])]) named.add(b);
       // A book stands in the lane of its own science (a primer's `subject`).
@@ -766,4 +773,57 @@ export function loadTabaqat(peopleSlugs: Set<string>, libraryIds: Set<string>): 
     books.push(b);
   }
   return { books, errors, notes };
+}
+
+/**
+ * The translations of the ṭabaqāt books (i18n/<code>/tabaqat/<book>.json, schema TabaqatTranslation;
+ * docs/tabaqat-pipeline.md, "Translating the ṭabaqāt"): a file may hold any part of its book (a translator delivers in
+ * parts; the rest stays in English), but every part it holds must be a part of the book with as many paragraphs as the
+ * English, and every city in `places` one the book names. Arabic holds no paragraphs: an Arabic page shows the print.
+ * `notes` says per book and language how far it is. `root` is the i18n folder (another one in the tests).
+ */
+export function loadTabaqatTranslations(books: TabaqatBook[], codes: readonly string[], root = new URL("../i18n/", import.meta.url)): { translations: Record<string, Record<string, TabaqatTranslation>>; errors: string[]; notes: string[] } {
+  const translations: Record<string, Record<string, TabaqatTranslation>> = {};
+  const errors: string[] = [];
+  const notes: string[] = [];
+  for (const code of codes) {
+    const dir = new URL(`${code}/tabaqat/`, root);
+    if (!existsSync(dir)) continue;
+    for (const f of readdirSync(dir).filter((x) => x.endsWith(".json")).sort()) {
+      const name = `i18n/${code}/tabaqat/${f}`;
+      const book = books.find((b) => `${b.id}.json` === f);
+      if (!book) { errors.push(`${name}: no ṭabaqāt book "${f.replace(/\.json$/, "")}" (tabaqat/<book>.json)`); continue; }
+      let raw: unknown;
+      try { raw = JSON.parse(readFileSync(new URL(f, dir), "utf8")); } catch (e) { errors.push(`${name}: ${(e as Error).message}`); continue; }
+      const r = TabaqatTranslation.safeParse(raw);
+      if (!r.success) { errors.push(...r.error.issues.slice(0, 10).map((i) => `${name} ${i.path.join(".")}: ${i.message}`)); continue; }
+      const t = r.data;
+      const count = (where: string, mine: string[] | undefined, english: unknown[]) => {
+        if (!mine) return;
+        if (english.length === 0) errors.push(`${name} ${where}: the book has none`);
+        else if (mine.length !== english.length) errors.push(`${name} ${where}: ${mine.length} paragraph${mine.length === 1 ? "" : "s"}, the English has ${english.length}`);
+      };
+      count("introduction", t.introduction, book.introduction);
+      count("preface", t.preface, book.preface);
+      count("closing", t.closing, book.closing);
+      for (const [id, te] of Object.entries(t.entries)) {
+        const e = book.entries.find((x) => x.id === id);
+        if (!e) errors.push(`${name}: no entry "${id}" in ${book.id}`);
+        else count(`entry ${e.n} (${id})`, te.paragraphs, e.paragraphs);
+      }
+      for (const [id, ta] of Object.entries(t.appendix)) {
+        const a = book.appendix.find((x) => x.id === id);
+        if (!a) errors.push(`${name}: no part "${id}" after the entries of ${book.id}`);
+        else count(`appendix ${id}`, ta.paragraphs, a.paragraphs);
+      }
+      const cities = new Set(book.entries.map((e) => e.place).filter(Boolean));
+      for (const p of Object.keys(t.places)) if (!cities.has(p)) errors.push(`${name} places: "${p}" is not the place of any entry`);
+      if (code === TABAQAT_ORIGINAL && (t.preface || t.closing || Object.keys(t.entries).length || Object.keys(t.appendix).length))
+        errors.push(`${name}: the Arabic is the print's own text and is not translated (an Arabic file holds only introduction and places)`);
+      const done = Object.keys(t.entries).length;
+      notes.push(`ṭabaqāt ${book.id} ${code}: ${done} of ${book.entries.length} entries translated`);
+      (translations[code] ??= {})[book.id] = t;
+    }
+  }
+  return { translations, errors, notes };
 }

@@ -370,3 +370,6 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
   بیان); the column = علم.
 - “Taught on The Nahwi” = تدریس در The Nahwi; the timeline's years: {y}ق, the number nine written نُه.
 - The cities of the prints (interface `places`, 1 December 2026): قاهره، کلکته، کمبریج، قسطنطنیه، کانپور، لکهنو.
+- Level 0 (6 December 2026, interface translator): the stage Introduction مقدمه ("سطح 0 · مقدمه", before the stage
+  مقدّماتی of level 1; not درآمد, which reads as income); "Before the madrasa" «پیش از مسیرهای مدرسه», not «پیش از
+  مدرسه», which reads as before school.
