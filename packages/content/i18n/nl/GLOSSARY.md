@@ -558,3 +558,86 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
   companion (sahib) = "gezel"; the 'Ubaydid = "de 'Ubaydide"; the Qarmatis = "de Qarmaten"; the Tatars = "de
   Tataren". In de noten: the print's heading = "het kopje van de druk"; vowels of X are ours = "de vocalisatie van X
   is van ons"; in the scan = "in de scan".
+- **Bughyat al-wu'at, vermeldingen 131–238** (2026-12-13, tabaqatvertaler nl-2; verder als de Nuzha en nl-1, met
+  hoofdletter na "zei:"): Among his works: / His books include: = "Tot zijn werken / boeken behoren:" (zoals de Nuzha);
+  Of his poetry: = "Van zijn poëzie:", He has: = "Hij heeft:"; composed / wrote = "schreef"; an abridgement of X = "een
+  verkorting van X", an abridgement on X = "een beknopt werk over X"; een titel na "heet", "genaamd", "noemde" of "zijn
+  boek" houdt al- (Zijn boek heet al-Faysal; al-Hidaya genaamd; in zijn boek al-Bulgha), elders "de" (de Faysal);
+  the unique one of his age = "uniek in zijn tijd"; was pointed to for it = "men wees daarvoor naar hem"; source copies
+  (usul) = "bronafschriften"; chancery writing = "de kanselarijschrijfkunst"; the copyist = "de kopiist"; the
+  superintendent = "de opzichter"; the agent (wakil) = "de zaakwaarnemer"; chief chamberlain = "opperkamerheer"; X
+  relates from Y (tegenwoordige tijd) = "X levert over van Y"; told us / informed us / recited to us = "vertelde ons /
+  berichtte ons / droeg ons voor"; the Ottomans = "de Osmanen"; the Sunnis = "de soennieten"; the people of innovation
+  (bid'a) = "de mensen van de nieuwlichterij"; the Master of the Zanj = "de Heer van de Zanj"; the short-ended / the
+  long-ended words = "de maqsur-woorden / de mamdud-woorden"; the nominal sentence = "de naamwoordzin"; onpersoonlijk
+  "you" in een vers = "men" ("zou men denken", "men ziet"). In de noten: Page 40 begins = "Bladzijde 40 begint";
+  written as the nominative = "geschreven met de raf'". Plaatsen: een Isfahaniër, Azerbeidzjan, Jeruzalem, Baeza,
+  Purchena, Evora, Jativa, Vélez-Malaga, Tanger, Zabid, Irbil, Ghazna, Isfarayin.
+- **Bughyat al-wu'at, vermeldingen 1244–1421** (2026-12-13, tabaqatvertaler nl-10; verder als de Nuzha, nl-5 en nl-1
+  hierboven): the Followers (tabi'un) = "de Opvolgers" (zoals "de Metgezellen"); the Sweeping Plague = "de Wegvagende
+  Pest"; a notary witness = "notarieel getuige"; the Chancery = "de kanselarij"; inheritance shares (fara'id) = "de
+  erfdelen"; confidential secretary = "vertrouwelijk secretaris"; the rational / ancient sciences = "de rationele / oude
+  wetenschappen"; the Maghrib = "de Maghreb"; in een isnad X told us = "X vertelde ons:", X related to us = "X leverde
+  ons over:"; ṭ tegenover t in een uitleg van de uitspraak = "de zware t (ta')" (zoals "de zware s"). In de noten:
+  translated as printed = "vertaald zoals gedrukt"; kept as printed = "behouden zoals gedrukt"; X is meant = "bedoeld
+  is X"; Verse 2 = "Vers 2".
+- **Bughyat al-wu'at, vermeldingen 783–940** (2026-12-13, tabaqatvertaler nl-7; verder als de Nuzha, nl-5, nl-1 en
+  nl-2 hierboven): 340-odd / 540 and some = "340 en zoveel" / "540 en zoveel"; in the decade of 330 = "in de jaren
+  330"; the Commander of the Faithful = "de Leider der Gelovigen" (zoals de Nuzha); the Messenger of God = "de Gezant
+  van God"; the next world = "het hiernamaals"; the Great Mosque = "de Grote Moskee", the congregational mosque = "de
+  vrijdagmoskee", the Palace Mosque = "de Paleismoskee"; an Imami = "Imamiet", the Rafida = "de Rafida", the Ibadi
+  Kharijites = "de Ibaditische Kharidjieten"; legal opinion (ra'y) = "de rechtsmening"; a woman prosodist = "kenster
+  van de metriek"; freedwoman = "vrijgelatene"; litharge = "loodglit". In de noten: kept in the Arabic = "in het
+  Arabisch behouden"; perhaps read X = "misschien te lezen als X"; the metre needs X = "het metrum vereist X"; the
+  vocalisation is a guess = "de vocalisatie is een gissing".
+- **Bughyat al-wu'at, lemma's 1081–1243** (2026-12-13, tabaqatvertaler nl-9; verder als de Nuzha-bullets hierboven):
+  hadith memoriser = "iemand die de hadith uit het hoofd kende", hadith master / the hafiz = "hadithmeester" / "de
+  hafiz" zoals het Engels; prosodist = "kenner van de metriek"; juristic opinions (ra'y) = "de meningen van de
+  rechtsgeleerden"; the pilgrimage = "de bedevaart"; Sufi lodge = "soefiklooster" (het Sumaysati-klooster); a Rafidi,
+  Mu'tazili, Ash'ari = "Rafidiet, Mu'taziliet, Ash'ariet"; the Umayyad Mosque = "de Umayyadenmoskee"; Maghribi =
+  "Maghribijns"; He was alive in = "Hij leefde nog in"; Among his verse = "Van zijn verzen:"; weak (sight, old age) =
+  "slechte ogen", "broos" ("zwak" blijft gereserveerd); sound character = "onberispelijk karakter" (niet "gaaf"); on
+  the subject = "over dezelfde stof" (niet "onderwerp"). Spaanse plaatsen zonder tekens die het Nederlands niet
+  heeft (Malaga, Moron, Almeria, Cordoba), met é waar de naam die heeft (Béja, Jaén, Écija, Uclés, Santarém); Menorca,
+  Zaragoza, Tlemcen, Ceuta, Transoxanië, Tyrus.
+- **Bughyat al-wu'at, vermeldingen 1594–1758** (2026-12-13, tabaqatvertaler nl-12; verder als de Nuzha en de
+  Bughya-bullets hierboven): syndic (naqib) of the poets / of the descendants of 'Ali = "het Hoofd van de Dichters" /
+  "het hoofd van de afstammelingen van 'Ali"; the Akhfashes = "de Akhfashs"; the Seven (de zeven leeswijzen) = "de
+  Zeven"; paronomasia (tajnis) = "de paronomasie"; decipherer = "ontcijferaar"; the vocative / the exclamative /
+  quotation (hikaya) als onderwerp = "het roepen / de verwondering / het citeren"; a Slav (slaaf) = "een Slavische
+  slaaf"; syntactic analysis = "syntactische analyse", syntax = "de syntaxis"; Majorca = "Mallorca"; Salé, Vélez,
+  Kairouan, Baza, Quesada. In de noten: Print's footnote: = "De voetnoot van de druk:"; The entry has only its heading
+  = "Het lemma heeft alleen zijn kop"; a blank = "een witruimte".
+- **Bughyat al-wu'at, vermeldingen 1422–1593** (2026-12-13, tabaqatvertaler nl-11; verder als de Nuzha en de
+  Bughya-bullets hierboven, naar wat daar het meest gebruikt is: "Van zijn verzen:", "de Grote Tabaqat", "met zijn
+  keten", "de Maghrib", "in de nacht voor"): renunciation (zuhd naast wara') = "onthechting"; the high police command
+  = "het hoge politiecommando"; market inspector (muhtasib, hisba) = "marktopzichter"; the office of judgments =
+  "het ambt van de rechtspraak"; the drafting of legal documents = "het opstellen van juridische akten"; the Akhfashes
+  = "de Akhfashs"; the Domesticus = "de Domesticus"; the two Qarafas = "de twee Qarafa's"; the luzum style = "de
+  luzum-stijl". In de noten: the corrector's footnote = "de voetnoot van de corrector"; the year of his death is
+  missing = "het sterfjaar ontbreekt"; in the genitive = "in de genitief".
+- **Bughyat al-wu'at, vermeldingen 2074–2205** (2026-12-13, tabaqatvertaler nl-15; verder als de Bughya-bullets
+  hierboven): [7]20-odd = "[7]20 en zoveel"; or, it is said, = "of, naar men zegt,"; the Feast of Fast-Breaking = "het
+  Feest van het Breken van het Vasten"; the eve of 'Arafa = "de nacht voor 'Arafa"; the Follower (tabi'i) = "de
+  Opvolger"; gives his notice = "geeft zijn levensbericht"; Verbal Nouns (al-Masadir, als titel) = "De masdars"; the
+  Kin (van de Profeet) = "de Verwanten"; renunciation (zuhd) = "de ascese"; Maghribis = "Maghribijnen"; Transoxania =
+  "Transoxanië". In de noten: Print's footnote: = "De voetnoot van de druk:"; the original [manuscript] = "het origineel
+  [handschrift]"; with sad (waar de letters zonder tekens samenvallen) = "[met sad]".
+- **Bughyat al-wu'at, vermeldingen 1759–1911** (2026-12-13, tabaqatvertaler nl-13; verder als de Nuzha en de
+  Bughya-bullets hierboven): the Feast of Breaking the Fast = "het Feest van het Breken van het Vasten"; the Seven
+  Readers = "de Zeven Lezers"; So far X (einde van een citaat met naam) = "Tot zover X."; held the office of judge =
+  "bekleedde het rechterschap"; Among his poems: = "Van zijn gedichten:", Among his riddles: = "Van zijn raadsels:",
+  And among them: (na een eerste vers of raadsel) = "En daaronder:"; the circular cases (van het erfrecht) = "de
+  kringgevallen"; the proportioned script = "het geproportioneerde schrift"; the Muhallabids = "de Muhallabiden"; the
+  hornet (mas'ala zunburiyya) = "de hoornaar", zoals de pagina over Sibawayh. In de grammaticale raadsels de termen van
+  de lessen: de khabar, de mubtada', de fa'il, de maf'ul, het tweevoud, de tanwin, de sukun, het antwoord op de
+  voorwaarde.
+- **Bughyat al-wu'at, vermeldingen 1912–2073** (2026-12-13, tabaqatvertaler nl-14; verder als de Nuzha en de
+  Bughya-bullets hierboven): notary = "notaris", (took up the profession of) legal witness = "notarieel getuige (van
+  beroep)"; a primer (on grammar) = "een beginnersboek"; the Night of Power = "de Nacht van de Macht"; the Franks = "de
+  Franken"; the Byzantines = "de Byzantijnen"; feeble / weak verse = "slappe verzen" ("zwak" blijft gereserveerd); case-
+  endings (in het voordragen van een vers) = "de uitgangen"; dinar(s) na een getal = "dinar" ("vijfhonderd dinar"); the
+  Mu'tazila = "de Mu'tazila", the Ash'aris = "de Ash'arieten"; of Jewish origin / a Jew = "van joodse afkomst / een
+  jood". De vertaling van een aangehaalde werkwoordsvorm in een verhaal (tu'uzzuhum azzan, ‘jij zet hen sterk aan’)
+  houdt "jij", zoals in de lessen; wie in het verhaal wordt aangesproken krijgt "u". In de noten: (no year entered) =
+  "(geen jaar ingevuld)", the year of death entered = "het ingevulde sterfjaar".

@@ -440,3 +440,37 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
 - Places: Burūjird = بروجرد; Gaza = غزّه; Ghazna = غزنه; Ghundijān = غندجان; India = هند; Khawāf = خواف; Sicily = صقلیّه;
   Thamānīn (near Mosul) = «ثمانین (نزدیکِ موصل)»; al-Nahrawān = نهروان; “after” in a death date = «پس از» (پس از
   428/1036–37). TDV = «دانشنامهٔ اسلامیِ دیانتِ ترکیه».
+
+## The ṭabaqāt: Bughyat al-wuʿāt (added by the translator of entries 1–130, 13 December 2026)
+
+- An entry opens with the name as the English gives it (no «و امّا»): «محمّد بن آدم بن کمال، ابوالمظفّر هرویِ نحوی.»;
+  `name` renders the English name field (پسوند ة before بن: سمرة بن جندب، طلحة بن نوح). Formulas: X said (in his book) =
+  «X (در …) گفت:»; took the chair / sat to teach = «بر مسند / کرسی تدریس نشست», «به تدریس / افاده نشست»; heard (from) X
+  = «از X شنید»; gave him a licence = «به او اجازه داد»; were trained by him = «در دامن او پرورده شدند»; kept close to =
+  «ملازم … شد»; short chains of transmission = «سندهای کوتاه»; the two sciences of principles = «دو علم اصول»; chief judge
+  = قاضی‌القضات; judgeship = قضا; secretary (kātib) = کاتب, the secretary's art = کتابت, chancery = دیوان انشا; repetitor =
+  معید; scholars who act on their knowledge = «عالمانی که به دانش خود عمل می‌کنند»; “I say:” = «می‌گویم:».
+- Verse openers: “Of his poetry:” = «از شعر اوست:»; “His are these (lines):” = «این بیت‌ها از اوست:»; “And his are
+  these:” = «و این‌ها نیز از اوست:». Dates: «روز دوشنبه، دهم ذوالقعدهٔ 607»، «شب جمعه، یکم جمادی‌الاولی 697»; months
+  محرّم، صفر، ربیع‌الاوّل، ربیع‌الآخر، جمادی‌الاولی، جمادی‌الآخره، رجب، شعبان، رمضان، شوّال، ذوالقعده، ذوالحجّه.
+- Notes: “The print has X” = «چاپ «X» دارد»; “read X” = «X خوانده شد»; the scan = اسکن; “vowels of X are ours” =
+  «حرکات X از ماست»; heading of the print = «عنوان چاپ».
+
+## The ṭabaqāt: Bughyat al-wuʿāt (added by the translator of entries 131–238, 13 December 2026)
+
+- An entry opens with the print's heading as the English gives it (name, kunya, epithets), without «و امّا»; “the
+  grammarian” after a name = «، نحوی،»; “X said:” = «X گفت:»; “I say:” (al-Suyūṭī's qultu) = «می‌گویم:»; “X mentions
+  him (in Y)” = «X (در Y) از او یاد می‌کند»; “includes him in Y” = «او را در Y آورده است»; “The History of Granada
+  says:” = «تاریخ غرناطه می‌گوید:»; “Among his verse / Of his poetry:” = «از شعر اوست:»; “He has:” = «او راست:»;
+  “Among his works / books” = «از آثار / کتاب‌های اوست:»; composed (ṣannafa) = «تصنیف کرد»; read with (qaraʾa ʿalā) =
+  «نزد … خواند»; heard (samiʿa) = «از … شنید»; licensed = «اجازه داد», by licence = «به اجازه»; learned the reading by
+  recitation = «قرائت را به عرض … فرا گرفت»; the great scholar = علّامه; chief judge = قاضی‌القضات; “End of quotation”
+  = «پایان نقل».
+- Notes: “The print has X” = «در چاپ X آمده است» (or «چاپ X دارد»); “written so” = «همین‌گونه نوشته شد»; “printed in
+  figures and kept so” = «به رقم … چاپ شده و همین‌گونه نگه داشته شده است»; the scan = اسکن; “vowels uncertain” =
+  «حرکت‌ها نامطمئن است»; “the vowels are ours” = «حرکت‌ها از ماست».
+- Months: ربیع‌الاوّل، ربیع‌الآخر، جمادی‌الاولی، جمادی‌الآخره، ذوالحجّه، شوّال، محرّم؛ dates in digits where the English
+  has digits («در 3 شعبان 725 درگذشت»); the eve of Friday = «شبِ جمعه».
+- Places of al-Andalus and the Maghrib by their Arabic names: اشبیلیه، قرطبه، غرناطه، مالقه، المریّه، بلنسیه، دانیه،
+  شاطبه، جیّان، بیّاسه، وادی‌آش، طلیطله، سبته، فاس، تلمسان، طنجه، قسنطینه، صقلّیه؛ a modern name the English adds follows
+  in Persian script in brackets («برشانه (پورچنا)»، «قلعهٔ رباح (کالاتراوا)»).
