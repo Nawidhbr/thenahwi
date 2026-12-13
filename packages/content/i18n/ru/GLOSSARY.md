@@ -427,3 +427,178 @@ follows the English source list, `packages/content/i18n/GLOSSARY.md`.
   al-Yazīdī «семья аль-Язиди» (not «Язидиды», which reads as the Yazidis); the caliphs al-Rāḍī «ар-Ради» and al-Muktafī /
   al-Muqtafī «аль-Муктафи» fall together with others in Cyrillic, and «в халифат …» or the date keeps them apart. Places:
   Боруджерд, Газа, Газна, Гундиджан, Индия, Хаваф, Сицилия, Саманин (близ Мосула), Нахраван.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 1: entries 1–130, following the Nuzha bullets above): the entry
+  opens with the name, no «Что же касается»; "X said (in Y):" «X сказал (в «Y»):» without quotation marks; "studied
+  with" «занимался у», "read (X) with" «читал (X) у», "heard X / heard from X" «слушал X / слушал у X», "transmitted
+  from" «передавал от», "related from" «передал от», "gave him a licence" «дал ему разрешение»; "took the chair"
+  «занял кафедру»; a muʿīd "repetitor" «муид»; "short chains" «высокие иснады»; "the two sciences of principles" «обе
+  науки об основах»; "inheritance shares" «доли наследства»; "scrupulous" «богобоязненно осторожный»; "Mecca the
+  Ennobled" «Почитаемая Мекка»; a madrasa with its article («в аш-Шайхунийе», «в аль-Масрурийе»); "Of his poetry:" «Из
+  его стихов:», "His are these lines:" «Ему принадлежат такие строки:»; "with bāʾ" «через ба»; years in figures «в 414
+  году», dates «в ночь на пятницу, первого джумады аль-уля 697 года». The notes: "The print has X" «В издании «X»»,
+  "The print's heading" «Заголовок в издании», "Vowels of X are ours" «Огласовка X наша», "the scan" «скан», "(dots)"
+  «(по точкам)». Names: jj «джж» by hand where the script gives «дждж» (Ибн аль-Хаджж, Ибн ан-Наджжар, аз-Заджжаджи),
+  -Allāh joined (Хавтуллах, Саадуллах, Атауллах, Хибатуллах, Вахбатуллах), Ибн аль-Базиш, ад-Димьяти, Ибн аль-Лятти;
+  Tashīl «ат-Тасхиль». Places: Хаэн, Гуадис, Эльвира, Ронда, Баса, Херес, Сеута, Кесада, Тлемсен, Бона, Велес
+  (Баллиш), Сильвес, Беха, Малатья, Алеппо, Иерусалим.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 3: entries 239–351, following the part 1 bullet above): "the very
+  learned" (al-ʿallāma) «великий знаток»; "the hadith master" (ḥāfiẓ) «хафиз»; "gave legal opinions / fatwās" «давал
+  фетвы»; "assistant teacher" «помощник преподавателя»; "the two principles" «две науки об основах»; "the Book [of
+  Sībawayh]" «„аль-Китаб“ [Сибавейхи]»; "I say:" «Я говорю:»; "End of quotation." «Конец цитаты.»; "a juzʾ" «джуз»;
+  "the history of Granada" «„История Гранады“»; brackets of the English kept («[Ибн аль-Хатиб] сказал»). The notes: "p. N:"
+  «С. N:», "«X» as printed" ««X» — так в издании», "printed in figures, ٧٩٩, and kept so" «напечатан цифрами, ٧٩٩, и так
+  сохранён», "transcribed / written as printed" «передано / написано как в издании», "the English follows it" «перевод
+  следует этому», "no. 1456" «№ 1456», tāʾ marbūṭa «та марбута», ẓāʾ «за (ظ)». Places: Альхесирас (al-Jazīra), Альмерия,
+  Аркос, Кутанда, Мекнес, Сфакс, Нефта, Тозер, Дамиетта, Пандж-Дих, Дияр-Бакр, Ахваз.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 2: entries 131–238, following the part 1 bullet above): "I say:"
+  «Я говорю:»; "The History of Granada says:" «В «Истории Гранады» сказано:»; a book of Classes «Табакат …»
+  («Табакат грамматистов», «Табакат чтецов Корана»), the author's "Greater Classes / Ṭabaqāt" «Большие табакат», a
+  class «табака»; "recited to me / us" «продекламировал мне / нам»; "the great scholar" «великий учёный», "the very
+  learned" «учёнейший»; "vizier" «визирь»; "the language" beside "Arabic" «лексика» («арабский язык и лексика»); in
+  spelling glosses «с фатхой на ха без точки», «ба с одной точкой», «шин с точками», «удвоенный нун», and ḍād / ẓāʾ /
+  hāʾ «дад (ض) / за (ظ) / ха (ه)» where they could be confused; "no. 134" «№ 134». The notes: "written so" «так и
+  написано», "vowels uncertain" «огласовка не установлена», "the reading uncertain" «чтение не установлено», "printed
+  in figures, ٥١٩, and kept so" «напечатан цифрами, ٥١٩, и так и сохранён», "which the English follows" «которой
+  следует перевод». Names: Ибн Сида (Ibn Sīdah, not the script's «Сидах»), Сайф ад-Даула and Адуд ад-Даула (as on the
+  pages), «Тарих аль-Ислам» (Islām by hand). Places: Гранада, Малага, Альмерия, Дения, Валенсия, Эвора, Танжер,
+  Хатива, Калатрава, Ньебла, Эсиха, Морон, Велес-Малага, Пурчена, Баэса, Толедо, Бурса, Хама, Асуан, Кус, Забид,
+  Казарун, Майяфарикин, Ирбиль, Самарра.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 4: entries 352–500, following the part 1–3 bullets above):
+  "the rational (and the transmitted) sciences" «рациональные (и передаваемые) науки»; al-maʿānī, al-bayān, al-badīʿ
+  «маани, баян, бади»; "Miṣr" «Миср» (not «Египет», which is "Egypt"); "in the decade of 640" «в 640-х годах»,
+  "780-odd" «780 с лишним»; "market inspector" «рыночный смотритель»; "the Sacred Mosque" «Запретная мечеть», "the
+  Sanctuary" «Святыня»; caliphs' titles joined and undeclined after the declined name («аль-Каим би-амри-ллах», «сына
+  ан-Насира ли-дини-ллах», «ар-Ради би-ллах»); "proof-texts" (shawāhid) «свидетельства»; qāf named with its letter,
+  «каф (ق)», since «каф» is also kāf; the word mart (Abū Miḥlam) «„март“», quoted where it is named as a word. Names:
+  аль-Баали (al-Baʿlī), аль-Хорезми (al-Khwārazmī), аль-Каллявси, Ибн Аби аль-Азхар. Places: Эстепона, Гвадалахара,
+  Сидония, Льейда (Лерида in the notes, as the English), Бадахос, Лиссабон, Мардин, Манбидж, Триполи Сирийский,
+  Кесария, ар-Рамля, Биджая, Газна, Тус, Бухара.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 6: entries 625–782, following the Nuzha bullets): "X said:"
+  «X сказал:», "The author of al-Durar said" «Автор „ад-Дурар“ сказал:», "X mentions him" «Его упоминает X»; "gave him
+  a licence" «дал ему разрешение»; a sharḥ «комментарий к „…“» (Qurʾān commentary «толкование Корана»); "the Greater
+  Ṭabaqāt" «„Большие Табакат“»; the repetitor (muʿīd) «муид»; spelling glosses by the vowel's name («с даммой на ха с
+  точкой, затем ра без огласовки, затем фа»); the notes: "written so" «так и написано», "doubtful" «сомнительно»,
+  "vowels a guess" «огласовка — догадка», "vocalisation uncertain" «огласовка не установлена», "no. 678" «№ 678».
+  Places: Хатива (Játiva), Гуадикс, Хаэн, Оргива, Андуджар, Мурсия, Альмерия, Альхесирас, Беха. al-Maʿbadī
+  «аль-Маабади», kept apart from «аль-Мабади» (the term course).
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 7: entries 783–940, following the part 1–6 bullets above): the
+  notes: "kept in the Arabic" «сохранено в арабском тексте», "perhaps read X" «возможно, следует читать X», "read X"
+  «прочитано X»; "the Rāfiḍa" «рафидиты», "the Umayyad Mosque" «мечеть Омейядов», kāf named «каф (ك)» beside «каф (ق)».
+  Names: aw as «ав» by the script (аль-Амаш, аль-Авфи, аль-Хавфи, ат-Тавхиди, Абу Авн), the Buyids «Муайяд ад-Даула»,
+  «Рукн ад-Даула», «Фахр ад-Даула», Тузун (Tūzūn, as the people page says the Bughya writes it), Барзавейх, аль-Ахфаш
+  Младший where the English says "the Younger". Places: Уэска, Лоха, Хеврон, Убеда, Райя, Джазират Шукр, Джазират
+  Тариф, Кали Каля, Дияр Бакр.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 15: entries 2074–2205, following the part 1–7 bullets above): the
+  Follower (tābiʿī) «табиин»; "the Feast of Fast-Breaking" «праздник разговения»; "boon companion" «сотрапезник»; the
+  Ustādār «устадар»; "rajaz poems" «поэмы размером раджаз»; a sharḥ «комментарий к „…“» throughout the part;
+  "the sciences of meanings and of eloquence" «науки маани и баян»; Ibn Iyāz «Ибн Ияз», Makkī ibn Rayyān «Макки ибн
+  Райян». Places: Ориуэла, Мурвьедро (Murbayṭar), Альсира (Jazīrat Shuqr, «Джазират Шукр»), Ларанда, Тудела,
+  Санта-Мария, Тозер, Баса.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 14: entries 1912–2073, following the part 1–7 bullets above):
+  "generation" (ṭabaqa) «табака» («в четвёртой табаке грамматистов Кайруана»); "syntax" / "syntactic analysis"
+  (iʿrāb) «иъраб»; "the science of meanings" «наука маани», "the sciences of meaning and eloquence" «науки смыслов и
+  красноречия»; "legal theory" «основы права»; "the Followers" «табиины»; "the followers of ray (the Ḥanafīs)» «люди
+  мнения»; "deputy judge" «заместитель судьи», "judge of the army" «войсковой судья»; "Shaykh al-Islām" «Шейх
+  аль-Ислам»; "nunation" «танвин»; "with the undotted ʿayn" «через айн без точки», "with a on the jīm" «с фатхой на
+  джиме»; a pen «перо» (not «калам», beside «калям»). Names: Фиррух (Fīrruh), Ибн ат-Тайлясан, Ибн аль-Муставфи,
+  Мураджжа / Муарридж / Муфарридж (jj «джж»), Маммавейх / Маттавейх / Сальмавейх, ар-Раййи / аль-Хуваййи (yy by the
+  script), Каанаб (Qaʿnab, like Кааб), Кавсун, Ним аль-Халяф (Niʿm), Eve «Хавва». Places in the text: Хой, Каср Абд
+  аль-Карим, Баальбек, Сивас, Малатья, Марракеш, Бадахос, Эсиха, Херес, Сильвес, Биджая, Мерв ар-Руд, Шираз, Тебриз.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 12: entries 1594–1758, following the part 1–7 bullets above):
+  "Print's footnote" «Сноска издания», "the manuscript" (al-aṣl) «рукопись»; "The entry has only its heading" «Статья
+  состоит только из заголовка»; "syndic" (naqīb) «накиб» («накиб поэтов», «накиб потомков Али»); a khānqāh «ханака»;
+  "the Old Mosque" «Старая мечеть»; "Between the Two Palaces" «Между двумя дворцами»; "timekeeping" «наука о времени»;
+  "inspector of the army" «надзиратель войска»; "decipherer" «дешифровщик»; "notary witnesses" «нотариальные
+  свидетели»; pun glosses kept as the English gives them («превосходство (табриз)», «сочинение (атф, а также
+  доброта)»); kāf / qāf in spelling glosses «на кафе, ك» / «на кафе, ق», dāl / dhāl «даль без точки» / «заль с точкой».
+  Names: Ибн Аби Рукаб (Rukab, as the current English), Халяф (Khalaf, by the script and the people pages), Нум
+  аль-Халяф (Nuʿm, as this part's English), аль-Маляки (al-Mālaqī, by the script, beside the place Малага), аль-Халяби,
+  аз-Зинджани (the people page), Ибн Сида, Ибн аль-Базиш, Ибн Бархан, ат-Тавхиди, Ала ад-Дин (ʿAlāʾ al-Dīn) beside
+  аль-Аля (al-ʿAlāʾ alone), Насруллах / Фадлуллах / Зиядатуллах / Хибатуллах (Allāh joined), Хаскавейх, Кура
+  ан-Намль, Ибн аль-Катта, Абу аль-Юмн аль-Кинди. Places: Приего (Bāgha), Майорка, Конья, Рум, Баакуба, Кальваз, Рас
+  Айн, Дарайя, Исна, Дувин (as the English, Duwīn), Тебриз, Мерв, Баса, Кесада, Гуадикс, Сале, Тинмал, Такрур.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 10: entries 1244–1421, following the part 1–8 bullets above): in an
+  isnād "X told us" «X рассказал нам» (as the Nuzha), "X related to us" «X передал нам», "wrote to me, from X" «написал
+  мне — от X»; "Al-Bulgha / Al-Durar says:" «В «аль-Булге» / «ад-Дурар» сказано:»; "the Maker" (al-ṣāniʿ) «Создатель»,
+  "handiwork" (ṣunʿ) «создание», so the ḥadīth reads «Аллах — создатель всякого создающего»; "the great mosque" of a
+  town «соборная мечеть», "the Great Mosque of Aleppo / of Miṣr" «Великая мечеть», "the Mosque of ʿAmr" «мечеть
+  Амра»; "the Manṣūrī Hospital" «Мансурийская больница»; "confidential secretary" «тайный секретарь»; Transoxiana
+  «Мавераннахр»; the Almoravids «Альморавиды»; Tīmūr Lang «Тимур Ланг»; spelling glosses as part 8 («с гласным у
+  после ха с точкой»), "a single b" (not doubled) «неудвоенный ба», "the undotted s" «син без точек». Names: Ṣāʿid
+  «Саид» (falls together with Saʿīd), Сальмавейх, Шуайб ибн Абяд аль-Авраби, Абу Мадьян, аль-Лавши, Риби ибн Хираш,
+  Ибн Аби ад-Дав; Iṣlāḥ in titles «Ислях» by the script («Ислях аль-мантик», «Тахзиб аль-Ислях»). Places: Сантарен
+  (Santarém), Лерида (where the English writes Lérida), Осуна, Унда, Сирякус, Самхуд, Кифт, Кина, Даманхур, Алус,
+  Синдж, Каср Хаджжадж, аль-Бира.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 11: entries 1422–1593, following the part 1–7 bullets above):
+  "X says" of a book («Al-Durar says», «The History of Granada says», «Al-Ṭāliʿ al-saʿīd says», «Al-Bulgha says») «В «X»
+  сказано:»; "Battle-Days (of the Arabs)" «дни сражений (арабов)»; "the Antichrist" «Даджжаль»; "held a teaching seat"
+  «вёл занятия»; "high police command" «высшая полиция»; "attested / notary witness" «признанный / нотариальный
+  свидетель»; "epistolographer" «составитель посланий»; the notes: "kept in the Arabic" «что сохранено в арабском
+  тексте», "(so, in the genitive)" «(так, в джарре)», "the print has no Qurʾān brackets; ﴿﴾ are added here" «в издании
+  нет коранических скобок; ﴿﴾ добавлены здесь». Titles in -ия decline to -ии («к „Альфии“», «к „аш-Шафии“»), in -ийя to
+  -ийе («в аш-Шатибийе»). Names: Ибн Аби Рукаб, Ибн Саййид ан-Нас, ас-Саййид, Ибн Фиррух, Зиядатуллах, Ибн Бархан.
+  Places: Альсира (Jazīrat Shuqr), Сегура, Эсиха, Махдия, Аден, Исфараин, Тверия, Кайруан, Бильбайс, Исна, Самхуд,
+  Бамбан, Дунайсир, Мардин, Хама.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 13: entries 1759–1911, following the part 1–7 bullets above):
+  "the Successors" «табиины»; "Shaykh al-Islām" «шейх аль-ислам»; "the Seven Readers" «семь чтецов»; "the two Ṭāʾīs"
+  «два таийца»; "the land of the Rūm" «земли Рума»; "the master X" (al-ustādh, a title) «наставник X», "a master
+  grammarian" «мастер-грамматист»; "So far X." «Конец слов X.»; the grammar riddles with the terms (фаиль, мафъуль,
+  мубтада, хабар, рафъ / насб / джазм, «двухпадежное», «танвин»). The notes: "here stands the heading «…»" «здесь
+  стоит заголовок «…»», "the corrector's footnote reads" «сноска корректора гласит», "so in the margin of the
+  manuscript" «так на полях рукописи», "a blank in the manuscript" «пропуск в рукописи». Names: ʿAlāʾ al-Dīn «Ала
+  ад-Дин» (as parts 2, 3, 8; al-ʿAlāʾ «аль-Ала»), Ibn Buwayh «Бувайх», Fannākhusraw, al-Shaṭṭanawfī «аш-Шаттанавфи»,
+  al-Thaʿlabī «ас-Саалаби», Ibn Juzayy «Ибн Джузайй», al-Uzhiyya «аль-Узхийя» (by hand: the script gives «ж»), Iṣlāḥ
+  «Ислях» (by the script). Places: Хеврон, Кифт, Асьют, Ухаза, Таиз, Ньебла.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, part 16: preface, introduction, closing, appendix, places, following the
+  Nuzha and part 1–7 bullets above): the chains: "X told us" (ḥaddathanā) «X рассказал нам», "X informed us"
+  (akhbaranā) «X сообщил нам», "from X" «от X»; "by hearing" «путём слушания», "by reading" «путём чтения», "by licence"
+  «по разрешению», "by permission" (idhnan) «с позволения», "by word of mouth / from his own mouth" «устно», "in
+  writing" «письменно», "by dictation / dictating" «под диктовку / диктуя», "by handing over the book" «путём передачи
+  книги», "as I read to him / as it was read to him" «когда я читал ему / когда ему читали», "being present as a
+  child" «присутствуя ребёнком», "(Another chain:)" «(Другая цепь:)», "(change of chain)" «(смена цепи)», "two degrees
+  higher" «на две ступени выше», "with a higher chain" «с более высокой цепью», "handed down by grammarians at every
+  link of its chain" «передан грамматистами на каждом звене его цепи», "counted them off in my hand" «отсчитал их на
+  моей руке»; the blessing formulas between commas, as in the Nuzha; the author's Musalsalāt «„Мусальсалят“», his
+  Greater Ṭabaqāt «„Большие табакат“». The appendix: letter headings «Алиф», «Ба», «Та», «Са (ث)», «Джим», «Ха без
+  точки», «Ха с точкой», «Даль», «Заль», «Ра», «Зай», «Син», «Шин», «Сад», «Дад (ض)», «Та (ط)», «За (ظ)», «Айн»,
+  «Гайн», «Фа», «Каф (ق)», «Каф (ك)», «Лям», «Мим», «Нун», «Ха (ه)», «Вав», «Я»; spelling keys «через удвоенный ба и
+  заль с точкой», «с фатхой на зай», «с касрой на сине»; "they come below" «они приводятся ниже»; a vowel-length pair
+  Cyrillic cannot show named by its alif («ас-Сагани, с алифом … ас-Сагани, без алифа»). Places: Беха (Beja,
+  Portugal) beside Беджа (Béja, Tunisia), Кус (Qus and Qūṣ), Васит, Забид, Медина-Сидония, Эль-Ксар-эль-Кебир,
+  Нисибин, Бост, Хой, Кум, Тикрит, Верхний Египет.
+- Bughyat al-wuʿāt (tabaqat, 13 December 2026, the sixteen parts merged and evened out; where the Bughya bullets above
+  differ, this one decides; it supersedes part 14's «науки смыслов и красноречия» and its stray » after "Ḥanafīs)"):
+  formulas: "X said:" «X сказал:», "X says:" of a person «X говорит:», "<a book> says:" «В «…» сказано:»; "took from"
+  «учился у» ("took X from" «перенял X у»); "related from" «передал от», "transmitted from" «передавал от»; "read (X)
+  with" «читал (X) у»; "Among / Of his verse:" «Из его стихов:», "He has these lines / verses:" «Ему принадлежат такие
+  строки / стихи:»; "I say:" «Я говорю:»; "End of quotation." «Конец цитаты.»; "on the eve of" «в ночь на»; "or, it is
+  said," «или, как говорят,»; "kept close to" «был неотлучно при»; "with its chain" «с иснадом» ("with his chain" «со
+  своим иснадом»); a capital after the colon that opens quoted words, as the Nuzha (lower case after a colon that opens
+  a list); the blessing formulas between commas; the Qurʾān «[Коран 2:23]». Terms: "grammar", the science of naḥw, is
+  «нахв» in both books («грамматика» only for a grammar that is not naḥw; the Nuzha's entries 34–181 still write
+  «грамматика» and are to follow); a sharḥ «комментарий к „…“» (a Qurʾān commentary, tafsīr, «толкование»); "the very
+  learned" (al-ʿallāma) «великий знаток», "the most learned" «учёнейший», "the great scholar" «великий учёный»; the
+  author's Greater Ṭabaqāt «„Большие табакат“» («Больших табакат»: the adjective declined, табакат not); "legal theory"
+  «основы права», "legal theorist" «знаток основ права»; "disputed questions" «спорные вопросы»; "hadith master" and
+  "ḥāfiẓ" «хафиз»; "renunciation" (zuhd) «отречение от мира», "asceticism" «аскетизм»; "the rational sciences"
+  «рациональные науки»; "the Feast of Breaking the Fast" «праздник разговения», "of the Sacrifice" «праздник
+  жертвоприношения»; "the sciences of meanings and eloquence" «науки маани и баян»; ṭabaqa «табака» where the English
+  says class, «поколение» where it says generation. Titles: a book's own one-word title keeps its Arabic article also
+  where the English says "the Kashshāf" («ат-Тасхиль», «аль-Кашшаф», «аль-Мугни», «аль-Минхадж», «аль-Ислях»,
+  «аль-Макамат»); a genre word for someone's book follows the English («в своей „Рихле“», «его „Амали“»); «Альфия»,
+  «Кафия», «Шафия» without it (Style above); a title in -а/-я is declined like «Альфии» («в „аль-Мукаффе“», «к
+  „аль-Луме“», «в „ас-Сыле“»), a title of several words is not; al-Ṣila of Ibn Bashkuwāl and of Ibn al-Zubayr
+  «ас-Сыла»; al-Lumaʿ «аль-Лума». The notes: "The print has X" «В издании X»; "read X" «прочитано X», "perhaps read"
+  «возможно, следует читать»; "«X» as printed" «„X“ — так в издании», "written as printed" «написано как в издании»;
+  "kept in the Arabic" «сохранено в арабском тексте»; "the vowels are ours" «огласовка наша», "uncertain" «не
+  установлена», "doubtful" «сомнительна», "a guess" «догадка»; "the print's footnote" «сноска издания», "the
+  corrector's footnote" «сноска корректора». Spelling glosses by the vowel's name on the letter («с фатхой на зае»,
+  «с даммой на ха с точкой», «с касрой на сине», «без огласовки на нуне», «через ба»), never «с гласным а»; a letter
+  name after «на» declined (зае, миме, нуне, кафе, ляме). Names: one person, one form, as the people pages, then the
+  script (l before a «ля», aw «ав», no ъ): ас-Силафи, аль-Маляки, Аля ад-Дин (as аль-Аля), Абу Яля, Халяф, аль-Ляхми,
+  аль-Халяби, аш-Шалявбин, ас-Сулями, аль-Хавляни, аль-Булькини, аль-Муалля, Джаляль ад-Дин, Салях ад-Дин (ас-Салях
+  ас-Сафади), аль-Аляви, Ибн аль-Муставфи, Ибн аль-Джавзи, ат-Тавхиди, Ибн Аби Рукаб, Ибн Ияз, and Маслама as the Nuzha;
+  where the English differs from a people page, or itself writes a name two ways (ад-Дабуси / ад-Даббуси), the English
+  (Барзавейх 793, Тузун 809, аль-Абкаси 2163), as the other languages do. Places: one
+  form for one place: Гуадикс, Алеппо, Льейда (Lleida and Lérida), Хатива (Játiva), Эвора, Сицилия, Магриб, Беха (Beja)
+  beside Беджа (Béja), Бост, Сирьякус.

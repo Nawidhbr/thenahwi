@@ -421,3 +421,194 @@ list when it is made. The layout follows the English source list, `packages/cont
   is the letter of the alphabet, Rasāʾil « épîtres »); a proof-verse (shāhid) « vers-témoin »; the imperfect, where the
   English says it, « le mudâri' » (not « inaccompli »); maqṣūr / mamdūd as a book's subject « les noms terminés par un
   alif bref et par un alif long »; ʿAbbāsid « abbasside »; a ḥadīth transmitter judged weak « peu solide ».
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 2074–2205 (13 December 2026, part 15; the Nuzha bullet above holds where it
+  speaks): "X said:" « X a dit : », "related from" « rapporta de » (« X rapporta de lui »), "related hadith" « rapporta
+  des hadîths », "heard from" « entendit de » ("heard X" « entendit X »), "So X names him" « Ainsi le nomme X », "X
+  mentions him in the second generation of" « X le mentionne dans la deuxième génération de », "gave him a licence"
+  « lui donna une licence », "the Follower" « le Successeur », "the judge" / "judgeship" « le cadi » / « la charge de
+  cadi », "the secretary" « le secrétaire », "a leader in" « une sommité en », "the science of meanings" « la science
+  des significations », "the principles" (uṣūl) « les fondements », "[7]20-odd" « [7]20 et quelques », dates « en Rajab
+  410 », « le 6 Ramadan 542 », « en Jumâdâ II 577 »; cities in plain Latin (Malaga, Almeria, Santa Maria, Dénia,
+  Algésiras, Tolède, Murcie, Valence, Fès, Marrakech, Tibériade); in the notes: "The print has X; read Y" « L'édition
+  porte X ; lire Y », "Doubtful:" « Douteux : », "The vowels of X are uncertain." « Les voyelles de X sont
+  incertaines. », "Print's footnote:" « Note de bas de page de l'édition : », "written as printed" « écrit tel
+  qu'imprimé », "the original [manuscript]" « l'original [manuscrit] ».
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 1759–1911 (13 December 2026, tabaqât translator; the Nuzha bullets above apply,
+  these add the Bughya's own formulas): an entry opens with the name as the English does (no « Quant à »); "X said:"
+  « X a dit : », "X said in al-Durar:" « X a dit dans al-Durar : », "So X mentions him, and he said:" « C'est ainsi
+  que X le mentionne, et il a dit : »; "heard X" / "heard from X" « entendit X », "heard [hadith] from X" « entendit
+  [des hadiths] de X », "X heard from him" « X l'entendit »; "related / transmitted from" « rapporta / transmit de »;
+  "gave him a licence", "by licence" « lui donna une licence », « par licence »; "took a chair for teaching"
+  « prit une chaire d'enseignement »; the Qurʾān teacher « maître de récitation du Coran »; judge, office of judge
+  « cadi », « la charge de cadi »; "the principles", "the two principles" « les fondements », « les deux fondements »;
+  "the sciences of the ancients" « les sciences des Anciens »; "the Greater Ṭabaqāt" « les Grandes Tabaqât », "the
+  History of Granada" « l'Histoire de Grenade »; "End of quotation." « Fin de la citation. »; "in the year 850 and
+  some" « en l'an 850 et quelques »; "on the eve of Tuesday, 14 Rabīʿ I" « la nuit du mardi 14 Rabî' I »; the Feast of
+  Breaking the Fast « la fête de la rupture du jeûne »; Ḥimṣ « Homs », Antioch « Antioche », Algeciras « Algésiras »,
+  Asyūṭ « Assiout », Aswan « Assouan », Denia « Denia », the Maghrib « le Maghreb »; in the notes: "The print has «X»,
+  written as printed; read Y" « L'édition porte « X », écrit tel qu'imprimé ; lu Y », "kept as printed" « conservé
+  tel qu'imprimé », "perhaps X is meant" « peut-être faut-il entendre X », "Doubtful:" « Douteux : », "the corrector's
+  footnote reads" « la note du correcteur porte », "so in the manuscript" « ainsi dans le manuscrit », "here stands the
+  heading" « ici se trouve le titre », "the print heads the entry" « l'édition intitule la notice », "The vocalisation
+  of «X» is ours" « La vocalisation de « X » est la nôtre », "printed in figures, kept so" « imprimé en chiffres,
+  conservé ainsi »; the spelling glosses: "with u after the r and no vowel on the n" « avec u après le r et sans voyelle
+  sur le n », "the one-dotted letter" « la lettre à un point », "the undotted ʿayn" « le 'ayn sans point »; a written
+  letter « missive », as above.
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 783–940 (13 December 2026, part 7): "X said: he …" « X a dit : il … » (small
+  letter after the colon where the English has one); "heard X" « entendit X », "heard from X" « entendit auprès de
+  X », "heard hadith from" « entendit le hadith auprès de », "related from" « rapporta de », "from him related X" « de
+  lui rapportèrent X », chain links "from X, from Y" « d'après X, d'après Y »; "I say:" « Je dis : »; "God Most High
+  knows best" « Dieu le Très-Haut est plus savant »; "End of quotation." « Fin de la citation. »; "So says X" « Ainsi
+  le dit X »; "So X names him, and he said" « C'est ainsi que le nomme X, qui a dit »; "Among his verse:" « Parmi ses
+  vers : », "His are these lines:" « De lui sont ces vers : »; "the author of al-Durar" « l'auteur d'al-Durar », "the
+  History of Granada" « l'Histoire de Grenade »; the Greater Ṭabaqāt « les Grandes Tabaqât »; the principles, the two
+  principles « les fondements, les deux fondements », principles of law « les fondements du droit »; disputed questions
+  « questions controversées »; the rational sciences « les sciences rationnelles »; renunciation (zuhd) « renoncement »;
+  hadith master « maître du hadith », the ḥāfiẓ « le hâfiz », hadith scholar « traditionniste »; licence (ijāza)
+  « licence »; "held the judgeship of X" « exerça la judicature de X », deputy judge « juge suppléant »; repetitor
+  « répétiteur »; notary witness « témoin notarial »; boon companion « commensal »; "kept close to" « resta attaché à »;
+  congregational mosque « mosquée du vendredi », the Great Mosque « la Grande Mosquée »; "340-odd" « 340 et quelques »;
+  "in the decade of 330" « dans la décennie de 330 »; dates « le 13 Rajab 611 », « en Muharram 791 » (no article),
+  « Jumâdâ I », « Rabî' II »; spelling glosses « avec un b sans voyelle », « avec un a sur le b », « avec u après le
+  'ayn »; the West (al-gharb) « l'Occident », the Maghrib « le Maghreb »; cities Cordoue, Séville, Grenade, Murcie,
+  Valence, Dénia, Saragosse, Hébron, Hama, Taëf, Boukhara, Marrakech, Kairouan, Ceuta, Écija; in the notes: "The print
+  has X; read Y" « L'édition porte X ; lire Y », "kept in the Arabic" « conservé dans l'arabe », "kept as printed"
+  « conservés tels qu'imprimés », "Doubtful:" « Incertain : », "its vocalisation is a guess" « sa vocalisation est une
+  conjecture », "(for X)" « (pour X) », "the metre needs" « le mètre exige », "no. 920" « n° 920 ».
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 501–624 (13 December 2026, part 5; adds only what the bullets above leave open):
+  "Of his verse:" « De ses vers : », "And by him:" « Et de lui : », "And of it:" « Et encore de ses vers : », "He has
+  these lines:" « On a de lui ces vers : »; "He is mentioned again and again / repeatedly in Jamʿ al-jawāmiʿ" « Il est
+  cité à maintes reprises / à plusieurs reprises dans Jam' al-jawâmi' »; "had a long reach in" « avait une vaste
+  compétence en »; "class" of the grammarians (ṭabaqa) « tabaqa » (« classe » is reserved); "the Inspector of the
+  Army" (Nāẓir al-Jaysh) « l'Inspecteur de l'armée »; "the Seven Readings" « les Sept Lectures »; "the pronoun that
+  refers back" (ʿāʾid) « le pronom de rappel »; "parts of speech" of the word « espèces » (le mot a trois espèces);
+  "the twelfth of Dhū al-Ḥijja 778" « le douze de Dhû al-Hijja 778 » (days in words where the English has words);
+  verse in which God speaks to man in « tu »; cities Brousse (Bursa), Majorque, Lattaquié, Évora, Beja, Carmona,
+  Quesada, Guadix, Vélez (Ballish), Aden; in the notes "written so" « écrit ainsi », "in the genitive" « au jarr »,
+  "without the alif of the accusative" « sans l'alif du nasb ».
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 1912–2073 (13 December 2026, part 14; the bullets above hold): "syntax" where
+  the Arabic has al-iʿrāb « l'i'râb », "syntactic analysis" « l'analyse grammaticale »; legal theory (uṣūl al-fiqh)
+  « la théorie du droit »; inheritance law « le droit des successions »; inspector of the market (ḥisba) « inspecteur
+  du marché (hisba) », the pious endowments « les fondations pieuses »; legal witness « témoin légal »; "the Followers"
+  « les Successeurs »; "on the eve of Thursday" « la veille du jeudi » (as the Nuzha); around the reserved words: "in a
+  state of ritual purity" « purifié rituellement », "sound in belief" « de croyance droite », "the men of the state"
+  « les hommes du pouvoir », "feeble lines" « vers sans force », "a natural state (al-fiṭra)" « la disposition
+  naturelle (al-fitra) », "word for word" « terme à terme », "a subject" (of study) « une matière ».
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 941–1080 (13 December 2026, part 8; adds only what the bullets above do not
+  cover): a "class" of a ṭabaqāt book ("Al-Zubaydī mentions him in the third class of the grammarians of al-Andalus")
+  « rang » (« dans le troisième rang des grammairiens d'al-Andalus »), as the classes of poets, since « classe » is
+  reserved; "generation" stays « génération »; "sound in belief" « d'une croyance correcte » (« sain » is reserved);
+  "a long reach in" « une vaste compétence en »; "morphology" alone « la morphologie »; "desinential inflection",
+  "parsing" « l'i'râb »; a king's "subjects" « vassaux » (« sujet » is reserved); Rāfiḍī « râfidite », Karrāmī
+  « karrâmite », the Ismāʿīlīs « les ismaéliens », a Magian « un mazdéen »; the protected people (ahl al-dhimma)
+  « les gens protégés »; the excepted noun « le nom excepté »; a spelling gloss with ʿayn « avec a après le 'ayn »;
+  cities Almeria, Nisibe, Ta'izz, Zabîd, Tripoli, Alexandrie, Jérusalem.
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 352–500 (13 December 2026, part 4; the bullets above apply, these add what they
+  leave open): "He died in the year 774" « Il mourut en l'an 774 », "some say 243" « certains disent 243 »; "And he
+  has:" (before verse) « Et de lui : », "He has these lines:" « Il a ces vers : »; the spelling glosses with the letter
+  named « avec a sur le tâ' [ط] », « avec a sur le sîn sans points », « avec a après le q »; the town of Miṣr « Misr »,
+  a Maghribī « le Maghrébin »; proof-texts that are not only verse « textes-témoins »; pious endowments (aḥbās, awqāf)
+  « fondations pieuses »; around the reserved words: the ṭabaqa of a book « génération » (« classe » is the bâb), "a
+  class of his own" « une catégorie à lui seul », the aḥwāl of the righteous « conditions spirituelles » and "his state"
+  « sa condition » (« état »), "patterns" (abniya) « formes » (« schème » only for wazn, as "word-patterns" awzān
+  « schèmes »); in the notes "vocalised by conjecture" « vocalisé par conjecture », "a syllable short of the metre"
+  « auquel il manque une syllabe pour le mètre ».
+- Ṭabaqāt, Bughyat al-wuʿāt, part 9 (entries 1081–1243, 13 December 2026, tabaqât translator; the Nuzha bullet above
+  rules where they meet): an entry opens with the name as the English, no « Quant à »; "X said:" « X a dit : », "the
+  author of al-Durar says:" « L'auteur d'al-Durar dit : », "I say:" « Je dis : », "End of quotation." « Fin de
+  citation. », "Among his verse:" « Parmi ses vers : », "By him:" « De lui : »; "heard from X" « entendit auprès de X »,
+  "heard hadith from X" « entendit le hadîth de X », "read X with Y" « lut X auprès de Y », "recited the Qurʾān to"
+  « récita le Coran devant »; reliable / trustworthy (thiqa) « digne de foi »; the Qurʾān teacher (muqriʾ) « maître de
+  récitation du Coran », a hadith memoriser « mémorisateur du hadîth », the ḥāfiẓ « le hâfiz », law (fiqh) « le
+  droit », the law of inheritance « le droit des successions », the lexicon « la langue », lexicography « la
+  lexicographie », man of letters « lettré »; Zubaydī's "class" « classe », "generation" « génération »; the Greater
+  Ṭabaqāt « les Grandes Tabaqât »; "on the eve of Friday" « la veille du vendredi »; spelling glosses « (avec u après
+  le 'ayn, sans voyelle sur le nûn et un râ' redoublé) », with [ح] / [ت] / [ط] after hâ' / tâ' as the Style says;
+  notes: "the English reads X" « la traduction lit X », "read X" « lire X », "The vowels of X are ours" « Les voyelles
+  de X sont les nôtres », "The day of death is printed «…» (17th)" « Le jour de la mort est imprimé « … » (le 17) »,
+  the corrector's footnote « la note de bas de page du correcteur », "left open" (a year) « indéterminée », "no. 1213"
+  « le n° 1213 »; avoided as reserved: « état » (condition, circonstance), « sain » (correct, de bon naturel),
+  « faible » / « faiblesse » (mauvaise vue, trouble de la vue), « sujet » (à propos de, matière), « lettre » for a
+  letter written (missive).
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 1594–1758 (13 December 2026, part 12; the bullets above hold, these add):
+  Fusṭāṭ (Miṣr) « Fostat (Misr) », Rūm « le pays de Rûm », Bursa « Bursa », Vélez (Ballish) « Vélez (Ballish) »;
+  "held the professorship / headship of X" « tint la chaire / la direction de X »; "X were trained by him" « X furent
+  formés par lui »; "a part of hadith" (juzʾ) « un fascicule de hadith »; "the Seven" (readings) « les Sept »;
+  "irregular readings" « lectures irrégulières »; mabnī in verse « indéclinable », jawāb al-sharṭ « la réponse de
+  la condition »; "the ḥāfiẓ Ibn Ḥajar" « le hâfiz Ibn Hajar »; "So X names / describes him" « c'est ainsi qu'X le
+  nomme / le décrit »; in the notes: "The entry has only its heading." « La notice n'a que son titre. », "the print
+  vowels X" « l'édition vocalise X », "a defect of the impression" « un défaut de l'impression ».
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 1422–1593 (13 December 2026, part 11; adds only what the bullets above leave
+  open): chief judge « grand cadi »; legal theorist « spécialiste des fondements du droit »; an attested witness (ʿadl)
+  « témoin agréé »; market inspector (ḥisba) « inspecteur des marchés »; witty sayings « traits d'esprit » (« mot » is
+  reserved); a speech, an oration (khuṭba) « harangue » (« discours » is reserved); "lexicography and syntax" « la
+  lexicographie et le nahw »; the Byzantine Domesticus « le Domestique »; couching of the eye « abaisser la
+  cataracte »; Játiva « Jativa »; Elvira, Alcira, Lorca, Segura, Jaén, Écija, Ceuta as the English.
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 625–782 (13 December 2026, part 6; adds only what the bullets above leave open):
+  "some say" inside a name or a date « ou, selon certains, » (the Nuzha's form); "kept close to" « s'attacha à »;
+  "later of X" « établi ensuite à X », "later al-X" (a nisba) « puis al-X »; "He has these lines:" « On lui doit ces
+  vers : », "and he has this:" « et on lui doit ceci : »; "a part" of hadith (juzʾ) « un fascicule »; a commendation
+  (taqrīẓ) « un éloge »; "Chief Judge" « grand cadi », the Hall of Justice (Dār al-ʿAdl) « la Maison de justice »;
+  al-Dānī's "Classes of the Qurʾān Readers" « les Rangs des lecteurs du Coran » (« classe » is reserved); "the
+  superlative form afʿal" « la forme de l'élatif af'al »; "weaker than a grammarian's argument" « plus chancelant que
+  l'argument d'un grammairien » (« faible » is reserved); a mother speaking to her small daughter or son, and the
+  dream-voice speaking to a man, in « vous » (the Nuzha rule); Spanish names of the English in plain Latin (Almeria,
+  Jativa, Andujar (Andûjar), Orgiva), Mardin, le Fayoum, Damiette, Tlemcen, Minorque, la Crimée, Guadix (Wâdî Âsh); in
+  the notes: "written so" « transcrit tel quel », "written as printed" « transcrit tel qu'imprimé », "vowels a guess"
+  « voyelles conjecturales », "(no. 678)" « (n° 678) ».
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 239–351 (13 December 2026, part 3; the bullets above hold): "related hadith
+  from X" « rapporta des hadîths de X », "heard hadith from" « entendit des hadîths de » (hadîth with the circumflex,
+  as the Nuzha); "hadith master" « maître du hadîth », where the English writes ḥāfiẓ « le hâfiz »; "hadith scholar"
+  « traditionniste »; "the very learned" « le très savant »; "chief judge" (also qāḍī al-jamāʿa) « grand cadi »;
+  "Qurʾān commentator" « exégète du Coran »; "gave legal opinions" « donna des avis juridiques », where the English
+  writes fatwā « fatwâ(s) »; "kept close to" « s'attacha à »; "assistant teacher" « répétiteur »; "He has these verses
+  / lines:" « On lui doit ces vers : » (as the Nuzha), "Of his poetry:" « De sa poésie : »; "with twelve nights of
+  Jumādā II left" « alors qu'il restait douze nuits de Jumâdâ II », "in mid-Jumādā I" « à la mi-Jumâdâ I », "around /
+  shortly after 530" « vers / peu après 530 », "1 Rabīʿ II" « 1er Rabî' II »; "the two Iraqs" « les deux Irak »; "the
+  other shore" (al-ʿudwa) « l'autre rive »; around the reserved words: "a sound mind" « un esprit droit », "sound in
+  transmitting" « sûr dans la transmission », "the weak" (people) « les gens sans force », "a state (ḥāl)" in a pun
+  « une situation (hâl) », "(rafʿ, the nominative)" in a pun « (raf', aussi l'état de raf') », "about it" « là-dessus »,
+  « à son propos »; cities Fustât, Meknès, Tlemcen, Tozeur, Nefta, Sfax, Damiette, Almeria, Malaga; in the notes
+  "printed in figures and kept so" « imprimée en chiffres et conservée ainsi », "the heading" of an entry « le titre de
+  la notice », "the print's hāʾ" « le hâ' [ه] de l'édition ».
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 131–238 (13 December 2026, part 2; adds only what the bullets above leave open):
+  a book the English calls "Classes" « Tabaqât » (« les Tabaqât des grammairiens », « les Tabaqât des lecteurs du
+  Coran », « ses Tabaqât », « ce livre de tabaqât »), Zubaydī's "class" « génération »; "the agent" (al-wakīl) « le
+  mandataire » (« agent » is the fâ'il); "the last word in" « sans égal pour », a pun « calembour » (« mot » is
+  reserved); "takes every state" of a word's forms « prend toutes les formes », "in both his states" « dans l'une et
+  l'autre de ses conditions » (« état » is reserved); "sound" of a transmitter or his copies « exact(es) » (« sain » is
+  reserved); "Words Alike in Form and Different in Meaning" « les Termes semblables par la forme et différents par le
+  sens »; elision before a cited Arabic form « le nûn d'ibn », « la hamza d'aym »; the Shār of Gharsīstān « le Shâr du
+  Gharsîstân »; Morón « Moron », Purchena, Baeza, Calatrava, Tolède, Évora, Boukhara, Surra man ra'â (Samarra).
+- Ṭabaqāt, Bughyat al-wuʿāt, entries 1–130 (13 December 2026, part 1; formulas not in the Nuzha bullets): "X said
+  (in his History of Y):" « X dit (dans son Histoire de Y) : »; "heard X" « entendit X », "heard hadith from"
+  « entendit le hadîth de », "related from" « rapporta de », "gave him a licence" « lui donna une licence »; dates « il
+  naquit en l'an 607 », « le lundi dix Dhû al-Qa'da 607 », « la veille du vendredi, le premier Jumâdâ I 697 », « en
+  Rabî' II 370 »; "Of his poetry:" « De sa poésie : », "Of his verse / Among his verse:" « De ses vers : » / « Parmi
+  ses vers : », "His are these:" « On lui doit ces vers : »; judge « cadi », chief judge « grand cadi », judgeship « la
+  charge de cadi / la judicature »; Qur'ân commentary « l'exégèse du Coran », the two sciences of principles « les deux
+  sciences des fondements », inheritance shares « les parts d'héritage », legal answers « avis juridiques », repetitor
+  « répétiteur », the ḥāfiẓ « le hâfiz », Shaykh al-Islām « le shaykh al-islâm », Muʿtazilī « mu'tazilite »; in the
+  notes "The print has" « L'édition porte », "The print's heading is" « Le titre de l'édition est », "in the scan"
+  « dans le scan », "read X" « lu X », "vowels ours" « les voyelles sont les nôtres », "written as printed" « écrit
+  tel qu'imprimé », "entry no. 27" « la notice 27 »; "in that state" « en un pareil moment » (« état » is reserved),
+  "these words" « ces paroles » (« mot » is reserved).
+- Ṭabaqāt, Bughyat al-wuʿāt, preface, closing and the parts after the entries (13 December 2026, part 16; adds only
+  what the bullets above leave open): the isnād "X told us" « X nous a rapporté », "told me" « m'a rapporté », "X
+  informed us" « X nous a informés », "informed me" « m'a informé », "from X" « d'après X », "by hearing" « par
+  audition », "by licence" « par licence », "under his general licence" « en vertu de sa licence générale », "by
+  permission" « par permission », "by reading" « par lecture », "in writing" « par écrit », "dictating" « en dictant »,
+  "by word of mouth" « de vive voix », "from his own mouth" « de sa propre bouche », "as I read to him" « pendant que je
+  lisais devant lui », "as it was read to him (while I listened)" « pendant qu'on lisait devant lui (et que
+  j'écoutais) », "(Another chain:)" « (Autre chaîne :) », "(change of chain)" « (changement de chaîne) », "By the same
+  chain to X" « Par la même chaîne jusqu'à X », "two degrees higher" « deux degrés plus haut », "with a higher chain"
+  « avec une chaîne plus haute », "handed down by grammarians at every link of its chain" « transmis par des
+  grammairiens à chaque maillon de sa chaîne », "counted them off in my hand" « les compta dans ma main »; "A sound
+  hadith" « Hadîth authentique »; in the prayer on Abraham, "bless" (ṣalli) « prie sur », "grant increase" (bārik)
+  « bénis »; the lists of names: "several men" « plusieurs hommes », "they come below" « ils figurent plus bas »,
+  "given above under bāʾ" « donné plus haut sous le bâ' », "the early / the later ones" « les anciens / les tardifs »,
+  "with an undotted ḥāʾ" « avec un hâ' [ح] sans point », "a dotted khāʾ" « un khâ' pointé », "vowelled with a"
+  « vocalisé en a », "unvowelled" « sans voyelle », "doubled" « redoublé »; the letter headings « Tâ' [ت] », « Hâ' [ح] »,
+  « Tâ' [ط] », « Hâ' [ه] »; in the notes "its footnote" « sa note » / « la note de l'édition », "shown by an ellipsis"
+  « marqué par des points de suspension », "a blank in the original" « un blanc dans l'original », "read as two items"
+  « lire comme deux éléments », "the key" (the word in brackets) « la clé ».

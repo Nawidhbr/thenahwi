@@ -474,3 +474,105 @@ with this list. The concepts and their order follow the English source list, `pa
   سنگ؛ al-Shāfiʿī and Mālik as the Nuzha writes al-Shāfiʿī: امام شافعی، امام مالک؛ a sharīf in speech «شریف سید»؛ places:
   الخلیل (Hebron)، وشقہ (Huesca)، لوشہ (Loja)، استجہ (Écija)، ابدہ (Úbeda)، بطلیوس (Badajoz)، ریہ (Rayya)، جزیرۂ طریف،
   جزیرۂ شقر، قالی قلا.
+- Bughyat al-wuʿāt, entries 1422–1593 (ṭabaqāt translator, part 11, 13 December 2026), with the parts above: "So al-Dhahabī
+  mentions / names him, and said:" (كذا ذكره) «ذہبی نے ان کا ذکر اسی طرح کیا ہے، اور کہا:»، "so al-Abīwardī names him in his
+  Muʿjam" «ابیوردی نے اپنی معجم میں ان کا نام اسی طرح لیا ہے»؛ "So I found it in the hand of Ibn Maktūm" «میں نے ابنِ مکتوم کی
+  تحریر میں اسی طرح دیکھا»؛ "We have given his hadith with its chain in the Greater Ṭabaqāt" «ہم نے ان کی حدیث سند کے ساتھ الطبقات
+  الکبریٰ میں بیان کی ہے»؛ "So says X." «یہ X کا قول ہے۔»؛ "his mind became confused" (ikhtalaṭa) «ان کے ذہن میں اختلاط آ گیا»؛
+  "the 640s" «640ھ کی دہائی»؛ the Domesticus دمستق؛ in the notes: "Doubtful:" «مشکوک:»، "kept in the Arabic" «عربی میں جیسا چھپا
+  ہے ویسا رکھا گیا»، "(so, in the genitive)" «(اسی طرح، مجرور)»، "The print gives the year in figures (٤٥٦)" «طبع شدہ نسخہ سال
+  ہندسوں میں دیتا ہے (٤٥٦)»، "The print has no Qurʾān brackets; ﴿﴾ are added here to mark the verse" «طبع شدہ نسخے میں قرآنی قوسین
+  نہیں؛ آیت کی نشان دہی کے لیے یہاں ﴿﴾ لگائی گئی ہیں»؛ places: شاطبہ (Játiva)، شقورہ (Segura)، لورقہ (Lorca)، جزیرۂ شقر (Alcira)،
+  استجہ (Écija)، ریہ (Rayya)، دنیسر، اسنا، بمبان، سمہود، طبریہ، صیمر، اسفراین، عسکر مکرم.
+- Bughyat al-wuʿāt, entries 501–624 (ṭabaqāt translator, part 5, 13 December 2026), with parts 1–3 and 6 above: the opening
+  genealogy keeps بن throughout (محمد بن یوسف بن سعادہ)، ابنِ where "Ibn X" is used as the name (ابنِ سعادہ، عمر ابنِ شحنہ)؛
+  "studied with" «سے پڑھا»، "kept close to" «سے وابستہ رہے»، "on the eve of Friday" «جمعہ کی شب»؛ "the Inspector of the Army"
+  ناظر الجیش؛ "the Chief of Police" صاحب الشرطہ؛ "notary witness" عدالتی گواہ، "trustees and notaries" «امین اور عدول گواہ»؛
+  "the proportioned script" خطِ منسوب؛ "disputed questions of law" خلافیات؛ "consumption" سل؛ Tamerlane تیمور لنگ؛ God's
+  attributes «اللہ کے اوصاف» (صفت stays the naʿt)؛ "the hostage of the two prisons" «دو قید خانوں کا قیدی»؛ in the grammatical
+  verse the terms themselves (منادیٰ مفرد، ضمہ، ظاہر / مضمر، جمعِ سالم / مکسر، معرفہ / نکرہ، غیر منصرف، اسمِ تفضیل، بدل، نعت،
+  مصدر، ادغام / فک، تمییز، ماضی / مستقبل)، "the pronoun that refers back to the relative" «موصول کی طرف لوٹنے والی ضمیر»، "kam
+  of report" کمِ خبریہ، "the idhā of surprise" اِذا فجائیہ، "the wāw of circumstance" واوِ حالیہ، "the fāʾ of the apodosis" فائے
+  جزا؛ places: لوشہ (Loja)، قیجاطہ (Quesada)، میورقہ (Mallorca)، باغہ (Priego)، قرمونہ (Carmona)، شقر، تدمیر، برصہ (Bursa)، روم
+  (Rūm, Anatolia)۔
+- Bughyat al-wuʿāt, entries 941–1080 (ṭabaqāt translator, part 8, 13 December 2026): an entry opens with the name as the
+  print gives it (no «رہے X، تو»)؛ «X نے کہا / کہتے ہیں:» for "X said / says:"؛ "He died in 709" «709ھ میں وفات پائی»؛
+  "End of quotation" انتہیٰ؛ the Greater Ṭabaqāt الطبقات الکبریٰ؛ "the grammarians of al-Andalus" اندلس کے نحوی؛
+  "class" (ṭabaqa) طبقہ؛ Qurʾān reader/teacher مقری؛ "of upright character" (ʿadāla) صاحبِ عدالت؛ in the notes «طبع
+  شدہ نسخے میں «…» ہے، جو عربی متن میں ویسا ہی رکھا گیا؛ «…» پڑھا گیا» (the print has …, kept in the Arabic; read …)،
+  «… ہماری قراءت ہے» (… is our reading; the name vocalised there, e.g. دَمْسِین)، «حرکات ہماری ہیں اور مشکوک ہیں»
+  (the vocalisation is ours and doubtful)، مشکوک (doubtful)، «… پر حرکات نہیں دیتا» (does not vocalise)؛ a name that
+  reads as an Urdu word is vocalised in the text (جُوان، حُبْشی)۔
+- Bughyat al-wuʿāt, entries 1081–1243 (ṭabaqāt translator, part 9, 13 December 2026), with the parts above: in the notes
+  "the English reads X" «ترجمہ X پڑھتا ہے»؛ "By him:" / "And by him:" (before verse) «ان ہی کا:» / «اور ان ہی کا:»؛ "So X
+  names him" «X نے ان کا نام اسی طرح لیا ہے»؛ a running commentary (mamzūj) «متن کے ساتھ ملا کر لکھی گئی شرح»؛ rhetoric and
+  style (al-maʿānī wa-l-bayān) معانی و بیان؛ Ibn Iyāz ابنِ اِیاز (with the zer, so it is not read Ayāz) and his teacher Saʿd
+  ibn Aḥmad بیّانی؛ large spelled-out numbers in lakh and crore («ایک کروڑ تئیس لاکھ پندرہ ہزار چار سو بارہ»)، but 72 in
+  digits (بہتر)؛ places: لبلہ (Niebla)، طبیرہ (Tavira)، بسطہ (Baza)، اقلیش (Uclés)، شنترین (Santarém)، توماثا، حلہ مزیدیہ.
+- Bughyat al-wuʿāt, entries 1759–1911 (ṭabaqāt translator, part 13, 13 December 2026), with the parts above: riddles
+  (alghāz, al-Sakhāwī's and al-Zamakhsharī's) پہیلیاں (معمّا stays coded writing)؛ the Sufi samāʿ محفلِ سماع (سماع stays
+  hearing hadith)؛ "the circular cases" (of inheritance) دوری مسائل؛ "the Seven Readers" قرّائے سبعہ؛ "the Successors" تابعین؛
+  "the compilers of the six collections" کتبِ ستہ کے مؤلفین؛ "the title Shāhanshāh" شہنشاہ؛ "lashes ʿadliyya" کوڑے عدلیہ؛ "the
+  eye of the age" زمانے کی آنکھ؛ in the notes "here stands the heading «باب …»" «یہاں «باب …» کا عنوان ہے»، "the manuscript"
+  (al-aṣl) اصل نسخہ، "a blank in the manuscript" «اصل نسخے میں خالی جگہ»؛ places: لبلہ (Niebla)، قلعۂ رباح (Calatrava)، سوسہ
+  (Sousse)، عیذاب، صعید (Upper Egypt)، قفط، قوص، اسیوط، دندرہ، احاظہ، انقوریا.
+- Bughyat al-wuʿāt, entries 1594–1758 (ṭabaqāt translator, part 12, 13 December 2026), with the parts above: "The entry has
+  only its heading." «اندراج میں صرف اس کا عنوان ہے۔»؛ "pedantic affectation" (al-taqʿīr) «بناوٹی اور ثقیل الفاظ»؛ "assistant
+  teacher" معید (as "repetitor")؛ "decipherer" (of ciphers and riddles) رموز کشا؛ "the Syndic of the Poets" شاعروں کا نقیب؛
+  "syndic of the descendants of ʿAlī" علویوں کے نقیب؛ "foundling" لقیط؛ "Upper Egypt" صعیدِ مصر، "Lower Egypt" زیریں مصر؛ "the
+  Seven" (readings) ساتوں قراءات؛ "the Day of Sacrifice" عید الاضحیٰ کا دن؛ places: سلا (Salé)، قونیہ (Konya)، کلواذا، تکرور،
+  راس العین، کاظمہ، ویلیز (بلش) (Vélez)، داریا.
+- Bughyat al-wuʿāt, the parts outside the entries (ṭabaqāt translator, part 16, 13 December 2026: preface, closing,
+  introduction, appendix, cities): isnāds «X نے ہم سے بیان کیا» (told us)، «X نے ہمیں بتایا» (informed us)، «X سے، وہ Y
+  سے» (from X, from Y)، «X تک اسی سند سے» (by the same chain to X)، «(دوسری سند:)»، «(تحویلِ سند)»، «عالی تر سند سے»،
+  «سماع کے طریقے سے» (by hearing)، «اجازت کے طریقے سے» (by licence)، «اذن کے ذریعے» (by permission)، «بالمشافہ» (by word
+  of mouth)، «جبکہ میں ان کے سامنے پڑھ رہا تھا» (as I read to him)، «ان کے سامنے پڑھے جانے کے ذریعے» (as it was read to
+  him)، «املا کرا کر» (dictating)، «مناولہ»؛ the appendix: «حرفِ الف / حرفِ با …» for the letter headings، «کئی آدمی»
+  (several men)، «ان کا ذکر آگے آتا ہے» (they come below)، «صاحبِ X» (the author of X)، an item of a list «مد»؛ letters
+  «نقطے والی / بے نقطہ» (dotted / undotted)، «مشدد»، «ساکن»، «زبر / زیر / پیش»؛ طبقاتِ کبریٰ (the Greater Ṭabaqāt)،
+  المسلسلات؛ مکۂ مشرفہ، مدینۂ شریفہ.
+- Bughyat al-wuʿāt, entries 1912–2073 (ṭabaqāt translator, part 14, 13 December 2026), with the parts above: امام شافعی،
+  امام مالک، امام ابو حنیفہ in prose only (in verse, as in a lampoon, the bare name: شافعی، مالک، نعمان)؛ Bāb al-Ṭāq stays باب
+  الطاق, as the Nuzha writes it for the same man (al-Muʿāfā)؛ "the followers of ray" (the Ḥanafīs) اصحابِ رائے؛ "the great
+  plague" (749) بڑا طاعون؛ "So-and-so" فلاں؛ in an isnād "as I read to him" «میں ان کے سامنے پڑھ رہا تھا»، "I hearing it
+  from him" «میں ان سے سن رہا تھا»، "recited to us from his own mouth" «اپنی زبان سے سنایا»؛ places: شلب (Silves)، تطیلہ
+  (Tudela; nisba تُطیلی)، آمد، عینتاب، صرخد، سیواس، ملطیہ، زبید، تعز، جبلِ صبر.
+- Bughyat al-wuʿāt, the whole book (harmoniser, 13 December 2026; settles where the Bughya bullets above differ, and
+  the Nuzha bullets hold where it says nothing): an entry opens with its heading as the English has it (no «رہے X، تو»);
+  "X said:" «X نے کہا:»، "X says:" «X کہتے ہیں:»؛ "took from" «… سے علم حاصل کیا»، "related / transmitted from" «… سے روایت
+  کی»، "read with" «… کے سامنے پڑھا»، "studied with" «… سے پڑھا»، "kept close to" «… سے وابستہ رہے»؛ "Of his verse:" /
+  "Among his verse:" «ان کے اشعار میں سے:»، "He has these lines:" «ان کے یہ اشعار ہیں:»؛ "I say:" «میں کہتا ہوں:»؛ "End of
+  quotation." «انتہیٰ۔» (not «اقتباس ختم ہوا»)؛ "He died in 370" «انھوں نے 370ھ میں وفات پائی», with the subject, as the
+  Nuzha (also «انھوں نے رجب 751ھ میں …»), «سنہ …ھ» only where the English says "the year", «(وفات 745ھ)» for "(d. 745)";
+  "on the eve of Friday" «جمعہ کی شب» (not «شبِ جمعہ»; Saturday ہفتے کی شب، ہفتے کے دن, not سنیچر)؛ "or, it is said,"
+  «یا کہا جاتا ہے» (no commas, as the Nuzha)؛ "So X names him" «X نے ان کا نام اسی طرح لیا ہے»، "So X mentions / gives
+  him" «X نے ان کا ذکر اسی طرح کیا ہے»؛ "took a (teaching) chair" «مسندِ تدریس سنبھالی»، "held a chair" «مسندِ تدریس پر
+  رہے»، "sat to teach" «… پڑھانے کے لیے مسندِ تدریس پر بیٹھے» (always مسندِ تدریس, not «تدریس کی مسند»)؛ "with its chain"
+  «سند کے ساتھ»، "through him" «ان کے واسطے سے»؛ in an isnād حدثنا "told us" «X نے ہم سے بیان کیا»، أخبرنا "informed us"
+  «X نے ہمیں بتایا» (never «خبر دی»: خبر is the predicate)؛ the blessings as the English has them: ﷺ (no brackets)،
+  رحمہ اللہ (not «اللہ ان پر رحم کرے»)، رضی اللہ عنہ، رضی اللہ تعالیٰ عنہ where the English adds "exalted is He"، عز و جل؛
+  امام before Abū Ḥanīfa, al-Shāfiʿī and Mālik in prose («امام شافعی کا مذہب»، «مذہبِ امام مالک»), never in verse, in
+  speech to them or in a nisba (شافعی، مالکی)؛ scholars and poets in the respectful plural, rulers and patrons in the
+  singular؛ قاضی الجماعہ where the Arabic has قاضي الجماعة, قاضی القضاۃ elsewhere؛ the Qurʾān in «…» with «(الملک 67:14)»;
+  terms: الطبقات الکبریٰ (also in the notes and the appendix; not «طبقاتِ کبریٰ»)، اصولِ فقہ (legal theory; دونوں اصول
+  the two principles)، اختلافی مسائل (disputed questions; not خلافیات، مسائلِ خلاف)، «حافظِ حدیث» (a hadith master),
+  «حافظ X» before a name، زہد / زاہد (renunciation; not ترکِ دنیا، بے رغبتی)، علومِ عقلیہ / علومِ نقلیہ (not عقلی علوم،
+  معقولات)، عید الفطر، عید الاضحیٰ؛ book titles in their Arabic form with the article where the English has it (التسہیل،
+  المفصل، الصحاح)، but کافیہ، شافیہ، الفیہ without it, as the titles above; a gloss after a title is left out, except
+  where it explains a pun or a nickname (کتاب الجبال (پہاڑوں کی کتاب)، الفصوص («نگینے»)، the polemical titles of
+  Ibn Diḥya and al-Kindī، ساجور الکلب (کتے کا پٹا)، the Bughya's own title in the preface), and a nickname keeps its
+  gloss (اعلم (کٹے ہونٹ والے)، اخفشِ اکبر (بڑے)، ملک النحاۃ (نحویوں کا بادشاہ))؛ the modern name of an Andalusian place
+  in brackets only where the English gives one, in Urdu script (بلش (ویلیز)، ارجبہ (اورخیوا)، قلعۂ رباح (کالاتراوا))؛ one
+  form for one place, as the cities (part 16): یابرہ (Évora)، شاطبہ (Játiva; nisba شاطبی)، صقلیہ (Sicily)، مغرب (the
+  Maghrib; مراکش is Marrakesh)، جزیرۂ خضرا (Algeciras)، غزنی (Ghazna)، حماہ (Hama)، صنعاء، اسفرائن، اصطبونہ (Estepona)،
+  سفاقس، غرسیستان، اصفہان (Isfahan)، ہمذان / ہمذانی (Hamadhān) but ہمدان / ہمدانی (the tribe Hamdān)؛ nisbas as the
+  English writes them: اصبہانی (al-Iṣbahānī)، اصفہانی (al-Iṣfahānī)، نیشاپوری (al-Naysābūrī)؛ names as the encyclopedia's
+  people pages: داؤد، موسیٰ، عبد الرحمٰن، عبد المؤمن، علی بن مومن (ابنِ عصفور، as his page)، ابنِ آجرُّوم، صاحب بن عباد، ابنِ ولّاد، ابو عبید قاسم بن
+  سلّام، ابنِ اِیاز، بیّانی، ابنِ ابی رُکَب (Rukab, also in a full name)، ابنِ شُمُنّی؛ حفيد پوتا or نواسا only where the text
+  says which, else as written. In the notes: «طبع شدہ نسخے میں X ہے؛ Y پڑھا گیا» (the print has … ; read …)، «جیسا چھپا ہے
+  ویسا لکھا گیا» (written as printed)، «ویسا ہی لکھا گیا» (written so; not «یوں ہی لکھا گیا»)، «، جو عربی میں رکھا گیا ہے»
+  (kept in the Arabic)، «حرکات ہماری ہیں» (the vowels are ours)، «حرکات قیاسی ہیں» (a guess)، مشکوک for "doubtful" and غیر
+  یقینی for "uncertain", as the English keeps them apart؛ «طبع شدہ نسخے کا حاشیہ» / «مصحح کا حاشیہ» (the print's / the
+  corrector's footnote)، «جس کی پیروی ترجمہ کرتا ہے» (which the English follows)، «ترجمہ X پڑھتا ہے» (the English reads X)،
+  «جیسا کہ ترجمے میں ہے» (as the English has it)؛ «ص 54»، «اندراج 27» (no. 27)؛ no working words in a note (an id, a field,
+  a year "entered").

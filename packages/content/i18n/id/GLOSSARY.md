@@ -487,3 +487,190 @@ keep that file in step with this list. The layout follows the English source lis
   ratapan; preacher = penceramah; orator = khatib; the secretary's art = seni kitabah (kepenulisan); chamberlain =
   hajib (pengurus istana); parasang = farsakh; a school for the common people = maktab untuk orang awam; the Palace
   Mosque = Masjid Istana; alphabetical order = urutan huruf hijaiyah; Qur'an references bare, “dalam QS 12:80”.
+- Bughyat al-Wu'at, entries 131–238 (2026-12-13, ṭabaqāt translator, part 2): an entry opens with the name as the
+  English has it (no “Adapun”); “X said:” = “X berkata:”; “X mentions him in Y” = “X menyebutkannya dalam Y”;
+  “The History of Granada says:” = “Sejarah Granada menyebutkan:”; “Classes of X” = Thabaqat X (Thabaqat Ahli Nahwu,
+  Thabaqat Para Qari', Thabaqat Penduduk Yaman), the Greater Ṭabaqāt = ath-Thabaqat al-Kubra; “I say:” (al-Suyuti) =
+  “Aku berkata:”; “Among his verse:” = “Di antara syairnya:”, “He has:” = “Ia memiliki syair:”; “End of quotation” =
+  “Selesai kutipan”; “He died in 400” = “Ia wafat pada tahun 400”; held a chair = memegang kursi pengajaran; the great
+  scholar (al-ʿallāma) = al-'Allamah; chief judge = qadhi al-qudhat; the master X = sang ustadz X, a master = seorang
+  guru; source copies (uṣūl) = naskah induk; the lexicon = kosakata bahasa, “Arabic and the language” = bahasa Arab dan
+  ilmu bahasa; chancery writing = seni kitabah (kepenulisan); rajaz poem = urjuzah; “written so” = ditulis demikian,
+  “read X” = dibaca X, the scan = pindaian. Places: Granada, Almeria, Malaga, Jaen, Denia, Valencia, Tlemcen, Tangier,
+  Ceuta, Baeza, Jativa, Guadix, Moron, Velez-Malaga, Konstantin, Baitul Maqdis (Jerusalem).
+- Bughyat al-Wu'at, entries 1–130 (2026-12-13, ṭabaqāt translator, part 1; aligned with the part 2 bullet above, but
+  the lexicon stays lughah as in the Nuzha's translation): “X said in Y:” = “X berkata dalam Y:”; “So X gives him” =
+  “Demikian X menyebutkannya”; “His are these lines:” = “Bait-bait ini adalah gubahannya:”, “And his are these:” =
+  “Dan ini juga gubahannya:”; “History of X” (a named history) = Sejarah X (Sejarah Granada, Sejarah Nisyapur,
+  Sejarah Andalusia, Sejarah Baghdad, Sejarah Makkah), “his Riḥla” = Rihlah-nya; dates “on Monday, the tenth of
+  Dhū al-Qaʿda 607” = “pada hari Senin, tanggal sepuluh Dzulqa'dah 607”, “after 750” = “sesudah tahun 750”, “in the
+  decade of 580” = “dalam dasawarsa tahun 580-an”, “in his eighties” = “dalam usia delapan puluhan”. took the chair =
+  menduduki kursi pengajaran; repetitor (muʿīd) = mu'id (pengulang pelajaran); kept close to = senantiasa menyertai;
+  was trained by him = terdidik olehnya; deputy judge = wakil qadhi; preacher (khaṭīb) = khatib; ḥāfiẓ = hafizh
+  (“al-hafizh Ibnu Hajar”); shaykh = syaikh, Syaikh before a name; Shaykh al-Islām = Syaikhul Islam; the Companion =
+  sang sahabat; the two sciences of principles = kedua ilmu ushul; the principles of religion = ushuluddin;
+  inheritance shares = faraidh; dialectic = jadal; the disputed questions = masalah-masalah khilaf; the rational /
+  transmitted sciences = ilmu-ilmu 'aqli / naqli; a Muʿtazilī's theology = teolog, teologi, else ilmu tauhid; court of
+  complaints = mahkamah mazhalim; chancery = kantor kesekretariatan; hospice = ribath; the Two Sanctuaries = dua Tanah
+  Haram; madrasas keep the article (al-Kamiliyyah, asy-Syaikhuniyyah, al-Barquqiyyah). Names: after a kunya or a
+  name, ibn = bin (Abul Hasan bin al-Badzisy, Abu 'Abdillah bin Sa'adah); alone or after a laqab, Ibnu (Ibnul
+  Badzisy, al-Majd Ibnu Daqiq al-'Id, asy-Syams Ibnu Qayyim al-Jauziyyah), except the joined by-names (Abu Bakr Ibnu
+  Mujahid, Abu Bakr Ibnul Khayyath, Abu Sa'id Ibnul A'rabi); bin 'Abdussalam / 'Abdun Nur / 'Abdud Da'im, but Ibnu
+  'Abdissalam; Ibnu ad-Damamini as his page writes it; nisbas in pesantren form (al-Qurthubi, al-Isybili,
+  al-Gharnathi, al-Marrakusyi, an-Naisaburi, al-Ishfahani) beside the cities' own forms. In the notes: “The print
+  has X” = “Cetakan berbunyi “X””, “for X” = “maksudnya X”, “the print's heading is” = “judul dalam cetakan ialah”,
+  “written as printed” = “ditulis sebagaimana tercetak”. Places: Kordoba, Sevilla, Murcia, Ronda, Elvira, Baza,
+  Jerez, Quesada, Silves, Beja, Zaragoza, Marrakesh, Bone, Ifriqiyah, Qush, Isna, Hamah, Yanbu', Antiokhia, Malathya,
+  Raqqah, Kalbarja (as the English writes it; the people page has Gulbarga).
+- Bughyat al-Wu'at, entries 239–351 (2026-12-13, ṭabaqāt translator, part 3; aligned with the two Bughya bullets
+  above): in the notes “printed in figures, ٧٩٩, and kept so” = “dicetak dengan angka, ٧٩٩, dan dibiarkan demikian”;
+  “the vowels of X are ours” = “harakat X dari kami”; “p. 62:” = “Hlm. 62:”; “the heading” (of an entry) = “judul
+  entri”; “the English follows it / reads” = “terjemahan mengikutinya / membacanya”; “died: 655 as the entry gives it”
+  = “Wafat: 655 sebagaimana disebutkan dalam entri”; the Arabic in «» keeps its «». “with twelve nights of Jumādā II
+  left” = “ketika dua belas malam tersisa dari bulan Jumadil Akhirah”; “the Ṭabaqāt of the Shāfiʿīs” = Thabaqat
+  asy-Syafi'iyyah; “We have given his hadith with its chain in the Greater Ṭabaqāt” = “Kami telah menyebutkan hadisnya
+  beserta sanadnya dalam ath-Thabaqat al-Kubra”; convent = khanqah; the people of the Path = ahli thariqah; spiritual
+  visitation (wārid) = warid; the abdāl = para abdal; the Hall of Justice = Balai Keadilan; mangonel = manjaniq;
+  poetic necessity = darurat; Miṣr as the English keeps it = Mishr; Fustat = Fusthath; Damietta, the Rock of
+  Gibraltar = Karang Gibraltar, Arcos, Cutanda, Algeciras, Sfax, Nefta, Tozeur, Sivas, Panj Dih as the English writes
+  them.
+- Bughyat al-Wu'at, entries 352–500 (2026-12-13, ṭabaqāt translator, part 4; follows the part 1 and 2 bullets above):
+  “vocalised by conjecture” = “diberi harakat berdasarkan dugaan”, “its vowels are uncertain” = “harakatnya tidak
+  pasti”, “the reading is doubtful” = “bacaannya meragukan”; “We have given his hadith with its chain in the Greater
+  Ṭabaqāt” = “Kami telah meriwayatkan hadisnya beserta sanadnya dalam ath-Thabaqat al-Kubra”; “He has these lines:” =
+  “Ia memiliki bait-bait ini:”; the chancery writer (al-munshiʾ) = juru tulis kantor kesekretariatan; convent
+  (khānqāh) = khanqah; market inspector = pengawas pasar; police magistrate = hakim kepolisian; exhorter (wāʿiẓ) =
+  penceramah; melancholy = melankolia; obsessive doubts = waswas; Medina the Noble = Madinah asy-Syarifah; the arāk
+  tree = pohon siwak (arak), never bare “arak” (liquor in Indonesian); the Greater Ṭabaqāt = ath-Thabaqat al-Kubra.
+  Names after a kunya keep the joined by-name only for men chiefly known by it (Abu Bakr Ibnul Anbari, Abu Sa'id /
+  Abu 'Abdillah Ibnul A'rabi, Abu Nashr Ibnu Makula, Abul 'Ala' Ibnu Zuhr, Abu Ja'far Ibnuz Zubair, Abul Hasan Ibnu
+  Abir Rabi', Abu Muhammad Ibnul Khasysyab, Abul Barakat Ibnus Saqathi, Abul Fadhl Ibnu 'Asakir); otherwise bin.
+- Bughyat al-Wu'at, entries 625–782 (2026-12-13, ṭabaqāt translator, part 6; follows the Bughya bullets above): a
+  master = seorang guru, the master = sang ustadz; the most learned (al-ʿallāma) = al-'allamah; the Rāfiḍīs / Rāfiḍism
+  = kaum Rafidhah / paham Rafidhah; the Family of the House = Ahlul Bait; objectionable traditions = hadis-hadis
+  munkar; lax (of a transmitter) = bermudah-mudahan; commendation (taqrīẓ) = taqrizh; sound conception = tashawwur
+  yang benar; poll tax = jizyah; the plague = wabah tha'un; consumption = penyakit paru-paru; the Nilometer =
+  Nilometer; the Campeador = sang Campeador (El Cid in the note); the diminutive = tashghir; “governs two objects in
+  the accusative” = “menashabkan dua maf'ul”; “what governs the adverb of place” = “apa yang menjadi 'amil bagi
+  zharf makan”; the superlative form afʿal = bentuk isim tafdhil af'al; the Lamp and the Key, as rhymed-prose
+  allusions to the books = Pelita, Kunci; “printed in figures (٧٨٣)” = “dengan angka (٧٨٣)”. al-Ushmūnī of entry 746
+  = al-Asymuni, as the encyclopedia bullet writes the nisba. Places: Syarisy (Sharīsh in the text; Jerez where the
+  English has Jerez), Athfih, Andujar, Urjubah (Orgiva), Usyunah, Minorca, Toledo, Krimea, Hamah, Qamula, Ikhmim,
+  Asyuth, Wadi Asy (Guadix), Fayyum.
+- Bughyat al-Wu'at, entries 501–624 (2026-12-13, ṭabaqāt translator, part 5; follows the part 1–4 bullets above):
+  the Seven Readings = Qira'at Tujuh (qira'at tujuh where the English is lower case); the plague = wabah tha'un; the
+  Inspector of the Army (Nāẓir al-Jaysh) = Pengawas Tentara in the text, Nazhir al-Jaisy as a name; notary witness =
+  saksi notaris; drafting legal documents = menyusun akta-akta syar'i; sojourner in Mecca (mujāwir) = mujawir; Chief
+  of Police = Kepala Polisi; the Umayyad Mosque = Masjid Umayyah; the lute = gambus; consumption = penyakit sil;
+  Tamerlane = Timur Lenk; Euclid = Euklides; the Almagest = Almagest; “And by him:” = “Dan gubahannya:”, “And of it:”
+  = “Dan di antaranya:”; “He is mentioned repeatedly in Jamʿ al-jawāmiʿ” = “Ia berulang kali disebut dalam Jam'
+  al-Jawami'”; verse 1 (in the notes) = bait 1. Grammar in verse (Ibn Maktūm's poems, entry 622): the pronoun that
+  refers back to the relative = dhamir yang kembali kepada isim maushul (dhamir 'a'id), clause = shilah, subject =
+  mubtada', nominative / accusative / genitive = marfu' / manshub / majrur, indeclinable / declined = mabni / mu'rab,
+  restriction = pembatasan, kam of report = kam khabariyyah, the idhā of surprise = idza fuja'iyyah. Book titles as
+  the English has them: Siqth az-Zand (the people page has Saqth), Alfiyah (as this glossary, not Alfiyyah). Places:
+  Velez (Ballisy), Moron, Evora, Mallorca, Carmona, Loja, Bagha (Priego), Bursa, Tripoli, Latakia, Aleppo, Isfahan.
+- Bughyat al-Wu'at, entries 783–940 (2026-12-13, ṭabaqāt translator, part 7; follows the Bughya bullets above): in the
+  notes “kept in the Arabic” = “dipertahankan dalam teks Arab”, “Doubtful:” = “Meragukan:”, “perhaps X” = “mungkin
+  X”, “its vocalisation is a guess” = “harakatnya adalah dugaan”, “the metre needs X” = “wazannya memerlukan X”, “a
+  misprint for X” = “salah cetak untuk X”, “as in no. 920” = “sebagaimana dalam no. 920”; “So X names him” =
+  “Demikian X menamainya”; “The author of al-Durar said:” = “Penulis ad-Durar berkata:”; “the Supplement to X” =
+  “Lanjutan X”; “340-odd” = “tahun 340-an”, “seventy-odd years” = “tujuh puluh tahun lebih”; took the reading by
+  recitation (ʿarḍ) = mengambil qira'at secara 'ardh; a collection of masters (mashyakha) = masyikhah; legal opinion
+  (raʾy) = ra'y (pendapat fikih); the Great Mosque = masjid jami' (as the Nuzha); the Old Mosque = Masjid Lama; the
+  general plague = wabah tha'un umum; al-Akhfash the Younger = al-Akhfasy al-Ashghar (the people pages); the two gates
+  of Zuwayla = kedua gerbang Zuwailah; brocade = brokat; litharge = murdasang (litarge); the master of mankind =
+  penghulu umat manusia. Nisba of Iṣbahān: al-Ashbahani, as the Nuzha's translation and parts 2–6 write it (the part 1
+  bullet has al-Ishfahani). Places: Hebron, Ubeda, Ecija, Huesca, Badajoz, Labla, Rayyah, Jazirah Syuqr, Jazirah
+  Tharif, Qali Qala, Diyar Bakr, Farab, ad-Damaghan, Bijayah, Ta'izz, Zabid.
+- Bughyat al-Wu'at, entries 1759–1911 (2026-12-13, ṭabaqāt translator, part 13; follows the Bughya bullets above):
+  “Of his verse:” = “Dari syairnya:”, “And of his:” = “Dan gubahannya:”; “given above” = “telah disebutkan
+  sebelumnya”; “850 and some” = “850 sekian”; the elite and the common people = kalangan khusus maupun orang awam; the
+  ancient sciences = ilmu-ilmu kuno; Timur (the conqueror) = Timur Lenk, so as not to read as “east”; the most
+  learned (al-ʿallāma) = al-'Allamah, as part 2. Spellings of the print in letters: “with a on the shīn, no vowel on
+  the wāw, i under …” = “dengan a pada syin, tanpa harakat pada wawu, i di bawah …”. In the notes: “kept so” =
+  “dibiarkan demikian”; “The vocalisation of X is ours” = “Harakat X dari kami”; the corrector's footnote = catatan
+  kaki pentashih; “so in the manuscript” = “demikian dalam naskah asli”; “here stands the heading” = “di sini
+  terdapat judul”.
+- Bughyat al-Wu'at, entries 1912–2073 (2026-12-13, ṭabaqāt translator, part 14; follows the Bughya bullets above):
+  the blind (al-ḍarīr) = yang tunanetra (“ahli nahwu yang tunanetra”); “with a on the jīm” / “with u after the t” =
+  “dengan fathah pada jim” / “dengan dhammah pada tha'”; the Followers = tabi'in; Persians and Arabs = orang-orang
+  Persia dan Arab; inspector of the pious endowments = pengawas wakaf; judge of the army = qadhi tentara; the
+  grammatical prooftexts = syawahid nahwu; verse “without metre” = tanpa mengikuti bahar; in an isnād “X told us, as I
+  read to him” = “X mengabarkan kepada kami, dengan bacaanku kepadanya”, “I hearing it from him” = “dan aku mendengar
+  darinya”, “recited to us” = “melantunkan kepada kami”; “Of his verse:” = “Dari syairnya:” beside “Among his verse:”
+  = “Di antara syairnya:”, “And he has:” = “Dan ia memiliki syair:”. Names: Ibnu Abir Rakb (no. 1995, Abu Dzarr, not
+  Ibnu Abi Rukab), Thararah (with ta' marbuthah) beside Ibnu Tharara (with alif maqshurah, the Wafayat's form), Yahya
+  bin Ya'mur. Places: Shan'a, Aden, Wadi al-Hijarah, al-Masyan, Amid, Harran, Irbil, Tabriz, Sivas, Malatya, Khuy,
+  Azerbaijan, Marw ar-Rudz, Jazirat Ibnu 'Umar, al-Muqaththam, al-Karkh, al-Hirah.
+- Bughyat al-Wu'at, entries 1081–1243 (2026-12-13, ṭabaqāt translator, part 9; follows the Bughya bullets above): “the
+  English keeps X” = “terjemahan tetap memakai X”; “(with u after the ʿayn)” = “(dengan dhammah pada 'ain)”, “with a
+  doubled nūn” = “nun bertasydid”; the proportioned script = khath mansub; “the causes ('ilal) of grammar” = 'illat-'illat
+  nahwu ('illat sama', 'illat ta'widh, 'illat musyakalah …); theriac = tiryak; the Pleiades = bintang Tsurayya; Sirius =
+  bintang Syi'ra; the Book of Songs (translated in the English) = Kitab Lagu-Lagu; the Feast of Fast-Breaking = Idul
+  Fitri; Transoxania = Transoksania; the Garden of the Moat = Taman Parit; the master of Arabic (shaykh) = syaikh
+  bahasa Arab, “a master of X” = imam dalam X. Places: Tirus (Tyre), Ba'labak, Qom, Niebla, Santarem, Sidonia,
+  Tortosa, Priego, Ucles, Mayyafariqin, Bust, Sakha, Tahart.
+- Bughyat al-Wu'at, part 16: introduction, preface, closing, the parts after the entries and the places (2026-12-13,
+  ṭabaqāt translator; follows the Bughya bullets above): the book in its introduction = Bughyat al-Wu'at; the draft
+  (musawwada) = draf; a slim part = satu juz yang tipis; proof-verses = bait-bait syahid. Isnāds of the hadith
+  chapter: told us / me = menceritakan kepada kami / kepadaku, informed us / me = mengabarkan kepada kami / kepadaku,
+  by hearing = dengan sama', by licence = dengan ijazah, by permission = dengan izin, as it was read to him = dengan
+  dibacakan kepadanya, by word of mouth = secara lisan, from his own mouth = dari lisannya sendiri, in writing =
+  secara tertulis, by handing over the book = dengan munawalah, (Another chain:) = (Sanad lain:), (change of chain) =
+  (perpindahan sanad), with a higher chain = dengan sanad yang lebih tinggi, two degrees higher = lebih tinggi dua
+  derajat, “handed down by X at every link of its chain” = “diriwayatkan secara berantai oleh X pada setiap mata
+  rantai sanadnya”, counted them off in my hand = menghitungnya di tanganku, the transmitter (musnid) = sang musnid;
+  the Prophet = beliau, his words in «»; (may God honour his face) = (karramallahu wajhah); the Lord of Might = Rabbul
+  'Izzah. The lists: several men = beberapa orang, “they come below” = “mereka akan disebutkan di bawah”; letter
+  headings Alif, Ba' …, with Ha' (ح) and Ha' (ه); dotted / undotted = bertitik / tanpa titik, doubled = bertasydid,
+  unvowelled = sukun; ash-Shaghani (الصاغاني) beside ash-Shaghani (الصغاني); patronymics = patronimik. Places:
+  Baitul Maqdis, 'Asqalan, Nashibin, Hillah, Qifth, Sha'dah, Zhafar, Thaif, Dunaisir, Bait Husain, Sale.
+- Bughyat al-Wu'at, the merged translation (2026-12-13, harmonisation of the sixteen parts; where the Bughya bullets
+  above differ, this one decides): an entry opens with its name, as the English (no “Adapun”). Formulas: X said: = X
+  berkata:; after a colon that opens speech or a quotation (berkata, bertanya, menjawab, menyebutkan, the isnad's
+  mengabarkan / menceritakan kepada kami) the next word takes a capital, as in the Nuzha (“Yaqut berkata: Ia …”, “…
+  menceritakan kepada kami: Al-Husain …”), after a colon that opens a list or an explanation a small letter; took from =
+  belajar kepada, took grammar / Arabic / law from = belajar nahwu / bahasa Arab / fikih kepada; related / transmitted
+  from = meriwayatkan dari; read with = membaca kepada; kept close to = senantiasa menyertai; “Of his verse:” and “Of
+  his poetry:” = “Dari syairnya:”, “Among his verse:” = “Di antara syairnya:”, “He has these lines:” = “Ia memiliki
+  bait-bait ini:”, “And he has:” = “Dan ia memiliki syair:” (never “Dan ia memiliki ini”); I say: = Aku berkata:; End of
+  the quotation = Selesai kutipan; on the eve of Friday = pada malam Jumat; or, it is said, = atau, menurut sebagian
+  orang, (as the Nuzha); So X mentions him = Demikian X menyebutkannya, So X names him = Demikian X menamainya; The
+  History of Granada says: = Sejarah Granada menyebutkan:; He died in 400 = Ia wafat pada tahun 400; We have given his
+  hadith with its chain in the Greater Ṭabaqāt = Kami telah menyebutkan hadisnya beserta sanadnya dalam ath-Thabaqat
+  al-Kubra; By the same chain to him = Dengan sanad yang sama sampai kepadanya. Blessings and Qur'an references as the
+  Nuzha bullet ([QS 69:28–29]). Words: legal theory = ushul fikih, the two principles = kedua ilmu ushul, disputed
+  questions = masalah-masalah khilaf, the rational sciences = ilmu-ilmu 'aqli; the lexicon and lexicography = lughah
+  (lexicographer = ahli bahasa, the language = bahasa or ilmu bahasa); renunciation (the noun) = kezuhudan, ascetic =
+  zuhud, an ascetic = zahid; ḥāfiẓ and hadith master = hafizh (“al-hafizh Ibnu Hajar”, “Al-hafizh” at the start of a
+  sentence), hadith memoriser = hafizh hadis; the most learned (al-ʿallāma) = al-'Allamah; the imam X = sang imam X; a
+  master = seorang guru, the master X = sang ustadz X; chief judge = qadhi al-qudhat, but qadhi al-jama'ah where the
+  Arabic has قاضي الجماعة; preacher = khatib where the Arabic has خطيب (the office and the title), penceramah for the
+  wā'iẓ and the mudhakkir; the blind (al-ḍarīr) = yang buta, as the Nuzha (never tunanetra); chancery = kantor
+  kesekretariatan, chancery writing = seni kitabah (kepenulisan); the Feast of Fast-Breaking / of Sacrifice = hari Idul
+  Fitri / hari Idul Adha; the Shāfiʿī (Ḥanafī …) after a name = bermazhab Syafi'i (Hanafi …); the Shi'a = Syi'ah;
+  qashidah; sects in -iyyah (Karramiyyah, Imamiyyah, Ibadhiyyah). Titles: Alfiyah, with no article, for every Alfiyya
+  (Alfiyah Ibnu Mu'thi, Alfiyah hadis), al-Ajurrumiyyah as the title of the book; Sībawayh's Book = al-Kitab karya
+  Sibawaih; the Greater Ṭabaqāt = ath-Thabaqat al-Kubra; Saqth az-Zand; other titles keep the article the English gives
+  them (al-Mufashshal, at-Tashil, Mughni al-Labib). Names as the people pages write them, the same man the same way in
+  every part: Ibnu Taimiyah, al-Jazuli (al-Jazuliyyah), Ibnu Barhan (also where the English has Burhān), Abu Mishal,
+  Taqiyyuddin, Ibnu Mandah, Ibnu Bushaish, Ibnu Wadhdhah, ad-Dabusi, al-Muqri', Barzawaih, Syumunni; al-Suyuti only for
+  the author. After a kunya, Ibnu only for a man chiefly known by that by-name (the book calls him so on his own, he has
+  an entry or a page as Ibn X, or the Nuzha writes him so: Abu Ja'far Ibnuz Zubair, Abul Hasan Ibnul Badzisy, Abul Qasim
+  Ibnuth Thailasan, Abu 'Abdillah Ibnul Fakhkhar, Abu Bakr Ibnu Abi Dawud), bin otherwise (Abul Fadhl bin Nashir, Abu
+  Bakr bin Syadzan, Abu 'Ubaid al-Qasim bin Sallam, Abur Rabi' bin Salim, Abu 'Umar bin Salim). The nisba of Iṣbahān =
+  al-Ashbahani in every form the English gives (al-Iṣbahānī, al-Aṣbahānī, al-Iṣfahānī); its city Isfarayin, its nisba
+  al-Isfarayini. Ibnu Abi Rukab where the English has Rukab, Ibnu Abir Rakb where it has al-Rakb. Places in one form,
+  the places map's where it has one (Hamah, Ba'labak, Mesir Hulu, Isfarayin, Shan'a, al-Fayyum, Sale, Jativa, Evora,
+  Santarem, Sisilia), else Niebla, Guadix, Osuna, Jerez, Damietta, Qom, Malatya, Marrakesh, Samarra, al-Ahwaz,
+  ad-Dinawar, al-Mahdiyyah, Maghrib; the Arabic name (Labla, Wadi Asy, Usyunah, Syantarin) only in a note on a nisba or
+  in a spelling gloss. Spelling glosses name the vowel and the letter: “dengan fathah pada syin”, “dengan dhammah
+  sesudah qaf”, “dengan kasrah di bawah ba'”, never “dengan a” or a Latin letter. The letter headings of the list of
+  kunyas = Huruf Alif, Huruf Ba' … Huruf Ya'. In the notes: the print has / reads = Cetakan berbunyi (Cetakan memuat
+  only for “contains”: “cetakan memuat keduanya”); read = dibaca; written as printed = ditulis sebagaimana tercetak;
+  written so = ditulis demikian; kept in the Arabic / kept so / kept as printed = dipertahankan dalam teks Arab /
+  dipertahankan demikian / dipertahankan sebagaimana tercetak; the vowels of X are ours = harakat X dari kami; vowels
+  uncertain = harakatnya tidak pasti; Doubtful: = Meragukan: (doubtful = meragukan, never diragukan); the print's
+  footnote = catatan kaki cetakan; the corrector = pentashih; the English = terjemahan; p. = hlm.; Arabic quoted in «»,
+  Indonesian in “”.

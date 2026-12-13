@@ -639,3 +639,47 @@ file in step with this list. The layout follows the English source list, `packag
 - Places (`places`): Bace (Endülüs) for Beja, Bace (İfrikıye) for Béja; Yukarı Mısır (Said) for Upper Egypt;
   Kasrülkebir (Ksar el-Kebir); Bendenicin; Larende (Laranda); Sela (Salé); Sa'de (Saada); Antakya, Askalan, Nusaybin,
   Samerra, Tikrit, Sincar, Kazvin, Kum, Hoy, Serahs, Büst, Beyhak, Nesa, Dareyya, Maarretünnüman.
+
+## Choices added when the sixteen Buğye parts were merged (13 December 2026)
+
+- One hand for the whole Buğyetü'l-vuat (where the Bughya rounds above differ, this decides; it follows the English
+  wording, so one English formula has one Turkish one). Formulas: “X said:” “X şöyle dedi:” (“says:” “şöyle der:”), with
+  a capital after the colon; Suyuti's “I say:” “Derim ki:”; “End of quotation.” “Nakil burada biter.”; “Among his verse
+  / Of his verse / Of his poetry:” “Şiirinden:” (“One of his poems, …” stays “Şiirlerinden biri”); “He has these lines:”
+  “Şu beyitler onundur:”; “And of his / And by him:” “Şunlar da onundur:”; “And he has:” “Şu da onundur:”; “took from”
+  “X'ten ilim aldı”; “related from” “rivayet etti”; “read with / recited with X” always the dative “X'e okudu” (also
+  “nahvi X'e, lügati Y'ye okudu”, “ona okudu”; “studied law with X” stays “X'ten fıkıh okudu”); “kept close to X” “X'in
+  yanından ayrılmadı”; “with his chain” “senediyle”; “on the eve of” “… gecesi”; “or, it is said, X” “ya da söylendiğine
+  göre X”, “or, some say, X” “ya da bazılarına göre X”, “some say X” “(X de denir)”; blessings in brackets after the
+  name and its suffix, “(radıyallahu teala anh)” where the English adds “exalted is He”, “(aleyhissalatu vesselam)” for
+  “blessing and peace”, a prayer in Turkish between attached dashes; a Qurʾān reference “(Bakara 2/23)”; the Arabic
+  article stays lowercase at the start of a sentence (“el-Hasen b. …”). Dates in the short form only: “Recep 799'da”, “3
+  Zilkade 453 pazartesi günü”, “Cemaziyelahir 556'nın sonunda” (not “556 yılı Cemaziyelahir ayında”). Book titles keep
+  their Arabic article, also after a possessor and before a noun (el-Mufassal, el-Cümel, et-Teshil, el-Keşşaf,
+  Cevheri'nin es-Sıhah'ı, el-Hamase, İbnü's-Serrac'ın el-Usul'ü, Sa'leb'in el-Fasih'i, el-Minhac, et-Telhis, el-Hidaye
+  şerhi); without it only the medrese names Elfiyye, Kafiye, Şafiye, Cüzuliyye, Makamat, Sahih and titles in construct
+  (Mugni'l-lebib, Islahu'l-mantık); Sibawayh's book “Sibeveyh'in Kitab'ı”, alone “el-Kitab”; the Greater Ṭabaqāt “Büyük
+  Tabakat” (Sübki's own book “et-Tabakatü'l-kübra”). Terms: legal theory “fıkıh usulü” (also where the English says it
+  and the part had “usul” or “usul-i fıkıh”), the principles of religion “din usulü”, the two sciences of principles
+  “iki usul”; disputed questions “hilafiyat”; hadith master and ḥāfiẓ “hafız” (“hafız İbn Hacer”); renunciation “zühd”
+  (zühdde, zühd ile), an ascetic “zahid” (zahitti, zahitler), as in the Nuzha; the rational sciences “akli ilimler”; the
+  Feasts “Ramazan Bayramı”, “Kurban Bayramı”; the grammarian after a name “nahivci” (“…, Ebu Abdullah, nahivci.”),
+  “en-Nahvi” only where the English keeps al-Naḥwī (the entry names); the blind “gözleri görmeyen” (“gözleri görmeyen
+  nahivci”, “ed-Darir (gözleri görmeyen)”; the pair “Kör ile Gören” and names such as el-A'ma stay); notary witness
+  “resmi şahit”; market inspector (ḥisba) “muhtesiplik (hisbe)”, the inspectorate of the markets “çarşıların denetimi”.
+  Laqabs: where the English shortens a laqab, the short form without the article (Taki es-Sübki, Tac el-Kindi, Kemal
+  ed-Darir, Şihab el-Mansuri); in full, each laqab in its one form of the people pages and TDV, not by a vowel rule:
+  Takiyyüddin, Radiyyüddin, Şihabüddin, Tacüddin, Mecdüddin, Zeynüddin, Kutbüddin, Nasırüddin, Muhyiddin, but Şemseddin,
+  Cemaleddin, Bedreddin, Şerefeddin, İzzeddin, Rükneddin, Sa'deddin, Salahaddin (es-Safedi; the Ayyubid sultan stays
+  Selahaddin). Names as the people pages: Nehhas and İbnü'n-Nehhas, Şelevbin, Cüzuli, Mevsıli, Endelüsi, Abdülmecid,
+  Abdüsseyyid, Mugire, Behlul, Veşşa; where the English of an entry differs from a people page, the English form (Tuzun
+  809, Berzeveyh 793, Hibban b. Hilal 1020, Selman 1258, Kırmisi 1812, İbn Berhan; İbn Busays or İbn Busaybis as each
+  entry's English has it); Ibn Abī Rukab “İbn Ebu Rükeb”. Places in one form, as the book's `places`: Malaga (Malagalı),
+  Yabure (Yabureli), Bağe (Priego), Laride (Larideli), Bileş (el-Bileşi), Sarakusta (es-Sarakusti), Meriye, İfrikıye,
+  Mağrib (el-Mağribi), Baalbek, Dareyya, Kal'atü Rebah, Sicilya, Şatıbe (Játiva); a Western name in brackets without
+  marks (Evora, Velez, Lleida). Spelling glosses in the medrese style: “(ayn ötreli)”, “(tı üstün, nun sakin)”, “(cim ve
+  be esreli)”, “şeddeli nun”, never “(noktalı hı'nın zammesiyle)”. The khāl pun “hal [hı ile]” and ḥāl “hal” are
+  intended. Notes: “Baskıda “X” vardır; “Y” diye okundu.” (always “diye okundu”; a suggestion “belki … okunmalıdır”),
+  “baskıdaki gibidir” (as printed), “baskıdaki gibi yazıldı” (written as printed), “Arapça metinde korundu” (kept in the
+  Arabic), “X'in harekeleri bizimdir” (vowels ours), “şüphelidir” (doubtful), “belirsizdir” (uncertain), “baskının
+  dipnotu” (the print's footnote), “musahhihin dipnotu” (the corrector's), a book number “no. 678”.
