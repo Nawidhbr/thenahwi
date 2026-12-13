@@ -445,3 +445,34 @@ keep that file in step with this list. The layout follows the English source lis
   daftar isi; misprint = salah cetak; handwritten marginal glosses = catatan tulisan tangan di pinggir halaman; the
   people file = berkas halaman ulama; vowelled = diberi harakat; dittography = pengulangan yang tidak disengaja; first
   person = dhamir mutakallim; passive = fi'il majhul; form IV = bab if'al.
+- Nuzhat al-Alibba', entries 34–99 (2026-12-06, ṭabaqāt translator; aligned with the two bullets above): “The author
+  says” = “Penulis berkata”; “May I be your ransom” = “Aku menjadi tebusanmu”; a greeting in a story = “Assalamu'alaikum
+  (warahmatullahi wabarakatuh)”; the City of Peace = Madinatus Salam; rarities (nawādir) = kata-kata langka; titles
+  the English translates keep the glossary's terms: Maqshur dan Mamdud (words ending in short and long alif), Mudzakkar
+  dan Muannats, Isytiqaq (Derivation), Kata-Kata Gharib dalam Hadis; repeater at a dictation (mustamlī) = pengulang
+  dikte; ṭaylasān = thailasan; Nawrūz = Nauruz; the Euphrates road = jalur Eufrat; Tiberias, Oman, Mosul, Surra Man
+  Ra'a as written. Kunyas with a compound name in the genitive like Abu 'Abdillah: Abu 'Abdirrahman, Abu 'Ubaidillah,
+  Ibnu 'Abdil Akbar; ʿAbd al-Ṣamad = 'Abdush Shamad. The proverb of entries 47 and 57: “Orang yang keberatan beban,
+  yang bersandar pada dagunya / pada kedua sisinya.” سح in an example is split like سْه (tas-hij), so it is not read
+  as ص.
+- Nuzhat al-Alibba', the merged translation (2026-12-06, harmonisation of the three parts; where the three bullets above
+  differ, this one decides): the book's name in its text is Nuzhat al-Alibba' (in full Nuzhat al-Alibba' fi Thabaqat
+  al-Udaba'). Every entry opens “Adapun X, …” with a comma, also where the English has a colon (“Adapun Abu Sa'id …,
+  ahli nahwu, ia …”). took from = belajar kepada (“X belajar kepadanya”), took it from = mengambilnya dari, related /
+  transmitted from = meriwayatkan dari, heard from = mendengar dari. Blessings: every form of the Prophet's =
+  “(shallallahu 'alaihi wa sallam)”; peace be upon him / her / them = “semoga salam atasnya / atas mereka”; God be
+  pleased with him = “semoga Allah meridainya” (rida, never ridha); God have mercy on him = “semoga Allah
+  merahmatinya”; exalted is He, Most High = Ta'ala; mighty and majestic = 'Azza wa Jalla. Qur'an references in square
+  brackets, [QS 4:176], also where the English has round ones; inside a note bare, QS 5:118. In the notes: a page is
+  “hlm.”, “Hlm.” at the start of a sentence (“Hlm. 362: …”, “hlm. 333–334”, “bdk. hlm. 113”); years as the English
+  writes them (117/735, “w. 325”, “memerintah 467–487”, “Dzulhijjah 328/940”); labels: died: = “Wafat:” (“wafat:” after
+  a semicolon), place: = “Tempat:”, as printed = sebagaimana tercetak, the margin heading reads = “Judul di pinggir
+  halaman berbunyi”, Marginal heading / Heading in the margin = “Judul di pinggir halaman:”, the (print's) index =
+  daftar isi (cetakan), never “indeks”, the index's number “n 100” = “no. 100”, entry 7 = entri 7, misprint = salah
+  cetak, vocalisation ours = harakatnya dari kami, the English = terjemahan, the death year here = tahun wafat di sini.
+  Book titles: the transliteration in title case (Kitab Gharib al-Hadits, Ma'ani al-Qur'an, Ishlah al-Manthiq); a
+  translated title in title case with both halves of a doubled word capitalised (Makna-Makna Al-Qur'an, Kata-Kata
+  Langka), in sentence case only where the English is. Names as the people pages write them, the same man the same way
+  in every part: Zakariyya (Abu Zakariyya al-Farra', Abu Zakariyya at-Tibrizi, al-Mu'afa bin Zakariyya), 'Aisyah (Ibnu
+  'Aisyah), Ibnu Babasyadz, Nifthawaih, Ibnusy Syajari; masa Jahiliah. Working remarks of the English (the plan, field
+  names, ids) are never translated.

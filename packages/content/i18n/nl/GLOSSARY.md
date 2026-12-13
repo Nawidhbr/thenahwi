@@ -454,3 +454,24 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
   the English name = "de naam van het lemma", died: usually given as = "Sterfjaar: … gewoonlijk opgegeven als …",
   pp. = "p." (p. 490–491); de Arabische citaten tussen «…» zoals in het Engels. Geen "óf … óf" (de site houdt ó niet):
   "ofwel … ofwel".
+- **Nuzhat al-alibba', de drie delen als één vertaling** (2026-12-06, harmonisatie nl; waar de drie bullets
+  hierboven verschillen, geldt deze): As for X, he ... = "Wat X betreft: hij ..."; took from = "nam over van" ("X nam
+  van hem over", "van hem namen X ... over"), learned from = "leerde van" ("van hem leerden X"), related / transmitted
+  from = "leverde over van" ("van X wordt overgeleverd"), X related: = "X vertelde:", heard from = "hoorde van", read X
+  with Y = "las X bij Y" (ook de Kitab), studied with = "studeerde bij"; it is related / reported = "er wordt
+  overgeleverd / bericht". Formules: peace be upon him = "vrede zij met hem", God bless him and grant him peace =
+  "zegen en vrede zij met hem", God be pleased with him = "moge God tevreden over hem zijn", God have mercy on him /
+  God's mercy be upon him = "moge God hem genadig zijn", exalted is He = "verheven is Hij", God Most High = "God de
+  Verhevene", mighty and majestic / glorious ('azza wa-jall) = "machtig en majesteitelijk is Hij", Lord of the worlds
+  = "de Heer der werelden", God knows best = "God weet het best"; tussen komma's of tussen haakjes, zoals het Engels.
+  Koran: "(Koran 4:176)" of "[Koran 34:19]" zoals het Engels haakjes zet, ook in de noten ("Koran 5:118"). Jaren zoals
+  het Engels ze schrijft (in woorden of in cijfers). jurist (faqih) = "rechtsgeleerde", law = "het recht",
+  asceticism = "ascese", the Sunna = "de Sunna"; the Book of Sibawayh = "de Kitab van Sibawayh". Namen zoals de
+  personenpagina's ze schrijven (de transliteratie zonder tekens), na een dubbele punt die een uitspraak opent met
+  hoofdletter (Al-Farra'). In de noten: Arabisch en vertaalde woorden tussen “…”, ook waar het Engels «…» of '…'
+  schrijft; p. 17, p. 284–285 (ook voor pp.); marginal heading = "Kopje in de marge:" / "Het kopje in de marge luidt";
+  the (print's) index = "de inhoudsopgave (van de druk)", niet "register" of "index"; as printed = "zoals gedrukt";
+  transcribed = "overgenomen" ("zoals gedrukt overgenomen en vertaald"); read X = "gelezen als X"; vocalised X =
+  "gevocaliseerd als X"; ours = "van ons"; the English = "de vertaling", the English name = "de naam van het lemma";
+  the death year here = "het sterfjaar hier"; died: = "Sterfjaar:" als eigen zin ("Sterfjaar: 285/898 zoals het lemma
+  het geeft", "Sterfjaar: niet in het lemma; gewoonlijk opgegeven als 177/793").

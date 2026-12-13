@@ -88,7 +88,9 @@ describe("a book in a language", () => {
   const bughya = getTabaqat().find((b) => b.id === "bughya")!;
   const nl = getTabaqatTranslation("nl", "nuzhat")!;
   const [id] = Object.keys(nl.entries);
-  const untranslated = nuzhat.entries.find((e) => !nl.entries[e.id])!;
+  // The Nuzha is translated whole into Dutch (6 December); an untranslated entry is taken from the Bughya.
+  const nlBughya = getTabaqatTranslation("nl", "bughya");
+  const untranslated = bughya.entries.find((e) => !nlBughya?.entries[e.id])!;
 
   it("shows a translated entry in the language, and the rest in English", () => {
     const b = tabaqatIn(nuzhat, "nl");
@@ -100,7 +102,7 @@ describe("a book in a language", () => {
     // The Arabic, its pages and the entry's number stay as they are.
     expect(e.paragraphs.map((p) => [p.ar, p.page])).toEqual(en.paragraphs.map((p) => [p.ar, p.page]));
     expect(e.n).toBe(en.n);
-    const rest = b.entries.find((x) => x.id === untranslated.id)!;
+    const rest = tabaqatIn(bughya, "nl").entries.find((x) => x.id === untranslated.id)!;
     expect(rest.lang).toBeUndefined();
     expect(rest.paragraphs).toEqual(untranslated.paragraphs);
     // The preface, where translated.
@@ -119,10 +121,10 @@ describe("a book in a language", () => {
     expect(fr.entries.every((e) => !e.lang || getTabaqatTranslation("fr", "bughya")?.entries[e.id])).toBe(true);
   });
   it("counts an entry as there in English and Arabic always, elsewhere once translated", () => {
-    expect(hasTabaqatEntry("en", "nuzhat", untranslated.id)).toBe(true);
-    expect(hasTabaqatEntry("ar", "nuzhat", untranslated.id)).toBe(true);
+    expect(hasTabaqatEntry("en", "bughya", untranslated.id)).toBe(true);
+    expect(hasTabaqatEntry("ar", "bughya", untranslated.id)).toBe(true);
     expect(hasTabaqatEntry("nl", "nuzhat", id)).toBe(true);
-    expect(hasTabaqatEntry("nl", "nuzhat", untranslated.id)).toBe(false);
+    expect(hasTabaqatEntry("nl", "bughya", untranslated.id)).toBe(false);
   });
 });
 
@@ -154,7 +156,7 @@ describe("the pages of an entry in the other languages", () => {
     expect(isTranslated("ar", `/tabaqat/nuzhat/${id}/`)).toBe(true);
     expect(isTranslated("ar", `/tabaqat/bughya/${e.id}/`)).toBe(true);
     expect(isTranslated("fr", `/tabaqat/nuzhat/${id}/`)).toBe(!!getTabaqatTranslation("fr", "nuzhat")?.entries[id]);
-    expect(isTranslated("nl", `/tabaqat/nuzhat/${nuzhat.entries.find((x) => !nl.entries[x.id])!.id}/`)).toBe(false);
+    expect(isTranslated("nl", `/tabaqat/bughya/${e.id}/`)).toBe(false);
     // A book's page needs our introduction (and the preface and closing) in the language.
     expect(isTranslated("nl", "/tabaqat/nuzhat/")).toBe(!!nl.introduction && !!nl.preface);
     expect(isTranslated("nl", "/tabaqat/bughya/appendix/kuna/")).toBe(!!getTabaqatTranslation("nl", "bughya")?.appendix.kuna);

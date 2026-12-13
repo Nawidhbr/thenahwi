@@ -405,3 +405,27 @@ file in step with this list. The layout follows the English source list, `packag
   “birini gönderip çağırtmak”, “bildirmek”.
 - Notes on the print: “as printed” “baskıdaki gibidir”, the index “fihrist”, handwritten marginal glosses “el yazısı
   kenar notları”, “p.” “s.”, the people file “alimin sayfası”.
+
+## Choices added when the three Nuzha parts were merged (6 December 2026)
+
+- One hand for the whole Nuzha (where the three rounds above differ, this decides): an entry opens “X'e gelince, …” (a
+  comma, never a colon); “took from” “X'ten ilim aldı”, “related from” “rivayet etti”, “reported” “nakletti”; a
+  scholar's death “vefat etti” (“… vefat ettiği de söylenir”; “öldü” only in stories and verse); the formulas in
+  brackets after the name and its suffix: “Resulullah'ın (sallallahu aleyhi ve sellem)”, “Ömer (radıyallahu anh)”,
+  “Ali'nin (aleyhisselam)”; a prayer in Turkish words between attached dashes, “–Allah ona rahmet etsin–”; “God,
+  exalted is He” “Allah Teala”, “God, mighty and majestic” “aziz ve celil olan Allah”; the Commander of the Faithful
+  “Emirü'l-mü'minin” (-'in, -'e, -'den), never “Müminlerin Emiri”; Banū X in one word, “Haşimoğulları”,
+  “Kelboğulları”, a long name “Mazin b. Sinan oğulları”, never “Beni X”; ʿarabiyya, the discipline, “Arabiyye”
+  (Arabiyye'yi, Arabiyye'de; “Arabiyye ilmi”), the language “Arapça” (“Arapçamda hata”); Sibawayh's book “Sibeveyh'in
+  Kitab'ı”, alone “el-Kitab”; titles “Kitabü …”, “Meani'l-Kur'an”, “Mekatilü'l-fürsan”; names as the people pages and
+  TDV: Yahya b. Ma'in, Meymun el-Akren, Atıyye, ed-Dımaşki, İbn Ebu Duad, Gulamü Sa'leb, Hayzüran, er-Rebei, Fazl b.
+  er-Rebi' (er-Rebi'in), el-Begavi; a Qurʾān reference “Meryem 19/28” in round brackets, in square brackets inside
+  reported speech, as the English has it. In the notes: quotation marks “…” (inside ‘…’), around the Arabic too, a
+  suffix straight after the closing mark (“أيقتلني”dir); the margin heading “Kenar başlığı:” with the Arabic in
+  quotation marks; “Vefat: maddede yok”, “Vefat: maddenin verdiği gibi Zilhicce 328/940”, “madde önce 250/864'ü
+  verir”, “maddenin tercih ettiği gibi …”; “Yer: …”; a page “s. 333–334”, a year “325/937”, “(ö. 325)”; an entry
+  “madde 96” (not “96. madde”), the index's number “no. 100”; our own readings in the simple past (“… diye okundu”,
+  “yazıldı”, “aktarıldı”, “çevrildi”, “korundu”, “bırakıldı”), what the print does in -mıştır (“basılmıştır”,
+  “harekelenmiştir”); “baskıdaki gibidir”, “fihrist”, “el yazısı kenar notları”; “the English” “çevirimiz”, “the
+  English name” “maddenin adı”, “his page in the encyclopedia” “ansiklopedideki sayfası”; no working remarks (files,
+  fields, plans, renumbering) in a note.

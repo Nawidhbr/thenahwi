@@ -404,3 +404,24 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
   gives digits. The title: Nuzhat al-alibbāʾ fī ṭabaqāt al-udabāʾ = «تفرّج خردمندان در طبقات ادیبان».
 - Notes: handwritten marginal glosses = «حاشیه‌نویسی‌های دست‌نوشته»; the people file = «صفحهٔ او در دانشنامه»; the
   index = فهرست; cf. = «مقایسه کنید با»; our introduction's “our English under each paragraph” = «ترجمهٔ ما زیر هر بند».
+
+## The ṭabaqāt: Nuzhat al-alibbāʾ, the conventions of the whole book (harmonised across the three parts, 6 December 2026)
+
+- **One hand for the whole book** (these settle where the bullets above differ): an entry opens «و امّا X:»; took /
+  learned from (أخذ عن) = «از … فرا گرفت», also in a chain of teachers; X related from Y = «X از Y روایت کرد»; “it is
+  related / told / reported” = «روایت / حکایت / گزارش شده است»; “The author says” = «مؤلّف می‌گوید». Blessings: «صلّی
+  الله علیه و سلّم»; «علیه السلام» (علیهم / علیها السلام; “blessing and peace be upon him” = «علیه الصلاة و السلام»),
+  never «درود بر او باد»; «رضی الله عنه»; «خدایش رحمت کند» (with “exalted is He”: «خدای تعالی رحمتش کند»); «رحمت خدا بر
+  او باد»; «خدای تعالی»، «خدای عزّ و جلّ»; the Messenger of God = رسول خدا. The Qurʾān reference always «[قرآن 30:36]»;
+  a Qurʾān reading = قرائت (the science: قراءات), a reading of a verse or of the print = خوانش. Notes: «ص 332», «صص
+  333–334»; «328ق/940م»; d. = درگذشتهٔ; c. = حدود; “died:” = «درگذشت:» and the death date / year = تاریخ / سال درگذشت
+  (not وفات); “usually given as” = «معمولاً … گفته می‌شود»; “as printed” = «چنان‌که در چاپ آمده است»; “transcribed (and
+  translated) as printed” = «چنان‌که در چاپ آمده است نوشته (و ترجمه) شد» (after “is printed X”: «… و همین‌گونه نوشته
+  شد»); “margin heading”, “marginal heading”, “heading in the margin” = «عنوان حاشیه»; the index = فهرست (فهرست چاپ);
+  cf. = «مقایسه کنید با»; see = «نک.»; sic = کذا; “the English” = ترجمه; no working remarks (files, ids, fields, the
+  plan). Book titles: the Arabic title in Persian script, a short Persian gloss in brackets where the English explains
+  it; Sībawayh's Kitāb = «الکتابِ سیبویه». Names as the people pages write them: an “Ibn X” that is the man's famous
+  name keeps ابن after his nasab (یعقوب ابن سکّیت، عبدالله بن مسلم ابن قتیبه دینوری، محمّد بن حسن ابن درید، عبدالله بن
+  جعفر ابن درستویه، محمّد بن احمد ابن کیسان); «ابی» and «بنی» before a name with a space (ابی طالب، بنی هاشم);
+  اصفهانی, not اصبهانی; مقرئ; Burdhuwayh = برذویه wherever the same man is meant; آن‌ها / این‌ها with the non-joiner; the
+  izafe kasra only as a reading aid, where a translator put it.

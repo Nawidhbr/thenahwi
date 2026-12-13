@@ -389,3 +389,24 @@ follows the English source list, `packages/content/i18n/GLOSSARY.md`.
   аля-ллах»); in the grammar anecdotes "nominative / accusative / genitive / jussive / subjunctive" «рафъ / насб / джарр /
   джазм / насб» (the rule above); names: Шуба (Shuʿba, as the people page), Кааб (Kaʿb, like Саадан), Ибн аль-Хаййат,
   Хамдавейх, Рахавейх (-awayh as -авейх).
+- Nuzhat al-alibbāʾ (tabaqat, 6 December 2026, the three parts merged; where the three bullets above differ, this one
+  decides): "As for X:" «Что же касается X, то …»; "took from" (a teacher) «учился у», "took it from" in the chain
+  «перенял её от»; "related from" «передал от»; "It is related" «Передают», "It is told" «Рассказывают», "It is said"
+  «Говорят», "It is reported" «Сообщают»; "God Most High" and "God, exalted is He" alike «Аллах Всевышний» («Аллаха
+  Всевышнего»), "mighty and majestic / glorious" «Могуч Он и Велик», "Glory be to God" «Пречист Аллах»; the formulas
+  between commas, not in brackets (brackets only inside a list of titles): «мир ему», «да будет доволен им Аллах», «да
+  благословит его Аллах и приветствует», «да помилует его Аллах»; the Qurʾān «[Коран 4:176]»; "jurist" «правовед»,
+  "jurisprudence" «правоведение» (not «законовед»); a Kitāb title with the word after Китаб (and its article)
+  capitalised, the article joined: «Китаб аль-Айн», «Китаб ат-Тасриф», «Китаб аль-Вакф ва-ль-ибтида», «Китаб ан-Накт
+  ва-ш-шакль». Names as the people pages write them, the `name` as our English gives it (nothing added): Абу Дулаф (as
+  on Qutrub's page), Кааб, Маан, Суфян, Саллям, аль-Майдани, Абд ас-Салям, аль-Хайят (al-Khayyāṭ, like аз-Зайят and
+  Хайян; not «Хаййат»). The notes: a page «С. 17» at the start of a sentence and «с. 17» inside one, pp. «с. 3–4»;
+  years as the English writes them (117/735, «ок. 155/772», «IV/X век»); "Marginal heading" / "The margin heading
+  reads" / "Heading in the margin" «Заголовок на полях: „…“» (the Arabic in «…»); "«X» as printed" «„X“ — так в
+  издании»; "transcribed as printed" «передано как в издании», "written as printed" «написано как в издании»; "read X"
+  «прочитано X» («мы читаем» where the English says "we read"); (sic) «(так!)»; "the print vowels" «издание
+  огласовывает»; the print's index (its فهرست of the entries) «оглавление», an entry of it «пункт оглавления»; "the
+  English" «перевод»; "died:" «Дата смерти:», "not in the entry" «в статье не указана», "usually given as (c.) N"
+  «обычно указывают (ок.) N», "no date is usually given" «обычно дата не приводится», "N as the entry gives it / gives
+  it first / prefers" «N, как даёт статья / как статья даёт сначала / как предпочитает статья». No working remarks
+  (plan, status, lead, ids, field names) in a note, even where the English still has one.

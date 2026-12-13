@@ -55,9 +55,10 @@ test("a section lists its entries with a filter, and an entry leads back to its 
 
 // The ṭabaqāt in the other languages (i18n/<code>/tabaqat/<book>.json; docs/tabaqat-pipeline.md, "Translating the
 // ṭabaqāt"): a translated entry shows its translation under the Arabic, an untranslated one our English, and an Arabic
-// page the print's Arabic alone (decisions 2026-12-06). The Dutch sample: the Nuzha's preface and first two entries.
-test("a translated Nuzha entry shows Dutch on /nl/ and English on /fr/", async ({ page }) => {
-  test.skip(!live("nl") || !live("fr"), "Dutch or French is not live in this build");
+// page the print's Arabic alone (decisions 2026-12-06). The Nuzha is translated whole into the seven languages since
+// 6 December; the fallback to our English for an untranslated entry is tested in test/tabaqat-i18n.test.ts.
+test("a translated Nuzha entry shows Dutch on /nl/", async ({ page }) => {
+  test.skip(!live("nl"), "Dutch is not live in this build");
   await page.goto("/nl/tabaqat/nuzhat/abu-al-aswad/");
   const nl = page.locator(".tb-par .tb-en");
   await expect(nl.first()).toContainText("Leider der Gelovigen");
@@ -66,16 +67,6 @@ test("a translated Nuzha entry shows Dutch on /nl/ and English on /fr/", async (
   await expect(page.locator(".tb-par .tb-ar").first()).toBeVisible();
   await expect(page.locator("link[rel='canonical']")).toHaveAttribute("href", /\/nl\/tabaqat\/nuzhat\/abu-al-aswad\/$/);
   await expect(page.locator("link[rel='alternate'][hreflang='nl']")).toHaveCount(1);
-
-  await page.goto("/fr/tabaqat/nuzhat/abu-al-aswad/");
-  const fr = page.locator(".tb-par .tb-en").first();
-  await expect(fr).toContainText("Commander of the Faithful");
-  await expect(fr).toHaveAttribute("lang", "en");
-  await expect(page.locator("link[rel='canonical']")).toHaveAttribute("href", /\/en\/tabaqat\/nuzhat\/abu-al-aswad\/$/);
-
-  // An entry not yet translated stays in English on the Dutch page too.
-  await page.goto("/nl/tabaqat/nuzhat/ibn-abi-ishaq/");
-  await expect(page.locator(".tb-par .tb-en").first()).toHaveAttribute("lang", "en");
 });
 
 test("an Arabic entry shows the print alone and links to our English", async ({ page }) => {

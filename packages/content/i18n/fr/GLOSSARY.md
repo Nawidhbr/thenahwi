@@ -349,3 +349,68 @@ list when it is made. The layout follows the English source list, `packages/cont
   (Le Caire, 1908) », never « l'édition de {place} ».
 - Level 0 (6 December 2026, interface translator): the stage Introduction « Introduction » (« Niveau 0 · Introduction »),
   in prose « al-Mabâdi', l'introduction (niveau 0) »; "Before the madrasa" « Avant la madrasa ».
+- Nuzhat al-alibbâ', entries 1–33 (6 December 2026, tabaqât translator): the formulas « qu'Il soit exalté » (exalted
+  is He), « le Très-Haut » (Most High), « Puissant et Majestueux », « sur lui la paix », « que Dieu l'agrée », « que Dieu
+  prie sur lui et le salue », « le Commandeur des croyants »; "took from X" « apprit auprès de X », "X took from him"
+  « auprès de lui apprirent X »; mawlâ « client »; a lampoon « satire », « satiriser »; a transmitter ḍaʿīf « peu
+  solide », a ḥadīth ṣaḥīḥ « authentique », a sound claim « exact » (« faible », « sain » stay for the letters); quoted
+  speech in « vous », verse addressed to one person in « tu »; the notes: "Marginal heading" « Titre marginal », "as
+  printed" « tel qu'imprimé », the print « l'édition », "died:" « Date de mort : », the people file « la fiche du
+  savant »; where s/ṣ (or the like) is the point and the plain letters fall together, the Arabic letter follows in
+  brackets: masaha [ص], Abû Sâlih [س]. Yahyâ ibn Ya'mur as on his page (the Nuzha's English has Ya'mar).
+- Ṭabaqāt (Nuzhat al-alibbāʾ, entries 34–99, 6 December 2026): an entry « notice », "As for X: …" « Quant à X, … »;
+  the lexicon (lugha) « la langue » (lexicographer « lexicographe »); grammar « la grammaire », Arabic (ʿarabiyya)
+  « l'arabe » / « la 'arabiyya » as the English; trustworthy « digne de foi »; learned from / took from « apprit de » /
+  « reçut de »; rare words (gharīb) « termes rares » and words of opposite meanings « termes à sens opposés » (« mot »
+  is reserved; the encyclopedia's « mots rares », « mots à sens opposés » predate this); reports (akhbār) « récits »;
+  letters (adab) « les lettres », man of letters « homme de lettres »; the Book of Sībawayh « le Kitâb de Sîbawayh » or
+  « le Livre de Sîbawayh » as the English; nominative, accusative, genitive, jussive, subjunctive « raf', nasb, jarr,
+  jazm, nasb »; the eulogy « que Dieu prie sur lui et le salue », God Most High « Dieu le Très-Haut », mighty and
+  majestic « puissant et majestueux »; Q 4:176 « Coran 4:176 »; the Inquisition « la Mihna »; quoted speech, verse and
+  proverbs in « vous », God and the Qur'ān's addressee in « tu »; in the notes: the print « l'édition », as printed « tel
+  qu'imprimé », misprint « coquille », margin heading « titre marginal », "died: not in the entry" « mort : non indiquée
+  dans la notice », "as the entry gives it" « comme la notice la donne », "the English" « la traduction », a word
+  « terme », the word boundary « la limite entre les termes ».
+- Ṭabaqāt (Nuzhat al-alibbāʾ, entries 100–181, 6 December 2026): "took from X" « reçut de X », "X took from him" « X
+  reçut de lui », as in entries 34–99; a transmitter ḍaʿīf « peu solide », as in entries 1–33; the Qurʾān reader
+  « le lecteur du Coran », the Qurʾān teacher (muqriʾ) « maître de récitation du Coran »; where the English says
+  "morphology (taṣrīf)" « la morphologie (tasrîf) »; the parsing of the Qurʾān (Iʿrāb al-Qurʾān) « l'analyse
+  grammaticale du Coran »; the book of the Governors (al-ʿAwāmil) « le livre des Régissants »; the marshal (naqīb)
+  « le syndic (naqîb) »; the Master (Ibn al-ʿAmīd) « le Maître »; Letters (Rasāʾil, as a title) « Épîtres » (« lettre »
+  is a letter of the alphabet); the schools « shâfi'ite, hanafite, hanbalite, mâlikite », « shî'ite, shî'isme »;
+  "in the caliphate of" « sous le califat de »; around the reserved words: "in iḥrām" « en ihrâm », "in both states"
+  « dans les deux cas » (« état »), "weak" in its everyday sense « sans force » (« faible »), "other subjects" « d'autres
+  matières » (« sujet »), "speech" of a man « paroles, propos » (« discours »); verse addressed to people in « vous »,
+  an apostrophe to a thing (a trial, the wind, a town, a dead donkey) and a gloss of an Arabic form (taribat yadâka
+  « que tes mains… ») in « tu »; cities: Nichapour, Chiraz, Ispahan, Hérat, Mossoul, Alep, Cordoue, La Mecque; in the
+  notes: "Heading in the margin:" « Titre dans la marge : », "as the English has it" « comme le donne la traduction »,
+  "which the English follows" « que suit la traduction », "transcribed as printed" « transcrit tel qu'imprimé ».
+- Ṭabaqāt, Nuzhat al-alibbāʾ, the whole book (13 December 2026, the three parts merged; this bullet decides where the
+  three above differ): an entry « notice », "As for X: …" « Quant à X, … » (a colon only where names follow: « …,
+  connu sous le nom de Burdhuwayh : Niftawayh … reçurent de lui »); "took from X" « reçut de X », "X took from him" « X
+  reçut de lui » / « de lui reçurent X »; "learned from" « apprit de », "learned under", "studied with" « apprit /
+  étudia auprès de », "read with" « lut auprès de », "transmitted from" « transmit de »; the formulas « qu'Il soit
+  exalté », « le Très-Haut », ʿazza wa-jalla (mighty and majestic, mighty and glorious) « puissant et majestueux » in
+  small letters, « sur lui la paix », « que Dieu l'agrée », « que Dieu lui fasse miséricorde », « que Dieu prie sur lui
+  et le salue », "blessing and peace be upon him" « sur lui la prière et la paix », « le Commandeur des croyants »;
+  « vous » for every person addressed (dialogue, letters, verse and proverbs, a master to a slave, a father to his
+  child, a poet to his beloved or to himself), « tu » only for God addressed (Tu, Toi, Ton), the Qurʾān's own address
+  (and al-Mutanabbî's imitation of it), a thing, place or animal addressed (the heart, the wind, a well, a liver, a
+  town, a trial, a wolf, a dead donkey), and glosses of Arabic forms in the second person (taf'alîna « tu fais »,
+  taribat yadâka « que tes mains… », the divorce formula « Tu es répudiée »); a word in the everyday sense « terme »
+  (« termes rares », « le terme à la rime », « le premier terme du vers »), « mot » only for the kalima, "weak" in its
+  everyday sense « sans force »; lugha (the lexicon, language) « la langue », as the encyclopedia (lexicographer
+  « lexicographe »; "lexicography", where the English has it, « la lexicographie »); man of letters « lettré » (the
+  title « sur les générations des lettrés »), letters (adab) « les lettres »; names as the French people pages (Yahyâ
+  ibn Ya'mur, though the Nuzha's English has Ya'mar), cities as `places` and the encyclopedia (Bassora, Koufa, Bagdad,
+  Khorassan, Merv, Ispahan, Nichapour, Chiraz, Mossoul, Alep), the months with capitals (Dhû al-Hijja, Rabî' al-Awwal,
+  Ramadan); a title transliterated as the English, its gloss in brackets with a capital on the first noun (Kitâb
+  Ma'ânî al-Qur'ân (Les Sens du Coran)), a title the English gives in English translated so (« Les Sens du Coran »);
+  the Qurʾān « Coran 18:6 » in the English's brackets; years in the text as the English writes them (in words or
+  figures); in the notes « 282/895 », « en 282/895 », « vers 180/796 », « (règne 467–487) », « au IVe/Xe siècle »,
+  pages « p. 64 », « pp. 3–4 », « p. 333–334 »; the labels of the notes: the print « l'édition », the English « la
+  traduction », the index « l'index », "Marginal heading:", "Heading in the margin:" « Titre marginal : », "The margin
+  heading reads" « Le titre marginal porte », "as printed" « tel qu'imprimé », misprint « coquille », "died:" « Date
+  de mort : » (« date de mort : » after a semicolon), "not in the entry" « non indiquée dans la notice », "usually
+  given as" « d'ordinaire donnée en / vers », "as the entry gives it" « comme la notice la donne », "his page in the
+  encyclopedia" « sa page dans l'encyclopédie ».

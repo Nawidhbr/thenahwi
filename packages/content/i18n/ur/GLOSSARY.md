@@ -364,3 +364,48 @@ with this list. The concepts and their order follow the English source list, `pa
 - The cities of the prints (interface `places`, 1 December 2026): قاہرہ، کلکتہ، کیمبرج، قسطنطنیہ، کانپور، لکھنؤ.
 - Level 0 (6 December 2026, interface translator): the stage Introduction تمہید ("مرحلہ 0 · تمہید"; in prose "المبادی،
   یعنی تمہید (مرحلہ 0)")؛ "Before the madrasa" مدرسے سے پہلے؛ مقدمہ stays a book's introduction.
+- Nuzhat al-alibbāʾ (ṭabaqāt translator, part 1, 6 December 2026; entries 1–33, preface, introduction, cities): an entry
+  opens «رہے X، تو …»; scholars in the respectful plural (انھوں نے)، others in the singular; "took from" … سے علم حاصل کیا،
+  "read the Qurʾān with" … کے سامنے قرآن پڑھا؛ علیہ السلام، رضی اللہ عنہ، ﷺ (صلی اللہ علیہ وسلم)، رحمہ اللہ as the English
+  has them؛ امیر المؤمنین؛ کنیت، لقب، مولیٰ (موالی)، اتالیق؛ عربیت (al-ʿarabiyya)، لغت، نادر الفاظ، روایات (akhbār)، ایامِ عرب؛
+  اہلِ اہوا (sectarian views)؛ قدیم شعرا / نئے دور کے شعرا (not محدثین, which is the ḥadīth scholars)؛ کتابِ سیبویہ (الکتاب)؛
+  طاعونِ جارف؛ years in words where the English has words («سنہ انہتر میں»)، in digits where it has digits؛ verse as run-on prose,
+  in «…» where the English quotes it؛ Arabic words the story turns on in Arabic script, vocalised, after the Urdu
+  («ہمارا باپ (أَبَانَا) …»)؛ Qurʾān references (الصافات 37:65). Notes on the print: طبع شدہ نسخہ، حاشیے کا عنوان، فہرست (the
+  index)، «جیسا چھپا ہے»، طباعتی غلطی، ہاتھ سے لکھے حاشیائی حواشی، تطویل، «ص 54»، «اندراج 25»، عالم کا صفحہ (the people
+  file). حال and خبر kept for the terms: "how are you" کیسے ہو / خیریت، "news" اطلاع، "obscure" الجھا ہوا (not مبہم).
+- Nuzhat al-alibbāʾ, entries 100–181 (ṭabaqāt translator, part 3, 6 December 2026): «رہے X، تو …» for "As for X, he …";
+  «سے علم حاصل کیا» (took from)، «ان سے روایت کی» (transmitted from him)، «سماع کیا» (heard)؛ ثقہ، مقری (Qurʾān reader or
+  teacher)، لغوی، ادیب، اہلِ ادب؛ «… کی خلافت میں»؛ years as the English gives them: in words where it spells them out («سنہ تین
+  سو چوّن میں»), else «345ھ»؛ ibn after a kunya is ابنِ where «Ibn X» is the man's known name (ابو بکر ابنِ درید، ابو بکر ابنِ
+  شاذان، ابو الکرم ابنِ دباس), else بن (ابو علی بن ابی علی، ابو الحسن بن ابی بکر)؛ in the notes «حاشیے کا عنوان» (margin
+  heading)، «جیسا چھپا ہے» (as printed)، «بعینہ» (sic)، «ص 343» (p.)، «وفات:» (died:)، «وفات کا خانہ» (the field `died`)،
+  «ترجمہ» for "the English" (our translation)؛ السبع الطوال (the seven long odes)؛ مدرسہ نظامیہ؛ منجم (astrologer)؛ الشَّادِي
+  vocalised in prose (شادی reads "wedding")؛ Persian puns in Urdu script (نمیدانی، زنخشری).
+- Nuzhat al-alibbāʾ, entries 34–99 (ṭabaqāt translator, part 2, 6 December 2026), with parts 1 and 3: «رہے X، تو وہ …»؛
+  «سے علم حاصل کیا» (learned / took from)، «سے روایت کی» (transmitted from)؛ «مصنف کہتے ہیں» (the author says)؛ dates «سن 214ھ میں»
+  where the English has digits؛ کتابِ سیبویہ (الکتاب)؛ السبع الطوال؛ تصحیف (misreading)؛ ثقہ، مولیٰ، اتالیق، کاتب (secretary)، ندیم،
+  بدو (Bedouin)؛ «وفات کی اطلاع» (news of a death; خبر stays the predicate)؛ the gates of Baghdad «دروازۂ شام / کوفہ / انبار / محول»
+  (باب stays a chapter)؛ «…» for quotations and verse, ‹…› inside them؛ Qurʾān references «(النساء 4:176)»؛ in the notes, as part 1:
+  طبع شدہ نسخہ، حاشیے کا عنوان، فہرست (the index)، «جیسا چھپا ہے»، طباعتی غلطی، «بعینہ» (sic)، «ص 176»، «اندراج 96»، «ترجمہ» (the
+  English)، «وفات: اندراج میں مذکور نہیں» (died: not in the entry)؛ every entry has a `name` in Urdu script, in its scholar page's
+  form where one exists («…، جو X کے نام سے معروف ہیں» for "known as").
+- Nuzhat al-alibbāʾ, the whole book (harmoniser, 6 December 2026; settles where the bullets of parts 1–3 above differ):
+  an entry opens «رہے X، تو …» (a comma before تو, also where the English has a colon); «… سے علم حاصل کیا» (took from,
+  learned from)، «… سے روایت کی» (related, transmitted from)، «سماع کیا» (heard)؛ the blessings as the English has them:
+  ﷺ، علیہ السلام، رضی اللہ عنہ، رحمہ اللہ، اللہ تعالیٰ، اللہ عز و جل (not عزّ و جلّ)؛ years in words where the English
+  spells them out («سنہ ایک سو انچاس میں»)، «سنہ 225ھ میں» for "in the year 225" (سنہ, not سن, and always ھ; a bare «336ھ»
+  only where the English has no "the year")، «328ھ/940ء» in the notes; months ذو القعدہ، ذو الحجہ (not ذی)، جمادی
+  الآخرہ، ربیع الآخر؛ pages «ص 54»، «ص 333–334»، entries «اندراج 21»؛ in the notes «حاشیے کا عنوان» for every margin
+  heading (not حاشیے کی سرخی or حاشیے میں عنوان)، «جیسا چھپا ہے» (as printed)، «جیسا چھپا ہے ویسا نقل کیا گیا»
+  (transcribed as printed; also ویسا رکھا / لکھا گیا)، «X پڑھا گیا» (read X)، «بعینہ» (sic)، «طباعتی غلطی» (misprint)،
+  فہرست (the index)، «طبع شدہ نسخے کی فہرست» (the print's index)، «ترجمہ» (the English)، «دائرۃ المعارف میں ان کا
+  صفحہ» (his page in the encyclopedia; not عالم کا صفحہ)، «وفات:» (died:) with «اندراج میں مذکور نہیں»، «جیسا کہ اندراج دیتا ہے»، «عموماً … بتائی جاتی ہے» (usually given
+  as; not عام طور پر)، «مقام:» (place:)؛ no working words in a note (the plan, the lead, the id, a field: «وفات کا خانہ»
+  above is no longer used; "the death year here" is «یہاں سنِ وفات»)؛ the Qurʾān in «…» with its reference after it,
+  «(آلِ عمران 3:92)»، in the notes «النجم 53:50»، words the English gives only in transliteration in Arabic script, vocalised,
+  without ﴿﴾؛ quotations «…», inside them ‹…›، and in the notes a quoted rendering in «…»؛ کتابِ سیبویہ for "the Book of
+  Sībawayh" and الکتاب for "the Book" (not «سیبویہ کی الکتاب»)؛ names as the scholar pages write them, without the
+  article except in kunyas and compounds (ابو الحسن، عبد الرحمٰن) and in ہارون الرشید (رشید alone)؛ ابنِ where "Ibn X" is
+  the man's known name, also inside a full name (ابو بکر محمد بن حسن ابنِ درید ازدی، ابو الحسین ابنِ منادی)، بن in a
+  genealogy؛ معنی, as the rest of the Urdu site writes it (not معنیٰ).
