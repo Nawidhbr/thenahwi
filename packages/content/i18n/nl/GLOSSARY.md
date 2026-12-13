@@ -10,7 +10,8 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
 
 - Voor Nederlandse en Vlaamse moslimstudenten en lezers van islamstudies: helder, gewoon Nederlands, korte zinnen,
   actieve vorm. In de interface "je" (zoals een moderne Nederlandse site); in de lessen onpersoonlijk of "we", en "je"
-  waar het Engels de lezer aanspreekt. Nooit "u".
+  waar het Engels de lezer aanspreekt. Nooit "u" tegen de lezer; mensen in de verhalen spreken elkaar wel aan met "u"
+  (zie Keuzes, 2026-12-13).
 - **De Arabische vakterm leidt.** Waar het Engels een getranslitereerde term schrijft (fāʿil, mubtadaʾ, khabar, iʿrāb,
   rafʿ, maṣdar, muḍāriʿ, bāb, ḥāl, tamyīz, iḍāfa), schrijft het Nederlands dezelfde term, zonder tekens:
   fa'il, mubtada', khabar, i'rab, raf', masdar, mudari', bab, hal, tamyiz, idafa. Waar het Engels een Engels woord
@@ -420,10 +421,10 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
   of al-Mansur = "de Stad van al-Mansur"; the repeater (mustamli) = "de herhaler (mustamli)"; tutor = "leermeester";
   the author says = "De auteur zegt"; Oman, Samarkand, Tiberias, Damascus, Mosul, Merv, Herat. Een boektitel die het
   Engels als omschrijving geeft, wordt vertaald (De zeldzame woorden van de hadith; De vorming van de secretarissen
-  (Adab al-kuttab)). Mensen spreken elkaar aan met "je", ook een kalief of emir (zoals Ziyad in het lemma van Abu
-  al-Aswad); God in gebed en Koran met "U", "Uw". Directe rede tussen “…” waar het Engels aanhalingstekens zet,
-  daarbinnen ‘…’. In de noten: as printed = "zoals gedrukt", the margin heading = "het kopje in de marge", died: not
-  in the entry = "Sterfjaar: niet in het lemma", the English (onze vertaling) = "de vertaling", misprint =
+  (Adab al-kuttab)). Mensen spreken elkaar aan met "u" en "uw", ook een kalief of emir en ook tegen een groep (zie
+  Keuzes, 2026-12-13); God in gebed en Koran met "U", "Uw". Directe rede tussen “…” waar het Engels aanhalingstekens
+  zet, daarbinnen ‘…’. In de noten: as printed = "zoals gedrukt", the margin heading = "het kopje in de marge", died:
+  not in the entry = "Sterfjaar: niet in het lemma", the English (onze vertaling) = "de vertaling", misprint =
   "drukfout", a reader's note = "een lezersnotitie".
 - **Nuzhat al-alibba', inleiding en lemma's 3–33** (2026-12-06, tabaqatvertaler nl-1; verder als nl-2 hierboven):
   As for X = "Wat X betreft:"; it is related = "er wordt overgeleverd", it is reported = "er wordt bericht"; took
@@ -475,3 +476,85 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
   "gevocaliseerd als X"; ours = "van ons"; the English = "de vertaling", the English name = "de naam van het lemma";
   the death year here = "het sterfjaar hier"; died: = "Sterfjaar:" als eigen zin ("Sterfjaar: 285/898 zoals het lemma
   het geeft", "Sterfjaar: niet in het lemma; gewoonlijk opgegeven als 177/793").
+- **Aanspreken: "u", niet "je"; rechtsgeleerde, niet jurist** (2026-12-13, besluit van de eigenaar; waar een bullet
+  hierboven iets anders zegt, geldt deze): in de tabaqat, op de pagina's van de geleerden, in de artikelen en in de
+  verhalen spreken mensen elkaar aan met "u" en "uw": kaliefen, emirs, leraren, leerlingen, een vader zijn zoon, een
+  dichter zijn geliefde, iedereen, en ook wat in een gedicht wordt aangesproken (een hart, een put, een wind). Ook
+  tegen een groep "u", met het werkwoord in het enkelvoud ("u bent", "u liegt", "hebt u", "wilt u", "gaat u", "kent
+  u"); "jullie" alleen waar een menigte bedoeld is en "u" onduidelijk zou zijn; "u beiden" waar twee bedoeld zijn.
+  Wederkerend "zich" ("u vergist zich", "herinnert u zich"), in de gebiedende wijs "u" ("haast u", "wend u af",
+  "verneder u"); "jezelf" wordt "uzelf"; "tot uw dienst", "wee u", "vrede zij met u". God blijft "U", "Uw" met
+  hoofdletter. In de tabaqat krijgen ook de auteur die zijn lezer aanspreekt ("Weet, moge God u ... sterken") en de
+  Koran die mensen aanspreekt ("Ben Ik niet uw Heer?") "u". Onpersoonlijk "je" ("dan zie je ...", "zoals je zegt") is
+  geen aanspreken: "men" of een passief. Dit geldt niet voor hoe de site de lezer aanspreekt (de interface en de
+  uitleg in de lessen houden "je", zie Stijl), en niet voor de vertaling van voorbeeldzinnen, paradigma's en
+  bewijsplaatsen in de lessen en de begrippen ("jij helpt", "jullie (mannen) helpen", "je vader" voor abuka): die
+  tonen persoon en getal van het Arabisch. Een faqih is "rechtsgeleerde" (mv. "rechtsgeleerden"), nooit "jurist"; fiqh
+  als vak = "de rechtsgeleerdheid" (niet "jurisprudentie"); law = "het recht".
+- **Encyclopedie: de 91 geleerden uit de Nuzha** (2026-12-13, encyclopedievertaler): naamvormen en termen zoals de
+  Nuzha in het Nederlands; mensen die in een verhaal worden aangesproken met "u" ("U wilt snel aan de top staan!",
+  "mogen uw handen stoffig worden"), God met "U"; de vertaling van een vorm ("jij (een vrouw) doet" voor taf'alina)
+  blijft zoals in de lessen. 'Alid = "'Alidisch", the 'Alids = "de 'Aliden", the Talibids = "de Talibiden"; Zaydi =
+  "Zaydiet"; Ghulam X = "de leerling van X"; chamberlain (hajib) = "kamerheer"; chief of police = "hoofd van de
+  politie"; the secretary's art = "de kunst van de secretaris", letter-writing = "het brievenschrijven", chancery prose
+  = "kanselarijproza"; glosses (hawashi) on = "glossen bij"; morphology = "de sarf"; the principles of jurisprudence =
+  "de grondbeginselen van de rechtsgeleerdheid", of law = "van het recht"; abrogating and abrogated verses =
+  "opheffende en opgeheven verzen"; the shortened and lengthened = "het verkorte en het verlengde"; the masculine and
+  feminine = "het mannelijke en het vrouwelijke"; anthropomorphists = "antropomorfisten"; the prayer-niche = "de
+  gebedsnis"; the Nizamiyya madrasa = "de Nizamiyya-madrasa"; the Flood / the Ark = "de zondvloed / de Ark";
+  parasangs = "parasangen"; Bab Harb, Bab al-Taq blijven namen. Plaatsen: Sicilië, Samarkand, Thamanin (bij Mosul).
+- **Bughyat al-wu'at, vermeldingen 501–624** (2026-12-13, tabaqatvertaler nl-5; verder als de Nuzha hierboven): de
+  vaste formules van de Bughya: X said: he was ... = "X zei: hij was ..."; I say: = "Ik zeg:"; Of his verse: / Among
+  his verse: = "Van zijn verzen:", And by him: / And of it: = "En van hem:" / "En daarvan:", He has these lines: = "Van
+  hem zijn deze regels:"; His works: / Among his works: = "Zijn werken:" / "Van zijn werken:"; He died in Safar 718 =
+  "Hij stierf in Safar 718", on the eve of Friday = "in de nacht voor vrijdag", at the age of forty = "op
+  veertigjarige leeftijd", he was alive in 679 = "hij was in 679 in leven"; He is mentioned in Jam' al-jawami' =
+  "Hij wordt genoemd in Jam' al-jawami'", the Greater Tabaqat = "de Grotere Tabaqat". kept close to (lazama) =
+  "volgde trouw"; recited the Qur'an to = "las de Koran bij"; gave him licence = "gaf hem een ijaza"; a long reach in
+  = "een groot bereik in"; a Qur'an reader of exact recitation = "Koranlezer met een nauwkeurige recitatie";
+  traditionist = "hadithgeleerde", hadith master = "hadithmeester"; prosodist = "kenner van de metriek"; legal theory
+  = "de grondbeginselen van het recht", the two principles (usul) = "de twee grondslagen" ("de twee usul" waar het
+  Engels usul schrijft); Qur'anic exegesis = "de Koranexegese"; the Pilgrimage = "de bedevaart"; repetitor =
+  "repetitor", repeater = "herhaler"; the Shaykh X = "de shaykh X"; the Shafi'i = "de Shafi'iet"; a class (tabaqa)
+  of al-Zubaydi = "klasse"; the Inspector of the Army = "de Inspecteur van het Leger". In de noten: written as
+  printed / written so = "zoals gedrukt geschreven" / "zo geschreven"; read X = "gelezen als X"; doubtful =
+  "twijfelachtig"; vocalisation uncertain = "de vocalisatie is onzeker"; transcribed as printed = "zoals gedrukt
+  overgenomen". Plaatsnamen zonder ó en á: Cordoba, Malaga, Moron; é blijft (Jaén, Vélez, Évora).
+- **Bughyat al-wu'at, vermeldingen 239–351** (2026-12-13, tabaqatvertaler nl-b3; verder als de Nuzha hierboven): X
+  said: = "X zei:", X said in his History of Y: = "X zei in zijn Geschiedenis van Y:", The History of Granada says: =
+  "De Geschiedenis van Granada zegt:", the Greater Tabaqat = "de Grote Tabaqat"; Of his poetry: = "Uit zijn poëzie:",
+  He has these verses / lines: = "Van hem zijn deze verzen / regels:"; I say: = "Ik zeg:"; End of quotation. = "Einde
+  van het citaat."; We have given his hadith with its chain in ... = "Wij hebben zijn hadith met de keten gegeven in
+  ..."; He died on Saturday, 24 Rabi' II 303 = "Hij stierf op zaterdag 24 Rabi' II 303", with twelve nights of X left
+  = "toen er nog twaalf nachten van X over waren", on the eve of Friday = "op de vooravond van vrijdag", in mid-X =
+  "half X", around / shortly after 530 = "rond / kort na 530". hadith master (hafiz) = "de hafiz" (mv. "hafizen"); the
+  very learned ('allama) = "de zeer geleerde"; chief judge = "opperrechter"; Qur'an commentator / commentary =
+  "Korancommentator / Korancommentaar", tafsir als vak = "de Koranuitleg"; legal theory / a legal theorist = "de
+  grondslagen van het recht / kenner van de grondslagen van het recht" (grondslagen, zoals de Nuzha), the two
+  principles = "de twee grondslagen"; disputed questions (khilaf) = "de meningsverschillen (in het recht)"; gave a
+  licence = "gaf een ijaza"; gave legal opinions = "gaf juridische adviezen", waar het Engels fatwa schrijft
+  "fatwa's"; kept close to = "bleef voortdurend bij"; attended (een leraar) = "wiens lessen hij volgde"; profited by =
+  "had baat bij"; held a chair = "bekleedde een leerstoel"; deputised = "trad op als plaatsvervanger"; lived as a
+  sojourner (mujawir) = "verbleef als vrome gast"; in the hand of X = "in het handschrift van X", a fine hand = "een
+  fraaie hand"; manliness (muruwwa) = "mannelijke deugd"; inflection = "de i'rab"; a debater / dialectician = "debater
+  / dialecticus"; a Shafi'i, a Shi'ite, a Mu'tazili = "Shafi'iet, sjiiet, Mu'taziliet"; Sufism / a Sufi = "het
+  soefisme / soefi"; the endowments = "de vrome stichtingen"; the weak (mensen) = "de machtelozen" ("zwak" blijft
+  gereserveerd); de gebeden: dageraadsgebed, namiddaggebed ('asr), zonsondergangsgebed, nachtgebed. In de noten:
+  printed in figures and kept so = "in cijfers gedrukt en zo behouden"; the vowels of X are ours = "de vocalisatie van
+  X is van ons"; written so = "zo geschreven"; evidently a misprint for X, which the English follows = "kennelijk een
+  drukfout voor X, die de vertaling volgt"; the heading = "de kop"; the sense is = "de zin is"; two dotted zays / an
+  undotted ra' = "twee gepunte zay's / een ongepunte ra'". Plaatsen: Merv al-Shahijan, Malaga, Almeria, Jaén, Murcia,
+  Ceuta, Algeciras, Jerez, Arcos, Elvira, Meknes, Fez, Tlemcen, Sfax, Nefta, Tozeur, Sivas, Damietta, Valencia,
+  Tripoli, de Rots van Gibraltar; Cham, Noach, Mozes, Abraham.
+- **Bughyat al-wu'at, vermeldingen 1–130** (2026-12-13, tabaqatvertaler nl-1; verder als nl-5 hierboven, met
+  hoofdletter na "zei:" zoals de Nuzha): took the chair to teach = "nam de leerstoel in om ... te onderwijzen", sat to
+  teach = "ging zitten om te onderwijzen", profited from him = "had baat bij hem", was trained by him = "werd door hem
+  gevormd"; the Qur'an readings = "de leeswijzen van de Koran"; the two sciences of principles = "de twee
+  wetenschappen van de grondslagen", the principles of religion = "de grondslagen van de godsdienst"; the disputed
+  questions = "de geschilpunten"; legal answers = "rechtsadviezen"; judge / chief judge = "rechter / opperrechter",
+  the judgeship = "het rechterschap"; the court of complaints (mazalim) = "het hof van klachten"; creed =
+  "geloofsleer"; scrupulous(ness) (wara') = "gewetensvol(heid)"; resident of (mujawir) = "verblijvend in / bij"; the
+  Two Sanctuaries = "de Twee Heiligdommen"; Mecca the Ennobled = "Mekka de Geëerde"; the Companion = "de Metgezel", a
+  companion (sahib) = "gezel"; the 'Ubaydid = "de 'Ubaydide"; the Qarmatis = "de Qarmaten"; the Tatars = "de
+  Tataren". In de noten: the print's heading = "het kopje van de druk"; vowels of X are ours = "de vocalisatie van X
+  is van ons"; in the scan = "in de scan".

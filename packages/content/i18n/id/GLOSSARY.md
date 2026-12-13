@@ -476,3 +476,14 @@ keep that file in step with this list. The layout follows the English source lis
   in every part: Zakariyya (Abu Zakariyya al-Farra', Abu Zakariyya at-Tibrizi, al-Mu'afa bin Zakariyya), 'Aisyah (Ibnu
   'Aisyah), Ibnu Babasyadz, Nifthawaih, Ibnusy Syajari; masa Jahiliah. Working remarks of the English (the plan, field
   names, ids) are never translated.
+- Scholars' pages, the 91 grammarians of the Nuzha added 2026-12-06 (2026-12-13, people translator): the short names
+  of the two books in running text = Nuzhah and Bughyah (“kedua kitab itu” for “both books”); a print's margin
+  heading = “judul di pinggir halaman”; places: Sicily = Sisilia, Ghazna, Gharsistan, Tsamanin (dekat Mosul),
+  an-Nahrawan, al-Anbar, 'Ukbara, Khawaf, Burujird, Ghundijan, Astarabad, Gaza, Tiberias. Names: Sibth al-Khayyath and
+  Sibth (for the by-name; “cucu … dari pihak putrinya” where the text explains it), Ibnu Barhan (the pages follow the
+  English Barhān; the Nuzha's translation reads Burhan), Ibnu Abid Dunya, Ibnuts Tsallaj, Ibnus Saqathi, Ghulam
+  Tsa'lab, Ghulam Nifthawaih, Ibnul Wasysya', Abu 'Ushaidah, Abun Nada. Words: free will (qadar) = “paham qadar
+  (kebebasan kehendak manusia)”; doctrine of justice = paham 'adl; anthropomorphists = kaum musyabbihah; elegy = syair
+  ratapan; preacher = penceramah; orator = khatib; the secretary's art = seni kitabah (kepenulisan); chamberlain =
+  hajib (pengurus istana); parasang = farsakh; a school for the common people = maktab untuk orang awam; the Palace
+  Mosque = Masjid Istana; alphabetical order = urutan huruf hijaiyah; Qur'an references bare, “dalam QS 12:80”.

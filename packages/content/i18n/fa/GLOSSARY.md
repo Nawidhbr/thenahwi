@@ -425,3 +425,18 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
   جعفر ابن درستویه، محمّد بن احمد ابن کیسان); «ابی» and «بنی» before a name with a space (ابی طالب، بنی هاشم);
   اصفهانی, not اصبهانی; مقرئ; Burdhuwayh = برذویه wherever the same man is meant; آن‌ها / این‌ها with the non-joiner; the
   izafe kasra only as a reading aid, where a translator put it.
+
+## Scholars from the Nuzha (91 new people pages, added by their translator, 13 December 2026)
+
+- The two sources by short name: the Nuzha = نزهه, the Bughya = بغیه (full titles: نزهة الألبّاء، بغیة الوعاة); both
+  books = «هر دو کتاب»; neither book = «هیچ‌یک از دو کتاب»; the print = چاپ («چاپِ نزهه»); quoted in / by = «به نقلِ
+  بغیه / سیوطی»; after Yāqūt = «به پیرویِ یاقوت»; this site's translation of the Nuzha = «ترجمهٔ این سایت از نزهه».
+- Roles: Qurʾān teacher (muqriʾ) = مقرئ; tutor = معلّم; boon companion = ندیم; chamberlain = حاجب (gloss «پرده‌دار»);
+  secretary (kātib) = کاتب, secretaries as a class = دبیران; the blind (ḍarīr) = ضریر / نابینا; teller of reports =
+  اخباری; weak (in ḥadīth criticism) = ضعیف; daughter's son = دخترزاده; sister's son = خواهرزاده; great-grandson = نتیجه.
+- A vowel the English uses to tell two forms apart is described, not written as a single ḥaraka in Persian («با فتحهٔ
+  با»، «با کسرهٔ قاف»), since the checks read a lone ḥaraka as Arabic; Arabic the English gives only in transliteration
+  is vocalised Arabic in « » («تَفْعَلِينَ»، «سَدَاد»).
+- Places: Burūjird = بروجرد; Gaza = غزّه; Ghazna = غزنه; Ghundijān = غندجان; India = هند; Khawāf = خواف; Sicily = صقلیّه;
+  Thamānīn (near Mosul) = «ثمانین (نزدیکِ موصل)»; al-Nahrawān = نهروان; “after” in a death date = «پس از» (پس از
+  428/1036–37). TDV = «دانشنامهٔ اسلامیِ دیانتِ ترکیه».

@@ -414,3 +414,10 @@ list when it is made. The layout follows the English source list, `packages/cont
   de mort : » (« date de mort : » after a semicolon), "not in the entry" « non indiquée dans la notice », "usually
   given as" « d'ordinaire donnée en / vers », "as the entry gives it" « comme la notice la donne », "his page in the
   encyclopedia" « sa page dans l'encyclopédie ».
+- Savants, the 91 pages from the Nuzha (13 December 2026, people translator): « la Nuzha », « la Bughya », "both books"
+  « les deux livres », "has no entry on him" « ne lui consacre pas de notice », "the Nuzha's print" « l'édition de la
+  Nuzha », "this site's translation of the Nuzha" « la traduction de la Nuzha sur ce site », "margin heading" « titre
+  marginal »; the battle-days of the Arabs « les journées de combat des Arabes »; a written letter « missive » (« lettre »
+  is the letter of the alphabet, Rasāʾil « épîtres »); a proof-verse (shāhid) « vers-témoin »; the imperfect, where the
+  English says it, « le mudâri' » (not « inaccompli »); maqṣūr / mamdūd as a book's subject « les noms terminés par un
+  alif bref et par un alif long »; ʿAbbāsid « abbasside »; a ḥadīth transmitter judged weak « peu solide ».

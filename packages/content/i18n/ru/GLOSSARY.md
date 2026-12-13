@@ -410,3 +410,20 @@ follows the English source list, `packages/content/i18n/GLOSSARY.md`.
   «обычно указывают (ок.) N», "no date is usually given" «обычно дата не приводится», "N as the entry gives it / gives
   it first / prefers" «N, как даёт статья / как статья даёт сначала / как предпочитает статья». No working remarks
   (plan, status, lead, ids, field names) in a note, even where the English still has one.
+- Encyclopedia, the 91 scholar pages of the Nuzha's grammarians (13 December 2026, following the encyclopedia bullet
+  above): the two sources «Нузхат» and «Бугят» («обе книги», «ни одна из двух книг»; "the Bughya's print" «издание
+  „Бугят“», "the Nuzha's margin heading" «заголовок на полях „Нузхат“», "its English on this site" «её перевод на этом
+  сайте»); ʿAlid «Алид», the Ṭālibids «Талибиды», Daylamī «дейлемского происхождения»; "tutor" «наставник»,
+  "secretary" (kātib) «секретарь», "chamberlain" (al-Ḥājib) «камергер», "freedwoman" «вольноотпущенница», "slave-girl"
+  «невольница»; "the ḥadīth critics" «знатоки хадиса», ḍaʿīf there «слабый»; "genealogist" «знаток генеалогий»,
+  "philologist" «филолог»; "the Qurʾān readings" «чтения Корана», "the variant readings" «разночтения», "irregular"
+  readings «отклоняющиеся (шазз)», "against the consensus" «вопреки единогласию»; "high chains" «высокие иснады»;
+  "glosses" «глоссы»; "the shares of inheritance" «доли наследства»; the imperfect «мудари», the first and fourth form
+  «I и IV порода (ифъаль)», "accusative by specification" «в насбе по выделению (ихтисас)»; the letters named «я», «та»,
+  «зай», «ра», and ḥāʾ / khāʾ «ха без точки» / «ха с точкой», since «ха» falls together; months declined where Russian
+  declines them («в шаабане», «джумады аль-уля», «раби аль-ахира»), «зу-ль-хиджа», «зу-ль-када» undeclined. Names: Ибн
+  Бархан on the pages, as the English (the Nuzha's translation keeps Бурхан, as its English), Бурзувейх / Барзавейх,
+  Ибн Дуруставейх, Себуктегин, Ибн аль-Араби (Ibn al-Aʿrābī) beside аль-Араби «Бедуин» (al-Aʿrābī); the family of
+  al-Yazīdī «семья аль-Язиди» (not «Язидиды», which reads as the Yazidis); the caliphs al-Rāḍī «ар-Ради» and al-Muktafī /
+  al-Muqtafī «аль-Муктафи» fall together with others in Cyrillic, and «в халифат …» or the date keeps them apart. Places:
+  Боруджерд, Газа, Газна, Гундиджан, Индия, Хаваф, Сицилия, Саманин (близ Мосула), Нахраван.

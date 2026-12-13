@@ -429,3 +429,27 @@ file in step with this list. The layout follows the English source list, `packag
   “harekelenmiştir”); “baskıdaki gibidir”, “fihrist”, “el yazısı kenar notları”; “the English” “çevirimiz”, “the
   English name” “maddenin adı”, “his page in the encyclopedia” “ansiklopedideki sayfası”; no working remarks (files,
   fields, plans, renumbering) in a note.
+
+## Choices added for the 91 Nuzha scholars' pages (people, 13 December 2026)
+
+- The two ṭabaqāt books in short on the people pages: “Nüzhe” and “Buğye” (as the interface's “Nüzhe {n}”): Nüzhe'de,
+  Nüzhe'nin baskısı, Nüzhe'nin kenar başlığı / kenar notu, Buğye'nin başlığı; the full titles stay Nüzhetü'l-elibba
+  and Buğyetü'l-vuat. “this site's reading” “bu sitenin” (“harekeleri bu sitenindir”, “bu sitenin çevirisi … diye
+  okur”).
+- Ibn Barhān “İbn Berhan” on the people pages (the English follows the Bughya's Barhān); the Nuzha's translation
+  keeps its Bürhan. Others as TDV: Süyuti, Safedi, Tenuhi, Hatib el-Bağdadi, Hatib et-Tebrizi, Cevaliki, Sem'ani /
+  İbnü's-Sem'ani, Silefi, İbnü'n-Neccar, Merzübani, Darekutni, Ebiverdi, Sealibi, Tevhidi, İbn Hallikan,
+  İbnü'l-Cevzi, Cahiz, İbn Makula, Sıbtu'l-Hayyat, Gulamü Sa'leb, Cahcah, Niftaveyh; caliphs Mansur, Mehdi, Reşid.
+- ʿAlid “Alevi” (“Zeyd b. Ali'nin soyundan gelen Alevi”), the Ṭālibids “Talibiler”, ʿAbbāsid “Abbasi”; the House of
+  Books “Darü'l-kütüb (Kitaplar Evi)”; a boon companion “nedim”; a chamberlain “hacib”; a secretary “katip”; the
+  chief of police “emniyet amiri (sahibü'ş-şurta)”; a freedwoman “azatlı”; free will (qadar) “hür irade (kader)
+  görüşü”; the anthropomorphists “müşebbihe”; the Muʿtazila's justice “adl”; mājin khalīʿ “macin hali'”; ṣāḥib samar
+  “sahibü's-semer”; a hidden pronoun “müstetir zamir”; the dual “tesniye”; “in alphabetical order” “alfabe sırasına
+  göre”; a leaf “varak”; a parasang “fersah”; the booksellers' market “sahaflar çarşısı”.
+- Dates in `died`/`born`: “yaklaşık 170/786”, “428/1036–37'den sonra”, “226/841 veya 276/889”; a weekday after the
+  date (“7 Muharrem 405/1014 salı günü”), “the eve of Sunday” “pazar gecesi”, “with one night of the month left”
+  “… bitmesine bir gece kala”.
+- Places (`places`): Sicilya, Gazne, Hindistan, Herat, Belh, Gazze, Esterabad, Havaf, Burucird, Gundecan, Ukbera,
+  Nehrevan, Taberiye, “Semanin (Musul yakınında)”, “İsferayin (Horasan)”; in the text also Garcistan, Mervürrud,
+  Rusafa, Babü't-Tak, Muharrim, Şunizi mezarlığı, Saray Camii.
+- Letters spelled out: “ze ile”, “re ile”, “noktasız re”, “(noktasız ha ile)”, “cim, hı, cim, hı”.

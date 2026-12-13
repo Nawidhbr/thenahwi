@@ -409,3 +409,12 @@ with this list. The concepts and their order follow the English source list, `pa
   article except in kunyas and compounds (ابو الحسن، عبد الرحمٰن) and in ہارون الرشید (رشید alone)؛ ابنِ where "Ibn X" is
   the man's known name, also inside a full name (ابو بکر محمد بن حسن ابنِ درید ازدی، ابو الحسین ابنِ منادی)، بن in a
   genealogy؛ معنی, as the rest of the Urdu site writes it (not معنیٰ).
+- The 91 scholar pages of the Nuzha's grammarians (people translator, 13 December 2026): the two books by their full titles,
+  نزہۃ الالباء and بغیۃ الوعاۃ (not نزہہ / بغیہ)؛ "both books" دونوں کتابیں، "neither book" دونوں میں سے کوئی کتاب؛ "X,
+  quoted by al-Suyūṭī" «X، جن کا قول سیوطی نقل کرتے ہیں»، "al-Suyūṭī, after Yāqūt" «سیوطی، یاقوت کے حوالے سے»؛ "the year
+  of death" سنِ وفات؛ "this site's translation of the Nuzha" اس سائٹ کا نزہۃ الالباء کا ترجمہ؛ daughter's son نواسا،
+  great-grandson پڑپوتا؛ chamberlain حاجب؛ caliphs as «خلیفہ قادر باللہ»، «… کی خلافت میں»؛ the law of inheritance
+  علمِ فرائض؛ free will (qadar) قدر؛ the anthropomorphists مجسمہ؛ objectionable traditions منکر روایات؛ parasang فرسخ؛
+  the Ṭālibids طالبیین؛ a "parsing" of a verse ترکیب؛ the TDV دیانت اسلامی انسائیکلوپیڈیا (without "(TDV)")؛ a title with
+  al-aʿrāb (Bedouins) keeps the hamza (الأعراب) so it is not read as اعراب؛ a number whose Urdu word is ambiguous
+  (بہتر = 72 / "better") in digits.

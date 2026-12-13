@@ -353,3 +353,10 @@ column "Persian of the books" gives the word of the Persian primers that each Ar
 - Level 0 (6 December 2026, interface translator): the stage Introduction «التَّمْهِيدُ» («المستوى 0 · التَّمْهِيد»; in
   prose «المبادئ»، وهي التمهيد (المستوى 0)); “Before the madrasa” «قَبْلَ مَسَالِكِ المَدَارِسِ», not «قبل المدرسة», which
   reads as pre-school. The stage Foundations «الأُسُسُ» above is no longer used; «المُقَدِّمَةُ» stays a book's introduction.
+- People of the Nuzha (13 December 2026, ar encyclopedia translator, the 91 pages added on 6 December): the two books
+  «النزهة» and «البغية» (unvocalised, in «»), together «الكتابان»; Ibn al-Anbārī / al-Suyūṭī by name; a book's print
+  «طبعة "النزهة"»، its margin heading «عنوان الهامش»، its text «المتن»؛ "after / quoted by Yāqūt" «نقلًا عن ياقوت» / «فيما
+  ينقله السيوطي»؛ "this site's translation of the Nuzha" «ترجمة هذا الموقع لـ"النزهة"»؛ undotted / dotted letters «إعجام
+  الحروف»، «براء غير معجمة»؛ House of Books (Baghdad) «دار الكتب»؛ tutor «مؤدب»؛ secretary's art «صناعة الكتابة»؛
+  ṭaylasān «الطيلسان»؛ the doctrine of free will «القول بالقدر»؛ the Muʿtazila's ʿadl «القول بالعدل»؛ verses quoted in «» only
+  as the Nuzha or the Bughya vocalise them (otherwise told in words).
