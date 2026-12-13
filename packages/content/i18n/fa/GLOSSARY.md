@@ -544,3 +544,37 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
 - Places of the Bughya by their Arabic names: جزیرهٔ خضرا (Algeciras)، جزیرهٔ شقر (Alzira)، بطلیوس، بسطه، باجه (both Beja
   and Béja)، البیره، اصطبونه، وادی‌الحجاره، شذونه، مورور، باغه (Priego)، قیجاطه، شقوره، میورقه، منورقه، لارده، لبله،
   شنترین، یابره، طرطوشه، تطیله، اشونه، لوشه، لورقه، استجه، بلّش مالقه، قصر کبیر، لارنده، صعید، صعده، اربل.
+
+## The ṭabaqāt: Bughyat al-wuʿāt, the conventions of the whole book (harmonised across the sixteen parts, 13 December 2026)
+
+- **One hand for the whole book** (these settle where the Bughya bullets above differ; the Nuzha's forms hold where
+  nothing is said): an entry opens with the name as the English gives it, never «و امّا»; X said = «X گفت:» (says =
+  «می‌گوید:»); took from = «از … فرا گرفت»; related from = «از … روایت کرد»; read with = «نزد … خواند»; Of / Among
+  his verse = «از شعر اوست:», his works / books = «از آثار / کتاب‌های اوست:»; I say = «می‌گویم:»; End of the quotation
+  = «پایان نقل.»; on the eve of Friday = «در شب جمعه»; or, it is said, = «یا به قولی» (it is also said = «و نیز
+  گفته‌اند»); kept close to = «ملازم … شد»; The History of Granada says = «تاریخ غرناطه می‌گوید:», the author of the
+  History of Granada said = «صاحب تاریخ غرناطه گفت:», as the English has the one or the other; a life = «شرح حال», not
+  زندگی‌نامه. Years: «در سال N درگذشت / زاده شد / زنده بود», «پس از / پیش از / حدود سال N»; the day of a month in
+  digits or in words as the English gives it («3 محرّم 308»، «سیزدهم رجب»); ذوالقعده، ذوالحجّه, as the Nuzha. Blessings
+  as the Nuzha («رضی الله تعالی عنه» where the English has “God Most High”); the Qurʾān «[قرآن 95:1]». Titles keep the
+  article their Arabic has, also before their author (الصحاحِ جوهری، الکافیهٔ ابن حاجب، المغنیِ ابن هشام، الکتابِ سیبویه،
+  التذکرهٔ خود), الفیّه excepted, and titles without one stay so (مغنی اللبیب، تلخیص المفتاح); the Greater Ṭabaqāt =
+  «الطبقات الکبری»; “We have given his hadith / a hadith of his / a hadith through him with its chain in the Greater
+  Ṭabaqāt” = «حدیث او را / حدیثی از او را / حدیثی را از طریق او با سندش در الطبقات الکبری آورده‌ایم»; with his chain =
+  «با سندش». Terms: legal theory = «اصول فقه» (legal theorist = اصولی); the two principles = «دو علم اصول» (the
+  English's bracket after it kept); disputed questions = «مسائل خلاف» (legal disagreement = خلاف); hadith master and
+  ḥāfiẓ = «حافظ»; renunciation (zuhd) = «زهد»; the rational sciences = «علوم عقلی»; the sciences of the ancients = «علوم
+  اوایل»; the Feast of Breaking the Fast = «عید فطر»; notary witness = «شاهد عادل»; مقرئ for المقرئ and قاری for القارئ, by
+  the Arabic. Isnāds: «X به ما / به من آگاهی داد» for أخبرنا، أنا، أنبأنا and «X برای ما / برایم روایت کرد» for حدثنا،
+  ثنا; as I read to him = «و من بر او می‌خواندم». After a kunya, «ابن» before the name the man is known by, a family
+  name or a laqab (ابوبکر ابن عربی، ابوجعفر ابن زبیر، ابوعلی ابن ابی الاحوص), «بن» before his father's personal name
+  (ابوعمرو بن علاء، ابوبکر بن عیّاش), and a people page's own form wins (ابوالحسین بن عبدالوارث); names otherwise as the
+  people pages write them (صاحب بن عبّاد، ابوحنیفهٔ دینوری). Places, one form each: صقلّیه (صقلّی)، یابره، جزیرهٔ خضرا،
+  مغرب، بیت‌المقدس، المریّه، مراکش، اسکندریه، مهدیه، حماه، شاطبه (Játiva)، افریقیه (Ifrīqiya) and آفریقا (Africa); a
+  modern name the English adds stays in brackets («یابره (اوورا)»). Barzawayh = برزویه (no. 793 and the lists), but
+  برذویه in the hadiths, where the English has Bardhawayh. Notes: “The print has X” = «چاپ «X» دارد»; “read X” = «X
+  خوانده شد»; “written as printed” = «چنان‌که در چاپ آمده است نوشته شد», “written so” = «همین‌گونه نوشته شد»; “kept in
+  the Arabic” = «که در متن عربی نگه داشته شد» (نگه, not نگاه); “the vowels of X are ours / uncertain” = «حرکت‌های X از
+  ماست / نامطمئن است» (the vocalisation = حرکت‌گذاری); the print's footnote = «پانوشت چاپ», the corrector's =
+  «پانوشت مصحّح»; a line of verse = بیت, a line of the print = سطر; no. 27 = «شمارهٔ 27»; the year is left open = «سال
+  نامعیّن گذاشته شده است». The dash is « — ».

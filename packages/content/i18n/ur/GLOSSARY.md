@@ -445,3 +445,32 @@ with this list. The concepts and their order follow the English source list, `pa
   Shawwāl" «شوال … کے ختم ہونے سے آٹھ راتیں پہلے»؛ day and month «دس ذو القعدہ 607ھ کو»، Jumādā I جمادی الاولیٰ، Rabīʿ I ربیع
   الاول؛ "the print's heading" «طبع شدہ نسخے کا عنوان»؛ a word-play the English glosses keeps the Arabic word, vocalised, in the
   bracket («عشق (صَبَابَة)»، «جَبَّانَة»).
+- Bughyat al-wuʿāt, entries 239–351 (ṭabaqāt translator, part 3, 13 December 2026), with parts 1 and 2 above: "chief judge
+  (qāḍī al-jamāʿa)" of the Maghrib قاضی الجماعہ (قاضی القضاۃ stays the eastern title)؛ "the hadith master X" «حافظ X»؛ "the
+  latter" مؤخر الذکر؛ "the sense is يُقرئ, taught" «معنی يُقرئ کا ہے، یعنی … پڑھاتے تھے»؛ "the year is printed in figures, ٥٦٧,
+  and kept so" «سنہ ہندسوں میں، ٥٦٧، چھپا ہے اور ویسا ہی رکھا گیا»؛ places: جزیرۂ خضرا (Algeciras)، شریش (Jerez)، ارکش (Arcos)،
+  البیرہ (Elvira)، کتندہ (Cutanda)، مکناس (Meknes)، سفاقس، توزر، نفطہ، جبل الطارق؛ a ruler or patron in the singular
+  (عبد المؤمن نے …، ابنِ ماسی … بھیجا کرتا تھا)؛ a pun keeps the Arabic word, vocalised, in the bracket (حِمَام، فَخَّار، أَبْرَمْتَنَا).
+- Bughyat al-wuʿāt, entries 625–782 (ṭabaqāt translator, part 6, 13 December 2026), with parts 1–3 above: "the author of
+  al-Durar / al-Bulgha / the History of Granada said:" «الدرر / البلغہ / تاریخِ غرناطہ کے مصنف نے کہا:»؛ "the sciences of the
+  ancients" علومِ قدیمہ، "the sciences of the tongue" علومِ لسان؛ "deputy judge" نائب قاضی، "judge of the army" قاضیِ لشکر، "the
+  Hall of Justice" دار العدل، "headship" (of a college or Sufi house) مشیخت، "preached / the preachership" خطابت کی / خطابت، "the
+  inspectorate of markets (al-ḥisba)" «بازاروں کی نگرانی (الْحِسْبَة)»؛ "some say" «کچھ کہتے ہیں» / «کہا جاتا ہے»؛ "770-odd" «770ھ
+  سے کچھ اوپر»؛ his sister's son بھانجا، maternal grandfather نانا؛ a spelling aid «— نقطے والی خاء پر ضمہ، راء ساکن، پھر فاء کے
+  ساتھ —»؛ in the notes "vowels a guess" «حرکات قیاسی ہیں»، "doubtful" مشکوک؛ places: باجہ (Beja)، رندہ (Ronda)، منورقہ (Minorca)،
+  ارجبہ (اورخیوا) (Órgiva)، اندوجر (آندوخار) (Andújar)، وادی آش (گوادیکس) (Guadix)، کریمیا (the Crimea)؛ the Campeador کمپیادور.
+- Bughyat al-wuʿāt, entries 352–500 (ṭabaqāt translator, part 4, 13 December 2026), with parts 1–3 above: "dictation-taker",
+  "the repeater" (al-mustamlī) مستملی؛ "by general licence" «اجازتِ عامہ کے ذریعے»؛ "the proportioned script" خطِ منسوب؛
+  coded writing معمّا؛ the cooling screens خَیش؛ the waiting period of a slave girl استبرا؛ melancholy (al-sawdāʾ) سودا،
+  obsessive doubts وسوسے؛ "the hospital" شفاخانہ؛ headship of a college مشیخت؛ "the Mālikī / Ḥanafī station" (in the
+  Sanctuary) مصلّیٰ؛ "God Most High have mercy on him" «رحمہ اللہ تعالیٰ»، "be pleased with them" «رضی اللہ تعالیٰ عنہم»؛
+  "the eve of Saturday" «ہفتے کی شب» (as «جمعہ کی شب»)؛ a word the story turns on in Arabic script, vocalised (مَرْت، جَبَل،
+  قُطْرُب، خَطَائِطَ، كَيْفَمَا)؛ places: شذونہ (Medina Sidonia)، وادی الحجارہ (Guadalajara)، اصطبونہ (Estepona)، لاردہ
+  (Lleida)، اشبونہ (Lisbon)، بطلیوس (Badajoz)، فرغلیط، اوبنہ، بجایہ، الجزائر، طریف، قیساریہ، طرابلس (of Syria «شام کا طرابلس»).
+- Bughyat al-wuʿāt, entries 783–940 (ṭabaqāt translator, part 7, 13 December 2026), with parts 1–3 and 6 above: in the
+  notes "kept in the Arabic" «جو عربی میں رکھا گیا ہے»، "(for X)" «(X کی جگہ)»، "no. 920" «اندراج 920»؛ "quire(s)" کراسہ /
+  کراسے؛ "repeaters" (mustamlī) مستملی؛ "the declinable and the indeclinable" منصرف اور غیر منصرف؛ "the two Rabīʿs" دونوں ربیع؛
+  "the Palace Mosque" جامع القصر، "the Umayyad Mosque" جامع اموی، "the Mosque of Ibn Ṭūlūn" جامع ابنِ طولون؛ "litharge" مردار
+  سنگ؛ al-Shāfiʿī and Mālik as the Nuzha writes al-Shāfiʿī: امام شافعی، امام مالک؛ a sharīf in speech «شریف سید»؛ places:
+  الخلیل (Hebron)، وشقہ (Huesca)، لوشہ (Loja)، استجہ (Écija)، ابدہ (Úbeda)، بطلیوس (Badajoz)، ریہ (Rayya)، جزیرۂ طریف،
+  جزیرۂ شقر، قالی قلا.
