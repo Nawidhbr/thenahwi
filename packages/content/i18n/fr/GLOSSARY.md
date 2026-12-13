@@ -612,3 +612,46 @@ list when it is made. The layout follows the English source list, `packages/cont
   « Tâ' [ط] », « Hâ' [ه] »; in the notes "its footnote" « sa note » / « la note de l'édition », "shown by an ellipsis"
   « marqué par des points de suspension », "a blank in the original" « un blanc dans l'original », "read as two items"
   « lire comme deux éléments », "the key" (the word in brackets) « la clé ».
+- Ṭabaqāt, Bughyat al-wuʿāt, the whole book (13 December 2026, the sixteen parts evened out and merged; this bullet
+  decides wherever the Bughya bullets above differ, and the Nuzha bullets hold where it is silent): "X said:" citing
+  an authority « X a dit : » (« Yâqût a dit : », « Ibn Hajar a dit dans al-Durar : »), "X says:" « X dit : », speech
+  in a story in the passé simple (« Il lui dit : »); a capital where quoted speech opens after the colon, as the Nuzha
+  (« Yâqût a dit : Il était… », « Je dis : J'ai trouvé… »), not before an Arabic form (« Il dit : laysa… »); "took
+  from" « reçut de », "related from" « rapporta de », "transmitted from" « transmit de », "read with" « lut auprès de
+  »; "heard X" « entendit X », "heard from X" « entendit de X » (« d'Ibn Mâlik, d'Ibn 'Abd al-Dâ'im et d'autres »), "X
+  heard from him" « X entendit de lui », "heard hadith from X" « entendit des hadîths de X »; "Among his verse:" «
+  Parmi ses vers : », "Of his verse:" « De ses vers : », "Of his poetry:" « De sa poésie : », "He has these lines /
+  verses:" « On lui doit ces vers : », "His are these lines:" « De lui sont ces vers : », "And he has:", "And by
+  him:", "And of his:" « Et de lui : », "By him:" « De lui : », "And he has this:" « Et on lui doit ceci : », "He
+  wrote:" « Il écrivit : »; "I say:" « Je dis : »; "End of quotation." « Fin de la citation. »; "on the eve of" « la
+  veille du », "on the night of" « la nuit du »; "or, it is said," « ou, dit-on, », "or, some say," « ou, selon
+  certains, », "(some say X)" « (certains disent X) », "it is also said" « on dit aussi »; the blessings as the Nuzha,
+  and "blessed and exalted is He" « qu'Il soit béni et exalté », "God the Exalted" « Dieu le Très-Haut », "God knows
+  best" « Dieu est plus savant »; the Qurʾān « (Coran 2:255) »; titles with the article as the English has it ("the
+  Alfiyya" « l'Alfiyya », "al-Mufaṣṣal" « al-Mufassal », al-Âjurrûmiyya as the Style above); "the Greater Ṭabaqāt" «
+  les Grandes Tabaqât »; a ṭabaqa of a ṭabaqāt book « rang » (« le troisième rang des grammairiens d'al-Andalus », «
+  dans le rang d'al-Mubarrad »), never « classe » (reserved for the bâb), « génération » or « tabaqa », and
+  "generation" « génération »; a book "Classes of X" « Tabaqât de X » (« les Tabaqât des lecteurs du Coran ») — this
+  replaces the « classe » and « Fin de citation » of the part 9 bullet; legal theory, principles of law (uṣūl al-fiqh)
+  « les fondements du droit » (« habile dans les fondements du droit »), legal theorist « spécialiste des fondements
+  du droit »; disputed questions « questions controversées »; hadith master « maître du hadîth », the ḥāfiẓ « le hâfiz
+  », hadith scholar « savant du hadîth », traditionist « traditionniste »; hadîth, hadîths with the circumflex, as the
+  Nuzha; renunciation (zuhd) « renoncement », asceticism « ascèse »; the rational sciences « les sciences rationnelles
+  »; the Feast of Breaking the Fast « la fête de la Rupture du jeûne », of Sacrifice « la fête du Sacrifice »; "kept
+  close to" « s'attacha à »; "with its chain" « avec sa chaîne (de transmission) »; the Great Mosque « la Grande
+  Mosquée », a great mosque « la grande mosquée », a congregational mosque « la mosquée du vendredi »; months as the
+  English: Rabî' I, Rabî' II, Jumâdâ I, Jumâdâ II (not al-Awwal …), Ramadan, al-Muharram or Muharram as the English;
+  days in words where the English has words (« le premier Safar », « le douze de Dhû al-Hijja »), in figures where it
+  has figures (« le 13 Rajab 611 »); places one form each, as `places` and the encyclopedia: le Maghreb (al-Maghrib
+  only in titles), Évora, la Sicile, Dénia, Almeria, Jativa, Malaga, Moron, Andujar, Orgiva, Vélez-Malaga, Fustât
+  (Misr), Bursa, Béjaïa, Homs, Hama, Sanaa, Tikrit, Assiout, Mardin, Lérida, Merv, Ubeda, le Fayoum (Le Fayoum in
+  `places`); the letter headings of the kunyas « Lettre alif », « Lettre tâ' [ت] », « Lettre 'ayn » (this replaces «
+  Tâ' [ت] » of the part 16 bullet); names as the people pages (Ibn Barhân, Yahyâ ibn Ya'mur), and each entry's own
+  form where the English keeps two men apart (Ibn Abî Rakb, no. 934; Ibn Abî al-Rakb; Ibn Abî Rukab); book numbers «
+  n° 920 », « la notice n° 27 »; in the notes: "The print has X; read Y" « L'édition porte X ; lire Y » (the Bughya
+  writes « lire »; the Nuzha keeps its « lu »), "written as printed" « écrit tel qu'imprimé » (agreeing: « écrite
+  telle qu'imprimée »), "transcribed as printed" « transcrit tel qu'imprimé », "written so" « écrit ainsi », "kept so"
+  « conservé ainsi », "kept as printed" « conservé tel qu'imprimé », "kept in the Arabic" « conservé dans l'arabe »,
+  "Doubtful:" « Douteux : », "the vowels of X are ours" « les voyelles de X sont les nôtres », "the vocalisation of X
+  is ours" « la vocalisation de X est la nôtre », "uncertain" « incertain(es) », "a guess" « une conjecture »,
+  "Print's footnote:" « Note de bas de page de l'édition : », the corrector's footnote « la note du correcteur ».
