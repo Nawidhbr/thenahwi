@@ -641,3 +641,60 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
   jood". De vertaling van een aangehaalde werkwoordsvorm in een verhaal (tu'uzzuhum azzan, ‘jij zet hen sterk aan’)
   houdt "jij", zoals in de lessen; wie in het verhaal wordt aangesproken krijgt "u". In de noten: (no year entered) =
   "(geen jaar ingevuld)", the year of death entered = "het ingevulde sterfjaar".
+- **Bughyat al-wu'at, voorwoord, inleiding, slot, de zeven delen na de vermeldingen en de plaatsen** (2026-12-13,
+  tabaqatvertaler nl-16; verder als de Nuzha en de bullets hierboven): volume = "band" (mv. "banden"), a slim part
+  (juz') = "een dun deel", the draft = "de kladversie"; the generations (tabaqat) = "de generaties", the Greater Tabaqat
+  = "de Grote Tabaqat"; the proof-verses = "de bewijsverzen"; gloss = "glosse". De lijsten: several men = "meerdere
+  mannen", the best known is / are = "de bekendste is / de bekendsten zijn", of the earlier / later ones = "van de
+  vroegeren / de lateren", they come below = "zij volgen hieronder", given above under ba' = "hierboven vermeld onder
+  ba'", the author of / the commentator on al-X = "de auteur / de commentator van de X", in the diminutive = "in het
+  verkleinwoord", with a doubled / single ra' = "met een verdubbelde / enkele ra'", dotted / undotted = "gepunt /
+  ongepunt", vowelled with a = "met a gevocaliseerd", unvowelled = "klinkerloos", with a after the zay = "met a na de
+  zay", is several men (in de lijst van gelijk geschreven namen) = "betreft meerdere mannen"; waar alleen een lange
+  klinker twee namen scheidt: "al-Saghani [met lange a], ook al-Saghani genoemd". De hadiths: X told us / informed us
+  = "X vertelde ons / berichtte ons", by hearing = "bij wijze van horen", by licence = "bij wijze van ijaza", by
+  permission = "met toestemming", by reading = "bij wijze van voorlezen", as I read to him / as it was read to him
+  (while I listened) = "terwijl ik hem voorlas / terwijl het hem werd voorgelezen (en ik luisterde)", by word of mouth
+  = "mondeling", from his own mouth = "uit zijn eigen mond", in writing = "schriftelijk", dictating = "dicterend", by
+  handing over the book = "bij wijze van overhandiging van het boek", under his general licence = "krachtens zijn
+  algemene ijaza", being present as a child = "als kind aanwezig", (another chain:) / (change of chain) = "(een andere
+  keten:) / (wisseling van keten)", by the same chain to X = "met dezelfde keten tot X", two degrees higher / a higher
+  chain = "twee graden hoger / een hogere keten", handed down by grammarians at every link of its chain =
+  "bij elke schakel van zijn keten door grammatici overgeleverd", counted them off in my hand = "telde ze af op mijn
+  hand"; de woorden van de Profeet tussen «…» zoals het Engels; the Day of Resurrection = "de Dag der Opstanding", the
+  Fire = "het Vuur", Paradise = "het Paradijs", ablution = "de (rituele) wassing", the call to prayer = "de
+  gebedsoproep", may God honour his face = "moge God zijn gezicht eren", God (exalted is He) bless him and give him
+  peace = "moge God, verheven is Hij, hem zegenen en vrede schenken"; Gabriël, Abraham, Mozes, Aaron, Jona. In de noten:
+  a blank in the original = "een witte plek in het origineel", shown by an ellipsis = "weergegeven met een
+  beletselteken", the key (van een lijstitem) = "het trefwoord", runs the two items together = "laat de twee items in
+  elkaar overlopen". Plaatsen: Antiochië, Askelon, Tyrus, Mallorca, Menorca, Opper-Egypte, Syrië, Sevilla; Xàtiva en
+  Játiva = "Jativa".
+- **Bughyat al-wu'at, de zestien delen als één vertaling** (2026-12-13, harmonisatie nl; waar de Bughya-bullets
+  hierboven verschillen, geldt deze; verder als de Nuzha): na een dubbele punt die een uitspraak of een overlevering
+  opent een hoofdletter ("X zei: Hij was …", "Ik zeg: …", "X vertelde ons: Al-Asma'i …"), niet na "dat wil zeggen:",
+  in een opsomming van werken of voor een aangehaald Arabisch woord (Sibawayh zei: laysa …); X said: = "X zei:"; took
+  from = "nam over van"; related from = "leverde over van"; read with / recited the Qur'an to = "las (de Koran) bij";
+  kept close to = "bleef dicht bij" (zoals de Nuzha; niet "volgde trouw" of "bleef voortdurend bij"); Of / Among his
+  verse, poetry, poems: = "Van zijn verzen:" (niet "Uit / Van zijn poëzie", "Tot zijn verzen behoort"); Among his
+  works: = "Tot zijn werken behoren:", His works: = "Zijn werken:"; I say: = "Ik zeg:"; End of the quotation. = "Einde
+  van het citaat."; on the eve of = "in de nacht voor", the night of = "in de nacht van" (niet "op de vooravond van");
+  or, it is said, = "of, naar men zegt,"; with its chain = "met zijn keten"; the Greater Tabaqat = "de Grote Tabaqat";
+  legal theory = "de grondslagen van het recht", a legal theorist = "kenner van de grondslagen van het recht" (nooit
+  "grondbeginselen" of "rechtstheorie"); disputed questions = "de geschilpunten"; hadith master = "hadithmeester",
+  ḥāfiẓ = "hafiz", ook als titel ("de hafiz Ibn Hajar"); renunciation (zuhd) = "de ascese", zoals asceticism; the
+  rational sciences = "de rationele wetenschappen"; the Feast of Breaking the Fast = "het Feest van het Breken van het
+  Vasten"; the Pilgrimage = "de bedevaart"; mighty and majestic = "machtig en majesteitelijk is Hij"; Koran: "(Koran
+  2:187)", met haakjes zoals het Engels; shaykh midden in de zin met kleine letter ("de shaykh Taj al-Din", "shaykh
+  Sa'd al-Din"). Boektitels in de lopende tekst met "de" voor al- ("de auteur van de Durar", "zei in de Nudar", "een
+  commentaar op de Tashil", "genoemd in de Jam' al-jawami'"); na "genaamd", "heet", "noemde", "zijn boek" en in een
+  opsomming van werken staat de titel zoals het Engels hem noemt. Plaatsen: de Maghrib (Maghribijn, Maghribijns),
+  Évora, Jativa, Sicilië, Kairouan, Merv (Merv al-Rudh). Het gedachtestreepje is overal – met spaties (niet —). Namen
+  zoals het Engels en de personenpagina's ze schrijven, zonder tekens (Ibn Iyaz, Sa'd ibn Ahmad al-Bayyani, Abu 'Amr
+  ibn al-Hajib). In de noten: the print has / reads X; read Y = "De druk heeft X; gelezen als Y" (perhaps read =
+  "misschien te lezen als"); as printed = "zoals gedrukt"; written as printed = "zoals gedrukt geschreven"; kept in
+  the Arabic = "in het Arabisch behouden", kept = "behouden" (niet "aangehouden"); the vowels (of X) are ours /
+  doubtful / a guess = "de vocalisatie (van X) is van ons / twijfelachtig / een gissing"; Print's footnote: = "De
+  voetnoot van de druk:"; a blank = "een witte plek"; no. 27 = "nr. 27"; the year is left open = "het jaar blijft
+  open" ("geen jaar ingevuld" vervalt). De kopjes van de letters in de lijst van kunya's en bijnamen: "De alif", "De
+  ba'" … "De ya'", met "De ha' (de zware h)", "De zware ta'" en "De ha' (de lichte h)". Aanspreken: "u", God "U";
+  "jij" alleen in de vertaling van een aangehaalde werkwoordsvorm.

@@ -88,9 +88,12 @@ describe("a book in a language", () => {
   const bughya = getTabaqat().find((b) => b.id === "bughya")!;
   const nl = getTabaqatTranslation("nl", "nuzhat")!;
   const [id] = Object.keys(nl.entries);
-  // The Nuzha is translated whole into Dutch (6 December); an untranslated entry is taken from the Bughya.
-  const nlBughya = getTabaqatTranslation("nl", "bughya");
-  const untranslated = bughya.entries.find((e) => !nlBughya?.entries[e.id])!;
+  // The Nuzha is translated whole into Dutch (6 December), and the Bughya one language at a time since 13 December:
+  // an untranslated entry is taken from the Bughya of a language that does not have it yet.
+  const ul = ["nl", "ur", "fa", "tr", "id", "ru", "fr"].find((l) =>
+    bughya.entries.some((e) => !getTabaqatTranslation(l, "bughya")?.entries[e.id]),
+  );
+  const untranslated = ul ? bughya.entries.find((e) => !getTabaqatTranslation(ul, "bughya")?.entries[e.id]) : undefined;
 
   it("shows a translated entry in the language, and the rest in English", () => {
     const b = tabaqatIn(nuzhat, "nl");
@@ -102,9 +105,11 @@ describe("a book in a language", () => {
     // The Arabic, its pages and the entry's number stay as they are.
     expect(e.paragraphs.map((p) => [p.ar, p.page])).toEqual(en.paragraphs.map((p) => [p.ar, p.page]));
     expect(e.n).toBe(en.n);
-    const rest = tabaqatIn(bughya, "nl").entries.find((x) => x.id === untranslated.id)!;
-    expect(rest.lang).toBeUndefined();
-    expect(rest.paragraphs).toEqual(untranslated.paragraphs);
+    if (ul && untranslated) {
+      const rest = tabaqatIn(bughya, ul).entries.find((x) => x.id === untranslated.id)!;
+      expect(rest.lang).toBeUndefined();
+      expect(rest.paragraphs).toEqual(untranslated.paragraphs);
+    }
     // The preface, where translated.
     if (nl.preface) expect(b.preface.map((p) => p.en)).toEqual(nl.preface);
   });
@@ -121,10 +126,11 @@ describe("a book in a language", () => {
     expect(fr.entries.every((e) => !e.lang || getTabaqatTranslation("fr", "bughya")?.entries[e.id])).toBe(true);
   });
   it("counts an entry as there in English and Arabic always, elsewhere once translated", () => {
+    expect(hasTabaqatEntry("nl", "nuzhat", id)).toBe(true);
+    if (!ul || !untranslated) return;
     expect(hasTabaqatEntry("en", "bughya", untranslated.id)).toBe(true);
     expect(hasTabaqatEntry("ar", "bughya", untranslated.id)).toBe(true);
-    expect(hasTabaqatEntry("nl", "nuzhat", id)).toBe(true);
-    expect(hasTabaqatEntry("nl", "bughya", untranslated.id)).toBe(false);
+    expect(hasTabaqatEntry(ul, "bughya", untranslated.id)).toBe(false);
   });
 });
 
@@ -133,16 +139,27 @@ describe("the pages of an entry in the other languages", () => {
   const nuzhat = getTabaqat().find((b) => b.id === "nuzhat")!;
   const nl = getTabaqatTranslation("nl", "nuzhat")!;
   const [id] = Object.keys(nl.entries);
-  const e = bughya.entries.find((x) => !getTabaqatTranslation("nl", "bughya")?.entries[x.id])!;
+  // A language that does not have this Bughya entry yet (the Bughya is translated one language at a time).
+  const ul = ["nl", "ur", "fa", "tr", "id", "ru", "fr"].find((l) =>
+    bughya.entries.some((x) => !getTabaqatTranslation(l, "bughya")?.entries[x.id]),
+  );
+  const e = (ul && bughya.entries.find((x) => !getTabaqatTranslation(ul, "bughya")?.entries[x.id])) || bughya.entries[0];
 
   it("builds a Bughya entry in English, Arabic and the languages it is translated into, and links the others to English", () => {
     expect(entryLocale(bughya, "ar", e)).toBe("ar");
-    expect(entryLocale(bughya, "nl", e)).toBe("en");
-    expect(entryHref(bughya, e, "nl")).toBe(`/en/tabaqat/bughya/${e.id}/`);
     expect(entryHref(bughya, e, "ar")).toBe(`/ar/tabaqat/bughya/${e.id}/`);
     const path = `/tabaqat/bughya/${e.id}/`;
-    expect(pageIn(path, "nl")).toBe(false);
     expect(pageIn(path, "ar")).toBe(true);
+    if (ul) {
+      expect(entryLocale(bughya, ul, e)).toBe("en");
+      expect(entryHref(bughya, e, ul)).toBe(`/en/tabaqat/bughya/${e.id}/`);
+      expect(pageIn(path, ul)).toBe(false);
+    }
+    // Dutch has the whole Bughya since 13 December: its entries are its own.
+    if (getTabaqatTranslation("nl", "bughya")?.entries[bughya.entries[0].id]) {
+      expect(entryLocale(bughya, "nl", bughya.entries[0])).toBe("nl");
+      expect(pageIn(`/tabaqat/bughya/${bughya.entries[0].id}/`, "nl")).toBe(true);
+    }
     expect(localesFor(path).every((l) => l === "en" || l === "ar" || !!getTabaqatTranslation(l, "bughya")?.entries[e.id])).toBe(true);
     expect(englishOnlyFallback(path)).toBe("/tabaqat/bughya/");
     // The Nuzha is built in every language, translated or not; its other pages are not entries.
@@ -156,7 +173,7 @@ describe("the pages of an entry in the other languages", () => {
     expect(isTranslated("ar", `/tabaqat/nuzhat/${id}/`)).toBe(true);
     expect(isTranslated("ar", `/tabaqat/bughya/${e.id}/`)).toBe(true);
     expect(isTranslated("fr", `/tabaqat/nuzhat/${id}/`)).toBe(!!getTabaqatTranslation("fr", "nuzhat")?.entries[id]);
-    expect(isTranslated("nl", `/tabaqat/bughya/${e.id}/`)).toBe(false);
+    if (ul) expect(isTranslated(ul, `/tabaqat/bughya/${e.id}/`)).toBe(false);
     // A book's page needs our introduction (and the preface and closing) in the language.
     expect(isTranslated("nl", "/tabaqat/nuzhat/")).toBe(!!nl.introduction && !!nl.preface);
     expect(isTranslated("nl", "/tabaqat/bughya/appendix/kuna/")).toBe(!!getTabaqatTranslation("nl", "bughya")?.appendix.kuna);

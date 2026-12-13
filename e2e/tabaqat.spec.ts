@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 import { live } from "./flags";
 
@@ -82,12 +83,28 @@ test("an Arabic entry shows the print alone and links to our English", async ({ 
   await expect(page.locator(".tb-par .tb-en")).toHaveCount(0);
 });
 
+// The language with no translation of this entry is found in the build, since the Bughya is translated one language
+// at a time (a translated entry has its own page in that language).
+const untranslated = ["nl", "ur", "fa", "tr", "id", "ru", "fr"].find(
+  (l) => live(l) && !existsSync(new URL(`../apps/web/dist/${l}/tabaqat/bughya/ibn-malik/index.html`, import.meta.url)),
+);
+
 test("an untranslated Bughya entry leads other languages to the English, and its menu to their section", async ({ page }) => {
-  test.skip(!live("nl"), "Dutch is not live in this build");
-  await page.goto("/nl/tabaqat/bughya/section/1/");
+  test.skip(!untranslated, "every live language has the Bughya translated");
+  const l = untranslated as string;
+  await page.goto(`/${l}/tabaqat/bughya/section/1/`);
   await expect(page.locator("#e-ibn-malik a")).toHaveAttribute("href", "/en/tabaqat/bughya/ibn-malik/");
   await expect(page.locator("#e-ibn-malik a")).toHaveAttribute("hreflang", "en");
   await page.goto("/en/tabaqat/bughya/ibn-malik/");
-  await expect(page.locator("a[hreflang='nl'][lang='nl']").first()).toHaveAttribute("href", "/nl/tabaqat/bughya/section/1/#e-ibn-malik");
+  await expect(page.locator(`a[hreflang='${l}'][lang='${l}']`).first()).toHaveAttribute("href", `/${l}/tabaqat/bughya/section/1/#e-ibn-malik`);
   if (live("ar")) await expect(page.locator("a[hreflang='ar'][lang='ar']").first()).toHaveAttribute("href", "/ar/tabaqat/bughya/ibn-malik/");
+});
+
+test("a translated Bughya entry shows Dutch on /nl/ and its menu links to it", async ({ page }) => {
+  test.skip(!live("nl") || !existsSync(new URL("../apps/web/dist/nl/tabaqat/bughya/ibn-malik/index.html", import.meta.url)), "the Dutch Bughya is not in this build");
+  await page.goto("/nl/tabaqat/bughya/section/1/");
+  await expect(page.locator("#e-ibn-malik a")).toHaveAttribute("href", "/nl/tabaqat/bughya/ibn-malik/");
+  await page.goto("/nl/tabaqat/bughya/ibn-malik/");
+  await expect(page.locator(".tb-par .tb-ar").first()).toBeVisible();
+  await expect(page.locator(".tb-par .tb-en[lang='en']")).toHaveCount(0);
 });

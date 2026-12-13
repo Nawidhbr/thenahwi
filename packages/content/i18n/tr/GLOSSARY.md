@@ -453,3 +453,189 @@ file in step with this list. The layout follows the English source list, `packag
   Nehrevan, Taberiye, “Semanin (Musul yakınında)”, “İsferayin (Horasan)”; in the text also Garcistan, Mervürrud,
   Rusafa, Babü't-Tak, Muharrim, Şunizi mezarlığı, Saray Camii.
 - Letters spelled out: “ze ile”, “re ile”, “noktasız re”, “(noktasız ha ile)”, “cim, hı, cim, hı”.
+
+## Choices added in the ṭabaqāt round (Buğye, entries 131–238)
+
+- The Bughya's formulas: an entry opens with the name as the print gives it (“Muhammed b. el-Hasen b. Dinar, Ebu'l-Abbas
+  el-Ahvel.”), “the grammarian” after it “en-Nahvi”; “X said:” “X şöyle dedi:”, a book “… şöyle der:” (“Gırnata Tarihi
+  şöyle der:”); Suyuti's “I say:” “Derim ki:”; “End of quotation.” “Nakil burada biter.”; “Among his verse:”
+  “Şiirlerinden:”, “He has:” “Şu onundur:”; “Among his works / His books include” “Eserleri / Kitapları arasında şunlar
+  vardır: …”; “learned in Arabic” “Arabiyye alimiydi”; “read with X” “X'e okudu”; “by recitation” “arz yoluyla”;
+  “licensed him” “ona icazet verdi”; “held a chair” “kürsü sahibiydi”; “told us / informed us / recited to us” “bize
+  anlattı / bize bildirdi / bize okudu”; “the very learned” “allame”; “the chief judge” “kadılkudat”.
+- Dates: “3 Şaban 725'te vefat etti”, “Zilhicce 771'de”, “332 yılında vefat etti”, “2 Zilhicce 669 pazar gecesi”,
+  “Ramazan'ın bitmesine dört gece kala”; “some say 353” “(353 de denir)”.
+- Places in the text: Kurtuba, İşbiliye, Gırnata, Malaga, Meriye, Ceyyan, Mürsiye, Şatıbe, Daniye, Belensiye, Vadiaş,
+  Tuleytula, Beyyase, Leble, Mevrur, İsticce, Sebte, Fas, Tilimsan, Tunus, Trablus, Kayrevan, Mehdiye, Tanca, Sicilya,
+  Asvan, Kus, Mahalle, Zebid, Kazerun, Meyyafarikin, Hama, Bursa, Hindistan Kapısı (Belh), Bileş (Velez), Kal'atü
+  Rebah (Calatrava), Purchena (Burşane), Yabure (Evora), Matahşariş.
+
+## Choices added in the ṭabaqāt round (Buğye, entries 1–130)
+
+- With the formulas above: “studied law with X” “X'ten fıkıh okudu” (tafaqquh; “read with X” stays “X'e okudu”);
+  “heard (hadith) from X” “X'ten (hadis) dinledi”; “took the chair to teach X” “X okutmak için kürsüye oturdu”;
+  “profited from him” “ondan faydalandı”; “kept close to him” “ona mülazım oldu”; “was trained by him” “onun elinde
+  yetişti”; “the last to transmit from him” “ondan rivayet edenlerin sonuncusu”; a repetitor “muid”; “resident of
+  Mecca” “Mekke'de mukim”; “known as X” “X diye bilinir”, a nisba without its article (“Tarsuni diye bilinir”), a
+  laqab with it (“el-Masnu' diye bilinir”); “called / nicknamed” “diye anılır / diye lakaplanır”; “the news of his death
+  reached us” “vefatı bize bildirildi”; “his market rose” “itibarı yükseldi”.
+- Offices: deputy judge “naib kadı”; judge of the army “kadıaskerlik”; the court of complaints “mezalim”; the chancery
+  “inşa divanı”; the confidential secretary “sır katibi”; the Commander of the Armies “Emirü'l-cüyuş”; the Great Mosque
+  of Damascus “Ulu Cami”; a booklet “cüz”.
+- Notes on the print: “(sic)” “(aynen)”; “the scan” “tarama” (“taramada belirsizdir / bulanıktır / kesiktir”); “vowels
+  of X are ours” “X'in harekeleri bizimdir”; “read X” “X okundu”; “a misprint for X” “X yerine bir baskı hatası”.
+- khāl (خال) in a pun “hal [hı ile]” at its first mention, then “hal”; ḥāl, the grammar term, stays “hal”.
+- Places in the text: Şilb (Silves), Bace (Beja), Sur (Tyre), Runde (Ronda), Besta (Baza), İlbire (Elvira), Kaycata
+  (Quesada), Sarakusta (Zaragoza), Şeriş (Jerez), Tüdmir, Bune (Bône), Merakeş, Zu Ya'mur, Kelberca (Gulbarga), Yenbu',
+  İsna, Malatya, Bisat.
+
+## Choices added in the ṭabaqāt round (Buğyetü'l-vuat, entries 941–1080)
+
+- Recurring Bughya formulas: “Zübeydi onu Endülüs nahivcilerinin altıncı tabakasında zikreder/zikretti” (tense as the
+  English); a year with a month “348 yılı Safer ayında”, a full date “13 Cemaziyelevvel 847 çarşamba gecesi”; “End of
+  quotation” “Alıntı burada sona erer.”; “I say:” “Ben derim ki:”; “the Greater Ṭabaqāt” “Büyük Tabakat”; Jamʿ
+  al-jawāmiʿ “Cem'u'l-cevami'”; the Feast of Fast-Breaking “Ramazan Bayramı”; a Qurʾān teacher (muqriʾ) “Kur'an
+  muallimi”, a Qurʾān reader “kurra”; the blind (al-makfūf, al-ḍarīr) “a'ma”; maʿānī and bayān “mean ve beyan”;
+  the Great Mosque of a city “Ulu Cami”; a hospice (ribāṭ) “ribat”; a licence “icazet”.
+- In notes: “The print has X, kept (in the Arabic); read Y.” “Baskıda “X” vardır, (Arapçada) korundu; “Y” diye
+  okundu.”; “unvocalised; Z is our reading” “Baskı “X”i harekelemez; Z bizim okuyuşumuzdur.”
+
+## Choices added in the ṭabaqāt round (Buğye, entries 239–351)
+
+- “We have given his hadith with its chain in the Greater Ṭabaqāt.” “Onun hadisini senediyle Büyük Tabakat'ta
+  verdik.”; “by hearing / by licence” “sema yoluyla / icazet yoluyla”; “the hadith master” “hafız”; a sojourner at
+  the Sanctuaries “mücavir”; a laqab the English shortens is written whole: al-Taqī al-Subkī “Takıyyüddin es-Sübki”,
+  al-Tāj al-Kindī “Tacüddin el-Kindi”, al-Ṣalāḥ al-Ṣafadī “Salahaddin es-Safedi”, al-ʿIzz ibn Jamāʿa “İzzeddin İbn
+  Cemaa”, al-Quṭb al-Yūnīnī “Kutbüddin el-Yunini”.
+- Sources: Gırnata Tarihi ([İbnü'l-Hatib]), ed-Dürer (İbn Hacer), el-Bedrü's-safir (Üdfüvi), en-Nudar (Ebu Hayyan),
+  el-Mukaffa (Makrizi); İbnü'z-Zübeyr, İbnü'l-Faradi, İbn Mektum.
+- Notes on the print: “printed in figures, ٧٩٩, and kept so” “rakamla, ٧٩٩, basılmıştır ve öyle korundu”; “the
+  sense is يُقرئ, taught (grammar)” “anlam يُقرئ, (nahiv) okuttu, şeklindedir”; “the break is moved to the word
+  boundary” “bölme kelime sınırına taşındı”.
+- Places in the text: Miknas (Meknes), Ceziretülhadra (Algeciras; el-Cezire), Kutunde (Cutanda), Erkuş (Arcos),
+  Sefakus (Sfax), Nefta, Tüzer (Tozeur), Taiz, Cebelitarık, Ariş, Merv-i Şahican, Pencdih, Diyarbekir,
+  el-Hilletü'l-Mezyediyye.
+
+## Choices added in the ṭabaqāt round (Buğye, entries 352–500)
+
+- Terms: the dictation-taker / repeater (mustamlī) “müstemli”; a repetitor (muʿīd) “muid”; the proportioned script
+  “mensub hat”; a collection of a scholar's masters (mashyakha) “meşyaha”; a Sufi convent (khānqāh) “hankah”; the
+  hospital “bimaristan”; the police magistracy “şurta hakimliği”; a notice (tarjama) “biyografi”; the Greater Ṭabaqāt
+  “Büyük Tabakat”; our conjectural vowels in the notes “… tahminle harekelendi”; an Arabic word discussed in the text
+  (not a name or title) between single marks, ‘mert’, where its Latin form is also a Turkish word.
+- Places in the text: Feyyum, Şeriş, Şezune, Guadalajara (Vadilhicare), İstabbune (Estepona), Lleida (Larida),
+  Algeciras (el-Ceziretü'l-Hadra), Bicaye, Cezayir, Sarakusta, Bace, Batalyevs, Lizbon, Tarif, Ubene, Fergalit,
+  Merakeş, Trablusşam, Remle, Menbic, Kerek, Kayseriyye, Halhal, Baalbek.
+
+## Choices added in the Bughya round (Buğyetü'l-vuat, entries 501–624, part 5)
+
+- The Bughya's English opens with the name, not “As for”: the Turkish follows it as a heading in apposition
+  (“Muhammed b. Yahya, Ebu'l-Hasen ez-Za'ferani, nahivci, Basralı; …”), no “X'e gelince”. Formulas: “X said:” “X
+  şöyle dedi:”; “I say:” (Suyuti) “Derim ki:”; “He died in 343.” “343'te vefat etti.”, with a date “12 Zilhicce
+  778'de”, a weekday after it (“… salı günü”, “… cuma gecesi”); “studied with” “X'ten ders aldı”, “learned from”
+  “ilim aldı”, “read with / recited to” “X'e okudu”, “kept close to” “X'in yanından ayrılmadı”, “heard (hadith)
+  from” “X'ten (hadis) dinledi”, “gave him licence” “icazet verdi”; “the very learned” “allame”, “had a long reach in”
+  “… geniş bir maharete sahipti”, “a Qurʾān reader of exact recitation” “kıraati zabtlı bir kurra”, “repetitor”
+  “muid”, “drafting legal documents” “resmi belge düzenleme”; “Of his verse:” “Şiirinden:”, “He has these lines:”
+  “Şu beyitler onundur:”, “And by him:” “Şunlar da onundur:”; “He is mentioned (repeatedly) in Jamʿ al-jawāmiʿ”
+  “Cem'u'l-cevami'de (defalarca) zikredilir”; “the Greater Ṭabaqāt” “Büyük Tabakat”; “the author of the history of
+  Granada” “Gırnata tarihinin müellifi”. A short laqab before a name drops the article (Taki es-Sübki, Celal
+  el-Kazvini, Necm el-Barizi, Baha İbnü'n-Nahhas).
+- Notes: “The print has X; written as printed / written so; read Y” “Baskıda X vardır; baskıdaki gibi yazıldı /
+  böyle yazıldı; Y diye okundu”; “vocalisation uncertain” “harekesi belirsizdir”; the print's «…» become “…”.
+- Andalusian and other places: Gırnata, Malaka, Kurtuba, İşbiliye, Belensiye, Ceyyan, Kaycata (Quesada), Serakusta,
+  Mayorka, İlbire (Elvira), Luşe (Loja), Belliş (Velez), Yabura (Evora), Karmune, Mevrur, Vadiaş (Guadix), Şukr,
+  Merakeş, Fas, Zebid, Taiz, Kazerun, Rum (Anatolia), Tüster, Ebreşehr.
+
+## Choices added in the ṭabaqāt round (Buğye, entries 1081–1243, part 9)
+
+- Vowel spellings in medrese terms: “(ayn ötreli)”, “(tı üstün, nun sakin)”, “(noktalı hı üstün, noktasız ayn üstün,
+  ze sakin)”, “şeddeli nun / kef / re”, “üstü iki noktalı te”, “üç noktalı se”. “He was alive in 720.” “720 yılında
+  hayattaydı.”; “I have found no biography of him.” “Biyografisine rastlamadım.”; “So says Yāqūt.” “Bunu Yakut
+  söyler.”; in notes “the English reads X” “çevirimiz X diye okur”, “The vowels of X are ours.” ““X” kelimesinin
+  harekeleri bizimdir.”, the corrector's footnote “musahhihin dipnotu”, “thus in the original” “aslında böyledir”,
+  “doubtful” “(şüpheli)”; a cross-reference entry “(gönderme)”; the blind (al-ḍarīr), where a Turkish word is needed,
+  “gözleri görmeyen” (plain-Latin “ama” reads as “but”).
+- Words: accusative / nominative in a reading “mansub / merfu”; the causes of grammar “illetler”; a quire “kurrase”;
+  the headship of a college (mashyakha) “şeyhlik”; the Prophet Abraham as al-Khalīl “Halil [İbrahim]”; al-Ḥusayn the
+  Prophet's grandson “Hüseyin” (the scholars named Ḥusayn “el-Hüseyn”); Ṣāʿid and Saʿīd both “Said”.
+- Places in the text: Tahert, Kal'atü Yahsub, Ukliş (Uclés), Turtuşa (Tortosa), Veşka (Huesca), Şenterin (Santarém),
+  Reyye (Rayya), Bağe (Priego), Tabire (Tavira), Minorka (Menurka), Ubbeze (Úbeda), İsticce (Écija), Besta (Baza),
+  Tur (by Harran), Düneysir, Tumasa, Beyt Lahya, el-Hilletü's-Seyfiyye, Şibliyye, Şeyhuniyye, Menşiyye.
+
+## Choices added in the Bughya round (Buğyetü'l-vuat, entries 625–782, part 6)
+
+- Names as the people pages write them, where the other parts differ: “Takiyyüddin” (Şümünni's page), “en-Nehhas” /
+  “İbnü'n-Nehhas” (Nehhas's page), “İbn Vellad”, “İbn Faris, Ebu'l-Hüseyn”; “Ahfeş el-Asgar” for al-Akhfash the
+  Younger, “Ahfeş” alone for the others called so; “Ebu Ca'fer” with the apostrophe.
+- Terms: the inspectorate of markets (ḥisba) “çarşıların denetimi”; the supervision of the poll tax “cizye nezareti”;
+  the headship of a college or tomb “meşihat”; the Hall of Justice “Darü'l-adl”; the Nilometer “Mikyas”; “the
+  Shāfiʿī tomb” “Şafii türbesi”; to scan verse “takti' etmek”; a quire “cüz”; in the letters of a spelled name “noktalı
+  hı / noktalı şın”, “harekesiz re”, “a ile fe”.
+- Places in the text: Atfih, Kus, Asvan, Kamula, İhmim, Asyut, Dimyat, Hama (Dehşe Camii), Kırım, Gucdüvan (near
+  Buhara), Tilimsan, Uşune, Urcube (Orgiva), Enducer (Andujar), Minorka, Erkuş (Arcos), Runde (Ronda), Şatıbe (Játiva).
+
+## Choices added in the ṭabaqāt round (Buğye, entries 783–940, part 7)
+
+- Tūzūn (no. 809) “Tuzun” as the Bughya's English reads it; the people page keeps the Nuzha's “Tizun” (as with İbn
+  Berhan / Bürhan). A quire (kurrāsa) “kurrase”; a notary witness “resmi şahit”; a collection of masters “meşyaha”;
+  the six repeaters (mustamlī) “müstemli”; litharge “mürdesenk”; brocade “diba”; the general plague “genel veba
+  salgını”; “the life (of X) has been given above” “biyografisi yukarıda verildi”.
+- An isnād of transmission “Seleme b. Asım'dan, o Ebu'l-Haris'ten, o Kisai'den, o da Ferra'dan rivayet etti”; “by
+  recitation” “arz yoluyla”; “recited the Qurʾān / the seven readings with X” “X'e okudu”.
+- “The print has X (for Y), kept in the Arabic” “Baskıda (“Y” yerine) “X” vardır, Arapça metinde korundu”; “its
+  vocalisation is a guess” “harekelemesi bir tahmindir”; “as in no. 920” “no. 920'deki gibi”.
+- Places in the text: Veşka (Huesca), Leble (Niebla), Cezire-i Şukr, Cezire-i Tarif, Reyye (Rayya), Ubeda, Fidak,
+  İlbire Kapısı (Gırnata), el-Halil (Hebron), Kalikala, Damgan, Farab, Nesef, Esyut, İhmim, Kus, Feyyum, Bicaye.
+
+## Choices added in the ṭabaqāt round (Buğye, entries 1244–1421, part 10)
+
+- “Al-Bulgha says:” “el-Bulga şöyle der:”; “So X mentions him” “X onu böyle zikreder”; “a leading authority (imām) in
+  X” “X'te imamdı”; “God, blessed and exalted is He” “Allah (tebareke ve teala)”; “God Most High” “Allah Teala”; the
+  Maker (al-ṣāniʿ) “Sani' (Yapan)”; works of piety (raqāʾiq) “rekaik”; the confidential secretaryship “sır
+  katipliği”; Tīmūr Lang “Timurlenk”; ʿĀlī and ʿAlī both “Ali” (as Ṣāʿid and Saʿīd).
+- Places in the text: Unde (Onda), Kına, Kıft, Demenhur, Siryakus, Semhud, Sinc (near Merv), Alus, Bire, Kasr-ı
+  Haccac, Balis, Laride (Lleida; “Laridalı”), Uşune (“Uşuneli”), İsticce (“İsticceli”), Besta (“Besta ehlinden”).
+
+## Choices added in the ṭabaqāt round (Buğye, entries 1422–1593, part 11)
+
+- “So X names him, and he said:” “X onu böyle adlandırır ve şöyle dedi:”; “So I found it in the hand of Ibn Maktūm.”
+  “Bunu İbn Mektum'un hattında böyle buldum.”; “or it is said X” after a death year “… vefat etti; X yılında vefat
+  ettiği de söylenir”; a long prayer for a living scholar between attached dashes (“–Allah Teala onu korusun …–”);
+  the chief transmitter of the world (musnid al-dunyā) “dünyanın müsnidi”; cataract couching “gözlerinin perdesi
+  indirildi”; antithesis and paronomasia “tıbak, cinas”; the Domesticus (Byzantine general) “Domestikos”.
+- Places in the text: Lurka (Lorca; “el-Luraki”), Şekure (Segura), Dükkale, Bemban, Büzaa, Askerimükrem, Tine
+  (Ifrīqiya), Bilbis, Mardin, Zafar, Alcira (Cezire-i Şukr).
+
+## Choices added in the ṭabaqāt round (Buğye, entries 1912–2073, part 14)
+
+- “al-Ṭabaqāt al-kubrā” (Suyuti's own book, as the English sometimes writes the Greater Ṭabaqāt) also “Büyük Tabakat”;
+  “a sojourn/office” words: judge of the army “kadıasker”, deputy judge “naib kadı”, notary witness “şahitlik”;
+  “in n volumes” “n ciltlik” (not “cilt halinde”, which carries the reserved “hal”); a messenger's word in verse
+  “mesaj” (not “haber”); “the sage” (al-ḥakīm, a laqab) “bilge”; colocynth “ebucehilkarpuzu”.
+- Places in the text: Ayıntab (nisba el-Ayıntabi), Hoy (el-Hoyi), Tutile (Tudela; et-Tuteyli), Amid, Erbil, Kerh,
+  Karafe, Mukattam, Cezire-i İbn Ömer, Sabir dağı, Kasr Abdülkerim, Reyye (er-Reyyi).
+
+## Choices added in the ṭabaqāt round (Buğye, preface, closing, appendix, places, part 16)
+
+- Isnāds (the hadith chapter): “told us” “bize anlattı”, “informed us” “bize bildirdi” (never “haber verdi”); the
+  modes: “from his own mouth” “kendi ağzından”, “by word of mouth” “müşafehe yoluyla”, “as I read to him” “ben ona
+  okurken”, “as it was read to him (while I listened)” “ona okunurken (ben dinlerken)”, “by reading” “kıraat yoluyla”,
+  “in writing” “yazı yoluyla”, “by permission” “izin yoluyla”, “dictating” “imla ederek”, “by handing over the book
+  and by licence” “münavele ve icazet yoluyla”, “under his general licence” “genel icazetiyle”, “being present as a
+  child” “çocukken hazır bulunarak”; “(another chain:)” “(Başka bir senet:)”, “(change of chain)” “(tahvil)”; “two
+  degrees higher” “iki derece daha yüksek bir senetle”; “handed down by X at every link of its chain” “senedinin her
+  halkasında X tarafından aktarılmıştır”; the Musalsalāt “Müselselat”; “counted them off in my hand” “onları elimde
+  saydı”; a chain “X'ten, o Y'den, o da Z'den”.
+- Formulas: “(radıyallahu anhüma)”, “(radıyallahu teala anh / anha / anhüm)”, “(aleyhissalatu vesselam)”,
+  “(kerremallahu vecheh)”, “(sallallahu teala aleyhi ve sellem)” where the English adds “exalted is He”; the Fire
+  “ateş”; a hadith's words in “…”, speech inside them in ‘…’, a Qurʾān quotation inside that in ﴿…﴾, as the English.
+- The lists after the entries: letter headings Elif, Be, Te, Se, Cim, Ha, Hı, Dal, Zel, Re, Ze, Sin, Şın, Sad, Dad,
+  Tı, Zı, Ayn, Gayn, Fe, Kaf, Kef, Lam, Mim, Nun, He, Vav, Ye; the head of an item without its article (Übbezi, Ahmer,
+  İbnü'l-Enbari); “several men; the best known is” “birkaç kişi; en meşhuru”; “they come below” “aşağıda
+  gelecekler”; “the author of X” “X'in yazarı”; “in the diminutive” “tasgir ile”; an item of a list, in the notes,
+  “kayıt” (“iki kaydı birleştirir”); Mawlānā Zādah “Mevlana Zade”; al-Akhfash the Middle / the Younger “el-Evsat /
+  el-Asgar”.
+- Places (`places`): Bace (Endülüs) for Beja, Bace (İfrikıye) for Béja; Yukarı Mısır (Said) for Upper Egypt;
+  Kasrülkebir (Ksar el-Kebir); Bendenicin; Larende (Laranda); Sela (Salé); Sa'de (Saada); Antakya, Askalan, Nusaybin,
+  Samerra, Tikrit, Sincar, Kazvin, Kum, Hoy, Serahs, Büst, Beyhak, Nesa, Dareyya, Maarretünnüman.

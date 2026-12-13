@@ -474,3 +474,73 @@ English source list, `packages/content/i18n/GLOSSARY.md`.
 - Places of al-Andalus and the Maghrib by their Arabic names: اشبیلیه، قرطبه، غرناطه، مالقه، المریّه، بلنسیه، دانیه،
   شاطبه، جیّان، بیّاسه، وادی‌آش، طلیطله، سبته، فاس، تلمسان، طنجه، قسنطینه، صقلّیه؛ a modern name the English adds follows
   in Persian script in brackets («برشانه (پورچنا)»، «قلعهٔ رباح (کالاتراوا)»).
+
+## The ṭabaqāt: Bughyat al-wuʿāt (added by the translator of entries 783–940, 13 December 2026)
+
+- Formulas of the Bughya: “X said:” = «X گفت:»; “I say:” (al-Suyūṭī) = «می‌گویم:»; “Y, and Z after him, said” = «Y، و Z
+  به پیرویِ او، گفت»; “so-and-so names him” = «او را چنین نام می‌برد»; the author of al-Durar / of the History of
+  Granada = صاحب الدرر / صاحب تاریخ غرناطه; the Greater Ṭabaqāt = الطبقات الکبری; “excelled / became skilled in” =
+  «سرآمد شد» / «چیره شد»; the two principles = اصلین; notary witness (shāhid) = شاهد عادل; repeater (mustamlī) =
+  مستملی; deputy judge = نایب قاضی; by recitation (ʿarḍan) = به عرض.
+- Months as the Nuzha writes them: محرّم، ربیع‌الاوّل، ربیع‌الآخر، جمادی‌الاولی، جمادی‌الآخره، ذوالقعده، ذوالحجّه
+  (ذوالقعدهٔ 537). “340-odd” = «340 و اند»; “the decade of 330” = «دههٔ 330».
+- Notes: “kept in the Arabic” = «که در متن عربی نگاه داشته شد»; “the metre needs X” = «وزن X را می‌خواهد»; “its
+  vocalisation is a guess” = «حرکت‌گذاری آن حدسی است»; “the print gives the year in figures” = «چاپ سال … را با رقم
+  می‌آورد».
+
+## The ṭabaqāt: Bughyat al-wuʿāt (added by the translator of entries 1912–2073, 13 December 2026)
+
+- Formulas: “He is mentioned in Jamʿ al-jawāmiʿ” = «در جمع الجوامع از او یاد شده است»; “We have given a hadith with his
+  isnād in al-Ṭabaqāt al-kubrā” = «حدیثی از او را با اسنادش در الطبقات الکبری آورده‌ایم»; “the author of al-Bulgha /
+  al-Mughrib said” = «صاحب البلغه / صاحب المغرب گفت:»; the print's footnote = «پانوشت چاپ»; muʾaddib = مؤدّب (where the
+  English names it), a teacher in general = معلّم; “X told us, as I read to him” (akhbaranā) = «X برای ما روایت کرد، و
+  من بر او می‌خواندم»; “recited to us, of his own composition” = «از سرودهٔ خود برای ما خواند».
+- Places, by their Arabic names: Elvira = البیره (nisba البیری); Jerez = شریش; Écija = استجه; Silves = شلب; Badajoz =
+  بطلیوس; Zaragoza = سرقسطه; Tudela = تطیله; Bijāya = بجایه; Qaṣr ʿAbd al-Karīm = قصر عبدالکریم; Āmid = «آمِد» (with
+  شهر before it, so it is not read as a verb).
+
+## The ṭabaqāt: Bughyat al-wuʿāt (added by the translator of entries 1244–1421, 13 December 2026)
+
+- Isnāds that tell the two verbs apart: “X told us” (akhbaranā, أنا) = «X به ما آگاهی داد»; “X related to us”
+  (ḥaddathanā, ثنا) = «X برای ما روایت کرد»; “X wrote to me” = «X به من نوشت»; “Y gave it (akhrajahu)” = «Y آن را
+  آورده است»; “with this chain” = «با همین سند»; “on the conditions of the two shaykhs” = «بر شرط شیخین»; the six
+  collections = کتب ستّه; the hadith authority of the world (musnid al-dunyā) = مُسندِ دنیا.
+- Verdicts on transmitters: “there is no harm in him” = «باکی بر او نیست»; “truthful” (ṣadūq) = «صدوق است»; “declared
+  him trustworthy” = «او را ثقه شمرد»; “held him weak” = «او را ضعیف دانست». The Followers = تابعین; the Sweeping Plague
+  = طاعون جارف; “N days of the month remaining” = «N روز مانده از …» (nights: «N شب مانده از …»).
+- Spelling glosses: dotted / undotted / single-dotted = «نقطه‌دار / بی‌نقطه / یک‌نقطه» («خای نقطه‌دار»، «طای
+  بی‌نقطه»، «بای یک‌نقطه»); “without doubling” = «بی‌تشدید»; “doubled” = «مشدّد»; “ending in r” = «و راء در پایان».
+
+## The ṭabaqāt: Bughyat al-wuʿāt (added by the translator of entries 1759–1911, 13 December 2026)
+
+- Formulas: “So X mentions him, and he said:” = «X این‌گونه از او یاد می‌کند، و گفت:»; “X said in Y:” = «X در Y گفت:»;
+  “mentioned above / earlier” = «که پیش‌تر یاد شد»; “it is also said N” = «(و گفته‌اند N)»; “it is thought” = «گویا»;
+  the shares of inheritance = فرائض, an expert in them = فرضی, the circular cases = دوریّات; legal disagreement = خلاف;
+  the criticism of transmitters = «جرح و تعدیل»; the sciences of the ancients = «علوم اوایل»; the proportioned script =
+  «خطّ منسوب»; the frontier city [Alexandria] = «ثغر [اسکندریه]»; a riddle (lughz) = لغز («از لغزهای اوست:»).
+- Notes: “Doubtful:” = «مشکوک:»; the corrector’s footnote = «پانوشت مصحّح»; “so in the manuscript” = «در نسخهٔ اصل چنین
+  است»; “here stands the heading «…»” = «در اینجا عنوان «…» آمده است»; “the vocalisation of X is ours” = «حرکت‌گذاریِ X از
+  ماست»; “written as printed; read X” = «چنان‌که در چاپ آمده است نوشته شد؛ X خوانده شد».
+- Places: Algeciras = «الجزیرة الخضراء»; Niebla = لبله (nisba لبلی); Hebron = الخلیل; Qifṭ = قفط; Qūṣ = قوص; Isnā =
+  اسنا; ʿAydhāb = عیذاب; Sousse = سوسه; Uḥāẓa = احاظه; Antioch = انطاکیه.
+
+## The ṭabaqāt: Bughyat al-wuʿāt, preface, closing, lists and hadith chapter (added by their translator, 13 December 2026)
+
+- Isnāds: “X informed us/me” (akhbaranā) = «X به ما / به من آگاهی داد»; “X told us” (ḥaddathanā) = «X برای ما روایت کرد»;
+  “I read with X” = «نزد X خواندم»; “as I read to him” = «و من بر او می‌خواندم»; “as it was read to him (while I
+  listened)” = «به قرائت بر او (و من می‌شنیدم)»; by hearing = «به سماع»; by licence = «به اجازه» (general licence =
+  «اجازهٔ عامّ»); by permission = «به اذن»; in writing = «به کتابت»; by handing over the book = «به مناوله»; dictating =
+  «به املا»; by word of mouth = «شفاهاً»; being present as a child = «به حضور در کودکی»; “By the same chain to X” = «با
+  همان سند تا X»; (another chain:) = «(سندی دیگر:)», (change of chain) = «(تحویل سند)»; N degrees higher = «N درجه
+  عالی‌تر»; “handed down by grammarians at every link of its chain” = «در هر حلقهٔ سندش از نحویان روایت شده است»; the
+  transmitter (musnid) = مسند; the Musalsalāt = المسلسلات; “there is no god but God” = «معبودی جز خدا نیست»; a Qurʾān
+  verse in the English's ﴿ ﴾ keeps them, with «[قرآن 46:24]».
+- The lists: “X: Y” stays «X: Y»; several men = «چند تن»; the best known = «مشهورترینشان»; the earlier / later ones =
+  متقدّمان / متأخّران; “they come below” = «در ادامه می‌آیند»; “given above (under bāʾ)” = «پیش‌تر (زیر حرف باء) آمد»;
+  an item = مورد, its key = «عنوانِ این مورد». Letters by their Arabic names (الف، باء، تاء، ثاء، جیم، حاء، خاء، دال، ذال،
+  راء، زای، سین، شین، صاد، ضاد، طاء، ظاء، عین، غین، فاء، قاف، کاف، لام، میم، نون، هاء، واو، یاء); dotted / undotted =
+  نقطه‌دار / بی‌نقطه; doubled / single / unvowelled = مشدّد / بی‌تشدید / ساکن; a vowel described («با فتحهٔ زای»); two
+  forms that Persian script writes alike (al-Jazarī / al-Jazrī) as vocalised Arabic in « ».
+- Places of the Bughya by their Arabic names: جزیرهٔ خضرا (Algeciras)، جزیرهٔ شقر (Alzira)، بطلیوس، بسطه، باجه (both Beja
+  and Béja)، البیره، اصطبونه، وادی‌الحجاره، شذونه، مورور، باغه (Priego)، قیجاطه، شقوره، میورقه، منورقه، لارده، لبله،
+  شنترین، یابره، طرطوشه، تطیله، اشونه، لوشه، لورقه، استجه، بلّش مالقه، قصر کبیر، لارنده، صعید، صعده، اربل.

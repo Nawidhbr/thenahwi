@@ -418,3 +418,30 @@ with this list. The concepts and their order follow the English source list, `pa
   the Ṭālibids طالبیین؛ a "parsing" of a verse ترکیب؛ the TDV دیانت اسلامی انسائیکلوپیڈیا (without "(TDV)")؛ a title with
   al-aʿrāb (Bedouins) keeps the hamza (الأعراب) so it is not read as اعراب؛ a number whose Urdu word is ambiguous
   (بہتر = 72 / "better") in digits.
+- Bughyat al-wuʿāt, entries 131–238 (ṭabaqāt translator, part 2, 13 December 2026), with the Nuzha bullets above: an entry
+  opens with its heading as the English has it («محمد بن حسن بن دینار، ابو العباس احول۔»)؛ "X said:" «X نے کہا:»؛ "The History
+  of Granada says:" «تاریخِ غرناطہ میں ہے:»؛ "I say:" «میں کہتا ہوں:»؛ "End of quotation." «انتہیٰ۔»؛ "Among his verse:" / "Of his
+  poetry:" «ان کے اشعار میں سے:»؛ "He died in 332" «انھوں نے 332ھ میں وفات پائی»؛ "read with" «کے سامنے پڑھا»، "studied with" «سے
+  پڑھا»، "heard X" «X سے سماع کیا»، "learned the reading by recitation from" «سے قراءت عرض کے طور پر حاصل کی»، "licensed him" «انھیں
+  اجازت دی»، "kept close to" «سے وابستہ رہے»، "held a chair for teaching" «تدریس کی مسند پر رہے»؛ "on the eve of Friday" «جمعہ کی شب»؛
+  "or, it is said," «یا کہا جاتا ہے»؛ "(d. 249)" «(وفات 249ھ)»؛ "the 720s" «720ھ کی دہائی»؛ the rational sciences علومِ عقلیہ، legal
+  theory اصولِ فقہ، theology علمِ کلام، the law of inheritance فرائض، the Greater Ṭabaqāt الطبقات الکبریٰ، the Feast of Sacrifice عید
+  الاضحیٰ، the Master of the Zanj صاحب الزنج، the lands of Rūm / Byzantine territory بلادِ روم، the Franks فرنگی، chief judge قاضی
+  القضاۃ، the very learned / the great scholar علامہ؛ "informed us" (akhbaranā) «نے بتایا» (خبر stays the predicate)؛ book titles the
+  English gives as names (capitalised) in their Arabic form in Urdu script (کتاب الدواہی، الاشباہ، طبقات النحویین)، a description in
+  lowercase translated («نحو پر ایک بڑی کتاب»)؛ "the Book [of Sībawayh]" «کتابِ [سیبویہ]»؛ an "entry" in another ṭabaqāt اندراج؛
+  places of al-Andalus and the Maghrib: اشبیلیہ، قرطبہ، غرناطہ، مالقہ، المریہ، بلنسیہ، دانیہ، جیان، یابرہ (Evora)، شاطبی (of Játiva)،
+  وادی آش، بیاسہ، طلیطلہ، سرقسطہ، مرسیہ، سبتہ، طنجہ، فاس، تلمسان، تونس، مورور، بلش، صقلیہ، مہدیہ، افریقیہ. In the notes: «طبع شدہ
+  نسخے میں X ہے» (the print has X)، «جیسا چھپا ہے ویسا لکھا گیا» (written as printed)، «ویسا ہی لکھا گیا» (written so)، «عربی میں
+  جیسا چھپا ہے ویسا رکھا گیا» (kept as printed in the Arabic)، «حرکات غیر یقینی ہیں» (vowels uncertain)، «حرکات ہماری ہیں» (the
+  vowels are ours)، «طبع شدہ نسخے کا حاشیہ» / «مصحح کا حاشیہ» (the print's / the corrector's footnote)، «ہندسوں میں چھپا ہے اور ویسا ہی
+  رکھا گیا» (printed in figures and kept so)، «جس کی پیروی ترجمہ کرتا ہے» (which the English follows)، «اسکین» (the scan)، «اندراج
+  134» (no. 134).
+- Bughyat al-wuʿāt, entries 1–130 (ṭabaqāt translator, part 1, 13 December 2026), with part 2's bullet above: "in the year
+  414" «سنہ 414ھ میں» (the Nuzha rule), "after 750" «750ھ کے بعد»؛ "took the chair (to teach)" «… کے لیے مسندِ تدریس پر بیٹھے»؛
+  "sat to teach" «افادے کے لیے بیٹھے»؛ "repetitor" معید؛ "resident of Mecca / of the Two Sanctuaries" «مکہ کے مقیم / حرمین کے
+  مقیم»؛ "the two sciences of principles" دونوں اصول؛ "the secretary's art" فنِ کتابت؛ "the chancery" دیوانِ انشا؛ "the court of
+  complaints" دیوانِ مظالم؛ "the majordomo" استادار؛ "the confidential secretary" کاتب السر؛ "eight nights before the end of
+  Shawwāl" «شوال … کے ختم ہونے سے آٹھ راتیں پہلے»؛ day and month «دس ذو القعدہ 607ھ کو»، Jumādā I جمادی الاولیٰ، Rabīʿ I ربیع
+  الاول؛ "the print's heading" «طبع شدہ نسخے کا عنوان»؛ a word-play the English glosses keeps the Arabic word, vocalised, in the
+  bracket («عشق (صَبَابَة)»، «جَبَّانَة»).
