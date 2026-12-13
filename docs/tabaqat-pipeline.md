@@ -182,6 +182,9 @@ Hobby build machine has the same 2 CPUs and 8 GB, and 45 minutes):
 | Now, Node's default heap (about 2 GB on 8 GB, as on Vercel) | 15,340 | 2:00 | 2.9 GB |
 | Whole Bughya translated into seven languages (dummy files), default heap | 30,775 | 2:23 | 3.0 GB |
 
+Since 13 December 2026 the whole Bughya is translated into the seven languages (both books in all of them), and the
+real build has the 30,775 pages measured above with the dummy files.
+
 (The peak memory with the shell's `--max-old-space-size=8192` follows how lazily the collector runs, not what the
 build needs; the default heap shows the need.) A fully translated Bughya in seven languages adds about 15,400 pages and
 about 45 seconds, and fits in the default heap, because the bundle of the translations (`generated/tabaqat-i18n.json`,
