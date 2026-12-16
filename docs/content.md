@@ -31,7 +31,7 @@ lane needs every course of the level before, going back over levels that are sti
 (or with only levels in preparation before it) it needs the introduction, every term of al-Mabādiʾ (`"terms"`), so
 level 1 of every path opens once al-Mabādiʾ is passed, whichever path is chosen. The validation refuses al-Mabādiʾ on
 a path, and a path level with any other key than `n`, `stage`, `sarf`, `nahw` or `soon`. Pages number the courses of a
-level across both lanes, ṣarf first (1a, 1b …, `pathLevel`), and name al-Mabādiʾ "Level 0 · Introduction"
+level across both lanes, ṣarf first (1a, 1b …, `pathLevel`), and name al-Mabādiʾ "Introduction"
 (`introLevel`). Level texts are in `madrasa.pathLevels` (`<path>-<n>`) of the UI dictionary, the introduction's in
 `madrasa.intro`.
 

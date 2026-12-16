@@ -91,7 +91,7 @@ export const primerLessonPath = (locale: string, id: string, n: number) => `/${l
 export const placeOfBook = (id: string) => placeOf(id);
 /**
  * "Indian path · level 1": a book's level as its madrasa path counts it (each path it stands on, its own first); for
- * al-Mabādiʾ, which stands before every path, "Level 0 · Introduction" (introLevel).
+ * al-Mabādiʾ, which stands before and outside every path, "Introduction" (introLevel).
  */
 export function pathLevel(ui: LevelUi & { madrasa: { pathLevel: string; levelStage: string; stages: Record<string, string>; paths: Record<string, { short: string }> } }, id: string): string {
   if (id === "mabadi") return introLevel(ui);
@@ -101,9 +101,8 @@ export function pathLevel(ui: LevelUi & { madrasa: { pathLevel: string; levelSta
 }
 
 type LevelUi = { madrasa: { subLevel: string; subLetters: string } };
-/** "Level 0 · Introduction": the name of al-Mabādiʾ's place, before and outside the madrasa paths. */
-export const introLevel = (ui: { madrasa: { levelStage: string; stages: Record<string, string> } }) =>
-  ui.madrasa.levelStage.replace("{n}", "0").replace("{stage}", ui.madrasa.stages.introduction ?? "");
+/** "Introduction": the name of al-Mabādiʾ's place, before and outside the madrasa paths (the owner, 16 December 2026). */
+export const introLevel = (ui: { madrasa: { stages: Record<string, string> } }) => ui.madrasa.stages.introduction ?? "";
 /** A level's number as the pages show it: "2", or "1a", "1b" for each book of a level that holds several. */
 export function levelNumber(ui: LevelUi, d: number, sub?: number): string {
   if (sub === undefined) return String(d);

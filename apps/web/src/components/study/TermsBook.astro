@@ -43,7 +43,7 @@ const title = locale === "ar" ? getMatn().arabicTitle : getMatn().title;
   <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/study/`}>{ui.kb.nav.study}</a> / {title}</p>
   <header class="track-head level-one-head">
     <div class="book-kicker-row">
-      <p class="eyebrow">{label} · {M.intro.title}</p>
+      <p class="eyebrow">{label}</p>
       <span class="sci-tags"><ScienceTag science="sarf" locale={locale} /><ScienceTag science="nahw" locale={locale} /></span>
     </div>
     {locale !== "ar" && <p class="level-one-ar" lang="ar">{getMatn().arabicTitle}</p>}

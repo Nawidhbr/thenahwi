@@ -6,8 +6,8 @@ import { INTRODUCTION, MADRASAS, levelCourses } from "../src/config/madrasas";
 // A book's level as its madrasa path counts it (lib/course.ts pathLevel); a level that holds several books is shown as
 // 1a, 1b (levelNumber). Al-Mabādiʾ is level 0, the introduction before and outside the three paths.
 describe("the level a page names", () => {
-  it("names al-Mabādiʾ level 0, the introduction, on no path", () => {
-    expect(pathLevel(t("en"), "mabadi")).toBe("Level 0 · Introduction");
+  it("names al-Mabādiʾ the introduction, on no path", () => {
+    expect(pathLevel(t("en"), "mabadi")).toBe("Introduction");
   });
   it("names the first books of the paths level 1", () => {
     expect(pathLevel(t("en"), "mizan")).toBe("Indian path · level 1a");

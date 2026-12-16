@@ -5,8 +5,8 @@ How a learner moves through the course. The content behind it is in `docs/conten
 
 ## Addresses
 
-- The portal is `/<locale>/study/`: first **level 0, the introduction** ("Level 0 · Introduction: Before the
-  madrasa"): al-Mabādiʾ, one card for both sciences, before and outside the madrasa paths and open to every reader,
+- The portal is `/<locale>/study/`: first **level 0, the introduction** (headed "Introduction" since 16 December 2026,
+  the owner's choice): al-Mabādiʾ, one card for both sciences, before and outside the madrasa paths and open to every reader,
   whether or not a path is chosen (since 6 December 2026; `INTRODUCTION` in `config/madrasas.ts`, the `[data-intro]`
   section). Then "Choose your madrasa" with the three path cards, then the chosen path's levels 1, 2, 3 as cards
   (progress and lock from the head script's `__study`; `scripts/study-levels.js` renders level 0 first, then the
@@ -21,7 +21,7 @@ How a learner moves through the course. The content behind it is in `docs/conten
   numbered 1a, 1b, 1c across its lanes (`levelNumber` in `lib/course.ts`; the letter per language in
   `madrasa.subLetters`), and a locked card names the card before it ("Opens after level 1a"). Every page that names a
   book's level says 1a or 1b too (`pathLevel`), so a book's own page shows only its own level, not the other book;
-  for al-Mabādiʾ it says "Level 0 · Introduction" (`introLevel`), on its book page, its term lessons' way back, its
+  for al-Mabādiʾ it says "Introduction" (`introLevel`), on its book page, its term lessons' way back, its
   certificate, tikrār and the progress page. No address holds a level number, so renumbering the levels moved no
   page. The Today card is not here but on the progress page, so the study page and the lessons stay free of goals and
   counts.
@@ -39,7 +39,7 @@ How a learner moves through the course. The content behind it is in `docs/conten
   the header and the phone tab bar are the same as in the knowledge base (Atlas, `docs/knowledge-base.md`). The portal stands
   on the soft ground (`--soft`), its cards white on it, square, with a hairline (`styles/atlas/study.css`).
 - **The look of the study page** (Atlas, since 1 December 2026): level 0 is a level of its own above everything
-  (its number 0, "Level 0 · Introduction: Before the madrasa", its lead and the two science tags under an ink rule),
+  (its number 0, "Introduction", its lead and the two science tags under an ink rule),
   with al-Mabādiʾ as one full-width card: an ink panel while it is the reader's current level, a white card once
   passed (`.level-zero` in `styles/atlas/study.css`). The three madrasa paths are white cards with the photo
   in black and white beside the text, the chosen one with a blue rule at its start and the kicker "Your path". A level

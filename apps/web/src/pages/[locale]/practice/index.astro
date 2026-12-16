@@ -24,7 +24,7 @@ const levelOf = levelOfBook;
 type Book = StudyBook;
 const paths = [
   // The introduction (al-Mabādiʾ, on no path: `madrasa` ""), then the paths.
-  { id: "", name: { name: `${introLevel(ui)}: ${ui.madrasa.intro.title}`, short: "" }, books: all.filter((b) => b.madrasa === "") },
+  { id: "", name: { name: introLevel(ui), short: "" }, books: all.filter((b) => b.madrasa === "") },
   ...MADRASAS.map((m) => ({
     id: m.id as string,
     name: (ui.madrasa.paths as Record<string, { name: string; short: string }>)[m.id],
