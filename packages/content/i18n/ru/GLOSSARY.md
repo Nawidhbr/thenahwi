@@ -602,3 +602,4 @@ follows the English source list, `packages/content/i18n/GLOSSARY.md`.
   (Барзавейх 793, Тузун 809, аль-Абкаси 2163), as the other languages do. Places: one
   form for one place: Гуадикс, Алеппо, Льейда (Lleida and Lérida), Хатива (Játiva), Эвора, Сицилия, Магриб, Беха (Beja)
   beside Беджа (Béja), Бост, Сирьякус.
+- Since 16 December 2026 the Nuzha writes «нахв» for the science of naḥw (was «грамматика», 108 places), as the Bughya does; «грамматист» stays for "grammarian" in both books.

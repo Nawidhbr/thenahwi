@@ -655,3 +655,4 @@ list when it is made. The layout follows the English source list, `packages/cont
   "Doubtful:" « Douteux : », "the vowels of X are ours" « les voyelles de X sont les nôtres », "the vocalisation of X
   is ours" « la vocalisation de X est la nôtre », "uncertain" « incertain(es) », "a guess" « une conjecture »,
   "Print's footnote:" « Note de bas de page de l'édition : », the corrector's footnote « la note du correcteur ».
+- Since 16 December 2026 the Nuzha's notes say « lire X » too (was « lu X »), as the Bughya's do; « lu » stays only as a participle (« lu comme », « le terme lu »).
