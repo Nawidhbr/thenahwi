@@ -6,7 +6,7 @@ pipeline is in `docs/news.md`.
 ## Pages
 
 - **Home** `/<locale>/` (Atlas, B-Home; `pages/[locale]/index.astro`, styles `atlas/home.css`): the hero (kicker, title,
-  the Arabic, the lead, the search and the line on The Mantiqi) beside the painted vault; the site in figures, counted from
+  the Arabic, the lead, the search and the line on The Mantiqi) beside a short film (below); the site in figures, counted from
   the content (books and lessons of the study portal, scholars, ṭabaqāt entries, glossary terms); the grammarians from
   Abū al-Aswad to Birgivī on a timeline of their hijri death years (`TIMELINE` in the page, the years from their pages; an
   SVG on wide screens, a list on phones); the six handbooks as a table with their sciences as tags (`sciences` in
@@ -229,8 +229,18 @@ the knowledge base and the study portal look the same.
   `public/photos/`, listed with alt text and, for the record, the photographer and Unsplash page in
   `src/config/photos.ts`). The files are in colour; the site shows them in black and white with a little more contrast
   (`picture img` in `atlas/base.css`, and the share images in `make-og.cjs`). None says where it was taken, so none has a
-  `place` and no caption is shown. The home page has a painted vault with the name Allāh among panels of calligraphy
-  (`painted-vault-allah`, Pexels, since 1 December 2026, the owner's choice). Sultan Ali's painted arch with Allāh kāfī
+  `place` and no caption is shown. The home page had a painted vault with the name Allāh among panels of calligraphy
+  (`painted-vault-allah`, Pexels, from 1 December 2026, the owner's choice); since 18 December a short film starts from
+  it (below), and the vault stays the share image of the pages without one of their own (`default` in `make-og.cjs`).
+- **The home page's film** (`public/video/home-intro.{webm,mp4}`, since 18 December 2026): made in Google Flow from two
+  frames, the painted vault and the logo on the darkened vault, like The Mantiqi's: the vault dims and the navy tile with
+  the nūn rises into the middle and stays. Five seconds, silent, 1920×1080 (Flow's upscale), WebM (VP9) offered first and
+  MP4 (H.264) for Safari (about 0.7 and 0.8 MB; the detailed vault of the first second is most of it); played once (`autoplay muted playsinline`, no loop), it stops on the logo. Its first frame is
+  the poster (`home-intro-start.webp`, 1280 wide, about the weight of the photo it replaced), so the hero is never empty while it loads; with reduced motion
+  `scripts/hero-video.js` shows only the last frame (`home-intro-end.webp`). Unlike the photos it is shown in colour, as The
+  Mantiqi's is: in black and white the navy tile of the logo sank into the darkened vault (one `filter` on
+  `.home-hero-video` in `atlas/home.css` would change that). It is decorative (`aria-hidden`). Cached like
+  the photos (`/video/` in `vercel.json`). Sultan Ali's painted arch with Allāh kāfī
   (`painted-arch-allah-kafi`) stays the home page's share image and the Indian path's photo; the glossary has the tiled
   portal with its verse (`tiled-portal-verse`); the carved stucco medallion (`stucco-medallion-blue`) is kept for
   articles and scholars without a photo of their own. Each section, handbook and madrasa path has its own (`KB_SECTIONS`

@@ -1,12 +1,11 @@
 ---
-import Photo from "../../components/Photo.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ScienceTag from "../../components/ScienceTag.astro";
 import { getBackground } from "@nahwi/content";
 import { PARENT, SITE } from "../../config/site";
 import { MADRASAS } from "../../config/madrasas";
 import { dirOf, fmt, localePaths, t } from "../../i18n";
-import { articleHref, articlesOf, diedHijri, KB_BOOKS, kbPath, photoInfo, shortName } from "../../lib/kb";
+import { articleHref, articlesOf, diedHijri, KB_BOOKS, kbPath, shortName } from "../../lib/kb";
 import { pathBooks, primerLessons, primers, studyPath, tracks } from "../../lib/course";
 import { isScience, SCIENCE_ORDER } from "../../lib/sciences";
 import { organization, website } from "../../lib/structured-data";
@@ -14,8 +13,9 @@ import { tabaqatBooks } from "../../lib/tabaqat";
 
 import parentNewsScript from "../../scripts/parent-news.js?url";
 import homeSearchScript from "../../scripts/home-search.js?url";
+import heroVideoScript from "../../scripts/hero-video.js?url";
 /**
- * The home page (Atlas, B-Home): the hero with the search beside the painted vault; the site in figures, counted from
+ * The home page (Atlas, B-Home): the hero with the search beside the short film; the site in figures, counted from
  * the content; the grammarians on a timeline of their death years; the handbooks as a table with their sciences; the
  * three madrasa paths; the two ṭabaqāt books; the news of naḥw and ṣarf from The Mantiqi.
  */
@@ -94,7 +94,6 @@ const paths = MADRASAS.map((m) => {
 });
 
 const T = ui.kb.tabaqat;
-const heroAlt = photoInfo("painted-vault-allah")?.alt ?? "";
 ---
 
 <BaseLayout image="painted-arch-allah-kafi" title={SITE.name} description={ui.kb.home.lead} path="/" locale={locale} bleed jsonLd={[organization(), website(locale)]}>
@@ -113,8 +112,14 @@ const heroAlt = photoInfo("painted-vault-allah")?.alt ?? "";
       <p class="kb-parent" set:html={fmt(ui.parent.line, { mantiqi: `<a href="${PARENT.url}/">${PARENT.name}</a>` })} />
     </div>
     <figure class="home-hero-photo">
-      {/* The first thing on the page and the largest: load it first. */}
-      <Photo slug="painted-vault-allah" sizes="(max-width: 900px) 100vw, 46vw" alt={heroAlt} loading="eager" fetchpriority="high" />
+      {/* The owner's short intro film from Google Flow (18 December 2026): the painted vault, then the logo. Silent, played
+          once, it stops on the logo; with reduced motion only that last frame shows (scripts/hero-video.js). Its
+          first frame is the poster, so the hero is never empty while the film loads. */}
+      <video class="home-hero-video" poster="/video/home-intro-start.webp" data-still="/video/home-intro-end.webp" autoplay muted playsinline preload="auto" aria-hidden="true">
+        <source src="/video/home-intro.webm" type="video/webm" />
+        <source src="/video/home-intro.mp4" type="video/mp4" />
+      </video>
+      <script is:inline src={heroVideoScript}></script>
     </figure>
   </section>
 

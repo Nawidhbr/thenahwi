@@ -1,6 +1,6 @@
 /* ===== The home page (Atlas, B-Home; pages/[locale]/index.astro). Phase 1. ===== */
 
-/* The hero: kicker, title, the Arabic, the lead, the search and the parent site, beside the painted vault. */
+/* The hero: kicker, title, the Arabic, the lead, the search and the parent site, beside the short film (the painted vault, then the logo). */
 .home-hero { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 40px; align-items: stretch; padding-block: 56px 40px; }
 .home-hero-text { min-width: 0; display: flex; flex-direction: column; justify-content: center; }
 .home-hero h1 { margin: 12px 0 0; font-size: clamp(2.25rem, 1.4rem + 3vw, 3.25rem); line-height: 1.2; max-width: 14em; hyphens: manual; }
@@ -12,6 +12,9 @@
 .home-hero .kb-parent a { color: var(--ink); font-weight: 600; }
 .home-hero-photo { margin: 0; min-height: 380px; position: relative; overflow: hidden; background: var(--soft); }
 .home-hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 75%; display: block; }
+/* The film is shown in colour, as The Mantiqi's is (the photos are black and white, base.css): in black and white the
+   navy tile of the logo sank into the darkened vault. The logo is in the middle of its last frame. */
+.home-hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (max-width: 900px) {
   .home-hero { grid-template-columns: minmax(0, 1fr); padding-block: 28px 32px; gap: 28px; }
   .home-hero-photo { min-height: 240px; order: -1; }
