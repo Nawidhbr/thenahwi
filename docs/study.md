@@ -192,8 +192,12 @@ score.
   only a signed-in reader writes, with a name (from the account, kept in localStorage `nahwi-comment-name`) or
   without one ("a learner"). A new message waits until a moderator publishes it; the writer sees it marked as
   waiting and can delete it (two clicks, no confirm window). At most 5 an hour and 20 a day per account. Everything
-  is text, never HTML. The database: `supabase/migrations/20261121120000_comments.sql`; tested in
-  `supabase/tests/30-comments.sql` and `e2e/comments.spec.ts`.
+  is text, never HTML. The section is there only with accounts (`ACCOUNTS` in `config/site.ts`, since 18 December
+  2026): before The Nahwi's Supabase project exists it could only say that nothing loaded and offer a sign-in that does
+  not work, also in the Android app. The database: `supabase/migrations/20261121120000_comments.sql`; tested in
+  `supabase/tests/30-comments.sql` and `e2e/comments.spec.ts` (the lesson's tests skipped while accounts are off).
+  Before accounts are turned on, add reporting and blocking as The Mantiqi has them (its commit f9feb3c): Google Play
+  and the App Store ask for both in an app where readers' messages are shown to others.
 - **Moderation** (`/en/moderate/`, English only, noindex, linked from nowhere; `scripts/moderate.ts`): a moderator
   (a row in `public.moderators`, added in the SQL Editor with the query at the top of the migration) sees what waits,
   publishes, hides or puts back, and writes an answer, shown under the message. Row-level security and

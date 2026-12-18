@@ -13,16 +13,19 @@ Everything here is ready except what needs the owner's Google Play account. Deci
 | --- | --- |
 | `listing/<code>.md` | the store listing in nine languages: title (max. 30), short description (max. 80), full description (max. 4,000), with their lengths |
 | `screenshots/phone-*.png` | seven phone screenshots, 1080×1920 (9:16), for "Phone screenshots" |
-| `screenshots/wide-*.png` | two 1280×720 shots, for "Chromebook" or tablet screenshots if wanted |
+| `screenshots/tablet-*.png` | the same seven pages on a tablet, 1800×3200 (9:16), for the 7-inch and 10-inch tablet screenshots |
+| `screenshots/wide-*.png` | two 1280×720 shots, for "Chromebook" screenshots if wanted |
 | `feature-graphic.png` | the feature graphic, 1024×500: the icon, the name in Noto Kufi Arabic with النَّحْوِيّ, one line in Inter |
 | the app icon | `apps/web/public/icons/icon-512.png` (512×512, a full square: Google Play rounds the corners itself) for the listing; PWABuilder takes it and `icon-maskable-512.png` from the manifest for the package |
 
 All of it is in the house style "Atlas" (since 2 December 2026; `docs/redesign-atlas.md`, "Apps and icons"): the icon
 is the header's mark, an ink square with the letter in white, made with the site's other icons by
 `apps/web/scripts/make-icons.mjs`. The screenshots and the feature graphic are made from the built site with
-Playwright, as a reader some weeks in (al-Mabadi passed on the Indian path, five lessons due for review), opened as in
-the app (`?source=android`): `node apps/web/scripts/make-screenshots.mjs` from the repository root after
-`npm run build` (it also makes the iPhone's and the manifest's). Make them again after a visible change.
+Playwright, as a reader some weeks in (al-Mabadi, the introduction, passed and the Indian path chosen; five lessons due
+for review), opened as in the app (`?source=android`), with the home page's film still on its first frame:
+`node apps/web/scripts/make-screenshots.mjs` from the repository root after `npm run build` (it also makes the
+iPhone's and the manifest's). Google Play takes up to 8 MB an image, at 9:16 or 16:9. Make them again after a visible
+change.
 
 ## The steps (owner)
 
@@ -39,6 +42,10 @@ the app (`?source=android`): `node apps/web/scripts/make-screenshots.mjs` from t
      no notification colour or icon to set;
    - signing key: "Create new". Keep the downloaded `signing.keystore` and its passwords somewhere safe (a password
      manager), never in the repository: without it no update can be signed.
+
+   Done on 18 December 2026 with these settings: version 1.0.0 (code 1), notification delegation off, the key's
+   alias `thenahwi`, name "The Nahwi", organisation "AQLI Soft", unit "Apps", country NL. PWABuilder leaves out the
+   manifest's shortcuts (they have no icons), so the app has none.
 3. **Upload** the `.aab` from the download to a new app in the Play Console (internal testing first), with Play App
    Signing on.
 4. **Digital Asset Links**: the Play Console shows the app signing key's SHA-256 fingerprint (Setup → App signing).
@@ -58,10 +65,11 @@ the app (`?source=android`): `node apps/web/scripts/make-screenshots.mjs` from t
 
    Commit and push it; without it the app shows a browser bar at the top.
 5. **The listing**: paste `listing/en.md` as the default (English) and add the other eight languages under "Store
-   listings"; upload the screenshots and the feature graphic.
+   listings"; upload the phone and tablet screenshots and the feature graphic.
 6. **App content** in the Play Console: privacy policy `https://thenahwi.com/en/privacy/`; ads: none; target
-   audience 13 and over (not a children's app); content rating questionnaire: reference / education, no violence,
-   no user-generated content shared with others; data safety: see below.
+   audience 13 and over (not a children's app); content rating questionnaire: reference / education, no violence;
+   users interacting: no while accounts are off (the questions and remarks under the lessons show only with
+   accounts, `ACCOUNTS` in `config/site.ts`); data safety: see below.
 7. **Test** on a phone (internal testing), then send it for review.
 
 ## Payments in the app
@@ -78,6 +86,19 @@ Goods API in a Trusted Web Activity).
 ## Data safety (draft answers, from the privacy page)
 
 Check them against `/en/privacy/` before submitting.
+
+**Now, while accounts are off** (`ACCOUNTS = false`): progress, tests and settings stay on the device
+(`localStorage`); nothing about the reader is sent anywhere except what the reader sends through the contact form
+(name, email address, message: "Personal info" and "Messages", optional, for customer support, sent on by email to
+info@themantiqi.com and not kept on the site; if the form cannot send, the reader's own mail program opens) and
+script errors (crash logs: "App info and performance", for app functionality, nothing about the reader). Vercel Web
+Analytics is not enabled yet; once it is, page views are counted in aggregate, without cookies or IP addresses. No
+account can be made, so no account-deletion link is needed yet.
+
+**Once accounts are on**, the table below applies, and Google Play then asks for a page on deleting an account: copy
+The Mantiqi's (`[locale]/delete-account.astro`, its commit 722e6c5) and give its two links in the Data safety form.
+Turn on reporting and blocking under the lessons first (`docs/study.md`, "Questions and remarks"), and answer "users
+interact: yes" in the content rating.
 
 | Data | Collected | Why | Notes |
 | --- | --- | --- | --- |

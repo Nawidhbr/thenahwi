@@ -69,6 +69,7 @@ const signIn = (page: Page) => page.addInitScript((s) => {
 }, session());
 
 test("readers without an account see the published messages and are asked to sign in to write", async ({ page }) => {
+  test.skip(!ACCOUNTS, "accounts are off until the Supabase project exists (config/site.ts ACCOUNTS)");
   const calls = await fakeSupabase(page);
   await page.goto(`/en/terms/${first}/`);
   const box = page.locator("[data-comments]");
@@ -96,6 +97,7 @@ test("readers without an account see the published messages and are asked to sig
 });
 
 test("a signed-in reader writes a message that waits for review, with a name or without, and can delete it", async ({ page }) => {
+  test.skip(!ACCOUNTS, "accounts are off until the Supabase project exists (config/site.ts ACCOUNTS)");
   const calls = await fakeSupabase(page, { own: [{ id: "c9", locale: "en", body: "My earlier question", display_name: "Amina", anonymous: false, status: "pending", reply: null, created_at: "2026-11-20T12:00:00Z" }] });
   await signIn(page);
   await page.goto(`/en/terms/${first}/`);

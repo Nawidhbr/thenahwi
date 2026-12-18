@@ -4,6 +4,7 @@ import { previewsOfBook } from "../../config/previews";
 import ReviewBadge from "../ReviewBadge.astro";
 import LessonHelp from "../LessonHelp.astro";
 import LessonComments from "../LessonComments.astro";
+import { ACCOUNTS } from "../../config/site";
 import { getReview } from "@nahwi/content";
 import SourceNote from "../SourceNote.astro";
 import { bookSource } from "../../lib/sources";
@@ -231,7 +232,8 @@ const crumbs = [
           </section>
         )
       }
-      <LessonComments locale={locale} />
+      {/* Only with accounts: before The Nahwi's Supabase project exists there is nothing to read and nowhere to sign in. */}
+      {ACCOUNTS && <LessonComments locale={locale} />}
       <LessonHelp locale={locale} />
     </Fragment>
   </LessonFrame>
