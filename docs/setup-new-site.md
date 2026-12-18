@@ -25,7 +25,6 @@ Analytics → Enable).
 
 | Part | Off by | Turned on by |
 | --- | --- | --- |
-| Accounts (header button, sign-in, progress on every device, comments) | `ACCOUNTS = false` in `apps/web/src/config/site.ts` | step 6 |
 | Sign in with Apple | `APPLE_SIGN_IN = false` in `config/site.ts` | step 11 |
 | The schema `nahwi` in The Mantiqi's Supabase project | `supabase/nahwi-schema.sql` not yet run there, `nahwi` not yet exposed (the address and key are in the code since 18 December 2026) | step 6 |
 | Paywall and checkout | `PAYWALL`, `CHECKOUT` not set in Vercel; the Paddle ids in `config/pricing.json` are placeholders (`pri_replace_…`), the amounts The Mantiqi's | step 9 |
@@ -33,7 +32,7 @@ Analytics → Enable).
 | The iPhone app's purchases | `revenueCatKey` and `appStoreId` empty in `config/app.ts` | step 11 |
 | The teacher on the About page, reviews | `TEACHER = null` in `config/about.ts`; `reviews.json` empty | step 1 |
 
-On since then: the uptime check (6 December 2026; it skips the accounts while Supabase is not set up) and the eight
+On since then: accounts (18 December 2026: the schema `nahwi` in The Mantiqi's Supabase project, step 6, owner a moderator; `SUPABASE_SERVICE_ROLE_KEY` in Vercel is still to be set by the owner before payments), the uptime check (6 December 2026; it skips the accounts while Supabase is not set up) and the eight
 languages besides English (27 November). The e2e tests of the parts still off are skipped while they are off (`e2e/flags.ts`), not deleted: they run again by
 themselves once a part is on.
 

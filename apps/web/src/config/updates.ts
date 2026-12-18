@@ -16,6 +16,7 @@ export interface Update {
 }
 
 export const UPDATES: Update[] = [
+  { date: "2026-12-18", kind: "feature", title: "Accounts, and questions under the lessons", body: "You can now make a free account and keep your progress on every device, with one account for The Nahwi and The Mantiqi. Under every lesson you can ask a question or leave a remark; a moderator reads it before it appears, and you can report a message.", href: "/account/" },
   { date: "2026-12-18", kind: "feature", title: "A short film on the home page", body: "The home page now opens with a short silent film: the painted vault, then our logo. If you have asked your device for less motion, you see its last frame as a still.", href: "/" },
   { date: "2026-12-13", kind: "encyclopedia", title: "Bughyat al-wuʿāt in seven languages", body: "Al-Suyūṭī's dictionary of the grammarians and lexicographers, all 2,205 entries with his preface, his lists of names and his chapter of hadiths, now reads in Dutch, Urdu, Persian, Turkish, Indonesian, Russian and French under the Arabic of the print, as the Nuzha already does.", href: "/tabaqat/bughya/" },
   { date: "2026-12-13", kind: "encyclopedia", title: "Nuzhat al-alibbāʾ in seven languages", body: "Ibn al-Anbārī's ṭabaqāt of the grammarians, all 181 entries with the author's preface, now reads in Dutch, Urdu, Persian, Turkish, Indonesian, Russian and French: the print's Arabic, with the translation under each paragraph. On the Arabic pages the print stands alone." },

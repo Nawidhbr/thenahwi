@@ -31,12 +31,12 @@ export const ANALYTICS = env.VERCEL_ENV === "production" && env.ANALYTICS !== "o
 export const SUPABASE = SUPABASE_PUBLIC;
 
 /**
- * Accounts (sign in with email or Google, /<locale>/account/). Off until The Nahwi's schema exists in The Mantiqi's
- * Supabase project, which it shares (decisions 2026-12-18; docs/setup-new-site.md, step 6): while false the page works
- * for whoever opens it, but nothing links to it: no account button in the header, and the privacy page does not mention
- * accounts yet. Turn on once supabase/nahwi-schema.sql has run and `nahwi` is exposed (supabase/README.md).
+ * Accounts (sign in with email or Google, /<locale>/account/), in The Nahwi's schema `nahwi` of The Mantiqi's Supabase
+ * project, which it shares (decisions 2026-12-18; docs/setup-new-site.md, step 6). On since 18 December 2026, when
+ * supabase/nahwi-schema.sql ran in that project and `nahwi` was exposed. False hides the account button, the questions
+ * and remarks under the lessons and the account part of the privacy page again.
  */
-export const ACCOUNTS = false;
+export const ACCOUNTS = true;
 
 /**
  * Sign in with Apple (a "Continue with Apple" button under Google's, on the account page and in the subscribe window,
