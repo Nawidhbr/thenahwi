@@ -1,3 +1,6 @@
+-- NOT FOR THE NAHWI'S DATABASE AS IT STANDS: The Nahwi shares The Mantiqi's Supabase project, where public is The
+-- Mantiqi's schema (decisions 2026-12-18). Run supabase/nahwi-schema.sql instead, which holds this file in nahwi; this
+-- file stays here in the public form, as The Mantiqi has it, for the tests (supabase/README.md).
 -- The Nahwi: questions and remarks under every lesson and term (components/LessonComments.astro).
 -- Safe to run more than once. Apply in the SQL Editor (supabase/README.md).
 --

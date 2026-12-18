@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { fmt, localePaths, t } from "../../i18n";
-import { ACCOUNTS, APPLE_SIGN_IN, SITE, SUPPORT } from "../../config/site";
+import { ACCOUNTS, APPLE_SIGN_IN, PARENT, SITE, SUPPORT } from "../../config/site";
 import { CHECKOUT } from "../../config/pricing";
 import { APP_STORE_KEY } from "../../config/app-store";
 
@@ -10,8 +10,10 @@ const { locale } = Astro.params as { locale: string };
 const ui = t(locale);
 const P = ui.privacy;
 const [deletePre, deletePost] = P.deleteLink.split("{link}");
-// With accounts on (config/site.ts), the page says what an account keeps (and that it keeps the hearts too), and links
-// to the page on deleting an account (delete-account.astro); with the checkout on (config/pricing.ts),
+const parentSite = PARENT.url.replace(/^https?:\/\//, "");
+// With accounts on (config/site.ts), the page says what an account keeps (and that it keeps the hearts too), that it is
+// one account for The Nahwi and The Mantiqi (the shared Supabase project, decisions 2026-12-18), and links to the page
+// on deleting an account (delete-account.astro); with the checkout on (config/pricing.ts),
 // what Paddle and the account keep of a payment; with a gift link, that gifts are paid on Stripe's page; with
 // RevenueCat's key (config/app-store.ts), what buying through Apple in the iPhone app passes on.
 ---
@@ -37,6 +39,7 @@ const [deletePre, deletePost] = P.deleteLink.split("{link}");
         <>
           <h2>{P.accountTitle}</h2>
           <p>{P.account}</p>
+          <p>{fmt(P.accountShared, { parentSite })}</p>
           {APPLE_SIGN_IN && <p>{P.accountApple}</p>}
           <p>{deletePre}<a href={`/${locale}/delete-account/`}>{P.deleteLinkText}</a>{deletePost}</p>
           <p>{P.accountPassword}</p>

@@ -10,14 +10,17 @@
  * Vercel environment variables:
  *   PADDLE_WEBHOOK_SECRET      the secret of the notification destination (Paddle → Events → Notifications)
  *   SUPABASE_SERVICE_ROLE_KEY  the Supabase secret key, which may write licences (row-level security does not apply to it)
- * The Supabase address is the public one (apps/web/src/config/supabase-public.ts).
+ * The Supabase address is the public one (apps/web/src/config/supabase-public.ts). The project is The Mantiqi's,
+ * shared (decisions 2026-12-18): every request names The Nahwi's schema (SCHEMA, the headers Accept-Profile and
+ * Content-Profile), or it would write into The Mantiqi's tables. Tested in apps/web/test/shared-project.test.ts.
  *
  * Answers 200 once the licence is written (or the event is not one we keep), 401 for a bad signature, 500 when the
  * database refuses, so that Paddle tries again later.
  */
 import { licenceFromEvent, refilledHearts, refillFromEvent, refundFromEvent, verifySignature } from "./_paddle.js";
 
-const SUPABASE_URL = "https://replace-with-the-nahwi-project.supabase.co";
+const SUPABASE_URL = "https://ltwvljjfhdtcxhiubdpj.supabase.co";
+const SCHEMA = "nahwi";
 const json = (data, status = 200) => Response.json(data, { status });
 
 export async function POST(request) {
@@ -43,14 +46,24 @@ export async function POST(request) {
 
   let event;
   try { event = JSON.parse(body); } catch { return json({ ok: false }, 400); }
-  const headers = { apikey: key, "Content-Type": "application/json", Prefer: "resolution=merge-duplicates,return=minimal" };
+  const headers = {
+    apikey: key, "Content-Type": "application/json", "Accept-Profile": SCHEMA, "Content-Profile": SCHEMA,
+    Prefer: "resolution=merge-duplicates,return=minimal",
+  };
   // A legacy service-role key is a JWT and also goes in Authorization; the newer secret keys (sb_secret_…) go in apikey only.
   if (key.startsWith("eyJ")) headers.Authorization = `Bearer ${key}`;
 
-  // A hearts refill: all five back, on the learner's profile (the browser picks it up when it syncs).
+  // A hearts refill: all five back, on the learner's profile (the browser picks it up when it syncs). Written as an
+  // upsert, so that an account without a profile at The Nahwi (possible in the shared project, supabase/nahwi-schema.sql)
+  // gets one with the refill instead of losing it.
   const refill = refillFromEvent(event);
   if (refill) {
-    const r = await fetch(`${SUPABASE_URL}/rest/v1/profiles?id=eq.${refill}`, { method: "PATCH", headers: { ...headers, Prefer: "return=minimal" }, body: JSON.stringify({ hearts: refilledHearts() }) });
+    const r = await fetch(`${SUPABASE_URL}/rest/v1/profiles?on_conflict=id`, { method: "POST", headers, body: JSON.stringify({ id: refill, hearts: refilledHearts() }) });
+    if (r.status === 409 && /23503/.test(await r.clone().text())) {
+      // No such account any more (deleted before the payment arrived): nothing to refill, and nothing to try again.
+      console.warn("paddle", event.event_type, "hearts", refill, "no such account");
+      return json({ ok: true, kept: false, hearts: true });
+    }
     if (!r.ok) {
       console.error("paddle", event.event_type, "hearts", refill, "supabase", r.status, (await r.text()).slice(0, 300));
       return json({ ok: false }, 500);

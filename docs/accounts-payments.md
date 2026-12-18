@@ -5,15 +5,24 @@ record. Gifts go through a Stripe Payment Link. The secret keys are only in Verc
 
 **For The Nahwi all of this is still off.** It is The Mantiqi's system, copied whole and kept working in the tests;
 the dates below ("on since …") are The Mantiqi's. Here accounts and Apple sign-in are off (`config/site.ts`), the
-Supabase address is a placeholder, the Paddle ids and prices in `config/pricing.json` are The Mantiqi's as
-placeholders, and no Stripe link is set. `docs/setup-new-site.md` says in which order to turn them on.
+database is The Mantiqi's Supabase project with The Nahwi's own schema `nahwi` still to be made in it (below), the
+Paddle ids and prices in `config/pricing.json` are The Mantiqi's as placeholders, and no Stripe link is set.
+`docs/setup-new-site.md` says in which order to turn them on.
 
 ## Accounts (Supabase, EU, Frankfurt)
 
-- The public URL and publishable key are in `apps/web/src/config/supabase-public.ts` (browser code imports it;
-  `SUPABASE` in `config/site.ts` re-exports it). The schema is in `supabase/migrations/` (tested on plain Postgres,
-  `supabase/README.md`); the first two migrations are applied, the access codes (`20261115120000_access_codes.sql`)
-  not yet.
+- **One project, two sites** (decisions 2026-12-18): The Nahwi uses The Mantiqi's Supabase project, whose public URL
+  and publishable key are in `apps/web/src/config/supabase-public.ts` (browser code imports it; `SUPABASE` in
+  `config/site.ts` re-exports it). The Mantiqi's data is in the schema `public`, The Nahwi's in `nahwi`, made by
+  `supabase/nahwi-schema.sql` from `supabase/migrations/` (tested beside The Mantiqi's on plain Postgres,
+  `supabase/README.md`). Every request names `nahwi`: the browser's client with `db: { schema }`
+  (`lib/supabase-client.ts`), a plain request with `SCHEMA_HEADERS` (Accept-Profile, Content-Profile;
+  `scripts/lesson-comments.ts`), the webhooks with the same headers; a request without them would reach The Mantiqi's
+  tables. One account works on both sites: a new account gets a profile in both schemas, and progress, access, hearts,
+  codes, moderators and messages stay apart. The sign-in mails, Google's consent screen and the site URL are The
+  Mantiqi's. Deleting the account on either site deletes it on both, with everything kept for it on both; the account
+  page's confirmation (`account.deleteConfirm`), the delete page (`deleteAccount.shared`) and the privacy page
+  (`privacy.accountShared`) say so, and "We have sent a mail" says that it comes from The Mantiqi (`account.sent`).
 - `/<locale>/account/` (noindex, not in the sitemap; `scripts/account-page.ts`) signs in with a mail (a link and a
   6-digit code, so it works in the installed app too) or with Google (PKCE; both come back to the account page with
   `?code=`). It offers save now, a password to set, sign out (progress stays on the device), download my data and
@@ -37,9 +46,9 @@ placeholders, and no Stripe link is set. `docs/setup-new-site.md` says in which 
   signed in (name and address from this browser's own session), "Your account", "Your progress", "Moderation" for
   moderators only (`data-moderator`, set before paint from `nahwi-moderator`) and "Sign out", which signs out here and
   reloads the page.
-- Set up in Supabase: redirect URLs; Resend SMTP for the sign-in mails from login@thenahwi.com, with the 6-digit
-  code in the template; the Google provider (Google's brand verification is asked for, so the consent screen may show
-  the project's supabase.co address until then). The CSP's `connect-src` allows the Supabase URL.
+- Set up in Supabase (The Mantiqi's settings, serving both sites): the redirect URLs, with `https://thenahwi.com/**`
+  and `thenahwi://auth` added for The Nahwi; Resend SMTP for the sign-in mails, with the 6-digit code in the template;
+  the Google provider. The CSP's `connect-src` allows the Supabase URL.
 - Email with a code or a password (`lib/email-signin.ts`, the same on the account page and in the subscribe window;
   since 24 November 2026): a switch "Code by email" / "Password" above the form, remembered in this browser
   (`nahwi-signin-mode`). With a password the reader signs in (`signInWithPassword`), or creates an account
@@ -58,8 +67,10 @@ placeholders, and no Stripe link is set. `docs/setup-new-site.md` says in which 
   `comments`, read by a moderator before they appear; anyone can report a published one, and a moderator can block a
   writer (`comment_blocks`). They are in the data download (`export_my_data`), deleted with the account (the block
   too), and described on the privacy page (`privacy.comments`).
-- `e2e/account.spec.ts` answers every Supabase request itself. The service-role key is only in Vercel
-  (`SUPABASE_SERVICE_ROLE_KEY`), read by server functions.
+- `e2e/account.spec.ts` answers every Supabase request itself, and refuses (and fails the test on) any request to the
+  REST API that does not name the schema `nahwi` (`e2e/supabase.ts`, also in `comments` and `app-ios`); a test signs in
+  an account without a profile at The Nahwi. The service-role key is only in Vercel (`SUPABASE_SERVICE_ROLE_KEY`, the
+  shared project's), read by server functions.
 
 ## Access (`config/pricing.ts`, rules in `lib/progress.js`)
 
@@ -119,8 +130,9 @@ paywall goes on together with the checkout, once Paddle has approved the site.
 - Webhooks go to `api/paddle.js`. The destination in Paddle is `https://thenahwi.com/api/paddle/`, **with the
   slash** (without it the site answers with a redirect, which a webhook does not follow). Env:
   `PADDLE_WEBHOOK_SECRET`, `SUPABASE_SERVICE_ROLE_KEY`. The logic (signature check, subscription → licence with three
-  days' grace) is in `api/_paddle.js`, tested in `apps/web/test/paddle.test.js`. It upserts `licences` by
-  `provider_id` (migration `20261108120000_licences_paddle.sql`). The account page shows the access and Paddle's links
+  days' grace) is in `api/_paddle.js`, tested in `apps/web/test/paddle.test.js`. It upserts `nahwi.licences` by
+  `provider_id` (migration `20261108120000_licences_paddle.sql`), with the schema headers (tested in
+  `test/shared-project.test.ts`). The account page shows the access and Paddle's links
   to cancel or change the payment method.
 
 ## The iPhone app: signing in and buying through Apple
@@ -169,8 +181,9 @@ bridge is on the page (or with `?source=ios` for the session, to try it in a bro
 
 Made by the owner; nothing on the site lists them.
 
-- **Access codes** give full access without paying, for a set time. Our own table in Supabase (migration
-  `20261115120000_access_codes.sql`, tested in `supabase/tests/20-access-codes.sql`): a code is kept only as the
+- **Access codes** give full access without paying, for a set time. Our own table in Supabase, The Nahwi's own
+  (`nahwi.access_codes`: a code of The Mantiqi's opens nothing here; migration `20261115120000_access_codes.sql`,
+  tested in `supabase/tests/20-access-codes.sql`): a code is kept only as the
   SHA-256 of its letters and digits (case, spaces and dashes do not count; at least 8), with a number of uses, the
   days of access it gives (or for good) and an optional last day to redeem it. A signed-in reader redeems it on the
   account page ("Have a code?"; `redeem_code`), once per account, at most 10 tries a day; it writes a licence
@@ -180,11 +193,11 @@ Made by the owner; nothing on the site lists them.
 
   ```sql
   -- make one (keep the code: the table holds only its hash)
-  select public.create_access_code('VRIENDEN-2026', days => 365, max_uses => 10, note => 'family and friends');
+  select nahwi.create_access_code('VRIENDEN-2026', days => 365, max_uses => 10, note => 'family and friends');
   -- see them
-  select note, days, max_uses, uses, expires_at, active from public.access_codes order by created_at;
+  select note, days, max_uses, uses, expires_at, active from nahwi.access_codes order by created_at;
   -- stop one (access already given stays until its end; to end it too, set ends_at in licences)
-  update public.access_codes set active = false where note = 'family and friends';
+  update nahwi.access_codes set active = false where note = 'family and friends';
   ```
 
 - **Staff access** (moderators and the teacher): a moderator's browser opens every lesson and book by itself
@@ -193,8 +206,8 @@ Made by the owner; nothing on the site lists them.
   `staff:<user>`, status `staff`). For every moderator at once:
 
   ```sql
-  insert into public.licences (user_id, kind, provider_id, status, starts_at, ends_at)
-  select m.user_id, 'personal', 'staff:' || m.user_id, 'staff', now(), null from public.moderators m
+  insert into nahwi.licences (user_id, kind, provider_id, status, starts_at, ends_at)
+  select m.user_id, 'personal', 'staff:' || m.user_id, 'staff', now(), null from nahwi.moderators m
   on conflict (provider_id) do nothing;
   ```
 
@@ -213,8 +226,10 @@ on 18 November 2026; its price id is `paddle.refill` in `config/pricing.json`; w
 quantity to change; its amount is set in Paddle.
 The button in a test (`[data-refill]`, signed in, CHECKOUT on, not in the Android app) opens Paddle's overlay with
 `custom_data { user_id, kind: "hearts" }` (`lib/paddle-client.ts` `checkoutRefill`) and comes back with `?refilled=1`.
-The webhook turns a `transaction.completed` of kind "hearts" into `profiles.hearts = { n: 5, at, r }`
-(`refillFromEvent` in `api/_paddle.js`, tested), and the page's account sync picks it up within seconds. The owner can
+The webhook turns a `transaction.completed` of kind "hearts" into `nahwi.profiles.hearts = { n: 5, at, r }`
+(`refillFromEvent` in `api/_paddle.js`, tested), written as an upsert, so an account without a profile at The Nahwi gets
+one with the refill (an account deleted before the payment arrived is answered 200, not tried again), and the page's
+account sync picks it up within seconds. The owner can
 give a refill in the SQL Editor (the query is at the top of the migration).
 
 ## Support (gifts)
@@ -248,6 +263,8 @@ commit 722e6c5) says step by step how to delete an account, on the website and i
 and iPhone, what to do when you cannot sign in any more, that a subscription must be cancelled first, what is deleted
 and what is kept, and (`#data`) how to delete some data while keeping the account. It names the buttons with the
 account page's own labels (`account.delete`, `account.deleteYes`, `account.planManage`, `account.download`) and a
-message's (`comments.remove`, `comments.removeSure`). Google Play's Data safety form links to it and to `#data` once
+message's (`comments.remove`, `comments.removeSure`), and (`#shared`, `deleteAccount.shared`) that the account is also
+The Mantiqi's, so deleting it on either site deletes it on both. Google Play's Data safety form links to it and to `#data` once
 accounts are on (`store/android/README.md`). The page exists already; the privacy page links to it only with
-`ACCOUNTS` on (`privacy.deleteLink`). Keep it in step with `delete_my_account()` and the privacy page.
+`ACCOUNTS` on (`privacy.deleteLink`). Keep it in step with `nahwi.delete_my_account()` (`supabase/nahwi-schema.sql`)
+and the privacy page.

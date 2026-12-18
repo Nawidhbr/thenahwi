@@ -14,7 +14,7 @@ An npm-workspaces monorepo, Node 22+:
 | `api/` | Vercel server functions: `contact.js`, `error.js`, `paddle.js` and `revenuecat.js` (their logic in `_paddle.js` and `_revenuecat.js`). |
 | `scripts/` | Build and maintenance scripts: the site check, the local server for the tests, IndexNow, the Paddle prices, the news finder. |
 | `e2e/` | Playwright tests against the built site. |
-| `supabase/` | The database schema for accounts (migrations) and its tests on plain Postgres. |
+| `supabase/` | The database schema for accounts (migrations, as The Mantiqi has them in `public`; `nahwi-schema.sql`, the same in The Nahwi's schema `nahwi` of The Mantiqi's shared project) and its tests on plain Postgres. |
 | `store/` | The apps: `android/` (the Play listing for a Trusted Web Activity of the site) and `ios/` (the Capacitor project of the iPhone app; `store/ios/README.md`). Not workspaces: Vercel never installs them. |
 | `archive/` | Kept for later, not built: the Keystatic editing screen (`archive/README.md`). |
 | `docs/` | These documents. |

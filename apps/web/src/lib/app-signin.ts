@@ -8,9 +8,11 @@ import { IOS_APP } from "../config/app";
 import { bridge, call, codeOf } from "./native";
 
 export type Provider = "google" | "apple";
+/** Only signing in is used here, the same whichever schema the client reads (lib/supabase-client.ts: nahwi). */
+type AuthClient = Pick<SupabaseClient, "auth">;
 
 /** Starts a sign-in. Resolves with an error to show, or null (also when the reader closed the window). */
-export async function oauthSignIn(supabase: SupabaseClient, provider: Provider, back: string): Promise<unknown> {
+export async function oauthSignIn(supabase: AuthClient, provider: Provider, back: string): Promise<unknown> {
   if (!bridge()) {
     const { error } = await supabase.auth.signInWithOAuth({ provider, options: { redirectTo: back } });
     return error;
@@ -50,7 +52,7 @@ export function startAddress(supabaseAddress: string, origin = location.origin):
   return `${origin}/api/sign-in/?to=${encodeURIComponent(supabaseAddress)}`;
 }
 
-async function webAuthInApp(supabase: SupabaseClient, provider: Provider) {
+async function webAuthInApp(supabase: AuthClient, provider: Provider) {
   const { data, error } = await supabase.auth.signInWithOAuth({
     provider,
     options: { redirectTo: `${IOS_APP.callbackScheme}://auth`, skipBrowserRedirect: true },
@@ -73,7 +75,7 @@ export async function nonce(): Promise<{ raw: string; hashed: string }> {
 
 type AppleAnswer = { response: { identityToken: string; givenName: string | null; familyName: string | null } };
 
-async function appleInApp(supabase: SupabaseClient) {
+async function appleInApp(supabase: AuthClient) {
   const n = await nonce();
   const { response } = await call<AppleAnswer>("SignInWithApple", "authorize", {
     clientId: IOS_APP.bundleId,

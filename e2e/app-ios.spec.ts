@@ -2,11 +2,11 @@ import { expect, test, type Page, type Route } from "@playwright/test";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { live } from "./flags";
+import { SUPABASE, guardSchema, schemaMisses, schemaRefusal, wrongSchema } from "./supabase";
 
 // The iPhone app (store/ios): the site in Capacitor's web view. A stand-in for Capacitor's bridge records every native
 // call and answers some; Supabase is answered here too. Buying through Apple is walked by npm run check:payments.
 
-const SUPABASE = "https://replace-with-the-nahwi-project.supabase.co";
 const user = { id: "11111111-1111-1111-1111-111111111111", aud: "authenticated", role: "authenticated", email: "learner@example.org", app_metadata: { provider: "google" }, user_metadata: {}, created_at: "2026-11-25T12:00:00Z" };
 const session = () => ({ access_token: "test-access", refresh_token: "test-refresh", token_type: "bearer", expires_in: 3600, expires_at: Math.floor(Date.now() / 1000) + 3600, user });
 type Call = { plugin: string; method: string; options: Record<string, unknown> };
@@ -31,6 +31,9 @@ async function bridge(page: Page, answers: Record<string, unknown> = {}) {
 }
 const calls = async (page: Page): Promise<Call[]> => JSON.parse((await page.evaluate(() => sessionStorage.getItem("native"))) || "[]");
 
+// Every request to the database must name The Nahwi's schema (e2e/supabase.ts): checked after each test.
+guardSchema();
+
 /** Supabase: a code or Apple's token makes a session; every other request gets an empty answer. */
 async function fakeSupabase(page: Page) {
   const seen: { path: string; query: string; body: unknown }[] = [];
@@ -40,6 +43,8 @@ async function fakeSupabase(page: Page) {
     let body: unknown = null;
     try { body = req.postDataJSON(); } catch {}
     seen.push({ path: url.pathname, query: url.search, body });
+    const miss = wrongSchema(req);
+    if (miss) { schemaMisses.push(miss); return route.fulfill(schemaRefusal(miss)); }
     const json = (data: unknown, status = 200) => route.fulfill({ status, contentType: "application/json", body: JSON.stringify(data) });
     if (url.pathname === "/auth/v1/token") return json(session());
     if (url.pathname === "/auth/v1/user") return json(user);

@@ -1,11 +1,11 @@
 import { expect, test, type Page, type Route } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { ACCOUNTS } from "./flags";
+import { SUPABASE, guardSchema, schemaMisses, schemaRefusal, wrongSchema } from "./supabase";
 
 // Accounts (phase 3): signing in with a mailed code or a password, Google's way out and back, and progress kept in
 // step with the account, the highest score winning. Supabase is not contacted: every request to it is answered here.
 
-const SUPABASE = "https://replace-with-the-nahwi-project.supabase.co";
 const bundle = JSON.parse(readFileSync(new URL("../packages/content/generated/terms.json", import.meta.url), "utf8"));
 const terms: { slug: string }[] = Array.isArray(bundle) ? bundle : bundle.terms;
 const [first, second] = terms.map((t) => t.slug);
@@ -15,8 +15,14 @@ const session = () => ({ access_token: "test-access", refresh_token: "test-refre
 
 type Calls = { path: string; body: unknown }[];
 
-/** Answer Supabase: the account already holds `remote` scores (and `seen` steps); records what the page sends. */
-async function fakeSupabase(page: Page, remote: Record<string, number> = {}, seen: string[] = []) {
+// Every request to the database must name The Nahwi's schema (e2e/supabase.ts): checked after each test.
+guardSchema();
+
+/**
+ * Answer Supabase: the account already holds `remote` scores (and `seen` steps); records what the page sends. With
+ * `noProfile`, the account has no profile at The Nahwi (one made on The Mantiqi, in the shared project).
+ */
+async function fakeSupabase(page: Page, remote: Record<string, number> = {}, seen: string[] = [], opts: { noProfile?: boolean } = {}) {
   const calls: Calls = [];
   // The account's licences; the access code FRIENDS2026 (any case, spaces or dashes) adds one for 30 days.
   const licences: { starts_at: string; ends_at: string | null; manage_url: null; update_url: null }[] = [];
@@ -26,6 +32,8 @@ async function fakeSupabase(page: Page, remote: Record<string, number> = {}, see
     let body: unknown = null;
     try { body = req.postDataJSON(); } catch {}
     calls.push({ path: url.pathname, body });
+    const miss = wrongSchema(req);
+    if (miss) { schemaMisses.push(miss); return route.fulfill(schemaRefusal(miss)); }
     const json = (data: unknown, status = 200) => route.fulfill({ status, contentType: "application/json", body: JSON.stringify(data) });
     switch (url.pathname) {
       case "/auth/v1/otp": return json({});
@@ -54,7 +62,7 @@ async function fakeSupabase(page: Page, remote: Record<string, number> = {}, see
         return json(Object.entries(all).map(([key, score]) => ({ key, score })));
       }
       case "/rest/v1/rpc/merge_visited": return json([...new Set([...seen, ...(((body as { incoming?: string[] })?.incoming) || [])])]);
-      case "/rest/v1/profiles": return json(req.method() === "GET" ? [{ madrasa: null }] : []);
+      case "/rest/v1/profiles": return json(req.method() === "GET" && !opts.noProfile ? [{ madrasa: null }] : []);
       case "/rest/v1/licences": return json(licences);
       case "/rest/v1/rpc/redeem_code": {
         const code = String((body as { code?: string })?.code || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
@@ -269,6 +277,25 @@ test("on any page, a signed-in reader's progress is merged with the account's", 
     .map((c) => (c.body as { incoming: Record<string, number> }).incoming[first]).at(-1)).toBe(10);
 });
 
+test("an account without a profile at The Nahwi (made on The Mantiqi) still keeps its progress in step", async ({ page }) => {
+  const calls = await fakeSupabase(page, { [second]: 7 }, [], { noProfile: true });
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(String(e)));
+  await page.addInitScript((s) => {
+    if (sessionStorage.getItem("seeded")) return;
+    localStorage.setItem("nahwi-auth", JSON.stringify(s));
+    localStorage.setItem("scores", JSON.stringify({}));
+    localStorage.setItem("madrasa", "indian");
+    sessionStorage.setItem("seeded", "1");
+  }, session());
+  await page.goto(`/en/terms/${first}/`);
+  await expect.poll(() => scoresOf(page)).toMatchObject({ [second]: 7 });
+  // The path chosen in this browser is offered to the account as usual; the database keeps it once the profile exists.
+  await expect.poll(() => calls.some((c) => c.path === "/rest/v1/profiles" && (c.body as { madrasa?: string })?.madrasa === "indian")).toBe(true);
+  expect(await page.evaluate(() => localStorage.getItem("madrasa"))).toBe("indian");
+  expect(errors).toEqual([]);
+});
+
 test("readers without an account do not load the account code", async ({ page }) => {
   const calls = await fakeSupabase(page);
   const scripts: string[] = [];
@@ -292,6 +319,10 @@ test("the page on deleting an account, which Google Play links to, opens without
   await expect(page.locator("main")).toContainText("“Delete my account”, then “Delete for good”");
   await expect(page.locator("main")).toContainText("“Delete” under your message, then “Delete for good?”");
   await expect(page.locator("main")).not.toContainText("{");
+  // One account for The Nahwi and The Mantiqi (the shared Supabase project): deleting it here deletes it there too.
+  await expect(page.locator("#shared")).toContainText("One account for both sites");
+  await expect(page.locator("#shared")).toContainText("deletes it on The Mantiqi too");
+  await expect(page.locator("#shared")).toContainText("themantiqi.com");
   // In another language, in that language.
   await page.goto("/nl/delete-account/");
   await expect(page.locator("h1")).toHaveText("Je account verwijderen");
@@ -309,4 +340,7 @@ test("the privacy page says that an account keeps the hearts only while accounts
   await expect(legal).toContainText("Your hearts (how many tests you can take now");
   if (ACCOUNTS) await expect(legal).toContainText("With an account your hearts are also kept with it");
   else await expect(legal).not.toContainText("With an account");
+  // With accounts on it also says that the account is shared with The Mantiqi, and deleted on both.
+  if (ACCOUNTS) await expect(legal).toContainText("One account for both sites");
+  else await expect(legal).not.toContainText("One account for both sites");
 });

@@ -4,7 +4,7 @@
 // then is the Supabase client loaded. Every message is put on the page as text, never as HTML. Any reader may report a
 // published message (report_comment(), supabase/migrations/20261126120000_comment_reports.sql): the third report takes it
 // off the page until a moderator has read it again; the browser remembers what it reported (localStorage).
-import { AUTH_STORAGE_KEY, SUPABASE_PUBLIC } from "../config/supabase-public";
+import { AUTH_STORAGE_KEY, SCHEMA_HEADERS, SUPABASE_PUBLIC } from "../config/supabase-public";
 
 type Item = {
   id: string; locale: string; body: string; display_name: string | null; reply: string | null;
@@ -33,11 +33,14 @@ export function start() {
 const reportedIds = (): string[] => { try { return JSON.parse(localStorage.getItem(REPORTED) || "[]"); } catch { return []; } };
 const rememberReported = (id: string) => { try { localStorage.setItem(REPORTED, JSON.stringify([...reportedIds().filter((x) => x !== id), id].slice(-200))); } catch {} };
 
-/** Reports a published message, with or without an account (a plain request with the publishable key). */
+/**
+ * Reports a published message, with or without an account (a plain request with the publishable key). Plain requests
+ * name The Nahwi's schema themselves (SCHEMA_HEADERS): the project is shared with The Mantiqi (decisions 2026-12-18).
+ */
 async function reportItem(id: string): Promise<boolean> {
   const r = await fetch(`${SUPABASE_PUBLIC.url}/rest/v1/rpc/report_comment`, {
     method: "POST",
-    headers: { apikey: SUPABASE_PUBLIC.publishableKey, "content-type": "application/json" },
+    headers: { apikey: SUPABASE_PUBLIC.publishableKey, "content-type": "application/json", ...SCHEMA_HEADERS },
     body: JSON.stringify({ comment_id: id }),
   });
   return r.ok;
@@ -45,7 +48,7 @@ async function reportItem(id: string): Promise<boolean> {
 
 async function publicItems(page: string): Promise<Item[]> {
   const url = `${SUPABASE_PUBLIC.url}/rest/v1/comments_public?select=${COLUMNS}&page=eq.${encodeURIComponent(page)}&order=created_at.asc&limit=200`;
-  const r = await fetch(url, { headers: { apikey: SUPABASE_PUBLIC.publishableKey, accept: "application/json" } });
+  const r = await fetch(url, { headers: { apikey: SUPABASE_PUBLIC.publishableKey, accept: "application/json", ...SCHEMA_HEADERS } });
   if (!r.ok) throw new Error(`comments ${r.status}`);
   return r.json();
 }

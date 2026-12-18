@@ -83,14 +83,19 @@ script errors (crash logs: "App info and performance", for app functionality, no
 Analytics is not enabled yet; once it is, page views are counted in aggregate, without cookies or IP addresses. No
 account can be made, so no account-deletion link is needed yet.
 
-**Once accounts are on**, the table below applies, and Google Play then asks for a page on deleting an account: copy
-The Mantiqi's (`[locale]/delete-account.astro`, its commit 722e6c5) and give its two links in the Data safety form.
-Turn on reporting and blocking under the lessons first (`docs/study.md`, "Questions and remarks"), and answer "users
-interact: yes" in the content rating.
+**Once accounts are on** (`ACCOUNTS` in `config/site.ts`, after `supabase/nahwi-schema.sql` has run; `docs/setup-new-site.md`,
+step 6), update the Data safety form with the table below, and give Google Play the two links of the page on deleting
+an account, which exists already (`[locale]/delete-account.astro`, commit be0211d): "Delete account URL"
+`https://thenahwi.com/en/delete-account/`, and for deleting some data while keeping the account
+`https://thenahwi.com/en/delete-account/#data`. Reporting and blocking under the lessons are there too (the same
+commit; `docs/study.md`, "Questions and remarks"), so answer "users interact: yes" in the content rating. The account
+is one account for The Nahwi and The Mantiqi (one Supabase project, decisions 2026-12-18): the delete page and the
+privacy page say that deleting it on either site deletes it on both; the data is still collected by The Nahwi's own
+developer account (AQLI Soft) and not shared with a third party, since both sites are the owner's.
 
 | Data | Collected | Why | Notes |
 | --- | --- | --- | --- |
-| Email address | yes, optional | account | only with an account; deletable on the account page |
+| Email address | yes, optional | account | only with an account (one account for The Nahwi and The Mantiqi); deletable on the account page |
 | Name, profile picture address | yes, optional | account | only when signing in with Google |
 | App activity (test scores, steps seen, madrasa path) | yes, optional | app functionality | only with an account; otherwise it stays on the device |
 | Messages (contact form: name, email, subject, message) | yes, optional | customer support | sent by email; not stored on the site |

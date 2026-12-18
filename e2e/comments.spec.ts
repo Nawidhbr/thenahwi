@@ -1,11 +1,11 @@
 import { expect, test, type Page, type Route } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { ACCOUNTS } from "./flags";
+import { SUPABASE, guardSchema, schemaMisses, schemaRefusal, wrongSchema } from "./supabase";
 
 // Questions and remarks under a lesson (components/LessonComments.astro) and the moderation page. Supabase is not
 // contacted: every request to it is answered here, like in account.spec.ts.
 
-const SUPABASE = "https://replace-with-the-nahwi-project.supabase.co";
 const bundle = JSON.parse(readFileSync(new URL("../packages/content/generated/terms.json", import.meta.url), "utf8"));
 const terms: { slug: string }[] = Array.isArray(bundle) ? bundle : bundle.terms;
 const first = terms[0].slug;
@@ -21,6 +21,9 @@ const published = [
 
 type Call = { method: string; path: string; search: string; body: unknown };
 
+// Every request to the database must name The Nahwi's schema (e2e/supabase.ts): checked after each test.
+guardSchema();
+
 async function fakeSupabase(page: Page, opts: { own?: unknown[]; moderator?: boolean; pending?: unknown[]; reported?: unknown[]; blocked?: string[] } = {}) {
   const calls: Call[] = [];
   const own = [...(opts.own || [])];
@@ -33,6 +36,8 @@ async function fakeSupabase(page: Page, opts: { own?: unknown[]; moderator?: boo
     // Cross-origin answers need these, or the browser drops a DELETE after its preflight.
     const cors = { "access-control-allow-origin": "*", "access-control-allow-methods": "GET, POST, DELETE, PATCH, HEAD, OPTIONS", "access-control-allow-headers": "*", "access-control-expose-headers": "content-range" };
     if (req.method() === "OPTIONS") return route.fulfill({ status: 204, headers: cors });
+    const miss = wrongSchema(req);
+    if (miss) { schemaMisses.push(miss); return route.fulfill(schemaRefusal(miss)); }
     const json = (data: unknown, status = 200, headers: Record<string, string> = {}) => route.fulfill({ status, contentType: "application/json", headers: { ...cors, ...headers }, body: JSON.stringify(data) });
     switch (url.pathname) {
       case "/rest/v1/comments_public": return json(published);

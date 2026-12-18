@@ -4,6 +4,9 @@ import { createClient } from "@supabase/supabase-js";
 import { AUTH_STORAGE_KEY, SUPABASE_PUBLIC } from "../config/supabase-public";
 
 export const supabase = createClient(SUPABASE_PUBLIC.url, SUPABASE_PUBLIC.publishableKey, {
+  // The project is shared with The Mantiqi (decisions 2026-12-18): every .from() and .rpc() goes to The Nahwi's own
+  // schema, never to The Mantiqi's (public). Signing in is shared: one account for both sites.
+  db: { schema: SUPABASE_PUBLIC.schema },
   auth: {
     // PKCE: a link or a Google sign-in comes back with ?code=, which only this browser can exchange for a session.
     flowType: "pkce",

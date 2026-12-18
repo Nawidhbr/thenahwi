@@ -31,9 +31,10 @@ export const ANALYTICS = env.VERCEL_ENV === "production" && env.ANALYTICS !== "o
 export const SUPABASE = SUPABASE_PUBLIC;
 
 /**
- * Accounts (sign in with email or Google, /<locale>/account/). Off until The Nahwi's own Supabase project exists
- * (docs/setup-new-site.md): while false the page works for whoever opens it, but nothing links to it: no account
- * button in the header, and the privacy page does not mention accounts yet. Turn on once supabase/README.md is done.
+ * Accounts (sign in with email or Google, /<locale>/account/). Off until The Nahwi's schema exists in The Mantiqi's
+ * Supabase project, which it shares (decisions 2026-12-18; docs/setup-new-site.md, step 6): while false the page works
+ * for whoever opens it, but nothing links to it: no account button in the header, and the privacy page does not mention
+ * accounts yet. Turn on once supabase/nahwi-schema.sql has run and `nahwi` is exposed (supabase/README.md).
  */
 export const ACCOUNTS = false;
 

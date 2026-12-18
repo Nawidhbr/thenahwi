@@ -1,3 +1,6 @@
+-- NOT FOR THE NAHWI'S DATABASE AS IT STANDS: The Nahwi shares The Mantiqi's Supabase project, where public is The
+-- Mantiqi's schema (decisions 2026-12-18). Run supabase/nahwi-schema.sql instead, which holds this file in nahwi; this
+-- file stays here in the public form, as The Mantiqi has it, for the tests (supabase/README.md).
 -- The Nahwi, phase 3: optional accounts, progress that travels with the learner, and licences for the paid lessons.
 -- NOT APPLIED YET. Apply in the Supabase dashboard (SQL Editor → paste → Run) or with the Supabase CLI
 -- (`supabase db push`), once the plan for phase 3 is agreed. See supabase/README.md.

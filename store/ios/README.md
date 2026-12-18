@@ -73,10 +73,12 @@ What only the owner can do (accounts, keys, the Mac, paying) is marked; the rest
 2. **Apple Developer → Certificates, IDs & Profiles → Identifiers → `com.thenahwi.app`** (owner): tick **Associated
    Domains** (Sign in with Apple is on already; In-App Purchase is on by default). With automatic signing Xcode does this
    too.
-3. **Supabase → Authentication** (owner):
-   - URL Configuration → Redirect URLs: add `thenahwi://auth` (without it Google's sign-in in the app never returns);
-   - Sign In / Providers → Apple → Client IDs: `com.thenahwi.web,com.thenahwi.app` (the website's first; the second
-     lets Supabase accept Apple's token from the app).
+3. **Supabase → Authentication** (owner; The Mantiqi's project, shared, decisions 2026-12-18):
+   - URL Configuration → Redirect URLs: `thenahwi://auth` (without it Google's sign-in in the app never returns; added
+     on 18 December 2026);
+   - Sign In / Providers → Apple → Client IDs: add `com.thenahwi.app` at the end, after The Mantiqi's own ids (it lets
+     Supabase accept Apple's token from the app); never replace or reorder The Mantiqi's, whose Services ID must stay
+     first for its website.
 4. **App Store Connect** (owner): Apps → New App: iOS, name "The Nahwi", primary language English, bundle ID
    `com.thenahwi.app`, SKU `thenahwi-ios`. Then:
    - Business → Agreements: the Paid Apps agreement, with the bank account and the tax forms;

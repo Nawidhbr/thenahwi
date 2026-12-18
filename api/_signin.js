@@ -4,7 +4,7 @@
  * reader on to Supabase's own sign-in address. Only that address is let through, and only for the app's way back
  * (thenahwi://), so this is no open redirect. Tested in apps/web/test/app-ios.test.ts.
  */
-export const SUPABASE_URL = "https://replace-with-the-nahwi-project.supabase.co";
+export const SUPABASE_URL = "https://ltwvljjfhdtcxhiubdpj.supabase.co";
 export const APP_SCHEME = "thenahwi";
 
 /** The Supabase sign-in address to send the reader to, or null when `to` is not one. */

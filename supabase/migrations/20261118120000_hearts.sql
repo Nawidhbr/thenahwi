@@ -1,3 +1,6 @@
+-- NOT FOR THE NAHWI'S DATABASE AS IT STANDS: The Nahwi shares The Mantiqi's Supabase project, where public is The
+-- Mantiqi's schema (decisions 2026-12-18). Run supabase/nahwi-schema.sql instead, which holds this file in nahwi; this
+-- file stays here in the public form, as The Mantiqi has it, for the tests (supabase/README.md).
 -- The Nahwi: hearts (lib/progress.js), kept with the profile so that clearing a browser does not give them back and
 -- a refill reaches every device. Apply after the earlier migrations (SQL Editor → paste → Run). Safe to run more than
 -- once.

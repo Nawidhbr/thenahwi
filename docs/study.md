@@ -198,12 +198,15 @@ score.
   has read it again. A blocked account cannot write and is told so. Google Play and the App Store ask for both in an
   app where readers' messages are shown to others (as The Mantiqi has them, its commit f9feb3c; App Review Guideline
   1.2). The section is there only with accounts (`ACCOUNTS` in `config/site.ts`, since 18 December 2026): before The
-  Nahwi's Supabase project exists it could only say that nothing loaded and offer a sign-in that does not work, also in
-  the Android app. The database: `supabase/migrations/20261121120000_comments.sql` and
-  `20261126120000_comment_reports.sql`; tested in `supabase/tests/30-comments.sql`, `40-comment-reports.sql` and
+  Nahwi's schema exists in the shared Supabase project it could only say that nothing loaded and offer a sign-in that
+  does not work, also in the Android app. The database: `supabase/migrations/20261121120000_comments.sql` and
+  `20261126120000_comment_reports.sql`, made in the schema `nahwi` by `supabase/nahwi-schema.sql` (The Mantiqi's
+  messages, in `public`, are not shown here); tested in `supabase/tests/30-comments.sql`, `40-comment-reports.sql`,
+  `supabase/tests/nahwi/run.sh` and
   `e2e/comments.spec.ts` (the lesson's tests skipped while accounts are off; the moderation page's run).
 - **Moderation** (`/en/moderate/`, English only, noindex, linked from nowhere; `scripts/moderate.ts`): a moderator
-  (a row in `public.moderators`, added in the SQL Editor with the query at the top of the migration) sees what waits,
+  (a row in `nahwi.moderators`, added in the SQL Editor with the query in `supabase/nahwi-schema.sql`; a moderator of
+  The Mantiqi is not one here) sees what waits,
   publishes, hides or puts back, and writes an answer, shown under the message. The tab "Reported" holds the reported
   messages not yet hidden, newest report first, with the number of reports: "Keep" publishes one again and clears its
   reports; "Block the writer" (two clicks) hides every message of that account and stops it writing, until

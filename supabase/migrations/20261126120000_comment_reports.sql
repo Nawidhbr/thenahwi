@@ -1,3 +1,6 @@
+-- NOT FOR THE NAHWI'S DATABASE AS IT STANDS: The Nahwi shares The Mantiqi's Supabase project, where public is The
+-- Mantiqi's schema (decisions 2026-12-18). Run supabase/nahwi-schema.sql instead, which holds this file in nahwi; this
+-- file stays here in the public form, as The Mantiqi has it, for the tests (supabase/README.md).
 -- The Nahwi: reporting messages and blocking writers, for the questions and remarks under the lessons
 -- (20261121120000_comments.sql), as The Mantiqi has them (its commit f9feb3c). Google Play and Apple ask this of an app
 -- with content from users (Google Play's policy on user-generated content, App Review Guideline 1.2): a way to report

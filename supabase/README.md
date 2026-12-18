@@ -1,11 +1,80 @@
 # Supabase
 
-The database for optional accounts, progress on every device and licences for full access. The project lives in the
-EU (Frankfurt); its public URL and publishable key are in `apps/web/src/config/supabase-public.ts`, the secret key
-only in Vercel (`SUPABASE_SERVICE_ROLE_KEY`). How the site uses it: `docs/accounts-payments.md`.
+The database for optional accounts, progress on every device and licences for full access. How the site uses it:
+`docs/accounts-payments.md`.
 
-**For The Nahwi no project exists yet**: make one and run every file of `migrations/` in order
-(`docs/setup-new-site.md`, step 6). What follows is The Mantiqi's history, kept for the order and the checks.
+## The Nahwi's schema in The Mantiqi's project
+
+The Nahwi has no Supabase project of its own: it shares The Mantiqi's (EU, Frankfurt; decisions 2026-12-18), whose
+public URL and publishable key are in `apps/web/src/config/supabase-public.ts`; the secret key goes only into Vercel
+(`SUPABASE_SERVICE_ROLE_KEY`, the same secret key as The Mantiqi's). The Mantiqi's data is in the schema `public`;
+The Nahwi's is in its own schema `nahwi`, made by **`nahwi-schema.sql`**: every object of `migrations/` (in this
+repository written for `public`, as The Mantiqi has them), made again in the same order in `nahwi`, safe to run more
+than once, all in one transaction. Accounts (`auth.users`) are shared: one account for both sites.
+
+Running it (once, and again after a change to it):
+
+1. Supabase dashboard → The Mantiqi's project → **SQL Editor** → New query.
+2. Paste the whole of `nahwi-schema.sql` and press **Run**. The result is four lines, each with status `ok`: nine
+   tables in `nahwi`, each with row-level security; no account without a profile at The Nahwi; the triggers
+   `on_auth_user_created` (The Mantiqi's) and `on_auth_user_created_nahwi`; the API roles may use `nahwi`.
+3. **Project Settings → Data API** (older dashboards: Settings → API) **→ Exposed schemas**: add `nahwi`, keep
+   `public` (and whatever else is there), and save. Do not remove `public` or move `nahwi` before it: a request that
+   names no schema, as all of The Mantiqi's do, goes to the first one.
+   Without `nahwi` here every request of The Nahwi is refused (406, `PGRST106`), so nothing works yet, but nothing
+   reaches The Mantiqi's data either.
+4. Make yourself a moderator of The Nahwi (a moderator of The Mantiqi is not one here):
+   `insert into nahwi.moderators (user_id) select id from auth.users where email = 'you@example.org' on conflict do nothing;`
+5. Then `ACCOUNTS = true` in `apps/web/src/config/site.ts` (`docs/setup-new-site.md`, step 6).
+
+What it touches outside `nahwi`: only its own trigger on `auth.users`, `on_auth_user_created_nahwi`, made once and
+never dropped or replaced. It gives every new account (made on either site) a profile in `nahwi`, beside the one
+The Mantiqi's trigger makes in `public`, and never stops a sign-up: if the profile cannot be made, the account is
+made all the same (a warning in the log) and the file's backfill, run again, makes it. The site copes with a missing
+profile meanwhile (the madrasa path and the hearts stay in the browser; a refill bought with Paddle makes the profile).
+Nothing else of `public`, of The Mantiqi's trigger or of the auth settings is read or changed, and nothing is copied
+from The Mantiqi: the backfill makes only empty profiles for the accounts that exist.
+
+The rights: the API roles (`anon`, `authenticated`, `service_role`) may use the schema; readers get on each table only
+what the migrations grant by name (Supabase no longer grants every new table to every role, since 30 October 2026, and
+the migrations never relied on it); the server's role reads and writes every table, as on `public`. Row-level
+security guards every row, as on `public`.
+
+What follows from one account for both sites: `nahwi.delete_my_account()` deletes the row in `auth.users`, so it
+deletes the account on both sites with all its rows in `public` and `nahwi` (on delete cascade), and The Mantiqi's
+`delete_my_account()` does the same; the delete page and the privacy page say so. The data export
+(`nahwi.export_my_data()`) gives The Nahwi's rows only. Access codes, moderators and blocks are per site: make and
+read them in `nahwi.` (`nahwi.create_access_code(…)`, `nahwi.access_codes`, `nahwi.moderators`).
+
+**A new migration** for The Nahwi is written for `nahwi` (every name as `nahwi.<name>`, `search_path = ''`, safe to run
+again), added to the end of `nahwi-schema.sql`, and the file is run again as above; also add it to `migrations/` in
+the `public` form if it is shared with The Mantiqi. `apps/web/test/shared-project.test.ts` checks that every table,
+function, view, policy, index and column of `migrations/` is in `nahwi-schema.sql`, and that it names nothing in
+`public`.
+
+### Testing it on a plain Postgres
+
+`tests/nahwi/run.sh` (from anywhere; `psql`, `createdb` and `dropdb` of PostgreSQL 16 or later, with the usual
+`PGHOST`, `PGPORT` and `PGUSER`) makes fresh databases with the mock and The Mantiqi's migrations in `public`, runs
+`nahwi-schema.sql` twice beside them, and then:
+
+- runs The Mantiqi's tests 10–40 three times: as they are on a database without `nahwi` (the baseline), as they are on
+  a database with `nahwi` (The Mantiqi's schema behaves as before), and turned to `nahwi` (every `public.` read as
+  `nahwi.`); the three outputs must be the same line for line;
+- runs `tests/nahwi/50-shared-project.sql`: nothing of The Mantiqi changed by either run (a fingerprint of its
+  functions, tables, rights, policies, triggers and rows); the accounts made before get a profile; every function,
+  column, constraint, policy, index and the view the same as in `public` once `nahwi` reads `public`, with
+  `search_path = ''` and no reference to `public`; a new account made by the auth server's role gets a profile in
+  both; progress, export, moderators, codes and messages kept apart; the rights of anon, a reader and the service role;
+  a sign-up that goes through when The Nahwi's profile cannot be made, and the profile made by running the file again;
+  deleting an account on either site deletes it on both.
+
+Last run (18 December 2026, PostgreSQL 16.15): all as expected (10–40 the same 92, 130, 94 and 136 lines; 50: 10
+checks).
+
+## The Mantiqi's history
+
+What follows is The Mantiqi's history, kept for the order and the checks.
 
 `migrations/` holds the schema as SQL, in order. Applied to The Mantiqi's live project: the accounts
 (`20261108000000_accounts.sql`) and the Paddle columns of the licences (`20261108120000_licences_paddle.sql`, safe to

@@ -9,8 +9,10 @@ Work through the list in order: each step names what it unlocks and where the co
 and correct `docs/operations.md` when it is done.
 
 **The Nahwi is a site of The Mantiqi (decisions 2026-11-26).** It uses The Mantiqi's address (info@themantiqi.com),
-social accounts and news, so steps 3 (mailboxes), 13 (social accounts) and 14 (news) are done by that choice, and the
-accounts and payments of steps 6–11 may be shared with The Mantiqi as well: decide that before setting them up.
+social accounts and news, so steps 3 (mailboxes), 13 (social accounts) and 14 (news) are done by that choice. The
+accounts are shared too (decisions 2026-12-18): The Nahwi uses The Mantiqi's Supabase project, with its data in its
+own schema `nahwi`, so the sign-in mails (step 7) and Google's sign-in (step 8) are The Mantiqi's. The payments of
+steps 9–11 may be shared as well: decide that before setting them up.
 
 **Done (26 November 2026):** step 2 (the repository `Nawidhbr/thenahwi`), step 4 (the Vercel project `thenahwi` in
 nawidhbr's projects, root `./`, `SITE_URL` and `INDEXING=on`), the domain part of step 3 (thenahwi.com at Yourname:
@@ -25,7 +27,7 @@ Analytics → Enable).
 | --- | --- | --- |
 | Accounts (header button, sign-in, progress on every device, comments) | `ACCOUNTS = false` in `apps/web/src/config/site.ts` | step 6 |
 | Sign in with Apple | `APPLE_SIGN_IN = false` in `config/site.ts` | step 11 |
-| The Supabase project | placeholder `https://replace-with-the-nahwi-project.supabase.co` and `sb_publishable_replace_me` | step 6 |
+| The schema `nahwi` in The Mantiqi's Supabase project | `supabase/nahwi-schema.sql` not yet run there, `nahwi` not yet exposed (the address and key are in the code since 18 December 2026) | step 6 |
 | Paywall and checkout | `PAYWALL`, `CHECKOUT` not set in Vercel; the Paddle ids in `config/pricing.json` are placeholders (`pri_replace_…`), the amounts The Mantiqi's | step 9 |
 | The gift window | `SUPPORT.donateUrl` empty | step 10 |
 | The iPhone app's purchases | `revenueCatKey` and `appStoreId` empty in `config/app.ts` | step 11 |
@@ -45,9 +47,8 @@ themselves once a part is on.
    push the local `main` there, once the owner says so. Add the repository secrets later as the steps need them
    (`PADDLE_API_KEY` at step 9, `OPENALEX_KEY` at step 14).
 3. **Domain and mail.** Register `thenahwi.com` (and, if wanted, `thesarfi.com`, only to redirect to
-   `https://thenahwi.com/en/`: a redirect at the registrar or a second domain in Vercel). Mail on the domain (Zoho Mail,
-   as for The Mantiqi): only `login@thenahwi.com` (the sign-in mails), once accounts come; the contact address is The
-   Mantiqi's `info@themantiqi.com`.
+   `https://thenahwi.com/en/`: a redirect at the registrar or a second domain in Vercel). No mailbox on the domain is
+   needed: the contact address is The Mantiqi's `info@themantiqi.com`, and the sign-in mails are The Mantiqi's (step 6).
 4. **Vercel.** A new project from the repository, the root as it is (`vercel.json` sets the build). Add the domain,
    with `www` redirecting to the bare domain. Set `SITE_URL=https://thenahwi.com`; the other variables come with their
    steps (`docs/operations.md`, "Environment variables").
@@ -56,24 +57,24 @@ themselves once a part is on.
    Webmaster Tools (import from Search Console). IndexNow is ready: the key file is
    `apps/web/public/e598c0cec03fc5f8efc54e143bec02c0.txt` and `scripts/indexnow.mjs` uses it; remove the # before the
    schedule in `.github/workflows/indexnow.yml`.
-6. **Supabase (accounts).** A new project in the EU (Frankfurt), named The Nahwi. In its SQL Editor run every file of
-   `supabase/migrations/` in order (`supabase/README.md`), and make the owner a moderator (the query at the top of
-   the comments migration). Then put the project's address and publishable key in
-   `apps/web/src/config/supabase-public.ts`, and the same address everywhere the placeholder stands:
-   `api/_signin.js`, `api/paddle.js`, `api/revenuecat.js`, `scripts/check-payments.mjs`, the three e2e specs that
-   fake Supabase (`account`, `app-ios`, `comments`) and `connect-src` of the CSP in `vercel.json`
-   (`grep -rn replace-with-the-nahwi-project` finds them all). Set `SUPABASE_SERVICE_ROLE_KEY` in Vercel. In
-   Authentication: the site URL `https://thenahwi.com`, the redirect URLs `https://thenahwi.com/**` and
-   `thenahwi://auth`, the mail templates (copy The Mantiqi's and change the name), SMTP through Resend (step 7). Then
-   `ACCOUNTS = true` in `config/site.ts`, and the privacy page shows the account part by itself, with its link to
-   the page on deleting an account (`/en/delete-account/`, and `#data` on it): give both in Google Play's Data safety
-   form (`store/android/README.md`).
-7. **Resend.** Add `thenahwi.com` as a domain, put its DNS records at the registrar, make an API key: in Vercel as
-   `RESEND_API_KEY` (with `CONTACT_FROM`, `CONTACT_TO`) for the contact form, and in Supabase's SMTP settings for the
-   sign-in mails from `login@thenahwi.com`.
-8. **Sign in with Google.** In Google Cloud an OAuth client (web) with Supabase's callback as redirect URI, the app
-   name The Nahwi and its logo (`apps/web/public/icons/icon-512.png`); its id and secret go into Supabase's Google
-   provider. Ask for brand verification.
+6. **Supabase (accounts).** No project of its own: The Nahwi shares The Mantiqi's (EU, Frankfurt; decisions
+   2026-12-18), with its data in its own schema `nahwi`, and one account works on both sites. Done on 18 December 2026:
+   the project's address and publishable key are in `apps/web/src/config/supabase-public.ts` and everywhere the
+   placeholder stood (`api/_signin.js`, `api/paddle.js`, `api/revenuecat.js`, `scripts/check-payments.mjs`, the e2e
+   specs through `e2e/supabase.ts`, `connect-src` of the CSP in `vercel.json`); every request names the schema `nahwi`;
+   in The Mantiqi's Authentication settings the redirect URLs `https://thenahwi.com/**` and `thenahwi://auth` are added
+   (its site URL, mail templates, SMTP and Google provider stay The Mantiqi's and serve both sites). Still to do, in
+   this order (`supabase/README.md`, "The Nahwi's schema in The Mantiqi's project"): run `supabase/nahwi-schema.sql`
+   in the project's SQL Editor; add `nahwi` to the exposed schemas (Project Settings → Data API), after `public`; make
+   the owner a moderator of The Nahwi (`insert into nahwi.moderators …`); set `SUPABASE_SERVICE_ROLE_KEY` in Vercel
+   (The Mantiqi's secret key). Then `ACCOUNTS = true` in `config/site.ts`, and the privacy page shows the account part
+   by itself (with "one account for both sites"), with its link to the page on deleting an account
+   (`/en/delete-account/`, and `#data` on it): give both in Google Play's Data safety form (`store/android/README.md`).
+7. **Resend.** For the contact form only: add `thenahwi.com` as a domain, put its DNS records at the registrar, make
+   an API key, and set it in Vercel as `RESEND_API_KEY` (with `CONTACT_FROM`, `CONTACT_TO`). The sign-in mails are The
+   Mantiqi's (its SMTP and templates in the shared Supabase project, step 6): nothing to set up for them here.
+8. **Sign in with Google.** Done by step 6: the shared project's Google provider is The Mantiqi's, and it sends the
+   reader back to thenahwi.com (a redirect URL of the project). Google's consent screen names The Mantiqi.
 9. **Paddle (subscriptions).** Have thenahwi.com approved for checkout (a new website in the existing Paddle account,
    or a new account; Paddle checks the site, its prices page, terms, refund and privacy pages, which are all there).
    Decide the prices and plans (`config/pricing.json` now holds The Mantiqi's €24 a month or €240 a year as
@@ -88,7 +89,11 @@ themselves once a part is on.
     `config/app.ts` and `public/.well-known/apple-app-site-association`). Make the App ID `com.thenahwi.app` (Sign in
     with Apple, Associated Domains, Push), the Services ID `com.thenahwi.web` with Supabase's callback, a Sign in with
     Apple key and from it the client secret for Supabase's Apple provider (anew every six months); register
-    thenahwi.com, login@ and info@ for Apple's private relay. Then `APPLE_SIGN_IN = true`. For the iPhone app:
+    thenahwi.com, login@ and info@ for Apple's private relay. Then `APPLE_SIGN_IN = true`. In the shared Supabase
+    project (step 6) the Apple provider is The Mantiqi's and holds its secret: decide first whether The Nahwi's web
+    sign-in simply uses The Mantiqi's Services ID (Apple's screen then names The Mantiqi, and no Services ID or secret of
+    The Nahwi's is needed); the app's `com.thenahwi.app` goes into the provider's Client IDs after The Mantiqi's own,
+    never in their place. For the iPhone app:
     `store/ios/README.md` step by step (App Store Connect app, the two subscriptions, RevenueCat project "The Nahwi"
     with its webhook `https://thenahwi.com/api/revenuecat/`, `revenueCatKey` in `config/app.ts`). The app's icon and
     launch screen are made with the site's icons by `node apps/web/scripts/make-icons.mjs`; `node
@@ -101,7 +106,7 @@ themselves once a part is on.
     make them again once there is more to show.
 13. **Social accounts.** The Mantiqi's (`SITE.social`); The Nahwi has none of its own.
 14. **News.** Gathered by The Mantiqi (`docs/news.md`); nothing to set up here.
-15. **Uptime.** On since 6 December 2026 (`.github/workflows/uptime.yml`, every three hours); once Supabase is set up (step 6), the accounts are checked too, without a change.
+15. **Uptime.** On since 6 December 2026 (`.github/workflows/uptime.yml`, every three hours); since the shared Supabase project's address is in the code (18 December 2026), its auth health is checked too, as The Mantiqi's check does.
 16. **More content.** The books still in preparation on the paths, level 3 above all (al-Kāfiya, Sharḥ Jāmī,
     al-Shāfiya, the Alfiyya; `docs/content.md`, "The paths and their books": a public-domain print first).
     Translations follow in their own pass (`docs/i18n.md`), each language from its `GLOSSARY.md`.
@@ -109,5 +114,8 @@ themselves once a part is on.
 ## Shared with The Mantiqi
 
 - The owner's GitHub account, Apple Developer team and (if chosen) Paddle account.
+- The Supabase project, with The Nahwi's data in the schema `nahwi` and one account for both sites (decisions
+  2026-12-18): a change to its auth settings (site URL, mail templates, SMTP, providers) changes both sites, and
+  nothing in this repository may change The Mantiqi's schema `public`.
 - The house style, the study rules and the code. A fix to shared code made in one repository is not in the other:
   carry it over by hand.

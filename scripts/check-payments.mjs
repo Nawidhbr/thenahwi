@@ -17,7 +17,11 @@ const pricing = JSON.parse(readFileSync(`${ROOT}/apps/web/src/config/pricing.jso
 const M = pricing.paddle.monthly, Y = pricing.paddle.yearly || "pri_yearly_test";
 const bundle = JSON.parse(readFileSync(`${ROOT}/packages/content/generated/terms.json`, "utf8"));
 const terms = (Array.isArray(bundle) ? bundle : bundle.terms).map((t) => t.slug);
-const SUPA = "https://replace-with-the-nahwi-project.supabase.co";
+// The shared project (decisions 2026-12-18): The Nahwi's data is in the schema nahwi, so every request to its REST API
+// must name it (Accept-Profile for reads, Content-Profile for writes); one that does not is refused and counted.
+const SUPA = "https://ltwvljjfhdtcxhiubdpj.supabase.co";
+const SCHEMA = "nahwi";
+const schemaMisses = [];
 const user = { id: "11111111-1111-1111-1111-111111111111", aud: "authenticated", role: "authenticated", email: "learner@example.org", app_metadata: { provider: "email" }, user_metadata: {}, created_at: "2026-11-08T12:00:00Z" };
 const session = { access_token: "t", refresh_token: "r", token_type: "bearer", expires_in: 3600, expires_at: Math.floor(Date.now() / 1000) + 3600, user };
 const fakePaddle = `window.Paddle={Initialize(o){window.__paddleInit=o},PricePreview(o){return Promise.resolve({data:{address:{countryCode:"NL"},details:{lineItems:o.items.map(i=>({price:{id:i.priceId},formattedTotals:{total:i.priceId==="${M}"?"€24":"€240"},totals:{total:i.priceId==="${M}"?"2400":"24000"}}))}}})},Checkout:{open(o){window.__checkout=o}}};`;
@@ -74,6 +78,12 @@ async function ctx({ signedIn = false, licence = null, scores = null, android = 
   await c.route(`${SUPA}/**`, (r) => {
     const p = new URL(r.request().url()).pathname;
     const j = (d) => r.fulfill({ contentType: "application/json", body: JSON.stringify(d) });
+    const m = r.request().method();
+    const profile = r.request().headers()[m === "GET" || m === "HEAD" ? "accept-profile" : "content-profile"];
+    if (p.startsWith("/rest/v1/") && m !== "OPTIONS" && profile !== SCHEMA) {
+      schemaMisses.push(`${m} ${p}`);
+      return r.fulfill({ status: 406, contentType: "application/json", body: JSON.stringify({ code: "PGRST106" }) });
+    }
     if (p === "/auth/v1/user") return j(user);
     if (p === "/auth/v1/token") return j(session);
     if (p === "/rest/v1/rpc/merge_scores") return j([]);
@@ -260,6 +270,7 @@ const all = Object.fromEntries(terms.map((s) => [s, 10]));
   ok("iPhone: the yearly package is bought", buy?.options?.aPackage?.packageType === "ANNUAL", JSON.stringify(buy?.options?.aPackage?.identifier));
   await c.close();
 }
+ok("every request to Supabase names The Nahwi's schema", schemaMisses.length === 0, schemaMisses.join(" ; "));
 await browser.close();
 server.kill();
 console.log(results.join("\n"));

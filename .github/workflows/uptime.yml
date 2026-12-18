@@ -6,7 +6,7 @@ name: Uptime
 
 on:
   # Each run costs at least one Actions minute: eight a day, about 240 minutes a month.
-  # On since 2026-12-06 (thenahwi.com is live). The accounts check is skipped while Supabase is not set up.
+  # On since 2026-12-06 (thenahwi.com is live). The accounts check reads the shared Supabase project (The Mantiqi's, since 2026-12-18).
   schedule:
     - cron: "17 */3 * * *"
   workflow_dispatch:

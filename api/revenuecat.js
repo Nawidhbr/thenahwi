@@ -8,13 +8,16 @@
  * Vercel environment variables:
  *   REVENUECAT_WEBHOOK_AUTH    the Authorization header value set in RevenueCat (a long random string)
  *   SUPABASE_SERVICE_ROLE_KEY  the Supabase secret key, which may write licences
+ * The Supabase project is The Mantiqi's, shared (decisions 2026-12-18): every request names The Nahwi's schema
+ * (SCHEMA, the headers Accept-Profile and Content-Profile), or it would write into The Mantiqi's tables.
  *
  * Answers 200 once the licence is written (or the event is not one we keep), 401 for a wrong header, 500 when the
  * database refuses, so that RevenueCat tries again later.
  */
 import { licenceFromRevenueCat, transferFromRevenueCat, verifyAuth } from "./_revenuecat.js";
 
-const SUPABASE_URL = "https://replace-with-the-nahwi-project.supabase.co";
+const SUPABASE_URL = "https://ltwvljjfhdtcxhiubdpj.supabase.co";
+const SCHEMA = "nahwi";
 const json = (data, status = 200) => Response.json(data, { status });
 
 export async function POST(request) {
@@ -29,7 +32,10 @@ export async function POST(request) {
   let body;
   try { body = JSON.parse(await request.text()); } catch { return json({ ok: false }, 400); }
   const type = body?.event?.type;
-  const headers = { apikey: key, "Content-Type": "application/json", Prefer: "resolution=merge-duplicates,return=minimal" };
+  const headers = {
+    apikey: key, "Content-Type": "application/json", "Accept-Profile": SCHEMA, "Content-Profile": SCHEMA,
+    Prefer: "resolution=merge-duplicates,return=minimal",
+  };
   if (key.startsWith("eyJ")) headers.Authorization = `Bearer ${key}`;
 
   // Purchases restored on another account: the Apple licences move with them.

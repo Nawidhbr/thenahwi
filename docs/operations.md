@@ -4,11 +4,12 @@ What runs the site, where every setting is, and what to do when something goes w
 file or anywhere in the repository: only their names.
 
 **The Nahwi is a copy of The Mantiqi.** This file describes how the services are meant to run, as they do for The
-Mantiqi; for The Nahwi none of them is set up yet except what the owner already shares between his sites (the Apple
-Developer Program, the GitHub account). `docs/setup-new-site.md` is the checklist, in order; tick it off there and
-correct this file as each service comes in. Until then the code points at placeholders
-(`https://replace-with-the-nahwi-project.supabase.co`, Paddle ids in `config/pricing.json`), accounts and Apple
-sign-in are off in `config/site.ts`, and the scheduled workflows are commented out.
+Mantiqi; for The Nahwi only some of them are set up, and some are The Mantiqi's own, shared: the Apple Developer
+Program, the GitHub account and, since 18 December 2026, the Supabase project (decisions 2026-12-18: The Nahwi's data
+in its own schema `nahwi`, one account for both sites; `supabase/README.md`). `docs/setup-new-site.md` is the
+checklist, in order; tick it off there and correct this file as each service comes in. Until then the Paddle ids in
+`config/pricing.json` are placeholders, accounts and Apple sign-in are off in `config/site.ts`, and some scheduled
+workflows are commented out.
 
 ## Services
 
@@ -19,9 +20,9 @@ sign-in are off in `config/site.ts`, and the scheduled workflows are commented o
 | Domain registrar Yourname | thenahwi.com; DNS | keep the Google Search Console TXT record and the Resend records |
 | Google Search Console | indexing reports, the sitemap | verified by the TXT record |
 | IndexNow | tells Bing and others about new pages | key file `apps/web/public/<key>.txt`, `indexnow.yml` daily |
-| Supabase (EU, Frankfurt) | accounts, progress, licences | dashboard: auth providers, redirect URLs, SMTP, mail templates |
-| Resend | contact-form mail to info@themantiqi.com (The Mantiqi's address, decisions 2026-11-26) and the sign-in mails from login@thenahwi.com | the domain's DNS records; the API key in Vercel and in Supabase's SMTP |
-| Google Cloud | the OAuth client for "Sign in with Google" (brand verification asked for) | its client id and secret are in Supabase's Google provider |
+| Supabase (EU, Frankfurt): The Mantiqi's project, shared (decisions 2026-12-18) | accounts (one for both sites), progress, licences, comments, in the schema `nahwi` beside The Mantiqi's `public` | The Mantiqi's dashboard: the SQL Editor (`supabase/nahwi-schema.sql`), Data API → Exposed schemas (`public` first, then `nahwi`), Authentication (redirect URLs, which include `https://thenahwi.com/**` and `thenahwi://auth`; the providers, SMTP, mail templates and site URL are The Mantiqi's and serve both sites) |
+| Resend | contact-form mail to info@themantiqi.com (The Mantiqi's address, decisions 2026-11-26); the sign-in mails are The Mantiqi's, sent through its SMTP in the shared Supabase project | the domain's DNS records; the API key in Vercel |
+| Google Cloud | the OAuth client for "Sign in with Google": The Mantiqi's, in the shared Supabase project, so Google's consent screen names The Mantiqi | its client id and secret are in Supabase's Google provider (The Mantiqi's) |
 | Apple Developer Program (the owner's, taken 24 November 2026 for The Mantiqi; one membership covers every site and app) | "Sign in with Apple" (`APPLE_SIGN_IN` in `config/site.ts`) and the iPhone app (`store/ios/`); one membership covers every site and app of the owner | Certificates, IDs & Profiles: the App ID, the Services ID, the key; the client secret in Supabase's Apple provider; App Store Connect: the app, its two in-app products, the Paid Apps agreement |
 | RevenueCat (to open) | the iPhone app's purchases through Apple: checks Apple's receipts and tells the site by webhook | project "The Nahwi": the App Store app with its In-App Purchase key, the entitlement `full`, the offering `default`, the webhook `https://thenahwi.com/api/revenuecat/` |
 | Paddle | subscriptions (merchant of record) | products and prices (written by `paddle-prices.yml`), the webhook destination `https://thenahwi.com/api/paddle/` |
@@ -42,7 +43,7 @@ Set in Vercel unless noted. Build-time switches take effect on the next deploy.
 | `PAYWALL`, `CHECKOUT` | `on` turns the access locks and the subscribe buttons on (off until Paddle has approved thenahwi.com; `docs/accounts-payments.md`) |
 | `DONATE_URL` | overrides the gift link |
 | `RESEND_API_KEY`, `CONTACT_FROM`, `CONTACT_TO` | the contact form's mail |
-| `SUPABASE_SERVICE_ROLE_KEY` | server functions only (the Paddle and RevenueCat webhooks) |
+| `SUPABASE_SERVICE_ROLE_KEY` | server functions only (the Paddle and RevenueCat webhooks): the shared project's secret key, the same as The Mantiqi's; the functions write only into the schema `nahwi` (Content-Profile) |
 | `PADDLE_WEBHOOK_SECRET` | the signature check of Paddle's webhooks |
 | `REVENUECAT_WEBHOOK_AUTH` | the Authorization header value of RevenueCat's webhook (`api/revenuecat.js`) |
 | `REVENUECAT_IOS_KEY` | build time: turns buying through Apple on in the iPhone app with this public key, instead of `revenueCatKey` in `config/app.ts` (`npm run check:payments` sets a test one) |
@@ -86,9 +87,15 @@ that catches its own error passes it to `window.__report(e, where)`. The privacy
 - **Contact messages do not arrive**: check `RESEND_API_KEY` in Vercel and the domain in Resend. Readers still have
   the fallback (their own mail program opens).
 - **Sign-in mails do not arrive**: Supabase → Authentication → SMTP (Resend) and the mail templates (the 6-digit code
-  must stay in them).
+  must stay in them). They are The Mantiqi's, in the shared project: a change there changes both sites' mails.
+- **"The schema must be one of the following" (PGRST106, HTTP 406) on every request of The Nahwi**: `nahwi` is not
+  among the exposed schemas (Supabase → Project Settings → Data API); add it after `public`. If tables or functions are
+  missing, run `supabase/nahwi-schema.sql` again in the SQL Editor (safe to repeat).
+- **An account has no profile at The Nahwi** (its madrasa path and hearts are not kept with it): run
+  `supabase/nahwi-schema.sql` again; its backfill gives every account a profile. A warning
+  `nahwi.handle_new_user: no profile for …` in the Postgres log says why one was missed.
 - **Supabase is paused or down** (an `uptime` issue for the accounts service): restore the project in the dashboard.
-  Readers keep their progress in the browser meanwhile.
+  Readers keep their progress in the browser meanwhile. It is The Mantiqi's project: both sites are affected.
 - **Turning payments on** (done for The Mantiqi on 18 November 2026, after Paddle approved its domain for checkout and Apple
   Pay; the webhook answered a simulated `subscription.created` with 200; kept for a move or a new Paddle account): in Paddle
   set the default payment link (Checkout → Checkout settings: `https://thenahwi.com/en/pricing/`) and the webhook
@@ -105,31 +112,35 @@ that catches its own error passes it to `window.__report(e, where)`. The privacy
 - **A news item by hand**: add it to `background/news.json` under the source rule (`docs/news.md`).
 - **Something a reader would notice went live**: add an entry to `config/updates.ts`.
 - **Sign in with Apple** (set up for The Mantiqi on 24 November 2026 under the owner's Team ID `75M6B2GXZ2`; for The
-  Nahwi it needs its own App ID, Services ID and client secret, made anew every six months). In the Apple Developer account,
-  Certificates, IDs & Profiles:
+  Nahwi it needs its own App ID, and, only if its web sign-in is not to use The Mantiqi's in the shared Supabase
+  project, a Services ID of its own). In the Apple Developer account, Certificates, IDs & Profiles:
   1. Identifiers → App IDs: an App ID `com.thenahwi.app` (the Android package's name, for one name everywhere)
      with Sign in with Apple ticked, "Enable as a primary App ID". Leave the server-to-server notification endpoint
      empty (Supabase does not use it).
   2. Identifiers → Services IDs: `com.thenahwi.web`, description "The Nahwi" (the name readers see on Apple's
      screen), Sign in with Apple configured with the primary App ID from step 1, the domain
-     `replace-with-the-nahwi-project.supabase.co` and the return URL `https://replace-with-the-nahwi-project.supabase.co/auth/v1/callback`.
+     `ltwvljjfhdtcxhiubdpj.supabase.co` and the return URL `https://ltwvljjfhdtcxhiubdpj.supabase.co/auth/v1/callback`
+     (the shared project). In the shared project the Apple provider is The Mantiqi's and holds its Services ID and
+     secret (step 5): decide before this step whether The Nahwi needs a Services ID of its own at all
+     (`docs/setup-new-site.md`, step 11).
   3. Keys: a key with Sign in with Apple, configured with that App ID; download the `.p8` file once and keep it with
      the owner (never in the repository), with the Key ID and the Team ID (top right in the account).
   4. Services → Sign in with Apple for Email Communication: register the domain `thenahwi.com` and the address
      `login@thenahwi.com` (and The Mantiqi's `info@themantiqi.com`), so mails reach readers who hide their address behind Apple's
      relay. Resend's SPF record already covers the domain; check it shows as passing.
-  5. Supabase → Authentication → Sign In / Providers → Apple: on; Client IDs `com.thenahwi.web` (the Services ID
-     first); the secret made from the `.p8` file with the tool on that page (Team ID, Key ID, Services ID).
+  5. Supabase → Authentication → Sign In / Providers → Apple: The Mantiqi's provider in the shared project. Add The
+     Nahwi's ids to its Client IDs after The Mantiqi's own (its Services ID stays first, and its secret stays); never
+     replace them, or Apple sign-in on The Mantiqi stops.
   6. Set `APPLE_SIGN_IN = true` in `config/site.ts`, widen "with your email or with Google" in `account.description`
      and `access.freeBody` of the UI dictionaries, run the check, push, and sign in once with an Apple ID (also with
      "Hide My Email"). Add an entry to `config/updates.ts`.
   Every six months (the date in the owner's calendar, a reminder a week before): make a new secret from the same
-  `.p8` file in Supabase's Apple provider and save it. A missed renewal makes every Apple sign-in fail with
+  `.p8` file in Supabase's Apple provider and save it (The Mantiqi's renewal, in the shared project, serves both sites). A missed renewal makes every Apple sign-in fail with
   `invalid_client` until the new secret is saved; the other ways to sign in keep working.
 - **The iPhone app** (`store/ios/README.md` has every step): a Capacitor app that opens the site, built in Xcode on the
   owner's Mac (Xcode 26 or later) and sent to TestFlight and the App Store from there. Before the first build, in
-  Supabase: the redirect URL `thenahwi://auth` and the Client ID `com.thenahwi.app` beside `com.thenahwi.web` in
-  the Apple provider. Buying full access goes through Apple and RevenueCat: the products in App Store Connect, the
+  the shared Supabase project: the redirect URL `thenahwi://auth` (added on 18 December 2026) and the Client ID
+  `com.thenahwi.app` added after The Mantiqi's own in the Apple provider. Buying full access goes through Apple and RevenueCat: the products in App Store Connect, the
   entitlement `full` and offering `default` in RevenueCat, its public key in `config/app.ts`, the webhook secret in
   Vercel. A change to the site needs no new build; a new build is needed for a new plug-in, icon or start address, and
   once a year for Apple's newest SDK. A purchase whose licence did not arrive: look up the reader in RevenueCat
@@ -150,7 +161,7 @@ day), so look again before the number of readers grows.
 ## Handing over
 
 Someone taking over needs access to: the GitHub repository, the Vercel project, the domain at Yourname, Google Search
-Console, Supabase, Resend, the Google Cloud project, Paddle, Stripe, the mailbox info@themantiqi.com (Zoho Mail, The Mantiqi's; the
+Console, Supabase (The Mantiqi's project, shared), Resend, the Google Cloud project, Paddle, Stripe, the mailbox info@themantiqi.com (Zoho Mail, The Mantiqi's; the
 site's social accounts are registered on it: the Telegram channel t.me/thenahwi and Instagram @the_nahwi, listed in
 `SITE.social` in `apps/web/src/config/site.ts`, which the footer, the contact page and the Organization's `sameAs`
 show), and a Claude account for the news task (or the news can be reviewed by hand from the Saturday issue). With these, `README.md`,

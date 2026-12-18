@@ -1,3 +1,6 @@
+-- NOT FOR THE NAHWI'S DATABASE AS IT STANDS: The Nahwi shares The Mantiqi's Supabase project, where public is The
+-- Mantiqi's schema (decisions 2026-12-18). Run supabase/nahwi-schema.sql instead, which holds this file in nahwi; this
+-- file stays here in the public form, as The Mantiqi has it, for the tests (supabase/README.md).
 -- The Nahwi, phase 3: licences come from Paddle (the merchant of record), not Mollie.
 -- Apply after 20261108000000_accounts.sql (SQL Editor → paste → Run). Safe to run more than once.
 -- provider_id: the Paddle subscription (sub_…) or transaction (txn_…) the licence comes from; written only by the
