@@ -1,5 +1,6 @@
 ---
 import SocialLinks from "../components/SocialLinks.astro";
+import AppBadges from "../components/AppBadges.astro";
 import Seo from "../components/Seo.astro";
 import SearchHighlight from "../components/SearchHighlight.astro";
 import HighlightLib from "../components/HighlightLib.astro";
@@ -285,7 +286,8 @@ const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "l
     <footer class="site-footer">
       <div class="wrap wrap-wide">
         {/* B-Home: the site and its parent, the languages; then the accounts and the address
-            (components/SocialLinks.astro); then only what the menus do not hold (decisions 2026-11-19). */}
+            (components/SocialLinks.astro) and the apps in the stores (components/AppBadges.astro); then only what the
+            menus do not hold (decisions 2026-11-19). */}
         <div class="footer-top">
           <p class="footer-parent" set:html={fmt(ui.parent.lineLong, { mantiqi: `<a href="${PARENT.url}/">${PARENT.name}</a>` })} />
           <ul class="footer-langs" aria-label={ui.header.language}>
@@ -299,6 +301,7 @@ const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "l
           </ul>
         </div>
         <SocialLinks locale={locale} />
+        <AppBadges locale={locale} />
         <p class="footer-fine"><span>© {SITE.name}</span><a href={`/${locale}/terms-of-service/`}>{ui.footer.terms}</a><a href={`/${locale}/refunds/`} data-store-hide>{ui.footer.refunds}</a><a href={`/${locale}/privacy/`}>{ui.footer.privacy}</a><a href={`/${locale}/contact/`}>{K.contact}</a></p>
       </div>
     </footer>

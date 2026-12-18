@@ -83,6 +83,14 @@ export const SITE = {
     { name: "Telegram", kind: "telegram", handle: "@themantiqi", url: "https://t.me/themantiqi" },
     { name: "X", kind: "x", handle: "@TheMantiqi", url: "https://x.com/TheMantiqi" },
   ] as { name: string; kind: string; handle: string; url: string }[],
+  /**
+   * The apps in the stores, for the buttons under every page (components/AppBadges.astro), as on The Mantiqi.
+   * `appStore` stays null until the iPhone app is in the App Store: the button then says "coming soon".
+   */
+  apps: {
+    googlePlay: "https://play.google.com/store/apps/details?id=com.thenahwi.app",
+    appStore: null as string | null,
+  },
   arabicName: "النَّحْوِيّ",
   /** The wordmark in the header: unvocalised, as a logo, by choice. */
   arabicWordmark: "النحوي",

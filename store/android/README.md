@@ -4,8 +4,13 @@ The app is the website itself, opened as a Trusted Web Activity: a small Android
 thenahwi.com full screen, without a browser bar, with the site's own offline pages. Every change to the site is in
 the app at once; a new package is needed only for a new icon, name or start address.
 
-Everything here is ready except what needs the owner's Google Play account. Decisions and runbook:
-`docs/operations.md` ("The Android app") and `docs/decisions.md`.
+**Status: live on Google Play since 18 December 2026**:
+https://play.google.com/store/apps/details?id=com.thenahwi.app (`com.thenahwi.app`), release 1.0.0 (version code 1),
+in production in 178 countries and regions. The Data safety and content-rating changes made after accounts went on
+were sent for review on 18 December 2026 (the last section); that review does not take the app out of the store. The
+website links to the app with Google's own badge under every page (`SITE.apps` in `apps/web/src/config/site.ts`,
+`components/AppBadges.astro`), hidden in the apps. Decisions and runbook: `docs/operations.md` ("The Android app") and
+`docs/decisions.md`.
 
 ## What is in this folder
 
@@ -77,7 +82,7 @@ Goods API in a Trusted Web Activity).
 
 Check them against `/en/privacy/` before submitting.
 
-**Now, while accounts are off** (`ACCOUNTS = false`): progress, tests and settings stay on the device
+**Before accounts went on** (`ACCOUNTS = false`, until 18 December 2026; the first answers given): progress, tests and settings stay on the device
 (`localStorage`); nothing about the reader is sent anywhere except what the reader sends through the contact form
 (name, email address, message: "Personal info" and "Messages", optional, for customer support, sent on by email to
 info@themantiqi.com and not kept on the site; if the form cannot send, the reader's own mail program opens) and
@@ -85,7 +90,7 @@ script errors (crash logs: "App info and performance", for app functionality, no
 Analytics is not enabled yet; once it is, page views are counted in aggregate, without cookies or IP addresses. No
 account can be made, so no account-deletion link is needed yet.
 
-**Once accounts are on** (`ACCOUNTS` in `config/site.ts`, after `supabase/nahwi-schema.sql` has run; `docs/setup-new-site.md`,
+**Since accounts are on** (`ACCOUNTS` in `config/site.ts`, after `supabase/nahwi-schema.sql` has run; `docs/setup-new-site.md`,
 step 6; done on 18 December 2026, what was filled in is in the last section), update the Data safety form with the table below, and give Google Play the two links of the page on deleting
 an account, which exists already (`[locale]/delete-account.astro`, commit be0211d): "Delete account URL"
 `https://thenahwi.com/en/delete-account/`, and for deleting some data while keeping the account
@@ -124,13 +129,14 @@ reached the Play Console from a hidden address on the site, removed again after 
 Release 1.0.0 (1) (the `.aab` from PWABuilder, Play App Signing on, the quantum-ready signing key offered by default)
 is a production release for all 178 countries and regions, with release notes in the nine languages. The signing key
 (`signing.keystore`) and its passwords are in the package from PWABuilder ("The Nahwi - Google Play package.zip"):
-keep them with the owner, never in the repository. When Google has approved the app, add an entry to
-`apps/web/src/config/updates.ts`.
+keep them with the owner, never in the repository. Google approved it and it was published on 18 December 2026
+(the entry "The Nahwi on Google Play" in `apps/web/src/config/updates.ts`).
 
 ## In the Play Console after accounts went on (18 December 2026)
 
 Accounts went on the same day (commit 14cd21a), while release 1.0.0 (1) was in review, so the app's declarations
-were redone for an app where users write and read each other's messages:
+were redone for an app where users write and read each other's messages. The changes below were sent for review on
+18 December 2026, a review of their own beside the app's (the app stays live meanwhile):
 
 - **Data safety**: account creation methods "Username and password", "Username and other authentication" and
   "OAuth"; delete account URL `https://thenahwi.com/en/delete-account/`, delete-data URL

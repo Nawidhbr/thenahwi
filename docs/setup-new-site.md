@@ -98,9 +98,11 @@ themselves once a part is on.
     launch screen are made with the site's icons by `node apps/web/scripts/make-icons.mjs`; `node
     store/ios/scripts/make-assets.mjs` only writes the app's web files (`store/ios/www`). The App Store screenshots
     (`store/ios/screenshots/`) are made from the built site by `node apps/web/scripts/make-screenshots.mjs`.
-12. **Google Play.** `store/android/README.md`: the package `com.thenahwi.app` from PWABuilder, the signing key's
-    fingerprint in `apps/web/public/.well-known/assetlinks.json` (not there yet: make it from the README), the English
-    listing in `store/android/listing/en.md`. The screenshots in `store/android/screenshots/` and
+12. **Google Play.** Done: the app is live on Google Play since 18 December 2026
+    (https://play.google.com/store/apps/details?id=com.thenahwi.app, release 1.0.0 (1), 178 countries;
+    `store/android/README.md`): the package `com.thenahwi.app` from PWABuilder, the signing keys' fingerprints in
+    `apps/web/public/.well-known/assetlinks.json`, the listing in nine languages in `store/android/listing/`, and the
+    Google Play button under every page (`SITE.apps` in `config/site.ts`). The screenshots in `store/android/screenshots/` and
     `apps/web/public/screenshots/` are The Nahwi's first pages, made by `node apps/web/scripts/make-screenshots.mjs`;
     make them again once there is more to show.
 13. **Social accounts.** The Mantiqi's (`SITE.social`); The Nahwi has none of its own.

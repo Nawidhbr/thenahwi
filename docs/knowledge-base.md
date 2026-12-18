@@ -224,7 +224,9 @@ the knowledge base and the study portal look the same.
   settings, support and account when on) and the study portal as the blue button. About and the study portal show their
   pages in a second row. On phones and upright tablets the menu is a tab bar at the bottom (Library, Scholars, Glossary,
   Study, and Menu, which opens the whole menu as a sheet above the bar), the same in both areas. The footer: the site and
-  The Mantiqi, the languages, the accounts and the address, then terms, refunds, privacy and contact.
+  The Mantiqi, the languages, the accounts and the address, the apps in the stores (Google's Google Play badge and an
+  App Store button that says "coming soon" until the iPhone app is there; `components/AppBadges.astro`, hidden in the
+  apps), then terms, refunds, privacy and contact.
 - **Photos**: seventeen photos of Arabic inscriptions, chosen by the owner (tile, stucco, paint, wood and stone; Unsplash,
   `public/photos/`, listed with alt text and, for the record, the photographer and Unsplash page in
   `src/config/photos.ts`). The files are in colour; the site shows them in black and white with a little more contrast

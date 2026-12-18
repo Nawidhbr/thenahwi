@@ -246,6 +246,16 @@
 .social-links span { color: var(--muted); font-size: 0.9rem; }
 .social-links a:hover strong, .social-links a:focus-visible strong { color: var(--blue); }
 .social-links-stack, .contact-side .social-links-stack { display: grid; justify-content: start; gap: 2px; margin: 4px 0 14px; padding: 0; border: 0; list-style: none; }
+/* The apps in the stores (components/AppBadges.astro): Google's own badge, and a plain "coming soon" button for the
+   App Store in the house style (square, a thin rule), the same height; a row under the accounts. */
+.app-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin: 14px 0 0; }
+.app-badge { display: inline-flex; height: 44px; text-decoration: none; }
+.app-badge img { display: block; height: 44px; width: auto; max-width: 100%; }
+.app-badge-play:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.app-badge-store { box-sizing: border-box; min-width: 132px; flex-direction: column; justify-content: center; align-items: flex-start; padding: 0 16px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); line-height: 1.15; }
+.app-badge-store small { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.app-badge-store strong { font-size: 1.05rem; color: var(--ink); }
+.app-badge-soon strong { color: var(--muted); }
 
 /* ----- The apps (store/ios: Capacitor; store/android: a Trusted Web Activity) ----- */
 /* In the Android app (data-app, scripts/head-settings.js) nothing offers a payment: no gift, no subscription, no prices. */
@@ -259,6 +269,10 @@ html[data-app="android"] [data-store-hide] { display: none !important; }
 html[data-app="ios"] :is([data-support], [data-checkout], [data-store-hide], [data-not-ios]),
 html[data-app="ios"]:not([data-app-store]) [data-subscribe],
 html:not([data-app="ios"]) [data-ios-only] { display: none !important; }
+/* What is only for the website, such as the store buttons (components/AppBadges.astro): hidden in both store apps and
+   in the web app installed from the browser. */
+html[data-app] [data-web-only] { display: none !important; }
+@media (display-mode: standalone) { [data-web-only] { display: none !important; } }
 /* The iPhone app draws under the status bar (viewport-fit=cover, set before paint by head-settings.js): the header
    moves down by the status bar's height, a strip in the header's colour (white, or the dark ground in dark mode) stays
    behind the clock (lib/app-ios.ts sets --app-status-bg and the clock's colour from the header), and the sides keep

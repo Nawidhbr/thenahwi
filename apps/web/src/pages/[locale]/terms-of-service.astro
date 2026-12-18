@@ -41,6 +41,8 @@ const APP_HIDDEN = new Set(["full-access", "payment", "cancelling-and-refunds"])
           </>
         );
       })}
+      {/* Google's trademark line, for the Google Play badge under every page (components/AppBadges.astro). */}
+      <p class="muted">{ui.apps.legal}</p>
     </article>
   </div>
 </BaseLayout>

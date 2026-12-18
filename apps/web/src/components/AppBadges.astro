@@ -1,0 +1,25 @@
+---
+/**
+ * "The Nahwi as an app", as on The Mantiqi: Google's own Google Play badge in the reader's language (public/badges/,
+ * the official artwork with only its empty margin trimmed, never redrawn) and, until the iPhone app is in the App
+ * Store, a plain "coming soon" button in the house style (no Apple badge or logo: Apple allows its badge only for an
+ * app that is in the store). Once, under every page in the footer (not again on the home page). Google's trademark
+ * line stands on the terms page. Hidden inside the apps themselves and in the installed web app (`data-web-only`,
+ * styles/atlas/chrome.css).
+ */
+import { SITE } from "../config/site";
+import { t } from "../i18n";
+
+interface Props { locale: string }
+const { locale } = Astro.props;
+const A = t(locale).apps;
+const play = `${SITE.apps.googlePlay}&hl=${locale}`;
+---
+<div class="app-badges" data-web-only>
+  <a class="app-badge app-badge-play" href={play} rel="noopener">
+    <img src={`/badges/google-play-${locale}.png`} alt={A.googlePlay} width="148" height="44" loading="lazy" decoding="async" />
+  </a>
+  {SITE.apps.appStore
+    ? <a class="app-badge app-badge-store" href={SITE.apps.appStore} rel="noopener"><small>iPhone</small><strong>{A.appStore}</strong></a>
+    : <span class="app-badge app-badge-store app-badge-soon" role="img" aria-label={A.soonLabel}><small aria-hidden="true">{A.soon}</small><strong aria-hidden="true">{A.appStore}</strong></span>}
+</div>

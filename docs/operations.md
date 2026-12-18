@@ -29,7 +29,7 @@ workflows are commented out.
 | Stripe | the gift Payment Link | the link is `SUPPORT.donateUrl` in `config/site.ts` |
 | Vercel Web Analytics | cookieless page counts, production only | Vercel project → Analytics |
 | Unsplash | the photos of Arabic inscriptions, chosen by the owner (credit kept in `config/photos.ts`) | nothing to set |
-| Google Play (not yet opened) | the Android app, a Trusted Web Activity of the site (`com.thenahwi.app`) | Play Console; the package and listing in `store/android/` |
+| Google Play (live since 18 December 2026, in The Mantiqi's developer account "AQLI Soft") | the Android app, a Trusted Web Activity of the site (`com.thenahwi.app`, https://play.google.com/store/apps/details?id=com.thenahwi.app) | Play Console; the package and listing in `store/android/` |
 
 ## Environment variables (names only)
 
@@ -150,7 +150,9 @@ that catches its own error passes it to `window.__report(e, where)`. The privacy
   key's fingerprint, the listing in nine languages and the screenshots from `store/android/`. The signing key stays
   with the owner, never in the repository. In the app the site shows no payments (Google Play allows payment for
   digital content only through its own billing): `data-app="android"`, set for the session by
-  `scripts/head-settings.js`. Make the screenshots again after a visible change.
+  `scripts/head-settings.js`. Make the screenshots again after a visible change. Live on Google Play since 18 December
+  2026 (release 1.0.0 (1), 178 countries); the website links to it with Google's own badge under every page
+  (`SITE.apps` in `config/site.ts`, `components/AppBadges.astro`, `apps/web/public/badges/`), hidden in the apps.
 
 ## Costs to check once a year
 
@@ -161,7 +163,8 @@ day), so look again before the number of readers grows.
 ## Handing over
 
 Someone taking over needs access to: the GitHub repository, the Vercel project, the domain at Yourname, Google Search
-Console, Supabase (The Mantiqi's project, shared), Resend, the Google Cloud project, Paddle, Stripe, the mailbox info@themantiqi.com (Zoho Mail, The Mantiqi's; the
+Console, Supabase (The Mantiqi's project, shared), Resend, the Google Cloud project, the Google Play Console (the
+account "AQLI Soft", The Mantiqi's), Paddle, Stripe, the mailbox info@themantiqi.com (Zoho Mail, The Mantiqi's; the
 site's social accounts are registered on it: the Telegram channel t.me/thenahwi and Instagram @the_nahwi, listed in
 `SITE.social` in `apps/web/src/config/site.ts`, which the footer, the contact page and the Organization's `sameAs`
 show), and a Claude account for the news task (or the news can be reviewed by hand from the Saturday issue). With these, `README.md`,

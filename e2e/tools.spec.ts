@@ -116,6 +116,25 @@ test("in the Android app no payment is offered: no gift button, no prices link, 
   await expect(page.locator("[data-support-dialog][open]")).toHaveCount(0);
 });
 
+test("the footer offers the app on Google Play on the website, but not inside the apps", async ({ page }) => {
+  await page.goto("/nl/");
+  const play = page.locator(".site-footer .app-badge-play");
+  await expect(play).toBeVisible();
+  await expect(play).toHaveAttribute("href", "https://play.google.com/store/apps/details?id=com.thenahwi.app&hl=nl");
+  await expect(play.locator("img")).toHaveAttribute("src", "/badges/google-play-nl.png");
+  // No App Store link until the iPhone app is in the store: a plain "coming soon" button.
+  await expect(page.locator(".site-footer a.app-badge-store")).toHaveCount(0);
+  await expect(page.locator(".site-footer .app-badge-soon")).toBeVisible();
+  await page.goto("/en/?source=android");
+  await expect(page.locator("html")).toHaveAttribute("data-app", "android");
+  await expect(page.locator(".site-footer .app-badges")).toBeHidden();
+  const ios = await page.context().newPage();
+  await ios.goto("/en/?source=ios");
+  await expect(ios.locator("html")).toHaveAttribute("data-app", "ios");
+  await expect(ios.locator(".site-footer .app-badges")).toBeHidden();
+  await ios.close();
+});
+
 test("in the apps the terms leave out paying: no full access to buy, no Paddle, no refunds; the website keeps them", async ({ page }) => {
   const paid = ["full-access", "payment", "cancelling-and-refunds"];
   await page.goto("/en/terms-of-service/?source=android");
