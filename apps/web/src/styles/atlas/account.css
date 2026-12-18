@@ -165,6 +165,8 @@
 .legal > p:first-child { margin-top: 32px; }
 .legal h2 { margin: 36px 0 10px; padding-top: 18px; border-top: 1px solid var(--hairline); font-size: 1.3rem; }
 .legal > h2:first-child { margin-top: 32px; border-top-color: var(--ink); }
+/* A part opened by its anchor (#questions-and-remarks, from the comment form) stops below the sticky header. */
+.legal h2[id] { scroll-margin-block-start: calc(88px + env(safe-area-inset-top, 0px)); }
 .legal p { line-height: 1.7; }
 /* Lists in a legal text (the steps and parts of the page on deleting an account, pages/[locale]/delete-account.astro). */
 .legal ol, .legal ul { margin: 0 0 16px; padding-inline-start: 1.4em; }

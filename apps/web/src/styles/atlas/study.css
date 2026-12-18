@@ -869,6 +869,8 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .comments-form-status[data-kind="error"] { color: var(--bad); font-weight: 600; }
 .comments-form-status[data-kind="ok"] { font-weight: 600; }
 .comments-note { margin: 14px 0 0; font-size: 0.85rem; }
+/* The rules writers agree to, above the send button (Google Play and Apple ask for them). */
+.comments-rules { margin-block: 0 12px; }
 @media (max-width: 560px) { .comments-actions .btn, .comments-out .btn { width: 100%; } }
 /* The moderation page (pages/[locale]/moderate.astro, scripts/moderate.ts). */
 .moderate { max-width: 52rem; }

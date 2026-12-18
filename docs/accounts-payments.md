@@ -3,10 +3,10 @@
 Accounts are optional; the browser stays the first place for progress. Payments run through Paddle, the merchant of
 record. Gifts go through a Stripe Payment Link. The secret keys are only in Vercel and GitHub, never in the repo.
 
-**For The Nahwi all of this is still off.** It is The Mantiqi's system, copied whole and kept working in the tests;
-the dates below ("on since …") are The Mantiqi's. Here accounts and Apple sign-in are off (`config/site.ts`), the
-database is The Mantiqi's Supabase project with The Nahwi's own schema `nahwi` still to be made in it (below), the
-Paddle ids and prices in `config/pricing.json` are The Mantiqi's as placeholders, and no Stripe link is set.
+**For The Nahwi only the accounts are on** (since 18 December 2026, in The Nahwi's own schema `nahwi` of The
+Mantiqi's Supabase project, below). The rest is The Mantiqi's system, copied whole and kept working in the tests; the
+dates below ("on since …") are The Mantiqi's unless they say otherwise. Here Apple sign-in is off (`config/site.ts`),
+the Paddle ids and prices in `config/pricing.json` are The Mantiqi's as placeholders, and no Stripe link is set.
 `docs/setup-new-site.md` says in which order to turn them on.
 
 ## Accounts (Supabase, EU, Frankfurt)
@@ -38,10 +38,10 @@ Paddle ids and prices in `config/pricing.json` are The Mantiqi's as placeholders
   localStorage.
 - `ACCOUNTS` in `config/site.ts` shows the account button at the end of the header ("Sign in", or the reader's
   initial on a white square, set before paint by `head-settings.js` from the stored session as `data-signed-in` and
-  `--account-initial`) and the account part of the privacy page. On since 8 November 2026. Here, while it is off, the
-  questions under lessons and terms are left out, and text that offers a free account has a variant without it, chosen
-  by `ACCOUNTS` (`…NoAccount` in the dictionaries: level 0's lead on the study page and al-Mabadi's page, the hearts'
-  help in every test, the prices page's search description; since 18 December 2026).
+  `--account-initial`) and the account part of the privacy page. On since 8 November 2026 (here since 18 December
+  2026). With it off, the questions under lessons and terms are left out, and text that offers a free account has a
+  variant without it, chosen by `ACCOUNTS` (`…NoAccount` in the dictionaries: level 0's lead on the study page and
+  al-Mabadi's page, the hearts' help in every test, the prices page's search description; since 18 December 2026).
 - Signed in, the initial opens the account menu (`components/AccountMenu.astro`, a popover like the settings): who is
   signed in (name and address from this browser's own session), "Your account", "Your progress", "Moderation" for
   moderators only (`data-moderator`, set before paint from `nahwi-moderator`) and "Sign out", which signs out here and
@@ -258,13 +258,22 @@ gift link that gifts are paid on Stripe's page (`privacy.gifts`). What needs an 
 on: the part "If you sign in", and the sentence that an account keeps the hearts too (`privacy.heartsAccount`, after
 `privacy.hearts`; since 18 December 2026).
 
+Since 18 December 2026 (as The Mantiqi's terms since its commit 6ac4bb7) the terms say that one account serves The
+Nahwi and The Mantiqi, deleted on both at once ("Accounts"), and set the rules for the questions and remarks under
+the lessons ("Questions and remarks", `#questions-and-remarks`): no tolerance for objectionable content or abusive
+users, a moderator reads every message first, reported messages are read again as a rule within 24 hours, and a
+moderator may remove a message and block its writer. Google Play's policy on user-generated content asks for this.
+The comment form links to that part beside the send button (`comments.rules`). Every part of the terms has an anchor
+made from its English heading, the same in every language (`pages/[locale]/terms-of-service.astro`), so keep the
+parts of a translation in the order of the English.
+
 `/<locale>/delete-account/` (`deleteAccount` in the UI dictionaries, in all nine languages; as The Mantiqi's, its
 commit 722e6c5) says step by step how to delete an account, on the website and in the apps for Android (Google Play)
 and iPhone, what to do when you cannot sign in any more, that a subscription must be cancelled first, what is deleted
 and what is kept, and (`#data`) how to delete some data while keeping the account. It names the buttons with the
 account page's own labels (`account.delete`, `account.deleteYes`, `account.planManage`, `account.download`) and a
 message's (`comments.remove`, `comments.removeSure`), and (`#shared`, `deleteAccount.shared`) that the account is also
-The Mantiqi's, so deleting it on either site deletes it on both. Google Play's Data safety form links to it and to `#data` once
-accounts are on (`store/android/README.md`). The page exists already; the privacy page links to it only with
-`ACCOUNTS` on (`privacy.deleteLink`). Keep it in step with `nahwi.delete_my_account()` (`supabase/nahwi-schema.sql`)
+The Mantiqi's, so deleting it on either site deletes it on both. Google Play's Data safety form links to it and to
+`#data` (since 18 December 2026; `store/android/README.md`). The privacy page links to it only with `ACCOUNTS` on
+(`privacy.deleteLink`). Keep it in step with `nahwi.delete_my_account()` (`supabase/nahwi-schema.sql`)
 and the privacy page.

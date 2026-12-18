@@ -56,8 +56,9 @@ change.
    listings"; upload the phone and tablet screenshots and the feature graphic.
 6. **App content** in the Play Console: privacy policy `https://thenahwi.com/en/privacy/`; ads: none; target
    audience 13 and over (not a children's app); content rating questionnaire: reference / education, no violence;
-   users interacting: no while accounts are off (the questions and remarks under the lessons show only with
-   accounts, `ACCOUNTS` in `config/site.ts`); data safety: see below.
+   users interacting: yes since accounts are on (the questions and remarks under the lessons show only with
+   accounts, `ACCOUNTS` in `config/site.ts`; redone on 18 December 2026, see the last section); data safety: see
+   below.
 7. **Test** on a phone (internal testing), then send it for review.
 
 ## Payments in the app
@@ -84,7 +85,7 @@ Analytics is not enabled yet; once it is, page views are counted in aggregate, w
 account can be made, so no account-deletion link is needed yet.
 
 **Once accounts are on** (`ACCOUNTS` in `config/site.ts`, after `supabase/nahwi-schema.sql` has run; `docs/setup-new-site.md`,
-step 6), update the Data safety form with the table below, and give Google Play the two links of the page on deleting
+step 6; done on 18 December 2026, what was filled in is in the last section), update the Data safety form with the table below, and give Google Play the two links of the page on deleting
 an account, which exists already (`[locale]/delete-account.astro`, commit be0211d): "Delete account URL"
 `https://thenahwi.com/en/delete-account/`, and for deleting some data while keeping the account
 `https://thenahwi.com/en/delete-account/#data`. Reporting and blocking under the lessons are there too (the same
@@ -124,3 +125,24 @@ is a production release for all 178 countries and regions, with release notes in
 (`signing.keystore`) and its passwords are in the package from PWABuilder ("The Nahwi - Google Play package.zip"):
 keep them with the owner, never in the repository. When Google has approved the app, add an entry to
 `apps/web/src/config/updates.ts`.
+
+## In the Play Console after accounts went on (18 December 2026)
+
+Accounts went on the same day (commit 14cd21a), while release 1.0.0 (1) was in review, so the app's declarations
+were redone for an app where users write and read each other's messages:
+
+- **Data safety**: account creation methods "Username and password", "Username and other authentication" and
+  "OAuth"; delete account URL `https://thenahwi.com/en/delete-account/`, delete-data URL
+  `https://thenahwi.com/en/delete-account/#data`. Data types: Name, Email address and User IDs (collected, optional,
+  for App functionality and Account management); App interactions (collected, optional, for App functionality);
+  Other user-generated content; Crash logs. Nothing is shared.
+- **Content rating**: the questionnaire redone: All other app types; users interact: yes; user content is not the
+  app's main content; blocking, reporting and moderation: yes; interaction not limited to friends; online content:
+  yes; educational: yes; every other question: no. Result: PEGI 3, ESRB Everyone, USK all ages, IARC 3+, each with
+  the interactive element "Users Interact".
+- **Terms for what users write**: Google Play's policy on user-generated content asks for terms that forbid
+  objectionable content and say how reports are handled. They are the part "Questions and remarks" of the terms of
+  service, `https://thenahwi.com/en/terms-of-service/#questions-and-remarks` (no tolerance for objectionable content
+  or abusive users, every message read by a moderator before it appears, reported messages read again as a rule within
+  24 hours, a moderator may remove a message and block its writer), linked beside the send button of the form under
+  every lesson (`comments.rules`; `docs/accounts-payments.md`, "Legal pages").

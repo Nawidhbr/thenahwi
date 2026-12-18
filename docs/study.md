@@ -197,7 +197,10 @@ score.
   it reported in localStorage `nahwi-reported`); the third report takes the message off the page until a moderator
   has read it again. A blocked account cannot write and is told so. Google Play and the App Store ask for both in an
   app where readers' messages are shown to others (as The Mantiqi has them, its commit f9feb3c; App Review Guideline
-  1.2). The section is there only with accounts (`ACCOUNTS` in `config/site.ts`, since 18 December 2026): before The
+  1.2). Above the send button the form says that sending agrees to the rules for messages and links to them
+  (`comments.rules`, `/<locale>/terms-of-service/#questions-and-remarks`; since 18 December 2026, as The Mantiqi's
+  commit 6ac4bb7): no tolerance for objectionable content or abusive users, reported messages read again as a rule
+  within 24 hours, which Google Play's policy on user-generated content asks for. The section is there only with accounts (`ACCOUNTS` in `config/site.ts`, since 18 December 2026): before The
   Nahwi's schema exists in the shared Supabase project it could only say that nothing loaded and offer a sign-in that
   does not work, also in the Android app. The database: `supabase/migrations/20261121120000_comments.sql` and
   `20261126120000_comment_reports.sql`, made in the schema `nahwi` by `supabase/nahwi-schema.sql` (The Mantiqi's

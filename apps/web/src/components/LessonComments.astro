@@ -24,6 +24,9 @@ const ui = {
   blocked: C.blocked,
 };
 const [notePre, notePost] = C.note.split("{privacy}");
+// Google Play (user-generated content) and Apple (App Review 1.2) ask that writers agree to terms with no tolerance for
+// abuse: said beside the send button, linking to that part of the terms (its anchor: pages/[locale]/terms-of-service.astro).
+const [rulesPre, rulesPost] = C.rules.split("{terms}");
 ---
 
 <section class="comments" data-comments data-page={page} data-locale={locale} data-ui={JSON.stringify(ui)} aria-labelledby="comments-title">
@@ -55,6 +58,7 @@ const [notePre, notePost] = C.note.split("{privacy}");
       </label>
       <label class="check comments-anon"><input type="checkbox" name="anonymous" /> <span>{C.anonymous}</span></label>
     </div>
+    <p class="muted comments-note comments-rules">{rulesPre}<a href={`/${locale}/terms-of-service/#questions-and-remarks`}>{C.termsLink}</a>{rulesPost}</p>
     <div class="comments-actions">
       <button class="btn btn-red" type="submit" data-send>{C.send}</button>
       <p class="comments-form-status" data-form-status role="status" aria-live="polite"></p>

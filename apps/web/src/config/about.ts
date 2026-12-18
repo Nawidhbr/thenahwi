@@ -8,4 +8,4 @@ export const TEACHER: { name: string; source: string; teachers: { name: string; 
 export const OWNER = { name: "Mustafa Nawid Hbrahimgel" };
 
 /** When the terms of service and the refund policy (legal in the UI dictionaries) last changed. */
-export const LEGAL_UPDATED = "2026-11-22";
+export const LEGAL_UPDATED = "2026-12-18";

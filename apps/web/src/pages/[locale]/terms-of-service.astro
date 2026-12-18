@@ -12,6 +12,9 @@ const L = ui.legal;
 const D = L.terms;
 const vars = { owner: OWNER.name, email: SITE.email };
 const date = new Intl.DateTimeFormat(locale, { dateStyle: "long" }).format(new Date(LEGAL_UPDATED));
+// Every part has an anchor made from its English heading, the same in every language (a translation has the parts of
+// the English, in its order): #questions-and-remarks holds the rules the comment form links to (LessonComments.astro).
+const anchors = (t("en").legal.terms.sections as string[][]).map(([h]) => h.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
 ---
 
 <BaseLayout title={D.title} description={D.description} path="/terms-of-service/" locale={locale} bleed>
@@ -24,9 +27,9 @@ const date = new Intl.DateTimeFormat(locale, { dateStyle: "long" }).format(new D
   </section>
   <div class="atlas-wrap">
     <article class="legal">
-      {(D.sections as string[][]).map(([h, body]) => (
+      {(D.sections as string[][]).map(([h, body], i) => (
         <>
-          <h2>{h}</h2>
+          <h2 id={anchors[i]}>{h}</h2>
           <p>{fmt(body, vars)}</p>
         </>
       ))}

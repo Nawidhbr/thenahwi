@@ -1,6 +1,6 @@
 import { expect, test, type Page, type Route } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { ACCOUNTS } from "./flags";
+import { ACCOUNTS, live } from "./flags";
 import { SUPABASE, guardSchema, schemaMisses, schemaRefusal, wrongSchema } from "./supabase";
 
 // Questions and remarks under a lesson (components/LessonComments.astro) and the moderation page. Supabase is not
@@ -106,6 +106,18 @@ test("readers without an account see the published messages and are asked to sig
   expect(calls.some((c) => c.path === "/rest/v1/comments")).toBe(false);
 });
 
+test("the terms hold the rules for questions and remarks at the anchor the comment form links to", async ({ page }) => {
+  await page.goto("/en/terms-of-service/#questions-and-remarks");
+  const part = page.locator("#questions-and-remarks");
+  await expect(part).toHaveText("Questions and remarks");
+  await expect(part.locator("xpath=following-sibling::p[1]")).toContainText("as a rule within 24 hours");
+  await expect(part).toBeInViewport();
+  // The same anchor in another language, where the heading is translated.
+  if (!live("nl")) return;
+  await page.goto("/nl/terms-of-service/");
+  await expect(page.locator("#questions-and-remarks")).toHaveText("Vragen en opmerkingen");
+});
+
 test("a signed-in reader writes a message that waits for review, with a name or without, and can delete it", async ({ page }) => {
   test.skip(!ACCOUNTS, "accounts are off until the Supabase project exists (config/site.ts ACCOUNTS)");
   const calls = await fakeSupabase(page, { own: [{ id: "c9", locale: "en", body: "My earlier question", display_name: "Amina", anonymous: false, status: "pending", reply: null, created_at: "2026-11-20T12:00:00Z" }] });
@@ -124,6 +136,8 @@ test("a signed-in reader writes a message that waits for review, with a name or 
   // The reader's own waiting message is shown to them, marked, after the published ones.
   await expect(box.locator(".comment")).toHaveCount(4);
   await expect(box.locator('.comment[data-status="pending"]')).toContainText("Waiting to be read");
+  // Writers agree to the rules in the terms, which allow no abuse (Google Play and Apple ask for this).
+  await expect(form.locator(".comments-rules a")).toHaveAttribute("href", "/en/terms-of-service/#questions-and-remarks");
   // The name comes from the account.
   await expect(form.locator('[name="name"]')).toHaveValue("Amina Yusuf");
 
