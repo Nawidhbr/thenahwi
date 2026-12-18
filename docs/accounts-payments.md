@@ -55,8 +55,9 @@ placeholders, and no Stripe link is set. `docs/setup-new-site.md` says in which 
   only the address, or an Apple relay address; on the web Apple gives no name, so the initial comes from the address).
   Setting it up, and the secret that must be renewed every six months: `docs/operations.md`, "Sign in with Apple".
 - An account can also write questions and remarks under the lessons (`docs/study.md`, "Inside a lesson"): table
-  `comments`, read by a moderator before they appear. They are in the data download (`export_my_data`), deleted with
-  the account, and described on the privacy page (`privacy.comments`).
+  `comments`, read by a moderator before they appear; anyone can report a published one, and a moderator can block a
+  writer (`comment_blocks`). They are in the data download (`export_my_data`), deleted with the account (the block
+  too), and described on the privacy page (`privacy.comments`).
 - `e2e/account.spec.ts` answers every Supabase request itself. The service-role key is only in Vercel
   (`SUPABASE_SERVICE_ROLE_KEY`), read by server functions.
 
@@ -238,4 +239,15 @@ hairline (`.legal-head`, `.legal`). Paddle is the merchant of record. There are 
 refunds follow Paddle's refund policy, which keeps the legal right of withdrawal (Paddle does not accept the words "no
 refunds"). The privacy page (`privacy` in the UI dictionaries) must stay in step with what is measured or stored. With the
 checkout on it says what Paddle handles and what the account keeps of a subscription (`privacy.payments`), and with a
-gift link that gifts are paid on Stripe's page (`privacy.gifts`).
+gift link that gifts are paid on Stripe's page (`privacy.gifts`). What needs an account is said only with `ACCOUNTS`
+on: the part "If you sign in", and the sentence that an account keeps the hearts too (`privacy.heartsAccount`, after
+`privacy.hearts`; since 18 December 2026).
+
+`/<locale>/delete-account/` (`deleteAccount` in the UI dictionaries, in all nine languages; as The Mantiqi's, its
+commit 722e6c5) says step by step how to delete an account, on the website and in the apps for Android (Google Play)
+and iPhone, what to do when you cannot sign in any more, that a subscription must be cancelled first, what is deleted
+and what is kept, and (`#data`) how to delete some data while keeping the account. It names the buttons with the
+account page's own labels (`account.delete`, `account.deleteYes`, `account.planManage`, `account.download`) and a
+message's (`comments.remove`, `comments.removeSure`). Google Play's Data safety form links to it and to `#data` once
+accounts are on (`store/android/README.md`). The page exists already; the privacy page links to it only with
+`ACCOUNTS` on (`privacy.deleteLink`). Keep it in step with `delete_my_account()` and the privacy page.

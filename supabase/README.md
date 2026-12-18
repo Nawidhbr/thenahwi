@@ -13,8 +13,9 @@ run more than once) and the access codes (`20261115120000_access_codes.sql`, on 
 is at the top of the file and in `docs/accounts-payments.md`). **Not applied yet**: the hearts
 (`20261118120000_hearts.sql`, one column of `profiles`; safe to run more than once) and the questions and remarks
 (`20261121120000_comments.sql`: the tables `comments` and `moderators`, the view `comments_public`; safe to run more
-than once; then make yourself a moderator with the query at its top). A new migration is applied the
-same way:
+than once; then make yourself a moderator with the query at its top). The Mantiqi has since applied the comments and
+reporting and blocking (`20261126120000_comment_reports.sql`, after the comments; safe to run more than once), on 26
+November 2026. A new migration is applied the same way:
 
 1. Supabase dashboard → the project → **SQL Editor** → New query.
 2. Paste the file from `migrations/` and press **Run**.
@@ -60,5 +61,14 @@ another, read or delete another's, or moderate; a name or "without a name" is re
 public view holds no account ids and no name for a message sent without one; anon reads only the view and cannot
 write; the sixth message in an hour is refused; the export holds the reader's messages; deleting an account removes
 them). Last run (21 November 2026, PostgreSQL 16): all as expected.
+
+Reporting and blocking: the mock, all migrations, then `tests/40-comment-reports.sql` (a writer cannot set reports
+on their own message; anon reports a published message, the third report takes it off the page, a waiting one is
+left alone, and anon still reads neither the table nor the blocks; a reader cannot block; a moderator sees the
+reported ones, keeps one (reports cleared) and blocks a writer: all of that account's messages hidden, others
+untouched, the account refused when it writes, still able to delete its own; unblocked, it writes again while the
+old ones stay hidden; deleting the account removes the block). Last run for The Nahwi (18 December 2026, PostgreSQL
+16.15): all as expected, and `30-comments.sql`, `10-accounts.sql` and `20-access-codes.sql` again on fresh databases
+with every migration: all as expected.
 
 Last run (8 November 2026, PostgreSQL 16): all checks as expected.

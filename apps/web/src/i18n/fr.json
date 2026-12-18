@@ -239,16 +239,19 @@
     "descriptionAccounts": "Ce que The Nahwi conserve et mesure : des comptes facultatifs hébergés dans l'UE, pas de cookies, aucun suivi d'un site à l'autre.",
     "introAccounts": "The Nahwi ne dépose aucun cookie. Un compte est facultatif : tout ce qui est ouvert reste ouvert sans compte, et votre progression reste alors simplement sur cet appareil.",
     "deviceAccounts": "Votre progression, le cursus de madrasa que vous avez choisi, vos réponses aux exercices, la date à laquelle chaque leçon doit être révisée, le nombre de tests que vous faites chaque jour et votre objectif quotidien, vos choix de thème, de translittération, de voyelles, de police, de calendrier pour les dates et de langue pour les traductions, ainsi que la date de la dernière actualité que vous avez vue (pour signaler ce qui est nouveau) sont conservés dans le stockage local de votre navigateur. Ils restent sur votre appareil, sauf si vous vous connectez (voir ci-dessous). Effacer les données de votre navigateur les supprime de cet appareil.",
-    "hearts": "Vos cœurs (le nombre de tests que vous pouvez faire maintenant, et quand le prochain revient), les questions posées par votre dernier test de chaque leçon, et le fait qu'une leçon soit à relire y sont aussi conservés. Avec un compte, vos cœurs sont aussi gardés dans le compte, si bien qu'ils sont les mêmes sur chaque appareil ; une recharge achetée avec Paddle y est inscrite.",
+    "hearts": "Vos cœurs (le nombre de tests que vous pouvez faire maintenant, et quand le prochain revient), les questions posées par votre dernier test de chaque leçon, et le fait qu'une leçon soit à relire y sont aussi conservés.",
+    "heartsAccount": "Avec un compte, vos cœurs sont aussi gardés dans le compte, si bien qu'ils sont les mêmes sur chaque appareil ; une recharge achetée avec Paddle y est inscrite.",
     "accountTitle": "Si vous vous connectez",
     "account": "Lorsque vous vous connectez, avec votre adresse e-mail ou avec Google, votre compte conserve votre adresse e-mail, les résultats de vos tests, les étapes que vous avez vues et le cursus de madrasa que vous avez choisi, afin que vous puissiez continuer sur un autre appareil. Si vous vous connectez avec Google, Google nous transmet aussi votre nom et l'adresse de votre photo de profil ; nous ne demandons rien de plus. Le compte est hébergé chez Supabase dans l'Union européenne (Francfort), qui garde aussi, pour la sécurité et pour une durée limitée, un journal des connexions (heure et adresse IP) ; les e-mails de connexion sont envoyés par Resend. Votre session est conservée dans le stockage local de votre navigateur, non dans un cookie. Sur la page de votre compte, vous pouvez télécharger tout ce qui est conservé à votre sujet, ou supprimer votre compte, ce qui l'efface aussitôt avec tout son contenu.",
     "accountApple": "Si vous vous connectez avec Apple, Apple ne nous transmet que votre adresse e-mail, ou, si vous choisissez de la masquer, une adresse d'Apple qui vous fait suivre nos e-mails ; Apple ne transmet pas votre nom.",
+    "deleteLink": "Comment supprimer votre compte étape par étape, et ce qui est supprimé ou conservé : {link}.",
+    "deleteLinkText": "Supprimer votre compte",
     "accountPassword": "Si vous définissez un mot de passe, Supabase n'en conserve qu'une forme brouillée (un hachage), jamais le mot de passe lui-même ; nous ne pouvons pas le voir.",
     "supportStore": "Pour vous demander un soutien de temps en temps, et jamais souvent, votre navigateur conserve aussi le nombre de pages que vous avez lues ici et la date de la dernière demande du site ; rien de cela ne quitte votre appareil.",
     "app": "Lorsque vous ouvrez The Nahwi depuis son application Android, le site le note pour la session (dans le stockage de session de votre navigateur), afin que l'application n'affiche aucun paiement ; Google Play n'autorise les paiements dans une application que par sa propre facturation. Cette information est oubliée à la fermeture de l'application.",
     "appIos": "Dans l'application iPhone, le rappel quotidien et l'avis que vos cœurs sont de nouveau pleins sont programmés sur votre téléphone, à l'heure que vous avez choisie ; l'application retient aussi votre langue pour son prochain démarrage. Rien de cela ne quitte votre téléphone.",
     "accountCodes": "Si vous utilisez un code d'accès, votre compte conserve aussi l'accès qu'il donne et le code dont il vient, afin qu'un code ne serve qu'une fois par compte, et, pendant une semaine, le nombre de codes essayés chaque jour (dix au plus), contre les tentatives au hasard. Un code venu d'un lien (?redeem= ou ?discount=) est conservé dans le stockage de session de votre navigateur jusqu'à ce que vous l'utilisiez ou que vous fermiez le navigateur.",
-    "comments": "Si vous écrivez une question ou une remarque sous une leçon, votre compte conserve le message, le nom que vous donnez (ou votre choix d'écrire sans nom), la leçon et la langue. Un modérateur le lit avant sa publication ; une fois publié, tout le monde voit le message avec le nom que vous avez donné, ou comme « un apprenant », mais jamais votre adresse e-mail. Vous pouvez supprimer un message à tout moment, et la suppression de votre compte les supprime tous.",
+    "comments": "Si vous écrivez une question ou une remarque sous une leçon, votre compte conserve le message, le nom que vous donnez (ou votre choix d'écrire sans nom), la leçon et la langue. Un modérateur le lit avant sa publication ; une fois publié, tout le monde voit le message avec le nom que vous avez donné, ou comme « un apprenant », mais jamais votre adresse e-mail. Vous pouvez supprimer un message à tout moment, et la suppression de votre compte les supprime tous. Chacun peut signaler un message publié : un signalement ne conserve qu'un compteur sur le message et l'heure, rien sur la personne qui l'a signalé ; votre navigateur retient les messages que vous avez signalés. Si un modérateur bloque un compte pour abus, le compte et la date du blocage sont conservés jusqu'à ce qu'il soit débloqué ou supprimé.",
     "paymentsTitle": "Si vous payez",
     "payments": "L'accès complet est vendu par Paddle, le revendeur officiel (merchant of record), selon la politique de confidentialité de Paddle : Paddle traite vos données de paiement, votre adresse de facturation et vos reçus, et nous ne voyons jamais votre numéro de carte ; dans le tableau de bord de Paddle, nous voyons ce dont un vendeur a besoin, comme votre adresse e-mail, votre pays et vos paiements. Pour afficher le prix de votre pays, la page des tarifs et la fenêtre d'abonnement chargent le script de Paddle depuis les serveurs de Paddle, qui voient votre adresse IP. Votre compte ne conserve que ce dont l'accès complet a besoin : le numéro de votre abonnement, son statut et ses dates, et les liens de Paddle pour le résilier ou changer de moyen de paiement. Supprimer votre compte efface ces données de notre côté ; Paddle conserve ses relevés de paiement aussi longtemps que la loi l'exige.",
     "appStore": "Dans l'application iPhone, l'accès complet s'achète par Apple. RevenueCat, qui gère ces achats pour nous, reçoit le numéro de votre compte (un identifiant aléatoire, ni votre nom ni votre adresse) et ce que vous avez acheté ; Apple traite le paiement, et nous ne voyons jamais vos données de paiement. Votre compte conserve la même chose que pour un abonnement sur le site : son numéro, son statut et ses dates, et le lien d'Apple pour le gérer.",
@@ -1842,7 +1845,11 @@
     "note": "Votre message et le nom que vous donnez sont conservés avec votre compte ; vous pouvez les supprimer à tout moment. Plus de détails dans la {privacy}.",
     "privacyLink": "déclaration de confidentialité",
     "count": "{n} messages",
-    "countOne": "1 message"
+    "countOne": "1 message",
+    "report": "Signaler",
+    "reportSure": "Signaler ce message aux modérateurs ?",
+    "reported": "Signalé. Merci ; un modérateur le relira.",
+    "blocked": "Ce compte ne peut plus écrire ici. Si vous pensez qu'il s'agit d'une erreur, écrivez-nous."
   },
   "moderate": {
     "title": "Modération",
@@ -1854,10 +1861,18 @@
     "signinLink": "Se connecter",
     "notModerator": "Ce compte n'est pas modérateur. Un modérateur s'ajoute dans Supabase (voir docs/study.md).",
     "tabs": {
+      "reported": "Signalés",
       "pending": "En attente",
       "published": "Publiés",
       "hidden": "Masqués"
     },
+    "reportedTimes": "Signalé {n} fois",
+    "reportedOnce": "Signalé une fois",
+    "keep": "Garder (effacer les signalements)",
+    "block": "Bloquer l'auteur",
+    "blockSure": "Bloquer pour de bon ? Tous les messages de ce compte sont masqués.",
+    "unblock": "Débloquer l'auteur",
+    "blockedNote": "L'auteur est bloqué : son compte ne peut pas écrire.",
     "empty": "Rien ici.",
     "anonymous": "envoyé sans nom",
     "openLesson": "Ouvrir la leçon",
@@ -1922,5 +1937,34 @@
     "constantinople": "Constantinople",
     "kanpur": "Kanpur",
     "lucknow": "Lucknow"
+  },
+  "deleteAccount": {
+    "title": "Supprimer votre compte",
+    "description": "Comment supprimer votre compte The Nahwi, sur le site et dans les applications Android et iPhone, et ce qui est supprimé ou conservé.",
+    "intro": "Cette page explique comment supprimer votre compte chez The Nahwi ({site}, et les applications de The Nahwi pour Android sur Google Play et pour iPhone, publiées par AQLI Soft), et ce que deviennent vos données. Un compte est facultatif : sans compte, rien ne vous concernant n'est conservé chez nous.",
+    "stepsTitle": "Comment supprimer votre compte",
+    "steps": [
+      "Ouvrez la page de votre compte : {account}. Dans les applications Android et iPhone, c'est la même page, derrière le bouton du compte en haut.",
+      "Connectez-vous avec le compte que vous voulez supprimer : avec votre adresse e-mail, avec Google ou avec Apple.",
+      "Choisissez « {delete} », puis « {deleteYes} ». Votre compte est supprimé aussitôt ; il n'y a pas de délai d'attente."
+    ],
+    "noAccess": "Vous ne pouvez plus vous connecter ? Écrivez à {email} depuis l'adresse e-mail du compte, et nous le supprimerons pour vous dans un délai d'un mois.",
+    "subscription": "Supprimer votre compte n'arrête pas un abonnement. Résiliez-le d'abord : avec « {manage} » sur la page de votre compte (ou le lien du reçu de Paddle) si vous vous êtes abonné sur le site, ou dans les Réglages de votre iPhone (votre nom → Abonnements) si vous vous êtes abonné dans l'application iPhone.",
+    "deletedTitle": "Ce qui est supprimé",
+    "deleted": "Tout ce qui est conservé avec votre compte, aussitôt et définitivement : votre adresse e-mail ; le nom et l'adresse de la photo de profil que Google nous a transmis ; les résultats de vos tests, les étapes que vous avez vues, le cursus de madrasa que vous avez choisi et vos cœurs ; l'accès obtenu avec un code ; vos questions et remarques sous les leçons ; et la trace de votre abonnement.",
+    "keptTitle": "Ce qui est conservé",
+    "kept": [
+      "Les paiements : Paddle (sur le site) et Apple (dans l'application iPhone) conservent leurs propres relevés de vos paiements, selon leur politique de confidentialité et comme la loi l'exige (par exemple pour les impôts). Supprimer votre compte ici ne les supprime pas.",
+      "La sécurité : le journal des connexions (heure et adresse IP) que notre hébergeur de base de données Supabase garde pendant une durée limitée, et les copies dans ses sauvegardes jusqu'à leur expiration.",
+      "Un compteur sans nom : combien de fois un code d'accès a été utilisé, si vous en avez utilisé un.",
+      "Votre appareil : votre progression reste aussi dans le stockage local de votre navigateur (ou de l'application) jusqu'à ce que vous effaciez les données du site ou supprimiez l'application."
+    ],
+    "dataTitle": "Supprimer une partie de vos données et garder votre compte",
+    "data": [
+      "Une question ou une remarque écrite sous une leçon : ouvrez la leçon, choisissez « {remove} » sous votre message, puis « {removeSure} ».",
+      "Votre progression sur cet appareil : effacez les données du site dans les réglages de votre navigateur, ou supprimez l'application.",
+      "Pour voir d'abord tout ce qui est conservé à votre sujet, choisissez « {download} » sur la page de votre compte : {account}.",
+      "Pour tout le reste : écrivez à {email} depuis l'adresse e-mail de votre compte, en indiquant ce que vous voulez supprimer, et nous le supprimerons dans un délai d'un mois."
+    ]
   }
 }

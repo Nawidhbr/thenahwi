@@ -239,16 +239,19 @@
     "descriptionAccounts": "The Nahwi neyi saklar ve neyi ölçer: AB'de tutulan isteğe bağlı hesaplar, çerez yok, siteler arası izleme yok.",
     "introAccounts": "The Nahwi çerez kullanmaz. Hesap isteğe bağlıdır: açık olan her şey hesapsız da açık kalır; ilerlemeniz o zaman yalnızca bu cihazda kalır.",
     "deviceAccounts": "İlerlemeniz, seçtiğiniz medrese yolu, alıştırma cevaplarınız, her dersin tekrar zamanı, her gün kaç test yaptığınız ve günlük hedefiniz, tema, çeviriyazı, hareke, yazı tipi, tarihlerin takvimi ve çevirilerin dili için tercihleriniz ve gördüğünüz en yeni havadisin tarihi (neyin yeni olduğunu göstermek için) tarayıcınızın yerel deposunda tutulur. Giriş yapmadığınız sürece cihazınızda kalırlar (aşağıya bakın). Tarayıcı verilerinizi silerseniz bu cihazdan silinirler.",
-    "hearts": "Kalpleriniz (şu an kaç sınava girebileceğiniz ve sonrakinin ne zaman geri geleceği), her dersin son sınavında hangi soruların sorulduğu ve bir dersin yeniden okunması gerekip gerekmediği de orada saklanır. Hesabınız varsa kalpleriniz onunla da saklanır, böylece her cihazda aynıdır; Paddle'dan satın alınan bir doldurma oraya yazılır.",
+    "hearts": "Kalpleriniz (şu an kaç sınava girebileceğiniz ve sonrakinin ne zaman geri geleceği), her dersin son sınavında hangi soruların sorulduğu ve bir dersin yeniden okunması gerekip gerekmediği de orada saklanır.",
+    "heartsAccount": "Hesabınız varsa kalpleriniz onunla da saklanır, böylece her cihazda aynıdır; Paddle'dan satın alınan bir doldurma oraya yazılır.",
     "accountTitle": "Giriş yaparsanız",
     "account": "E-posta adresinizle ya da Google ile giriş yaptığınızda hesabınız e-posta adresinizi, sınav puanlarınızı, gördüğünüz adımları ve seçtiğiniz medrese yolunu saklar; böylece başka bir cihazda devam edebilirsiniz. Google ile giriş yaparsanız Google bize adınızı ve profil fotoğrafınızın adresini de verir; bundan fazlasını istemeyiz. Hesap, Avrupa Birliği'nde (Frankfurt) Supabase'te tutulur; Supabase güvenlik için bir süre girişlerin kaydını da (zaman ve IP adresi) saklar. Giriş e-postaları Resend ile gönderilir. Oturumunuz çerezde değil, tarayıcınızın yerel deposunda durur. Hesap sayfanızda hakkınızda saklanan her şeyi indirebilir ya da hesabınızı silebilirsiniz; hesap, içindeki her şeyle birlikte hemen silinir.",
     "accountApple": "Apple ile giriş yaparsanız Apple bize yalnızca e-posta adresinizi verir; adresinizi gizlemeyi seçerseniz e-postalarımızı size ileten bir Apple adresi verir. Adınızı iletmez.",
+    "deleteLink": "Hesabınızı adım adım nasıl silersiniz, neler silinir ve neler saklanır: {link}.",
+    "deleteLinkText": "Hesabınızı silin",
     "accountPassword": "Bir şifre belirlerseniz Supabase yalnızca onun karıştırılmış bir biçimini (hash) saklar, şifrenin kendisini asla; biz onu göremeyiz.",
     "supportStore": "Ara sıra ve asla sık olmamak üzere destek isteyebilmek için tarayıcınız burada kaç sayfa okuduğunuzu ve sitenin en son ne zaman sorduğunu da saklar; bunların hiçbiri cihazınızdan çıkmaz.",
     "app": "The Nahwi'yi Android uygulamasından açtığınızda site bunu oturum boyunca not eder (tarayıcınızın oturum deposunda), böylece uygulama hiçbir ödeme göstermez; Google Play bir uygulamada ödemeye yalnızca kendi faturalandırması üzerinden izin verir. Uygulama kapanınca bu not unutulur.",
     "appIos": "iPhone uygulamasında günlük hatırlatma ve kalplerinizin yeniden dolduğu bildirimi, seçtiğiniz saatte telefonunuzda kurulur; uygulama bir sonraki açılış için dilinizi de hatırlar. Bunların hiçbiri telefonunuzdan çıkmaz.",
     "accountCodes": "Bir erişim kodu kullanırsanız hesabınız, kodun verdiği erişimi ve hangi koddan geldiğini de saklar; böylece bir kod her hesapta bir kez işe yarar. Tahmine karşı, bir hafta boyunca her gün kaç kod denendiğini de (en fazla on) tutar. Bir bağlantıdan gelen kod (?redeem= ya da ?discount=), siz kullanana ya da tarayıcıyı kapatana kadar tarayıcınızın oturum deposunda kalır.",
-    "comments": "Bir dersin altına soru ya da not yazarsanız hesabınız mesajı, yazdığınız adı (ya da adsız yazmayı seçtiğinizi), dersi ve dili saklar. Mesaj yayımlanmadan önce bir moderatör tarafından okunur; yayımlandıktan sonra herkes mesajı yazdığınız adla ya da “bir talebe” olarak görür, ama e-posta adresinizi asla görmez. Bir mesajı istediğiniz zaman silebilirsiniz; hesabınızı silmek hepsini siler.",
+    "comments": "Bir dersin altına soru ya da not yazarsanız hesabınız mesajı, yazdığınız adı (ya da adsız yazmayı seçtiğinizi), dersi ve dili saklar. Mesaj yayımlanmadan önce bir moderatör tarafından okunur; yayımlandıktan sonra herkes mesajı yazdığınız adla ya da “bir talebe” olarak görür, ama e-posta adresinizi asla görmez. Bir mesajı istediğiniz zaman silebilirsiniz; hesabınızı silmek hepsini siler. Yayımlanmış bir mesajı herkes bildirebilir: bildirimden yalnızca mesajdaki bildirim sayısı ve zamanı saklanır, bildiren hakkında hiçbir şey saklanmaz; tarayıcınız hangi mesajları bildirdiğinizi hatırlar. Bir moderatör bir hesabı kötüye kullanım nedeniyle engellerse, hesap ve engelleme zamanı engel kaldırılana ya da hesap silinene kadar saklanır.",
     "paymentsTitle": "Ödeme yaparsanız",
     "payments": "Tam erişimi, kayıtlı satıcı (merchant of record) olarak Paddle satar ve Paddle'ın kendi gizlilik politikası geçerlidir: ödeme bilgilerinizi, fatura adresinizi ve makbuzlarınızı Paddle işler; kart numaranızı hiçbir zaman görmeyiz. Paddle'ın panelinde bir satıcının ihtiyaç duyduğunu görürüz: e-posta adresiniz, ülkeniz ve ödemeleriniz gibi. Ülkenizin fiyatını göstermek için fiyatlar sayfası ve abonelik penceresi Paddle'ın betiğini Paddle'ın sunucularından yükler; bu sunucular IP adresinizi görür. Hesabınız yalnızca tam erişimin gerektirdiğini saklar: aboneliğinizin numarası, durumu ve tarihleri, ayrıca Paddle'ın aboneliği iptal etme veya ödeme yöntemini değiştirme bağlantıları. Hesabınızı silerseniz bunlar bizim tarafımızdan silinir; Paddle ödeme kayıtlarını yasanın gerektirdiği süre boyunca saklar.",
     "appStore": "iPhone uygulamasında tam erişim Apple üzerinden satın alınır. Bu satın almaları bizim için yürüten RevenueCat, hesabınızın numarasını (adınız ya da adresiniz değil, rastgele bir kimlik) ve neyi satın aldığınızı alır; ödemeyi Apple yürütür ve ödeme bilgilerinizi biz hiçbir zaman görmeyiz. Hesabınız, web sitesindeki bir abonelikte olduğu gibi aynı şeyleri saklar: numarasını, durumunu ve tarihlerini, bir de Apple'ın yönetme bağlantısını.",
@@ -1842,7 +1845,11 @@
     "note": "Mesajınız ve yazdığınız ad hesabınızla birlikte saklanır; istediğiniz zaman silebilirsiniz. Ayrıntılar {privacy} sayfasında.",
     "privacyLink": "gizlilik bildirimi",
     "count": "{n} mesaj",
-    "countOne": "1 mesaj"
+    "countOne": "1 mesaj",
+    "report": "Bildir",
+    "reportSure": "Bu mesaj moderatörlere bildirilsin mi?",
+    "reported": "Bildirildi. Teşekkürler; bir moderatör mesajı yeniden okuyacak.",
+    "blocked": "Bu hesap artık burada yazamaz. Bir yanlışlık olduğunu düşünüyorsanız bize yazın."
   },
   "moderate": {
     "title": "Moderasyon",
@@ -1854,10 +1861,18 @@
     "signinLink": "Giriş yap",
     "notModerator": "Bu hesap bir moderatör değil. Moderatör Supabase'te eklenir (bkz. docs/study.md).",
     "tabs": {
+      "reported": "Bildirilenler",
       "pending": "Bekleyenler",
       "published": "Yayımlananlar",
       "hidden": "Gizlenenler"
     },
+    "reportedTimes": "{n} kez bildirildi",
+    "reportedOnce": "Bir kez bildirildi",
+    "keep": "Tut (bildirimleri temizle)",
+    "block": "Yazarı engelle",
+    "blockSure": "Kalıcı olarak engellensin mi? Bu hesabın tüm mesajları gizlenir.",
+    "unblock": "Yazarın engelini kaldır",
+    "blockedNote": "Yazar engellendi: hesabı yazamaz.",
     "empty": "Burada bir şey yok.",
     "anonymous": "adsız gönderildi",
     "openLesson": "Dersi aç",
@@ -1922,5 +1937,34 @@
     "constantinople": "İstanbul",
     "kanpur": "Kanpur",
     "lucknow": "Leknev"
+  },
+  "deleteAccount": {
+    "title": "Hesabınızı silin",
+    "description": "The Nahwi hesabınızı web sitesinde, Android ve iPhone uygulamalarında nasıl silersiniz; neler silinir, neler saklanır.",
+    "intro": "Bu sayfa, The Nahwi'deki hesabınızı ({site} ile The Nahwi'nin Google Play'deki Android uygulaması ve iPhone uygulaması; yayıncı: AQLI Soft) nasıl sileceğinizi ve verilerinize ne olacağını anlatır. Hesap isteğe bağlıdır: hesabınız yoksa sizinle ilgili hiçbir şey bizde saklanmaz.",
+    "stepsTitle": "Hesabınızı nasıl silersiniz",
+    "steps": [
+      "Hesap sayfanızı açın: {account}. Android ve iPhone uygulamalarında da aynı sayfadır; üstteki hesap düğmesinin arkasındadır.",
+      "Silmek istediğiniz hesapla giriş yapın: e-posta adresinizle, Google ile ya da Apple ile.",
+      "“{delete}” ve ardından “{deleteYes}” seçeneğini seçin. Hesabınız hemen silinir; bekleme süresi yoktur."
+    ],
+    "noAccess": "Artık giriş yapamıyor musunuz? Hesabın e-posta adresinden {email} adresine yazın; hesabı bir ay içinde sizin için sileriz.",
+    "subscription": "Hesabınızı silmek aboneliği durdurmaz. Önce aboneliği iptal edin: web sitesinde abone olduysanız hesap sayfanızdaki “{manage}” ile (ya da Paddle makbuzundaki bağlantıyla), iPhone uygulamasında abone olduysanız iPhone'unuzun Ayarlar bölümünden (adınız → Abonelikler).",
+    "deletedTitle": "Neler silinir",
+    "deleted": "Hesabınızla saklanan her şey, hemen ve kalıcı olarak: e-posta adresiniz; Google'ın bize verdiği ad ve profil fotoğrafı adresi; sınav puanlarınız, gördüğünüz adımlar, seçtiğiniz medrese yolu ve kalpleriniz; bir kodla aldığınız erişim; derslerin altındaki sorularınız ve notlarınız; ve aboneliğinizin kaydı.",
+    "keptTitle": "Neler saklanır",
+    "kept": [
+      "Ödemeler: Paddle (web sitesinde) ve Apple (iPhone uygulamasında) ödemelerinizin kendi kayıtlarını, kendi gizlilik politikalarına göre ve yasanın gerektirdiği şekilde (örneğin vergi için) saklar. Hesabınızı burada silmek bu kayıtları silmez.",
+      "Güvenlik: veritabanı sağlayıcımız Supabase'in sınırlı bir süre tuttuğu giriş kaydı (zaman ve IP adresi) ve süreleri dolana kadar yedeklerindeki kopyalar.",
+      "İsimsiz bir sayı: bir erişim kodu kullandıysanız, o kodun kaç kez kullanıldığı.",
+      "Cihazınız: ilerlemeniz, sitenin verilerini silene ya da uygulamayı kaldırana kadar tarayıcınızın (veya uygulamanın) yerel deposunda da kalır."
+    ],
+    "dataTitle": "Hesabınızı tutup verilerinizin bir kısmını silin",
+    "data": [
+      "Bir dersin altına yazdığınız soru ya da not: dersi açın, mesajınızın altında “{remove}”, ardından “{removeSure}” seçeneğini seçin.",
+      "Bu cihazdaki ilerlemeniz: tarayıcınızın ayarlarında sitenin verilerini silin ya da uygulamayı kaldırın.",
+      "Önce hakkınızda saklanan her şeyi görmek için hesap sayfanızda “{download}” seçeneğini seçin: {account}.",
+      "Başka her şey: hesabınızın e-posta adresinden {email} adresine neyin silinmesini istediğinizi yazın; bir ay içinde sileriz."
+    ]
   }
 }

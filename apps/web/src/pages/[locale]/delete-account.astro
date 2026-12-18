@@ -1,0 +1,64 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { fmt, localePaths, t } from "../../i18n";
+import { SITE, SITE_URL } from "../../config/site";
+
+/**
+ * How to delete an account and what is deleted or kept (text in `deleteAccount` of the UI dictionaries), as The
+ * Mantiqi has it (its commit 722e6c5). Google Play links to it from the store listing's Data safety section ("Delete
+ * account URL", and `#data` for deleting some data while keeping the account), so it must be reachable without signing
+ * in and name the app and its developer. The page exists while accounts are off too; the privacy page links to it only
+ * when ACCOUNTS is on. The labels of the account page and of a message's delete button are taken from their own
+ * dictionaries, so the steps always name the buttons the reader sees. Keep it in step with `delete_my_account()`
+ * (supabase/migrations) and the privacy page.
+ */
+export const getStaticPaths = localePaths;
+const { locale } = Astro.params as { locale: string };
+const ui = t(locale);
+const D = ui.deleteAccount;
+const accountUrl = `/${locale}/account/`;
+const host = SITE_URL.replace(/^https?:\/\//, "");
+const accountShown = `${host}${accountUrl}`;
+const vars = {
+  email: SITE.email, site: host, delete: ui.account.delete, deleteYes: ui.account.deleteYes, manage: ui.account.planManage,
+  download: ui.account.download, remove: ui.comments.remove, removeSure: ui.comments.removeSure,
+};
+/** A text with {account} becomes text, a link to the account page, text; the other placeholders are filled in. */
+const parts = (s: string) => fmt(s, vars).split("{account}");
+---
+
+<BaseLayout title={D.title} description={D.description} path="/delete-account/" locale={locale} bleed>
+  <section class="legal-head">
+    <div class="atlas-wrap">
+      <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/privacy/`}>{ui.privacy.title}</a> / {D.title}</p>
+      <h1>{D.title}</h1>
+      <p class="lead legal-lead">{fmt(D.intro, vars)}</p>
+    </div>
+  </section>
+  <div class="atlas-wrap">
+    <article class="legal">
+      <h2 id="account">{D.stepsTitle}</h2>
+      <ol>
+        {(D.steps as string[]).map((s) => {
+          const [a, b] = parts(s);
+          return <li>{a}{b !== undefined && <><a href={accountUrl}>{accountShown}</a>{b}</>}</li>;
+        })}
+      </ol>
+      <p>{fmt(D.noAccess, vars)}</p>
+      <p>{fmt(D.subscription, vars)}</p>
+      <h2>{D.deletedTitle}</h2>
+      <p>{D.deleted}</p>
+      <h2>{D.keptTitle}</h2>
+      <ul>
+        {(D.kept as string[]).map((s) => <li>{s}</li>)}
+      </ul>
+      <h2 id="data">{D.dataTitle}</h2>
+      <ul>
+        {(D.data as string[]).map((s) => {
+          const [a, b] = parts(s);
+          return <li>{a}{b !== undefined && <><a href={accountUrl}>{accountShown}</a>{b}</>}</li>;
+        })}
+      </ul>
+    </article>
+  </div>
+</BaseLayout>

@@ -1,5 +1,6 @@
 import { expect, test, type Page, type Route } from "@playwright/test";
 import { readFileSync } from "node:fs";
+import { ACCOUNTS } from "./flags";
 
 // Accounts (phase 3): signing in with a mailed code or a password, Google's way out and back, and progress kept in
 // step with the account, the highest score winning. Supabase is not contacted: every request to it is answered here.
@@ -276,4 +277,36 @@ test("readers without an account do not load the account code", async ({ page })
   await page.waitForLoadState("networkidle");
   expect(scripts.some((u) => /account-sync/.test(u))).toBe(false);
   expect(calls).toEqual([]);
+});
+
+test("the page on deleting an account, which Google Play links to, opens without signing in and has both parts", async ({ page }) => {
+  await page.goto("/en/delete-account/");
+  await expect(page.locator("h1")).toHaveText("Delete your account");
+  await expect(page.locator("#account")).toBeVisible();
+  await expect(page.locator("#data")).toBeVisible();
+  // It names the apps and their developer, as Google Play asks.
+  await expect(page.locator("main")).toContainText("AQLI Soft");
+  await expect(page.locator("main")).toContainText("Android on Google Play");
+  await expect(page.locator('ol a[href="/en/account/"]')).toHaveText("thenahwi.com/en/account/");
+  // The steps name the buttons as the account page and a message under a lesson label them.
+  await expect(page.locator("main")).toContainText("“Delete my account”, then “Delete for good”");
+  await expect(page.locator("main")).toContainText("“Delete” under your message, then “Delete for good?”");
+  await expect(page.locator("main")).not.toContainText("{");
+  // In another language, in that language.
+  await page.goto("/nl/delete-account/");
+  await expect(page.locator("h1")).toHaveText("Je account verwijderen");
+  await expect(page.locator("main")).toContainText("“Mijn account verwijderen” en daarna “Voorgoed verwijderen”");
+  // The privacy page links to it only while accounts are on, like the rest of what it says about accounts.
+  await page.goto("/en/privacy/");
+  const link = page.locator('a[href="/en/delete-account/"]');
+  if (ACCOUNTS) await expect(link).toHaveText("Delete your account");
+  else await expect(link).toHaveCount(0);
+});
+
+test("the privacy page says that an account keeps the hearts only while accounts are on", async ({ page }) => {
+  await page.goto("/en/privacy/");
+  const legal = page.locator("article.legal");
+  await expect(legal).toContainText("Your hearts (how many tests you can take now");
+  if (ACCOUNTS) await expect(legal).toContainText("With an account your hearts are also kept with it");
+  else await expect(legal).not.toContainText("With an account");
 });

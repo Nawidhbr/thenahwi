@@ -2,9 +2,10 @@
 /**
  * Questions and remarks under every lesson and term (inside .lockable, so a locked lesson shows none). Anyone reads
  * the published messages; only a signed-in reader writes, with a name or as "a learner". Nothing appears before a
- * moderator has read it (/en/moderate/). The messages are fetched only when the section comes near the screen, by
- * scripts/lesson-comments.ts (the Supabase client is loaded only for a reader who is signed in). The database:
- * supabase/migrations/20261121120000_comments.sql; how it works: docs/study.md.
+ * moderator has read it (/en/moderate/). Any reader may report someone else's published message. The messages are
+ * fetched only when the section comes near the screen, by scripts/lesson-comments.ts (the Supabase client is loaded
+ * only for a reader who is signed in). The database: supabase/migrations/20261121120000_comments.sql and
+ * 20261126120000_comment_reports.sql; how it works: docs/study.md.
  */
 import { t } from "../i18n";
 
@@ -19,7 +20,8 @@ const ui = {
   learner: C.learner, answer: C.answer, inLanguage: C.inLanguage, pending: C.pending, hiddenOwn: C.hiddenOwn,
   remove: C.remove, removeSure: C.removeSure, empty: C.empty, loadFailed: C.loadFailed, sending: C.sending,
   sent: C.sent, tooShort: C.tooShort, needName: C.needName, tooMany: C.tooMany, failed: C.failed, send: C.send,
-  count: C.count, countOne: C.countOne,
+  count: C.count, countOne: C.countOne, report: C.report, reportSure: C.reportSure, reported: C.reported,
+  blocked: C.blocked,
 };
 const [notePre, notePost] = C.note.split("{privacy}");
 ---

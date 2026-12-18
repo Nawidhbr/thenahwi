@@ -239,16 +239,19 @@
     "descriptionAccounts": "What The Nahwi stores and measures: optional accounts kept in the EU, no cookies, no tracking across sites.",
     "introAccounts": "The Nahwi sets no cookies. An account is optional: everything that is open stays open without one, and your progress then simply stays on this device.",
     "deviceAccounts": "Your progress, the madrasa path you chose, your practice answers, when each lesson is due for review, how many tests you take each day and your daily goal, your choices for the theme, the transliteration, the vowel marks, the typeface, the calendar of the dates and the language of the translations, and the date of the newest news you have seen (to mark what is new) are kept in your browser's local storage. They stay on your device unless you sign in (see below). Clearing your browser data removes them from this device.",
-    "hearts": "Your hearts (how many tests you can take now, and when the next comes back), which questions your last test of each lesson asked, and whether a lesson is to be read again are kept there too. With an account your hearts are also kept with it, so they are the same on every device; a refill bought with Paddle is written there.",
+    "hearts": "Your hearts (how many tests you can take now, and when the next comes back), which questions your last test of each lesson asked, and whether a lesson is to be read again are kept there too.",
+    "heartsAccount": "With an account your hearts are also kept with it, so they are the same on every device; a refill bought with Paddle is written there.",
     "accountTitle": "If you sign in",
     "account": "When you sign in, with your email address or with Google, your account keeps your email address, the scores of your tests, the steps you have seen and the madrasa path you chose, so that you can continue on another device. If you sign in with Google, Google also gives us your name and the address of your profile picture; we ask for nothing more. The account is stored with Supabase in the European Union (Frankfurt), which also keeps a log of sign-ins (time and IP address) for security for a limited time; the sign-in mails are sent through Resend. Your session is kept in your browser's local storage, not in a cookie. On your account page you can download everything stored about you, or delete your account, which removes it and everything in it at once.",
     "accountApple": "If you sign in with Apple, Apple gives us only your email address, or, if you choose to hide it, an address of Apple's that forwards our mails to you; it does not pass on your name.",
+    "deleteLink": "How to delete your account, step by step, and what is deleted and kept: {link}.",
+    "deleteLinkText": "Delete your account",
     "accountPassword": "If you set a password, Supabase keeps only a scrambled form of it (a hash), never the password itself; we cannot see it.",
     "supportStore": "To ask for support now and then, and never often, your browser also keeps how many pages you have read here and when the site last asked; nothing of it leaves your device.",
     "app": "When you open The Nahwi from its Android app, the site notes this for the session (in your browser's session storage), so that the app shows no payments; Google Play allows payments in an app only through its own billing. It is forgotten when the app is closed.",
     "appIos": "In the iPhone app, the daily reminder and the note that your hearts are full again are set on your phone, at the time you chose; the app also remembers your language for its next start. None of this leaves your phone.",
     "accountCodes": "If you redeem an access code, your account also keeps the access it gives and which code it came from, so that a code serves each account once, and for a week how many codes were tried each day (at most ten), against guessing. A code from a link (?redeem= or ?discount=) is kept in your browser's session storage until you use it or close the browser.",
-    "comments": "If you write a question or remark under a lesson, your account keeps the message, the name you give (or that you chose to write without one), the lesson and the language. A moderator reads it before it is published; once published, everyone sees the message with the name you gave, or as “a learner”, but never your email address. You can delete a message at any time, and deleting your account deletes all of them.",
+    "comments": "If you write a question or remark under a lesson, your account keeps the message, the name you give (or that you chose to write without one), the lesson and the language. A moderator reads it before it is published; once published, everyone sees the message with the name you gave, or as “a learner”, but never your email address. You can delete a message at any time, and deleting your account deletes all of them. Anyone may report a published message: a report keeps only a count on the message and the time, nothing about who reported it; your browser remembers which messages you reported. If a moderator blocks an account for abuse, the account and the time of the block are kept until it is unblocked or deleted.",
     "paymentsTitle": "If you pay",
     "payments": "Full access is sold by Paddle, the merchant of record, under Paddle's own privacy policy: Paddle handles your payment details, billing address and receipts, and we never see your card number; in Paddle's dashboard we see what a seller needs, such as your email address, your country and your payments. To show the price for your country, the pricing page and the subscribe window load Paddle's script from Paddle's servers, which see your IP address. Your account keeps only what full access needs: the number of your subscription, its status and dates, and Paddle's links to cancel it or change how you pay. Deleting your account removes these from our side; Paddle keeps its records of payments for as long as the law requires.",
     "appStore": "In the iPhone app, full access is bought through Apple. RevenueCat, which handles these purchases for us, receives your account's number (a random id, not your name or address) and what you bought; Apple handles the payment, and we never see your payment details. Your account keeps the same as for a subscription on the website: its number, status and dates, and Apple's link to manage it.",
@@ -1842,7 +1845,11 @@
     "note": "Your message and the name you give are kept with your account; you can delete them at any time. More in the {privacy}.",
     "privacyLink": "privacy statement",
     "count": "{n} messages",
-    "countOne": "1 message"
+    "countOne": "1 message",
+    "report": "Report",
+    "reportSure": "Report this message to the moderators?",
+    "reported": "Reported. Thank you; a moderator will read it again.",
+    "blocked": "This account can no longer write here. If you think this is a mistake, write to us."
   },
   "moderate": {
     "title": "Moderation",
@@ -1854,10 +1861,18 @@
     "signinLink": "Sign in",
     "notModerator": "This account is not a moderator. A moderator is added in Supabase (see docs/study.md).",
     "tabs": {
+      "reported": "Reported",
       "pending": "Waiting",
       "published": "Published",
       "hidden": "Hidden"
     },
+    "reportedTimes": "Reported {n}×",
+    "reportedOnce": "Reported once",
+    "keep": "Keep (clear the reports)",
+    "block": "Block the writer",
+    "blockSure": "Block for good? All their messages are hidden.",
+    "unblock": "Unblock the writer",
+    "blockedNote": "The writer is blocked: their account cannot write.",
     "empty": "Nothing here.",
     "anonymous": "sent without a name",
     "openLesson": "Open the lesson",
@@ -1922,5 +1937,34 @@
     "constantinople": "Constantinople",
     "kanpur": "Kanpur",
     "lucknow": "Lucknow"
+  },
+  "deleteAccount": {
+    "title": "Delete your account",
+    "description": "How to delete your account with The Nahwi, on the website and in the Android and iPhone apps, and what is deleted and what is kept.",
+    "intro": "This page explains how to delete your account with The Nahwi ({site}, and The Nahwi's apps for Android on Google Play and for iPhone, published by AQLI Soft), and what happens to your data. An account is optional: without one, nothing about you is stored with us.",
+    "stepsTitle": "How to delete your account",
+    "steps": [
+      "Open your account page: {account}. In the Android and iPhone apps it is the same page, behind the account button at the top.",
+      "Sign in with the account you want to delete: with your email address, with Google or with Apple.",
+      "Choose “{delete}”, then “{deleteYes}”. Your account is deleted at once; there is no waiting period."
+    ],
+    "noAccess": "Can't sign in any more? Write to {email} from the email address of the account, and we will delete it for you within a month.",
+    "subscription": "Deleting your account does not stop a subscription. Cancel it first: with “{manage}” on your account page (or the link in Paddle's receipt) if you subscribed on the website, or in your iPhone's Settings (your name → Subscriptions) if you subscribed in the iPhone app.",
+    "deletedTitle": "What is deleted",
+    "deleted": "Everything kept with your account, at once and for good: your email address; the name and profile picture address that Google gave us; your test scores, the steps you have seen, the madrasa path you chose and your hearts; the access you redeemed with a code; your questions and remarks under the lessons; and the record of your subscription.",
+    "keptTitle": "What is kept",
+    "kept": [
+      "Payments: Paddle (on the website) and Apple (in the iPhone app) keep their own records of your payments, under their privacy policies and as the law requires (for example for taxes). Deleting your account here does not delete those.",
+      "Security: the log of sign-ins (time and IP address) that our database host Supabase keeps for a limited time, and copies in its backups until they expire.",
+      "A count without names: how many times an access code was used, if you redeemed one.",
+      "Your device: your progress also stays in your browser's (or the app's) local storage until you clear the site's data or remove the app."
+    ],
+    "dataTitle": "Delete some of your data and keep your account",
+    "data": [
+      "A question or remark you wrote under a lesson: open the lesson, choose “{remove}” under your message, then “{removeSure}”.",
+      "Your progress on this device: clear the site's data in your browser's settings, or remove the app.",
+      "To see everything that is stored about you first, choose “{download}” on your account page: {account}.",
+      "Anything else: write to {email} from the email address of your account, saying what you want deleted, and we will delete it within a month."
+    ]
   }
 }

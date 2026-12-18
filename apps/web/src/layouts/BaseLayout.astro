@@ -71,7 +71,7 @@ const aboutNav = [
   { href: `/${locale}/updates/`, label: K.updates, current: under("/updates/") },
   { href: `/${locale}/pricing/`, label: ui.pricing.title, current: under("/pricing/", "/terms-of-service/", "/refunds/"), storeHide: true },
   { href: `/${locale}/contact/`, label: K.contact, current: under("/contact/") },
-  { href: `/${locale}/privacy/`, label: K.privacy, current: under("/privacy/") },
+  { href: `/${locale}/privacy/`, label: K.privacy, current: under("/privacy/", "/delete-account/") },
 ];
 const aboutHere = aboutNav.some((x) => x.current);
 const nav: { href: string; label: string; current: boolean; news?: boolean; sub?: typeof aboutNav }[] = [

@@ -9,7 +9,9 @@ export const getStaticPaths = localePaths;
 const { locale } = Astro.params as { locale: string };
 const ui = t(locale);
 const P = ui.privacy;
-// With accounts on (config/site.ts), the page says what an account keeps; with the checkout on (config/pricing.ts),
+const [deletePre, deletePost] = P.deleteLink.split("{link}");
+// With accounts on (config/site.ts), the page says what an account keeps (and that it keeps the hearts too), and links
+// to the page on deleting an account (delete-account.astro); with the checkout on (config/pricing.ts),
 // what Paddle and the account keep of a payment; with a gift link, that gifts are paid on Stripe's page; with
 // RevenueCat's key (config/app-store.ts), what buying through Apple in the iPhone app passes on.
 ---
@@ -26,7 +28,7 @@ const P = ui.privacy;
     <article class="legal">
       <h2>{ui.privacy.deviceTitle}</h2>
       <p>{ACCOUNTS ? P.deviceAccounts : P.device}</p>
-      <p>{P.hearts}</p>
+      <p>{P.hearts}{ACCOUNTS && ` ${P.heartsAccount}`}</p>
       <p>{ui.privacy.offline}</p>
       <p>{ui.privacy.app}</p>
       <p>{P.appIos}</p>
@@ -36,6 +38,7 @@ const P = ui.privacy;
           <h2>{P.accountTitle}</h2>
           <p>{P.account}</p>
           {APPLE_SIGN_IN && <p>{P.accountApple}</p>}
+          <p>{deletePre}<a href={`/${locale}/delete-account/`}>{P.deleteLinkText}</a>{deletePost}</p>
           <p>{P.accountPassword}</p>
           <p>{P.accountCodes}</p>
           <p>{P.comments}</p>

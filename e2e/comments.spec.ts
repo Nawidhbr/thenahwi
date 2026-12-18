@@ -21,7 +21,7 @@ const published = [
 
 type Call = { method: string; path: string; search: string; body: unknown };
 
-async function fakeSupabase(page: Page, opts: { own?: unknown[]; moderator?: boolean; pending?: unknown[] } = {}) {
+async function fakeSupabase(page: Page, opts: { own?: unknown[]; moderator?: boolean; pending?: unknown[]; reported?: unknown[]; blocked?: string[] } = {}) {
   const calls: Call[] = [];
   const own = [...(opts.own || [])];
   await page.route(`${SUPABASE}/**`, async (route: Route) => {
@@ -40,17 +40,22 @@ async function fakeSupabase(page: Page, opts: { own?: unknown[]; moderator?: boo
         if (req.method() === "POST") {
           const b = body as Record<string, unknown>;
           if (String(b.body).includes("flood")) return json({ code: "P0001", message: "too many messages", hint: "rate" }, 400);
+          if (String(b.body).includes("from a blocked account")) return json({ code: "P0001", message: "blocked", hint: "blocked" }, 400);
           const row = { id: "new1", locale: b.locale, body: b.body, display_name: b.display_name, status: "pending", reply: null, created_at: new Date().toISOString() };
           own.push({ ...row, anonymous: b.anonymous });
           return json(row, 201);
         }
         if (req.method() === "DELETE") return json([], 200);
-        if (req.method() === "HEAD") return route.fulfill({ status: 200, headers: { ...cors, "content-range": `0-0/${(opts.pending || []).length}` } });
-        if (url.searchParams.get("status")) return json(opts.pending || []);
+        const rows = url.searchParams.get("reports") ? opts.reported || [] : opts.pending || [];
+        if (req.method() === "HEAD") return route.fulfill({ status: 200, headers: { ...cors, "content-range": `0-0/${rows.length}` } });
+        if (url.searchParams.get("status")) return json(rows);
         return json(own);
       }
       case "/rest/v1/rpc/is_moderator": return json(!!opts.moderator);
       case "/rest/v1/rpc/moderate_comment": return json(null);
+      case "/rest/v1/rpc/report_comment": return json(null);
+      case "/rest/v1/rpc/block_comment_writer": return json(null);
+      case "/rest/v1/rpc/blocked_comment_writers": return json(opts.blocked || []);
       case "/rest/v1/rpc/merge_scores": return json([]);
       case "/rest/v1/rpc/merge_visited": return json([]);
       case "/rest/v1/profiles": return json([{ madrasa: null }]);
@@ -143,6 +148,14 @@ test("a signed-in reader writes a message that waits for review, with a name or 
   await form.locator("[data-send]").click();
   await expect(form.locator("[data-form-status]")).toContainText("several messages in a short time");
 
+  // A blocked account is told so.
+  await form.locator('[name="body"]').fill("A message from a blocked account");
+  await form.locator("[data-send]").click();
+  await expect(form.locator("[data-form-status]")).toContainText("can no longer write here");
+  // Readers report other people's messages, not their own.
+  await expect(box.locator(".comment").first().locator(".comment-report")).toHaveText("Report");
+  await expect(mine.locator(".comment-report")).toHaveCount(0);
+
   // Delete: the first click asks, the second deletes.
   const del = mine.locator(".comment-remove");
   await del.click();
@@ -172,6 +185,76 @@ test("the moderation page lets a moderator publish and answer, and refuses other
   const call = calls.find((c) => c.path === "/rest/v1/rpc/moderate_comment")!.body as Record<string, unknown>;
   expect(call).toMatchObject({ comment_id: "p1", new_status: "published" });
   expect(String(call.new_reply)).toContain("differ in kind");
+});
+
+test("any reader can report a published message, in two clicks, and the browser remembers it", async ({ page }) => {
+  test.skip(!ACCOUNTS, "accounts are off until the Supabase project exists (config/site.ts ACCOUNTS)");
+  const calls = await fakeSupabase(page);
+  await page.goto(`/en/terms/${first}/`);
+  const box = page.locator("[data-comments]");
+  await box.scrollIntoViewIfNeeded();
+  const report = box.locator(".comment").first().locator(".comment-report");
+  await expect(report).toHaveText("Report");
+  await report.click();
+  await expect(report).toHaveText("Report this message to the moderators?");
+  expect(calls.some((c) => c.path === "/rest/v1/rpc/report_comment")).toBe(false);
+  await report.click();
+  await expect(report).toContainText("Reported.");
+  await expect(report).toBeDisabled();
+  const call = calls.find((c) => c.path === "/rest/v1/rpc/report_comment")!;
+  // Only the message's id is sent: no account, no name.
+  expect(call.body).toEqual({ comment_id: "c1" });
+  await expect.poll(() => page.evaluate(() => localStorage.getItem("nahwi-reported"))).toBe(JSON.stringify(["c1"]));
+  await page.reload();
+  await page.locator("[data-comments]").scrollIntoViewIfNeeded();
+  await expect(page.locator("[data-comments] .comment").first().locator(".comment-report")).toBeDisabled();
+  await expect(page.locator("[data-comments] .comment").nth(1).locator(".comment-report")).toHaveText("Report");
+});
+
+test("a moderator reads the reported messages, keeps one and blocks a writer", async ({ page }) => {
+  const writer = "33333333-3333-3333-3333-333333333333";
+  const reported = [
+    { id: "r1", user_id: writer, page: `terms/${first}`, locale: "en", body: "A message three readers reported", display_name: "Zayd", anonymous: false, status: "pending", reply: null, created_at: "2026-11-21T10:00:00Z", reports: 3 },
+    { id: "r2", user_id: "44444444-4444-4444-4444-444444444444", page: `terms/${first}`, locale: "en", body: "Reported once, still shown", display_name: "Hind", anonymous: false, status: "published", reply: null, created_at: "2026-11-21T11:00:00Z", reports: 1 },
+  ];
+  const calls = await fakeSupabase(page, { moderator: true, reported });
+  await signIn(page);
+  await page.goto("/en/moderate/");
+  const box = page.locator("[data-moderate]");
+  await expect(box).toHaveAttribute("data-state", "in");
+  await expect(box.locator('[data-n="reported"]')).toHaveText("(2)");
+  await box.getByRole("tab", { name: /Reported/ }).click();
+  const items = box.locator(".moderate-item");
+  await expect(items).toHaveCount(2);
+  await expect(items.nth(0).locator(".moderate-flag")).toHaveText("Reported 3×");
+  await expect(items.nth(1).locator(".moderate-flag")).toHaveText("Reported once");
+  const query = calls.filter((c) => c.path === "/rest/v1/comments" && c.method === "GET").pop()!;
+  expect(decodeURIComponent(query.search)).toContain("reports=gt.0");
+
+  // Keep the one that is still shown: publishing it again clears its reports, and it leaves this tab.
+  await items.nth(1).getByRole("button", { name: "Keep (clear the reports)" }).click();
+  await expect(items).toHaveCount(1);
+  expect(calls.find((c) => c.path === "/rest/v1/rpc/moderate_comment")!.body).toMatchObject({ comment_id: "r2", new_status: "published" });
+
+  // Block the writer of the other: the first click asks.
+  const block = items.first().getByRole("button", { name: "Block the writer" });
+  await block.click();
+  await expect(items.first().locator(".moderate-block")).toHaveText("Block for good? All their messages are hidden.");
+  expect(calls.some((c) => c.path === "/rest/v1/rpc/block_comment_writer")).toBe(false);
+  await items.first().locator(".moderate-block").click();
+  await expect.poll(() => calls.find((c) => c.path === "/rest/v1/rpc/block_comment_writer")?.body).toEqual({ comment_id: "r1", unblock: false });
+});
+
+test("a blocked writer is marked on the moderation page and can be unblocked", async ({ page }) => {
+  const writer = "33333333-3333-3333-3333-333333333333";
+  const pending = [{ id: "p2", user_id: writer, page: `terms/${first}`, locale: "en", body: "Written before the block", display_name: "Zayd", anonymous: false, status: "pending", reply: null, created_at: "2026-11-21T10:00:00Z", reports: 0 }];
+  const calls = await fakeSupabase(page, { moderator: true, pending, blocked: [writer] });
+  await signIn(page);
+  await page.goto("/en/moderate/");
+  const item = page.locator(".moderate-item");
+  await expect(item.locator(".moderate-flag")).toHaveText("The writer is blocked: their account cannot write.");
+  await item.getByRole("button", { name: "Unblock the writer" }).click();
+  await expect.poll(() => calls.find((c) => c.path === "/rest/v1/rpc/block_comment_writer")?.body).toEqual({ comment_id: "p2", unblock: true });
 });
 
 test("a signed-in reader who is not a moderator is told so", async ({ page }) => {

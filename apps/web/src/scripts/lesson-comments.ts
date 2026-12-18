@@ -1,7 +1,9 @@
 // Questions and remarks under a lesson (components/LessonComments.astro). Published messages are read from the view
 // comments_public with a plain request, once the section comes near the screen, so a reader who never scrolls that
 // far sends nothing. A signed-in reader also gets their own messages (also those still waiting) and the form; only
-// then is the Supabase client loaded. Every message is put on the page as text, never as HTML.
+// then is the Supabase client loaded. Every message is put on the page as text, never as HTML. Any reader may report a
+// published message (report_comment(), supabase/migrations/20261126120000_comment_reports.sql): the third report takes it
+// off the page until a moderator has read it again; the browser remembers what it reported (localStorage).
 import { AUTH_STORAGE_KEY, SUPABASE_PUBLIC } from "../config/supabase-public";
 
 type Item = {
@@ -11,6 +13,7 @@ type Item = {
 type Texts = Record<string, string>;
 
 const NAME = "nahwi-comment-name";
+const REPORTED = "nahwi-reported";
 const COLUMNS = "id,locale,body,display_name,reply,replied_at,created_at";
 const fill = (s: string, vars: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
 const signedIn = () => { try { return !!localStorage.getItem(AUTH_STORAGE_KEY); } catch { return false; } };
@@ -25,6 +28,19 @@ export function start() {
     if (entries.some((e) => e.isIntersecting)) { seen.disconnect(); go(); }
   }, { rootMargin: "600px 0px" });
   seen.observe(box);
+}
+
+const reportedIds = (): string[] => { try { return JSON.parse(localStorage.getItem(REPORTED) || "[]"); } catch { return []; } };
+const rememberReported = (id: string) => { try { localStorage.setItem(REPORTED, JSON.stringify([...reportedIds().filter((x) => x !== id), id].slice(-200))); } catch {} };
+
+/** Reports a published message, with or without an account (a plain request with the publishable key). */
+async function reportItem(id: string): Promise<boolean> {
+  const r = await fetch(`${SUPABASE_PUBLIC.url}/rest/v1/rpc/report_comment`, {
+    method: "POST",
+    headers: { apikey: SUPABASE_PUBLIC.publishableKey, "content-type": "application/json" },
+    body: JSON.stringify({ comment_id: id }),
+  });
+  return r.ok;
 }
 
 async function publicItems(page: string): Promise<Item[]> {
@@ -134,6 +150,25 @@ async function load(box: HTMLElement) {
       reply.append(label, text);
       li.append(reply);
     }
+    if (!i.own && (!i.status || i.status === "published")) {
+      const rep = document.createElement("button");
+      rep.type = "button";
+      rep.className = "comment-report";
+      const done = () => { rep.disabled = true; rep.dataset.done = ""; rep.textContent = T.reported; };
+      if (reportedIds().includes(i.id)) done();
+      else rep.textContent = T.report;
+      rep.addEventListener("click", async () => {
+        // Two steps instead of a confirm() window, as for deleting: the first click asks, the second reports.
+        if (!("sure" in rep.dataset)) { rep.dataset.sure = ""; rep.textContent = T.reportSure; return; }
+        rep.disabled = true;
+        let ok = false;
+        try { ok = await reportItem(i.id); } catch (e) { report(e, "comments report"); }
+        if (!ok) { rep.disabled = false; rep.textContent = T.failed; return; }
+        rememberReported(i.id);
+        done();
+      });
+      li.append(rep);
+    }
     if (i.own && client) {
       const del = document.createElement("button");
       del.type = "button";
@@ -188,7 +223,8 @@ async function load(box: HTMLElement) {
     send.disabled = false;
     if (error || !data) {
       formStatus.dataset.kind = "error";
-      formStatus.textContent = /too many/i.test(error?.message || "") ? T.tooMany : T.failed;
+      const why = `${error?.message || ""} ${(error as { hint?: string } | null)?.hint || ""}`;
+      formStatus.textContent = /blocked/i.test(why) ? T.blocked : /too many/i.test(why) ? T.tooMany : T.failed;
       return;
     }
     if (!anon.checked) try { localStorage.setItem(NAME, name); } catch {}

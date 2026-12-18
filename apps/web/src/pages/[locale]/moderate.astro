@@ -4,7 +4,8 @@ import { t } from "../../i18n";
 
 /**
  * Moderation of the questions and remarks under the lessons (components/LessonComments.astro): a moderator (a row in
- * public.moderators, added in the SQL Editor) publishes, hides and answers them. Everything runs in the browser
+ * public.moderators, added in the SQL Editor) publishes, hides and answers them, reads the reported ones again and may
+ * block a writer. Everything runs in the browser
  * against Supabase (scripts/moderate.ts); row-level security lets only moderators read the messages of others and
  * moderate_comment() refuses everyone else. English only, not indexed, not in the sitemap, linked from nowhere.
  */
@@ -16,7 +17,8 @@ const M = t(locale).moderate;
 const texts = {
   empty: M.empty, anonymous: M.anonymous, openLesson: M.openLesson, publish: M.publish, hide: M.hide,
   unpublish: M.unpublish, answerLabel: M.answerLabel, saveAnswer: M.saveAnswer, saved: M.saved, failed: M.failed,
-  signin: M.signin, notModerator: M.notModerator,
+  signin: M.signin, notModerator: M.notModerator, reportedTimes: M.reportedTimes, reportedOnce: M.reportedOnce,
+  keep: M.keep, block: M.block, blockSure: M.blockSure, unblock: M.unblock, blockedNote: M.blockedNote,
 };
 ---
 
@@ -30,6 +32,7 @@ const texts = {
     <div data-show-in hidden>
       <div class="moderate-tabs" role="tablist">
         <button type="button" role="tab" data-tab="pending" aria-selected="true">{M.tabs.pending} <span data-n="pending"></span></button>
+        <button type="button" role="tab" data-tab="reported" aria-selected="false">{M.tabs.reported} <span data-n="reported"></span></button>
         <button type="button" role="tab" data-tab="published" aria-selected="false">{M.tabs.published}</button>
         <button type="button" role="tab" data-tab="hidden" aria-selected="false">{M.tabs.hidden}</button>
       </div>

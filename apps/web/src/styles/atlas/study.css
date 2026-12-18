@@ -847,6 +847,10 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .comment-reply p:last-child { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
 .comment-remove { display: inline-flex; align-items: center; min-height: 44px; margin: 0; padding: 0; background: none; border: 0; font: inherit; font-size: 0.85rem; font-weight: 600; color: var(--muted); text-decoration: underline; cursor: pointer; }
 .comment-remove[data-sure] { color: var(--bad); }
+/* Report someone else's published message (two clicks): quiet, like delete, red only while it asks. */
+.comment-report { display: inline-flex; align-items: center; min-height: 44px; margin: 0; padding: 0; background: none; border: 0; font: inherit; font-size: 0.8rem; color: var(--muted); text-decoration: underline; cursor: pointer; }
+.comment-report[data-sure] { color: var(--bad); font-weight: 600; }
+.comment-report[data-done] { text-decoration: none; cursor: default; }
 .comments-out, .comments-form, .comments-write { display: none; }
 .comments[data-state="out"] .comments-out { display: flex; }
 .comments[data-state="in"]:not([data-writing]) .comments-write { display: inline-flex; }
@@ -879,6 +883,9 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .moderate-item .comment-body { margin: 0 0 4px; }
 .moderate-answer { margin: 12px 0 10px; }
 .moderate-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+/* Reported so many times; the writer is blocked. "Block the writer" turns red while it asks. */
+.moderate-flag { margin: 0 0 8px; font-size: 0.85rem; font-weight: 700; color: var(--bad); }
+.moderate-block[data-sure] { color: var(--bad); border-color: currentColor; }
 
 /* ===== Right to left (ar, ur, fa): layout flips by itself through flex, grid and logical properties; these are the
    few places that name a side. ===== */

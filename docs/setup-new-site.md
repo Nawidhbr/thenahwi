@@ -65,7 +65,9 @@ themselves once a part is on.
    (`grep -rn replace-with-the-nahwi-project` finds them all). Set `SUPABASE_SERVICE_ROLE_KEY` in Vercel. In
    Authentication: the site URL `https://thenahwi.com`, the redirect URLs `https://thenahwi.com/**` and
    `thenahwi://auth`, the mail templates (copy The Mantiqi's and change the name), SMTP through Resend (step 7). Then
-   `ACCOUNTS = true` in `config/site.ts`, and the privacy page shows the account part by itself.
+   `ACCOUNTS = true` in `config/site.ts`, and the privacy page shows the account part by itself, with its link to
+   the page on deleting an account (`/en/delete-account/`, and `#data` on it): give both in Google Play's Data safety
+   form (`store/android/README.md`).
 7. **Resend.** Add `thenahwi.com` as a domain, put its DNS records at the registrar, make an API key: in Vercel as
    `RESEND_API_KEY` (with `CONTACT_FROM`, `CONTACT_TO`) for the contact form, and in Supabase's SMTP settings for the
    sign-in mails from `login@thenahwi.com`.

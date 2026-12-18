@@ -192,16 +192,24 @@ score.
   only a signed-in reader writes, with a name (from the account, kept in localStorage `nahwi-comment-name`) or
   without one ("a learner"). A new message waits until a moderator publishes it; the writer sees it marked as
   waiting and can delete it (two clicks, no confirm window). At most 5 an hour and 20 a day per account. Everything
-  is text, never HTML. The section is there only with accounts (`ACCOUNTS` in `config/site.ts`, since 18 December
-  2026): before The Nahwi's Supabase project exists it could only say that nothing loaded and offer a sign-in that does
-  not work, also in the Android app. The database: `supabase/migrations/20261121120000_comments.sql`; tested in
-  `supabase/tests/30-comments.sql` and `e2e/comments.spec.ts` (the lesson's tests skipped while accounts are off).
-  Before accounts are turned on, add reporting and blocking as The Mantiqi has them (its commit f9feb3c): Google Play
-  and the App Store ask for both in an app where readers' messages are shown to others.
+  is text, never HTML. Any reader, with or without an account, can **report** someone else's published message (two
+  clicks; `report_comment()` stores only a count on the message, nothing about the reader; the browser remembers what
+  it reported in localStorage `nahwi-reported`); the third report takes the message off the page until a moderator
+  has read it again. A blocked account cannot write and is told so. Google Play and the App Store ask for both in an
+  app where readers' messages are shown to others (as The Mantiqi has them, its commit f9feb3c; App Review Guideline
+  1.2). The section is there only with accounts (`ACCOUNTS` in `config/site.ts`, since 18 December 2026): before The
+  Nahwi's Supabase project exists it could only say that nothing loaded and offer a sign-in that does not work, also in
+  the Android app. The database: `supabase/migrations/20261121120000_comments.sql` and
+  `20261126120000_comment_reports.sql`; tested in `supabase/tests/30-comments.sql`, `40-comment-reports.sql` and
+  `e2e/comments.spec.ts` (the lesson's tests skipped while accounts are off; the moderation page's run).
 - **Moderation** (`/en/moderate/`, English only, noindex, linked from nowhere; `scripts/moderate.ts`): a moderator
   (a row in `public.moderators`, added in the SQL Editor with the query at the top of the migration) sees what waits,
-  publishes, hides or puts back, and writes an answer, shown under the message. Row-level security and
-  `moderate_comment()` refuse everyone else, so the page itself guards nothing.
+  publishes, hides or puts back, and writes an answer, shown under the message. The tab "Reported" holds the reported
+  messages not yet hidden, newest report first, with the number of reports: "Keep" publishes one again and clears its
+  reports; "Block the writer" (two clicks) hides every message of that account and stops it writing, until
+  "Unblock". Row-level security and the functions (`moderate_comment()`, `block_comment_writer()`,
+  `blocked_comment_writers()`) refuse everyone else, so the page itself guards nothing. Once accounts are on, read the
+  reported tab at least once a day.
 - Under it, `components/LessonHelp.astro` ("Rather write privately?"): "Ask a question" and "Report a mistake", links
   to the contact form with `#topic=question|correction&page=<the page's URL>` (a fragment, so search engines see one
   contact page, not one per lesson).

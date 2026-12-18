@@ -239,16 +239,19 @@
     "descriptionAccounts": "Apa yang disimpan dan diukur The Nahwi: akun pilihan yang disimpan di Uni Eropa, tanpa cookie, tanpa pelacakan lintas situs.",
     "introAccounts": "The Nahwi tidak memasang cookie. Akun bersifat pilihan: semua yang terbuka tetap terbuka tanpa akun, dan kemajuan Anda cukup tersimpan di perangkat ini.",
     "deviceAccounts": "Kemajuan Anda, jalur madrasah yang Anda pilih, jawaban latihan Anda, jadwal pengulangan setiap pelajaran, jumlah tes yang Anda kerjakan setiap hari dan target harian Anda, pilihan Anda untuk tema, transliterasi, harakat, jenis huruf, sistem penanggalan dan bahasa terjemahan, serta tanggal berita terbaru yang Anda lihat (untuk menandai yang baru) disimpan di penyimpanan lokal browser Anda. Semua itu tetap di perangkat Anda kecuali Anda masuk (lihat di bawah). Menghapus data browser akan menghapusnya dari perangkat ini.",
-    "hearts": "Hati Anda (berapa tes yang dapat Anda ikuti sekarang dan kapan hati berikutnya kembali), soal-soal yang ditanyakan tes terakhir setiap pelajaran, dan apakah suatu pelajaran harus dibaca ulang juga disimpan di sana. Dengan akun, hati Anda juga disimpan di akun, agar sama di setiap perangkat; isi ulang yang dibeli melalui Paddle dicatat di sana.",
+    "hearts": "Hati Anda (berapa tes yang dapat Anda ikuti sekarang dan kapan hati berikutnya kembali), soal-soal yang ditanyakan tes terakhir setiap pelajaran, dan apakah suatu pelajaran harus dibaca ulang juga disimpan di sana.",
+    "heartsAccount": "Dengan akun, hati Anda juga disimpan di akun, agar sama di setiap perangkat; isi ulang yang dibeli melalui Paddle dicatat di sana.",
     "accountTitle": "Jika Anda masuk",
     "account": "Saat Anda masuk, dengan alamat email atau dengan Google, akun Anda menyimpan alamat email Anda, nilai tes Anda, langkah yang telah Anda lihat dan jalur madrasah yang Anda pilih, agar Anda dapat melanjutkan di perangkat lain. Jika Anda masuk dengan Google, Google juga memberi kami nama Anda dan alamat foto profil Anda; kami tidak meminta lebih. Akun disimpan di Supabase di Uni Eropa (Frankfurt), yang juga menyimpan catatan masuk (waktu dan alamat IP) untuk keamanan selama waktu terbatas; email masuk dikirim melalui Resend. Sesi Anda disimpan di penyimpanan lokal browser, bukan di cookie. Di halaman akun Anda dapat mengunduh semua yang disimpan tentang Anda, atau menghapus akun Anda, yang menghapusnya beserta seluruh isinya seketika.",
     "accountApple": "Jika Anda masuk dengan Apple, Apple hanya memberi kami alamat email Anda, atau, jika Anda memilih menyembunyikannya, sebuah alamat Apple yang meneruskan email kami kepada Anda; nama Anda tidak diteruskan.",
+    "deleteLink": "Cara menghapus akun Anda langkah demi langkah, dan apa yang dihapus serta apa yang disimpan: {link}.",
+    "deleteLinkText": "Hapus akun Anda",
     "accountPassword": "Jika Anda memilih kata sandi, Supabase hanya menyimpan bentuk acaknya (hash), tidak pernah kata sandinya sendiri; kami tidak dapat melihatnya.",
     "supportStore": "Agar sesekali, dan tidak pernah sering, meminta dukungan, browser Anda juga menyimpan berapa halaman yang telah Anda baca di sini dan kapan situs terakhir meminta; tidak ada yang keluar dari perangkat Anda.",
     "app": "Jika Anda membuka The Nahwi dari aplikasi Android-nya, situs mencatatnya selama sesi (di penyimpanan sesi browser Anda), agar aplikasi tidak menampilkan pembayaran; Google Play hanya mengizinkan pembayaran di dalam aplikasi melalui sistem tagihannya sendiri. Catatan itu terhapus saat aplikasi ditutup.",
     "appIos": "Di aplikasi iPhone, pengingat harian dan pemberitahuan bahwa hati Anda sudah penuh lagi diatur di ponsel Anda, pada jam yang Anda pilih; aplikasi juga mengingat bahasa Anda untuk pembukaan berikutnya. Semua itu tidak keluar dari ponsel Anda.",
     "accountCodes": "Jika Anda menukarkan kode akses, akun Anda juga menyimpan akses yang diberikannya dan dari kode mana akses itu berasal, agar satu kode hanya berlaku sekali untuk setiap akun, serta selama seminggu berapa kode yang dicoba tiap hari (paling banyak sepuluh), untuk mencegah tebakan. Kode dari tautan (?redeem= atau ?discount=) disimpan di penyimpanan sesi browser Anda sampai Anda memakainya atau menutup browser.",
-    "comments": "Jika Anda menulis pertanyaan atau catatan di bawah sebuah pelajaran, akun Anda menyimpan pesan itu, nama yang Anda isi (atau bahwa Anda memilih menulis tanpa nama), pelajarannya, dan bahasanya. Seorang moderator membacanya sebelum diterbitkan; setelah diterbitkan, semua orang melihat pesan itu dengan nama yang Anda isi, atau sebagai “seorang santri”, tetapi tidak pernah alamat email Anda. Anda dapat menghapus pesan kapan saja, dan menghapus akun akan menghapus semuanya.",
+    "comments": "Jika Anda menulis pertanyaan atau catatan di bawah sebuah pelajaran, akun Anda menyimpan pesan itu, nama yang Anda isi (atau bahwa Anda memilih menulis tanpa nama), pelajarannya, dan bahasanya. Seorang moderator membacanya sebelum diterbitkan; setelah diterbitkan, semua orang melihat pesan itu dengan nama yang Anda isi, atau sebagai “seorang santri”, tetapi tidak pernah alamat email Anda. Anda dapat menghapus pesan kapan saja, dan menghapus akun akan menghapus semuanya. Siapa pun dapat melaporkan pesan yang telah diterbitkan: laporan hanya menyimpan jumlah laporan pada pesan itu dan waktunya, tidak ada apa pun tentang pelapornya; browser Anda mengingat pesan mana yang Anda laporkan. Jika seorang moderator memblokir akun karena penyalahgunaan, akun itu dan waktu pemblokirannya disimpan sampai blokirnya dibuka atau akunnya dihapus.",
     "paymentsTitle": "Jika Anda membayar",
     "payments": "Akses penuh dijual oleh Paddle sebagai merchant of record, berdasarkan kebijakan privasi Paddle sendiri: Paddle mengelola detail pembayaran, alamat penagihan, dan tanda terima Anda, dan kami tidak pernah melihat nomor kartu Anda; di dasbor Paddle kami melihat apa yang dibutuhkan penjual, seperti alamat email, negara, dan pembayaran Anda. Untuk menampilkan harga bagi negara Anda, halaman harga dan jendela berlangganan memuat skrip Paddle dari server Paddle, yang melihat alamat IP Anda. Akun Anda hanya menyimpan apa yang diperlukan akses penuh: nomor langganan Anda, status dan tanggalnya, serta tautan Paddle untuk membatalkannya atau mengubah cara pembayaran. Jika Anda menghapus akun, data ini terhapus dari pihak kami; Paddle menyimpan catatan pembayarannya selama yang diwajibkan hukum.",
     "appStore": "Di aplikasi iPhone, akses penuh dibeli melalui Apple. RevenueCat, yang mengurus pembelian ini untuk kami, menerima nomor akun Anda (id acak, bukan nama atau alamat Anda) dan apa yang Anda beli; Apple mengurus pembayarannya, dan kami tidak pernah melihat detail pembayaran Anda. Akun Anda menyimpan data yang sama seperti untuk langganan di situs web: nomornya, status dan tanggalnya, serta tautan Apple untuk mengelolanya.",
@@ -1842,7 +1845,11 @@
     "note": "Pesan Anda dan nama yang Anda isi disimpan bersama akun Anda; Anda dapat menghapusnya kapan saja. Selengkapnya di {privacy}.",
     "privacyLink": "pernyataan privasi",
     "count": "{n} pesan",
-    "countOne": "1 pesan"
+    "countOne": "1 pesan",
+    "report": "Laporkan",
+    "reportSure": "Laporkan pesan ini kepada moderator?",
+    "reported": "Dilaporkan. Terima kasih; seorang moderator akan membacanya lagi.",
+    "blocked": "Akun ini tidak dapat lagi menulis di sini. Jika menurut Anda ini sebuah kekeliruan, tulislah kepada kami."
   },
   "moderate": {
     "title": "Moderasi",
@@ -1854,10 +1861,18 @@
     "signinLink": "Masuk",
     "notModerator": "Akun ini bukan moderator. Moderator ditambahkan di Supabase (lihat docs/study.md).",
     "tabs": {
+      "reported": "Dilaporkan",
       "pending": "Menunggu",
       "published": "Diterbitkan",
       "hidden": "Disembunyikan"
     },
+    "reportedTimes": "Dilaporkan {n}×",
+    "reportedOnce": "Dilaporkan sekali",
+    "keep": "Pertahankan (hapus laporan)",
+    "block": "Blokir penulis",
+    "blockSure": "Blokir untuk selamanya? Semua pesan dari akun ini disembunyikan.",
+    "unblock": "Buka blokir penulis",
+    "blockedNote": "Penulis diblokir: akunnya tidak dapat menulis.",
     "empty": "Tidak ada apa-apa di sini.",
     "anonymous": "dikirim tanpa nama",
     "openLesson": "Buka pelajaran",
@@ -1922,5 +1937,34 @@
     "constantinople": "Konstantinopel",
     "kanpur": "Kanpur",
     "lucknow": "Lucknow"
+  },
+  "deleteAccount": {
+    "title": "Hapus akun Anda",
+    "description": "Cara menghapus akun Anda di The Nahwi, di situs web dan di aplikasi Android dan iPhone, serta apa yang dihapus dan apa yang disimpan.",
+    "intro": "Halaman ini menjelaskan cara menghapus akun Anda di The Nahwi ({site}, serta aplikasi The Nahwi untuk Android di Google Play dan untuk iPhone, yang diterbitkan oleh AQLI Soft), dan apa yang terjadi pada data Anda. Akun tidak wajib: tanpa akun, kami tidak menyimpan apa pun tentang Anda.",
+    "stepsTitle": "Cara menghapus akun Anda",
+    "steps": [
+      "Buka halaman akun Anda: {account}. Di aplikasi Android dan iPhone halamannya sama, di balik tombol akun di bagian atas.",
+      "Masuk dengan akun yang ingin Anda hapus: dengan alamat email, dengan Google, atau dengan Apple.",
+      "Pilih “{delete}”, lalu “{deleteYes}”. Akun Anda langsung dihapus; tidak ada masa tunggu."
+    ],
+    "noAccess": "Tidak bisa masuk lagi? Kirim email ke {email} dari alamat email akun itu, dan kami akan menghapusnya untuk Anda dalam waktu sebulan.",
+    "subscription": "Menghapus akun tidak menghentikan langganan. Batalkan dulu: dengan “{manage}” di halaman akun Anda (atau tautan di tanda terima Paddle) jika Anda berlangganan di situs web, atau di Pengaturan iPhone Anda (nama Anda → Langganan) jika Anda berlangganan di aplikasi iPhone.",
+    "deletedTitle": "Apa yang dihapus",
+    "deleted": "Semua yang disimpan bersama akun Anda, seketika dan untuk selamanya: alamat email Anda; nama dan alamat foto profil yang diberikan Google kepada kami; nilai tes Anda, langkah yang telah Anda lihat, jalur madrasah yang Anda pilih, dan hati Anda; akses yang Anda tukarkan dengan kode; pertanyaan dan catatan Anda di bawah pelajaran; dan catatan langganan Anda.",
+    "keptTitle": "Apa yang disimpan",
+    "kept": [
+      "Pembayaran: Paddle (di situs web) dan Apple (di aplikasi iPhone) menyimpan catatan pembayaran Anda sendiri, sesuai kebijakan privasi mereka dan sebagaimana diwajibkan hukum (misalnya untuk pajak). Menghapus akun Anda di sini tidak menghapus catatan itu.",
+      "Keamanan: catatan masuk (waktu dan alamat IP) yang disimpan penyedia basis data kami, Supabase, selama waktu terbatas, dan salinannya di cadangan Supabase sampai kedaluwarsa.",
+      "Hitungan tanpa nama: berapa kali sebuah kode akses telah dipakai, jika Anda pernah menukarkannya.",
+      "Perangkat Anda: kemajuan Anda juga tetap ada di penyimpanan lokal browser (atau aplikasi) sampai Anda menghapus data situs atau menghapus aplikasinya."
+    ],
+    "dataTitle": "Hapus sebagian data Anda dan tetap memakai akun",
+    "data": [
+      "Pertanyaan atau catatan yang Anda tulis di bawah pelajaran: buka pelajarannya, pilih “{remove}” di bawah pesan Anda, lalu “{removeSure}”.",
+      "Kemajuan Anda di perangkat ini: hapus data situs di pengaturan browser Anda, atau hapus aplikasinya.",
+      "Untuk melihat dulu semua yang disimpan tentang Anda, pilih “{download}” di halaman akun Anda: {account}.",
+      "Data lainnya: kirim email ke {email} dari alamat email akun Anda, sebutkan apa yang ingin dihapus, dan kami akan menghapusnya dalam waktu sebulan."
+    ]
   }
 }
