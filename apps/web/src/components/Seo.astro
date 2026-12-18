@@ -1,5 +1,5 @@
 ---
-import { INDEXING, SITE, absoluteUrl } from "../config/site";
+import { ACCOUNTS, INDEXING, SITE, absoluteUrl } from "../config/site";
 import { localesFor, seoFor, t } from "../i18n";
 import { isTranslated } from "../lib/translated";
 import { PHOTOS } from "../config/photos";
@@ -36,8 +36,10 @@ const clip = (text: string, max: number) => {
   const cut = text.slice(0, max - 1);
   return cut.slice(0, Math.max(cut.lastIndexOf(" "), max * 0.6)).replace(/[\s,;:–—-]+$/, "") + "…";
 };
-// A main page may have a search title and description of its own (`seo` in the dictionary), written for what people type.
+// A main page may have a search title and description of its own (`seo` in the dictionary), written for what people type;
+// while accounts are off, a description that names a free account has a variant without it (`descriptionNoAccount`).
 const own = seoFor(locale, path);
+const ownDescription = (!ACCOUNTS && own?.descriptionNoAccount) || own?.description;
 const fullTitle = (() => {
   if (own?.title) return own.title.includes(SITE.name) || `${own.title} | ${SITE.name}`.length > 65 ? own.title : `${own.title} | ${SITE.name}`;
   if (path === "/") return `${SITE.name} – ${t(locale).meta.tagline}`;
@@ -45,7 +47,7 @@ const fullTitle = (() => {
   return withName.length <= 65 ? withName : clip(title, 65);
 })();
 const metaDescription = (() => {
-  const text = (own?.description ?? description).replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  const text = (ownDescription ?? description).replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
   if (text.length <= 160) return text;
   const sentence = text.slice(0, 160).match(/^.*[.!?؟](?=\s)/)?.[0];
   return sentence && sentence.length >= 70 ? sentence : clip(text, 155);

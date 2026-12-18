@@ -10,6 +10,7 @@ import { INTRODUCTION, MADRASAS, levelCourses, type Subject } from "../../../con
 import { PHOTOS, photoSrc } from "../../../config/photos";
 import { fmt, localePaths, t } from "../../../i18n";
 import { previews } from "../../../config/previews";
+import { ACCOUNTS } from "../../../config/site";
 import { course, courseList } from "../../../lib/structured-data";
 
 import studyLevelsScript from "../../../scripts/study-levels.js?url";
@@ -145,7 +146,7 @@ const previewsFor = (books: string[]) => allPreviews.filter((p) => books.include
       </span>
       <div>
         <h2 class="level-block-title" id="level-zero-title">{introHeading}</h2>
-        <p class="level-card-lead">{M.intro.lead}</p>
+        <p class="level-card-lead">{ACCOUNTS ? M.intro.lead : M.intro.leadNoAccount}</p>
       </div>
       <span class="sci-tags level-zero-tags"><ScienceTag science="sarf" locale={locale} /><ScienceTag science="nahw" locale={locale} /></span>
     </div>

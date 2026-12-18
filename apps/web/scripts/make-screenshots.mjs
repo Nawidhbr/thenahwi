@@ -1,19 +1,23 @@
 // Makes the screenshots of the site for the app stores and the manifest, and the Google Play feature graphic, from the
-// built site (apps/web/dist: `npm run build`), as a reader some weeks in: al-Mabadi passed (27 of 27) on the Indian
-// path, five lessons due for review, a test on most days of the last month; not signed in. Light mode, English.
+// built site (apps/web/dist: `npm run build`), as a reader some weeks in: al-Mabadi (level 0, the introduction)
+// passed, 27 of 27, and the Indian path chosen, so level 1 is next; five lessons due for review, a test on most days
+// of the last month; not signed in. Light mode, English.
 //
 //   apps/web/public/screenshots/narrow-*.webp   540×960   the manifest (installing the site), 360×640 at 1.5
 //   apps/web/public/screenshots/wide-*.webp     1280×720  the manifest
 //   store/android/screenshots/phone-*.png       1080×1920 Google Play "Phone screenshots" (?source=android)
-//   store/android/screenshots/wide-*.png        1280×720  Chromebook or tablet, if wanted
+//   store/android/screenshots/tablet-*.png      1800×3200 Google Play tablet screenshots (9:16), 900×1600 at 2
+//   store/android/screenshots/wide-*.png        1280×720  Chromebook, if wanted
 //   store/android/feature-graphic.png           1024×500  Google Play's feature graphic, in the Atlas look
 //   store/ios/screenshots/iphone-*.jpg          1320×2868 App Store 6.9" iPhone (?source=ios)
 //   store/ios/screenshots/ipad-*.jpg            2064×2752 App Store 13" iPad (?source=ios)
 //
 // The Android and iPhone shots open with ?source=android and ?source=ios, so the pages look as in each app (no
-// payments). Requests outside the build are not made (the news feed, analytics). Run from the repository root after
-// `npm run build`, while no other build runs (it would rewrite dist; where builds share a lock, take it:
-// `flock /tmp/nahwi-gen.lock node …`):
+// payments). Google Play takes up to 8 MB an image, at 9:16 or 16:9. The home page's short film is shown still on its
+// first frame, the painted vault (its poster): with less motion, as here, the page would show the film's last frame,
+// the logo on a dark vault. Requests outside the build are not made (the news feed, analytics). Run from the
+// repository root after `npm run build`, while no other build runs (it would rewrite dist; where builds share a lock,
+// take it: `flock /tmp/nahwi-gen.lock node …`):
 //   node apps/web/scripts/make-screenshots.mjs
 // Make them again after a visible change to these pages.
 import { createRequire } from "node:module";
@@ -40,19 +44,46 @@ const PAGES = {
 };
 for (const path of Object.values(PAGES)) if (!existsSync(`${dist}${path}index.html`)) throw new Error(`${path} is not in apps/web/dist: build the site first`);
 
+const ALL = ["home", "study", "term", "tasrif", "progress", "glossary", "scholar"];
 const SETS = [
-  // [folder, file name (n = 1-based number, name = page), pages, viewport, scale, query, type]
+  // folder, file name (n = 1-based number, name = page), pages, viewport, scale, query (source), user agent (ua), type
   { dir: "apps/web/public/screenshots", file: (n, name) => `narrow-${name}.webp`, pages: ["home", "study", "progress"], viewport: { width: 360, height: 640 }, scale: 1.5, mobile: true, type: "webp" },
   { dir: "apps/web/public/screenshots", file: (n, name) => `wide-${name}.webp`, pages: ["home", "progress"], viewport: { width: 1280, height: 720 }, scale: 1, type: "webp" },
-  { dir: "store/android/screenshots", file: (n, name) => `phone-${n}-${name}.png`, pages: ["home", "study", "term", "tasrif", "progress", "glossary", "scholar"], viewport: { width: 360, height: 640 }, scale: 3, mobile: true, source: "android", type: "png" },
-  { dir: "store/android/screenshots", file: (n, name) => `wide-${n}-${name}.png`, pages: ["home", "progress"], viewport: { width: 1280, height: 720 }, scale: 1, source: "android", type: "png" },
-  { dir: "store/ios/screenshots", file: (n, name) => `iphone-${n}-${name}.jpg`, pages: ["home", "study", "term", "tasrif", "progress", "glossary", "scholar"], viewport: { width: 440, height: 956 }, scale: 3, mobile: true, source: "ios", type: "jpeg" },
-  { dir: "store/ios/screenshots", file: (n, name) => `ipad-${n}-${name}.jpg`, pages: ["home", "study", "term", "tasrif", "progress", "glossary", "scholar"], viewport: { width: 1032, height: 1376 }, scale: 2, mobile: true, source: "ios", type: "jpeg" },
+  { dir: "store/android/screenshots", file: (n, name) => `phone-${n}-${name}.png`, pages: ALL, viewport: { width: 360, height: 640 }, scale: 3, mobile: true, source: "android", ua: "android", type: "png" },
+  // The tablet as The Mantiqi's (scripts/store-screenshots.mjs there): 900×1600 at 2, so 1800×3200.
+  { dir: "store/android/screenshots", file: (n, name) => `tablet-${n}-${name}.png`, pages: ALL, viewport: { width: 900, height: 1600 }, scale: 2, mobile: true, source: "android", ua: "androidTablet", type: "png" },
+  { dir: "store/android/screenshots", file: (n, name) => `wide-${n}-${name}.png`, pages: ["home", "progress"], viewport: { width: 1280, height: 720 }, scale: 1, source: "android", ua: "android", type: "png" },
+  { dir: "store/ios/screenshots", file: (n, name) => `iphone-${n}-${name}.jpg`, pages: ALL, viewport: { width: 440, height: 956 }, scale: 3, mobile: true, source: "ios", ua: "iphone", type: "jpeg" },
+  { dir: "store/ios/screenshots", file: (n, name) => `ipad-${n}-${name}.jpg`, pages: ALL, viewport: { width: 1032, height: 1376 }, scale: 2, mobile: true, source: "ios", ua: "ipad", type: "jpeg" },
 ];
 const UA = {
   android: "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0 Mobile Safari/537.36",
+  androidTablet: "Mozilla/5.0 (Linux; Android 15; Pixel Tablet) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0 Safari/537.36",
   iphone: "Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 TheNahwiApp/1 (iOS)",
   ipad: "Mozilla/5.0 (iPad; CPU OS 26_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 TheNahwiApp/1 (iOS)",
+};
+
+// The home page's film (pages/[locale]/index.astro): its poster is its first frame, the painted vault.
+const home = readFileSync(`${dist}${PAGES.home}index.html`, "utf8");
+const filmPoster = home.match(/<video\b[^>]*\bclass="home-hero-video"[^>]*>/)?.[0].match(/\bposter="([^"]+)"/)?.[1];
+// Stops the film on its first frame. With less motion (as here) scripts/hero-video.js has already taken its sources
+// away and shown the last frame instead, so the poster is put back (currentSrc may still name the film then, so it is
+// not a sign that the film plays). A film that still has its sources is paused and set to 0 as well.
+const stillFilm = async (poster) => {
+  for (const v of document.querySelectorAll("video.home-hero-video")) {
+    v.removeAttribute("autoplay");
+    v.pause();
+    if (poster) {
+      v.poster = poster;
+      const img = new Image();
+      img.src = poster;
+      await img.decode().catch(() => {});
+    }
+    if (v.querySelector("source") || v.getAttribute("src")) {
+      v.currentTime = 0;
+      if (v.seeking) await new Promise((ok) => { v.addEventListener("seeked", ok, { once: true }); setTimeout(ok, 3000); });
+    }
+  }
 };
 
 // The reader: al-Mabadi's terms passed with 8 to 10 out of 10.
@@ -92,8 +123,7 @@ const browser = await chromium.launch();
 try {
   for (const set of SETS) {
     mkdirSync(`${root}${set.dir}`, { recursive: true });
-    const ua = set.source === "android" ? UA.android : set.source === "ios" ? (set.viewport.width > 600 ? UA.ipad : UA.iphone) : undefined;
-    const ctx = await browser.newContext({ viewport: set.viewport, deviceScaleFactor: set.scale, isMobile: !!set.mobile, hasTouch: !!set.mobile, userAgent: ua, colorScheme: "light", locale: "en-GB", reducedMotion: "reduce" });
+    const ctx = await browser.newContext({ viewport: set.viewport, deviceScaleFactor: set.scale, isMobile: !!set.mobile, hasTouch: !!set.mobile, userAgent: UA[set.ua], colorScheme: "light", locale: "en-GB", reducedMotion: "reduce" });
     await ctx.route((url) => !url.href.startsWith(SITE), (route) => route.abort());
     await ctx.addInitScript(reader, [JSON.stringify(scores), JSON.stringify(terms)]);
     const page = await ctx.newPage();
@@ -102,6 +132,7 @@ try {
     for (const [i, name] of set.pages.entries()) {
       await page.goto(SITE + PAGES[name], { waitUntil: "networkidle" });
       await page.evaluate(() => document.fonts.ready);
+      if (name === "home") await page.evaluate(stillFilm, filmPoster);
       await page.waitForTimeout(400);
       const shot = await page.screenshot({ type: set.type === "jpeg" ? "jpeg" : "png", quality: set.type === "jpeg" ? 90 : undefined });
       const file = `${root}${set.dir}/${set.file(i + 1, name)}`;

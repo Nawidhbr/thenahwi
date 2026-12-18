@@ -29,7 +29,10 @@ placeholders, and no Stripe link is set. `docs/setup-new-site.md` says in which 
   localStorage.
 - `ACCOUNTS` in `config/site.ts` shows the account button at the end of the header ("Sign in", or the reader's
   initial on a white square, set before paint by `head-settings.js` from the stored session as `data-signed-in` and
-  `--account-initial`) and the account part of the privacy page. On since 8 November 2026.
+  `--account-initial`) and the account part of the privacy page. On since 8 November 2026. Here, while it is off, the
+  questions under lessons and terms are left out, and text that offers a free account has a variant without it, chosen
+  by `ACCOUNTS` (`…NoAccount` in the dictionaries: level 0's lead on the study page and al-Mabadi's page, the hearts'
+  help in every test, the prices page's search description; since 18 December 2026).
 - Signed in, the initial opens the account menu (`components/AccountMenu.astro`, a popover like the settings): who is
   signed in (name and address from this browser's own session), "Your account", "Your progress", "Moderation" for
   moderators only (`data-moderator`, set before paint from `nahwi-moderator`) and "Sign out", which signs out here and

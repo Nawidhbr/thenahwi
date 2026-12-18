@@ -4,6 +4,7 @@ import { previewsOfBook } from "../../../config/previews";
 import ReviewBadge from "../../../components/ReviewBadge.astro";
 import LessonHelp from "../../../components/LessonHelp.astro";
 import LessonComments from "../../../components/LessonComments.astro";
+import { ACCOUNTS } from "../../../config/site";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import LessonFrame from "../../../components/study/LessonFrame.astro";
 import { CHAPTER_PART, getBackground, type Term } from "@nahwi/content";
@@ -258,7 +259,8 @@ const navParts = structure.flatMap((p) =>
       </section>
     )
   }
-  <LessonComments locale={locale} />
+  {/* Only with accounts: before The Nahwi's Supabase project exists there is nothing to read and nowhere to sign in. */}
+  {ACCOUNTS && <LessonComments locale={locale} />}
   <LessonHelp locale={locale} />
   </Fragment>
   </LessonFrame>

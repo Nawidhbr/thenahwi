@@ -12,6 +12,7 @@ import { breadcrumbs, course } from "../../lib/structured-data";
 import { bookStructure } from "../../lib/structure";
 import { localTerms } from "../../lib/localize";
 import { fmt, localePaths, t } from "../../i18n";
+import { ACCOUNTS } from "../../config/site";
 
 /**
  * Level 0, the introduction: al-Mabādiʾ term by term, grouped by part and chapter, read before and outside every madrasa
@@ -48,7 +49,7 @@ const title = locale === "ar" ? getMatn().arabicTitle : getMatn().title;
     </div>
     {locale !== "ar" && <p class="level-one-ar" lang="ar">{getMatn().arabicTitle}</p>}
     <h1>{title}</h1>
-    <p class="lead">{own.lead} {M.intro.lead}</p>
+    <p class="lead">{own.lead} {ACCOUNTS ? M.intro.lead : M.intro.leadNoAccount}</p>
     <SourceNote info={matnSource(locale)} locale={locale} variant="line" />
     <div class="hero-actions">
       {first && <a class="btn btn-red" href={`/${locale}/terms/${first.slug}/`} data-continue data-label={ui.home.continueTo}>{M.intro.start}</a>}

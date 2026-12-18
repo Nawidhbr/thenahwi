@@ -4,6 +4,7 @@ import { previewsOfBook } from "../../config/previews";
 import ReviewBadge from "../ReviewBadge.astro";
 import LessonHelp from "../LessonHelp.astro";
 import LessonComments from "../LessonComments.astro";
+import { ACCOUNTS } from "../../config/site";
 import { getReview, primerTextVariants } from "@nahwi/content";
 import PrimerOriginal from "../PrimerOriginal.astro";
 import SourceNote from "../SourceNote.astro";
@@ -211,7 +212,8 @@ const subject = MADRASAS.flatMap((m) => m.levels.flatMap((lv) => levelCourses(lv
           </section>
         )
       }
-      <LessonComments locale={locale} />
+      {/* Only with accounts: before The Nahwi's Supabase project exists there is nothing to read and nowhere to sign in. */}
+      {ACCOUNTS && <LessonComments locale={locale} />}
       <LessonHelp locale={locale} />
     </Fragment>
   </LessonFrame>

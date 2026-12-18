@@ -24,9 +24,10 @@ export function t(locale: string): UI {
 /**
  * Search titles and descriptions of the main pages (`seo` in a dictionary, by path), written for what people type
  * ("nahw" and "sarf" without the dots, "Arabic grammar", "course"). Only a language's own dictionary counts: an English
- * search title on a Dutch page would be worse than the page's own title.
+ * search title on a Dutch page would be worse than the page's own title. `descriptionNoAccount` replaces a description
+ * that names a free account while accounts are off (ACCOUNTS in config/site.ts; components/Seo.astro).
  */
-export function seoFor(locale: string, path: string): { title?: string; description?: string } | undefined {
+export function seoFor(locale: string, path: string): { title?: string; description?: string; descriptionNoAccount?: string } | undefined {
   return (byCode[locale] as any)?.seo?.[path];
 }
 

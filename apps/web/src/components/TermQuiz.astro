@@ -4,6 +4,7 @@ import { fmt, t } from "../i18n";
 import { gloss } from "../lib/gloss";
 import { askOf, HEARTS_MAX } from "../lib/progress.js";
 import { CHECKOUT, PADDLE } from "../config/pricing";
+import { ACCOUNTS } from "../config/site";
 
 import termQuizScript from "../scripts/term-quiz.js?url";
 /**
@@ -68,7 +69,7 @@ const texts = {
   <div class="info-pop" id={`hearts-info-${slug}`} popover>
     <p class="eyebrow">{Q.heartsTitle}</p>
     <p>{Q.heartsHelp}</p>
-    <p>{Q.heartsHelpFree}</p>
+    <p>{ACCOUNTS ? Q.heartsHelpFree : Q.heartsHelpFreeNoAccount}</p>
     {refill && <p>{Q.heartsHelpRefill}</p>}
     <button type="button" class="btn btn-outline" popovertarget={`hearts-info-${slug}`} popovertargetaction="hide">{ui.structure.close}</button>
   </div>

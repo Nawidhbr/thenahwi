@@ -104,7 +104,8 @@ the app; Vercel's trailing-slash redirect leaves `/.well-known/` alone.
   home page's photo); run it after adding photos.
 - The main pages have search titles and descriptions of their own (`seo` in the UI dictionaries, by path, read with
   `seoFor`; only a language's own dictionary counts), written for what people type: "nahw" and "sarf" without the
-  dots, "Arabic grammar", "course".
+  dots, "Arabic grammar", "course". A description that names a free account has a `descriptionNoAccount`, used while
+  `ACCOUNTS` is off (the prices page's).
 - Structured data (`lib/structured-data.ts`): Person on scholar pages, Book on handbook and library pages (author and
   the work it comments on linked by `@id`), Article on articles, Course for the study portal's levels (`course`,
   `courseList`), and Book on the library's text pages (`textEdition`: the original and our translation, free, linked
