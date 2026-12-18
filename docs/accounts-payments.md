@@ -265,7 +265,12 @@ users, a moderator reads every message first, reported messages are read again a
 moderator may remove a message and block its writer. Google Play's policy on user-generated content asks for this.
 The comment form links to that part beside the send button (`comments.rules`). Every part of the terms has an anchor
 made from its English heading, the same in every language (`pages/[locale]/terms-of-service.astro`), so keep the
-parts of a translation in the order of the English.
+parts of a translation in the order of the English. In the apps (`data-app`, Android and iPhone) the terms leave out
+every part on paying outside the store, with `data-store-hide` as The Mantiqi leaves out its refund part: "Full
+access" (the subscription, buying for a class, lifetime access), "Payment" (Paddle) and "Cancelling and refunds", and
+the prices in the crumbs; "Free access" and the rest stay (`APP_HIDDEN`, tested in `e2e/tools.spec.ts`). When full
+access is sold in an app (Apple, or Google Play Billing), its terms get a part of their own there, as The Mantiqi's
+"Buying in the iPhone app".
 
 `/<locale>/delete-account/` (`deleteAccount` in the UI dictionaries, in all nine languages; as The Mantiqi's, its
 commit 722e6c5) says step by step how to delete an account, on the website and in the apps for Android (Google Play)

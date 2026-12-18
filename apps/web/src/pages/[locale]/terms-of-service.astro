@@ -15,24 +15,32 @@ const date = new Intl.DateTimeFormat(locale, { dateStyle: "long" }).format(new D
 // Every part has an anchor made from its English heading, the same in every language (a translation has the parts of
 // the English, in its order): #questions-and-remarks holds the rules the comment form links to (LessonComments.astro).
 const anchors = (t("en").legal.terms.sections as string[][]).map(([h]) => h.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
+// In the apps (data-app, set by scripts/head-settings.js) nothing may point to paying outside the store, so the parts on
+// buying full access, on Paddle and on refunds are left out there, with the link to the prices in the crumbs
+// (data-store-hide, styles/atlas/chrome.css: Android and iPhone; as The Mantiqi leaves out its refund part). The free
+// access stays. Tested in e2e/tools.spec.ts.
+const APP_HIDDEN = new Set(["full-access", "payment", "cancelling-and-refunds"]);
 ---
 
 <BaseLayout title={D.title} description={D.description} path="/terms-of-service/" locale={locale} bleed>
   <section class="legal-head">
     <div class="atlas-wrap">
-      <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/pricing/`}>{ui.pricing.title}</a> / {D.title}</p>
+      <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <span data-store-hide><a href={`/${locale}/pricing/`}>{ui.pricing.title}</a> / </span>{D.title}</p>
       <h1>{D.title}</h1>
       <p class="legal-updated">{fmt(L.updated, { date })} {L.draft}{locale !== "en" && ` ${L.translation}`}</p>
     </div>
   </section>
   <div class="atlas-wrap">
     <article class="legal">
-      {(D.sections as string[][]).map(([h, body], i) => (
-        <>
-          <h2 id={anchors[i]}>{h}</h2>
-          <p>{fmt(body, vars)}</p>
-        </>
-      ))}
+      {(D.sections as string[][]).map(([h, body], i) => {
+        const hide = APP_HIDDEN.has(anchors[i]) ? "" : undefined;
+        return (
+          <>
+            <h2 id={anchors[i]} data-store-hide={hide}>{h}</h2>
+            <p data-store-hide={hide}>{fmt(body, vars)}</p>
+          </>
+        );
+      })}
     </article>
   </div>
 </BaseLayout>

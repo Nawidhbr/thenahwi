@@ -67,8 +67,9 @@ Google Play allows an app to take payment for digital content only through Googl
 donations are excepted, and pointing readers to another way of paying is not allowed. So when the site is opened
 from the app (start URL with `?source=android`, or a first page whose referrer is `android-app://`), it notes this
 for the session (`sessionStorage` "nahwi-app") and hides the support button and window, every subscribe button,
-the prices block and the links to the prices and refunds pages (`data-app="android"` on `<html>`;
-`scripts/head-settings.js`, `styles/global.css`; tested in `e2e/tools.spec.ts`). A reader who has access from the
+the prices block, the links to the prices and refunds pages, and the terms' parts on buying full access, on Paddle and
+on refunds (since 18 December 2026; `data-app="android"` on `<html>`, `data-store-hide`; `scripts/head-settings.js`,
+`styles/atlas/chrome.css`, `pages/[locale]/terms-of-service.astro`; tested in `e2e/tools.spec.ts`). A reader who has access from the
 website keeps it in the app by signing in. Selling inside the app later would need Google Play Billing (the Digital
 Goods API in a Trusted Web Activity).
 

@@ -116,6 +116,38 @@ test("in the Android app no payment is offered: no gift button, no prices link, 
   await expect(page.locator("[data-support-dialog][open]")).toHaveCount(0);
 });
 
+test("in the apps the terms leave out paying: no full access to buy, no Paddle, no refunds; the website keeps them", async ({ page }) => {
+  const paid = ["full-access", "payment", "cancelling-and-refunds"];
+  await page.goto("/en/terms-of-service/?source=android");
+  await expect(page.locator("html")).toHaveAttribute("data-app", "android");
+  const terms = page.locator(".legal");
+  for (const id of paid) {
+    await expect(page.locator(`#${id}`)).toBeHidden();
+    await expect(page.locator(`#${id} + p`)).toBeHidden();
+  }
+  await expect(terms).not.toContainText("Paddle", { useInnerText: true });
+  await expect(terms).not.toContainText("refund", { useInnerText: true });
+  await expect(page.locator('.crumbs a[href="/en/pricing/"]')).toBeHidden();
+  // What is free, and the rest of the terms, stay.
+  await expect(page.locator("#free-access + p")).toContainText("three preview lessons", { useInnerText: true });
+  await expect(page.locator("#questions-and-remarks")).toBeVisible();
+  await expect(page.locator("#changes-and-availability")).toBeVisible();
+  // The iPhone app leaves them out too (the same data-store-hide).
+  const ios = await page.context().newPage();
+  await ios.goto("/en/terms-of-service/?source=ios");
+  await expect(ios.locator("html")).toHaveAttribute("data-app", "ios");
+  for (const id of paid) await expect(ios.locator(`#${id}`)).toBeHidden();
+  await expect(ios.locator(".legal")).not.toContainText("Paddle", { useInnerText: true });
+  await ios.close();
+  // On the website (a new tab, so no app in its session) every part is there.
+  const web = await page.context().newPage();
+  await web.goto("/en/terms-of-service/");
+  for (const id of paid) await expect(web.locator(`#${id}`)).toBeVisible();
+  await expect(web.locator("#payment + p")).toContainText("Paddle.com is the Merchant of Record");
+  await expect(web.locator('.crumbs a[href="/en/pricing/"]')).toBeVisible();
+  await web.close();
+});
+
 test("a discount code from a link is kept for the session, for Paddle's checkout", async ({ page }) => {
   await page.goto("/en/?discount=FAMILY-10");
   await page.goto("/en/scholars/");
