@@ -48,22 +48,10 @@ change.
    manifest's shortcuts (they have no icons), so the app has none.
 3. **Upload** the `.aab` from the download to a new app in the Play Console (internal testing first), with Play App
    Signing on.
-4. **Digital Asset Links**: the Play Console shows the app signing key's SHA-256 fingerprint (Setup → App signing).
-   Put it in a new file `apps/web/public/.well-known/assetlinks.json` (the download from PWABuilder has one too; add
-   the Play fingerprint to it):
-
-   ```json
-   [{
-     "relation": ["delegate_permission/common.handle_all_urls"],
-     "target": {
-       "namespace": "android_app",
-       "package_name": "com.thenahwi.app",
-       "sha256_cert_fingerprints": ["<SHA-256 from the Play Console>"]
-     }
-   }]
-   ```
-
-   Commit and push it; without it the app shows a browser bar at the top.
+4. **Digital Asset Links**: `apps/web/public/.well-known/assetlinks.json` names the app and the SHA-256 fingerprints
+   of its signing keys (tested in `apps/web/test/app-android.test.ts`): Google Play's app signing key (Play Console →
+   Protected with Play → App signing), without which the app shows a browser bar at the top, and the upload key, from
+   the package made on 18 December 2026. Both added on 18 December 2026.
 5. **The listing**: paste `listing/en.md` as the default (English) and add the other eight languages under "Store
    listings"; upload the phone and tablet screenshots and the feature graphic.
 6. **App content** in the Play Console: privacy policy `https://thenahwi.com/en/privacy/`; ads: none; target
@@ -111,3 +99,23 @@ interact: yes" in the content rating.
 
 Data is encrypted in transit (HTTPS); it is not shared with third parties for their own use and not sold; a reader
 can ask for deletion (the account page deletes the account at once).
+
+## In the Play Console (18 December 2026)
+
+The app is made in the account "AQLI Soft" (The Mantiqi's; app ID 4974723689771923825, `com.thenahwi.app`, English
+(US) default, free, category Education). Filled in: privacy policy `https://thenahwi.com/en/privacy/`, sign-in details
+(nothing restricted), ads (none), content rating (IARC: All other app types; no user interaction while accounts are
+off; content online; educational), target audience 13 and over (13–15, 16–17, 18+), Data safety (name, email address
+and the message of the contact form, optional, for customer support; crash logs; collected, not shared; encrypted; no
+accounts), advertising ID (no), government app (no), financial and health features (none), trader status (yes, with
+the terms of service `https://thenahwi.com/en/terms-of-service/`), store settings (info@themantiqi.com,
+https://thenahwi.com), the listing in nine languages (from `listing/`), the icon, the feature graphic, the seven phone
+screenshots in the order of their numbers and the seven tablet screenshots for 7- and 10-inch tablets (in the order
+they finished uploading; reorder them in the listing if wanted), not labelled as made with AI. The images and texts
+reached the Play Console from a hidden address on the site, removed again after the upload, as for The Mantiqi.
+
+Release 1.0.0 (1) (the `.aab` from PWABuilder, Play App Signing on, the quantum-ready signing key offered by default)
+is a production release for all 178 countries and regions, with release notes in the nine languages. The signing key
+(`signing.keystore`) and its passwords are in the package from PWABuilder ("The Nahwi - Google Play package.zip"):
+keep them with the owner, never in the repository. When Google has approved the app, add an entry to
+`apps/web/src/config/updates.ts`.
