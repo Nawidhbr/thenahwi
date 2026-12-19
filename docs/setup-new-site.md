@@ -27,12 +27,13 @@ Analytics → Enable).
 
 | Part | Off by | Turned on by |
 | --- | --- | --- |
-| Paywall and checkout | `PAYWALL`, `CHECKOUT` not set in Vercel, until Paddle has approved thenahwi.com as a website of The Mantiqi's account; `config/pricing.json` already holds The Mantiqi's real prices, Paddle ids and client token (one subscription for both sites) | step 9 |
 | The iPhone app's purchases | `revenueCatKey` and `appStoreId` empty in `config/app.ts` | step 11 |
 | Sign in with Apple in the iPhone app | `com.thenahwi.app` not yet among the Client IDs of the shared project's Apple provider (the website's Apple sign-in is on) | step 11 |
 | The teacher on the About page, reviews | `TEACHER = null` in `config/about.ts`; `reviews.json` empty | step 1 |
 
-On since then: the gift button (19 December 2026: The Mantiqi's Stripe link, step 10), Sign in with Apple on the website (19 December 2026: `APPLE_SIGN_IN = true`, with The Mantiqi's Services
+On since then: the paywall and the checkout (19 December 2026, step 9: thenahwi.com approved by Paddle as a website of The
+Mantiqi's account, `nahwi.mantiqi_licences()` run in the shared project, `PAYWALL=on` and `CHECKOUT=on` in Vercel
+production; the owner's one real test payment is still to make), the gift button (19 December 2026: The Mantiqi's Stripe link, step 10), Sign in with Apple on the website (19 December 2026: `APPLE_SIGN_IN = true`, with The Mantiqi's Services
 ID in the shared Supabase project, step 11), accounts (18 December 2026: the schema `nahwi` in The Mantiqi's Supabase project, step 6, owner a moderator; `SUPABASE_SERVICE_ROLE_KEY` in Vercel is still to be set by the owner before payments), the uptime check (6 December 2026; it skips the accounts while Supabase is not set up) and the eight
 languages besides English (27 November). The e2e tests of the parts still off are skipped while they are off (`e2e/flags.ts`), not deleted: they run again by
 themselves once a part is on.
@@ -85,7 +86,7 @@ themselves once a part is on.
    `config/pricing.json` (marked `writtenBy: "themantiqi"`; `paddle-prices.yml` runs by hand only and writes nothing
    here), the checkout's `custom_data.site` "nahwi", the function `nahwi.mantiqi_licences()`
    (`supabase/nahwi-migrations/20261219120000_mantiqi_licences.sql`), and the texts (prices page, subscribe window,
-   terms, privacy page). Still to do, in this order:
+   terms, privacy page). Done on 19 December 2026, in this order (only the test payment of point 4 is left to the owner):
    1. Run `supabase/nahwi-migrations/20261219120000_mantiqi_licences.sql` in the shared project's SQL Editor (or the
       whole `nahwi-schema.sql` again: the same). Until then The Nahwi reads only its own licences.
    2. In The Mantiqi's Paddle account, have **thenahwi.com approved as a website** (Paddle → Checkout → Website

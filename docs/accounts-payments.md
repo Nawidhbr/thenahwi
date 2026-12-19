@@ -7,8 +7,8 @@ record. Gifts go through a Stripe Payment Link. The secret keys are only in Verc
 Supabase project, below), with Sign in with Apple on the website since 19 December 2026, and the gift button since 19
 December 2026 (The Mantiqi's Stripe link). **One subscription for both sites** (decisions 2026-12-19): The Nahwi
 sells The Mantiqi's own subscription, through The Mantiqi's Paddle account, at The Mantiqi's prices; whoever has full
-access on one site has it on the other ("One subscription for both sites", below). The paywall and the checkout stay
-off here (`PAYWALL`, `CHECKOUT`) until Paddle has approved thenahwi.com in The Mantiqi's account. The rest is The
+access on one site has it on the other ("One subscription for both sites", below). The paywall and the checkout are
+on here (`PAYWALL`, `CHECKOUT`) since 19 December 2026, the day Paddle approved thenahwi.com in The Mantiqi's account. The rest is The
 Mantiqi's system, copied whole and kept working in the tests; the dates below ("on since …") are The Mantiqi's unless
 they say otherwise. `docs/setup-new-site.md` says in which order to turn them on.
 
@@ -100,8 +100,8 @@ Two switches, off unless set to "on" (an env var at build time, or the default i
 - `PAYWALL` turns these locks on (off: nothing is locked by licence);
 - `CHECKOUT` turns the subscribe buttons on (off: full access shows "opens soon").
 
-On The Mantiqi both are on in production since 18 November 2026 (Vercel env); on The Nahwi both stay off until Paddle
-has approved thenahwi.com as a website of The Mantiqi's Paddle account (`docs/setup-new-site.md`, step 9). `npm run check` builds with both off; `npm run check:payments` builds with both on and walks the
+On The Mantiqi both are on in production since 18 November 2026 (Vercel env); on The Nahwi both are on in production since 19
+December 2026, after Paddle approved thenahwi.com as a website of The Mantiqi's Paddle account (`docs/setup-new-site.md`, step 9). `npm run check` builds with both off; `npm run check:payments` builds with both on and walks the
 pricing page, the subscribe window up to Paddle's checkout, the locks, the previews, a licence and the app mode with
 Paddle and Supabase faked (`scripts/check-payments.mjs`). Run it after a change to anything payments-on shows.
 Decision (13 November 2026): every book except the free one goes behind the paywall, and the

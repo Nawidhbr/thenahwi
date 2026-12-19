@@ -11,8 +11,8 @@ checklist, in order; tick it off there and correct this file as each service com
 commented out. Accounts (18 December 2026) and Sign in with Apple on the website (19 December 2026) are on, both
 through The Mantiqi's shared Supabase project, and the gift button (19 December 2026, The Mantiqi's Stripe link).
 Payments are The Mantiqi's too (decisions 2026-12-19): one subscription for both sites, sold through The Mantiqi's
-Paddle account and written by its webhook; here the paywall and the checkout stay off until Paddle has approved
-thenahwi.com.
+Paddle account and written by its webhook; here the paywall and the checkout are on since 19 December 2026 (Paddle
+approved thenahwi.com that day).
 
 ## Services
 
@@ -43,7 +43,7 @@ Set in Vercel unless noted. Build-time switches take effect on the next deploy.
 | `SITE_URL` | the canonical origin (default `https://thenahwi.com`); never hard-code the domain |
 | `INDEXING` | `on` in production: no `noindex`, the sitemap in robots.txt. Previews are never indexed |
 | `ANALYTICS` | `off` turns Vercel Web Analytics off (on by default in production) |
-| `PAYWALL`, `CHECKOUT` | `on` turns the access locks and the subscribe buttons on (off until Paddle has approved thenahwi.com in The Mantiqi's account; `docs/accounts-payments.md`, `docs/setup-new-site.md` step 9) |
+| `PAYWALL`, `CHECKOUT` | `on` turns the access locks and the subscribe buttons on (both `on` in production since 19 December 2026, after Paddle approved thenahwi.com in The Mantiqi's account; `docs/accounts-payments.md`, `docs/setup-new-site.md` step 9) |
 | `DONATE_URL` | overrides the gift link (default: The Mantiqi's Stripe link) |
 | `RESEND_API_KEY`, `CONTACT_FROM`, `CONTACT_TO` | the contact form's mail |
 | `SUPABASE_SERVICE_ROLE_KEY` | server functions only (the Paddle and RevenueCat webhooks): the shared project's secret key, the same as The Mantiqi's; the functions write only into the schema `nahwi` (Content-Profile) |
