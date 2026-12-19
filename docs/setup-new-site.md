@@ -11,13 +11,14 @@ and correct `docs/operations.md` when it is done.
 **The Nahwi is a site of The Mantiqi (decisions 2026-11-26).** It uses The Mantiqi's address (info@themantiqi.com),
 social accounts and news, so steps 3 (mailboxes), 13 (social accounts) and 14 (news) are done by that choice. The
 accounts are shared too (decisions 2026-12-18): The Nahwi uses The Mantiqi's Supabase project, with its data in its
-own schema `nahwi`, so the sign-in mails (step 7) and Google's sign-in (step 8) are The Mantiqi's. The payments of
-steps 9–11 may be shared as well: decide that before setting them up.
+own schema `nahwi`, so the sign-in mails (step 7), Google's sign-in (step 8) and Apple's on the website (step 11) are
+The Mantiqi's. The payments of steps 9–11 may be shared as well: decide that before setting them up.
 
 **Done (26 November 2026):** step 2 (the repository `Nawidhbr/thenahwi`), step 4 (the Vercel project `thenahwi` in
 nawidhbr's projects, root `./`, `SITE_URL` and `INDEXING=on`), the domain part of step 3 (thenahwi.com at Yourname:
 `A @ 216.150.1.1`, `CNAME www` to Vercel, the parking record removed; www redirects 308 to thenahwi.com) and step 5
-except Bing (Search Console: domain property added, TXT record to verify; the IndexNow schedule is on). The contact
+(Search Console: domain property added, TXT record to verify; the IndexNow schedule is on; Bing and both sitemaps on
+19 December 2026). The contact
 address is info@themantiqi.com, which exists. Vercel Web Analytics is not enabled yet: the page loads its script, which answers 404 until it is (project →
 Analytics → Enable).
 
@@ -25,14 +26,14 @@ Analytics → Enable).
 
 | Part | Off by | Turned on by |
 | --- | --- | --- |
-| Sign in with Apple | `APPLE_SIGN_IN = false` in `config/site.ts` | step 11 |
-| The schema `nahwi` in The Mantiqi's Supabase project | `supabase/nahwi-schema.sql` not yet run there, `nahwi` not yet exposed (the address and key are in the code since 18 December 2026) | step 6 |
 | Paywall and checkout | `PAYWALL`, `CHECKOUT` not set in Vercel; the Paddle ids in `config/pricing.json` are placeholders (`pri_replace_…`), the amounts The Mantiqi's | step 9 |
 | The gift window | `SUPPORT.donateUrl` empty | step 10 |
 | The iPhone app's purchases | `revenueCatKey` and `appStoreId` empty in `config/app.ts` | step 11 |
+| Sign in with Apple in the iPhone app | `com.thenahwi.app` not yet among the Client IDs of the shared project's Apple provider (the website's Apple sign-in is on) | step 11 |
 | The teacher on the About page, reviews | `TEACHER = null` in `config/about.ts`; `reviews.json` empty | step 1 |
 
-On since then: accounts (18 December 2026: the schema `nahwi` in The Mantiqi's Supabase project, step 6, owner a moderator; `SUPABASE_SERVICE_ROLE_KEY` in Vercel is still to be set by the owner before payments), the uptime check (6 December 2026; it skips the accounts while Supabase is not set up) and the eight
+On since then: Sign in with Apple on the website (19 December 2026: `APPLE_SIGN_IN = true`, with The Mantiqi's Services
+ID in the shared Supabase project, step 11), accounts (18 December 2026: the schema `nahwi` in The Mantiqi's Supabase project, step 6, owner a moderator; `SUPABASE_SERVICE_ROLE_KEY` in Vercel is still to be set by the owner before payments), the uptime check (6 December 2026; it skips the accounts while Supabase is not set up) and the eight
 languages besides English (27 November). The e2e tests of the parts still off are skipped while they are off (`e2e/flags.ts`), not deleted: they run again by
 themselves once a part is on.
 
@@ -55,7 +56,9 @@ themselves once a part is on.
    Console (domain property, TXT record at the registrar; submit `https://thenahwi.com/sitemap-index.xml`), and Bing
    Webmaster Tools (import from Search Console). IndexNow is ready: the key file is
    `apps/web/public/e598c0cec03fc5f8efc54e143bec02c0.txt` and `scripts/indexnow.mjs` uses it; remove the # before the
-   schedule in `.github/workflows/indexnow.yml`.
+   schedule in `.github/workflows/indexnow.yml`. Done on 19 December 2026: Bing Webmaster Tools verifies the site by
+   the file `apps/web/public/BingSiteAuth.xml` (served at `https://thenahwi.com/BingSiteAuth.xml`: keep it), and the
+   sitemap `https://thenahwi.com/sitemap-index.xml` is submitted there and in Google Search Console.
 6. **Supabase (accounts).** No project of its own: The Nahwi shares The Mantiqi's (EU, Frankfurt; decisions
    2026-12-18), with its data in its own schema `nahwi`, and one account works on both sites. Done on 18 December 2026:
    the project's address and publishable key are in `apps/web/src/config/supabase-public.ts` and everywhere the
@@ -85,14 +88,17 @@ themselves once a part is on.
 10. **Gifts.** A Stripe Payment Link with a free amount for The Nahwi; its address in `SUPPORT.donateUrl` of
     `config/site.ts` (or `DONATE_URL` in Vercel). The gift button and the window then show themselves.
 11. **Apple.** The owner's Apple Developer Program covers this site too (team `75M6B2GXZ2`, already in
-    `config/app.ts` and `public/.well-known/apple-app-site-association`). Make the App ID `com.thenahwi.app` (Sign in
-    with Apple, Associated Domains, Push), the Services ID `com.thenahwi.web` with Supabase's callback, a Sign in with
-    Apple key and from it the client secret for Supabase's Apple provider (anew every six months); register
-    thenahwi.com, login@ and info@ for Apple's private relay. Then `APPLE_SIGN_IN = true`. In the shared Supabase
-    project (step 6) the Apple provider is The Mantiqi's and holds its secret: decide first whether The Nahwi's web
-    sign-in simply uses The Mantiqi's Services ID (Apple's screen then names The Mantiqi, and no Services ID or secret of
-    The Nahwi's is needed); the app's `com.thenahwi.app` goes into the provider's Client IDs after The Mantiqi's own,
-    never in their place. For the iPhone app:
+    `config/app.ts` and `public/.well-known/apple-app-site-association`). **The website's sign-in is done (19 December
+    2026; decisions 2026-12-19):** like Google's (step 8), it uses The Mantiqi's Apple provider in the shared Supabase
+    project, with The Mantiqi's Services ID `com.themantiqi.web` and its secret, so Apple's screen names The Mantiqi
+    and The Nahwi has no Services ID or secret of its own; The Mantiqi's renewal of the secret every six months serves
+    both sites. Checked before turning it on: the project's `/auth/v1/authorize?provider=apple` with
+    `redirect_to=https://thenahwi.com/en/account/` answers 302 to appleid.apple.com with `client_id=com.themantiqi.web`,
+    and `https://thenahwi.com/**` is among its redirect URLs. Then `APPLE_SIGN_IN = true`. Mails to readers who hide
+    their address go through Apple's relay from The Mantiqi's addresses, which The Mantiqi registered; The Nahwi sends
+    readers no mail of its own. Still to do, for the iPhone app only: the App ID `com.thenahwi.app` if it is not there
+    yet (Sign in with Apple, Associated Domains, Push), and `com.thenahwi.app` added to the provider's Client IDs after The Mantiqi's own, never in their
+    place (until then the app's native Apple sign-in would be refused by Supabase). For the iPhone app:
     `store/ios/README.md` step by step (App Store Connect app, the two subscriptions, RevenueCat project "The Nahwi"
     with its webhook `https://thenahwi.com/api/revenuecat/`, `revenueCatKey` in `config/app.ts`). The app's icon and
     launch screen are made with the site's icons by `node apps/web/scripts/make-icons.mjs`; `node

@@ -136,8 +136,11 @@ test("closing the sign-in window is no error", async ({ page }) => {
   await expect(page.locator("[data-status]")).toBeHidden();
 });
 
+// The site's side of the native flow only: Supabase is answered here. For real, Supabase accepts Apple's token for the
+// app only once com.thenahwi.app is among the Apple provider's Client IDs (docs/setup-new-site.md, step 11), which is
+// still to do before the iPhone app ships; the website's Apple sign-in (on since 19 December 2026) does not need it.
 test("in the app, Apple signs in natively and Supabase checks Apple's token with the nonce", async ({ page }) => {
-  test.skip(!/export const APPLE_SIGN_IN = true/.test(readFileSync(new URL("../apps/web/src/config/site.ts", import.meta.url), "utf8")), "Sign in with Apple is not set up yet (config/site.ts)");
+  test.skip(!/export const APPLE_SIGN_IN = true/.test(readFileSync(new URL("../apps/web/src/config/site.ts", import.meta.url), "utf8")), "Sign in with Apple is off (config/site.ts)");
   const seen = await fakeSupabase(page);
   await bridge(page, { "SignInWithApple.authorize": { response: { identityToken: "header.payload.signature", givenName: "Amina", familyName: "K.", email: null, user: "001", authorizationCode: "c" } } });
   await page.goto("/en/account/");

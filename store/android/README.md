@@ -142,7 +142,9 @@ were redone for an app where users write and read each other's messages. The cha
   "OAuth"; delete account URL `https://thenahwi.com/en/delete-account/`, delete-data URL
   `https://thenahwi.com/en/delete-account/#data`. Data types: Name, Email address and User IDs (collected, optional,
   for App functionality and Account management); App interactions (collected, optional, for App functionality);
-  Other user-generated content; Crash logs. Nothing is shared.
+  Other user-generated content; Crash logs. Nothing is shared. Sign in with Apple (on since 19 December 2026, shown in
+  the app as on the website) needs no change to these answers: the account-creation method "OAuth" covers it, and
+  Apple gives only an email address (or Apple's relay address), which is declared already.
 - **Content rating**: the questionnaire redone: All other app types; users interact: yes; user content is not the
   app's main content; blocking, reporting and moderation: yes; interaction not limited to friends; online content:
   yes; educational: yes; every other question: no. Result: PEGI 3, ESRB Everyone, USK all ages, IARC 3+, each with

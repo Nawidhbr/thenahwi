@@ -40,12 +40,13 @@ export const ACCOUNTS = true;
 
 /**
  * Sign in with Apple (a "Continue with Apple" button under Google's, on the account page and in the subscribe window,
- * and Apple's paragraph on the privacy page). Off until it is set up for The Nahwi: the App ID com.thenahwi.app, the
- * Services ID com.thenahwi.web with Supabase's callback, a key and its client secret in Supabase's Apple provider, and
- * thenahwi.com, login@ and info@ registered for Apple's private relay (docs/setup-new-site.md, docs/operations.md).
- * The secret must be made anew every six months; false hides the button again if Apple sign-in ever fails.
+ * and Apple's paragraph on the privacy page). On since 19 December 2026 (decided 18 December), on the website, with
+ * The Mantiqi's Services ID (com.themantiqi.web) through the shared Supabase project, as Google's sign-in is: Apple's
+ * screen names The Mantiqi, and The Nahwi has no Services ID or secret of its own (decisions 2026-12-19). The Mantiqi's
+ * secret, renewed every six months, serves both sites; false hides the button again if Apple sign-in ever fails. The
+ * iPhone app's com.thenahwi.app is still to be added to the provider's Client IDs (docs/setup-new-site.md, step 11).
  */
-export const APPLE_SIGN_IN = false;
+export const APPLE_SIGN_IN = true;
 
 /**
  * Support (components/SupportDialog.astro): the "Support" button in the header and the footer opens a window with

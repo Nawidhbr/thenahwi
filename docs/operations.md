@@ -8,8 +8,8 @@ Mantiqi; for The Nahwi only some of them are set up, and some are The Mantiqi's 
 Program, the GitHub account and, since 18 December 2026, the Supabase project (decisions 2026-12-18: The Nahwi's data
 in its own schema `nahwi`, one account for both sites; `supabase/README.md`). `docs/setup-new-site.md` is the
 checklist, in order; tick it off there and correct this file as each service comes in. Until then the Paddle ids in
-`config/pricing.json` are placeholders, accounts and Apple sign-in are off in `config/site.ts`, and some scheduled
-workflows are commented out.
+`config/pricing.json` are placeholders, and some scheduled workflows are commented out. Accounts (18 December 2026) and
+Sign in with Apple on the website (19 December 2026) are on, both through The Mantiqi's shared Supabase project.
 
 ## Services
 
@@ -23,7 +23,7 @@ workflows are commented out.
 | Supabase (EU, Frankfurt): The Mantiqi's project, shared (decisions 2026-12-18) | accounts (one for both sites), progress, licences, comments, in the schema `nahwi` beside The Mantiqi's `public` | The Mantiqi's dashboard: the SQL Editor (`supabase/nahwi-schema.sql`), Data API → Exposed schemas (`public` first, then `nahwi`), Authentication (redirect URLs, which include `https://thenahwi.com/**` and `thenahwi://auth`; the providers, SMTP, mail templates and site URL are The Mantiqi's and serve both sites) |
 | Resend | contact-form mail to info@themantiqi.com (The Mantiqi's address, decisions 2026-11-26); the sign-in mails are The Mantiqi's, sent through its SMTP in the shared Supabase project | the domain's DNS records; the API key in Vercel |
 | Google Cloud | the OAuth client for "Sign in with Google": The Mantiqi's, in the shared Supabase project, so Google's consent screen names The Mantiqi | its client id and secret are in Supabase's Google provider (The Mantiqi's) |
-| Apple Developer Program (the owner's, taken 24 November 2026 for The Mantiqi; one membership covers every site and app) | "Sign in with Apple" (`APPLE_SIGN_IN` in `config/site.ts`) and the iPhone app (`store/ios/`); one membership covers every site and app of the owner | Certificates, IDs & Profiles: the App ID, the Services ID, the key; the client secret in Supabase's Apple provider; App Store Connect: the app, its two in-app products, the Paid Apps agreement |
+| Apple Developer Program (the owner's, taken 24 November 2026 for The Mantiqi; one membership covers every site and app) | "Sign in with Apple" (`APPLE_SIGN_IN` in `config/site.ts`; on the website through The Mantiqi's Services ID in the shared Supabase project, since 19 December 2026) and the iPhone app (`store/ios/`); one membership covers every site and app of the owner | Certificates, IDs & Profiles: the App ID, the Services ID, the key; the client secret in Supabase's Apple provider; App Store Connect: the app, its two in-app products, the Paid Apps agreement |
 | RevenueCat (to open) | the iPhone app's purchases through Apple: checks Apple's receipts and tells the site by webhook | project "The Nahwi": the App Store app with its In-App Purchase key, the entitlement `full`, the offering `default`, the webhook `https://thenahwi.com/api/revenuecat/` |
 | Paddle | subscriptions (merchant of record) | products and prices (written by `paddle-prices.yml`), the webhook destination `https://thenahwi.com/api/paddle/` |
 | Stripe | the gift Payment Link | the link is `SUPPORT.donateUrl` in `config/site.ts` |
@@ -111,32 +111,29 @@ that catches its own error passes it to `window.__report(e, where)`. The privacy
 - **A teacher's review**: enter it in `reviews.json` or the term's file (`docs/content.md`), only as given.
 - **A news item by hand**: add it to `background/news.json` under the source rule (`docs/news.md`).
 - **Something a reader would notice went live**: add an entry to `config/updates.ts`.
-- **Sign in with Apple** (set up for The Mantiqi on 24 November 2026 under the owner's Team ID `75M6B2GXZ2`; for The
-  Nahwi it needs its own App ID, and, only if its web sign-in is not to use The Mantiqi's in the shared Supabase
-  project, a Services ID of its own). In the Apple Developer account, Certificates, IDs & Profiles:
-  1. Identifiers → App IDs: an App ID `com.thenahwi.app` (the Android package's name, for one name everywhere)
-     with Sign in with Apple ticked, "Enable as a primary App ID". Leave the server-to-server notification endpoint
-     empty (Supabase does not use it).
-  2. Identifiers → Services IDs: `com.thenahwi.web`, description "The Nahwi" (the name readers see on Apple's
-     screen), Sign in with Apple configured with the primary App ID from step 1, the domain
-     `ltwvljjfhdtcxhiubdpj.supabase.co` and the return URL `https://ltwvljjfhdtcxhiubdpj.supabase.co/auth/v1/callback`
-     (the shared project). In the shared project the Apple provider is The Mantiqi's and holds its Services ID and
-     secret (step 5): decide before this step whether The Nahwi needs a Services ID of its own at all
-     (`docs/setup-new-site.md`, step 11).
-  3. Keys: a key with Sign in with Apple, configured with that App ID; download the `.p8` file once and keep it with
-     the owner (never in the repository), with the Key ID and the Team ID (top right in the account).
-  4. Services → Sign in with Apple for Email Communication: register the domain `thenahwi.com` and the address
-     `login@thenahwi.com` (and The Mantiqi's `info@themantiqi.com`), so mails reach readers who hide their address behind Apple's
-     relay. Resend's SPF record already covers the domain; check it shows as passing.
-  5. Supabase → Authentication → Sign In / Providers → Apple: The Mantiqi's provider in the shared project. Add The
-     Nahwi's ids to its Client IDs after The Mantiqi's own (its Services ID stays first, and its secret stays); never
-     replace them, or Apple sign-in on The Mantiqi stops.
-  6. Set `APPLE_SIGN_IN = true` in `config/site.ts`, widen "with your email or with Google" in `account.description`
-     and `access.freeBody` of the UI dictionaries, run the check, push, and sign in once with an Apple ID (also with
-     "Hide My Email"). Add an entry to `config/updates.ts`.
+- **Sign in with Apple** (set up for The Mantiqi on 24 November 2026 under the owner's Team ID `75M6B2GXZ2`; on for
+  The Nahwi's website since 19 December 2026, decisions 2026-12-19). The website uses The Mantiqi's Apple provider in
+  the shared Supabase project as it is: The Mantiqi's Services ID `com.themantiqi.web` (so Apple's screen names The
+  Mantiqi, as Google's does), its key and its secret, and the private-relay registration of `themantiqi.com`,
+  `login@themantiqi.com` and `info@themantiqi.com`, from which every mail to a reader comes. The Nahwi has no Services
+  ID, key or secret of its own, and needs none while that holds; nothing in its own Apple setup is needed for the
+  website. To check it: the project's `/auth/v1/authorize?provider=apple&redirect_to=https%3A%2F%2Fthenahwi.com%2Fen%2Faccount%2F`
+  answers 302 to appleid.apple.com with `client_id=com.themantiqi.web`; sign in once on `/en/account/` with an Apple
+  ID (also with "Hide My Email"). Still to do, for the iPhone app only, in the Apple Developer account and Supabase:
+  1. Identifiers → App IDs, if it is not there yet: an App ID `com.thenahwi.app` (the Android package's name, for one
+     name everywhere) with Sign in with Apple ticked, "Enable as a primary App ID" (and Associated Domains and Push for the app). Leave
+     the server-to-server notification endpoint empty (Supabase does not use it).
+  2. Supabase → Authentication → Sign In / Providers → Apple (The Mantiqi's provider in the shared project): add
+     `com.thenahwi.app` to its Client IDs after The Mantiqi's own (`com.themantiqi.web` stays first, and its secret
+     stays); never replace them, or Apple sign-in stops on both sites. Until then Supabase refuses the app's native
+     Apple sign-in (`lib/app-signin.ts`), which `e2e/app-ios.spec.ts` checks only against a stand-in.
+  Should The Nahwi ever want Apple's screen to name it, it needs a Services ID `com.thenahwi.web` of its own
+  (description "The Nahwi"), which the shared project cannot use beside The Mantiqi's: its one Apple provider signs in
+  on the web with the first of its Client IDs and the one secret made for it.
   Every six months (the date in the owner's calendar, a reminder a week before): make a new secret from the same
-  `.p8` file in Supabase's Apple provider and save it (The Mantiqi's renewal, in the shared project, serves both sites). A missed renewal makes every Apple sign-in fail with
-  `invalid_client` until the new secret is saved; the other ways to sign in keep working.
+  `.p8` file in Supabase's Apple provider and save it (The Mantiqi's renewal, in the shared project, serves both sites).
+  A missed renewal makes every Apple sign-in fail with `invalid_client` until the new secret is saved; the other ways
+  to sign in keep working; `APPLE_SIGN_IN = false` hides the button meanwhile.
 - **The iPhone app** (`store/ios/README.md` has every step): a Capacitor app that opens the site, built in Xcode on the
   owner's Mac (Xcode 26 or later) and sent to TestFlight and the App Store from there. Before the first build, in
   the shared Supabase project: the redirect URL `thenahwi://auth` (added on 18 December 2026) and the Client ID

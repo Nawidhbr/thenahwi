@@ -126,7 +126,8 @@ the app; Vercel's trailing-slash redirect leaves `/.well-known/` alone.
   that record.
 - Twice a week (Tuesday and Saturday), GitHub Actions `indexnow.yml` (`scripts/indexnow.mjs`) sends the sitemap to
   IndexNow; the key file is `public/<key>.txt`. Each engine is asked on its own (api.indexnow.org and Yandex): Bing has refused the key
-  (UserForbiddedToAccessSite) while Yandex accepts it; verifying the site in Bing Webmaster Tools should end that.
+  (UserForbiddedToAccessSite) while Yandex accepts it; verifying the site in Bing Webmaster Tools should end that. The
+  site is verified there by `public/BingSiteAuth.xml` (19 December 2026): keep that file.
 - Never hard-code the domain: use `SITE_URL` via `apps/web/src/config/site.ts`. The site lives at thenahwi.com
   only; www.thenahwi.com redirects there through the Vercel domain settings (not `vercel.json`, which would loop
   against them).

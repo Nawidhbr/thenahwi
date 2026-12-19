@@ -4,9 +4,10 @@ Accounts are optional; the browser stays the first place for progress. Payments 
 record. Gifts go through a Stripe Payment Link. The secret keys are only in Vercel and GitHub, never in the repo.
 
 **For The Nahwi only the accounts are on** (since 18 December 2026, in The Nahwi's own schema `nahwi` of The
-Mantiqi's Supabase project, below). The rest is The Mantiqi's system, copied whole and kept working in the tests; the
-dates below ("on since …") are The Mantiqi's unless they say otherwise. Here Apple sign-in is off (`config/site.ts`),
-the Paddle ids and prices in `config/pricing.json` are The Mantiqi's as placeholders, and no Stripe link is set.
+Mantiqi's Supabase project, below), with Sign in with Apple on the website since 19 December 2026. The rest is The
+Mantiqi's system, copied whole and kept working in the tests; the dates below ("on since …") are The Mantiqi's unless
+they say otherwise. Here the Paddle ids and prices in `config/pricing.json` are The Mantiqi's as placeholders, and no
+Stripe link is set.
 `docs/setup-new-site.md` says in which order to turn them on.
 
 ## Accounts (Supabase, EU, Frankfurt)
@@ -19,13 +20,13 @@ the Paddle ids and prices in `config/pricing.json` are The Mantiqi's as placehol
   (`lib/supabase-client.ts`), a plain request with `SCHEMA_HEADERS` (Accept-Profile, Content-Profile;
   `scripts/lesson-comments.ts`), the webhooks with the same headers; a request without them would reach The Mantiqi's
   tables. One account works on both sites: a new account gets a profile in both schemas, and progress, access, hearts,
-  codes, moderators and messages stay apart. The sign-in mails, Google's consent screen and the site URL are The
-  Mantiqi's. Deleting the account on either site deletes it on both, with everything kept for it on both; the account
+  codes, moderators and messages stay apart. The sign-in mails, Google's consent screen, Apple's sign-in screen and the
+  site URL are The Mantiqi's. Deleting the account on either site deletes it on both, with everything kept for it on both; the account
   page's confirmation (`account.deleteConfirm`), the delete page (`deleteAccount.shared`) and the privacy page
   (`privacy.accountShared`) say so, and "We have sent a mail" says that it comes from The Mantiqi (`account.sent`).
 - `/<locale>/account/` (noindex, not in the sitemap; `scripts/account-page.ts`) signs in with a mail (a link and a
-  6-digit code, so it works in the installed app too) or with Google (PKCE; both come back to the account page with
-  `?code=`). It offers save now, a password to set, sign out (progress stays on the device), download my data and
+  6-digit code, so it works in the installed app too) or with Google or Apple (PKCE; all come back to the account page
+  with `?code=`). It offers save now, a password to set, sign out (progress stays on the device), download my data and
   delete my account. It is laid out in Atlas (`atlas/account.css`, since 1 December 2026): a soft panel (what an account
   gives as a list under an ink rule, or the initial on an ink square and the address of who is signed in) beside the
   form, or the progress as two figures; each later part under an ink rule; square buttons, the main one blue, Google and
@@ -58,11 +59,16 @@ the Paddle ids and prices in `config/pricing.json` are The Mantiqi's as placehol
   (`lib/password.ts`, tested in `test/password.test.ts`); Supabase keeps only a hash (`privacy.accountPassword`). In
   Supabase the Email provider needs no change; its "Confirm signup" template must hold the code (`{{ .Token }}`),
   like the "Magic link" one, and the minimum password length there may be set to 8 to match.
-- Sign in with Apple (`APPLE_SIGN_IN` in `config/site.ts`, on since 24 November 2026): a "Continue with Apple" button
-  stands under Google's on the account page and in the subscribe window (the same PKCE flow, coming back with
-  `?code=`), the account page says "via Apple", and the privacy page adds what Apple passes on (`privacy.accountApple`:
-  only the address, or an Apple relay address; on the web Apple gives no name, so the initial comes from the address).
-  Setting it up, and the secret that must be renewed every six months: `docs/operations.md`, "Sign in with Apple".
+- Sign in with Apple (`APPLE_SIGN_IN` in `config/site.ts`; on The Nahwi since 19 December 2026, on The Mantiqi since
+  24 November 2026): a "Continue with Apple" button stands under Google's on the account page and in the subscribe
+  window (the same PKCE flow, coming back with `?code=`), the account page says "via Apple", and the privacy page adds
+  what Apple passes on (`privacy.accountApple`: only the address, or an Apple relay address; on the web Apple gives no
+  name, so the initial comes from the address, but the name The Mantiqi's iPhone app receives from Apple the first time
+  is kept on the shared account). The Nahwi's website uses The Mantiqi's Apple provider in the shared project with its
+  Services ID `com.themantiqi.web`, so Apple's screen names The Mantiqi, as Google's does (decisions 2026-12-19). The
+  button shows in the Android app too, as on The Mantiqi: the app is Chrome (a Trusted Web Activity), where Apple's
+  page opens and comes back like on the website. Setting it up, and the secret that must be renewed every six months
+  (The Mantiqi's renewal serves both sites): `docs/operations.md`, "Sign in with Apple".
 - An account can also write questions and remarks under the lessons (`docs/study.md`, "Inside a lesson"): table
   `comments`, read by a moderator before they appear; anyone can report a published one, and a moderator can block a
   writer (`comment_blocks`). They are in the data download (`export_my_data`), deleted with the account (the block
@@ -148,8 +154,9 @@ bridge is on the page (or with `?source=ios` for the session, to try it in a bro
   so it names thenahwi.com, not the Supabase project. Supabase sends the reader back to
   `thenahwi://auth?code=…`, which the page exchanges (PKCE). Apple signs in natively: the app gets Apple's identity
   token for the hashed nonce, and `signInWithIdToken` checks it; the name Apple gives the first time is kept as
-  `full_name`. In Supabase: `thenahwi://auth` among the redirect URLs, and `com.thenahwi.app` among the Apple
-  provider's Client IDs.
+  `full_name`. In Supabase: `thenahwi://auth` among the redirect URLs (added on 18 December 2026), and
+  `com.thenahwi.app` among the Apple provider's Client IDs, after The Mantiqi's own (still to add before the app
+  ships: until then Supabase refuses the app's Apple token).
 - **Buying** (`lib/app-store.ts`, `components/AppStoreDialog.astro`; on once RevenueCat's public key is set,
   `config/app-store.ts`): every `[data-subscribe]` opens the App Store window instead of Paddle's. The reader signs in
   first; RevenueCat is told the account's id (`appUserID`), shows Apple's price for the reader's country for the two
