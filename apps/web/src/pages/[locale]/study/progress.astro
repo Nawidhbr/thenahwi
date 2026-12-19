@@ -2,7 +2,7 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { localePaths, t } from "../../../i18n";
 import { MADRASAS } from "../../../config/madrasas";
-import { introLevel, pathBooks } from "../../../lib/course";
+import { introLevel, pathBooks, primerUnfinished } from "../../../lib/course";
 import { studyBooks } from "../../../lib/study-books";
 
 import StudyToday from "../../../components/StudyToday.astro";
@@ -98,7 +98,7 @@ const vars = {
                   <span class="muted progress-book-state" data-book-state></span>
                   <span class="progress-book-links">
                     <a data-book-next hidden>{O.continue} →</a>
-                    <a data-book-cert hidden href={`/${locale}/study/${b.id}/certificate/`}>{ui.certificate.link} →</a>
+                    {primerUnfinished(b.id) ? <span class="muted" data-book-cert hidden>{ui.primer.moreSoonShort}</span> : <a data-book-cert hidden href={`/${locale}/study/${b.id}/certificate/`}>{ui.certificate.link} →</a>}
                   </span>
                 </span>
               </li>

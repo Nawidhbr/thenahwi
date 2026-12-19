@@ -629,7 +629,7 @@ export function loadPrimerTranslations(primers: Primer[]): { translations: Recor
       const r = PrimerTranslation.safeParse(raw);
       if (!r.success) { errors.push(...r.error.issues.slice(0, 5).map((i) => `${name} ${i.path.join(".")}: ${i.message}`)); continue; }
       const t = r.data;
-      for (const id of Object.keys(t.parts)) if (!p.parts.some((x) => x.id === id)) errors.push(`${name}: unknown part "${id}"`);
+      for (const id of Object.keys(t.parts)) if (!p.parts.some((x) => x.id === id) && !p.soon.some((x) => x.id === id)) errors.push(`${name}: unknown part "${id}"`);
       const lessons = p.parts.flatMap((x) => x.lessons);
       let quizBehind = 0;
       for (const [n, tl] of Object.entries(t.lessons)) {

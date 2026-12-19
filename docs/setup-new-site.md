@@ -131,8 +131,10 @@ themselves once a part is on.
 13. **Social accounts.** The Mantiqi's (`SITE.social`); The Nahwi has none of its own.
 14. **News.** Gathered by The Mantiqi (`docs/news.md`); nothing to set up here.
 15. **Uptime.** On since 6 December 2026 (`.github/workflows/uptime.yml`, every three hours); since the shared Supabase project's address is in the code (18 December 2026), its auth health is checked too, as The Mantiqi's check does.
-16. **More content.** The books still in preparation on the paths, level 3 above all (al-Kāfiya, Sharḥ Jāmī,
-    al-Shāfiya, the Alfiyya; `docs/content.md`, "The paths and their books": a public-domain print first).
+16. **More content.** The books still in preparation on the paths, level 3 above all: al-Kāfiya is begun (19
+    December 2026: its opening, pp. 2–5 of the Jawāʾib print of 1302/1885, in 19 lessons; the rest, from the marfūʿ
+    nouns to the particle, is listed in `soon` of `primers/kafiya.json`), then Sharḥ Jāmī, al-Shāfiya and the Alfiyya
+    (`docs/content.md`, "The paths and their books": a public-domain print first).
     Translations follow in their own pass (`docs/i18n.md`), each language from its `GLOSSARY.md`.
 
 ## Shared with The Mantiqi

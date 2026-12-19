@@ -92,6 +92,8 @@ const languages = ["en", ...new Set(p.parts.flatMap((part) => part.lessons.flatM
     ))
   }
 
+  {p.soon.length > 0 && <p class="muted">{fmt(P.soonText, { parts: p.soon.map((x) => x.title).join(", ") })}</p>}
+
   <script is:inline src={textOpenScript}></script>
   <script is:inline src={copyTextScript}></script>
 </BaseLayout>

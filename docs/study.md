@@ -149,7 +149,9 @@ score.
   test, the way on and the conversation, the tikrār box, the list of lessons last. The notes (preview, access, lock)
   stand above the lesson; the lesson, its terms and what follows are `.lockable`, the list of lessons is not, so a locked
   lesson shows where it stands. The way on is a row: "Previous lesson" outlined, and "Next lesson: <name>" in blue,
-  shown once the test is passed (`data-gated`); after the last lesson, the card with the next book and the certificate.
+  shown once the test is passed (`data-gated`); after the last lesson, the card with the next book and the certificate
+(in a book put on the site in stages, after its last lesson so far, a card that says its next parts are in preparation,
+with the way back to the book and to the study page).
   The lesson's head card holds "Lesson n" with the book's science as its Arabic tag, the title, its Arabic in Kufi, the
   part and pages, the review and source lines, and under a hairline the text of the book itself, in the reader's face
   and large.
@@ -228,7 +230,10 @@ from all the book's lessons, answers shuffled, 20 right to pass (`EXAM_SIZE`, `E
 `exam-<book>` with the others, so it reaches the account). With the exam passed (`examPassed`) it shows the book, the path and level,
 the average score with its stars and today's date, with a field for the reader's name (not stored) and "Print or save
 as PDF" (print styles show only the certificate). Before that it shows how many lessons are passed. It says that it is
-a record of the reader's own study, not an ijāza, and how many lessons a teacher has reviewed. Book pages link to it,
+a record of the reader's own study, not an ijāza, and how many lessons a teacher has reviewed. A book put on the site in
+stages (a primer with parts in `soon`, al-Kāfiya) has neither exam nor certificate until it is whole: its certificate
+page only says so, its book page names the parts in preparation instead of linking the certificate, and the progress
+page shows "More lessons in preparation" where the certificate link would be (`primerUnfinished`, `lib/course.ts`). Book pages link to it,
 and so do the last lesson's card and al-Mabādiʾ's last "complete" page.
 
 ## Daily goal

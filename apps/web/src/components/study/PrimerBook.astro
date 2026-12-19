@@ -19,7 +19,9 @@ import levelIndexScript from "../../scripts/level-index.js?url";
  * al-Ājurrūmiyya, taught in our own lessons in the order of the book. The page shows the book, the edition followed and
  * its parts with their lessons. A level with several books (the Ottoman level 1: al-Amthila, Bināʾ, al-Maqṣūd) is shown
  * as level 1a, 1b, 1c, each book on its own page and card, so the page names only its own level. Until al-Mabādiʾ
- * (level 0) or the book before it is passed, the head says what opens it (scripts/level-index.js).
+ * (level 0) or the book before it is passed, the head says what opens it (scripts/level-index.js). A book put on the
+ * site in stages (al-Kāfiya) shows its parts still in preparation (`soon`) as quiet cards after its parts, and no
+ * certificate until it is whole.
  */
 
 interface Props { locale: string; p: Primer }
@@ -75,7 +77,7 @@ const subject = MADRASAS.flatMap((m) => m.levels.flatMap((lv) => levelCourses(lv
       <li><strong>{count}</strong> {fmt(P.lessons, { n: "" }).trim()}</li>
       <li><strong>{p.parts.length}</strong> {ui.home.factParts}</li>
       <li>{fmt(ui.term.reviewedCount, { n: String(reviewed), m: String(count) })}</li>
-      <li><a href={`${primerPath(locale, p.id)}certificate/`}>{ui.certificate.link} →</a></li>
+      {p.soon.length > 0 ? <li class="muted">{P.soonFact}</li> : <li><a href={`${primerPath(locale, p.id)}certificate/`}>{ui.certificate.link} →</a></li>}
     </ul>
   </header>
 
@@ -104,6 +106,16 @@ const subject = MADRASAS.flatMap((m) => m.levels.flatMap((lv) => levelCourses(lv
               </li>
             ))}
           </ol>
+        </section>
+      ))
+    }
+    {
+      p.soon.map((part, k) => (
+        <section class="card track-card track-soon" id={part.id}>
+          <p class="eyebrow">{part.transliteration} · {P.soon}</p>
+          <h2>{part.title}</h2>
+          {locale !== "ar" && <p class="ar track-ar" lang="ar">{part.arabic}</p>}
+          {k === 0 && <p class="muted">{P.soonLead}</p>}
         </section>
       ))
     }

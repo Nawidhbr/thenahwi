@@ -86,6 +86,8 @@ export const primerPath = bookPath;
 /** A primer whose original is given in full (a text page of its own), not only quoted in its lessons (`textEdition.selection`). */
 export const primerHasText = (p: Primer) => Boolean(p.textEdition && !p.textEdition.selection && p.parts.some((x) => x.lessons.some((l) => l.text.length > 0)));
 export const primerLessonPath = (locale: string, id: string, n: number) => `/${locale}/study/${id}/${n}/`;
+/** A primer put on the site in stages, with parts still in preparation (`soon`, al-Kāfiya): no certificate yet. */
+export const primerUnfinished = (id: string) => (primers().find((p) => p.id === id)?.soon.length ?? 0) > 0;
 
 /** The primer's lessons with their part, and the madrasa level a book stands on (for the pages). */
 export const placeOfBook = (id: string) => placeOf(id);

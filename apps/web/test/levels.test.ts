@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { levelNumber, needsOn, pathBooks, pathLevel, subOf, trackSteps } from "../src/lib/course";
+import { levelNumber, needsOn, pathBooks, pathLevel, primerUnfinished, primers, subOf, trackSteps } from "../src/lib/course";
 import { t } from "../src/i18n";
 import { INTRODUCTION, MADRASAS, levelCourses } from "../src/config/madrasas";
 
@@ -94,5 +94,24 @@ describe("the books in preparation", () => {
     const names = t("en").madrasa.soonBooks as Record<string, { title: string }>;
     const soon = MADRASAS.flatMap((m) => m.levels.flatMap((l) => (l.lanes ?? []).flatMap((x) => x.items.filter((i) => i.kind === "soon").map((i) => i.id))));
     expect(soon.filter((id) => !names[id]?.title)).toEqual([]);
+  });
+});
+
+// A book put on the site in stages (a primer's `soon`, al-Kāfiya since 19 December 2026): its parts still in preparation
+// come after its parts, under ids of their own, and while there are any it offers no exam and no certificate.
+describe("a book in stages", () => {
+  it("names its parts in preparation apart from its parts", () => {
+    for (const p of primers()) {
+      const ids = [...p.parts.map((x) => x.id), ...p.soon.map((x) => x.id)];
+      expect(new Set(ids).size).toBe(ids.length);
+    }
+  });
+  it("is unfinished while it has parts in preparation, and only then", () => {
+    for (const p of primers()) expect(primerUnfinished(p.id)).toBe(p.soon.length > 0);
+    expect(primerUnfinished("kafiya")).toBe(true);
+    expect(primerUnfinished("hidaya")).toBe(false);
+  });
+  it("stands on level 3 of the Indian and Ottoman paths", () => {
+    expect(pathLevel(t("en"), "kafiya")).toBe("Indian path · level 3 · Ottoman path · level 3");
   });
 });

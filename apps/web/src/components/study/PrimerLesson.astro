@@ -44,6 +44,8 @@ const lesson = all[i];
 const next = all[i + 1];
 const label = pathLevel(ui, p.id);
 const place = placeOfBook(p.id);
+// A book put on the site in stages (al-Kāfiya): after its last lesson so far, no "book done" and no certificate yet.
+const unfinished = p.soon.length > 0;
 // After the last lesson: the next primer of the same path, if there is one.
 const following = primers().find((x) => x.madrasa === p.madrasa && placeOfBook(x.id).a.includes(p.id));
 const hub = primerPath(locale, p.id);
@@ -189,14 +191,27 @@ const subject = MADRASAS.flatMap((m) => m.levels.flatMap((lv) => levelCourses(lv
         )
       }
 
-      <TermQuiz quiz={quiz} ask={lesson.ask} slug={`${p.id}-${lesson.n}`} locale={locale} intro={P.quizIntro} passed={next ? P.passed : fmt(P.bookDone, { book: p.title })} failed={P.failed} />
+      <TermQuiz quiz={quiz} ask={lesson.ask} slug={`${p.id}-${lesson.n}`} locale={locale} intro={P.quizIntro} passed={next ? P.passed : unfinished ? fmt(P.moreSoon, { book: p.title }) : fmt(P.bookDone, { book: p.title })} failed={P.failed} />
 
       <div class="lesson-pager">
         {prev && <a class="btn btn-outline lesson-prev" href={primerLessonPath(locale, p.id, prev.n)}><span class="arrow" aria-hidden="true">←</span> {ui.lesson.previous}</a>}
         {next && <a class="btn btn-main lesson-next" data-gated href={primerLessonPath(locale, p.id, next.n)}>{fmt(ui.lesson.nextLesson, { name: next.title })} <span class="arrow" aria-hidden="true">→</span></a>}
       </div>
       {
-        !next && (
+        !next && unfinished && (
+          <section class="card next lesson-done" data-gated>
+            <p class="u-m0">
+              <strong>{fmt(P.moreSoon, { book: p.title })}</strong>
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-red" href={hub}>{fmt(P.back, { book: p.title })}</a>
+              <a class="btn btn-outline" href={`/${locale}/study/`}>{ui.preview.levels}</a>
+            </div>
+          </section>
+        )
+      }
+      {
+        !next && !unfinished && (
           <section class="card next lesson-done" data-gated>
             <p class="u-m0">
               <strong>{fmt(P.bookDone, { book: p.title })}</strong>

@@ -17,7 +17,7 @@ import certificateScript from "../../../../scripts/certificate.js?url";
  * last lesson and the certificate stands the exam: 25 questions drawn from all the book's lessons, 20 right to pass
  * (lib/progress.js), kept as the score "exam-<book>".
  */
-interface Book { id: string; title: string; arabic: string; author: string; lessons: number; reviewed: number; pool: Exercise[] }
+interface Book { id: string; title: string; arabic: string; author: string; lessons: number; reviewed: number; pool: Exercise[]; unfinished?: boolean }
 
 export function getStaticPaths() {
   return LIVE_LOCALES.flatMap((locale) => {
@@ -29,7 +29,7 @@ export function getStaticPaths() {
         .map((p) => primerIn(p, locale))
         .map((p) => {
           const ls = primerLessons(p);
-          return { id: p.id, title: locale === "ar" ? p.arabicTitle : p.title, arabic: p.arabicTitle, author: locale === "ar" ? p.authorArabic ?? p.author : p.author, lessons: ls.length, reviewed: ls.filter((l) => getReview(`${p.id}-${l.n}`).status === "reviewed").length, pool: ls.flatMap((l) => l.quiz) };
+          return { id: p.id, title: locale === "ar" ? p.arabicTitle : p.title, arabic: p.arabicTitle, author: locale === "ar" ? p.authorArabic ?? p.author : p.author, lessons: ls.length, reviewed: ls.filter((l) => getReview(`${p.id}-${l.n}`).status === "reviewed").length, pool: ls.flatMap((l) => l.quiz), unfinished: p.soon.length > 0 };
         }),
       ...tracks().map((x) => {
         const name = bookName(x.book, locale);
@@ -50,6 +50,16 @@ const label = pathLevel(ui, b.id);
 
 <BaseLayout title={fmt(C.title, { book: b.title })} description={fmt(C.description, { book: b.title })} path={`/study/${b.id}/certificate/`} locale={locale} noindex>
   <p class="crumbs no-print"><a href={`/${locale}/study/`}>{ui.kb.nav.study}</a> / <a href={bookPath(locale, b.id)}>{b.title}</a> / {C.crumb}</p>
+
+  {/* A book put on the site in stages (a primer with parts in preparation): no exam and no certificate until it is whole. */}
+  {b.unfinished ? (
+  <section class="card certificate-locked">
+    <h1 class="certificate-locked-title">{fmt(C.title, { book: b.title })}</h1>
+    <p>{C.unfinished}</p>
+    <a class="btn btn-red" href={bookPath(locale, b.id)}>{fmt(C.back, { book: b.title })}</a>
+  </section>
+  ) : (
+  <Fragment>
 
   <section class="certificate" data-certificate data-book={b.id} data-score={C.score} hidden>
     <div class="certificate-frame">
@@ -92,4 +102,6 @@ const label = pathLevel(ui, b.id);
   </section>
 
   <script is:inline src={certificateScript}></script>
+  </Fragment>
+  )}
 </BaseLayout>

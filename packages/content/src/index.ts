@@ -180,6 +180,7 @@ export function primerIn(p: Primer, code = "en"): Primer {
         };
       }),
     })),
+    soon: p.soon.map((s) => ({ ...s, title: t.parts[s.id] ?? s.title })),
   };
 }
 

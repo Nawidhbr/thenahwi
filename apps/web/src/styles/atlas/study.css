@@ -230,6 +230,10 @@ html[lang="ar"] .lane-head .ar { display: none; }
 .track-ar { margin: 2px 0 12px; font-family: var(--font-kufi); font-size: 1.3rem; font-weight: 500; color: var(--muted); line-height: 1.7; }
 .track-card .muted { margin: 0 0 12px; }
 .track-path { margin-top: 12px; }
+/* A part of a book still in preparation (a primer's `soon`): a quiet dashed card, its names in the muted ink. */
+.track-soon { background: transparent; border-style: dashed; border-color: var(--line); }
+.track-soon :is(.eyebrow, h2, .track-ar) { color: var(--muted); }
+.track-soon .muted { margin: 0; }
 .track-full { margin: 12px 0 0; }
 html[data-level-locked] .track-path, html[data-level-locked] .track-full { display: none; }
 .primer-edition { margin-top: 18px; }

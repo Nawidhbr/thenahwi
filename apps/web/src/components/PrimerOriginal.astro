@@ -1,7 +1,10 @@
 ---
 /**
  * A passage of a primer's original: prose (al-Jurjānī's Persian) as one paragraph, or verse (the Sullam: lines
- * separated by new lines, hemistichs by " * ") as lines with their two halves side by side.
+ * separated by new lines, hemistichs by " * ") as lines with their two halves side by side. Prose that runs into verse
+ * and out of it (the two verses on the causes of the diptote in al-Kāfiya) is written line by line, the prose lines
+ * without " * ": each run of prose lines is a paragraph, each verse line two halves side by side, as in the ṭabaqāt
+ * (components/TabaqatParagraphs.astro).
  */
 interface Props {
   text: string;
@@ -9,11 +12,43 @@ interface Props {
 }
 const { text, lang } = Astro.props;
 const verse = text.includes(" * ");
-const lines = verse ? text.split("\n").map((l) => l.split(" * ")) : [];
+const all = text.split("\n");
+const mixed = verse && all.length > 1 && all.some((l) => l.trim() && !l.includes(" * "));
+const lines = verse && !mixed ? all.map((l) => l.split(" * ")) : [];
+const runs: ({ prose: string } | { verse: string[][] })[] = [];
+if (mixed) {
+  for (const line of all) {
+    const last = runs[runs.length - 1];
+    if (line.includes(" * ")) {
+      if (last && "verse" in last) last.verse.push(line.split(" * "));
+      else runs.push({ verse: [line.split(" * ")] });
+    } else if (line.trim()) {
+      if (last && "prose" in last) last.prose += ` ${line}`;
+      else runs.push({ prose: line });
+    }
+  }
+}
 ---
 
 {
-  verse ? (
+  mixed ? (
+    <div class="ar primer-original primer-mixed" lang={lang}>
+      {runs.map((r) =>
+        "prose" in r ? (
+          <p class="seg-ar">{r.prose}</p>
+        ) : (
+          <div class="primer-verses">
+            {r.verse.map(([a, b]) => (
+              <p class="primer-verse">
+                <span>{a}</span>
+                <span>{b}</span>
+              </p>
+            ))}
+          </div>
+        ),
+      )}
+    </div>
+  ) : verse ? (
     <div class="ar primer-original primer-verses" lang={lang}>
       {lines.map(([a, b]) => (
         <p class="primer-verse">

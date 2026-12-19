@@ -601,6 +601,12 @@ export const Primer = z.object({
   parts: z
     .array(z.object({ id: z.string().regex(/^[a-z-]+$/), title: z.string().min(1), arabic: z.string().min(1), transliteration: z.string().min(1), lessons: z.array(PrimerLesson).min(1) }))
     .min(1),
+  /**
+   * A book put on the site in stages (al-Kāfiya): its parts still in preparation, in the book's order after `parts`.
+   * Shown on the book's page and its text page as in preparation; while there are any, its last lesson says that more
+   * are coming and no certificate is offered. Empty for a book that is whole.
+   */
+  soon: z.array(z.object({ id: z.string().regex(/^[a-z-]+$/), title: z.string().min(1), arabic: z.string().min(1), transliteration: z.string().min(1) })).default([]),
 });
 export type Primer = z.infer<typeof Primer>;
 

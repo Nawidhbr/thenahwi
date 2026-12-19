@@ -22,8 +22,11 @@ Everything is a draft until a teacher has reviewed it (the About page says so on
 | 12 | `marah` | Marāḥ al-arwāḥ | Aḥmad b. ʿAlī b. Masʿūd (7th/13th c.) | ar | ṣarf | intermediate | ottoman |
 | 13 | `izhar` | Iẓhār al-asrār | al-Birgivī | ar | naḥw | intermediate | ottoman |
 | 14 | `hidaya` | Hidāyat al-naḥw | attributed (Sirāj al-Dīn ʿUthmān al-Awadhī?) | ar | naḥw | intermediate | indian |
+| 15 | `kafiya` | al-Kāfiya | Ibn al-Ḥājib (d. 646/1249) | ar | naḥw | advanced | indian (and ottoman) |
 
-The advanced books (al-Kāfiya, al-Shāfiya, al-Fawāʾid al-Ḍiyāʾiyya of Jāmī, the Alfiyya) come later.
+The advanced books come in stages, a part at a time (`soon` in the primer, `docs/content.md`): al-Kāfiya first (since
+19 December 2026: pp. 2–5 of the Jawāʾib print, 19 lessons; notes in `primers/notes/kafiya.md`), then al-Shāfiya,
+al-Fawāʾid al-Ḍiyāʾiyya of Jāmī and the Alfiyya.
 
 ## Where the work goes
 
