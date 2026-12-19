@@ -26,11 +26,19 @@ const BATCH = 100;
 let failed = false;
 for (const engine of ENGINES) {
   for (let i = 0; i < urls.length; i += BATCH) {
-    const r = await fetch(engine, {
-      method: "POST",
-      headers: { "content-type": "application/json; charset=utf-8" },
-      body: JSON.stringify({ host, key: KEY, keyLocation: `${SITE}/${KEY}.txt`, urlList: urls.slice(i, i + BATCH) }),
-    });
+    let r;
+    try {
+      r = await fetch(engine, {
+        method: "POST",
+        headers: { "content-type": "application/json; charset=utf-8" },
+        body: JSON.stringify({ host, key: KEY, keyLocation: `${SITE}/${KEY}.txt`, urlList: urls.slice(i, i + BATCH) }),
+      });
+    } catch (err) {
+      // An engine that drops the connection after many batches (yandex.com did, 19 December 2026: "other side closed")
+      // is throttling, like a 429: stop asking it this run, keep what it took, and go on to the next engine.
+      console.log(`IndexNow ${new URL(engine).host}: connection lost after ${i} URLs (${err.cause?.code ?? err.message}), stopped this run`);
+      break;
+    }
     console.log(`IndexNow ${new URL(engine).host}: URLs ${i + 1}–${Math.min(urls.length, i + BATCH)}, answer ${r.status}`);
     // 403: this engine has not accepted the key (yet); the next engine is still asked.
     if (r.status === 403) { console.log(`IndexNow ${new URL(engine).host}: key not accepted, skipped this run`); break; }
