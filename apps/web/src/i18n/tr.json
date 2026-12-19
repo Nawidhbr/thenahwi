@@ -243,7 +243,7 @@
     "heartsAccount": "Hesabınız varsa kalpleriniz onunla da saklanır, böylece her cihazda aynıdır; Paddle'dan satın alınan bir doldurma oraya yazılır.",
     "accountTitle": "Giriş yaparsanız",
     "account": "E-posta adresinizle ya da Google ile giriş yaptığınızda hesabınız e-posta adresinizi, sınav puanlarınızı, gördüğünüz adımları ve seçtiğiniz medrese yolunu saklar; böylece başka bir cihazda devam edebilirsiniz. Google ile giriş yaparsanız Google bize adınızı ve profil fotoğrafınızın adresini de verir; bundan fazlasını istemeyiz. Hesap, Avrupa Birliği'nde (Frankfurt) Supabase'te tutulur; Supabase güvenlik için bir süre girişlerin kaydını da (zaman ve IP adresi) saklar. Giriş e-postaları Resend ile gönderilir. Oturumunuz çerezde değil, tarayıcınızın yerel deposunda durur. Hesap sayfanızda hakkınızda saklanan her şeyi indirebilir ya da hesabınızı silebilirsiniz; hesap, içindeki her şeyle birlikte hemen silinir.",
-    "accountShared": "İki site için tek hesap: The Nahwi, The Mantiqi'nin ({parentSite}) bir sitesidir ve iki site hesaplarını paylaşır. Sitelerden birinde açılan hesap diğerinde de aynı hesaptır ve aynı Supabase projesinde bir kez saklanır; her sitenin onun için sakladıkları (ilerleme, erişim, kalpler ve mesajlar) ayrı tutulur ve hiçbir site ötekinin verisini göstermez. Bu yüzden giriş e-postalarında ve Google'ın giriş ekranında The Mantiqi adı geçer. Hesabınızı sitelerden birinde silmek, iki sitede onun için saklanan her şeyle birlikte hesabı iki sitede de siler.",
+    "accountShared": "İki site için tek hesap: The Nahwi, The Mantiqi'nin ({parentSite}) bir sitesidir ve iki site hesaplarını paylaşır. Sitelerden birinde açılan hesap diğerinde de aynı hesaptır ve aynı Supabase projesinde bir kez saklanır; her sitenin onun için sakladıkları (ilerleme, kalpler ve mesajlar) ayrı tutulur ve hiçbir site ötekinin verisini göstermez. Bu yüzden giriş e-postalarında ve Google'ın giriş ekranında The Mantiqi adı geçer. Tam erişim bunun istisnasıdır: tek abonelik iki siteyi de kapsar ve hangi sitede satın alınmış olursa olsun The Mantiqi'de saklanır; bu yüzden The Nahwi, hesabınızın tam erişimi olup olmadığını, ne zamana kadar olduğunu ve aboneliğinizi yönetme bağlantılarını The Mantiqi'den okur. Hesabınızı sitelerden birinde silmek, iki sitede onun için saklanan her şeyle birlikte hesabı iki sitede de siler.",
     "accountApple": "Apple ile giriş yaparsanız Apple'ın giriş ekranında The Mantiqi adı geçer, çünkü iki site hesaplarını paylaşır. Bu sitede Apple bize yalnızca e-posta adresinizi verir; adresinizi gizlemeyi seçerseniz e-postalarımızı size ileten bir Apple adresi verir. Adınızı iletmez. Apple adınızı yalnızca The Mantiqi'nin iPhone uygulamasına, orada ilk kez giriş yaptığınızda verir; ortak hesap da onu saklar.",
     "deleteLink": "Hesabınızı adım adım nasıl silersiniz, neler silinir ve neler saklanır: {link}.",
     "deleteLinkText": "Hesabınızı silin",
@@ -256,7 +256,7 @@
     "paymentsTitle": "Ödeme yaparsanız",
     "payments": "Tam erişimi, kayıtlı satıcı (merchant of record) olarak Paddle satar ve Paddle'ın kendi gizlilik politikası geçerlidir: ödeme bilgilerinizi, fatura adresinizi ve makbuzlarınızı Paddle işler; kart numaranızı hiçbir zaman görmeyiz. Paddle'ın panelinde bir satıcının ihtiyaç duyduğunu görürüz: e-posta adresiniz, ülkeniz ve ödemeleriniz gibi. Ülkenizin fiyatını göstermek için fiyatlar sayfası ve abonelik penceresi Paddle'ın betiğini Paddle'ın sunucularından yükler; bu sunucular IP adresinizi görür. Hesabınız yalnızca tam erişimin gerektirdiğini saklar: aboneliğinizin numarası, durumu ve tarihleri, ayrıca Paddle'ın aboneliği iptal etme veya ödeme yöntemini değiştirme bağlantıları. Hesabınızı silerseniz bunlar bizim tarafımızdan silinir; Paddle ödeme kayıtlarını yasanın gerektirdiği süre boyunca saklar.",
     "appStore": "iPhone uygulamasında tam erişim Apple üzerinden satın alınır. Bu satın almaları bizim için yürüten RevenueCat, hesabınızın numarasını (adınız ya da adresiniz değil, rastgele bir kimlik) ve neyi satın aldığınızı alır; ödemeyi Apple yürütür ve ödeme bilgilerinizi biz hiçbir zaman görmeyiz. Hesabınız, web sitesindeki bir abonelikte olduğu gibi aynı şeyleri saklar: numarasını, durumunu ve tarihlerini, bir de Apple'ın yönetme bağlantısını.",
-    "gifts": "Destek düğmesiyle verilen bir hediye, Stripe'ın kendi sayfasında ve Stripe'ın gizlilik politikasına göre ödenir; sitenin kendisi bundan hiçbir şey saklamaz."
+    "gifts": "Destek düğmesiyle verilen bir hediye, iki sitenin paylaştığı, The Mantiqi'nin Stripe'taki kendi sayfasında ve Stripe'ın gizlilik politikasına göre ödenir; sitenin kendisi bundan hiçbir şey saklamaz."
   },
   "account": {
     "link": "Hesap",
@@ -408,7 +408,8 @@
           "Her medrese yolu: Hint, Osmanlı ve Kuzey Afrika",
           "İlk kitaplardan Kafiye'ye ve Elfiyye'ye kadar her kitap ve seviye",
           "Geçtiğiniz her şeyde tikrar",
-          "Eklendikçe yeni kitaplar ve dersler"
+          "Eklendikçe yeni kitaplar ve dersler",
+          "The Mantiqi de: tek abonelik iki siteyi de açar"
         ],
         "cta": "Abone ol",
         "soon": "Yakında",
@@ -444,6 +445,10 @@
       [
         "İçerik kontrol ediliyor mu?",
         "Bütün açıklamalar, Arapça dil bilgisinde yetkin bir hoca inceleyene kadar taslaktır; her ders incelenip incelenmediğini belirtir."
+      ],
+      [
+        "Tam erişim The Mantiqi'yi de açar mı?",
+        "Evet. The Nahwi, medresenin mantığını aynı şekilde öğreten The Mantiqi'nin bir sitesidir ve tek abonelik iki siteyi de aynı hesapla açar: sitelerden birinde satın alınan tam erişim ikisinde de geçerlidir."
       ]
     ],
     "terms": "Kullanım koşulları",
@@ -468,6 +473,7 @@
       "Testleri ve tikrarıyla her kitap ve seviye",
       "Eklendikçe yeni kitaplar ve dersler"
     ],
+    "bothSites": "The Nahwi ve The Mantiqi için tek abonelik: tam erişim, aynı hesapla iki siteyi de açar.",
     "fine": "İstediğiniz zaman iptal edin. Fiyatlara KDV dahildir. Bankanız talimatı 31-12-9999 tarihine kadar geçerli gösterebilir: bu yalnızca iptal edene kadar demektir.",
     "close": "Kapat",
     "planLegend": "Nasıl ödeyeceğinizi seçin",
@@ -492,7 +498,7 @@
     "title": "Medresenin dil bilgisinin herkesin ulaşabileceği yerde kalmasına yardım edin",
     "body": "The Nahwi'yi tek bir kişi, dersleri kontrol eden bir hocayla birlikte hazırlıyor. Ansiklopedi herkese ücretsiz kalır; desteğiniz yeni kitapları, çevirileri ve hocanın vaktini karşılar.",
     "donateTitle": "Bağış yapın",
-    "donateBody": "Seçtiğiniz herhangi bir tutar, bir kez.",
+    "donateBody": "Seçtiğiniz herhangi bir tutar, bir kez, The Mantiqi'nin Stripe'taki sayfasında: The Nahwi, The Mantiqi'nin bir sitesidir.",
     "donateCta": "Bağış yap",
     "thanks": "Cezakumullahu hayran — Allah sizi hayırla mükafatlandırsın.",
     "close": "Kapat",
@@ -520,11 +526,11 @@
         ],
         [
           "Tam erişim",
-          "Ücretli bir abonelik olan tam erişim her yolu, kitabı ve seviyeyi açar. Bir medrese ya da öğretmen bir sınıf için erişim satın alabilir. Tam erişim aylık ya da yıllık bir aboneliktir ve siz iptal edene kadar yenilenir. 25 Kasım 2026'dan önce satın alınan ömür boyu erişim, site çalıştığı sürece geçerli kalır; geleceği garanti edemeyiz, ama siteyi sürdürmek ve size destek olmak için elimizden geleni yaparız."
+          "Ücretli bir abonelik olan tam erişim her yolu, kitabı ve seviyeyi açar. Bir medrese ya da öğretmen bir sınıf için erişim satın alabilir. Tam erişim aylık ya da yıllık bir aboneliktir ve siz iptal edene kadar yenilenir. 25 Kasım 2026'dan önce satın alınan ömür boyu erişim, site çalıştığı sürece geçerli kalır; geleceği garanti edemeyiz, ama siteyi sürdürmek ve size destek olmak için elimizden geleni yaparız. Tek abonelik, The Nahwi'yi ve onun bağlı olduğu The Mantiqi'yi kapsar: sitelerden birinde satın alınan tam erişim, aynı hesap için ikisini de açar."
         ],
         [
           "Ödeme",
-          "Sipariş sürecimiz çevrimiçi satıcımız Paddle.com tarafından yürütülür. Paddle.com tüm siparişlerimizin Merchant of Record'udur. Paddle tüm müşteri sorularını yanıtlar, iadeleri ve geri ödemeleri yürütür. Fiyatlara KDV ya da satış vergisi dahildir ve ülkeye göre değişebilir. Abonelik, siz iptal edene kadar her dönemin sonunda yenilenir."
+          "Sipariş sürecimiz çevrimiçi satıcımız Paddle.com tarafından yürütülür. Paddle.com tüm siparişlerimizin Merchant of Record'udur. Paddle tüm müşteri sorularını yanıtlar, iadeleri ve geri ödemeleri yürütür. Fiyatlara KDV ya da satış vergisi dahildir ve ülkeye göre değişebilir. Abonelik, siz iptal edene kadar her dönemin sonunda yenilenir. İki sitenin tam erişimi The Mantiqi üzerinden satılır; bu yüzden ödeme sayfasında ve Paddle'dan gelen makbuzunuzda The Mantiqi adı geçebilir."
         ],
         [
           "İptal ve iade",

@@ -4,6 +4,7 @@
 import { supabase } from "../lib/supabase-client";
 import { oauthSignIn } from "../lib/app-signin";
 import { forgetSync, sync } from "../lib/account-sync";
+import { readLicences } from "../lib/licences";
 import { emailSignin, setPassword } from "../lib/email-signin";
 import type { Session } from "@supabase/supabase-js";
 
@@ -195,11 +196,12 @@ export function start() {
     showPlan().catch((e) => report(e, "account plan"));
   };
   // Full access (config/pricing.ts): the newest licence, with Paddle's links to cancel or change the payment method.
+  // The Nahwi's own and The Mantiqi's, since one subscription covers both sites (lib/licences.ts).
   const showPlan = async () => {
-    const { data, error } = await supabase.from("licences").select("starts_at, ends_at, manage_url, update_url").order("ends_at", { ascending: false, nullsFirst: true });
+    const { data, error } = await readLicences();
     if (error) return;
     const now = Date.now();
-    const live = ((data as { starts_at: string; ends_at: string | null; manage_url: string | null; update_url: string | null }[]) || []).find((r) => Date.parse(r.starts_at) <= now && (r.ends_at == null || Date.parse(r.ends_at) > now));
+    const live = (data || []).find((r) => Date.parse(r.starts_at) <= now && (r.ends_at == null || Date.parse(r.ends_at) > now));
     const plan = $("[data-plan]");
     const link = (sel: string, url: string | null) => { const a = $<HTMLAnchorElement>(sel); a.hidden = !url; if (url) a.href = url; };
     $("[data-plan-upgrade]").hidden = !!live;

@@ -12,7 +12,8 @@ and correct `docs/operations.md` when it is done.
 social accounts and news, so steps 3 (mailboxes), 13 (social accounts) and 14 (news) are done by that choice. The
 accounts are shared too (decisions 2026-12-18): The Nahwi uses The Mantiqi's Supabase project, with its data in its
 own schema `nahwi`, so the sign-in mails (step 7), Google's sign-in (step 8) and Apple's on the website (step 11) are
-The Mantiqi's. The payments of steps 9–11 may be shared as well: decide that before setting them up.
+The Mantiqi's. The payments are shared too (decisions 2026-12-19): one subscription for both sites, sold through The
+Mantiqi's Paddle account at its prices (step 9), and gifts through The Mantiqi's Stripe link (step 10, done).
 
 **Done (26 November 2026):** step 2 (the repository `Nawidhbr/thenahwi`), step 4 (the Vercel project `thenahwi` in
 nawidhbr's projects, root `./`, `SITE_URL` and `INDEXING=on`), the domain part of step 3 (thenahwi.com at Yourname:
@@ -26,13 +27,12 @@ Analytics → Enable).
 
 | Part | Off by | Turned on by |
 | --- | --- | --- |
-| Paywall and checkout | `PAYWALL`, `CHECKOUT` not set in Vercel; the Paddle ids in `config/pricing.json` are placeholders (`pri_replace_…`), the amounts The Mantiqi's | step 9 |
-| The gift window | `SUPPORT.donateUrl` empty | step 10 |
+| Paywall and checkout | `PAYWALL`, `CHECKOUT` not set in Vercel, until Paddle has approved thenahwi.com as a website of The Mantiqi's account; `config/pricing.json` already holds The Mantiqi's real prices, Paddle ids and client token (one subscription for both sites) | step 9 |
 | The iPhone app's purchases | `revenueCatKey` and `appStoreId` empty in `config/app.ts` | step 11 |
 | Sign in with Apple in the iPhone app | `com.thenahwi.app` not yet among the Client IDs of the shared project's Apple provider (the website's Apple sign-in is on) | step 11 |
 | The teacher on the About page, reviews | `TEACHER = null` in `config/about.ts`; `reviews.json` empty | step 1 |
 
-On since then: Sign in with Apple on the website (19 December 2026: `APPLE_SIGN_IN = true`, with The Mantiqi's Services
+On since then: the gift button (19 December 2026: The Mantiqi's Stripe link, step 10), Sign in with Apple on the website (19 December 2026: `APPLE_SIGN_IN = true`, with The Mantiqi's Services
 ID in the shared Supabase project, step 11), accounts (18 December 2026: the schema `nahwi` in The Mantiqi's Supabase project, step 6, owner a moderator; `SUPABASE_SERVICE_ROLE_KEY` in Vercel is still to be set by the owner before payments), the uptime check (6 December 2026; it skips the accounts while Supabase is not set up) and the eight
 languages besides English (27 November). The e2e tests of the parts still off are skipped while they are off (`e2e/flags.ts`), not deleted: they run again by
 themselves once a part is on.
@@ -45,7 +45,7 @@ themselves once a part is on.
    and enter only the reviews actually given (`docs/content.md`, "Reviews").
 2. **The repository.** Make an empty private repository `Nawidhbr/thenahwi` on GitHub (no README, no licence), then
    push the local `main` there, once the owner says so. Add the repository secrets later as the steps need them
-   (`PADDLE_API_KEY` at step 9, `OPENALEX_KEY` at step 14).
+   (`OPENALEX_KEY` at step 14; no `PADDLE_API_KEY`: the prices are The Mantiqi's, step 9).
 3. **Domain and mail.** Register `thenahwi.com` (and, if wanted, `thesarfi.com`, only to redirect to
    `https://thenahwi.com/en/`: a redirect at the registrar or a second domain in Vercel). No mailbox on the domain is
    needed: the contact address is The Mantiqi's `info@themantiqi.com`, and the sign-in mails are The Mantiqi's (step 6).
@@ -77,16 +77,33 @@ themselves once a part is on.
    Mantiqi's (its SMTP and templates in the shared Supabase project, step 6): nothing to set up for them here.
 8. **Sign in with Google.** Done by step 6: the shared project's Google provider is The Mantiqi's, and it sends the
    reader back to thenahwi.com (a redirect URL of the project). Google's consent screen names The Mantiqi.
-9. **Paddle (subscriptions).** Have thenahwi.com approved for checkout (a new website in the existing Paddle account,
-   or a new account; Paddle checks the site, its prices page, terms, refund and privacy pages, which are all there).
-   Decide the prices and plans (`config/pricing.json` now holds The Mantiqi's €24 a month or €240 a year as
-   placeholders; also the question whether one subscription covers both sites), set `PADDLE_API_KEY` as a repository
-   secret and run `paddle-prices.yml` by hand to make the products and prices, then copy their ids into
-   `config/pricing.json`. The webhook destination `https://thenahwi.com/api/paddle/` with its secret as
-   `PADDLE_WEBHOOK_SECRET` in Vercel. Test with `npm run check:payments`, then set `PAYWALL=on` and `CHECKOUT=on` in
-   Vercel (`docs/accounts-payments.md`).
-10. **Gifts.** A Stripe Payment Link with a free amount for The Nahwi; its address in `SUPPORT.donateUrl` of
-    `config/site.ts` (or `DONATE_URL` in Vercel). The gift button and the window then show themselves.
+9. **Paddle (subscriptions): one subscription for both sites** (decisions 2026-12-19). The Nahwi has no Paddle
+   products, prices, webhook or API key of its own: it sells The Mantiqi's subscription (€12 a month or €120 a year,
+   with The Mantiqi's country prices) through The Mantiqi's Paddle account, and The Mantiqi's webhook writes every
+   purchase into The Mantiqi's licences, which The Nahwi reads (`docs/accounts-payments.md`, "One subscription for both
+   sites"). Done on 19 December 2026: The Mantiqi's price ids, amounts and public client token in
+   `config/pricing.json` (marked `writtenBy: "themantiqi"`; `paddle-prices.yml` runs by hand only and writes nothing
+   here), the checkout's `custom_data.site` "nahwi", the function `nahwi.mantiqi_licences()`
+   (`supabase/nahwi-migrations/20261219120000_mantiqi_licences.sql`), and the texts (prices page, subscribe window,
+   terms, privacy page). Still to do, in this order:
+   1. Run `supabase/nahwi-migrations/20261219120000_mantiqi_licences.sql` in the shared project's SQL Editor (or the
+      whole `nahwi-schema.sql` again: the same). Until then The Nahwi reads only its own licences.
+   2. In The Mantiqi's Paddle account, have **thenahwi.com approved as a website** (Paddle → Checkout → Website
+      approval; Paddle checks the site, its prices page, terms, refund and privacy pages, which are all there). Do
+      **not** add `https://thenahwi.com/api/paddle/` as a notification destination: The Mantiqi's webhook handles every
+      sale, and a second destination would write each one twice.
+   3. Check that `SUPABASE_SERVICE_ROLE_KEY` is set in The Mantiqi's Vercel (its webhook writes The Nahwi's hearts
+      refills into `nahwi.profiles` too); The Nahwi's Vercel needs no Paddle variable.
+   4. Run `npm run check:payments` locally, then set **`PAYWALL=on` and `CHECKOUT=on` in The Nahwi's Vercel**
+      (production) and redeploy. Make one real test payment on thenahwi.com and check that the licence appears on both
+      sites' account pages, then cancel or refund it (`docs/operations.md`, "Turning payments on").
+   5. Add an entry to `config/updates.ts` here and in The Mantiqi ("one subscription for both sites") once it is on.
+   The Android app still offers no purchase (Google Play allows none outside its own billing), and the iPhone app
+   sells nothing until step 11; there, decide first where its purchases go (`docs/accounts-payments.md`).
+10. **Gifts.** Done on 19 December 2026 (decisions 2026-12-19): The Mantiqi's own Stripe Payment Link
+    (`https://buy.stripe.com/6oU8wOdkGg2g1rAe6x2VG00`) is the default of `SUPPORT.donateUrl` in `config/site.ts`
+    (`DONATE_URL` in Vercel may override it). The Support button and window show on the website, never in the apps;
+    the window and the privacy page say that the gift is paid on The Mantiqi's page at Stripe.
 11. **Apple.** The owner's Apple Developer Program covers this site too (team `75M6B2GXZ2`, already in
     `config/app.ts` and `public/.well-known/apple-app-site-association`). **The website's sign-in is done (19 December
     2026; decisions 2026-12-19):** like Google's (step 8), it uses The Mantiqi's Apple provider in the shared Supabase
@@ -120,7 +137,8 @@ themselves once a part is on.
 
 ## Shared with The Mantiqi
 
-- The owner's GitHub account, Apple Developer team and (if chosen) Paddle account.
+- The owner's GitHub account, Apple Developer team, The Mantiqi's Paddle account (one subscription for both sites,
+  decisions 2026-12-19) and The Mantiqi's Stripe gift link.
 - The Supabase project, with The Nahwi's data in the schema `nahwi` and one account for both sites (decisions
   2026-12-18): a change to its auth settings (site URL, mail templates, SMTP, providers) changes both sites, and
   nothing in this repository may change The Mantiqi's schema `public`.

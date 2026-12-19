@@ -16,6 +16,7 @@ export interface Update {
 }
 
 export const UPDATES: Update[] = [
+  { date: "2026-12-19", kind: "feature", title: "Support The Nahwi", body: "A Support button now stands at the top of every page: give a gift of any amount, once, on The Mantiqi's page at Stripe, toward new books, translations and the teacher's time. The encyclopedia stays free for everyone." },
   { date: "2026-12-19", kind: "feature", title: "Sign in with Apple", body: "Besides your email and Google, you can now sign in with your Apple Account, and hide your address behind Apple's if you like. Apple's screen names The Mantiqi, since the two sites share one account.", href: "/account/" },
   { date: "2026-12-18", kind: "feature", title: "The Nahwi on Google Play", body: "The Nahwi is now an app for Android phones and tablets on Google Play. It opens the site itself, so it has the same lessons and works offline as the site does, and you sign in with the same account as on the website. The Google Play button is at the foot of every page.", href: "/" },
   { date: "2026-12-18", kind: "feature", title: "Rules for questions and remarks", body: "The terms of service now set the rules for the messages under the lessons: write about the lesson, with courtesy; abusive messages are removed and their writers blocked. The form links to them beside the send button.", href: "/terms-of-service/#questions-and-remarks" },

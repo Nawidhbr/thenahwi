@@ -8,7 +8,10 @@ import { APPLE_SIGN_IN } from "../config/site";
  * "monthly", the plan to preselect) opens it instead of going to the pricing page. In one window the reader picks a
  * plan (with their own country's price), signs in if needed (Google, Apple, a mailed code or a password) and goes on to Paddle's
  * checkout; a Google sign-in comes back to the same page with ?subscribe=<plan> and carries on. The heavy part
- * (scripts/subscribe.ts, with Supabase and Paddle.js) loads only when the window opens.
+ * (scripts/subscribe.ts, with Supabase and Paddle.js) loads only when the window opens. The last perk says that one
+ * subscription also opens The Mantiqi (decisions 2026-12-19), kept out of subscribe.perks, which the App Store window
+ * shares: what this site's iPhone app would sell through its own RevenueCat project is kept in nahwi.licences, which
+ * The Mantiqi does not read (docs/accounts-payments.md).
  */
 interface Props { locale: string }
 const { locale } = Astro.props;
@@ -32,7 +35,7 @@ const privacyLink = `<a href="/${locale}/privacy/">${A.privacyLink}</a>`;
     <div class="sub-panel">
       <p class="kicker">{S.kicker}</p>
       <h2 id="sub-title">{S.title}</h2>
-      <ul class="account-perks">{(S.perks as string[]).map((p) => <li>{p}</li>)}</ul>
+      <ul class="account-perks">{(S.perks as string[]).map((p) => <li>{p}</li>)}<li data-both-sites>{S.bothSites}</li></ul>
       <p class="sub-fine">{S.fine}</p>
     </div>
     <div class="sub-main">

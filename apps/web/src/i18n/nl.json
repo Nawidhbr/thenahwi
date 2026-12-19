@@ -243,7 +243,7 @@
     "heartsAccount": "Met een account worden je hartjes ook daarbij bewaard, zodat ze op elk apparaat gelijk zijn; een bijvulling die je bij Paddle koopt, wordt daar genoteerd.",
     "accountTitle": "Als je inlogt",
     "account": "Als je inlogt, met je e-mailadres of met Google, bewaart je account je e-mailadres, de scores van je toetsen, de stappen die je zag en het madrasapad dat je koos, zodat je op een ander apparaat verder kunt. Log je in met Google, dan geeft Google ons ook je naam en het adres van je profielfoto; meer vragen we niet. Het account staat bij Supabase in de Europese Unie (Frankfurt), dat voor de veiligheid ook een tijd een logboek van inlogpogingen bijhoudt (tijdstip en IP-adres); de inlogmails gaan via Resend. Je sessie staat in de lokale opslag van je browser, niet in een cookie. Op je accountpagina kun je alles downloaden wat over je is opgeslagen, of je account verwijderen; dan verdwijnt het met alles erin meteen.",
-    "accountShared": "Eén account voor beide sites: The Nahwi is een site van The Mantiqi ({parentSite}), en de twee delen hun accounts. Een account dat je op de ene site maakt, is hetzelfde account op de andere, één keer bewaard in hetzelfde Supabase-project; wat elke site ervoor bewaart (voortgang, toegang, hartjes en berichten) blijft gescheiden, en geen van beide sites toont dat van de ander. Daarom noemen de inlogmails en het inlogscherm van Google The Mantiqi. Verwijder je je account op een van beide sites, dan verdwijnt het op beide, met alles wat er op beide voor bewaard wordt.",
+    "accountShared": "Eén account voor beide sites: The Nahwi is een site van The Mantiqi ({parentSite}), en de twee delen hun accounts. Een account dat je op de ene site maakt, is hetzelfde account op de andere, één keer bewaard in hetzelfde Supabase-project; wat elke site ervoor bewaart (voortgang, hartjes en berichten) blijft gescheiden, en geen van beide sites toont dat van de ander. Daarom noemen de inlogmails en het inlogscherm van Google The Mantiqi. Volledige toegang is de uitzondering: één abonnement geldt voor beide sites en wordt bij The Mantiqi bewaard, op welke site je het ook kocht, dus The Nahwi leest bij The Mantiqi of je account volledige toegang heeft, tot wanneer, en de links om je abonnement te beheren. Verwijder je je account op een van beide sites, dan verdwijnt het op beide, met alles wat er op beide voor bewaard wordt.",
     "accountApple": "Log je in met Apple, dan noemt het inlogscherm van Apple The Mantiqi, omdat de twee sites hun accounts delen. Op deze website geeft Apple ons alleen je e-mailadres, of, als je ervoor kiest het te verbergen, een adres van Apple dat onze mails naar je doorstuurt; je naam geeft Apple niet door. Alleen de iPhone-app van The Mantiqi krijgt je naam van Apple, de eerste keer dat je daar inlogt, en het gedeelde account bewaart die dan.",
     "deleteLink": "Hoe je je account stap voor stap verwijdert, en wat er wordt verwijderd en bewaard: {link}.",
     "deleteLinkText": "Je account verwijderen",
@@ -256,7 +256,7 @@
     "paymentsTitle": "Als je betaalt",
     "payments": "Volledige toegang wordt verkocht door Paddle, de merchant of record, onder Paddles eigen privacybeleid: Paddle verwerkt je betaalgegevens, factuuradres en bonnen, en wij zien je kaartnummer nooit; in het dashboard van Paddle zien wij wat een verkoper nodig heeft, zoals je e-mailadres, je land en je betalingen. Om de prijs voor jouw land te tonen, laden de prijspagina en het abonneervenster het script van Paddle vanaf de servers van Paddle, die je IP-adres zien. Je account bewaart alleen wat volledige toegang nodig heeft: het nummer van je abonnement, de status en de data, en de links van Paddle om het op te zeggen of je betaalwijze te wijzigen. Verwijder je je account, dan verdwijnt dit aan onze kant; Paddle bewaart zijn betalingsgegevens zo lang als de wet vereist.",
     "appStore": "In de iPhone-app koop je volledige toegang via Apple. RevenueCat, dat deze aankopen voor ons afhandelt, ontvangt het nummer van je account (een willekeurige id, niet je naam of adres) en wat je hebt gekocht; Apple handelt de betaling af, en wij zien je betaalgegevens nooit. Je account bewaart hetzelfde als bij een abonnement op de website: het nummer, de status en de data, en de link van Apple om het te beheren.",
-    "gifts": "Een gift via de steunknop wordt betaald op de eigen pagina van Stripe, onder het privacybeleid van Stripe; de site zelf bewaart er niets van."
+    "gifts": "Een gift via de steunknop wordt betaald op de eigen pagina van The Mantiqi bij Stripe, die de twee sites delen, onder het privacybeleid van Stripe; de site zelf bewaart er niets van."
   },
   "account": {
     "link": "Account",
@@ -408,7 +408,8 @@
           "Elk madrasapad: Indiaas, Ottomaans en Noord-Afrikaans",
           "Elk boek en elk niveau, van de eerste beginnersboeken tot al-Kafiya en de Alfiyya",
           "Tikrar over alles wat je hebt gehaald",
-          "Nieuwe boeken en lessen zodra ze erbij komen"
+          "Nieuwe boeken en lessen zodra ze erbij komen",
+          "Ook The Mantiqi: één abonnement opent beide sites"
         ],
         "cta": "Abonneren",
         "soon": "Binnenkort",
@@ -444,6 +445,10 @@
       [
         "Is de inhoud nagekeken?",
         "Alle uitleg is een concept tot een bevoegde leraar Arabische grammatica die heeft gecontroleerd; bij elke les staat of die al gecontroleerd is."
+      ],
+      [
+        "Opent volledige toegang ook The Mantiqi?",
+        "Ja. The Nahwi is een site van The Mantiqi, dat op dezelfde manier mantiq onderwijst, de logica van de madrasa, en één abonnement opent beide sites met hetzelfde account: volledige toegang die je op een van beide sites koopt, geldt op allebei."
       ]
     ],
     "terms": "Algemene voorwaarden",
@@ -468,6 +473,7 @@
       "Elk boek en elk niveau, met de toetsen en tikrar",
       "Nieuwe boeken en lessen zodra ze erbij komen"
     ],
+    "bothSites": "Eén abonnement voor The Nahwi en The Mantiqi: volledige toegang opent beide sites, met hetzelfde account.",
     "fine": "Altijd opzegbaar. Prijzen inclusief btw. Je bank kan de machtiging tonen als geldig tot 31-12-9999: dat betekent alleen ‘tot je opzegt’.",
     "close": "Sluiten",
     "planLegend": "Kies hoe je betaalt",
@@ -492,7 +498,7 @@
     "title": "Help de grammatica van de madrasa binnen bereik te houden",
     "body": "The Nahwi wordt gemaakt door één persoon, met een leraar die de lessen controleert. De encyclopedie blijft gratis voor iedereen; je steun betaalt nieuwe boeken, vertalingen en de tijd van de leraar.",
     "donateTitle": "Geef een gift",
-    "donateBody": "Elk bedrag dat je kiest, eenmalig.",
+    "donateBody": "Elk bedrag dat je kiest, eenmalig, op de pagina van The Mantiqi bij Stripe: The Nahwi is een site van The Mantiqi.",
     "donateCta": "Geven",
     "thanks": "Jazakum Allahu khayran — moge God je met het goede belonen.",
     "close": "Sluiten",
@@ -520,11 +526,11 @@
         ],
         [
           "Volledige toegang",
-          "Volledige toegang, een betaald abonnement, opent elk pad, elk boek en elk niveau. Een madrasa of leraar kan toegang kopen voor een klas. Volledige toegang is een abonnement, per maand of per jaar, dat wordt verlengd tot je het opzegt. Levenslange toegang die voor 25 november 2026 is gekocht, blijft geldig zolang de site bestaat; we kunnen de toekomst niet garanderen, maar we doen ons best om de site in de lucht te houden en je te ondersteunen."
+          "Volledige toegang, een betaald abonnement, opent elk pad, elk boek en elk niveau. Een madrasa of leraar kan toegang kopen voor een klas. Volledige toegang is een abonnement, per maand of per jaar, dat wordt verlengd tot je het opzegt. Levenslange toegang die voor 25 november 2026 is gekocht, blijft geldig zolang de site bestaat; we kunnen de toekomst niet garanderen, maar we doen ons best om de site in de lucht te houden en je te ondersteunen. Eén abonnement geldt voor The Nahwi en The Mantiqi, waarvan The Nahwi een site is: volledige toegang die je op een van beide sites koopt, opent allebei, voor hetzelfde account."
         ],
         [
           "Betaling",
-          "Onze bestellingen lopen via onze online wederverkoper Paddle.com. Paddle.com is de Merchant of Record voor al onze bestellingen. Paddle beantwoordt alle vragen van klanten en handelt retouren en terugbetalingen af. Prijzen zijn inclusief btw of omzetbelasting en kunnen per land verschillen. Een abonnement wordt aan het eind van elke periode verlengd tot je het opzegt."
+          "Onze bestellingen lopen via onze online wederverkoper Paddle.com. Paddle.com is de Merchant of Record voor al onze bestellingen. Paddle beantwoordt alle vragen van klanten en handelt retouren en terugbetalingen af. Prijzen zijn inclusief btw of omzetbelasting en kunnen per land verschillen. Een abonnement wordt aan het eind van elke periode verlengd tot je het opzegt. Volledige toegang tot beide sites wordt verkocht via The Mantiqi, dus de afrekening en je bon van Paddle kunnen The Mantiqi noemen."
         ],
         [
           "Opzeggen en terugbetalen",

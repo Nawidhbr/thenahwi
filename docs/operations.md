@@ -7,15 +7,18 @@ file or anywhere in the repository: only their names.
 Mantiqi; for The Nahwi only some of them are set up, and some are The Mantiqi's own, shared: the Apple Developer
 Program, the GitHub account and, since 18 December 2026, the Supabase project (decisions 2026-12-18: The Nahwi's data
 in its own schema `nahwi`, one account for both sites; `supabase/README.md`). `docs/setup-new-site.md` is the
-checklist, in order; tick it off there and correct this file as each service comes in. Until then the Paddle ids in
-`config/pricing.json` are placeholders, and some scheduled workflows are commented out. Accounts (18 December 2026) and
-Sign in with Apple on the website (19 December 2026) are on, both through The Mantiqi's shared Supabase project.
+checklist, in order; tick it off there and correct this file as each service comes in. Some scheduled workflows are
+commented out. Accounts (18 December 2026) and Sign in with Apple on the website (19 December 2026) are on, both
+through The Mantiqi's shared Supabase project, and the gift button (19 December 2026, The Mantiqi's Stripe link).
+Payments are The Mantiqi's too (decisions 2026-12-19): one subscription for both sites, sold through The Mantiqi's
+Paddle account and written by its webhook; here the paywall and the checkout stay off until Paddle has approved
+thenahwi.com.
 
 ## Services
 
 | Service | What it does | Where its settings are |
 | --- | --- | --- |
-| GitHub (`Nawidhbr/thenahwi`, private) | the code and content; Actions run the checks, uptime, IndexNow and the Paddle prices | repository settings → Secrets: `PADDLE_API_KEY` |
+| GitHub (`Nawidhbr/thenahwi`, private) | the code and content; Actions run the checks, uptime and IndexNow (the Paddle prices workflow only by hand, and it writes nothing while the prices are The Mantiqi's) | repository settings → Secrets |
 | Vercel | builds and serves the site and the functions in `api/` (contact, error, paddle, revenuecat) | project settings → Environment variables (names below) |
 | Domain registrar Yourname | thenahwi.com; DNS | keep the Google Search Console TXT record and the Resend records |
 | Google Search Console | indexing reports, the sitemap | verified by the TXT record |
@@ -25,8 +28,8 @@ Sign in with Apple on the website (19 December 2026) are on, both through The Ma
 | Google Cloud | the OAuth client for "Sign in with Google": The Mantiqi's, in the shared Supabase project, so Google's consent screen names The Mantiqi | its client id and secret are in Supabase's Google provider (The Mantiqi's) |
 | Apple Developer Program (the owner's, taken 24 November 2026 for The Mantiqi; one membership covers every site and app) | "Sign in with Apple" (`APPLE_SIGN_IN` in `config/site.ts`; on the website through The Mantiqi's Services ID in the shared Supabase project, since 19 December 2026) and the iPhone app (`store/ios/`); one membership covers every site and app of the owner | Certificates, IDs & Profiles: the App ID, the Services ID, the key; the client secret in Supabase's Apple provider; App Store Connect: the app, its two in-app products, the Paid Apps agreement |
 | RevenueCat (to open) | the iPhone app's purchases through Apple: checks Apple's receipts and tells the site by webhook | project "The Nahwi": the App Store app with its In-App Purchase key, the entitlement `full`, the offering `default`, the webhook `https://thenahwi.com/api/revenuecat/` |
-| Paddle | subscriptions (merchant of record) | products and prices (written by `paddle-prices.yml`), the webhook destination `https://thenahwi.com/api/paddle/` |
-| Stripe | the gift Payment Link | the link is `SUPPORT.donateUrl` in `config/site.ts` |
+| Paddle: The Mantiqi's account, shared (decisions 2026-12-19) | subscriptions (merchant of record): one subscription for both sites, at The Mantiqi's prices | The Mantiqi's dashboard: thenahwi.com among the approved websites; the products and prices are The Mantiqi's (written by its `paddle-prices.yml`; copied into `config/pricing.json` here); the only webhook destination is `https://themantiqi.com/api/paddle/` (never add thenahwi.com's) |
+| Stripe: The Mantiqi's account, shared (decisions 2026-12-19) | the gift Payment Link | The Mantiqi's link is the default of `SUPPORT.donateUrl` in `config/site.ts` |
 | Vercel Web Analytics | cookieless page counts, production only | Vercel project → Analytics |
 | Unsplash | the photos of Arabic inscriptions, chosen by the owner (credit kept in `config/photos.ts`) | nothing to set |
 | Google Play (live since 18 December 2026, in The Mantiqi's developer account "AQLI Soft") | the Android app, a Trusted Web Activity of the site (`com.thenahwi.app`, https://play.google.com/store/apps/details?id=com.thenahwi.app) | Play Console; the package and listing in `store/android/` |
@@ -40,14 +43,14 @@ Set in Vercel unless noted. Build-time switches take effect on the next deploy.
 | `SITE_URL` | the canonical origin (default `https://thenahwi.com`); never hard-code the domain |
 | `INDEXING` | `on` in production: no `noindex`, the sitemap in robots.txt. Previews are never indexed |
 | `ANALYTICS` | `off` turns Vercel Web Analytics off (on by default in production) |
-| `PAYWALL`, `CHECKOUT` | `on` turns the access locks and the subscribe buttons on (off until Paddle has approved thenahwi.com; `docs/accounts-payments.md`) |
-| `DONATE_URL` | overrides the gift link |
+| `PAYWALL`, `CHECKOUT` | `on` turns the access locks and the subscribe buttons on (off until Paddle has approved thenahwi.com in The Mantiqi's account; `docs/accounts-payments.md`, `docs/setup-new-site.md` step 9) |
+| `DONATE_URL` | overrides the gift link (default: The Mantiqi's Stripe link) |
 | `RESEND_API_KEY`, `CONTACT_FROM`, `CONTACT_TO` | the contact form's mail |
 | `SUPABASE_SERVICE_ROLE_KEY` | server functions only (the Paddle and RevenueCat webhooks): the shared project's secret key, the same as The Mantiqi's; the functions write only into the schema `nahwi` (Content-Profile) |
-| `PADDLE_WEBHOOK_SECRET` | the signature check of Paddle's webhooks |
+| `PADDLE_WEBHOOK_SECRET` | the signature check of this repository's own Paddle webhook, which is no destination in Paddle since sales go through The Mantiqi's (not needed) |
 | `REVENUECAT_WEBHOOK_AUTH` | the Authorization header value of RevenueCat's webhook (`api/revenuecat.js`) |
 | `REVENUECAT_IOS_KEY` | build time: turns buying through Apple on in the iPhone app with this public key, instead of `revenueCatKey` in `config/app.ts` (`npm run check:payments` sets a test one) |
-| `PADDLE_API_KEY`, `PADDLE_API` | GitHub secret for `paddle-prices.mjs`; `PADDLE_API` points it at another API address (the sandbox) for a test |
+| `PADDLE_API_KEY`, `PADDLE_API` | GitHub secret for `paddle-prices.mjs`; not set and not needed while the prices are The Mantiqi's (the script then sends nothing); `PADDLE_API` points it at another API address (the sandbox) for a test |
 | `OPENALEX_KEY` | GitHub secret for the news finder (OpenAlex refuses without one) |
 
 ## What runs by itself
@@ -58,7 +61,8 @@ Set in Vercel unless noted. Build-time switches take effect on the next deploy.
   issue labelled `uptime` when one is down or slow and closes it when it is back.
 - **Tuesday and Saturday**: `indexnow.yml` sends the sitemap to IndexNow.
 - **Every Saturday**: the news finder and the news task (`docs/news.md`).
-- **When `config/pricing.json` changes**: `paddle-prices.yml` writes the prices into Paddle.
+- **Paddle prices**: nothing. `paddle-prices.yml` runs only by hand, and writes nothing while `config/pricing.json`
+  holds The Mantiqi's prices (`writtenBy`); The Mantiqi's own workflow writes them.
 
 ## Actions minutes
 
@@ -96,18 +100,24 @@ that catches its own error passes it to `window.__report(e, where)`. The privacy
   `nahwi.handle_new_user: no profile for …` in the Postgres log says why one was missed.
 - **Supabase is paused or down** (an `uptime` issue for the accounts service): restore the project in the dashboard.
   Readers keep their progress in the browser meanwhile. It is The Mantiqi's project: both sites are affected.
-- **Turning payments on** (done for The Mantiqi on 18 November 2026, after Paddle approved its domain for checkout and Apple
-  Pay; the webhook answered a simulated `subscription.created` with 200; kept for a move or a new Paddle account): in Paddle
-  set the default payment link (Checkout → Checkout settings: `https://thenahwi.com/en/pricing/`) and the webhook
-  destination (with the slash, the `subscription.*` events); check `PADDLE_WEBHOOK_SECRET` and
-  `SUPABASE_SERVICE_ROLE_KEY` in Vercel; run `npm run check:payments` locally; set `CHECKOUT=on` and `PAYWALL=on`,
-  redeploy, and make one real test payment and one cancellation (a refund in Paddle → Transactions). Vercel's Hobby
-  plan is for non-commercial use, so move the project to Pro before selling.
+- **Turning payments on** (one subscription for both sites, decisions 2026-12-19; `docs/setup-new-site.md`, step 9):
+  run `supabase/nahwi-migrations/20261219120000_mantiqi_licences.sql` in the shared project's SQL Editor; have
+  thenahwi.com approved as a website in The Mantiqi's Paddle account (the default payment link stays The Mantiqi's;
+  add **no** webhook destination for thenahwi.com); run `npm run check:payments` locally; set `CHECKOUT=on` and
+  `PAYWALL=on` in this project's Vercel, redeploy, and make one real test payment on thenahwi.com: The Mantiqi's
+  webhook log (its Vercel functions) shows the licence written, and both sites' account pages show full access. Then
+  cancel it (a refund in Paddle → Transactions). Vercel's Hobby plan is for non-commercial use, so move the project to
+  Pro before selling.
 - **A refund**: Paddle → Transactions → the payment → Refund. A refund does not by itself end the subscription or the
   access (the webhook keeps only subscription events): also cancel the subscription in Paddle → Subscriptions, at once
   (access ends) or at the end of the period (access runs until then). The first refund, the owner's test payment, was
   made on 18 November 2026 (with the payment, the refund and the cancellation all delivered, the licence kept).
-- **Changing prices**: edit `config/pricing.json` and push; the workflow writes them into Paddle.
+- **Changing prices**: in The Mantiqi's repository (its `config/pricing.json`, written into Paddle by its workflow),
+  then copy the amounts here, so the prices page shows the same (`test/shared-subscription.test.ts` checks them).
+- **A reader paid on thenahwi.com but has no full access**: The Mantiqi's webhook log (Vercel, The Mantiqi's project,
+  `paddle`) should show the licence written for `custom_data.user_id`; the row is in `public.licences`. If it is
+  there, check that `nahwi.mantiqi_licences()` exists (run the migration again; safe) and that the reader is signed
+  in with the same account.
 - **A teacher's review**: enter it in `reviews.json` or the term's file (`docs/content.md`), only as given.
 - **A news item by hand**: add it to `background/news.json` under the source rule (`docs/news.md`).
 - **Something a reader would notice went live**: add an entry to `config/updates.ts`.

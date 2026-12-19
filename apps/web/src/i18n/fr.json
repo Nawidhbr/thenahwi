@@ -243,7 +243,7 @@
     "heartsAccount": "Avec un compte, vos cœurs sont aussi gardés dans le compte, si bien qu'ils sont les mêmes sur chaque appareil ; une recharge achetée avec Paddle y est inscrite.",
     "accountTitle": "Si vous vous connectez",
     "account": "Lorsque vous vous connectez, avec votre adresse e-mail ou avec Google, votre compte conserve votre adresse e-mail, les résultats de vos tests, les étapes que vous avez vues et le cursus de madrasa que vous avez choisi, afin que vous puissiez continuer sur un autre appareil. Si vous vous connectez avec Google, Google nous transmet aussi votre nom et l'adresse de votre photo de profil ; nous ne demandons rien de plus. Le compte est hébergé chez Supabase dans l'Union européenne (Francfort), qui garde aussi, pour la sécurité et pour une durée limitée, un journal des connexions (heure et adresse IP) ; les e-mails de connexion sont envoyés par Resend. Votre session est conservée dans le stockage local de votre navigateur, non dans un cookie. Sur la page de votre compte, vous pouvez télécharger tout ce qui est conservé à votre sujet, ou supprimer votre compte, ce qui l'efface aussitôt avec tout son contenu.",
-    "accountShared": "Un seul compte pour les deux sites : The Nahwi est un site de The Mantiqi ({parentSite}), et les deux partagent leurs comptes. Un compte créé sur l'un des sites est le même compte sur l'autre, enregistré une seule fois dans le même projet Supabase ; ce que chaque site conserve pour lui (progression, accès, cœurs et messages) reste séparé, et aucun des deux sites n'affiche ce qui appartient à l'autre. C'est pourquoi les e-mails de connexion et l'écran de connexion de Google portent le nom de The Mantiqi. Supprimer votre compte sur l'un des deux sites le supprime sur les deux, avec tout ce qui est conservé pour lui sur les deux.",
+    "accountShared": "Un seul compte pour les deux sites : The Nahwi est un site de The Mantiqi ({parentSite}), et les deux partagent leurs comptes. Un compte créé sur l'un des sites est le même compte sur l'autre, enregistré une seule fois dans le même projet Supabase ; ce que chaque site conserve pour lui (progression, cœurs et messages) reste séparé, et aucun des deux sites n'affiche ce qui appartient à l'autre. C'est pourquoi les e-mails de connexion et l'écran de connexion de Google portent le nom de The Mantiqi. L'accès complet fait exception : un seul abonnement couvre les deux sites et il est conservé chez The Mantiqi, quel que soit le site où il a été acheté ; The Nahwi lit donc chez The Mantiqi si votre compte a l'accès complet, jusqu'à quand, et les liens pour gérer votre abonnement. Supprimer votre compte sur l'un des deux sites le supprime sur les deux, avec tout ce qui est conservé pour lui sur les deux.",
     "accountApple": "Si vous vous connectez avec Apple, l'écran de connexion d'Apple porte le nom de The Mantiqi, puisque les deux sites partagent leurs comptes. Sur ce site, Apple ne nous transmet que votre adresse e-mail, ou, si vous choisissez de la masquer, une adresse d'Apple qui vous fait suivre nos e-mails ; Apple ne transmet pas votre nom. Apple ne donne votre nom qu'à l'application iPhone de The Mantiqi, la première fois que vous vous y connectez, et le compte partagé le conserve ensuite.",
     "deleteLink": "Comment supprimer votre compte étape par étape, et ce qui est supprimé ou conservé : {link}.",
     "deleteLinkText": "Supprimer votre compte",
@@ -256,7 +256,7 @@
     "paymentsTitle": "Si vous payez",
     "payments": "L'accès complet est vendu par Paddle, le revendeur officiel (merchant of record), selon la politique de confidentialité de Paddle : Paddle traite vos données de paiement, votre adresse de facturation et vos reçus, et nous ne voyons jamais votre numéro de carte ; dans le tableau de bord de Paddle, nous voyons ce dont un vendeur a besoin, comme votre adresse e-mail, votre pays et vos paiements. Pour afficher le prix de votre pays, la page des tarifs et la fenêtre d'abonnement chargent le script de Paddle depuis les serveurs de Paddle, qui voient votre adresse IP. Votre compte ne conserve que ce dont l'accès complet a besoin : le numéro de votre abonnement, son statut et ses dates, et les liens de Paddle pour le résilier ou changer de moyen de paiement. Supprimer votre compte efface ces données de notre côté ; Paddle conserve ses relevés de paiement aussi longtemps que la loi l'exige.",
     "appStore": "Dans l'application iPhone, l'accès complet s'achète par Apple. RevenueCat, qui gère ces achats pour nous, reçoit le numéro de votre compte (un identifiant aléatoire, ni votre nom ni votre adresse) et ce que vous avez acheté ; Apple traite le paiement, et nous ne voyons jamais vos données de paiement. Votre compte conserve la même chose que pour un abonnement sur le site : son numéro, son statut et ses dates, et le lien d'Apple pour le gérer.",
-    "gifts": "Un don par le bouton de soutien se paie sur la page de Stripe, selon la politique de confidentialité de Stripe ; le site lui-même n'en conserve rien."
+    "gifts": "Un don par le bouton de soutien se paie sur la page de The Mantiqi chez Stripe, que les deux sites partagent, selon la politique de confidentialité de Stripe ; le site lui-même n'en conserve rien."
   },
   "account": {
     "link": "Compte",
@@ -408,7 +408,8 @@
           "Chaque cursus de madrasa : indien, ottoman et nord-africain",
           "Chaque livre et chaque niveau, des premiers manuels à al-Kâfiya et à l'Alfiyya",
           "Le tikrâr sur tout ce que vous avez réussi",
-          "Les nouveaux livres et leçons à mesure qu'ils sont ajoutés"
+          "Les nouveaux livres et leçons à mesure qu'ils sont ajoutés",
+          "The Mantiqi aussi : un seul abonnement ouvre les deux sites"
         ],
         "cta": "S'abonner",
         "soon": "Bientôt ouvert",
@@ -444,6 +445,10 @@
       [
         "Le contenu est-il vérifié ?",
         "Toutes les explications sont des brouillons jusqu'à leur relecture par un enseignant qualifié de grammaire arabe ; chaque leçon indique si elle a été relue."
+      ],
+      [
+        "L'accès complet ouvre-t-il aussi The Mantiqi ?",
+        "Oui. The Nahwi est un site de The Mantiqi, qui enseigne de la même manière le mantiq, la logique de la madrasa, et un seul abonnement ouvre les deux sites avec le même compte : l'accès complet acheté sur l'un des sites vaut sur les deux."
       ]
     ],
     "terms": "Conditions d'utilisation",
@@ -468,6 +473,7 @@
       "Chaque livre et chaque niveau, avec ses tests et le tikrâr",
       "Les nouveaux livres et leçons à mesure qu'ils sont ajoutés"
     ],
+    "bothSites": "Un seul abonnement pour The Nahwi et The Mantiqi : l'accès complet ouvre les deux sites, avec le même compte.",
     "fine": "Résiliable à tout moment. Prix TVA comprise. Votre banque peut afficher l'autorisation comme valable jusqu'au 31-12-9999 : cela signifie seulement jusqu'à ce que vous résiliiez.",
     "close": "Fermer",
     "planLegend": "Choisissez comment payer",
@@ -492,7 +498,7 @@
     "title": "Aidez à garder la grammaire de la madrasa à portée de main",
     "body": "The Nahwi est fait par une seule personne, avec un enseignant qui vérifie les leçons. L'encyclopédie reste gratuite pour tous ; votre soutien paie de nouveaux livres, des traductions et le temps de l'enseignant.",
     "donateTitle": "Faire un don",
-    "donateBody": "Le montant de votre choix, donné une fois.",
+    "donateBody": "Le montant de votre choix, donné une fois, sur la page de The Mantiqi chez Stripe : The Nahwi est un site de The Mantiqi.",
     "donateCta": "Donner",
     "thanks": "Jazâkum Allâhu khayran — qu'Allah vous récompense par le bien.",
     "close": "Fermer",
@@ -520,11 +526,11 @@
         ],
         [
           "Accès complet",
-          "L'accès complet, un abonnement payant, ouvre chaque cursus, chaque livre et chaque niveau. Une madrasa ou un enseignant peut acheter un accès pour une classe. L'accès complet est un abonnement, mensuel ou annuel, qui se renouvelle jusqu'à ce que vous le résiliiez. Un accès à vie acheté avant le 25 novembre 2026 reste valable aussi longtemps que le site fonctionne ; nous ne pouvons pas garantir l'avenir, mais nous ferons de notre mieux pour faire vivre le site et vous accompagner."
+          "L'accès complet, un abonnement payant, ouvre chaque cursus, chaque livre et chaque niveau. Une madrasa ou un enseignant peut acheter un accès pour une classe. L'accès complet est un abonnement, mensuel ou annuel, qui se renouvelle jusqu'à ce que vous le résiliiez. Un accès à vie acheté avant le 25 novembre 2026 reste valable aussi longtemps que le site fonctionne ; nous ne pouvons pas garantir l'avenir, mais nous ferons de notre mieux pour faire vivre le site et vous accompagner. Un seul abonnement couvre The Nahwi et The Mantiqi, dont The Nahwi est un site : l'accès complet acheté sur l'un des sites ouvre les deux, pour le même compte."
         ],
         [
           "Paiement",
-          "Notre processus de commande est géré par notre revendeur en ligne Paddle.com. Paddle.com est le revendeur officiel (Merchant of Record) de toutes nos commandes. Paddle traite toutes les demandes du service client et gère les retours et les remboursements. Les prix incluent la TVA ou la taxe de vente éventuelle et peuvent varier selon le pays. Un abonnement se renouvelle à la fin de chaque période jusqu'à ce que vous le résiliiez."
+          "Notre processus de commande est géré par notre revendeur en ligne Paddle.com. Paddle.com est le revendeur officiel (Merchant of Record) de toutes nos commandes. Paddle traite toutes les demandes du service client et gère les retours et les remboursements. Les prix incluent la TVA ou la taxe de vente éventuelle et peuvent varier selon le pays. Un abonnement se renouvelle à la fin de chaque période jusqu'à ce que vous le résiliiez. L'accès complet aux deux sites est vendu par l'intermédiaire de The Mantiqi ; la page de paiement et votre reçu de Paddle peuvent donc porter le nom de The Mantiqi."
         ],
         [
           "Résiliation et remboursements",

@@ -3,6 +3,7 @@
 // same rule as merge_scores in the database), so nothing is ever lost. Started by BaseLayout when a session is stored.
 import { supabase } from "./supabase-client";
 import { cleanScores, cleanVisited, licenceOf, mergeMadrasa, mergeScores, mergeVisited } from "./sync-merge.js";
+import { readLicences } from "./licences";
 import { mergeHearts } from "./progress.js";
 
 /** The hearts (lib/progress.js), kept with the profile so a cleared browser does not refill them. */
@@ -49,7 +50,7 @@ async function run(force: boolean): Promise<SyncResult | null> {
     supabase.rpc("merge_scores", { incoming: scores }),
     supabase.rpc("merge_visited", { incoming: visited }),
     supabase.from("profiles").select("madrasa, hearts").eq("id", user).maybeSingle(),
-    supabase.from("licences").select("starts_at, ends_at"),
+    readLicences(),
     supabase.rpc("is_moderator"),
   ]);
   if (!mod.error) {
@@ -59,8 +60,9 @@ async function run(force: boolean): Promise<SyncResult | null> {
   // Before the hearts migration is applied the column is missing: the madrasa path is still kept in step.
   const withHearts = !p0.error;
   const p = withHearts ? p0 : await supabase.from("profiles").select("madrasa").eq("id", user).maybeSingle();
-  // Full access (config/pricing.ts): kept in the browser so the head script can set locks before paint.
-  if (!l.error) write(ACCESS, licenceOf((l.data as { starts_at: string; ends_at: string | null }[]) || [], Date.now()));
+  // Full access (config/pricing.ts): kept in the browser so the head script can set locks before paint. From The
+  // Nahwi's licences and The Mantiqi's: one subscription for both sites (lib/licences.ts).
+  if (!l.error) write(ACCESS, licenceOf(l.data || [], Date.now()));
   if (s.error) throw s.error;
   if (v.error) throw v.error;
 

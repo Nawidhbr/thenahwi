@@ -37,8 +37,28 @@ describe("supabase/nahwi-schema.sql", () => {
     expect(missing).toEqual([]);
   });
 
-  it("names nothing of The Mantiqi's schema: no public.<name> outside comments", () => {
-    expect(schemaCode.match(/\bpublic\.\w+/g) ?? []).toEqual([]);
+  it("names nothing of The Mantiqi's schema but its licences, read in one function (one subscription, 2026-12-19)", () => {
+    expect(schemaCode.match(/\bpublic\.\w+/g) ?? []).toEqual(["public.licences"]);
+    // Only in the body of nahwi.mantiqi_licences(), which is stable, runs as its owner with an empty search path and
+    // returns the reader's own rows, four columns; nothing in it writes.
+    const fn = /create or replace function nahwi\.mantiqi_licences\(\)\s+returns table \(starts_at timestamptz, ends_at timestamptz, manage_url text, update_url text\)\s+language sql stable security definer set search_path = '' as \$\$([^$]*)\$\$/.exec(schemaCode);
+    expect(fn, "nahwi.mantiqi_licences() as written").not.toBeNull();
+    expect(fn![1]).toMatch(/from public\.licences l\s+where l\.user_id = auth\.uid\(\)/);
+    expect(fn![1]).not.toMatch(/\b(insert|update|delete|truncate|alter|drop)\b/i);
+    expect(schemaCode).toMatch(/revoke all on function nahwi\.mantiqi_licences\(\) from public, anon;\s+grant execute on function nahwi\.mantiqi_licences\(\) to authenticated, service_role;/);
+  });
+
+  it("holds every migration of The Nahwi's own (supabase/nahwi-migrations/) word for word", () => {
+    const own = readdirSync(new URL("supabase/nahwi-migrations/", root)).filter((f) => f.endsWith(".sql")).sort();
+    expect(own.length).toBeGreaterThan(0);
+    const flat = (s: string) => s.replace(/\s+/g, " ").trim();
+    for (const f of own) {
+      const body = code(read(`supabase/nahwi-migrations/${f}`));
+      // The statements between its own begin and the reload: the same in the schema file, which has one transaction.
+      const statements = /begin;([^]*?)notify pgrst, 'reload schema';\s*commit;/.exec(body);
+      expect(statements, f).not.toBeNull();
+      expect(flat(schemaCode), f).toContain(flat(statements![1]));
+    }
   });
 
   it("touches auth.users only with a trigger of its own, made once, never dropped or replaced", () => {

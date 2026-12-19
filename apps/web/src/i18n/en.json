@@ -243,7 +243,7 @@
     "heartsAccount": "With an account your hearts are also kept with it, so they are the same on every device; a refill bought with Paddle is written there.",
     "accountTitle": "If you sign in",
     "account": "When you sign in, with your email address or with Google, your account keeps your email address, the scores of your tests, the steps you have seen and the madrasa path you chose, so that you can continue on another device. If you sign in with Google, Google also gives us your name and the address of your profile picture; we ask for nothing more. The account is stored with Supabase in the European Union (Frankfurt), which also keeps a log of sign-ins (time and IP address) for security for a limited time; the sign-in mails are sent through Resend. Your session is kept in your browser's local storage, not in a cookie. On your account page you can download everything stored about you, or delete your account, which removes it and everything in it at once.",
-    "accountShared": "One account for both sites: The Nahwi is a site of The Mantiqi ({parentSite}), and the two share their accounts. An account made on either site is the same account on the other, stored once in the same Supabase project; what each site keeps for it (progress, access, hearts and messages) is kept apart, and neither site shows the other's. That is why the sign-in mails and Google's sign-in screen name The Mantiqi. Deleting your account on either site deletes it on both, with everything kept for it on both.",
+    "accountShared": "One account for both sites: The Nahwi is a site of The Mantiqi ({parentSite}), and the two share their accounts. An account made on either site is the same account on the other, stored once in the same Supabase project; what each site keeps for it (progress, hearts and messages) is kept apart, and neither site shows the other's. That is why the sign-in mails and Google's sign-in screen name The Mantiqi. Full access is the exception: one subscription covers both sites and is kept with The Mantiqi, whichever site it was bought on, so The Nahwi reads from The Mantiqi whether your account has full access, until when, and the links to manage your subscription. Deleting your account on either site deletes it on both, with everything kept for it on both.",
     "accountApple": "If you sign in with Apple, Apple's sign-in screen names The Mantiqi, since the two sites share their accounts. On this website Apple gives us only your email address, or, if you choose to hide it, an address of Apple's that forwards our mails to you; it does not pass on your name. Apple gives your name only to The Mantiqi's iPhone app, the first time you sign in there, and the shared account then keeps it.",
     "deleteLink": "How to delete your account, step by step, and what is deleted and kept: {link}.",
     "deleteLinkText": "Delete your account",
@@ -256,7 +256,7 @@
     "paymentsTitle": "If you pay",
     "payments": "Full access is sold by Paddle, the merchant of record, under Paddle's own privacy policy: Paddle handles your payment details, billing address and receipts, and we never see your card number; in Paddle's dashboard we see what a seller needs, such as your email address, your country and your payments. To show the price for your country, the pricing page and the subscribe window load Paddle's script from Paddle's servers, which see your IP address. Your account keeps only what full access needs: the number of your subscription, its status and dates, and Paddle's links to cancel it or change how you pay. Deleting your account removes these from our side; Paddle keeps its records of payments for as long as the law requires.",
     "appStore": "In the iPhone app, full access is bought through Apple. RevenueCat, which handles these purchases for us, receives your account's number (a random id, not your name or address) and what you bought; Apple handles the payment, and we never see your payment details. Your account keeps the same as for a subscription on the website: its number, status and dates, and Apple's link to manage it.",
-    "gifts": "A gift through the support button is paid on Stripe's own page, under Stripe's privacy policy; the site itself stores nothing of it."
+    "gifts": "A gift through the support button is paid on The Mantiqi's own page at Stripe, which the two sites share, under Stripe's privacy policy; the site itself stores nothing of it."
   },
   "account": {
     "link": "Account",
@@ -408,7 +408,8 @@
           "Every madrasa path: Indian, Ottoman and North-African",
           "Every book and level, from the first primers to al-Kāfiya and the Alfiyya",
           "Tikrār across everything you have passed",
-          "New books and lessons as they are added"
+          "New books and lessons as they are added",
+          "The Mantiqi too: one subscription opens both sites"
         ],
         "cta": "Subscribe",
         "soon": "Opens soon",
@@ -444,6 +445,10 @@
       [
         "Is the content checked?",
         "All explanations are drafts until reviewed by a qualified teacher of Arabic grammar; each lesson says whether it has been reviewed."
+      ],
+      [
+        "Does full access also open The Mantiqi?",
+        "Yes. The Nahwi is a site of The Mantiqi, which teaches manṭiq, the logic of the madrasa, in the same way, and one subscription opens both sites with the same account: full access bought on either site counts on both."
       ]
     ],
     "terms": "Terms of service",
@@ -468,6 +473,7 @@
       "Every book and level, with its tests and tikrār",
       "New books and lessons as they are added"
     ],
+    "bothSites": "One subscription for The Nahwi and The Mantiqi: full access opens both sites, with the same account.",
     "fine": "Cancel at any time. Prices include VAT. Your bank may show the authorisation as valid until 31-12-9999: that only means until you cancel.",
     "close": "Close",
     "planLegend": "Choose how you pay",
@@ -492,7 +498,7 @@
     "title": "Help keep the grammar of the madrasa within reach",
     "body": "The Nahwi is made by one person, with a teacher who checks the lessons. The encyclopedia stays free for everyone; your support pays for new books, translations and the teacher's time.",
     "donateTitle": "Give a gift",
-    "donateBody": "Any amount you choose, given once.",
+    "donateBody": "Any amount you choose, given once, on The Mantiqi's page at Stripe: The Nahwi is a site of The Mantiqi.",
     "donateCta": "Give",
     "thanks": "Jazākum Allāhu khayran — may God reward you with good.",
     "close": "Close",
@@ -520,11 +526,11 @@
         ],
         [
           "Full access",
-          "Full access, a paid subscription, opens every path, book and level. A madrasa or teacher can buy access for a class. Full access is a subscription, monthly or yearly, which renews until you cancel it. Lifetime access bought before 25 November 2026 stays valid for as long as the site runs; we cannot guarantee the future, but we will do our best to keep the site going and to support you."
+          "Full access, a paid subscription, opens every path, book and level. A madrasa or teacher can buy access for a class. Full access is a subscription, monthly or yearly, which renews until you cancel it. Lifetime access bought before 25 November 2026 stays valid for as long as the site runs; we cannot guarantee the future, but we will do our best to keep the site going and to support you. One subscription covers The Nahwi and The Mantiqi, of which The Nahwi is a site: full access bought on either site opens both, for the same account."
         ],
         [
           "Payment",
-          "Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns and refunds. Prices include any VAT or sales tax and may differ by country. A subscription renews at the end of each period until you cancel it."
+          "Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns and refunds. Prices include any VAT or sales tax and may differ by country. A subscription renews at the end of each period until you cancel it. Full access to both sites is sold through The Mantiqi, so the checkout and your receipt from Paddle may name The Mantiqi."
         ],
         [
           "Cancelling and refunds",

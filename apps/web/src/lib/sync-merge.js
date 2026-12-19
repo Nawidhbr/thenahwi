@@ -50,6 +50,19 @@ export function mergeMadrasa(local, remote) {
   return { local: null, save: false };
 }
 
+/**
+ * The account's licences on both sites, one list (one subscription for both sites, decisions 2026-12-19): The Nahwi's
+ * own (nahwi.licences: its access codes and staff licences) and The Mantiqi's (public.licences, through
+ * nahwi.mantiqi_licences(): every subscription, sold through The Mantiqi's Paddle account, and The Mantiqi's own codes
+ * and Apple purchases). Broken or missing rows are left out; the newest end first, a licence without an end before all.
+ */
+export function joinLicences(own, mantiqi) {
+  const ok = (r) => r && typeof r === "object" && typeof r.starts_at === "string" && (r.ends_at == null || typeof r.ends_at === "string");
+  const rows = [...(Array.isArray(own) ? own : []), ...(Array.isArray(mantiqi) ? mantiqi : [])].filter(ok);
+  const end = (r) => (r.ends_at == null ? Infinity : Date.parse(r.ends_at) || 0);
+  return rows.sort((a, b) => end(b) - end(a));
+}
+
 /** What the browser keeps of the account's licences: paid if one has begun and not ended, until the latest end (null: no end). */
 export function licenceOf(rows, now) {
   const live = (rows || []).filter((r) => r && Date.parse(r.starts_at) <= now && (r.ends_at == null || Date.parse(r.ends_at) > now));

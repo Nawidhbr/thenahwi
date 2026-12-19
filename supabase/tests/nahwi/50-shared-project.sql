@@ -63,18 +63,20 @@ end $$;
 select 'ok: accounts made on The Mantiqi before have a profile at The Nahwi, and nothing else came over';
 
 -- The same objects in nahwi as in public, defined the same way once "nahwi." reads "public." (only the function that
--- makes a profile differs, by design: on conflict do nothing, and it never stops a sign-up).
+-- makes a profile differs, by design: on conflict do nothing, and it never stops a sign-up). One function is The
+-- Nahwi's alone: mantiqi_licences, which reads The Mantiqi's licences (one subscription for both sites, decisions
+-- 2026-12-19; checked on its own further down).
 do $$
 declare d text;
 begin
   select string_agg(p.proname, ', ') into d from pg_proc p where p.pronamespace = 'nahwi'::regnamespace
-    and p.proname <> 'handle_new_user'
+    and p.proname not in ('handle_new_user', 'mantiqi_licences')
     and regexp_replace(pg_get_functiondef(p.oid), 'nahwi\.', 'public.', 'g') is distinct from (
       select pg_get_functiondef(q.oid) from pg_proc q where q.pronamespace = 'public'::regnamespace
         and q.proname = p.proname and pg_get_function_identity_arguments(q.oid) = pg_get_function_identity_arguments(p.oid));
   assert d is null, 'functions differ from public: ' || d;
   select string_agg(coalesce(a.proname, b.proname), ', ') into d
-    from (select proname from pg_proc where pronamespace = 'nahwi'::regnamespace) a
+    from (select proname from pg_proc where pronamespace = 'nahwi'::regnamespace and proname <> 'mantiqi_licences') a
     full join (select proname from pg_proc where pronamespace = 'public'::regnamespace) b using (proname)
    where a.proname is null or b.proname is null;
   assert d is null, 'functions only in one schema: ' || d;
@@ -82,10 +84,10 @@ begin
     and (p.proconfig is null or not p.proconfig @> array['search_path=""']);
   assert d is null, 'functions without search_path = '''': ' || d;
   select string_agg(p.proname, ', ') into d from pg_proc p where p.pronamespace = 'nahwi'::regnamespace
-    and pg_get_functiondef(p.oid) ~ '\mpublic\.';
+    and p.proname <> 'mantiqi_licences' and pg_get_functiondef(p.oid) ~ '\mpublic\.';
   assert d is null, 'functions in nahwi that name public: ' || d;
 end $$;
-select 'ok: every function of the migrations is in nahwi, the same once nahwi reads public, with search_path '''' and no reference to public';
+select 'ok: every function of the migrations is in nahwi, the same once nahwi reads public, with search_path '''' and no reference to public (but mantiqi_licences)';
 
 set search_path = '';
 do $$
@@ -210,6 +212,51 @@ do $$ begin
   assert (select count(*) from public.licences) = 0, 'a licence reached public';
 end $$;
 select 'ok: anon reads only the view and reports; a reader reads only their own rows; the service role writes licences and hearts';
+
+-- One subscription for both sites (decisions 2026-12-19): a licence The Mantiqi's webhooks wrote into public.licences
+-- is read at The Nahwi through nahwi.mantiqi_licences(): the reader's own rows only, four columns, nothing written.
+do $$
+declare def text := pg_get_functiondef('nahwi.mantiqi_licences()'::regprocedure);
+begin
+  assert (select prosecdef and provolatile = 's' and proconfig @> array['search_path=""'] from pg_proc
+          where oid = 'nahwi.mantiqi_licences()'::regprocedure), 'mantiqi_licences is not stable, security definer, search_path ''''';
+  assert pg_get_function_result('nahwi.mantiqi_licences()'::regprocedure)
+       = 'TABLE(starts_at timestamp with time zone, ends_at timestamp with time zone, manage_url text, update_url text)',
+    'mantiqi_licences returns more than the site needs: ' || pg_get_function_result('nahwi.mantiqi_licences()'::regprocedure);
+  assert (select array_agg(distinct m[1]) from regexp_matches(def, '\m(public\.\w+)', 'g') m) = array['public.licences'],
+    'mantiqi_licences names more of public than its licences';
+  assert def !~* '\m(insert|update|delete|truncate|alter|drop|create table)\M', 'mantiqi_licences writes';
+end $$;
+insert into public.licences (user_id, kind, provider_id, status, starts_at, ends_at, manage_url, update_url) values
+  ('11111111-1111-1111-1111-111111111111', 'personal', 'sub_bought_on_either_site', 'active', now() - interval '1 day',
+   now() + interval '30 days', 'https://buyer.paddle.com/cancel', 'https://buyer.paddle.com/update'),
+  ('11111111-1111-1111-1111-111111111111', 'personal', 'sub_ended', 'canceled', now() - interval '90 days',
+   now() - interval '60 days', null, null);
+create temp table before_read as select fp from mantiqi;
+set role authenticated;
+set request.jwt.claim.sub = '11111111-1111-1111-1111-111111111111';
+do $$ begin
+  assert (select count(*) from nahwi.mantiqi_licences()) = 2, 'The Mantiqi''s licences do not show at The Nahwi';
+  assert (select manage_url from nahwi.mantiqi_licences() limit 1) = 'https://buyer.paddle.com/cancel',
+    'the newest licence (and its link to cancel) does not come first';
+  assert not nahwi.has_licence() and (select count(*) from nahwi.licences) = 0, 'The Mantiqi''s licence was copied into nahwi';
+end $$;
+set request.jwt.claim.sub = '33333333-3333-3333-3333-333333333333';
+do $$ begin assert (select count(*) from nahwi.mantiqi_licences()) = 0, 'a reader sees another account''s licences'; end $$;
+set request.jwt.claim.sub = '';
+do $$ begin assert (select count(*) from nahwi.mantiqi_licences()) = 0, 'licences without a signed-in reader'; end $$;
+reset role;
+set role anon;
+do $$ begin
+  begin perform nahwi.mantiqi_licences(); assert false, 'anon read The Mantiqi''s licences'; exception when insufficient_privilege then null; end;
+end $$;
+reset role;
+set role service_role;
+do $$ begin assert (select count(*) from nahwi.mantiqi_licences()) = 0, 'the server''s role, without a reader, got licences'; end $$;
+reset role;
+do $$ begin assert (select fp from mantiqi) = (select fp from before_read), 'reading The Mantiqi''s licences changed The Mantiqi'; end $$;
+delete from public.licences where provider_id in ('sub_bought_on_either_site', 'sub_ended');
+select 'ok: The Mantiqi''s licences show at The Nahwi (mantiqi_licences): the reader''s own, newest first, four columns, read only, not for anon';
 
 -- A sign-up is never stopped by The Nahwi: if its profile cannot be made, the account is made all the same.
 alter table nahwi.profiles add constraint test_refuse_every_row check (false) not valid;

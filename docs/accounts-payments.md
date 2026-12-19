@@ -3,12 +3,14 @@
 Accounts are optional; the browser stays the first place for progress. Payments run through Paddle, the merchant of
 record. Gifts go through a Stripe Payment Link. The secret keys are only in Vercel and GitHub, never in the repo.
 
-**For The Nahwi only the accounts are on** (since 18 December 2026, in The Nahwi's own schema `nahwi` of The
-Mantiqi's Supabase project, below), with Sign in with Apple on the website since 19 December 2026. The rest is The
+**For The Nahwi the accounts are on** (since 18 December 2026, in The Nahwi's own schema `nahwi` of The Mantiqi's
+Supabase project, below), with Sign in with Apple on the website since 19 December 2026, and the gift button since 19
+December 2026 (The Mantiqi's Stripe link). **One subscription for both sites** (decisions 2026-12-19): The Nahwi
+sells The Mantiqi's own subscription, through The Mantiqi's Paddle account, at The Mantiqi's prices; whoever has full
+access on one site has it on the other ("One subscription for both sites", below). The paywall and the checkout stay
+off here (`PAYWALL`, `CHECKOUT`) until Paddle has approved thenahwi.com in The Mantiqi's account. The rest is The
 Mantiqi's system, copied whole and kept working in the tests; the dates below ("on since …") are The Mantiqi's unless
-they say otherwise. Here the Paddle ids and prices in `config/pricing.json` are The Mantiqi's as placeholders, and no
-Stripe link is set.
-`docs/setup-new-site.md` says in which order to turn them on.
+they say otherwise. `docs/setup-new-site.md` says in which order to turn them on.
 
 ## Accounts (Supabase, EU, Frankfurt)
 
@@ -19,8 +21,8 @@ Stripe link is set.
   `supabase/README.md`). Every request names `nahwi`: the browser's client with `db: { schema }`
   (`lib/supabase-client.ts`), a plain request with `SCHEMA_HEADERS` (Accept-Profile, Content-Profile;
   `scripts/lesson-comments.ts`), the webhooks with the same headers; a request without them would reach The Mantiqi's
-  tables. One account works on both sites: a new account gets a profile in both schemas, and progress, access, hearts,
-  codes, moderators and messages stay apart. The sign-in mails, Google's consent screen, Apple's sign-in screen and the
+  tables. One account works on both sites: a new account gets a profile in both schemas, and progress, hearts, codes,
+  moderators and messages stay apart; full access is the exception, one subscription for both sites (below). The sign-in mails, Google's consent screen, Apple's sign-in screen and the
   site URL are The Mantiqi's. Deleting the account on either site deletes it on both, with everything kept for it on both; the account
   page's confirmation (`account.deleteConfirm`), the delete page (`deleteAccount.shared`) and the privacy page
   (`privacy.accountShared`) say so, and "We have sent a mail" says that it comes from The Mantiqi (`account.sent`).
@@ -87,7 +89,8 @@ Stripe link is set.
 | Full access (subscription) | everything |
 
 The rules are `canRead` and `accessOf` in `lib/progress.js` (tested). The browser keeps `nahwi-access`
-(`{ paid, until }`, from the account's licences, `licenceOf` in `lib/sync-merge.js`); `head-study.js` sets
+(`{ paid, until }`, from the account's licences on both sites, `readLicences` in `lib/licences.ts`, `joinLicences` and
+`licenceOf` in `lib/sync-merge.js`); `head-study.js` sets
 `data-access` and, for a book the reader may not read and not a `?preview`, `data-locked="access"`, which shows
 `components/AccessNote.astro` in place of the lesson (free book: create a free account; else: prices, sign in,
 previews).
@@ -97,19 +100,62 @@ Two switches, off unless set to "on" (an env var at build time, or the default i
 - `PAYWALL` turns these locks on (off: nothing is locked by licence);
 - `CHECKOUT` turns the subscribe buttons on (off: full access shows "opens soon").
 
-On The Mantiqi both are on in production since 18 November 2026 (Vercel env); on The Nahwi both stay off until Paddle has approved thenahwi.com. `npm run check` builds with both off; `npm run check:payments` builds with both on and walks the
+On The Mantiqi both are on in production since 18 November 2026 (Vercel env); on The Nahwi both stay off until Paddle
+has approved thenahwi.com as a website of The Mantiqi's Paddle account (`docs/setup-new-site.md`, step 9). `npm run check` builds with both off; `npm run check:payments` builds with both on and walks the
 pricing page, the subscribe window up to Paddle's checkout, the locks, the previews, a licence and the app mode with
 Paddle and Supabase faked (`scripts/check-payments.mjs`). Run it after a change to anything payments-on shows.
 Decision (13 November 2026): every book except the free one goes behind the paywall, and the
 paywall goes on together with the checkout, once Paddle has approved the site.
 
+## One subscription for both sites (decisions 2026-12-19)
+
+The owner's choice: one subscription opens The Nahwi and The Mantiqi, at The Mantiqi's price, and whoever has full
+access on one site has it on the other. How:
+
+- **One seller.** The Nahwi sells The Mantiqi's own Paddle prices with The Mantiqi's public client-side token
+  (`config/pricing.json`, a copy of The Mantiqi's, marked `"writtenBy": "themantiqi"`). The checkout on thenahwi.com
+  runs in The Mantiqi's Paddle account (Paddle must approve thenahwi.com as a website of that account first) and
+  passes `custom_data { user_id, site: "nahwi" }` (`lib/paddle-client.ts`). Paddle's checkout and receipts are The
+  Mantiqi's, which the terms and the prices page say.
+- **One licence.** The Mantiqi's webhook (`https://themantiqi.com/api/paddle/`) receives every event of that account
+  and writes the subscription into The Mantiqi's `public.licences` by `custom_data.user_id`, whichever site the
+  checkout ran on; The Mantiqi reads it there as for its own sales, so it needed no change for access. Its iPhone
+  purchases (RevenueCat), its lifetime access and its own access codes are in the same table.
+- **Read here.** The Nahwi takes full access from its own `nahwi.licences` (its access codes and staff licences) and
+  from `nahwi.mantiqi_licences()` (`supabase/nahwi-migrations/20261219120000_mantiqi_licences.sql`, also in
+  `nahwi-schema.sql`): a function in The Nahwi's schema that returns the signed-in reader's own rows of
+  `public.licences`, only `starts_at`, `ends_at`, `manage_url`, `update_url`; stable, security definer (so it does not
+  depend on The Mantiqi's grants), `search_path = ''`, for `authenticated` (and the server's role) only, never anon.
+  It is the only thing in `nahwi` that names `public`, and it only reads (tested by `supabase/tests/nahwi/run.sh` and
+  `test/shared-project.test.ts`). `lib/licences.ts` reads both lists for the account sync and the account page; while
+  the function is missing in the project, or fails, the site goes on with The Nahwi's own licences (tested in
+  `e2e/account.spec.ts`). The privacy page says that The Nahwi reads full access from The Mantiqi
+  (`privacy.accountShared`).
+- **What stays apart:** access codes and staff licences. A code made at The Mantiqi (`public.create_access_code`) and
+  redeemed on The Mantiqi gives full access on both sites (its licence is in `public.licences`); a code made here opens
+  The Nahwi only, and a code of one site is unknown to the other's `redeem_code`. To give someone both, make the code
+  (or the staff licence) at The Mantiqi.
+- **Prices** are changed only in The Mantiqi's repository (its `pricing.json` and `paddle-prices.yml`), then copied
+  here. This repository's `paddle-prices.yml` runs by hand only, and `scripts/paddle-prices.mjs` stops before sending
+  anything while `pricing.json` says `writtenBy` "themantiqi" (`test/shared-subscription.test.ts`).
+- **The Nahwi's own webhook** (`api/paddle.js`, writing `nahwi.licences`) and `nahwi.licences` stay in place but take
+  no new sales: **do not add `https://thenahwi.com/api/paddle/` as a notification destination in The Mantiqi's Paddle
+  account**, or every subscription would be written twice and a hearts refill handled twice.
+- **The apps:** the Android app sells nothing (as before). The Nahwi's iPhone app, once it sells, would write its
+  Apple purchases through its own RevenueCat project into `nahwi.licences`, which The Mantiqi does not read: decide
+  before it sells (for example The Nahwi's app in The Mantiqi's RevenueCat project, whose webhook writes
+  `public.licences`), and keep the "both sites" line out of the App Store window until then (it is only in the web
+  subscribe window, `subscribe.bothSites`).
+
 ## Prices and Paddle
 
-- Prices of full access, including VAT, a subscription by the month or by the year (two months free): €24 a month
-  or €240 a year; in the UK £20 or £200, in pounds (the same value); €10 or €100 in the middle countries; €36 a year
-  (yearly only on the site; €7 a month exists in Paddle as a fallback) in the low countries. Since 25 November 2026
-  (`pricing.json`; `scripts/paddle-prices.mjs` writes the base price and the three country groups, each in its own
-  currency). Before: €9.99 a month or €99.99 once for lifetime access (18–25 November 2026), and before that monthly
+- Prices of full access (The Mantiqi's, one subscription for both sites), including VAT, a subscription by the month
+  or by the year (two months free): €12 a month or €120 a year; in the UK £10 or £100, in pounds; €5 or €50 in the
+  middle countries; €18 a year (yearly only on the site; €3.50 a month exists in Paddle as a fallback) in the low
+  countries. Since 26 November 2026 on The Mantiqi, here since 19 December 2026 (`pricing.json`, copied from The
+  Mantiqi's; The Mantiqi's `scripts/paddle-prices.mjs` writes the base price and the three country groups, each in
+  its own currency). Before (The Mantiqi): €24 a month or €240 a year (25 November 2026, never bought); €9.99 a month
+  or €99.99 once for lifetime access (18–25 November 2026), and before that monthly
   and yearly (€6.99/€69.99). The monthly and yearly prices keep their Paddle ids (`paddle.monthly`, `paddle.yearly`):
   changing a price's amount does not change what an existing subscription pays, so earlier subscribers keep their
   price. Lifetime access bought before 25 November 2026 stays valid: it was a one-time price (now
@@ -123,8 +169,11 @@ paywall goes on together with the checkout, once Paddle has approved the site.
   "See full access", the support window). The reader picks the plan at their country's price (PricePreview; the low
   countries see yearly only), signs in there if needed (Google, coming back with `?subscribe=<plan>`, or
   the mailed code) and goes on to Paddle's overlay (the window closes first, since the overlay sits under the top
-  layer) with `custom_data.user_id`. After paying, Paddle returns to `/account/?paid=1`, which thanks and waits for the
-  licence. The pricing page's own prices are localised by `scripts/checkout.ts`.
+  layer) with `custom_data.user_id` and `custom_data.site` "nahwi". After paying, Paddle returns to
+  `/account/?paid=1`, which thanks and waits for the licence (written by The Mantiqi's webhook, read through
+  `nahwi.mantiqi_licences()`). The pricing page's own prices are localised by `scripts/checkout.ts`. The pricing page
+  (a fifth item under full access and a question) and the subscribe window (`subscribe.bothSites`) say that one
+  subscription opens The Mantiqi too.
 - The look (Atlas, `atlas/account.css`): the pricing page has a soft band with the h1, then the three levels side by
   side under an ink rule, full access on the soft ground under a blue rule; the questions are rows that open. The
   subscribe, support and App Store windows are square with a hairline and one shadow, a soft panel beside the steps (a
@@ -133,7 +182,9 @@ paywall goes on together with the checkout, once Paddle has approved the site.
 - Paddle.js loads from cdn.paddle.com, allowed in the CSP (script, style, img, frame buy.paddle.com, connect
   *.paddle.com; `payment` allowed for buy.paddle.com; the opener policy is same-origin-allow-popups for the payment
   pop-ups), with the public client-side token in `pricing.json`.
-- Webhooks go to `api/paddle.js`. The destination in Paddle is `https://thenahwi.com/api/paddle/`, **with the
+- Webhooks: **since 19 December 2026 every sale is written by The Mantiqi's webhook** (above). What follows is The
+  Nahwi's own webhook, kept for a later choice and not a notification destination in Paddle. It is `api/paddle.js`;
+  its destination would be `https://thenahwi.com/api/paddle/`, **with the
   slash** (without it the site answers with a redirect, which a webhook does not follow). Env:
   `PADDLE_WEBHOOK_SECRET`, `SUPABASE_SERVICE_ROLE_KEY`. The logic (signature check, subscription → licence with three
   days' grace) is in `api/_paddle.js`, tested in `apps/web/test/paddle.test.js`. It upserts `nahwi.licences` by
@@ -189,7 +240,9 @@ bridge is on the page (or with `?source=ios` for the session, to try it in a bro
 Made by the owner; nothing on the site lists them.
 
 - **Access codes** give full access without paying, for a set time. Our own table in Supabase, The Nahwi's own
-  (`nahwi.access_codes`: a code of The Mantiqi's opens nothing here; migration `20261115120000_access_codes.sql`,
+  (`nahwi.access_codes`: a code of The Mantiqi's cannot be redeemed here, but redeemed on The Mantiqi it opens both
+  sites, since its licence is The Mantiqi's; a code made here opens The Nahwi only; migration
+  `20261115120000_access_codes.sql`,
   tested in `supabase/tests/20-access-codes.sql`): a code is kept only as the
   SHA-256 of its letters and digits (case, spaces and dashes do not count; at least 8), with a number of uses, the
   days of access it gives (or for good) and an optional last day to redeem it. A signed-in reader redeems it on the
@@ -210,7 +263,8 @@ Made by the owner; nothing on the site lists them.
 - **Staff access** (moderators and the teacher): a moderator's browser opens every lesson and book by itself
   (`docs/study.md`, "The rules"). So that the account page shows full access too, and access holds if the account
   stops being a moderator, the owner may also write a licence without an end in the SQL Editor (`provider_id`
-  `staff:<user>`, status `staff`). For every moderator at once:
+  `staff:<user>`, status `staff`): in `nahwi.licences` for The Nahwi only, or in The Mantiqi's `public.licences` for
+  both sites. For every moderator of The Nahwi at once, here only:
 
   ```sql
   insert into nahwi.licences (user_id, kind, provider_id, status, starts_at, ends_at)
@@ -228,22 +282,31 @@ Both only matter once `PAYWALL` and `CHECKOUT` are on; until then everything is 
 ## Hearts refill
 
 A refill of all five hearts (`docs/study.md`) is a one-time Paddle product, "Hearts refill", €0.99 (made by the owner
-on 18 November 2026; its price id is `paddle.refill` in `config/pricing.json`; without one no refill is offered).
+on 18 November 2026 in The Mantiqi's Paddle account; its price id, The Mantiqi's, is `paddle.refill` in
+`config/pricing.json`; without one no refill is offered). The hearts stay per site: the checkout passes
+`custom_data.site` "nahwi", and The Mantiqi's webhook then refills `nahwi.profiles` (as an upsert), not The Mantiqi's
+profile (since 19 December 2026, The Mantiqi's `api/paddle.js`).
 `paddle-prices.mjs` sets its quantity to one, and that of the two subscription prices, so the checkout shows no
 quantity to change; its amount is set in Paddle.
 The button in a test (`[data-refill]`, signed in, CHECKOUT on, not in the Android app) opens Paddle's overlay with
-`custom_data { user_id, kind: "hearts" }` (`lib/paddle-client.ts` `checkoutRefill`) and comes back with `?refilled=1`.
-The webhook turns a `transaction.completed` of kind "hearts" into `nahwi.profiles.hearts = { n: 5, at, r }`
-(`refillFromEvent` in `api/_paddle.js`, tested), written as an upsert, so an account without a profile at The Nahwi gets
-one with the refill (an account deleted before the payment arrived is answered 200, not tried again), and the page's
-account sync picks it up within seconds. The owner can
-give a refill in the SQL Editor (the query is at the top of the migration).
+`custom_data { user_id, kind: "hearts", site: "nahwi" }` (`lib/paddle-client.ts` `checkoutRefill`) and comes back
+with `?refilled=1`. The Mantiqi's webhook turns a `transaction.completed` of kind "hearts" and site "nahwi" into
+`nahwi.profiles.hearts = { n: 5, at, r }`, written as an upsert with the schema headers, so an account without a
+profile at The Nahwi gets one with the refill (an account deleted before the payment arrived is answered 200, not
+tried again); this repository's own `api/_paddle.js` does the same if it is ever a destination again. The page's
+account sync picks it up within seconds. The owner can give a refill in the SQL Editor (the query is at the top of the
+migration).
 
 ## Support (gifts)
 
 `components/SupportDialog.astro`, `SUPPORT.donateUrl` in `config/site.ts` (or env `DONATE_URL`): a heart button
 "Support" in the header opens a window with a gift of any amount (a Stripe Payment Link with a free
-amount, live since 10 November 2026, opened in a new tab; Paddle sells products only). "Sponsor a student" was taken
+amount, opened in a new tab; Paddle sells products only). On The Nahwi since 19 December 2026 with **The Mantiqi's own
+Stripe link** (`https://buy.stripe.com/6oU8wOdkGg2g1rAe6x2VG00`, the default of `donateUrl`; decisions 2026-12-19), so
+a gift is paid on The Mantiqi's page at Stripe and lands with The Mantiqi; the window (`support.donateBody`) and the
+privacy page (`privacy.gifts`) say so. Never in the apps: `chrome.css` hides every `[data-support]` with `data-app`
+(Android and iPhone), and the window neither opens nor nudges there (tested in `e2e/tools.spec.ts`,
+`e2e/app-ios.spec.ts`, `test/shared-subscription.test.ts`). "Sponsor a student" was taken
 out on 18 November 2026. Without a donateUrl nothing is shown.
 
 The window also opens by itself now and then (`scripts/support-nudge.ts`, the rule `nudgeDue` tested in
@@ -265,8 +328,10 @@ gift link that gifts are paid on Stripe's page (`privacy.gifts`). What needs an 
 on: the part "If you sign in", and the sentence that an account keeps the hearts too (`privacy.heartsAccount`, after
 `privacy.hearts`; since 18 December 2026).
 
-Since 18 December 2026 (as The Mantiqi's terms since its commit 6ac4bb7) the terms say that one account serves The
-Nahwi and The Mantiqi, deleted on both at once ("Accounts"), and set the rules for the questions and remarks under
+Since 19 December 2026 the terms say that one subscription covers The Nahwi and The Mantiqi ("Full access") and that
+full access is sold through The Mantiqi, whose name Paddle's checkout and receipt may show ("Payment"); the pricing
+page asks and answers the same. Since 18 December 2026 (as The Mantiqi's terms since its commit 6ac4bb7) the terms say
+that one account serves The Nahwi and The Mantiqi, deleted on both at once ("Accounts"), and set the rules for the questions and remarks under
 the lessons ("Questions and remarks", `#questions-and-remarks`): no tolerance for objectionable content or abusive
 users, a moderator reads every message first, reported messages are read again as a rule within 24 hours, and a
 moderator may remove a message and block its writer. Google Play's policy on user-generated content asks for this.

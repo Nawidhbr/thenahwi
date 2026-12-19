@@ -52,8 +52,16 @@ export function prices(c: PaddleConfig): Promise<Prices> {
 const discountCode = () => { try { return sessionStorage.getItem("nahwi-discount") || undefined; } catch { return undefined; } };
 
 /**
- * Paddle's overlay checkout for this plan, carrying the learner's account (api/paddle.js writes the licence). A
- * discount code from a link is filled in; any other Paddle discount code can be typed in Paddle's checkout itself.
+ * Which site a payment comes from, in its custom_data. The checkout runs in The Mantiqi's Paddle account (one
+ * subscription for both sites, decisions 2026-12-19), whose webhook (themantiqi.com/api/paddle/) writes every
+ * subscription into The Mantiqi's licences, which count here too (lib/licences.ts); for a hearts refill it uses this to
+ * refill The Nahwi's hearts, not The Mantiqi's. In Paddle's dashboard it shows where a payment was made.
+ */
+export const SITE_OF_PAYMENT = "nahwi";
+
+/**
+ * Paddle's overlay checkout for this plan, carrying the learner's account (The Mantiqi's webhook writes the licence).
+ * A discount code from a link is filled in; any other Paddle discount code can be typed in Paddle's checkout itself.
  */
 export async function checkout(c: PaddleConfig, plan: Plan, user: { id: string; email?: string }, locale: string) {
   const P = await paddle(c.token);
@@ -61,14 +69,15 @@ export async function checkout(c: PaddleConfig, plan: Plan, user: { id: string; 
     items: [{ priceId: plan === "yearly" ? c.yearly : c.monthly, quantity: 1 }],
     discountCode: discountCode(),
     customer: user.email ? { email: user.email } : undefined,
-    customData: { user_id: user.id },
+    customData: { user_id: user.id, site: SITE_OF_PAYMENT },
     settings: { displayMode: "overlay", theme: "light", locale: PADDLE_LOCALES.includes(locale) ? locale : "en", allowLogout: false, successUrl: `${location.origin}/${locale}/account/?paid=1` },
   });
 }
 
 /**
- * Paddle's overlay checkout for a hearts refill (a one-time price): carries the learner and kind "hearts", which
- * api/paddle.js turns into five hearts on the profile; back to the same page with ?refilled=1.
+ * Paddle's overlay checkout for a hearts refill (a one-time price): carries the learner, kind "hearts" and the site,
+ * which The Mantiqi's webhook turns into five hearts on The Nahwi's profile (nahwi.profiles); back to the same page
+ * with ?refilled=1.
  */
 export async function checkoutRefill(c: PaddleConfig, user: { id: string; email?: string }, locale: string) {
   if (!c.refill) throw new Error("no refill price");
@@ -79,7 +88,7 @@ export async function checkoutRefill(c: PaddleConfig, user: { id: string; email?
   P.Checkout.open({
     items: [{ priceId: c.refill, quantity: 1 }],
     customer: user.email ? { email: user.email } : undefined,
-    customData: { user_id: user.id, kind: "hearts" },
+    customData: { user_id: user.id, kind: "hearts", site: SITE_OF_PAYMENT },
     settings: { displayMode: "overlay", theme: "light", locale: PADDLE_LOCALES.includes(locale) ? locale : "en", allowLogout: false, successUrl: back.toString() },
   });
 }

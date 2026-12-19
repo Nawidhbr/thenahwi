@@ -1,28 +1,29 @@
 {
-  "_note": "Prices of full access, read by config/pricing.ts and by scripts/paddle-prices.mjs. COPIED FROM THE MANTIQI: the amounts and the Paddle ids below are placeholders until The Nahwi has its own Paddle products and the owner has chosen its prices (docs/setup-new-site.md). Amounts include VAT, in euro unless a group names its own currency.",
+  "_note": "THE MANTIQI'S PRICES (decisions 2026-12-19: one subscription for both sites). The amounts, country groups and Paddle ids are copied from The Mantiqi's apps/web/src/config/pricing.json and must stay the same as there: every purchase on thenahwi.com is made in The Mantiqi's Paddle account, and its webhook (themantiqi.com/api/paddle/) writes the licence into The Mantiqi's licences, which The Nahwi reads too (lib/licences.ts). The prices are written into Paddle only by The Mantiqi's repository (its paddle-prices.yml): writtenBy says so, and scripts/paddle-prices.mjs here refuses to write them. To change a price, change it in The Mantiqi first, then copy it here. Read by config/pricing.ts. Amounts include VAT, in euro unless a group names its own currency.",
+  "writtenBy": "themantiqi",
   "currency": "EUR",
   "paddle": {
-    "monthly": "pri_replace_monthly",
-    "yearly": "pri_replace_yearly",
-    "lifetimeRetired": "pri_replace_lifetime",
-    "clientToken": "",
-    "refill": "pri_replace_refill"
+    "monthly": "pri_01m6ym1ech171jn9qh5hykc71e",
+    "yearly": "pri_01m6ym40vbfdewns9cdj0y5fgw",
+    "lifetimeRetired": "pri_01m7razxa11pswj0ng7we71j6m",
+    "clientToken": "live_8027c216083ecfe27968f50dc13",
+    "refill": "pri_01m7qsg527s14kndn0wcjhmfzx"
   },
   "base": {
-    "monthly": 24,
-    "yearly": 240
+    "monthly": 12,
+    "yearly": 120
   },
   "uk": {
     "currency": "GBP",
-    "monthly": 20,
-    "yearly": 200,
+    "monthly": 10,
+    "yearly": 100,
     "countries": [
       "GB"
     ]
   },
   "middle": {
-    "monthly": 10,
-    "yearly": 100,
+    "monthly": 5,
+    "yearly": 50,
     "countries": [
       "TR",
       "MY",
@@ -59,8 +60,8 @@
     ]
   },
   "low": {
-    "monthly": 7,
-    "yearly": 36,
+    "monthly": 3.5,
+    "yearly": 18,
     "countries": [
       "IN",
       "PK",

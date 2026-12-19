@@ -24,7 +24,7 @@ const SCHEMA = "nahwi";
 const schemaMisses = [];
 const user = { id: "11111111-1111-1111-1111-111111111111", aud: "authenticated", role: "authenticated", email: "learner@example.org", app_metadata: { provider: "email" }, user_metadata: {}, created_at: "2026-11-08T12:00:00Z" };
 const session = { access_token: "t", refresh_token: "r", token_type: "bearer", expires_in: 3600, expires_at: Math.floor(Date.now() / 1000) + 3600, user };
-const fakePaddle = `window.Paddle={Initialize(o){window.__paddleInit=o},PricePreview(o){return Promise.resolve({data:{address:{countryCode:"NL"},details:{lineItems:o.items.map(i=>({price:{id:i.priceId},formattedTotals:{total:i.priceId==="${M}"?"€24":"€240"},totals:{total:i.priceId==="${M}"?"2400":"24000"}}))}}})},Checkout:{open(o){window.__checkout=o}}};`;
+const fakePaddle = `window.Paddle={Initialize(o){window.__paddleInit=o},PricePreview(o){return Promise.resolve({data:{address:{countryCode:"NL"},details:{lineItems:o.items.map(i=>({price:{id:i.priceId},formattedTotals:{total:i.priceId==="${M}"?"€12":"€120"},totals:{total:i.priceId==="${M}"?"1200":"12000"}}))}}})},Checkout:{open(o){window.__checkout=o}}};`;
 
 const results = [];
 // The study data as built (lib/study-data.ts): the free book, the previews and the books with what each needs first.
@@ -71,7 +71,10 @@ const iosBridge = () => {
     addListener: (plugin, event) => { calls.push({ plugin, method: "addListener", options: event }); return { remove() {} }; },
   };
 };
-async function ctx({ signedIn = false, licence = null, scores = null, android = false, ios = false } = {}) {
+// licence: a licence of The Nahwi's own (nahwi.licences), also kept in the browser; mantiqi: one kept with The Mantiqi
+// (public.licences, read through nahwi.mantiqi_licences(): one subscription for both sites), which the browser learns
+// only from the account sync.
+async function ctx({ signedIn = false, licence = null, mantiqi = null, scores = null, android = false, ios = false } = {}) {
   const c = await browser.newContext();
   const errors = [];
   await c.route("https://cdn.paddle.com/**", (r) => r.fulfill({ contentType: "application/javascript", body: fakePaddle }));
@@ -90,6 +93,7 @@ async function ctx({ signedIn = false, licence = null, scores = null, android = 
     if (p === "/rest/v1/rpc/merge_visited") return j([]);
     if (p === "/rest/v1/profiles") return j([{ madrasa: null }]);
     if (p === "/rest/v1/licences") return j(licence ? [{ starts_at: "2026-01-01T00:00:00Z", ends_at: licence, manage_url: null, update_url: null }] : []);
+    if (p === "/rest/v1/rpc/mantiqi_licences") return j(mantiqi ? [{ starts_at: "2026-01-01T00:00:00Z", ends_at: mantiqi, manage_url: "https://buyer.paddle.com/cancel", update_url: null }] : []);
     return j({});
   });
   await c.addInitScript(({ signedIn, session, licence, scores, madrasa }) => {
@@ -123,12 +127,14 @@ ok("payments on in the build (paywall)", study.paywall === true, String(study.pa
   await page.goto(`${BASE}/en/pricing/`);
   await page.waitForTimeout(800);
   const text = await page.locator("main").innerText();
-  ok("pricing shows Paddle's prices, monthly and yearly", text.includes("€240") && text.includes("€24") && !/for life/i.test(text), text.replace(/\n+/g, " | ").slice(0, 200));
+  ok("pricing shows Paddle's prices, monthly and yearly", text.includes("€120") && text.includes("€12") && !/for life/i.test(text), text.replace(/\n+/g, " | ").slice(0, 200));
+  ok("pricing says one subscription opens The Mantiqi too", /The Mantiqi too: one subscription opens both sites/.test(text));
   ok("pricing has a subscribe button", await vis(page, "main [data-subscribe]"));
   await page.locator("main [data-subscribe]").first().click();
   await page.waitForTimeout(800);
   ok("subscribe window opens", await page.locator("[data-sub-dialog]").evaluate((d) => d.open));
   const st = await page.locator("[data-sub-dialog]").innerText();
+  ok("subscribe window says one subscription covers both sites", /One subscription for The Nahwi and The Mantiqi/.test(st));
   await page.locator('[data-sub-step="plan"] [type=submit]').first().click();
   await page.waitForTimeout(500);
   const st2 = await page.locator("[data-sub-dialog] [data-sub-step]:not([hidden])").innerText();
@@ -154,6 +160,9 @@ ok("payments on in the build (paywall)", study.paywall === true, String(study.pa
   if (co) {
     ok("checkout carries the account", co.customData?.user_id === user.id && co.customer?.email === user.email);
     ok("a subscription, with no kind of its own", !co.customData?.kind, JSON.stringify(co.customData));
+    ok("checkout names the site (The Mantiqi's Paddle account sells for both)", co.customData?.site === "nahwi", JSON.stringify(co.customData));
+    const init = await page.evaluate(() => window.__paddleInit || null);
+    ok("checkout runs with The Mantiqi's public client token (pricing.json)", init?.token === pricing.paddle.clientToken && /^live_/.test(init?.token || ""), String(init?.token));
     ok("checkout carries the yearly price (the preselected plan)", co.items?.[0]?.priceId === Y, co.items?.[0]?.priceId);
     ok("checkout carries the discount code", co.discountCode === "FAMILIE10", String(co.discountCode));
     ok("checkout returns to the account page", /\/en\/account\/\?paid=1$/.test(co.settings?.successUrl || ""), co.settings?.successUrl);
@@ -190,6 +199,7 @@ const all = Object.fromEntries(terms.map((s) => [s, 10]));
   await page.waitForTimeout(1200);
   const rc = await page.evaluate(() => window.__checkout || null);
   ok("hearts: refill checkout", !!rc && rc.items?.[0]?.priceId === pricing.paddle.refill && rc.customData?.kind === "hearts" && rc.customData?.user_id === user.id && /refilled=1/.test(rc.settings?.successUrl || ""), JSON.stringify(rc?.customData));
+  ok("hearts: the refill names The Nahwi, so The Mantiqi's webhook refills The Nahwi's hearts", rc?.customData?.site === "nahwi", JSON.stringify(rc?.customData));
   await page.goto(LESSON);
   ok(`free: first ${BOOK} lesson locked by access`, (await lockOf(page)) === "access", await lockOf(page));
   ok("free: access note offers full access", await vis(page, ".access-note [data-subscribe]"));
@@ -207,6 +217,22 @@ const all = Object.fromEntries(terms.map((s) => [s, 10]));
   ok("paid: account shows full access", /full access, until/i.test(await page.locator("[data-plan]").innerText()), await page.locator("[data-plan]").innerText());
   ok("paid: upgrade link hidden", !(await vis(page, "[data-plan-upgrade]")));
   ok("no script errors (paid)", errors.length === 0, errors.join(" ; "));
+  await c.close();
+}
+// 5b. Full access bought on either site is kept with The Mantiqi (one subscription for both sites, 2026-12-19): the
+// browser knows nothing yet; the account sync reads it through nahwi.mantiqi_licences() and the paid book opens.
+{
+  const until = new Date(Date.now() + 200 * 86400e3).toISOString();
+  const { c, page, errors } = await ctx({ signedIn: true, mantiqi: until, scores: all });
+  await page.goto(LESSON);
+  ok(`The Mantiqi's licence: before the sync, the first ${BOOK} lesson is locked`, (await lockOf(page)) === "access", await lockOf(page));
+  await page.goto(`${BASE}/en/account/`);
+  await page.waitForTimeout(1500);
+  ok("The Mantiqi's licence: the account page shows full access", /full access, until/i.test(await page.locator("[data-plan]").innerText()), await page.locator("[data-plan]").innerText());
+  ok("The Mantiqi's licence: its link to cancel", (await page.locator("[data-plan-manage]").getAttribute("href")) === "https://buyer.paddle.com/cancel");
+  await page.goto(LESSON);
+  ok(`The Mantiqi's licence: then the first ${BOOK} lesson opens`, (await lockOf(page)) === "", await lockOf(page));
+  ok("no script errors (The Mantiqi's licence)", errors.length === 0, errors.join(" ; "));
   await c.close();
 }
 // 6. Android app: nothing to buy, also on a locked lesson.

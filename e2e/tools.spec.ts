@@ -94,6 +94,38 @@ test("the support window opens by itself only now and then, and 'Not now' puts i
   await expect(dialog).not.toHaveAttribute("open", /.*/);
 });
 
+test("on the website the Support button opens the gift window, with The Mantiqi's Stripe link", async ({ page }) => {
+  test.skip(!SUPPORT, "no donate link (config/site.ts SUPPORT)");
+  await page.goto("/en/scholars/");
+  const button = page.locator(".nav-support");
+  await expect(button).toBeVisible();
+  await expect(button).toHaveAttribute("href", "https://buy.stripe.com/6oU8wOdkGg2g1rAe6x2VG00");
+  await button.click();
+  const dialog = page.locator("[data-support-dialog]");
+  await expect(dialog).toHaveAttribute("open", "");
+  await expect(dialog.locator(".kicker")).toHaveText("Support The Nahwi");
+  await expect(dialog).toContainText("on The Mantiqi's page at Stripe");
+  const give = dialog.locator("a.account-primary");
+  await expect(give).toHaveAttribute("href", "https://buy.stripe.com/6oU8wOdkGg2g1rAe6x2VG00");
+  await expect(give).toHaveAttribute("target", "_blank");
+  // The privacy page says where a gift is paid.
+  await page.goto("/en/privacy/");
+  await expect(page.locator("article.legal")).toContainText("paid on The Mantiqi's own page at Stripe");
+});
+
+test("in the iPhone app the gift button is hidden and opens nothing", async ({ page }) => {
+  test.skip(!SUPPORT, "no donate link (config/site.ts SUPPORT)");
+  await page.addInitScript(() => localStorage.setItem("nahwi-support", JSON.stringify({ n: 50, next: 0 })));
+  await page.goto("/en/?source=ios");
+  await expect(page.locator("html")).toHaveAttribute("data-app", "ios");
+  await page.goto("/en/scholars/");
+  await expect(page.locator(".nav-support")).toHaveCount(1);
+  await expect(page.locator(".nav-support")).toBeHidden();
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  await page.waitForTimeout(1500);
+  await expect(page.locator("[data-support-dialog][open]")).toHaveCount(0);
+});
+
 test("the support window never opens by itself on the prices page", async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem("nahwi-support", JSON.stringify({ n: 50, next: 0 })));
   await page.goto("/en/pricing/");
@@ -109,6 +141,8 @@ test("in the Android app no payment is offered: no gift button, no prices link, 
   // Kept for the session: a later page without the parameter is still the app.
   await page.goto("/en/scholars/");
   await expect(page.locator("html")).toHaveAttribute("data-app", "android");
+  // The button is on the page (the website's gift link is set), but hidden in the app.
+  if (SUPPORT) await expect(page.locator(".nav-support")).toHaveCount(1);
   await expect(page.locator(".nav-support")).toBeHidden();
   await expect(page.locator('a[href="/en/pricing/"]').first()).toBeHidden();
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));

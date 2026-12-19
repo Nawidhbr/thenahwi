@@ -18,14 +18,18 @@ type Calls = { path: string; body: unknown }[];
 // Every request to the database must name The Nahwi's schema (e2e/supabase.ts): checked after each test.
 guardSchema();
 
+type Licence = { starts_at: string; ends_at: string | null; manage_url: string | null; update_url: string | null };
+
 /**
  * Answer Supabase: the account already holds `remote` scores (and `seen` steps); records what the page sends. With
- * `noProfile`, the account has no profile at The Nahwi (one made on The Mantiqi, in the shared project).
+ * `noProfile`, the account has no profile at The Nahwi (one made on The Mantiqi, in the shared project). `mantiqi`:
+ * the account's licences at The Mantiqi (public.licences), answered by nahwi.mantiqi_licences(); `noMantiqiFunction`:
+ * the project does not have that function yet (PostgREST's 404).
  */
-async function fakeSupabase(page: Page, remote: Record<string, number> = {}, seen: string[] = [], opts: { noProfile?: boolean } = {}) {
+async function fakeSupabase(page: Page, remote: Record<string, number> = {}, seen: string[] = [], opts: { noProfile?: boolean; mantiqi?: Licence[]; noMantiqiFunction?: boolean } = {}) {
   const calls: Calls = [];
   // The account's licences; the access code FRIENDS2026 (any case, spaces or dashes) adds one for 30 days.
-  const licences: { starts_at: string; ends_at: string | null; manage_url: null; update_url: null }[] = [];
+  const licences: Licence[] = [];
   await page.route(`${SUPABASE}/**`, async (route: Route) => {
     const req = route.request();
     const url = new URL(req.url());
@@ -64,6 +68,10 @@ async function fakeSupabase(page: Page, remote: Record<string, number> = {}, see
       case "/rest/v1/rpc/merge_visited": return json([...new Set([...seen, ...(((body as { incoming?: string[] })?.incoming) || [])])]);
       case "/rest/v1/profiles": return json(req.method() === "GET" && !opts.noProfile ? [{ madrasa: null }] : []);
       case "/rest/v1/licences": return json(licences);
+      // One subscription for both sites (decisions 2026-12-19): The Mantiqi's licences, read through The Nahwi's schema.
+      case "/rest/v1/rpc/mantiqi_licences":
+        if (opts.noMantiqiFunction) return json({ code: "PGRST202", message: "Could not find the function nahwi.mantiqi_licences without parameters in the schema cache" }, 404);
+        return json(opts.mantiqi ?? []);
       case "/rest/v1/rpc/redeem_code": {
         const code = String((body as { code?: string })?.code || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
         if (code !== "FRIENDS2026") return json({ ok: false, reason: "unknown" });
@@ -233,6 +241,42 @@ test("an access code from a link waits for the sign-in and then gives full acces
   expect(await page.evaluate(() => sessionStorage.getItem("nahwi-redeem"))).toBeNull();
 });
 
+test("full access bought on either site (kept with The Mantiqi) counts here: the plan, its links and the access", async ({ page }) => {
+  const until = new Date(Date.now() + 40 * 86400e3).toISOString();
+  const calls = await fakeSupabase(page, {}, [], {
+    mantiqi: [{ starts_at: new Date(Date.now() - 86400e3).toISOString(), ends_at: until, manage_url: "https://buyer.paddle.com/subscriptions/sub_1/cancel", update_url: "https://buyer.paddle.com/subscriptions/sub_1/update-payment-method" }],
+  });
+  await page.goto("/en/account/");
+  const box = page.locator("[data-account]");
+  await box.locator('[name="email"]').fill("learner@example.org");
+  await box.locator("[data-send]").click();
+  await box.locator('[name="code"]').fill("123456");
+  await box.locator("[data-verify]").click();
+  await expect(box).toHaveAttribute("data-state", "in");
+  await expect(box.locator("[data-plan]")).toContainText(/full access, until/i);
+  await expect(box.locator("[data-plan-manage]")).toHaveAttribute("href", "https://buyer.paddle.com/subscriptions/sub_1/cancel");
+  await expect(box.locator("[data-plan-update]")).toHaveAttribute("href", "https://buyer.paddle.com/subscriptions/sub_1/update-payment-method");
+  await expect(box.locator("[data-plan-upgrade]")).toBeHidden();
+  // The browser keeps the access for the locks (head-study.js), from The Mantiqi's licence.
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem("nahwi-access") || "null"))).toEqual({ paid: true, until });
+  expect(calls.some((c) => c.path === "/rest/v1/rpc/mantiqi_licences")).toBe(true);
+});
+
+test("before the project has The Mantiqi's licences function, The Nahwi's own licences still count", async ({ page }) => {
+  await fakeSupabase(page, {}, [], { noMantiqiFunction: true });
+  await page.goto("/en/account/?redeem=FRIENDS2026");
+  const box = page.locator("[data-account]");
+  await box.locator('[name="email"]').fill("learner@example.org");
+  await box.locator("[data-send]").click();
+  await box.locator('[name="code"]').fill("123456");
+  await box.locator("[data-verify]").click();
+  await expect(box).toHaveAttribute("data-state", "in");
+  await expect(box.locator("[data-plan]")).toContainText(/free account/i);
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem("nahwi-access") || "null"))).toEqual({ paid: false, until: null });
+  await box.locator("[data-redeem]").click();
+  await expect(box.locator("[data-plan]")).toContainText(/full access, until/i);
+});
+
 test("Google sign-in leaves for Supabase and asks to come back to the account page", async ({ page }) => {
   await fakeSupabase(page);
   await page.goto("/en/account/");
@@ -343,4 +387,6 @@ test("the privacy page says that an account keeps the hearts only while accounts
   // With accounts on it also says that the account is shared with The Mantiqi, and deleted on both.
   if (ACCOUNTS) await expect(legal).toContainText("One account for both sites");
   else await expect(legal).not.toContainText("One account for both sites");
+  // One subscription for both sites (2026-12-19): full access is read from The Mantiqi, and the page says so.
+  if (ACCOUNTS) await expect(legal).toContainText("Full access is the exception: one subscription covers both sites and is kept with The Mantiqi");
 });

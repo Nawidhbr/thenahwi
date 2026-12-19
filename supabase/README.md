@@ -15,9 +15,10 @@ than once, all in one transaction. Accounts (`auth.users`) are shared: one accou
 Running it (once, and again after a change to it):
 
 1. Supabase dashboard → The Mantiqi's project → **SQL Editor** → New query.
-2. Paste the whole of `nahwi-schema.sql` and press **Run**. The result is four lines, each with status `ok`: nine
+2. Paste the whole of `nahwi-schema.sql` and press **Run**. The result is five lines, each with status `ok`: nine
    tables in `nahwi`, each with row-level security; no account without a profile at The Nahwi; the triggers
-   `on_auth_user_created` (The Mantiqi's) and `on_auth_user_created_nahwi`; the API roles may use `nahwi`.
+   `on_auth_user_created` (The Mantiqi's) and `on_auth_user_created_nahwi`; the API roles may use `nahwi`; signed-in
+   readers, not anon, may read The Mantiqi's licences through `nahwi.mantiqi_licences()`.
 3. **Project Settings → Data API** (older dashboards: Settings → API) **→ Exposed schemas**: add `nahwi`, keep
    `public` (and whatever else is there), and save. Do not remove `public` or move `nahwi` before it: a request that
    names no schema, as all of The Mantiqi's do, goes to the first one.
@@ -32,8 +33,12 @@ never dropped or replaced. It gives every new account (made on either site) a pr
 The Mantiqi's trigger makes in `public`, and never stops a sign-up: if the profile cannot be made, the account is
 made all the same (a warning in the log) and the file's backfill, run again, makes it. The site copes with a missing
 profile meanwhile (the madrasa path and the hearts stay in the browser; a refill bought with Paddle makes the profile).
-Nothing else of `public`, of The Mantiqi's trigger or of the auth settings is read or changed, and nothing is copied
-from The Mantiqi: the backfill makes only empty profiles for the accounts that exist.
+Nothing else of `public`, of The Mantiqi's trigger or of the auth settings is changed, and nothing is copied from The
+Mantiqi: the backfill makes only empty profiles for the accounts that exist. One thing of `public` is read: since 19
+December 2026 one subscription covers both sites (decisions 2026-12-19), every subscription is written into The
+Mantiqi's `public.licences`, and `nahwi.mantiqi_licences()` returns the signed-in reader's own rows of it (four
+columns: `starts_at`, `ends_at`, `manage_url`, `update_url`), as a stable security-definer function with an empty
+search path, for `authenticated` and `service_role` only. It is the only object in `nahwi` that names `public`.
 
 The rights: the API roles (`anon`, `authenticated`, `service_role`) may use the schema; readers get on each table only
 what the migrations grant by name (Supabase no longer grants every new table to every role, since 30 October 2026, and
@@ -48,7 +53,10 @@ read them in `nahwi.` (`nahwi.create_access_code(…)`, `nahwi.access_codes`, `n
 
 **A new migration** for The Nahwi is written for `nahwi` (every name as `nahwi.<name>`, `search_path = ''`, safe to run
 again), added to the end of `nahwi-schema.sql`, and the file is run again as above; also add it to `migrations/` in
-the `public` form if it is shared with The Mantiqi. `apps/web/test/shared-project.test.ts` checks that every table,
+the `public` form if it is shared with The Mantiqi. One that is The Nahwi's alone (no form in `public`) also stands by
+itself in **`nahwi-migrations/`**, wrapped in its own transaction, so it can be run alone in the SQL Editor; the test
+keeps its statements word for word in `nahwi-schema.sql`, and `tests/nahwi/run.sh` runs it alone, twice, on a
+database where it was missing. So far: `20261219120000_mantiqi_licences.sql` (The Mantiqi's licences, read here). `apps/web/test/shared-project.test.ts` checks that every table,
 function, view, policy, index and column of `migrations/` is in `nahwi-schema.sql`, and that it names nothing in
 `public`.
 
@@ -61,16 +69,20 @@ function, view, policy, index and column of `migrations/` is in `nahwi-schema.sq
 - runs The Mantiqi's tests 10–40 three times: as they are on a database without `nahwi` (the baseline), as they are on
   a database with `nahwi` (The Mantiqi's schema behaves as before), and turned to `nahwi` (every `public.` read as
   `nahwi.`); the three outputs must be the same line for line;
+- runs each file of `nahwi-migrations/` alone, twice, where its functions were dropped, and checks that it makes the
+  same functions and rights as `nahwi-schema.sql`;
 - runs `tests/nahwi/50-shared-project.sql`: nothing of The Mantiqi changed by either run (a fingerprint of its
   functions, tables, rights, policies, triggers and rows); the accounts made before get a profile; every function,
   column, constraint, policy, index and the view the same as in `public` once `nahwi` reads `public`, with
-  `search_path = ''` and no reference to `public`; a new account made by the auth server's role gets a profile in
+  `search_path = ''` and no reference to `public` (but `mantiqi_licences`, checked on its own: the reader's own rows of
+  `public.licences`, newest first, four columns, read only, nothing for anon or without a reader, The Mantiqi
+  unchanged); a new account made by the auth server's role gets a profile in
   both; progress, export, moderators, codes and messages kept apart; the rights of anon, a reader and the service role;
   a sign-up that goes through when The Nahwi's profile cannot be made, and the profile made by running the file again;
   deleting an account on either site deletes it on both.
 
-Last run (18 December 2026, PostgreSQL 16.15): all as expected (10–40 the same 92, 130, 94 and 136 lines; 50: 10
-checks).
+Last run (19 December 2026, PostgreSQL 16.15): all as expected (10–40 the same 92, 130, 94 and 136 lines; the one
+migration of `nahwi-migrations/` alone; 50: 11 checks).
 
 ## The Mantiqi's history
 

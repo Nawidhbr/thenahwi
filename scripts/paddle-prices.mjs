@@ -2,12 +2,20 @@
 // in apps/web/src/config/pricing.json, the base amount in euro, one override for the UK in pounds and one each for the
 // middle and the low countries, a quantity of one, and status active; the retired lifetime price is archived (its
 // licences stay); for the hearts refill only the quantity of one.
-// Run by GitHub Actions (paddle-prices.yml) with the secret PADDLE_API_KEY (Paddle → Developer tools →
+// Off for The Nahwi while it sells The Mantiqi's prices (writtenBy in pricing.json; below). Run by GitHub Actions
+// (paddle-prices.yml, by hand only) with the secret PADDLE_API_KEY (Paddle → Developer tools →
 // Authentication, a key that may write prices). Without the key it only prints what it would send.
 // Changing a price's amount does not change what an existing subscription pays.
 import { readFileSync } from "node:fs";
 
 const cfg = JSON.parse(readFileSync(new URL("../apps/web/src/config/pricing.json", import.meta.url), "utf8"));
+// The Nahwi sells The Mantiqi's prices (decisions 2026-12-19: one subscription for both sites): they are The Mantiqi's
+// Paddle products, written into Paddle only by The Mantiqi's repository. Writing them from here would change The
+// Mantiqi's prices, so this script stops before anything is sent, with or without a key.
+if (cfg.writtenBy && cfg.writtenBy !== "thenahwi") {
+  console.log(`These are ${cfg.writtenBy}'s prices (config/pricing.json writtenBy): they are written into Paddle by that repository's paddle-prices.yml, not from here. Nothing sent.`);
+  process.exit(0);
+}
 const key = process.env.PADDLE_API_KEY;
 const api = process.env.PADDLE_API || "https://api.paddle.com";
 const cents = (amount) => String(Math.round(amount * 100));

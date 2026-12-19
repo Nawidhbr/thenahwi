@@ -1,12 +1,11 @@
-# Writes the country prices of full access into Paddle (scripts/paddle-prices.mjs) whenever
-# apps/web/src/config/pricing.json changes on main, or by hand (Actions → Paddle prices → Run workflow).
-# Needs the repository secret PADDLE_API_KEY (a Paddle API key that may write prices).
+# Writes the country prices of full access into Paddle (scripts/paddle-prices.mjs), by hand only (Actions → Paddle
+# prices → Run workflow). Needs the repository secret PADDLE_API_KEY (a Paddle API key that may write prices).
+# OFF for The Nahwi (decisions 2026-12-19): it sells The Mantiqi's prices, one subscription for both sites, and those
+# are written into Paddle only by The Mantiqi's repository. So it no longer runs when pricing.json changes, and the
+# script stops before sending anything while pricing.json says writtenBy "themantiqi" (apps/web/test/shared-subscription.test.ts).
 name: Paddle prices
 
 on:
-  push:
-    branches: [main]
-    paths: [apps/web/src/config/pricing.json, scripts/paddle-prices.mjs]
   workflow_dispatch:
 
 jobs:

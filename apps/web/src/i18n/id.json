@@ -243,7 +243,7 @@
     "heartsAccount": "Dengan akun, hati Anda juga disimpan di akun, agar sama di setiap perangkat; isi ulang yang dibeli melalui Paddle dicatat di sana.",
     "accountTitle": "Jika Anda masuk",
     "account": "Saat Anda masuk, dengan alamat email atau dengan Google, akun Anda menyimpan alamat email Anda, nilai tes Anda, langkah yang telah Anda lihat dan jalur madrasah yang Anda pilih, agar Anda dapat melanjutkan di perangkat lain. Jika Anda masuk dengan Google, Google juga memberi kami nama Anda dan alamat foto profil Anda; kami tidak meminta lebih. Akun disimpan di Supabase di Uni Eropa (Frankfurt), yang juga menyimpan catatan masuk (waktu dan alamat IP) untuk keamanan selama waktu terbatas; email masuk dikirim melalui Resend. Sesi Anda disimpan di penyimpanan lokal browser, bukan di cookie. Di halaman akun Anda dapat mengunduh semua yang disimpan tentang Anda, atau menghapus akun Anda, yang menghapusnya beserta seluruh isinya seketika.",
-    "accountShared": "Satu akun untuk kedua situs: The Nahwi adalah situs dari The Mantiqi ({parentSite}), dan keduanya berbagi akun. Akun yang dibuat di salah satu situs adalah akun yang sama di situs yang lain, disimpan sekali dalam proyek Supabase yang sama; apa yang disimpan tiap situs untuknya (kemajuan, akses, hati, dan pesan) tetap terpisah, dan tidak ada situs yang menampilkan milik situs lainnya. Karena itu email untuk masuk dan layar masuk Google menyebut nama The Mantiqi. Menghapus akun Anda di salah satu situs menghapusnya di keduanya, beserta semua yang disimpan untuknya di keduanya.",
+    "accountShared": "Satu akun untuk kedua situs: The Nahwi adalah situs dari The Mantiqi ({parentSite}), dan keduanya berbagi akun. Akun yang dibuat di salah satu situs adalah akun yang sama di situs yang lain, disimpan sekali dalam proyek Supabase yang sama; apa yang disimpan tiap situs untuknya (kemajuan, hati, dan pesan) tetap terpisah, dan tidak ada situs yang menampilkan milik situs lainnya. Karena itu email untuk masuk dan layar masuk Google menyebut nama The Mantiqi. Pengecualiannya adalah akses penuh: satu langganan mencakup kedua situs dan disimpan di The Mantiqi, di situs mana pun ia dibeli, sehingga The Nahwi membaca dari The Mantiqi apakah akun Anda memiliki akses penuh, sampai kapan, dan tautan untuk mengelola langganan Anda. Menghapus akun Anda di salah satu situs menghapusnya di keduanya, beserta semua yang disimpan untuknya di keduanya.",
     "accountApple": "Jika Anda masuk dengan Apple, layar masuk Apple menyebut nama The Mantiqi, karena kedua situs berbagi akun. Di situs ini Apple hanya memberi kami alamat email Anda, atau, jika Anda memilih menyembunyikannya, sebuah alamat Apple yang meneruskan email kami kepada Anda; nama Anda tidak diteruskan. Apple memberikan nama Anda hanya kepada aplikasi iPhone The Mantiqi, saat pertama kali Anda masuk di sana, lalu akun bersama menyimpannya.",
     "deleteLink": "Cara menghapus akun Anda langkah demi langkah, dan apa yang dihapus serta apa yang disimpan: {link}.",
     "deleteLinkText": "Hapus akun Anda",
@@ -256,7 +256,7 @@
     "paymentsTitle": "Jika Anda membayar",
     "payments": "Akses penuh dijual oleh Paddle sebagai merchant of record, berdasarkan kebijakan privasi Paddle sendiri: Paddle mengelola detail pembayaran, alamat penagihan, dan tanda terima Anda, dan kami tidak pernah melihat nomor kartu Anda; di dasbor Paddle kami melihat apa yang dibutuhkan penjual, seperti alamat email, negara, dan pembayaran Anda. Untuk menampilkan harga bagi negara Anda, halaman harga dan jendela berlangganan memuat skrip Paddle dari server Paddle, yang melihat alamat IP Anda. Akun Anda hanya menyimpan apa yang diperlukan akses penuh: nomor langganan Anda, status dan tanggalnya, serta tautan Paddle untuk membatalkannya atau mengubah cara pembayaran. Jika Anda menghapus akun, data ini terhapus dari pihak kami; Paddle menyimpan catatan pembayarannya selama yang diwajibkan hukum.",
     "appStore": "Di aplikasi iPhone, akses penuh dibeli melalui Apple. RevenueCat, yang mengurus pembelian ini untuk kami, menerima nomor akun Anda (id acak, bukan nama atau alamat Anda) dan apa yang Anda beli; Apple mengurus pembayarannya, dan kami tidak pernah melihat detail pembayaran Anda. Akun Anda menyimpan data yang sama seperti untuk langganan di situs web: nomornya, status dan tanggalnya, serta tautan Apple untuk mengelolanya.",
-    "gifts": "Hadiah melalui tombol dukungan dibayar di halaman Stripe sendiri, berdasarkan kebijakan privasi Stripe; situs ini sendiri tidak menyimpan apa pun darinya."
+    "gifts": "Hadiah melalui tombol dukungan dibayar di halaman The Mantiqi sendiri di Stripe, yang dipakai bersama oleh kedua situs, berdasarkan kebijakan privasi Stripe; situs ini sendiri tidak menyimpan apa pun darinya."
   },
   "account": {
     "link": "Akun",
@@ -408,7 +408,8 @@
           "Setiap jalur madrasah: India, Utsmani, dan Afrika Utara",
           "Setiap kitab dan tingkat, dari kitab dasar pertama sampai al-Kafiyah dan Alfiyah",
           "Tikrar atas semua yang telah Anda lulusi",
-          "Kitab dan pelajaran baru saat ditambahkan"
+          "Kitab dan pelajaran baru saat ditambahkan",
+          "The Mantiqi juga: satu langganan membuka kedua situs"
         ],
         "cta": "Berlangganan",
         "soon": "Segera dibuka",
@@ -444,6 +445,10 @@
       [
         "Apakah isinya diperiksa?",
         "Semua penjelasan masih berupa draf sampai diperiksa oleh seorang guru tata bahasa Arab yang berwenang; setiap pelajaran menyebutkan apakah sudah diperiksa."
+      ],
+      [
+        "Apakah akses penuh juga membuka The Mantiqi?",
+        "Ya. The Nahwi adalah situs dari The Mantiqi, yang mengajarkan mantiq, ilmu logika madrasah, dengan cara yang sama, dan satu langganan membuka kedua situs dengan akun yang sama: akses penuh yang dibeli di salah satu situs berlaku di keduanya."
       ]
     ],
     "terms": "Ketentuan layanan",
@@ -468,6 +473,7 @@
       "Setiap kitab dan tingkat, dengan tes dan tikrar",
       "Kitab dan pelajaran baru saat ditambahkan"
     ],
+    "bothSites": "Satu langganan untuk The Nahwi dan The Mantiqi: akses penuh membuka kedua situs, dengan akun yang sama.",
     "fine": "Bisa dibatalkan kapan saja. Harga sudah termasuk PPN. Bank Anda mungkin menampilkan otorisasi berlaku sampai 31-12-9999: artinya hanya sampai Anda membatalkannya.",
     "close": "Tutup",
     "planLegend": "Pilih cara membayar",
@@ -492,7 +498,7 @@
     "title": "Bantu agar tata bahasa madrasah tetap mudah dijangkau",
     "body": "The Nahwi dibuat oleh satu orang, bersama seorang guru yang memeriksa pelajarannya. Ensiklopedia tetap gratis untuk semua orang; dukungan Anda membiayai kitab baru, terjemahan, dan waktu sang guru.",
     "donateTitle": "Berikan donasi",
-    "donateBody": "Berapa pun jumlah yang Anda pilih, sekali.",
+    "donateBody": "Berapa pun jumlah yang Anda pilih, sekali, di halaman The Mantiqi di Stripe: The Nahwi adalah situs dari The Mantiqi.",
     "donateCta": "Berdonasi",
     "thanks": "Jazakumullahu khairan — semoga Allah membalas Anda dengan kebaikan.",
     "close": "Tutup",
@@ -520,11 +526,11 @@
         ],
         [
           "Akses penuh",
-          "Akses penuh, yaitu langganan berbayar, membuka setiap jalur, kitab, dan tingkat. Sebuah madrasah atau guru dapat membeli akses untuk satu kelas. Akses penuh adalah langganan, bulanan atau tahunan, yang diperpanjang sampai Anda membatalkannya. Akses seumur hidup yang dibeli sebelum 25 November 2026 tetap berlaku selama situs ini berjalan; kami tidak dapat menjamin masa depan, tetapi kami akan berusaha sebaik mungkin menjaga situs tetap berjalan dan mendukung Anda."
+          "Akses penuh, yaitu langganan berbayar, membuka setiap jalur, kitab, dan tingkat. Sebuah madrasah atau guru dapat membeli akses untuk satu kelas. Akses penuh adalah langganan, bulanan atau tahunan, yang diperpanjang sampai Anda membatalkannya. Akses seumur hidup yang dibeli sebelum 25 November 2026 tetap berlaku selama situs ini berjalan; kami tidak dapat menjamin masa depan, tetapi kami akan berusaha sebaik mungkin menjaga situs tetap berjalan dan mendukung Anda. Satu langganan mencakup The Nahwi dan The Mantiqi, yang menaungi The Nahwi: akses penuh yang dibeli di salah satu situs membuka keduanya, untuk akun yang sama."
         ],
         [
           "Pembayaran",
-          "Proses pemesanan kami dijalankan oleh penjual daring kami, Paddle.com. Paddle.com adalah Merchant of Record untuk semua pesanan kami. Paddle melayani semua pertanyaan pelanggan dan menangani pengembalian dan pengembalian dana. Harga sudah termasuk PPN atau pajak penjualan dan dapat berbeda per negara. Langganan diperpanjang pada akhir setiap periode sampai Anda membatalkannya."
+          "Proses pemesanan kami dijalankan oleh penjual daring kami, Paddle.com. Paddle.com adalah Merchant of Record untuk semua pesanan kami. Paddle melayani semua pertanyaan pelanggan dan menangani pengembalian dan pengembalian dana. Harga sudah termasuk PPN atau pajak penjualan dan dapat berbeda per negara. Langganan diperpanjang pada akhir setiap periode sampai Anda membatalkannya. Akses penuh untuk kedua situs dijual melalui The Mantiqi, sehingga halaman pembayaran dan tanda terima Anda dari Paddle dapat menyebut nama The Mantiqi."
         ],
         [
           "Pembatalan dan pengembalian dana",

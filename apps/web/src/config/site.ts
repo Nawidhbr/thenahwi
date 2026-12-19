@@ -52,9 +52,12 @@ export const APPLE_SIGN_IN = true;
  * Support (components/SupportDialog.astro): the "Support" button in the header and the footer opens a window with
  * a gift of any amount at donateUrl (a Stripe Payment Link, a
  * PayPal donate link or a LaunchGood page; Paddle sells products only, so gifts go elsewhere). Without donateUrl the
- * button stays hidden. (DONATE_URL at build time sets it too, to try it.)
+ * button stays hidden. (DONATE_URL at build time overrides it.) Since 19 December 2026 The Mantiqi's own Stripe
+ * Payment Link (a free amount), the same as on themantiqi.com (decisions 2026-12-19): the gift is paid on The
+ * Mantiqi's page at Stripe, which the window and the privacy page say. Never shown in the apps (data-app: Android and
+ * iPhone; chrome.css hides every [data-support], SupportDialog.astro opens nothing there).
  */
-export const SUPPORT = { donateUrl: env.DONATE_URL || "" };
+export const SUPPORT = { donateUrl: env.DONATE_URL || "https://buy.stripe.com/6oU8wOdkGg2g1rAe6x2VG00" };
 
 /**
  * The Mantiqi, the parent site (decisions 2026-11-26): The Nahwi is a site of The Mantiqi. Its address and accounts are

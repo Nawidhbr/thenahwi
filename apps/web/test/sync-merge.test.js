@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { cleanScores, cleanVisited, licenceOf, mergeMadrasa, mergeScores, mergeVisited } from "../src/lib/sync-merge.js";
+import { cleanScores, cleanVisited, joinLicences, licenceOf, mergeMadrasa, mergeScores, mergeVisited } from "../src/lib/sync-merge.js";
 
 // Merging the browser's progress with the account's copy (src/lib/sync-merge.js): nothing is ever lost.
 
@@ -61,5 +61,26 @@ describe("licences", () => {
   });
   it("a licence without an end wins", () => {
     expect(licenceOf([{ starts_at: "2026-11-01T00:00:00Z", ends_at: "2026-12-01T00:00:00Z" }, { starts_at: "2026-11-02T00:00:00Z", ends_at: null }], now)).toEqual({ paid: true, until: null });
+  });
+});
+
+describe("one subscription for both sites: The Nahwi's licences and The Mantiqi's (joinLicences)", () => {
+  const now = Date.parse("2026-12-19T12:00:00Z");
+  const mantiqi = { starts_at: "2026-12-01T00:00:00Z", ends_at: "2027-01-04T00:00:00Z", manage_url: "https://buyer.paddle.com/cancel", update_url: null };
+  const code = { starts_at: "2026-12-10T00:00:00Z", ends_at: "2026-12-25T00:00:00Z", manage_url: null, update_url: null };
+  it("a subscription bought on either site (kept with The Mantiqi) gives full access here", () => {
+    expect(licenceOf(joinLicences([], [mantiqi]), now)).toEqual({ paid: true, until: "2027-01-04T00:00:00Z" });
+  });
+  it("one list, the newest end first (the account page shows the first live one, with its links)", () => {
+    expect(joinLicences([code], [mantiqi])).toEqual([mantiqi, code]);
+    const forGood = { starts_at: "2026-01-01T00:00:00Z", ends_at: null, manage_url: null, update_url: null };
+    expect(joinLicences([code, forGood], [mantiqi])[0]).toBe(forGood);
+    expect(licenceOf(joinLicences([code], [mantiqi]), now)).toEqual({ paid: true, until: "2027-01-04T00:00:00Z" });
+  });
+  it("The Nahwi's own licences alone, while The Mantiqi's cannot be read (the function missing: null, or an error object)", () => {
+    expect(joinLicences([code], null)).toEqual([code]);
+    expect(joinLicences([code], { code: "PGRST202" })).toEqual([code]);
+    expect(joinLicences(null, undefined)).toEqual([]);
+    expect(joinLicences([null, { starts_at: 5 }, code], [{}])).toEqual([code]);
   });
 });

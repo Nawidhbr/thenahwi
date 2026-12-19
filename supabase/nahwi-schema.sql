@@ -11,8 +11,9 @@
 -- to the exposed schemas (Project Settings → Data API → Exposed schemas), AFTER public, which must stay first.
 --
 -- What it touches outside nahwi: only one trigger of its own on auth.users (on_auth_user_created_nahwi), made once and
--- never dropped or replaced. It does not read or change the schema public, The Mantiqi's trigger on_auth_user_created
--- or any auth setting.
+-- never dropped or replaced. It changes nothing of the schema public, The Mantiqi's trigger on_auth_user_created or
+-- any auth setting. One function reads one table of public: nahwi.mantiqi_licences() returns the signed-in reader's
+-- own rows of public.licences, since one subscription covers both sites (decisions 2026-12-19).
 --
 -- Shared, by this choice:
 -- * One account for both sites. A new account (made on either site) gets a profile in public (The Mantiqi's trigger)
@@ -23,7 +24,8 @@
 -- * The sign-in mails and Google's consent screen are The Mantiqi's.
 --
 -- New migrations for The Nahwi are written for nahwi (nahwi.<name>) and added to the end of this file, which is then
--- run again; apps/web/test/shared-project.test.ts keeps every object of supabase/migrations/ in this file.
+-- run again; apps/web/test/shared-project.test.ts keeps every object of supabase/migrations/ in this file. One that is
+-- The Nahwi's alone, with no form in public, also stands by itself in supabase/nahwi-migrations/ (to run alone).
 
 begin;
 
@@ -612,6 +614,26 @@ grant execute on function nahwi.moderate_comment(uuid, text, text) to authentica
 
 
 -- ===================================================================================================================
+-- 20261219120000_mantiqi_licences.sql (The Nahwi only: supabase/nahwi-migrations/, no form in public)
+-- One subscription for both sites (decisions 2026-12-19). Every subscription is sold through The Mantiqi's Paddle
+-- account, whose webhook writes it into public.licences, The Mantiqi's table (with its iPhone purchases, lifetime
+-- access and access codes). This function returns the signed-in reader's own rows of it, four columns, read only; the
+-- site takes its access from nahwi.licences and from these rows. The only object in nahwi that names public.
+-- ===================================================================================================================
+
+create or replace function nahwi.mantiqi_licences()
+returns table (starts_at timestamptz, ends_at timestamptz, manage_url text, update_url text)
+language sql stable security definer set search_path = '' as $$
+  select l.starts_at, l.ends_at, l.manage_url, l.update_url
+  from public.licences l
+  where l.user_id = auth.uid()
+  order by l.ends_at desc nulls first;
+$$;
+revoke all on function nahwi.mantiqi_licences() from public, anon;
+grant execute on function nahwi.mantiqi_licences() to authenticated, service_role;
+
+
+-- ===================================================================================================================
 -- The shared project
 -- ===================================================================================================================
 
@@ -649,4 +671,10 @@ select check_name, result, case when ok then 'ok' else 'LOOK AT THIS' end as sta
          string_agg(r, ', ' order by r),
          count(*) = 3
     from unnest(array['anon', 'authenticated', 'service_role']) r where has_schema_privilege(r, 'nahwi', 'usage')
+  union all
+  select 5, 'The Mantiqi''s licences read at The Nahwi (nahwi.mantiqi_licences: signed-in readers, not anon)',
+         case when has_function_privilege('authenticated', 'nahwi.mantiqi_licences()', 'execute') then 'readers' else 'not readers' end
+           || ', ' || case when has_function_privilege('anon', 'nahwi.mantiqi_licences()', 'execute') then 'anon' else 'not anon' end,
+         has_function_privilege('authenticated', 'nahwi.mantiqi_licences()', 'execute')
+           and not has_function_privilege('anon', 'nahwi.mantiqi_licences()', 'execute')
 ) checks order by n;

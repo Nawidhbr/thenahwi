@@ -57,6 +57,26 @@ for t in 10-accounts 20-access-codes 30-comments 40-comment-reports; do
   fi
 done
 
+# The Nahwi's own migrations (supabase/nahwi-migrations/, also in nahwi-schema.sql): on a database where the schema
+# file ran before they were added to it (their functions dropped again), each runs alone, twice, and makes exactly the
+# functions and rights the schema file makes.
+db=nahwi_check_own
+fresh "$db"; with_nahwi "$db"
+defs() { "${PSQL[@]}" -At -d "$1" -c "select md5(string_agg(p.oid::regprocedure::text || pg_get_functiondef(p.oid) || coalesce(p.proacl::text, ''), E'\n' order by p.oid::regprocedure::text)) from pg_proc p where p.pronamespace = 'nahwi'::regnamespace"; }
+before=$(defs "$db")
+"${PSQL[@]}" -v ON_ERROR_STOP=1 -d "$db" -c "drop function nahwi.mantiqi_licences()" >/dev/null
+for m in supabase/nahwi-migrations/*.sql; do
+  for _ in 1 2; do
+    "${PSQL[@]}" -v ON_ERROR_STOP=1 -d "$db" -f "$m" >/dev/null 2>"$out/err" || { echo "FAIL: $m on $db"; cat "$out/err"; fail=1; }
+  done
+done
+if [ "$(defs "$db")" = "$before" ]; then
+  echo "ok   nahwi-migrations: $(ls supabase/nahwi-migrations/*.sql | wc -l) run alone twice, the same functions and rights as from nahwi-schema.sql"
+else
+  echo "FAIL nahwi-migrations: they make other functions or rights than nahwi-schema.sql"; fail=1
+fi
+dropdb --if-exists "$db"
+
 db=nahwi_check_shared
 fresh "$db"
 if "${PSQL[@]}" -v ON_ERROR_STOP=1 -d "$db" -f supabase/tests/nahwi/50-shared-project.sql > "$out/50" 2>&1; then

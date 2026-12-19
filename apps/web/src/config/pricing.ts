@@ -2,9 +2,11 @@
  * Access and prices. Three levels: without an account (the encyclopedia and three preview lessons in every
  * book), a free account (also the whole al-Mabādiʾ course, level 0, the introduction before every path), and full access
  * (every path, level and lesson; a subscription by the month or by the year). Payments run through Paddle, the merchant of record (it sells, charges and pays the
- * VAT of every country); a licence is written to Supabase by api/paddle.js. Prices are in euro (in pounds in the UK),
- * lower outside the West: the amounts and country lists are in pricing.json, which scripts/paddle-prices.mjs writes into
- * Paddle as country overrides (GitHub Actions, paddle-prices.yml, whenever the file changes).
+ * VAT of every country). One subscription covers The Nahwi and The Mantiqi (decisions 2026-12-19): the checkout sells
+ * The Mantiqi's own prices in The Mantiqi's Paddle account, whose webhook writes the licence into The Mantiqi's
+ * licences, read here through nahwi.mantiqi_licences() (lib/licences.ts). Prices are in euro (in pounds in the UK),
+ * lower outside the West: the amounts and country lists are in pricing.json, a copy of The Mantiqi's, which only The
+ * Mantiqi's repository writes into Paddle (writtenBy; this repository's paddle-prices.yml runs by hand and sends nothing).
  *
  * Two switches, each off until set to "on" (as an environment variable at build time, or by changing the default):
  * CHECKOUT: the pricing page offers the Paddle checkout (otherwise full access shows "opens soon");
