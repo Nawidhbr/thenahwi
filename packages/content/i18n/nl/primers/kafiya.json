@@ -1,0 +1,2451 @@
+{
+  "title": "al-Kafiya",
+  "summary": "De Kafiya, “de toereikende”, is het korte boek van de nahw van Ibn al-Hajib (gest. 646/1249), eeuwenlang de gevorderde nahw van de Ottomaanse en de Indiase madrasa: gelezen na de Izhar van Birgivi of na Hidayat al-nahw, en dan opnieuw met het commentaar van Jami, al-Fawa'id al-Diya'iyya. Het definieert, deelt in en geeft voorwaarden in zo weinig mogelijk woorden: het woord en de kalam; het naamwoord, met zijn i'rab en de diptoot, de marfu', mansub en majrur naamwoorden, de volgers en het mabni naamwoord; het werkwoord; en het partikel. De lessen volgen de druk van Constantinopel van 1302/1885 en komen in delen op de site: de eerste negentien behandelen de opening, de i'rab van het naamwoord en de diptoot (blz. 2–5), en de rest van het boek is in voorbereiding.",
+  "parts": {
+    "introduction": "Het woord en de kalam",
+    "muarab": "Het mu'rab naamwoord en zijn i'rab",
+    "ghayr-munsarif": "De diptoot",
+    "marfuat": "De marfu' naamwoorden",
+    "mansubat": "De mansub naamwoorden",
+    "majrurat": "Het majrur naamwoord",
+    "followers": "De volgers",
+    "mabni": "Het mabni naamwoord",
+    "noun-rules": "Bepaald en onbepaald, getal, geslacht en de afgeleide naamwoorden",
+    "verb": "Het werkwoord",
+    "particle": "Het partikel"
+  },
+  "lessons": {
+    "1": {
+      "title": "Het woord en zijn drie soorten",
+      "body": [
+        "Ibn al-Hajib begint zonder voorwoord: zijn eerste woorden zijn de definitie van het woord. “Het woord (kalima) is een uiting die voor één enkele betekenis is vastgelegd.” Elk deel van de definitie houdt iets buiten. Uiting (lafz): een klank van de mond uit letters, dus een gebaar of een geschreven regel is geen woord. Vastgelegd (wudi'a): zijn betekenis gekregen door de afspraak van de Arabieren, dus een klank zonder betekenis, zoals dayz, Zayd achterstevoren gelezen, is geen woord. Voor één enkele betekenis (li-ma'nan mufradin): dus een samenstelling zoals ghulamu Zaydin “de knecht van Zayd”, twee woorden voor twee betekenissen, is niet één woord.",
+        "Dan de indeling: het woord “is een naamwoord, een werkwoord of een partikel”. Het boek laat de drie niet staan als een lijstje om uit het hoofd te leren; het laat zien dat er geen vierde kan zijn. Het woord duidt in zichzelf op een betekenis, of niet: zo niet, dan is het het partikel. Zo ja, dan is die betekenis verbonden met een van de drie tijden, verleden, heden en toekomst, of niet: zo niet, dan is het het naamwoord; zo ja, het werkwoord. Elke vraag wordt met ja of nee beantwoord, dus niets kan erbuiten vallen; de commentatoren noemen dit de grond van de beperking (wajh al-hasr).",
+        "“Een betekenis in zichzelf” (fi nafsiha) is een betekenis die uit het woord alleen begrepen wordt, zonder een ander woord om haar aan te vullen. Rajulun “een man” en daraba “hij sloeg” geven hun betekenis uit zichzelf. Min “van” betekent het begin van iets, maar welk begin, dat begrijp je pas als er een ander woord op volgt: min al-Basrati “van Basra”. Zijn betekenis ligt in iets anders, en dat is het kenteken van het partikel.",
+        "De laatste zin lees je gemakkelijk over: “hierdoor is de definitie van elk van hen bekend.” De indeling bevat de drie definities al. Het partikel is een woord dat op een betekenis duidt die niet in zichzelf is; het naamwoord een woord dat op een betekenis in zichzelf duidt, niet verbonden met een tijd; het werkwoord een woord dat op een betekenis in zichzelf duidt, verbonden met een van de tijden. Het boek herhaalt elk aan het begin van zijn eigen deel (het naamwoord over twee lessen), en elke keer is het uit deze indeling gehaald; leer de woorden dus precies."
+      ],
+      "terms": [
+        "een uiting: een klank van de mond uit letters",
+        "de vastlegging: het verbinden van een woord met zijn betekenis door de Arabieren",
+        "één enkele betekenis, niet die van een samenstelling",
+        "een betekenis in zichzelf, uit het woord alleen begrepen",
+        "de drie tijden: verleden, heden en toekomst"
+      ],
+      "examples": [
+        "een naamwoord: een betekenis in zichzelf, zonder tijd",
+        "een werkwoord: een betekenis in zichzelf, verbonden met het verleden",
+        "min: zijn betekenis, het begin, verschijnt pas met al-Basra"
+      ],
+      "diagram": {
+        "caption": "De indeling die bewijst dat er drie soorten woorden zijn (blz. 2)",
+        "labels": {
+          "The word": "Het woord",
+          "no meaning in itself": "geen betekenis in zichzelf",
+          "a meaning in itself": "een betekenis in zichzelf",
+          "joined with a time": "verbonden met een tijd",
+          "not joined with a time": "niet verbonden met een tijd"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Noem de drie delen van de definitie van het woord en wat elk buitenhoudt.",
+          "answer": "Uiting (lafz) houdt buiten wat geen klank van de mond is, zoals een gebaar of schrift. Vastgelegd (wudi'a) houdt de klank zonder betekenis buiten, zoals dayz. Voor één enkele betekenis (li-ma'nan mufradin) houdt de samenstelling buiten, zoals ghulamu Zaydin."
+        },
+        {
+          "prompt": "Deel elk woord in met de twee vragen van het boek: kitabun, yaktubu, 'ala, amsi.",
+          "answer": "Kitabun “een boek”: een betekenis in zichzelf, geen tijd: een naamwoord. Yaktubu “hij schrijft”: een betekenis in zichzelf, verbonden met het heden of de toekomst: een werkwoord. 'Ala “op”: zijn betekenis verschijnt pas met wat volgt: een partikel. Amsi “gisteren”: zijn betekenis is zelf een tijd, geen gebeuren verbonden met een tijd, dus het is een naamwoord."
+        },
+        {
+          "prompt": "Waarom kan er geen vierde soort woord zijn?",
+          "answer": "Omdat de indeling met ja en nee werkt: een betekenis in zichzelf of niet; verbonden met een tijd of niet. Elk woord beantwoordt elke vraag op de ene of de andere manier, dus elk woord is een partikel, een naamwoord of een werkwoord."
+        },
+        {
+          "prompt": "Waarom is ghulamu Zaydin niet één woord?",
+          "answer": "Zijn betekenis is niet enkelvoudig: ghulamu betekent de knecht en Zaydin betekent Zayd. Elk deel van de bewoording wijst op een deel van de betekenis, dus het is een samenstelling van twee woorden."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "In de definitie van het boek houdt “uiting” (lafz) buiten…",
+          "options": [
+            "een klank zonder betekenis",
+            "een gebaar of een geschreven regel",
+            "de samenstelling",
+            "het partikel"
+          ],
+          "explanation": "Een woord is een klank van de mond uit letters; wat niet uitgesproken wordt, is geen kalima."
+        },
+        {
+          "prompt": "Welk deel van de definitie houdt een klank zonder betekenis zoals dayz buiten?",
+          "options": [
+            "lafz, uiting",
+            "mufrad, enkel",
+            "wudi'a, vastgelegd",
+            "fi nafsiha, in zichzelf"
+          ],
+          "explanation": "Een woord moet door de Arabieren voor een betekenis vastgelegd zijn; dayz is dat nooit geweest."
+        },
+        {
+          "prompt": "Ghulamu Zaydin is niet één woord, omdat…",
+          "options": [
+            "het geen betekenis heeft",
+            "het geen uiting is",
+            "het een partikel bevat",
+            "zijn betekenis niet enkelvoudig is"
+          ],
+          "explanation": "Twee woorden voor twee betekenissen: de knecht, en Zayd."
+        },
+        {
+          "prompt": "Een woord dat niet in zichzelf op een betekenis duidt, is…",
+          "options": [
+            "een partikel",
+            "een naamwoord",
+            "een werkwoord",
+            "kalam"
+          ],
+          "explanation": "De eerste vraag van de indeling: geen betekenis in zichzelf, het partikel."
+        },
+        {
+          "prompt": "Een woord met een betekenis in zichzelf, verbonden met een van de drie tijden, is…",
+          "options": [
+            "een naamwoord",
+            "een werkwoord",
+            "een partikel",
+            "een samenstelling"
+          ],
+          "explanation": "Het werkwoord: zijn betekenis, een gebeuren, komt met een tijd."
+        },
+        {
+          "prompt": "Waarom laat de indeling geen ruimte voor een vierde soort?",
+          "options": [
+            "Sibawayh telde er maar drie",
+            "het boek zegt het zonder bewijs",
+            "elke vraag erin wordt met ja of nee beantwoord",
+            "het Arabisch heeft drie naamvallen"
+          ],
+          "explanation": "Een indeling met ja en nee laat niets buiten."
+        },
+        {
+          "prompt": "“Hierdoor is de definitie van elk van hen bekend” betekent…",
+          "options": [
+            "de definities komen aan het eind van het boek",
+            "de drie hebben geen definitie nodig",
+            "de definities worden aan de leraar overgelaten",
+            "de definities volgen uit de indeling"
+          ],
+          "explanation": "Elke tak van de indeling is de definitie van één soort."
+        }
+      ],
+      "text": [
+        "Het woord (kalima) is een uiting die voor één enkele betekenis is vastgelegd. Het is een naamwoord, een werkwoord of een partikel; want het duidt in zichzelf op een betekenis, of niet. Het tweede is het partikel. Het eerste is verbonden met een van de drie tijden, of niet: het tweede is het naamwoord, en het eerste het werkwoord. Hierdoor is de definitie van elk van hen bekend."
+      ]
+    },
+    "2": {
+      "title": "De kalam: twee woorden door toeschrijving",
+      "body": [
+        "“De kalam is wat twee woorden bevat door toeschrijving (isnad).” Twee woorden is het minste: één woord, hoeveel het ook betekent, is geen kalam. Maar twee woorden zijn ook niet genoeg. Ze moeten verbonden zijn door isnad, het betrekken van het ene op het andere als wat gezegd wordt en waarover het gezegd wordt, zodat de hoorder een volledig nut heeft, waarna men terecht kan zwijgen. Zaydun qa'imun “Zayd staat” is kalam. Ghulamu Zaydin “de knecht van Zayd” en rajulun 'alimun “een geleerde man” zijn elk twee woorden, verbonden door idafa en door beschrijving, maar er wordt niets gezegd, en de hoorder wacht op meer.",
+        "Ibn Ajurrum definieert de kalam als een uiting die samengesteld is en een betekenis overbrengt (mufid). Ibn al-Hajib zet geen mufid in zijn definitie: isnad, zoals hij het gebruikt, is al de betrekking die een volledige betekenis geeft, en Hidayat al-nahw, die zijn volgorde volgt, legt het precies zo uit. Hier is het eerste teken van de manier van de Kafiya: elk woord in een definitie telt, en niets wordt twee keer gezegd.",
+        "“En dat komt alleen tot stand in twee naamwoorden, of in een naamwoord en een werkwoord.” De reden ligt in de soorten woorden. Isnad heeft twee kanten nodig, de musnad (wat gezegd wordt) en de musnad ilayhi (waarover het gezegd wordt). Het naamwoord kan beide kanten zijn: in Zaydun qa'imun wordt over Zaydun iets gezegd en wordt qa'imun over hem gezegd. Het werkwoord kan alleen de musnad zijn: in qama Zaydun “Zayd stond op” wordt qama over Zayd gezegd. Het partikel kan geen van beide zijn. Dus twee naamwoorden maken kalam (de naamwoordzin), een werkwoord en een naamwoord maken kalam (de werkwoordzin), en niets anders: geen twee werkwoorden, geen werkwoord en partikel, geen naamwoord en partikel.",
+        "De madrasa toetst de regel aan ya Zaydu “o Zayd!”: een partikel en een naamwoord, en toch een volledige uitspraak. Het antwoord is dat ya op de plaats van een werkwoord staat, ad'u “ik roep”; de kalam is eigenlijk een werkwoord met zijn doener, en Zayd is de geroepene. De regel blijft staan, en het roepen komt terug bij de mansub naamwoorden."
+      ],
+      "terms": [
+        "de kalam: twee woorden verbonden door toeschrijving",
+        "toeschrijving: het ene woord op het andere betrekken zodat de betekenis volledig is",
+        "wat over iets gezegd wordt",
+        "waarover iets gezegd wordt"
+      ],
+      "examples": [
+        "twee woorden, maar geen toeschrijving: geen kalam",
+        "twee naamwoorden: kalam, een naamwoordzin",
+        "een werkwoord en een naamwoord: kalam, een werkwoordzin",
+        "ya staat voor ad'u, “ik roep”: een werkwoord en een naamwoord"
+      ],
+      "diagram": {
+        "caption": "Wat kalam kan maken (blz. 2)",
+        "labels": {
+          "Two words": "Twee woorden",
+          "Example": "Voorbeeld",
+          "Speech?": "Kalam?",
+          "noun and noun": "naamwoord en naamwoord",
+          "yes: nominal": "ja: naamwoordzin",
+          "verb and noun": "werkwoord en naamwoord",
+          "yes: verbal": "ja: werkwoordzin",
+          "noun and noun by iḍāfa": "twee naamwoorden in idafa",
+          "no: no isnād": "nee: geen isnad",
+          "particle and noun": "partikel en naamwoord",
+          "verb and verb": "werkwoord en werkwoord",
+          "no: nothing to tell of": "nee: niets om over te zeggen"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Welke hiervan is kalam, en waarom wel of niet? qama Zaydun; kitabu Zaydin; Allahu akbaru; fi al-masjidi.",
+          "answer": "Qama Zaydun: kalam, een werkwoord over een naamwoord gezegd. Kitabu Zaydin: geen kalam, twee naamwoorden in idafa zonder dat iets gezegd wordt. Allahu akbaru: kalam, twee naamwoorden, akbaru gezegd over Allahu. Fi al-masjidi: geen kalam, een partikel en een naamwoord zonder toeschrijving."
+        },
+        {
+          "prompt": "Waarom kan een werkwoord niet de musnad ilayhi zijn?",
+          "answer": "Omdat het werkwoord altijd is wat over iets gezegd wordt: qama zegt van Zayd dat hij opstond. Alleen het naamwoord kan zijn waarover iets gezegd wordt."
+        },
+        {
+          "prompt": "Verklaar ya Zaydu in het licht van de regel.",
+          "answer": "Het lijkt een partikel en een naamwoord, die geen kalam kunnen maken; maar ya staat op de plaats van het werkwoord ad'u “ik roep”, dus het is een werkwoord met zijn doener, en Zayd is de geroepene."
+        },
+        {
+          "prompt": "Wat voegt “door toeschrijving” toe aan “twee woorden”?",
+          "answer": "Dat de twee betrokken zijn als wat gezegd wordt en waarover het gezegd wordt, zodat de hoorder een volledig nut heeft. Twee woorden die op een andere manier verbonden zijn, door idafa of beschrijving, zijn geen kalam."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Het minste wat kalam kan bevatten, is…",
+          "options": [
+            "één woord",
+            "twee woorden",
+            "drie woorden",
+            "een werkwoord"
+          ],
+          "explanation": "“Wat twee woorden bevat door toeschrijving.”"
+        },
+        {
+          "prompt": "Wat verbindt de twee woorden van de kalam?",
+          "options": [
+            "idafa",
+            "beschrijving",
+            "een partikel",
+            "toeschrijving (isnad)"
+          ],
+          "explanation": "Zonder isnad zeggen twee woorden niets."
+        },
+        {
+          "prompt": "Ghulamu Zaydin is geen kalam, omdat…",
+          "options": [
+            "er geen toeschrijving is",
+            "het maar één woord heeft",
+            "het een partikel heeft",
+            "het geen naamwoord heeft"
+          ],
+          "explanation": "Twee naamwoorden in idafa: er wordt over niets iets gezegd."
+        },
+        {
+          "prompt": "Welk paar kan kalam maken?",
+          "options": [
+            "twee werkwoorden",
+            "een werkwoord en een partikel",
+            "een werkwoord en een naamwoord",
+            "een partikel en een naamwoord"
+          ],
+          "explanation": "Het werkwoord wordt over het naamwoord gezegd: qama Zaydun."
+        },
+        {
+          "prompt": "Welke soort woord kan zowel zijn wat gezegd wordt als waarover het gezegd wordt?",
+          "options": [
+            "het naamwoord",
+            "het werkwoord",
+            "het partikel",
+            "geen enkele"
+          ],
+          "explanation": "Over Zaydun wordt iets gezegd; qa'imun wordt over hem gezegd."
+        },
+        {
+          "prompt": "In ya Zaydu staat het partikel ya voor…",
+          "options": [
+            "een naamwoord",
+            "het werkwoord ad'u, “ik roep”",
+            "een voornaamwoord",
+            "het lidwoord"
+          ],
+          "explanation": "Dus de regel wordt niet gebroken: een werkwoord en een naamwoord."
+        },
+        {
+          "prompt": "Waarom zet Ibn al-Hajib geen “mufid” in zijn definitie?",
+          "options": [
+            "kalam hoeft niet volledig te zijn",
+            "mufid is een term van de sarf",
+            "hij laat het aan de leraar over",
+            "isnad betekent al een betrekking met een volledige betekenis"
+          ],
+          "explanation": "In de Kafiya wordt niets twee keer gezegd."
+        }
+      ],
+      "text": [
+        "De kalam is wat twee woorden bevat door toeschrijving (isnad); en dat komt alleen tot stand in twee naamwoorden, of in een naamwoord en een werkwoord."
+      ]
+    },
+    "3": {
+      "title": "Het naamwoord en zijn eigenschappen",
+      "body": [
+        "Het naamwoord is “wat op een betekenis in zichzelf duidt, niet verbonden met een van de drie tijden”: de definitie die de indeling van de eerste les gaf. Rajulun “een man”, 'ilmun “kennis” en Zaydun geven elk hun betekenis uit zichzelf, en geen van hen zegt iets over een tijd.",
+        "Dan zijn eigenschappen (khawass), kentekens die in het naamwoord voorkomen en in geen andere soort woord: “het komen van de lam”, het lidwoord, zoals al-rajulu “de man”; “de jarr”, zoals Zaydin in bi-Zaydin “door Zayd”; “de tanwin”, de -n van Zaydun; “de toeschrijving eraan”, zijn waarover iets gezegd wordt, zoals Zaydun in Zaydun qa'imun; en “de idafa”, zoals ghulamu in ghulamu Zaydin. Idafa betekent hier dat het naamwoord het eerste lid (mudaf) is, want het tweede lid is majrur, en de jarr staat al in de lijst.",
+        "“Tot zijn eigenschappen behoren” (wa-min khawassihi): sommige ervan, niet alle. Het tweevoud, het meervoud, het verkleinwoord en het roepen zijn ook eigenschappen van het naamwoord. Een eigenschap werkt maar in één richting: waar ze gevonden wordt, is het woord een naamwoord; waar ze ontbreekt, kan het woord toch een naamwoord zijn. Huwa “hij” en hadha “dit” nemen geen al- en geen tanwin, en het zijn naamwoorden.",
+        "De toeschrijving eraan reikt het verst van de vijf, omdat ze volgt uit wat het naamwoord is: alleen het naamwoord kan zijn waarover iets gezegd wordt (de tweede les). Een woord dat geen van de andere kentekens neemt, toont dus toch dat het een naamwoord is wanneer er iets over gezegd wordt, zoals ana “ik” in ana qa'imun “ik sta”."
+      ],
+      "terms": [
+        "de eigenschappen van het naamwoord, in geen andere soort woord te vinden",
+        "de lam van de bepaaldheid, het lidwoord al-",
+        "de tanwin: de -n na de laatste klinker",
+        "de toeschrijving eraan: zijn waarover iets gezegd wordt",
+        "het eerste lid van een idafa"
+      ],
+      "examples": [
+        "de lam van de bepaaldheid",
+        "jarr, met tanwin",
+        "idafa: ghulamu is mudaf",
+        "een voornaamwoord zonder al- en zonder tanwin, waarover iets gezegd wordt"
+      ],
+      "diagram": {
+        "caption": "De eigenschappen van het naamwoord in het boek (blz. 2)",
+        "labels": {
+          "Property": "Eigenschap",
+          "Arabic": "Arabisch",
+          "Example": "Voorbeeld",
+          "the lām": "de lam",
+          "jarr": "jarr",
+          "tanwīn": "tanwin",
+          "predication to it": "toeschrijving eraan",
+          "iḍāfa": "idafa"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Noem de eigenschap die laat zien dat elk woord een naamwoord is: al-kitabu; kitabun; baytin in fi baytin; babu in babu al-dari.",
+          "answer": "Al-kitabu: de lam. Kitabun: de tanwin. Baytin: de jarr (en de tanwin). Babu: de idafa, het is mudaf; al-dari toont de lam en de jarr."
+        },
+        {
+          "prompt": "Huwa neemt geen al- en geen tanwin. Hoe weten we dat het een naamwoord is?",
+          "answer": "Er kan iets over gezegd worden, zoals huwa qa'imun “hij staat”: de toeschrijving eraan is een eigenschap van het naamwoord, en het ontbreken van de andere kentekens bewijst niets."
+        },
+        {
+          "prompt": "Waarom zegt het boek “tot zijn eigenschappen behoren” en niet “zijn eigenschappen zijn”?",
+          "answer": "Omdat de lijst niet volledig is: het tweevoud, het meervoud, het verkleinwoord en het roepen zijn ook eigenschappen van het naamwoord."
+        },
+        {
+          "prompt": "Waarom wordt het tweede lid van een idafa zijn niet als eigen eigenschap genoemd?",
+          "answer": "Omdat het tweede lid majrur is, en de jarr staat al in de lijst; idafa betekent hier dat het naamwoord het eerste lid is."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Het naamwoord verschilt van het werkwoord doordat zijn betekenis…",
+          "options": [
+            "niet in zichzelf is",
+            "verbonden is met een tijd",
+            "niet verbonden is met een tijd",
+            "altijd bepaald is"
+          ],
+          "explanation": "Een betekenis in zichzelf, zonder tijd."
+        },
+        {
+          "prompt": "Welke hoort niet bij de eigenschappen die het boek noemt?",
+          "options": [
+            "de tanwin",
+            "de jarr",
+            "de lam",
+            "de ta' met sukun"
+          ],
+          "explanation": "De ta' met sukun, zoals in darabat, is een kenteken van het werkwoord."
+        },
+        {
+          "prompt": "In ghulamu Zaydin hoort de eigenschap idafa bij…",
+          "options": [
+            "ghulamu, het eerste lid",
+            "Zaydin, het tweede lid",
+            "beide",
+            "geen van beide"
+          ],
+          "explanation": "Zaydin toont de jarr; ghulamu toont de idafa."
+        },
+        {
+          "prompt": "Huwa neemt geen al- en geen tanwin. Het is…",
+          "options": [
+            "een partikel",
+            "een naamwoord",
+            "een werkwoord",
+            "geen woord"
+          ],
+          "explanation": "Er kan iets over gezegd worden: huwa qa'imun."
+        },
+        {
+          "prompt": "Een eigenschap van het naamwoord laat zien dat…",
+          "options": [
+            "elk naamwoord haar neemt",
+            "waar ze ontbreekt, het woord geen naamwoord is",
+            "waar ze gevonden wordt, het woord een naamwoord is",
+            "het naamwoord mu'rab is"
+          ],
+          "explanation": "Een eigenschap bewijst waar ze gevonden wordt; haar ontbreken bewijst niets."
+        },
+        {
+          "prompt": "“Wa-min khawassihi” vertelt ons dat de lijst…",
+          "options": [
+            "volledig is",
+            "een deel van de eigenschappen is",
+            "voor het werkwoord is",
+            "alleen voor eigennamen is"
+          ],
+          "explanation": "Min: sommige ervan."
+        },
+        {
+          "prompt": "Welke eigenschap toont Zaydun in Zaydun qa'imun?",
+          "options": [
+            "idafa",
+            "de lam",
+            "jarr",
+            "de toeschrijving eraan"
+          ],
+          "explanation": "Er wordt iets, qa'imun, over gezegd."
+        }
+      ],
+      "text": [
+        "Het naamwoord (ism) is wat op een betekenis in zichzelf duidt, niet verbonden met een van de drie tijden. Tot zijn eigenschappen behoren het komen van de lam [van de bepaaldheid], de jarr, de tanwin, de toeschrijving eraan (isnad ilayhi) en de idafa."
+      ]
+    },
+    "4": {
+      "title": "Mu'rab en mabni: de regel van het mu'rab naamwoord",
+      "body": [
+        "“Het is mu'rab of mabni”: het naamwoord heeft een veranderlijke uitgang, of een vaste uitgang die blijft. Het boek definieert hier het mu'rab en laat het mabni over aan zijn eigen hoofdstuk, laat in het deel over het naamwoord. “Het mu'rab is het samengevoegde [naamwoord] dat niet lijkt op wat oorspronkelijk mabni is.” Twee voorwaarden dus.",
+        "Samengevoegd (murakkab): het naamwoord moet in een zin staan met wat het regeert. Zaydun in qama Zaydun is mu'rab. Zayd los gezegd, of in een opsomming, zayd, 'amr, bakr, is dat niet, want niets regeert het; Ibn al-Hajib zal zo'n naamwoord in dat hoofdstuk bij de mabni tellen.",
+        "Niet lijkend op wat oorspronkelijk mabni is (mabni al-asl): van oorsprong zijn de madi, de gebiedende wijs en het partikel mabni. Een naamwoord dat op een ervan lijkt, deelt zijn vaste uitgang. Ha'ula'i “dezen” in qama ha'ula'i “dezen stonden op” is samengevoegd, maar zijn uitgang verandert nooit: het aanwijzend naamwoord lijkt op het partikel, want het heeft iets aangewezens nodig om zijn betekenis aan te vullen, zoals het partikel een ander woord nodig heeft. De voornaamwoorden, de betrekkelijke naamwoorden en de andere mabni naamwoorden komen in hun hoofdstuk.",
+        "Dan zijn regel (hukm): “dat zijn uitgang verschilt met het verschil van de regeerders, hoorbaar of door veronderstelling.” Ibn al-Hajib definieert het mu'rab door wat het tot mu'rab maakt, en geeft de verandering van zijn uitgang als wat eruit volgt. De verandering zit alleen aan het eind, en ze wordt veroorzaakt door de regeerders: ja'a Zaydun, ra'aytu Zaydan, marartu bi-Zaydin, met de klinkers hoorbaar. In Musa wordt de verandering verondersteld: ja'a Musa, ra'aytu Musa, marartu bi-Musa klinken gelijk, en toch is Musa mu'rab, zijn raf', nasb en jarr verondersteld (les 9).",
+        "De valkuil: mu'rab betekent niet “met een klinker die je kunt horen”. Musa toont er nooit een, en het is mu'rab; ha'ula'i eindigt altijd op een kasra, en het is mabni. Wat beslist, is of de uitgang de regeerder volgt, niet wat er gehoord wordt."
+      ],
+      "terms": [
+        "het mu'rab naamwoord: samengevoegd, en niet lijkend op wat oorspronkelijk mabni is",
+        "het mabni naamwoord, waarvan de uitgang blijft",
+        "samengevoegd met een ander woord, zijn regeerder",
+        "oorspronkelijk mabni: de madi, de gebiedende wijs en het partikel",
+        "hoorbaar of door veronderstelling"
+      ],
+      "examples": [
+        "samengevoegd, maar lijkend op het partikel: mabni",
+        "de uitgang verandert hoorbaar",
+        "de uitgang verandert door veronderstelling"
+      ],
+      "diagram": {
+        "caption": "Mu'rab of niet (blz. 2)",
+        "labels": {
+          "Example": "Voorbeeld",
+          "The noun": "Het naamwoord",
+          "Put together?": "Samengevoegd?",
+          "Like a mabnī?": "Lijkt op een mabni?",
+          "So": "Dus",
+          "Zaydun": "Zaydun",
+          "yes": "ja",
+          "no": "nee",
+          "muʿrab": "mu'rab",
+          "Zayd, counted": "Zayd, opgesomd",
+          "not muʿrab": "niet mu'rab",
+          "hāʾulāʾi": "ha'ula'i",
+          "yes: the particle": "ja: het partikel",
+          "mabnī": "mabni",
+          "Mūsā": "Musa",
+          "muʿrab, implied": "mu'rab, verondersteld"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Is het naamwoord mu'rab? Geef de reden: qama al-rajulu; ra'aytu hadha; wahid, ithnan, thalatha, gezegd bij het tellen.",
+          "answer": "Al-rajulu: mu'rab, samengevoegd met qama en niet lijkend op wat oorspronkelijk mabni is. Hadha: mabni, een aanwijzend naamwoord, dat op het partikel lijkt. De getelde getallen: niet mu'rab, want ze zijn niet samengevoegd met een regeerder."
+        },
+        {
+          "prompt": "Noem de drie dingen die oorspronkelijk mabni zijn.",
+          "answer": "De madi, de gebiedende wijs en het partikel."
+        },
+        {
+          "prompt": "Waarom is Musa mu'rab, hoewel zijn uitgang in klank nooit verandert?",
+          "answer": "Omdat het samengevoegd is en niet lijkt op wat oorspronkelijk mabni is; zijn verandering is door veronderstelling: de alif kan geen klinker dragen, dus zijn raf', nasb en jarr worden verondersteld."
+        },
+        {
+          "prompt": "Wat is het verschil tussen de definitie van het mu'rab en zijn regel?",
+          "answer": "De definitie zegt wat een naamwoord mu'rab maakt: samengevoegd zijn en niet lijken op wat oorspronkelijk mabni is. De regel zegt wat eruit volgt: zijn uitgang verschilt met de regeerders, hoorbaar of door veronderstelling."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Het mu'rab is in het boek het naamwoord dat…",
+          "options": [
+            "samengevoegd is en niet lijkt op wat oorspronkelijk mabni is",
+            "bepaald is",
+            "altijd tanwin heeft",
+            "alleen staat, niet in een zin"
+          ],
+          "explanation": "Twee voorwaarden: murakkab, en geen gelijkenis met mabni al-asl."
+        },
+        {
+          "prompt": "Wat is oorspronkelijk mabni?",
+          "options": [
+            "het naamwoord en het werkwoord",
+            "de madi, de gebiedende wijs en het partikel",
+            "de mudari'",
+            "de eigennaam"
+          ],
+          "explanation": "Deze drie zijn mabni door hun oorsprong."
+        },
+        {
+          "prompt": "Ha'ula'i in qama ha'ula'i is…",
+          "options": [
+            "mu'rab, hoorbaar",
+            "mu'rab, door veronderstelling",
+            "mabni: het lijkt op het partikel",
+            "geen naamwoord"
+          ],
+          "explanation": "Samengevoegd, maar het lijkt op het partikel."
+        },
+        {
+          "prompt": "Zayd, los gezegd in een opsomming, is…",
+          "options": [
+            "marfu'",
+            "mansub",
+            "mu'rab door veronderstelling",
+            "niet mu'rab: het is niet samengevoegd"
+          ],
+          "explanation": "Niets regeert het."
+        },
+        {
+          "prompt": "De verandering van de uitgang van het mu'rab wordt veroorzaakt door…",
+          "options": [
+            "de regeerders",
+            "de keuze van de spreker",
+            "de pauze",
+            "de lengte van het woord"
+          ],
+          "explanation": "“Met het verschil van de regeerders.”"
+        },
+        {
+          "prompt": "In ja'a Musa en ra'aytu Musa is de i'rab van Musa…",
+          "options": [
+            "afwezig",
+            "door veronderstelling",
+            "hoorbaar",
+            "alleen door de plaats"
+          ],
+          "explanation": "De alif draagt geen klinker; de i'rab wordt verondersteld."
+        },
+        {
+          "prompt": "Wat laat zien dat een naamwoord mu'rab is?",
+          "options": [
+            "het eindigt altijd op een klinker",
+            "het heeft al-",
+            "zijn uitgang volgt zijn regeerder",
+            "het heeft tanwin"
+          ],
+          "explanation": "Niet wat gehoord wordt, maar of de uitgang de regeerder volgt."
+        }
+      ],
+      "text": [
+        "Het is mu'rab of mabni. Het mu'rab is het [naamwoord] dat [met een ander woord] samengevoegd is en niet lijkt op wat oorspronkelijk mabni is (mabni al-asl); zijn regel is dat zijn uitgang verschilt met het verschil van de regeerders, hoorbaar of door veronderstelling."
+      ]
+    },
+    "5": {
+      "title": "De i'rab en zijn drie soorten",
+      "body": [
+        "“De i'rab is dat waardoor de uitgang [van het mu'rab] verschilt, om te duiden op de betekenissen die er beurtelings op komen.” Voor Ibn al-Hajib is de i'rab iets wat gehoord of verondersteld wordt: de damma, de fatha, de kasra, en, zoals les 8 laat zien, de waw, de alif en de ya'. Het is niet de verandering zelf, maar dat waardoor de uitgang verandert. Hidayat al-nahw volgt hem: de i'rab is dat waardoor de uitgang verschilt, “zoals de damma, de fatha, de kasra, de waw, de alif en de ya'”.",
+        "Waarom verandert de uitgang eigenlijk? “Om te duiden op de betekenissen die er beurtelings op komen” (al-ma'ani al-mu'tawira): één naamwoord kan een doener zijn, een voorwerp of het tweede lid van een idafa, en die betekenissen komen een voor een op het naamwoord. Zonder i'rab zou je daraba Zaydun 'Amran “Zayd sloeg 'Amr” niet kunnen onderscheiden van daraba Zaydan 'Amrun “'Amr sloeg Zayd”; de uitgangen zeggen wie wat deed, wat de volgorde ook is.",
+        "“Zijn soorten zijn raf', nasb en jarr”: drie voor het naamwoord. De jazm hoort bij het werkwoord en komt met de mudari'. Elke soort is het kenteken ('alam) van één betekenis: raf' het kenteken van het doener zijn (fa'iliyya), nasb het kenteken van het voorwerp zijn (maf'uliyya), jarr het kenteken van de idafa. Deze ene zin is het plan van het hele deel over het naamwoord: de marfu' naamwoorden zijn die het kenteken van de doener dragen (de fa'il, en met hem de mubtada', zijn khabar en de rest), de mansub naamwoorden die het kenteken van het voorwerp dragen, en het majrur naamwoord is de mudaf ilayhi.",
+        "De namen zijn met opzet ruim. De hal, de tamyiz en de khabar van kana zijn mansub omdat het boek ze bij de voorwerpen telt, als dragers van het kenteken van de maf'uliyya; en een naamwoord na een partikel van de jarr, zoals Zaydin in marartu bi-Zaydin, telt als mudaf ilayhi, door het partikel aan het werkwoord verbonden. De komende delen vullen elke naam in."
+      ],
+      "terms": [
+        "dat waardoor de uitgang van het mu'rab verschilt",
+        "de betekenissen die beurtelings op een naamwoord komen: doener, voorwerp, idafa",
+        "het kenteken van het doener zijn: raf'",
+        "het kenteken van het voorwerp zijn: nasb",
+        "het kenteken van de idafa: jarr"
+      ],
+      "examples": [
+        "Zayd sloeg 'Amr",
+        "'Amr sloeg Zayd: de uitgangen, niet de volgorde, zeggen wie het deed",
+        "jarr, het kenteken van de idafa"
+      ],
+      "diagram": {
+        "caption": "De drie soorten i'rab van het naamwoord (blz. 3)",
+        "labels": {
+          "Kind": "Soort",
+          "The mark of": "Het kenteken van",
+          "Example": "Voorbeeld",
+          "rafʿ": "raf'",
+          "being a doer": "doener zijn",
+          "naṣb": "nasb",
+          "being an object": "voorwerp zijn",
+          "jarr": "jarr",
+          "iḍāfa": "idafa"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Lees de uitgangen en zeg wie wat deed: akrama Zaydan 'Amrun; nasara 'Amrun Zaydan.",
+          "answer": "In beide is 'Amrun marfu', het kenteken van de doener, en Zaydan mansub, het kenteken van het voorwerp: 'Amr eerde Zayd; 'Amr hielp Zayd. De volgorde veranderde, de betekenis niet."
+        },
+        {
+          "prompt": "Wat is de i'rab in het boek: de verandering, of dat waardoor de uitgang verandert?",
+          "answer": "Dat waardoor de uitgang verandert: de klinkers en de letters (damma, fatha, kasra; waw, alif, ya'), niet de verandering zelf."
+        },
+        {
+          "prompt": "Waarom heeft het naamwoord drie soorten i'rab en niet vier?",
+          "answer": "De jazm hoort bij het werkwoord, de mudari'; het naamwoord heeft raf', nasb en jarr."
+        },
+        {
+          "prompt": "Bij welke groep van het boek hoort elk: de fa'il, de hal, de mudaf ilayhi?",
+          "answer": "De fa'il: de marfu' naamwoorden, met het kenteken van het doener zijn. De hal: de mansub naamwoorden, met het kenteken van het voorwerp zijn. De mudaf ilayhi: de majrur naamwoorden, met het kenteken van de idafa."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "In het boek is de i'rab…",
+          "options": [
+            "de verandering van de uitgang",
+            "dat waardoor de uitgang verandert",
+            "de laatste letter",
+            "de regeerder"
+          ],
+          "explanation": "De damma, fatha, kasra en de letters: dat waardoor de uitgang verschilt."
+        },
+        {
+          "prompt": "Raf' is het kenteken ('alam) van…",
+          "options": [
+            "de idafa",
+            "het voorwerp zijn",
+            "het doener zijn",
+            "de pauze"
+          ],
+          "explanation": "“Raf' is het kenteken van de fa'iliyya.”"
+        },
+        {
+          "prompt": "Nasb is het kenteken van…",
+          "options": [
+            "het voorwerp zijn",
+            "het doener zijn",
+            "de idafa",
+            "de bepaaldheid"
+          ],
+          "explanation": "“Nasb is het kenteken van de maf'uliyya.”"
+        },
+        {
+          "prompt": "Welke soort i'rab neemt het naamwoord niet?",
+          "options": [
+            "raf'",
+            "nasb",
+            "jarr",
+            "jazm"
+          ],
+          "explanation": "De jazm is van het werkwoord."
+        },
+        {
+          "prompt": "De betekenissen “die er beurtelings op komen” zijn…",
+          "options": [
+            "de drie tijden",
+            "de betekenissen van de partikels",
+            "de doener, het voorwerp en de idafa",
+            "enkelvoud, tweevoud en meervoud"
+          ],
+          "explanation": "Ze komen een voor een op één naamwoord."
+        },
+        {
+          "prompt": "In daraba Zaydan 'Amrun, wie sloeg?",
+          "options": [
+            "Zayd",
+            "'Amr",
+            "beiden",
+            "dat is niet te weten"
+          ],
+          "explanation": "'Amrun is marfu', het kenteken van de doener."
+        },
+        {
+          "prompt": "De hal hoort bij de mansub naamwoorden, omdat…",
+          "options": [
+            "hij het kenteken van het voorwerp zijn draagt",
+            "hij altijd op een werkwoord volgt",
+            "hij onbepaald is",
+            "hij op tanwin eindigt"
+          ],
+          "explanation": "Het boek telt elk mansub naamwoord bij de voorwerpen."
+        }
+      ],
+      "text": [
+        "De i'rab is dat waardoor de uitgang [van het mu'rab] verschilt, om te duiden op de betekenissen die er beurtelings op komen. Zijn soorten zijn raf', nasb en jarr: raf' is het kenteken van het doener zijn (fa'iliyya), nasb het kenteken van het voorwerp zijn (maf'uliyya), en jarr het kenteken van de idafa."
+      ]
+    },
+    "6": {
+      "title": "De regeerder",
+      "body": [
+        "“De regeerder ('amil) is dat waardoor de betekenis tot stand komt die de i'rab vereist.” De volgorde is: een regeerder, dan een betekenis, dan de i'rab die haar aanduidt. In qama Zaydun is Zayd alleen een doener omdat qama over hem gezegd wordt; neem qama weg en er is geen doener. Dus qama is dat waardoor de betekenis van het doener zijn in Zayd tot stand komt, en die betekenis vereist raf': qama is de regeerder van Zaydun.",
+        "“Tot stand komt” (yataqawwamu): de regeerder maakt niet de klank van de damma; hij brengt de betekenis teweeg, en de betekenis roept om het kenteken. Daarom definieerde het boek de i'rab door de betekenissen, en nu de regeerder door de betekenis: de drie zijn één keten.",
+        "De definitie zegt “dat waardoor”, niet “het woord waardoor”. Een regeerder kan een woord zijn (lafzi), zoals qama, ra'aytu of de ba' van bi-Zaydin, of abstract (ma'nawi). De mubtada' in Zaydun qa'imun heeft geen woord voor zich: het boek zal hem definiëren als het naamwoord dat vrij is van de uitgesproken regeerders, en de commentatoren noemen zijn abstracte regeerder de ibtida', zijn staan aan het begin.",
+        "Een student die al-'Awamil (het Ottomaanse pad) of al-'Awamil al-mi'a (het Indiase pad) heeft gelezen, kent de regeerders als een lijst; hier krijgen ze hun definitie. Lees elke regel van de komende delen met de keten in gedachten: welke regeerder, welke betekenis, welk kenteken."
+      ],
+      "terms": [
+        "de regeerder: dat waardoor de betekenis die de i'rab vereist tot stand komt",
+        "komt tot stand, gaat staan",
+        "de betekenis die de i'rab vereist: doener zijn, voorwerp zijn, idafa",
+        "de abstracte regeerder, die geen woord is"
+      ],
+      "examples": [
+        "qama: de regeerder; doener zijn: de betekenis; de damma: het kenteken",
+        "de ba' regeert Zaydin",
+        "de mubtada': geen uitgesproken regeerder"
+      ],
+      "diagram": {
+        "caption": "Regeerder, betekenis, kenteken (blz. 3)",
+        "labels": {
+          "Sentence": "Zin",
+          "Governor": "Regeerder",
+          "Meaning": "Betekenis",
+          "Sign": "Kenteken",
+          "being a doer": "doener zijn",
+          "ḍamma": "damma",
+          "being an object": "voorwerp zijn",
+          "fatḥa": "fatha",
+          "iḍāfa": "idafa",
+          "kasra": "kasra",
+          "abstract": "abstract",
+          "told about": "erover gezegd"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Noem de regeerder, de betekenis en het kenteken van het naamwoord: ja'a al-haqqu; qara'tu al-kitaba; nazaltu fi al-dari.",
+          "answer": "Al-haqqu: regeerder ja'a, doener zijn, de damma. Al-kitaba: regeerder qara'tu, voorwerp zijn, de fatha. Al-dari: regeerder fi, idafa (het werkwoord door het partikel aan het naamwoord verbonden), de kasra."
+        },
+        {
+          "prompt": "Waarom zegt het boek “dat waardoor” en niet “het woord waardoor”?",
+          "answer": "Omdat een regeerder abstract kan zijn, geen woord, zoals bij de mubtada', die in raf' staat zonder uitgesproken regeerder."
+        },
+        {
+          "prompt": "Zet in volgorde en verklaar: het kenteken, de regeerder, de betekenis.",
+          "answer": "De regeerder, dan de betekenis die hij tot stand brengt, dan het kenteken van de i'rab dat de betekenis aanduidt: qama maakt Zayd tot doener, en het doener zijn roept om de damma."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "De regeerder is dat waardoor … tot stand komt.",
+          "options": [
+            "de klank van de klinker",
+            "de betekenis die de i'rab vereist",
+            "het woord zelf",
+            "de zin"
+          ],
+          "explanation": "Hij brengt de betekenis teweeg; de betekenis roept om het kenteken."
+        },
+        {
+          "prompt": "In qama Zaydun is de regeerder van Zaydun…",
+          "options": [
+            "Zayd",
+            "de damma",
+            "qama",
+            "de tanwin"
+          ],
+          "explanation": "Zayd is doener door qama."
+        },
+        {
+          "prompt": "Wat komt eerst in de keten?",
+          "options": [
+            "de regeerder",
+            "de betekenis",
+            "het kenteken",
+            "de pauze"
+          ],
+          "explanation": "Regeerder, betekenis, kenteken."
+        },
+        {
+          "prompt": "De mubtada' in Zaydun qa'imun heeft…",
+          "options": [
+            "helemaal geen regeerder",
+            "qa'imun als regeerder",
+            "een verondersteld partikel",
+            "een abstracte regeerder"
+          ],
+          "explanation": "Hij is vrij van de uitgesproken regeerders."
+        },
+        {
+          "prompt": "In marartu bi-Zaydin wordt Zaydin geregeerd door…",
+          "options": [
+            "marartu",
+            "de ba'",
+            "de tanwin",
+            "niets"
+          ],
+          "explanation": "Het partikel van de jarr."
+        },
+        {
+          "prompt": "Waarom wordt de regeerder door de betekenis gedefinieerd?",
+          "options": [
+            "de betekenis is wat om het kenteken roept",
+            "regeerders zijn altijd werkwoorden",
+            "om de regeerders te tellen",
+            "er zijn honderd regeerders"
+          ],
+          "explanation": "De regeerder brengt de betekenis tot stand; de betekenis vereist de i'rab."
+        },
+        {
+          "prompt": "Een regeerder die een woord is, heet…",
+          "options": [
+            "ma'nawi",
+            "muqaddar",
+            "lafzi",
+            "mahalli"
+          ],
+          "explanation": "Lafzi, uitgesproken; ma'nawi, abstract."
+        }
+      ],
+      "text": [
+        "De regeerder ('amil) is dat waardoor de betekenis tot stand komt die de i'rab vereist."
+      ]
+    },
+    "7": {
+      "title": "De kentekens in klinkers: drie klassen",
+      "body": [
+        "Nu de kentekens. Het boek deelt de mu'rab naamwoorden in klassen in naar de kentekens die ze nemen, zo kort dat de student elk voorbeeld zelf moet aanvullen. De eerste klasse: “het enkelvoud dat munsarif is en het gebroken meervoud dat munsarif is: met de damma in raf', de fatha in nasb en de kasra in jarr.” Ja'a Zaydun, ra'aytu Zaydan, marartu bi-Zaydin; ja'a rijalun “er kwamen mannen”, ra'aytu rijalan, marartu bi-rijalin. Dit zijn de kentekens in hun oorsprong; elke andere klasse wijkt ervan af.",
+        "“Enkelvoud” (mufrad) betekent hier: geen tweevoud en geen meervoud, en “munsarif” betekent volledig verbogen, met de kasra en de tanwin, zoals het hoofdstuk over de diptoot zal laten zien. Beide woorden zijn nodig: een gebroken meervoud dat niet munsarif is, zoals masajidu “moskeeën”, hoort bij de derde klasse, niet bij deze.",
+        "De tweede klasse: “het gave vrouwelijk meervoud: met de damma en de kasra.” Zijn nasb is met de kasra, zoals zijn jarr: hunna muslimatun “zij zijn moslima's”, ra'aytu muslimatin, marartu bi-muslimatin. De valkuil is het in nasb een fatha te geven (muslimatan): volgens de regel van het boek neemt het er nooit een.",
+        "De derde klasse: “de diptoot: met de damma en de fatha.” Zijn jarr is met de fatha: ja'a Ahmadu, ra'aytu Ahmada, marartu bi-Ahmada; en zo masajida, Zaynaba, Ibrahima. De twee laatste klassen lenen elk één kenteken aan een tweede toestand: het gave vrouwelijk meervoud zet de nasb bij de jarr, de diptoot zet de jarr bij de nasb. Deze drie klassen zijn de i'rab door klinkers; de letters komen hierna."
+      ],
+      "terms": [
+        "het enkelvoud, volledig verbogen",
+        "het gebroken meervoud",
+        "het gave vrouwelijk meervoud",
+        "de diptoot: geen kasra en geen tanwin"
+      ],
+      "examples": [
+        "een gebroken meervoud, munsarif",
+        "nasb met de kasra",
+        "jarr met de fatha"
+      ],
+      "diagram": {
+        "caption": "De i'rab door klinkers (blz. 3)",
+        "labels": {
+          "Class": "Klasse",
+          "Rafʿ": "Raf'",
+          "Naṣb": "Nasb",
+          "Jarr": "Jarr",
+          "singular, munṣarif": "enkelvoud, munsarif",
+          "broken plural, munṣarif": "gebroken mv., munsarif",
+          "sound feminine plural": "gaaf vrouwelijk mv.",
+          "diptote": "diptoot",
+          "diptote broken plural": "gebroken mv., diptoot"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Zet elk naamwoord in nasb na ra'aytu en in jarr na marartu bi-: kutubun; talibatun; Zaynabu.",
+          "answer": "Ra'aytu kutuban, marartu bi-kutubin (een gebroken meervoud, munsarif). Ra'aytu talibatin, marartu bi-talibatin (het gave vrouwelijk meervoud: de kasra in beide). Ra'aytu Zaynaba, marartu bi-Zaynaba (een diptoot: de fatha in beide)."
+        },
+        {
+          "prompt": "Waarom moet het boek “munsarif” zeggen van het gebroken meervoud?",
+          "answer": "Omdat sommige gebroken meervouden diptoten zijn, zoals masajidu en masabihu; ze nemen de kentekens van de derde klasse, de fatha in jarr."
+        },
+        {
+          "prompt": "Verbeter de fouten: ra'aytu al-muslimata; marartu bi-Ibrahimin.",
+          "answer": "Ra'aytu al-muslimati: het gave vrouwelijk meervoud neemt de kasra in nasb. Marartu bi-Ibrahima: een diptoot neemt geen tanwin en heeft de fatha in jarr."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Het gave vrouwelijk meervoud neemt in nasb…",
+          "options": [
+            "de fatha",
+            "de kasra",
+            "de damma",
+            "de ya'"
+          ],
+          "explanation": "“Met de damma en de kasra.”"
+        },
+        {
+          "prompt": "De diptoot neemt in jarr…",
+          "options": [
+            "de fatha",
+            "de kasra",
+            "de ya'",
+            "de kasra met tanwin"
+          ],
+          "explanation": "“Met de damma en de fatha.”"
+        },
+        {
+          "prompt": "Rijalun, een gebroken meervoud dat munsarif is, luidt in jarr…",
+          "options": [
+            "rijala",
+            "rijalu",
+            "rijalin",
+            "rijali [met lange i]"
+          ],
+          "explanation": "De eerste klasse: de kasra in jarr."
+        },
+        {
+          "prompt": "Masajidu hoort bij…",
+          "options": [
+            "het munsarif enkelvoud",
+            "het gave vrouwelijk meervoud",
+            "de zes naamwoorden",
+            "de diptoot"
+          ],
+          "explanation": "Een gebroken meervoud dat niet munsarif is."
+        },
+        {
+          "prompt": "“Mufrad” betekent in deze passage…",
+          "options": [
+            "geen tweevoud en geen meervoud",
+            "één enkel woord",
+            "een naamwoord zonder al-",
+            "de eigennaam"
+          ],
+          "explanation": "Het enkelvoud, tegenover het tweevoud en het meervoud."
+        },
+        {
+          "prompt": "Welke is juist?",
+          "options": [
+            "ra'aytu muslimatan",
+            "ra'aytu muslimatin",
+            "marartu bi-Ahmadin",
+            "ja'a Ahmada"
+          ],
+          "explanation": "Het gave vrouwelijk meervoud neemt de kasra in nasb."
+        },
+        {
+          "prompt": "In hoeveel toestanden toont het munsarif enkelvoud een andere klinker?",
+          "options": [
+            "één",
+            "twee",
+            "drie",
+            "geen"
+          ],
+          "explanation": "Damma, fatha, kasra: één voor elke toestand."
+        }
+      ],
+      "text": [
+        "Dus het enkelvoud dat munsarif is en het gebroken meervoud dat munsarif is, zijn met de damma in raf', de fatha in nasb en de kasra in jarr. Het gave vrouwelijk meervoud: met de damma en de kasra. De diptoot (ghayr al-munsarif): met de damma en de fatha."
+      ]
+    },
+    "8": {
+      "title": "De kentekens in letters: de zes naamwoorden, het tweevoud, het gave meervoud",
+      "body": [
+        "De volgende drie klassen worden met letters verbogen. Eerst de zes naamwoorden: “akhuka, abuka, hamuki, hanuka, fuka en dhu malin, mudaf aan iets anders dan de ya' van de spreker: met de waw, de alif en de ya'.” Ja'a akhuka “je broer kwam”, ra'aytu akhaka, marartu bi-akhika; en zo abuka, abaka, abika; dhu malin, dha malin, dhi malin. Ham is een schoonfamilielid van een vrouw aan de kant van haar man, han iets wat men liever niet noemt, en fu de mond, die deze letters alleen neemt zonder zijn mim (famun wordt met klinkers verbogen).",
+        "De voorwaarde die het meest telt, staat in het boek: mudaf, en niet aan de ya' van de spreker. Niet mudaf nemen de zes klinkers: ja'a akhun, ra'aytu akhan, marartu bi-akhin. Mudaf aan de ya' vallen ze onder de veronderstelde i'rab van ghulami (les 9): akhi in alle drie de toestanden. Daarom geeft het boek ze met het voornaamwoord -ka; dhu, dat nooit staat zonder wat erop volgt, wordt met een naamwoord gegeven.",
+        "Dan de alif en de ya': “het tweevoud, kila als mudaf aan een voornaamwoord, en ithnani”. Ja'a al-rajulani, ra'aytu al-rajulayni, marartu bi-al-rajulayni; ja'ani kilahuma, ra'aytu kilayhima; ithnani, ithnayni. Kila met een naamwoord erna houdt zijn alif in elke toestand, ja'a kila al-rajulayni, ra'aytu kila al-rajulayni, en dan is het als 'asan, met een veronderstelde i'rab. Ithnani wordt apart genoemd omdat het geen tweevoud is van een enkelvoud dat in gebruik is.",
+        "Dan de waw en de ya': “het gave mannelijk meervoud, ulu en 'ishruna met zijn zusters”: ja'a muslimuna, ra'aytu muslimina, marartu bi-muslimina; ulu 'ilmin “mensen van kennis”, uli 'ilmin; 'ishruna, 'ishrina, en zo thalathuna tot tis'una. Ulu heeft geen enkelvoud uit zijn eigen letters, en 'ishruna is geen echt meervoud van 'ashr “tien”, dat dan minstens dertig zou betekenen; ze worden bij het gave meervoud geteld omdat ze net zo verbogen worden.",
+        "De valkuil in alle drie de klassen: het tweevoud en het meervoud worden verbogen door de letter voor de nun, niet door de klinker van de nun, die blijft zoals hij is, kasra in het tweevoud en fatha in het meervoud."
+      ],
+      "terms": [
+        "de zes naamwoorden: akh, ab, ham, han, fu, dhu",
+        "het tweevoud",
+        "beide: alleen als het tweevoud wanneer het mudaf is aan een voornaamwoord",
+        "het gave mannelijk meervoud",
+        "bezitters van: een meervoud zonder enkelvoud uit zijn letters"
+      ],
+      "examples": [
+        "de waw, de alif en de ya'",
+        "niet mudaf: met klinkers verbogen",
+        "kila voor een naamwoord: zijn alif blijft",
+        "ulu in raf', met de waw"
+      ],
+      "diagram": {
+        "caption": "De i'rab door letters (blz. 3)",
+        "labels": {
+          "Class": "Klasse",
+          "Rafʿ": "Raf'",
+          "Naṣb": "Nasb",
+          "Jarr": "Jarr",
+          "the six nouns": "de zes naamwoorden",
+          "the six nouns: dhū": "de zes naamwoorden: dhu",
+          "the dual": "het tweevoud",
+          "kilā with a pronoun": "kila met voornaamwoord",
+          "ithnāni": "ithnani",
+          "sound masculine plural": "gaaf mannelijk mv.",
+          "ulū": "ulu",
+          "ʿishrūna": "'ishruna"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Geef abuka en fuka in de drie toestanden.",
+          "answer": "Abuka, abaka, abika; fuka, faka, fika."
+        },
+        {
+          "prompt": "Waarom wordt akhi “mijn broer” niet met letters verbogen?",
+          "answer": "Omdat de zes naamwoorden de letters alleen nemen als ze mudaf zijn aan iets anders dan de ya' van de spreker; met de ya' heeft akhi een veronderstelde i'rab in alle drie de toestanden, zoals ghulami."
+        },
+        {
+          "prompt": "Wordt kila met letters verbogen in ja'a kila al-rajulayni? En in ra'aytu al-rajulayni kilayhima?",
+          "answer": "In het eerste niet: kila voor een naamwoord houdt zijn alif, met een veronderstelde i'rab. In het tweede wel: mudaf aan een voornaamwoord neemt het de ya' in nasb."
+        },
+        {
+          "prompt": "Zet in nasb na ra'aytu: al-mu'allimuna; 'ishruna rajulan; ulu al-amri.",
+          "answer": "Ra'aytu al-mu'allimina; ra'aytu 'ishrina rajulan; ra'aytu uli al-amri: alle met de ya'."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Akhuka staat in raf' met…",
+          "options": [
+            "de damma",
+            "de waw",
+            "de alif",
+            "een veronderstelde damma"
+          ],
+          "explanation": "De zes naamwoorden: de waw, de alif en de ya'."
+        },
+        {
+          "prompt": "De zes naamwoorden nemen alleen letters als ze…",
+          "options": [
+            "mudaf zijn aan iets anders dan de ya' van de spreker",
+            "bepaald zijn met al-",
+            "meervoud zijn",
+            "eigennamen zijn"
+          ],
+          "explanation": "Dat is de voorwaarde van het boek."
+        },
+        {
+          "prompt": "Kila neemt de alif en de ya' als het mudaf is aan…",
+          "options": [
+            "een naamwoord",
+            "niets",
+            "een voornaamwoord",
+            "een werkwoord"
+          ],
+          "explanation": "Kilahuma, kilayhima; voor een naamwoord blijft zijn alif."
+        },
+        {
+          "prompt": "In nasb neemt het gave mannelijk meervoud…",
+          "options": [
+            "de waw",
+            "de alif",
+            "de fatha",
+            "de ya'"
+          ],
+          "explanation": "Muslimina, in nasb en in jarr."
+        },
+        {
+          "prompt": "Welk wordt bij het gave mannelijk meervoud geteld?",
+          "options": [
+            "ithnani",
+            "'ishruna",
+            "kila",
+            "dhu"
+          ],
+          "explanation": "'Ishruna en zijn zusters, en ulu."
+        },
+        {
+          "prompt": "Ra'aytu …, “ik zag je vader”.",
+          "options": [
+            "abuka",
+            "abika",
+            "abaka",
+            "abuka [met korte u]"
+          ],
+          "explanation": "Nasb met de alif."
+        },
+        {
+          "prompt": "In ja'a akhun wordt akhun verbogen door…",
+          "options": [
+            "de klinkers: het is niet mudaf",
+            "de letters",
+            "veronderstelling",
+            "een veronderstelde waw"
+          ],
+          "explanation": "Zonder idafa nemen de zes naamwoorden klinkers."
+        }
+      ],
+      "text": [
+        "Akhuka “je broer”, abuka “je vader”, hamuki “je schoonvader”, hanuka “je ding”, fuka “je mond” en dhu malin “bezitter van rijkdom”, wanneer ze mudaf zijn aan iets anders dan de ya' van de spreker: met de waw, de alif en de ya'. Het tweevoud, kila “beide” als mudaf aan een voornaamwoord, en ithnani “twee”: met de alif en de ya'. Het gave mannelijk meervoud, ulu “bezitters”, en 'ishruna “twintig” en zijn zusters: met de waw en de ya'."
+      ]
+    },
+    "9": {
+      "title": "Veronderstelde en hoorbare i'rab",
+      "body": [
+        "De laatste klassen zijn die waarvan het kenteken niet gehoord wordt. “De veronderstelling (taqdir) is in wat [het kenteken] niet kan [dragen], zoals 'asan en ghulami, in elke toestand.” In 'asan “een stok” is de laatste letter een alif, die geen klinker kan dragen; dus hadhihi 'asan, ra'aytu 'asan en marartu bi-'asan klinken gelijk, en de damma, de fatha en de kasra worden op de alif verondersteld. In ghulami “mijn knecht” moet de letter voor de ya' een kasra hebben die bij de ya' past, dus er is geen ruimte meer voor het kenteken van de i'rab: ook dat wordt verondersteld, in alle drie de toestanden.",
+        "“Of in wat het zwaar vindt, zoals qadin in raf' en jarr.” Qadin “een rechter” zou de damma en de kasra op zijn ya' kunnen dragen (qadiyun, qadiyin), maar de Arabieren vonden ze zwaar en lieten ze weg: ja'a qadin, marartu bi-qadin. De fatha is licht, dus de nasb wordt gehoord: ra'aytu qadiyan. Hier ligt het verschil tussen de twee woorden: in 'asan kan niets gehoord worden, in qadin één toestand wel.",
+        "“En zoiets als muslimiyya in raf'”: het gave mannelijk meervoud als mudaf aan de ya' van de spreker. Zijn raf' zou muslimuya moeten zijn; de waw en de ya' kwamen samen, de eerste zonder klinker, dus de waw werd een ya' en ging erin op, en de damma ervoor werd een kasra: muslimiyya. De waw, het kenteken van de raf', wordt niet meer gehoord: hij wordt verondersteld. In nasb en jarr wordt de ya' gehoord zoals altijd: ra'aytu muslimiyya, marartu bi-muslimiyya.",
+        "“En de hoorbare (lafzi) in al het andere”: elk mu'rab naamwoord dat hier niet genoemd wordt, toont zijn kenteken. Hiermee zijn de klassen van de i'rab van het naamwoord compleet, negen in totaal: drie met klinkers, drie met letters, en drie verondersteld ('asan en ghulami; qadin; muslimiyya). Leer ze met elk één voorbeeld; de rest van het boek gaat ervan uit dat je ze kent."
+      ],
+      "terms": [
+        "de veronderstelling: het kenteken wordt verondersteld, niet gehoord",
+        "de onmogelijkheid: de letter kan de klinker niet dragen",
+        "de zwaarte: de klinker zou gezegd kunnen worden, maar wordt vermeden",
+        "de hoorbare i'rab"
+      ],
+      "examples": [
+        "niets gehoord: de alif draagt geen klinker",
+        "de damma verondersteld voor de ya'",
+        "nasb gehoord: de fatha is licht",
+        "de waw van de raf' verondersteld"
+      ],
+      "diagram": {
+        "caption": "De drie veronderstelde klassen (blz. 3)",
+        "labels": {
+          "Noun": "Naamwoord",
+          "Rafʿ": "Raf'",
+          "Naṣb": "Nasb",
+          "Jarr": "Jarr",
+          "Why": "Waarom",
+          "implied": "verondersteld",
+          "impossible": "onmogelijk",
+          "heavy": "zwaar",
+          "implied wāw": "veronderstelde waw",
+          "the yāʾ": "de ya'"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Geef al-fata, al-da'i en kitabi in de drie toestanden, en zeg welke kentekens gehoord worden.",
+          "answer": "Al-fata: ja'a al-fata, ra'aytu al-fata, marartu bi-al-fata, alle verondersteld (onmogelijk op de alif). Al-da'i: ja'a al-da'i, ra'aytu al-da'iya, marartu bi-al-da'i: nasb gehoord, raf' en jarr verondersteld (zwaar). Kitabi: kitabi in alle drie, verondersteld (onmogelijk: de kasra voor de ya')."
+        },
+        {
+          "prompt": "Waarom wordt de nasb gehoord in qadin en niet in 'asan?",
+          "answer": "In qadin zijn de klinkers op de ya' alleen zwaar, en de fatha is licht genoeg om gezegd te worden (qadiyan); in 'asan kan de alif geen enkele klinker dragen."
+        },
+        {
+          "prompt": "Laat zien hoe muslimuya muslimiyya wordt.",
+          "answer": "De waw en de ya' komen samen, de eerste zonder klinker; de waw wordt een ya' en gaat op in de ya' van de spreker; de damma ervoor wordt een kasra die bij de ya' past: muslimiyya. De waw van de raf' wordt nu verondersteld."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Waarom is de i'rab van 'asan verondersteld?",
+          "options": [
+            "de alif kan geen klinker dragen",
+            "de klinker is zwaar",
+            "het is mabni",
+            "het is een diptoot"
+          ],
+          "explanation": "Onmogelijkheid (ta'adhdhur)."
+        },
+        {
+          "prompt": "In welke toestand wordt het kenteken van qadin gehoord?",
+          "options": [
+            "raf'",
+            "jarr",
+            "nasb",
+            "in geen enkele"
+          ],
+          "explanation": "Ra'aytu qadiyan: de fatha is licht."
+        },
+        {
+          "prompt": "Ghulami heeft een veronderstelde i'rab…",
+          "options": [
+            "alleen in raf'",
+            "alleen in jarr",
+            "in raf' en jarr",
+            "in alle drie de toestanden"
+          ],
+          "explanation": "“In elke toestand” (mutlaqan)."
+        },
+        {
+          "prompt": "De i'rab van qadin in raf' is verondersteld vanwege…",
+          "options": [
+            "onmogelijkheid",
+            "zwaarte",
+            "de pauze",
+            "de idafa"
+          ],
+          "explanation": "Qadiyun zou gezegd kunnen worden, maar is zwaar."
+        },
+        {
+          "prompt": "Wat is verondersteld in ja'a muslimiyya?",
+          "options": [
+            "de ya'",
+            "de alif",
+            "de waw van de raf'",
+            "de nun"
+          ],
+          "explanation": "Muslimuya werd muslimiyya."
+        },
+        {
+          "prompt": "Ra'aytu …, “ik zag een rechter”.",
+          "options": [
+            "qadin",
+            "qadiyan",
+            "qadi [met lange i]",
+            "qadiyun"
+          ],
+          "explanation": "De nasb wordt gehoord."
+        },
+        {
+          "prompt": "Hoeveel klassen van de i'rab van het naamwoord geeft het boek in totaal?",
+          "options": [
+            "drie",
+            "zes",
+            "vier",
+            "negen"
+          ],
+          "explanation": "Drie met klinkers, drie met letters, drie verondersteld."
+        }
+      ],
+      "text": [
+        "De veronderstelling (taqdir) is in wat [het hoorbare kenteken] niet kan [dragen], zoals 'asan “een stok” en ghulami “mijn knecht”, in elke toestand; of in wat het zwaar vindt, zoals qadin “een rechter” in raf' en jarr, en zoiets als muslimiyya “mijn moslims” in raf'. De hoorbare [i'rab] is in al het andere."
+      ]
+    },
+    "10": {
+      "title": "De diptoot en zijn negen oorzaken",
+      "body": [
+        "“De diptoot (ghayr al-munsarif) is wat twee oorzaken van de negen heeft, of één ervan die op de plaats van beide staat.” Sarf is de volledige verbuiging van het naamwoord, zijn kasra en zijn tanwin; een oorzaak ('illa, ook sabab genoemd) is wat die tegenhoudt. Elke oorzaak is een manier waarop het naamwoord afgeleid is, zoals het werkwoord afgeleid is van het naamwoord; twee ervan maken het naamwoord gelijk aan het werkwoord, en het wordt geweigerd wat het werkwoord nooit heeft, de kasra en de tanwin. Eén is te zwak om het zo ver te trekken: Muhammadun is een eigennaam, één oorzaak, en het wordt verbogen.",
+        "De negen worden gegeven in twee verzen die het boek aanhaalt: de 'adl (een verandering van de oorspronkelijke vorm), het bijvoeglijk naamwoord zijn (wasf), het vrouwelijke (ta'nith), de bepaaldheid (ma'rifa), de vreemde herkomst ('ujma), het meervoud (jam'), de samenstelling (tarkib), de toegevoegde nun met een alif ervoor, en het patroon van het werkwoord (wazn al-fi'l). Leer de verzen: een student die ze kent, kan elk naamwoord toetsen. Ze eindigen met “en deze uitspraak is een benadering”; de commentatoren lezen die woorden op meer dan één manier, maar de les voor de lezer is duidelijk: de lijst noemt alleen de oorzaken. Elke heeft voorwaarden, een voor een gegeven in de volgende lessen, en zonder haar voorwaarde telt een oorzaak niet.",
+        "Dan negen voorbeelden, één voor elke oorzaak in de volgorde van de verzen: 'Umar voor de 'adl, ahmar “rood” voor het bijvoeglijk naamwoord, Talha voor het vrouwelijke, Zaynab voor de bepaaldheid, Ibrahim voor de vreemde herkomst, masajid “moskeeën” voor het meervoud, Ma'di Karib voor de samenstelling, 'Imran voor de alif en nun, en Ahmad voor het patroon van het werkwoord. Elk bevat ook zijn tweede oorzaak: 'Umar, Talha, Ibrahim, Ma'di Karib, 'Imran en Ahmad zijn eigennamen, Zaynab is vrouwelijk en ook een naam, ahmar is een bijvoeglijk naamwoord op het patroon van het werkwoord, en het meervoud van masajid telt uit zichzelf twee keer.",
+        "Het woord van het boek is ghayr al-munsarif, “niet verbogen”; in wat volgt zegt het mumtani', “tegengehouden”, van zo'n naamwoord, en munsarif van een naamwoord dat verbogen wordt."
+      ],
+      "terms": [
+        "volledige verbuiging: de kasra en de tanwin van het naamwoord",
+        "de diptoot, tegengehouden van de kasra en de tanwin",
+        "een oorzaak die de verbuiging tegenhoudt",
+        "het eigennaam zijn",
+        "het patroon van het werkwoord"
+      ],
+      "examples": [
+        "twee oorzaken: de 'adl en de eigennaam",
+        "maar één oorzaak: verbogen",
+        "één oorzaak die voor twee staat"
+      ],
+      "diagram": {
+        "caption": "De negen oorzaken en de voorbeelden van het boek (blz. 3)",
+        "labels": {
+          "Cause": "Oorzaak",
+          "Example": "Voorbeeld",
+          "With": "Met",
+          "ʿadl": "'adl",
+          "proper name": "eigennaam",
+          "the adjective": "bijvoeglijk naamwoord",
+          "verb pattern": "patroon van het werkwoord",
+          "the feminine": "het vrouwelijke",
+          "definiteness": "bepaaldheid",
+          "foreignness": "vreemde herkomst",
+          "the plural": "het meervoud",
+          "counts as two": "telt als twee",
+          "compounding": "samenstelling",
+          "alif and nūn": "alif en nun"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Zeg de twee verzen op en noem de negen oorzaken in het Nederlands.",
+          "answer": "'Adlun wa-wasfun wa-ta'nithun wa-ma'rifatun / wa-'ujmatun thumma jam'un thumma tarkibu / wa-l-nunu za'idatan min qabliha alifun / wa-waznu fi'lin wa-hadha al-qawlu taqribu: de 'adl, het bijvoeglijk naamwoord zijn, het vrouwelijke, de bepaaldheid, de vreemde herkomst, het meervoud, de samenstelling, de toegevoegde alif en nun, het patroon van het werkwoord."
+        },
+        {
+          "prompt": "Vind de twee oorzaken: Fatimatu; Yazidu; 'Uthmanu; Ba'labakku.",
+          "answer": "Fatima: het vrouwelijke en de eigennaam. Yazid: het patroon van het werkwoord (zoals yazidu “hij vermeerdert”) en de eigennaam. 'Uthman: de toegevoegde alif en nun en de eigennaam. Ba'labakk: de samenstelling en de eigennaam."
+        },
+        {
+          "prompt": "Waarom wordt Muhammadun verbogen, hoewel het een eigennaam is?",
+          "answer": "Het heeft maar één oorzaak, het eigennaam zijn; een diptoot heeft er twee nodig, of één die voor twee staat."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Een diptoot heeft…",
+          "options": [
+            "één oorzaak",
+            "twee oorzaken, of één die voor twee staat",
+            "drie oorzaken",
+            "alle negen oorzaken"
+          ],
+          "explanation": "“Twee oorzaken van de negen, of één die op de plaats van beide staat.”"
+        },
+        {
+          "prompt": "Wat verliest een diptoot?",
+          "options": [
+            "de damma en de fatha",
+            "de alif en de lam",
+            "zijn hele i'rab",
+            "de kasra en de tanwin"
+          ],
+          "explanation": "Wat het werkwoord nooit heeft."
+        },
+        {
+          "prompt": "Welk voorbeeld van het boek staat voor het patroon van het werkwoord?",
+          "options": [
+            "Ahmad",
+            "'Umar",
+            "Zaynab",
+            "'Imran"
+          ],
+          "explanation": "De laatste oorzaak, het laatste voorbeeld."
+        },
+        {
+          "prompt": "Masajid is het voorbeeld van…",
+          "options": [
+            "de 'adl",
+            "de samenstelling",
+            "het meervoud",
+            "de vreemde herkomst"
+          ],
+          "explanation": "De zesde oorzaak, het zesde voorbeeld."
+        },
+        {
+          "prompt": "Muhammadun wordt verbogen, omdat…",
+          "options": [
+            "het geen eigennaam is",
+            "het maar één oorzaak heeft",
+            "het vreemd is",
+            "het al- heeft"
+          ],
+          "explanation": "Een eigennaam alleen is één oorzaak."
+        },
+        {
+          "prompt": "Welke is geen van de negen oorzaken?",
+          "options": [
+            "de 'adl",
+            "de samenstelling",
+            "het tweevoud",
+            "het patroon van het werkwoord"
+          ],
+          "explanation": "Het tweevoud wordt met letters verbogen, niet tegengehouden."
+        },
+        {
+          "prompt": "'Imran toont welke oorzaak?",
+          "options": [
+            "het vrouwelijke",
+            "de 'adl",
+            "het meervoud",
+            "de toegevoegde alif en nun"
+          ],
+          "explanation": "Met de eigennaam."
+        }
+      ],
+      "text": [
+        "De diptoot (ghayr al-munsarif) is wat twee oorzaken van de negen heeft, of één ervan die op de plaats van beide staat. Ze zijn: 'adlun wa-wasfun wa-ta'nithun wa-ma'rifatun / wa-'ujmatun thumma jam'un thumma tarkibu / wa-l-nunu za'idatan min qabliha alifun / wa-waznu fi'lin wa-hadha al-qawlu taqribu “Verandering ('adl), het bijvoeglijk naamwoord, het vrouwelijke en de bepaaldheid, / de vreemde herkomst, dan het meervoud, dan de samenstelling, / en de nun toegevoegd met een alif ervoor, / en het patroon van het werkwoord; en deze uitspraak is een benadering”; zoals 'Umara, ahmara “rood”, Talhata, Zaynaba, Ibrahima, masajida “moskeeën”, Ma'di Kariba, 'Imrana en Ahmada."
+      ]
+    },
+    "11": {
+      "title": "De regel van de diptoot; de oorzaken die dubbel tellen",
+      "body": [
+        "“Zijn regel is dat [het] geen kasra en geen tanwin [neemt]”: ja'a Ahmadu, ra'aytu Ahmada, marartu bi-Ahmada, de jarr met de fatha, zoals les 7 zei. De regel staat er in zo weinig mogelijk woorden: wat de diptoot mist, is precies wat het werkwoord mist, en de rest van zijn i'rab blijft.",
+        "“Het mag verbogen worden uit noodzaak of om overeenstemming.” Noodzaak (darura) is die van de dichter: een versregel die nog een lettergreep nodig heeft, mag een diptoot zijn tanwin of zijn kasra geven. Overeenstemming (tanasub) is wanneer een diptoot naast verbogen woorden staat en verbogen wordt om net zo te klinken. Het voorbeeld van het boek komt uit de Koran (al-Insan 76:4), salasilan wa-aghlalan “kettingen en boeien”, zoals Nafi' en anderen het lezen: salasil wordt verbogen om overeen te stemmen met aghlalan. In de lezing van Hafs is het salasila, zonder tanwin; beide zijn lezingen van de Koran.",
+        "“Wat op de plaats van beide staat, is het meervoud en de twee alifs van het vrouwelijke.” Dit zijn de oorzaken die dubbel tellen. Het uiterste meervoud, zoals masajid en masabih, is een meervoud, en een meervoud dat niet verder meervoud gemaakt kan worden: twee keer meervoud. De alif van het vrouwelijke, kort in hubla “zwanger” en lang in hamra' “rood (vr.)” en sahra' “woestijn”, maakt het woord vrouwelijk en is eraan gebonden, wat de ta' niet is: de ta' komt en gaat (qa'imatun, qa'imun), de alif gaat nooit weg. Dus sahra'u is een diptoot, hoewel het noch een eigennaam noch een bijvoeglijk naamwoord is.",
+        "Eén ding heeft het boek nog niet gezegd: een diptoot neemt de kasra weer met al- of in idafa, bi-al-ahmari, bi-Ahmadikum. Dat komt aan het eind van het hoofdstuk (les 19), na de negen oorzaken."
+      ],
+      "terms": [
+        "noodzaak: wat het metrum van een vers vereist",
+        "overeenstemming met de woorden ernaast",
+        "de twee alifs van het vrouwelijke, kort (hubla) en lang (hamra')",
+        "het uiterste meervoud, zoals masajid"
+      ],
+      "examples": [
+        "jarr met de fatha, geen tanwin",
+        "verbogen om overeenstemming (al-Insan 76:4, in de lezing van Nafi')",
+        "één oorzaak die voor twee staat: de alif van het vrouwelijke"
+      ],
+      "diagram": {
+        "caption": "De oorzaken die dubbel tellen (blz. 3–4)",
+        "labels": {
+          "Stands for two causes": "Staat voor twee oorzaken",
+          "the furthest plural": "het uiterste meervoud",
+          "the short alif": "de korte alif",
+          "the long alif": "de lange alif"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Zet in jarr na bi-: Ahmadu; sahra'u; masajidu.",
+          "answer": "Bi-Ahmada, bi-sahra'a, bi-masajida: de fatha, en geen tanwin."
+        },
+        {
+          "prompt": "Waarom is hubla een diptoot, hoewel het maar één oorzaak heeft?",
+          "answer": "Zijn alif van het vrouwelijke staat op de plaats van twee oorzaken: hij maakt het woord vrouwelijk, en hij is eraan gebonden."
+        },
+        {
+          "prompt": "Bij welke twee gelegenheden mag een diptoot verbogen worden?",
+          "answer": "Uit noodzaak in een vers, en om overeenstemming met de verbogen woorden ernaast, zoals salasilan wa-aghlalan."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "De regel van de diptoot is…",
+          "options": [
+            "geen kasra en geen tanwin",
+            "geen damma",
+            "geen i'rab",
+            "de kasra zonder tanwin"
+          ],
+          "explanation": "“An la kasra wa-la tanwin.”"
+        },
+        {
+          "prompt": "Salasilan wordt in de lezing van Nafi' verbogen…",
+          "options": [
+            "per vergissing",
+            "om het metrum",
+            "om overeenstemming met aghlalan",
+            "omdat het enkelvoud is"
+          ],
+          "explanation": "Overeenstemming (tanasub)."
+        },
+        {
+          "prompt": "Welke oorzaken staan voor twee?",
+          "options": [
+            "de eigennaam en de 'adl",
+            "het meervoud en de alifs van het vrouwelijke",
+            "het bijvoeglijk naamwoord en het patroon van het werkwoord",
+            "de vreemde herkomst en de samenstelling"
+          ],
+          "explanation": "“Het meervoud en de twee alifs van het vrouwelijke.”"
+        },
+        {
+          "prompt": "Sahra'u is een diptoot vanwege…",
+          "options": [
+            "de eigennaam",
+            "de 'adl",
+            "de vreemde herkomst",
+            "de lange alif van het vrouwelijke"
+          ],
+          "explanation": "Eén oorzaak die als twee telt."
+        },
+        {
+          "prompt": "De alif van het vrouwelijke telt dubbel, omdat…",
+          "options": [
+            "hij lang is",
+            "hij het woord vrouwelijk maakt en het nooit verlaat",
+            "hij aan het eind staat",
+            "hij een zwakke letter is"
+          ],
+          "explanation": "Het vrouwelijke, en zijn gebondenheid aan het woord."
+        },
+        {
+          "prompt": "In marartu bi-Ahmada wordt de jarr getoond door…",
+          "options": [
+            "de fatha",
+            "de kasra",
+            "een veronderstelde kasra",
+            "de ya'"
+          ],
+          "explanation": "De jarr van de diptoot."
+        },
+        {
+          "prompt": "Noodzaak (darura) hoort bij…",
+          "options": [
+            "de Koran",
+            "de taal van kinderen",
+            "proza",
+            "poëzie"
+          ],
+          "explanation": "Wat het metrum van een vers vereist."
+        }
+      ],
+      "text": [
+        "Zijn regel is dat [het] geen kasra en geen tanwin [neemt]. Het mag verbogen worden uit noodzaak of om overeenstemming, zoals salasilan wa-aghlalan “kettingen en boeien”. Wat op de plaats van beide [oorzaken] staat, is het meervoud en de twee alifs van het vrouwelijke."
+      ]
+    },
+    "12": {
+      "title": "De 'adl, werkelijk en verondersteld",
+      "body": [
+        "“De 'adl is het verlaten [door het naamwoord] van zijn oorspronkelijke vorm.” Het woord wordt in de ene vorm gehoord terwijl zijn betekenis bij een andere hoort, de vorm die het verlaten heeft. Er zijn twee soorten. Werkelijk (tahqiqan): wanneer iets buiten de diptoot zelf laat zien dat het woord veranderd is. Verondersteld (taqdiran): wanneer het enige teken is dat de Arabieren het woord niet verbuigen, en er geen tweede oorzaak te vinden is.",
+        "De werkelijke. Thulatha en mathlatha betekenen “drie aan drie”: hun zin is thalathatan thalathatan, het getal twee keer gezegd, en de korte vorm staat voor de herhaalde, zoals in mathna wa-thulatha wa-ruba'a “twee, drie en vier” (al-Nisa' 4:3). Ukhar “andere (vr. mv.)”, het meervoud van ukhra, is een vorm van de overtreffende trap, die zonder al- en zonder min de ene vorm akhar had moeten houden; dat het ukhar luidt, is de verandering. Juma' “alle”, het woord van nadruk voor vrouwelijke meervouden, had jum' moeten zijn als meervoud van jam'a', zoals humr dat is van hamra'. In thulath, mathlath en ukhar is de tweede oorzaak het bijvoeglijk naamwoord zijn.",
+        "De veronderstelde: 'Umar en Zufar. De Arabieren verbuigen ze nooit; een eigennaam is één oorzaak, en een tweede is niet te zien; dus veronderstellen de grammatici dat ze veranderd zijn van 'Amir en Zafir. De 'adl is hier een veronderstelling om te passen bij wat gehoord is, geen verandering die iemand gehoord heeft.",
+        "“En het type Qatami bij de Banu Tamim”: vrouwennamen op het patroon fa'ali, zoals Qatami en Hadhami. De mensen van de Hijaz geven ze in elke toestand een vaste kasra; de Banu Tamim behandelen ze als diptoten, Qatamu, Qatama, en voor hen wordt het woord verondersteld veranderd te zijn van Qatima. Het boek noemt het dialect omdat het woord alleen daarin een diptoot is; voor de Hijazi's is het helemaal niet mu'rab."
+      ],
+      "terms": [
+        "het verlaten door het naamwoord van zijn oorspronkelijke vorm",
+        "werkelijke 'adl: de verandering blijkt los van de diptoot",
+        "veronderstelde 'adl, aangenomen zodat de diptoot een tweede oorzaak heeft",
+        "het veranderde woord"
+      ],
+      "examples": [
+        "“twee, drie en vier” (al-Nisa' 4:3): veranderd van de getallen die twee keer gezegd worden",
+        "“een aantal andere dagen” (al-Baqara 2:184): ukhara in jarr met de fatha",
+        "'Umar, verondersteld veranderd van 'Amir"
+      ],
+      "diagram": {
+        "caption": "De 'adl in de voorbeelden van het boek (blz. 4)",
+        "labels": {
+          "Word": "Woord",
+          "Changed from": "Veranderd van",
+          "Kind": "Soort",
+          "Second cause": "Tweede oorzaak",
+          "real": "werkelijk",
+          "the adjective": "bijvoeglijk naamwoord",
+          "—": "—",
+          "supposed": "verondersteld",
+          "proper name": "eigennaam",
+          "supposed: Tamīm": "verondersteld: Tamim"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Welke 'adl, werkelijk of verondersteld, zit in 'Umaru, en welke in ukharu? Hoe weten we dat?",
+          "answer": "'Umaru: verondersteld. We weten alleen dat de Arabieren het niet verbuigen, dus wordt een tweede oorzaak verondersteld, een verandering van 'Amir. Ukharu: werkelijk. De regel van de overtreffende trap laat zien dat de vorm veranderd is, los van het feit dat het een diptoot is."
+        },
+        {
+          "prompt": "Zeg Qatam in de drie toestanden, zoals de Hijaz en zoals Tamim het zeggen.",
+          "answer": "Hijaz: Qatami in elke toestand, met een vaste kasra. Tamim: Qatamu, Qatama, bi-Qatama, een diptoot."
+        },
+        {
+          "prompt": "Wat betekent mathna wa-thulatha wa-ruba'a, en waarom zijn de woorden diptoten?",
+          "answer": "“Twee aan twee, drie aan drie en vier aan vier”: elk is veranderd van het getal dat twee keer gezegd wordt, en elk is een bijvoeglijk naamwoord: de 'adl en het bijvoeglijk naamwoord."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "De 'adl is…",
+          "options": [
+            "het verlaten door het naamwoord van zijn oorspronkelijke vorm",
+            "een verandering van betekenis",
+            "het weglaten van een letter",
+            "een meervoudsvorm"
+          ],
+          "explanation": "“Khurujuhu 'an sighatihi al-asliyya.”"
+        },
+        {
+          "prompt": "'Umar wordt verondersteld veranderd te zijn van…",
+          "options": [
+            "'Amr",
+            "'Amir",
+            "'Umran",
+            "Ma'mar"
+          ],
+          "explanation": "Zoals Zufar van Zafir."
+        },
+        {
+          "prompt": "Waarom heet de 'adl van 'Umar verondersteld?",
+          "options": [
+            "het is vreemd",
+            "het heeft de alif van het vrouwelijke",
+            "niets toont de verandering, behalve dat het een diptoot is",
+            "het is een meervoud"
+          ],
+          "explanation": "De 'adl wordt verondersteld om de naam een tweede oorzaak te geven."
+        },
+        {
+          "prompt": "Thulatha betekent…",
+          "options": [
+            "drie",
+            "de derde",
+            "een derde",
+            "drie aan drie"
+          ],
+          "explanation": "Veranderd van thalathatan thalathatan."
+        },
+        {
+          "prompt": "Bij de Banu Tamim is Qatam…",
+          "options": [
+            "een diptoot",
+            "met een vaste kasra",
+            "volledig verbogen",
+            "met een vaste fatha"
+          ],
+          "explanation": "Voor hen is het veranderd van Qatima."
+        },
+        {
+          "prompt": "Welke is werkelijke 'adl?",
+          "options": [
+            "Zufar",
+            "ukhar",
+            "'Umar",
+            "Qatam bij Tamim"
+          ],
+          "explanation": "De regel van de overtreffende trap toont de verandering."
+        },
+        {
+          "prompt": "Bij de mensen van de Hijaz is Qatami…",
+          "options": [
+            "een diptoot",
+            "mu'rab door veronderstelling",
+            "met een vaste kasra",
+            "verbogen"
+          ],
+          "explanation": "Dus voor hen is het helemaal geen diptoot."
+        }
+      ],
+      "text": [
+        "De 'adl is het verlaten [door het naamwoord] van zijn oorspronkelijke vorm, werkelijk, zoals thulatha en mathlatha “drie aan drie”, ukhara “andere (mv.)” en juma'a “alle (vr. mv.)”, of door veronderstelling, zoals 'Umara, Zufara, en het type Qatami bij de Banu Tamim."
+      ]
+    },
+    "13": {
+      "title": "Het bijvoeglijk naamwoord",
+      "body": [
+        "“Het bijvoeglijk naamwoord (wasf): zijn voorwaarde is dat het oorspronkelijk een bijvoeglijk naamwoord is.” Wat telt, is hoe het woord eerst is vastgelegd, niet hoe het nu gebruikt wordt. “Dus het overheersen [van het gebruik als naam] schaadt het niet” (ghalaba): een bijvoeglijk naamwoord dat de Arabieren vooral als naam van iets zijn gaan gebruiken, houdt zijn oorzaak als bijvoeglijk naamwoord. Aswad “zwart” en arqam “gespikkeld” zijn soorten slangen gaan noemen, adham “donker” de boei; ze blijven diptoten, want elk is oorspronkelijk een bijvoeglijk naamwoord op het patroon van het werkwoord, af'al.",
+        "“Daarom wordt arba'un verbogen in marartu bi-niswatin arba'in”: arba' “vier” beschrijft hier de vrouwen en staat op het patroon af'al, wat op twee oorzaken lijkt. Maar arba' is oorspronkelijk een getal, geen bijvoeglijk naamwoord; zijn gebruik als zodanig is bijkomstig, dus blijft er maar één oorzaak over, het patroon van het werkwoord, en het wordt verbogen.",
+        "“En een diptoot maken van af'a, ajdal en akhyal is zwak.” Dit zijn oorspronkelijk naamwoorden, namen van dieren: de adder, de valk en een vogel. Sommige Arabieren verboden ze niet, alsof ze een bijvoeglijke betekenis hadden, de kracht (jadl) van de valk of de vlekken (khilan) van de vogel. Het boek noemt dat zwak: ze worden verbogen, af'an, ajdalun, akhyalun.",
+        "De passage draait één regel naar beide kanten: een oorspronkelijk bijvoeglijk naamwoord blijft het, ook als het een naam wordt (aswad), en een oorspronkelijk naamwoord wordt het niet, ook als het als bijvoeglijk naamwoord gebruikt wordt (arba') of er een lijkt te verbergen (ajdal). In elk voorbeeld is de tweede oorzaak het patroon van het werkwoord, af'al; het bijvoeglijk naamwoord gaat nooit samen met de eigennaam, zoals les 19 zal laten zien."
+      ],
+      "terms": [
+        "het bijvoeglijk naamwoord zijn, als oorzaak van de diptoot",
+        "een bijvoeglijk naamwoord door zijn eerste vastlegging",
+        "het overheersen: het vooral als naam gebruikt worden van een bijvoeglijk naamwoord",
+        "een bijkomstig bijvoeglijk naamwoord: een naamwoord dat als zodanig gebruikt wordt, zoals arba'"
+      ],
+      "examples": [
+        "aswad, de slang: nog steeds een diptoot",
+        "arba'in verbogen: oorspronkelijk een getal",
+        "ajdal verbogen, zoals het boek verkiest"
+      ],
+      "diagram": {
+        "caption": "Oorspronkelijk een bijvoeglijk naamwoord of niet (blz. 4)",
+        "labels": {
+          "Word": "Woord",
+          "Used for": "Gebruikt voor",
+          "Adjective in origin?": "Oorspr. bijv. nw.?",
+          "Ruling": "Oordeel",
+          "a snake": "een slang",
+          "yes": "ja",
+          "diptote": "diptoot",
+          "a fetter": "een boei",
+          "four women": "vier vrouwen",
+          "no: a number": "nee: een getal",
+          "declined": "verbogen",
+          "the viper": "de adder",
+          "no": "nee",
+          "declined (stronger)": "verbogen (sterker)",
+          "the falcon": "de valk",
+          "a bird": "een vogel"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Waarom blijft adham een diptoot, hoewel het een boei noemt?",
+          "answer": "Omdat het oorspronkelijk een bijvoeglijk naamwoord is, “donker”, op het patroon van het werkwoord, en het overheersen van het gebruik als naam schaadt het bijvoeglijk naamwoord niet."
+        },
+        {
+          "prompt": "Waarom wordt arba'in verbogen in marartu bi-niswatin arba'in?",
+          "answer": "Het staat op het patroon af'al, maar het is alleen bijkomstig een bijvoeglijk naamwoord: arba' is oorspronkelijk een getal. Met maar één oorzaak wordt het verbogen."
+        },
+        {
+          "prompt": "Welke lezing verkiest het boek voor ajdal, en waarom?",
+          "answer": "De verbogen, ajdalun: ajdal is oorspronkelijk een naamwoord, de valk, en er een diptoot van maken om een veronderstelde bijvoeglijke betekenis is zwak."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "De voorwaarde van het bijvoeglijk naamwoord als oorzaak is dat het…",
+          "options": [
+            "nu een bijvoeglijk naamwoord is",
+            "oorspronkelijk een bijvoeglijk naamwoord is",
+            "een eigennaam is",
+            "vrouwelijk is"
+          ],
+          "explanation": "“Wasfan fi al-asl.”"
+        },
+        {
+          "prompt": "Aswad, als naam van een slang, is…",
+          "options": [
+            "een diptoot",
+            "verbogen",
+            "mabni",
+            "vreemd"
+          ],
+          "explanation": "Het overheersen als naam schaadt het niet."
+        },
+        {
+          "prompt": "Arba' in niswatin arba'in wordt verbogen, omdat…",
+          "options": [
+            "het vrouwelijk is",
+            "het al- heeft",
+            "het alleen bijkomstig een bijvoeglijk naamwoord is: oorspronkelijk een getal",
+            "het een meervoud is"
+          ],
+          "explanation": "Maar één oorzaak: het patroon van het werkwoord."
+        },
+        {
+          "prompt": "Ghalaba betekent…",
+          "options": [
+            "het wegvallen van de tanwin",
+            "het samenkomen van twee oorzaken",
+            "een verandering van vorm",
+            "het als naam gebruikt gaan worden van een bijvoeglijk naamwoord"
+          ],
+          "explanation": "Zoals aswad voor een slang."
+        },
+        {
+          "prompt": "Het boek noemt de diptootlezing van ajdal…",
+          "options": [
+            "de beste",
+            "zwak",
+            "een vergissing in de Koran",
+            "Tamimitisch"
+          ],
+          "explanation": "“Wa-du'ifa man'u …”"
+        },
+        {
+          "prompt": "In adham, aswad en arqam is de tweede oorzaak…",
+          "options": [
+            "de eigennaam",
+            "het meervoud",
+            "het patroon van het werkwoord",
+            "de 'adl"
+          ],
+          "explanation": "Af'al, het patroon van a'lamu “ik weet”."
+        },
+        {
+          "prompt": "Welke wordt verbogen in de opvatting die het boek verkiest?",
+          "options": [
+            "aswad, de slang",
+            "adham, de boei",
+            "ahmar",
+            "akhyal, de vogel"
+          ],
+          "explanation": "Oorspronkelijk een naamwoord."
+        }
+      ],
+      "text": [
+        "Het bijvoeglijk naamwoord (wasf): zijn voorwaarde is dat het oorspronkelijk een bijvoeglijk naamwoord is, dus het overheersen [van het gebruik als naam] (ghalaba) schaadt het niet. Daarom wordt arba'un verbogen in marartu bi-niswatin arba'in “ik ging voorbij vier vrouwen”, terwijl aswadu “zwart” en arqamu “gespikkeld”, voor de slang, en adhamu “donker”, voor de boei, diptoten zijn; en een diptoot maken van af'an “adder”, voor de slang, ajdalin, voor de valk, en akhyalin, voor een vogel, is zwak."
+      ]
+    },
+    "14": {
+      "title": "Het vrouwelijke",
+      "body": [
+        "Het vrouwelijke (ta'nith) is op drie manieren een oorzaak. Met de ta' is “zijn voorwaarde het eigennaam zijn”: Talhatu, Fatimatu en Hamzatu zijn diptoten, terwijl qa'imatun “staande (vr.)” en shajaratun “een boom” verbogen worden, want de ta' alleen is één oorzaak. De ta' telt zelfs in de naam van een man: Talha en Hamza waren mannen. De derde manier, de alif van het vrouwelijke, heeft geen voorwaarde nodig, omdat hij voor twee oorzaken staat (les 11).",
+        "“En het vrouwelijke naar de betekenis (ma'nawi) evenzo”: een vrouwelijke naam zonder teken van het vrouwelijke, zoals Zaynab, Hind en Su'ad, moet ook een eigennaam zijn. Dan voegt het boek een voorwaarde toe om zijn werking “bindend” te maken (tahattum ta'thirihi): meer dan drie letters (Zaynab), of een middelste letter met een klinker (Saqar, een naam van de Hel), of vreemde herkomst (Mah en Jur, namen van steden in Perzië). Waar geen van de drie geldt, zoals in Hind, drie letters met een middelste zonder klinker en Arabisch, is beide toegestaan: Hindu en Hindun.",
+        "“Als een mannelijke met het [vrouwelijke] genoemd wordt, is zijn voorwaarde meer dan drie letters”: een man die naar een vrouwelijk woord genoemd is. Qadam “voet” is vrouwelijk, maar heeft drie letters: als mannennaam wordt het verbogen, Qadamun. 'Aqrab “schorpioen” is vrouwelijk met vier letters: als mannennaam is het een diptoot, 'Aqrabu. Als naam voor een man wordt het vrouwelijke van het woord verzwakt, en alleen de vierde letter, die op de plaats van de ta' staat, houdt het een oorzaak.",
+        "Lees de passage als een ladder. Met de ta' is de eigennaam genoeg. Zonder teken is de eigennaam nodig en, om bindend te zijn, nog één kracht: lengte, een middelste letter met klinker of vreemde herkomst. Een vrouwelijk woord dat een man als naam krijgt, heeft lengte nodig. Hoe zwakker het vrouwelijke, hoe meer het boek van het woord vraagt."
+      ],
+      "terms": [
+        "het vrouwelijke met de ta', zoals Talha",
+        "het vrouwelijke naar de betekenis, zonder teken, zoals Zaynab",
+        "het bindend zijn van de werking: de diptoot wordt noodzakelijk",
+        "een middelste letter met een klinker, zoals in Saqar"
+      ],
+      "examples": [
+        "een mannennaam met de ta': een diptoot",
+        "Hind: beide toegestaan",
+        "“wat heeft jullie in Saqar gebracht?” (al-Muddaththir 74:42)",
+        "twee mannen, Qadam (verbogen) en 'Aqrab (een diptoot)"
+      ],
+      "diagram": {
+        "caption": "Het vrouwelijke als oorzaak (blz. 4)",
+        "labels": {
+          "Name": "Naam",
+          "Kind": "Soort",
+          "Condition met": "Voorwaarde vervuld",
+          "Ruling": "Oordeel",
+          "with the tāʾ": "met de ta'",
+          "proper name": "eigennaam",
+          "diptote": "diptoot",
+          "by meaning": "naar de betekenis",
+          "over three letters": "meer dan drie letters",
+          "vowelled middle": "middelste met klinker",
+          "foreign": "vreemd",
+          "none of the three": "geen van de drie",
+          "both allowed": "beide toegestaan",
+          "a man's name": "een mannennaam",
+          "three letters only": "maar drie letters",
+          "declined": "verbogen"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Diptoot, verbogen, of beide? Su'ad; Da'd; Layla; Hamza.",
+          "answer": "Su'ad: een diptoot (vrouwelijk naar de betekenis, een eigennaam, meer dan drie letters). Da'd: beide toegestaan (drie letters, een middelste zonder klinker, Arabisch). Layla: een diptoot (de alif van het vrouwelijke staat voor twee). Hamza: een diptoot (de ta' met de eigennaam)."
+        },
+        {
+          "prompt": "Waarom wordt Qadam als mannennaam verbogen, terwijl 'Aqrab dat niet wordt?",
+          "answer": "Omdat een vrouwelijk woord dat een man als naam krijgt, meer dan drie letters nodig heeft: Qadam heeft er drie, 'Aqrab vier."
+        },
+        {
+          "prompt": "Waarom wordt qa'imatun verbogen, hoewel het de ta' heeft?",
+          "answer": "De ta' telt alleen als oorzaak met de eigennaam; qa'ima is een bijvoeglijk naamwoord, geen naam, dus het heeft maar één oorzaak."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "De ta' van het vrouwelijke telt alleen als oorzaak met…",
+          "options": [
+            "het bijvoeglijk naamwoord",
+            "de eigennaam",
+            "het meervoud",
+            "de 'adl"
+          ],
+          "explanation": "“Zijn voorwaarde is de 'alamiyya.”"
+        },
+        {
+          "prompt": "Hind mag verbogen worden, omdat het…",
+          "options": [
+            "vreemd is",
+            "de ta' heeft",
+            "drie letters heeft, een middelste zonder klinker, en Arabisch is",
+            "een mannennaam is"
+          ],
+          "explanation": "Geen van de drie krachten zit erin."
+        },
+        {
+          "prompt": "Saqar moet een diptoot zijn vanwege…",
+          "options": [
+            "zijn middelste letter met klinker",
+            "zijn lengte",
+            "zijn vreemde herkomst",
+            "de ta'"
+          ],
+          "explanation": "Drie letters, maar de middelste heeft een klinker."
+        },
+        {
+          "prompt": "Mah en Jur moeten diptoten zijn, omdat ze…",
+          "options": [
+            "lang zijn",
+            "meervouden zijn",
+            "bijvoeglijke naamwoorden zijn",
+            "vreemd zijn"
+          ],
+          "explanation": "Vreemde herkomst maakt de werking bindend."
+        },
+        {
+          "prompt": "'Aqrab als mannennaam is…",
+          "options": [
+            "verbogen",
+            "een diptoot",
+            "mabni",
+            "beide"
+          ],
+          "explanation": "Meer dan drie letters."
+        },
+        {
+          "prompt": "Qadam als mannennaam wordt verbogen, omdat…",
+          "options": [
+            "het vreemd is",
+            "het een middelste letter met klinker heeft",
+            "het een bijvoeglijk naamwoord is",
+            "het maar drie letters heeft"
+          ],
+          "explanation": "Als naam voor een man heeft het meer dan drie nodig."
+        },
+        {
+          "prompt": "Qa'imatun wordt verbogen, omdat…",
+          "options": [
+            "zijn ta' niet bij een eigennaam staat",
+            "het mannelijk is",
+            "het een meervoud is",
+            "het vreemd is"
+          ],
+          "explanation": "Maar één oorzaak."
+        }
+      ],
+      "text": [
+        "Het vrouwelijke (ta'nith) met de ta': zijn voorwaarde is het eigennaam zijn ('alamiyya); en het vrouwelijke naar de betekenis evenzo. De voorwaarde om zijn werking bindend te maken is meer dan drie letters, of een middelste letter met een klinker, of vreemde herkomst: dus Hindun mag verbogen worden, terwijl Zaynabu, Saqaru, Mahu en Juru diptoten zijn. Als een mannelijke ermee genoemd wordt, is zijn voorwaarde meer dan drie letters: dus Qadamun wordt verbogen en 'Aqrabu is een diptoot."
+      ]
+    },
+    "15": {
+      "title": "De bepaaldheid en de vreemde herkomst",
+      "body": [
+        "“De bepaaldheid (ma'rifa): haar voorwaarde is dat het [de bepaaldheid van] een eigennaam is.” Van de bepaalde naamwoorden telt alleen de eigennaam als oorzaak. De andere kunnen dat niet: het voornaamwoord, het aanwijzend en het betrekkelijk naamwoord zijn mabni, buiten de vraag, en een naamwoord dat door al- of door idafa bepaald is, neemt hoe dan ook de kasra (les 19). Dus in de lijst van de negen betekent bepaaldheid de eigennaam, en het boek noemt haar vanaf hier 'alamiyya.",
+        "De vreemde herkomst ('ujma): “haar voorwaarde is dat het een eigennaam is in de vreemde taal.” De naam moet al als naam het Arabisch binnenkomen, zoals Ibrahim, Isma'il en Ya'qub. Een vreemd soortnaamwoord dat in het Arabisch is opgenomen, zoals lijam “teugel”, is nu een Arabisch woord; zijn vreemde herkomst telt niet, ook al wordt later een man ernaar genoemd.",
+        "Dan leest de druk: “of een middelste letter met een klinker, of meer dan drie letters”, en de voorbeelden laten zien hoe dit bedoeld is: “dus Nuhun wordt verbogen, en Shataru en Ibrahimu zijn diptoten.” Nuh is een vreemde eigennaam, en toch verbogen: een naam zijn in de vreemde taal is alleen niet genoeg. Shatar heeft drie letters met een middelste met klinker, Ibrahim meer dan drie: dit zijn diptoten. Dus de eerste voorwaarde is altijd nodig, en daarbij een van de andere twee, zoals Hidayat al-nahw ronduit zegt: een eigennaam in de vreemde taal met meer dan drie letters, of met drie en een middelste met klinker.",
+        "Waarom zou de middelste letter ertoe doen? Een korte naam met een middelste zonder klinker, zoals Nuh en Lut, ligt licht op de tong, en zijn lichtheid weegt op tegen zijn tweede oorzaak; de Koran verbuigt beide: inna arsalna Nuhan “Wij zonden Nuh”. Lengte of een middelste met klinker maakt de naam zwaar genoeg om tegengehouden te worden. Dezelfde lichtheid kwamen we tegen bij Hind."
+      ],
+      "terms": [
+        "de bepaaldheid: als oorzaak alleen die van de eigennaam",
+        "de vreemde herkomst: een naam zijn uit een andere taal dan het Arabisch",
+        "al een eigennaam zijn in de vreemde taal",
+        "meer dan drie letters"
+      ],
+      "examples": [
+        "lijam: vreemd, maar geen naam in zijn taal: verbogen",
+        "“Wij zonden Nuh” (Nuh 71:1): Nuh verbogen",
+        "Ibrahim: vreemd, een naam, meer dan drie letters"
+      ],
+      "diagram": {
+        "caption": "De vreemde herkomst en haar voorwaarden (blz. 4)",
+        "labels": {
+          "Name": "Naam",
+          "A name in its language?": "Naam in zijn taal?",
+          "Over three, or vowelled middle?": "Meer dan drie, of klinker midden?",
+          "Ruling": "Oordeel",
+          "yes": "ja",
+          "over three letters": "meer dan drie letters",
+          "diptote": "diptoot",
+          "vowelled middle": "middelste met klinker",
+          "neither": "geen van beide",
+          "declined": "verbogen",
+          "no: a common noun": "nee: een soortnaam",
+          "—": "—"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Diptoot of verbogen? Ya'qub; Lut; Ishaq; lijam.",
+          "answer": "Ya'qub: een diptoot (een vreemde naam, meer dan drie letters). Lut: verbogen (drie letters, een middelste zonder klinker). Ishaq: een diptoot (meer dan drie letters). Lijam: verbogen (een soortnaam in zijn taal, geen naam)."
+        },
+        {
+          "prompt": "Waarom betekent de bepaaldheid als oorzaak alleen de eigennaam?",
+          "answer": "De andere bepaalde naamwoorden zijn mabni (voornaamwoorden, aanwijzende en betrekkelijke naamwoorden) of bepaald door al- of idafa, waarmee elke diptoot de kasra neemt; dus alleen de eigennaam kan als oorzaak werken."
+        },
+        {
+          "prompt": "De druk leest “of een middelste letter met een klinker”. Hoe laten de voorbeelden zien wat bedoeld is?",
+          "answer": "Nuh is een vreemde eigennaam en toch verbogen, dus de naam alleen is niet genoeg. Shatar (een middelste met klinker) en Ibrahim (meer dan drie letters) zijn diptoten. Dus de naam is nodig, samen met een van de andere twee."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Welk van de bepaalde naamwoorden kan een oorzaak van de diptoot zijn?",
+          "options": [
+            "het voornaamwoord",
+            "het naamwoord met al-",
+            "de eigennaam",
+            "het aanwijzend naamwoord"
+          ],
+          "explanation": "“Haar voorwaarde is dat het 'alamiyya is.”"
+        },
+        {
+          "prompt": "De vreemde herkomst telt alleen als het woord…",
+          "options": [
+            "een eigennaam is in de vreemde taal",
+            "Perzisch is",
+            "een meervoud is",
+            "lang is"
+          ],
+          "explanation": "“'Alamiyya fi al-'ajamiyya.”"
+        },
+        {
+          "prompt": "Nuh wordt verbogen, omdat…",
+          "options": [
+            "het Arabisch is",
+            "het drie letters heeft met een middelste zonder klinker",
+            "het geen naam is",
+            "het al- heeft"
+          ],
+          "explanation": "Licht genoeg om verbogen te worden."
+        },
+        {
+          "prompt": "Shatar is een diptoot vanwege…",
+          "options": [
+            "zijn lengte",
+            "de ta'",
+            "de 'adl",
+            "zijn middelste letter met klinker"
+          ],
+          "explanation": "Drie letters, de middelste met klinker."
+        },
+        {
+          "prompt": "Lijam, uit het Perzisch overgenomen, is…",
+          "options": [
+            "een diptoot",
+            "verbogen: het was geen naam in het Perzisch",
+            "mabni",
+            "vreemd en een naam"
+          ],
+          "explanation": "Een soortnaam, nu een Arabisch woord."
+        },
+        {
+          "prompt": "Ibrahim in jarr: marartu bi-…",
+          "options": [
+            "Ibrahimin",
+            "Ibrahimi",
+            "Ibrahima",
+            "Ibrahimu"
+          ],
+          "explanation": "Een diptoot: de fatha, geen tanwin."
+        },
+        {
+          "prompt": "Hoe lezen de voorbeelden het “of” van de druk?",
+          "options": [
+            "een van de drie is genoeg",
+            "alleen lengte telt",
+            "vreemde namen zijn altijd diptoten",
+            "de naam is nodig, met een van de andere twee"
+          ],
+          "explanation": "Nuh, een vreemde naam, wordt verbogen."
+        }
+      ],
+      "text": [
+        "De bepaaldheid (ma'rifa): haar voorwaarde is dat het [de bepaaldheid van] een eigennaam is.",
+        "De vreemde herkomst ('ujma): haar voorwaarde is dat het een eigennaam is in de vreemde taal, of een middelste letter met een klinker, of meer dan drie letters: dus Nuhun wordt verbogen, en Shataru en Ibrahimu zijn diptoten."
+      ]
+    },
+    "16": {
+      "title": "Het meervoud",
+      "body": [
+        "“Het meervoud (jam'): zijn voorwaarde is het patroon van het uiterste meervoud (sighat muntaha al-jumu') zonder ha'.” Het uiterste meervoud is een gebroken meervoud waarvan de derde letter een alif is met twee letters erna, zoals masajid “moskeeën”, of drie met de middelste zonder klinker, zoals masabih “lampen”. Het heet het uiterste omdat het niet opnieuw meervoud gemaakt kan worden; daarom staat het uit zichzelf voor twee oorzaken (les 11).",
+        "“Zonder ha'”: farazina “koninginnen (in het schaakspel)”, het meervoud van farzan, heeft het patroon, maar de ha' aan zijn eind maakt het als een enkelvoud, en het wordt verbogen: farazinatun. De ha' neemt het gewicht van het meervoud weg.",
+        "Het boek beslist dan over twee woorden aan de rand van de regel. Hadajir, als naam voor de hyena, noemt één dier, en toch is het een diptoot: het is overgebracht van het meervoud (hadajir “dikbuiken”) en houdt het patroon van het meervoud. Sarawil “broek” is één kledingstuk met het patroon van een meervoud. De meeste Arabieren verbuigen het niet, en er worden twee verklaringen gegeven: dat het een vreemd woord is dat behandeld wordt als de Arabische woorden van zijn patroon (zoals masabih), of dat het een Arabisch meervoud is van een verondersteld enkelvoud, sirwala. Wie het verbuigt, behandelt het als het enkelvoud dat het is, en dan “is er geen moeilijkheid”.",
+        "Tot slot: “zoiets als jawarin is in raf' en jarr als qadin.” Jawari “slavinnen”, het meervoud van jariya, is een uiterste meervoud dat op een ya' eindigt. In raf' en jarr verliest het zijn ya' en heeft het een tanwin, zoals qadin: hadhihi jawarin, marartu bi-jawarin. In nasb wordt de ya' gehoord, met de fatha van de diptoot en zonder tanwin: ra'aytu jawariya. De tanwin van jawarin is niet de tanwin van een verbogen naamwoord: de grammatici noemen hem de tanwin van de vervanging, die voor de ya' staat."
+      ],
+      "terms": [
+        "het patroon van het uiterste meervoud, dat niet opnieuw meervoud gemaakt kan worden",
+        "overgebracht: een woord dat van het ene gebruik naar het andere is verplaatst, zoals een meervoud naar een naam",
+        "de tanwin van de vervanging, die voor een weggevallen letter staat"
+      ],
+      "examples": [
+        "jarr met de fatha",
+        "verbogen: de ha'",
+        "als qadin in raf' en jarr; een diptoot in nasb"
+      ],
+      "diagram": {
+        "caption": "Het meervoud als oorzaak (blz. 4–5)",
+        "labels": {
+          "Word": "Woord",
+          "Ruling": "Oordeel",
+          "Why": "Waarom",
+          "diptote": "diptoot",
+          "the furthest plural": "het uiterste meervoud",
+          "declined": "verbogen",
+          "the hāʾ": "de ha'",
+          "a name carried over from the plural": "een naam uit het meervoud",
+          "diptote, mostly": "meestal diptoot",
+          "foreign, or the plural of sirwāla": "vreemd, of mv. van sirwala",
+          "in rafʿ and jarr": "in raf' en jarr"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Diptoot of verbogen? manazilu; sanadiqu; sayaqilatun; dawabbu.",
+          "answer": "Manazil: een diptoot (twee letters na de alif). Sanadiq: een diptoot (drie letters na de alif, de middelste zonder klinker). Sayaqila: verbogen (de ha'). Dawabb: een diptoot (een verdubbelde letter na de alif)."
+        },
+        {
+          "prompt": "Geef jawari in de drie toestanden.",
+          "answer": "Hadhihi jawarin, ra'aytu jawariya, marartu bi-jawarin."
+        },
+        {
+          "prompt": "Waarom is Hadajir een diptoot, hoewel het één hyena noemt?",
+          "answer": "Omdat het overgebracht is van het meervoud en het patroon van het uiterste meervoud houdt, dat uit zichzelf voor twee oorzaken staat."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Het meervoud telt alleen als oorzaak in…",
+          "options": [
+            "elk gebroken meervoud",
+            "het gave meervoud",
+            "het patroon van het uiterste meervoud, zonder ha'",
+            "meervouden van eigennamen"
+          ],
+          "explanation": "“Sighat muntaha al-jumu' bi-ghayri ha'.”"
+        },
+        {
+          "prompt": "Farazina wordt verbogen vanwege…",
+          "options": [
+            "zijn ha'",
+            "zijn betekenis",
+            "zijn vreemde herkomst",
+            "zijn lengte"
+          ],
+          "explanation": "De ha' maakt het als een enkelvoud."
+        },
+        {
+          "prompt": "Ra'aytu …, “ik zag slavinnen”.",
+          "options": [
+            "jawarin",
+            "jawariya",
+            "jawariyan",
+            "jawari [met lange i]"
+          ],
+          "explanation": "In nasb wordt de ya' gehoord, met de fatha en zonder tanwin."
+        },
+        {
+          "prompt": "Hadajir, een naam van de hyena, is een diptoot, omdat…",
+          "options": [
+            "het vrouwelijk is",
+            "het een bijvoeglijk naamwoord is",
+            "het vreemd is",
+            "het overgebracht is van het meervoud"
+          ],
+          "explanation": "Het houdt het patroon van het meervoud."
+        },
+        {
+          "prompt": "Van sarawil, als het niet verbogen wordt, zegt men dat het…",
+          "options": [
+            "een meervoud is van sarawa",
+            "vreemd is, of het meervoud van een verondersteld sirwala",
+            "een eigennaam is",
+            "een tweevoud is"
+          ],
+          "explanation": "De twee verklaringen in het boek."
+        },
+        {
+          "prompt": "In marartu bi-jawarin is de tanwin…",
+          "options": [
+            "die van een verbogen naamwoord",
+            "een vergissing",
+            "een tanwin van de vervanging voor de ya'",
+            "de tanwin van de overeenstemming"
+          ],
+          "explanation": "Hij staat voor de weggevallen ya'."
+        },
+        {
+          "prompt": "Welk heeft het patroon van het uiterste meervoud?",
+          "options": [
+            "rijal",
+            "kutub",
+            "muslimun",
+            "masabih"
+          ],
+          "explanation": "Drie letters na de alif, de middelste zonder klinker."
+        }
+      ],
+      "text": [
+        "Het meervoud (jam'): zijn voorwaarde is het patroon van het uiterste meervoud (sighat muntaha al-jumu') zonder ha', zoals masajida “moskeeën” en masabiha “lampen”. Wat farazinatun “koninginnen (in het schaakspel)” betreft, dat wordt verbogen; en Hadajiru, als naam voor de hyena, is een diptoot, omdat het overgebracht is van het meervoud. Van sarawilu “broek”, wanneer het niet verbogen wordt, en dat is het gewoonst, is gezegd dat het een vreemd woord is dat naar zijn gelijke in patroon behandeld wordt, en is gezegd dat het Arabisch is, het meervoud van sirwalatin door veronderstelling; en wanneer het verbogen wordt, is er geen moeilijkheid. Zoiets als jawarin “slavinnen” is in raf' en jarr als qadin."
+      ]
+    },
+    "17": {
+      "title": "De samenstelling, en de toegevoegde alif en nun",
+      "body": [
+        "De samenstelling (tarkib): “haar voorwaarde is het eigennaam zijn, en dat ze noch door idafa noch door toeschrijving (isnad) is, zoals Ba'labakk.” Twee woorden die tot één naam zijn samengesmolten, zoals Ba'labakk (een stad), Hadramawt en Ma'di Karib, maken een diptoot, met de i'rab op het tweede deel: ja'a Ma'di Karibu, ra'aytu Ma'di Kariba. Een naam uit een idafa, zoals 'Abd Allah, houdt de i'rab van de idafa: 'Abdu Allahi, 'Abda Allahi. Een naam uit een zin, zoals de dichter die Ta'abbata sharran heette, “hij droeg kwaad onder zijn arm”, wordt weergegeven zoals hij gezegd werd, in elke toestand.",
+        "De alif en de nun: “als ze in een naamwoord staan, is de voorwaarde het eigennaam zijn, zoals 'Imran.” 'Imran, 'Uthman en Marwan zijn diptoten; sa'dan, de naam van een plant, en de andere soortnamen op -an worden verbogen.",
+        "In een bijvoeglijk naamwoord is de voorwaarde een andere: “het ontbreken van een fa'lana, en er is gezegd: het bestaan van een fa'la.” Sakran “dronken” heeft als vrouwelijke vorm sakra, niet sakrana: een diptoot, volgens beide voorwaarden. Nadman “tafelgenoot” heeft als vrouwelijke vorm nadmana: verbogen, volgens beide. De twee voorwaarden gaan alleen uiteen waar geen van beide vormen bestaat, en dat is rahman “barmhartig”, alleen van God gezegd, zonder vrouwelijke vorm: volgens de eerste voorwaarde (geen fa'lana) is het een diptoot, volgens de tweede (geen fa'la) wordt het verbogen. “Vandaar het meningsverschil over rahman, niet over sakran en nadman.”",
+        "Waarom zou de vrouwelijke vorm beslissen? De toegevoegde alif en nun tellen als oorzaak omdat ze lijken op de twee alifs van het vrouwelijke in hamra': twee toegevoegde letters aan het eind, waarna geen ta' van het vrouwelijke kan komen. Waar het bijvoeglijk naamwoord een fa'lana heeft, komt er wel een ta' na, is de gelijkenis verbroken, en gaat de oorzaak verloren."
+      ],
+      "terms": [
+        "de samenstelling: twee woorden samengesmolten tot één naam",
+        "de toegevoegde alif en nun, zoals in 'Imran",
+        "het bijvoeglijk naamwoord op -an en zijn twee mogelijke vrouwelijke vormen"
+      ],
+      "examples": [
+        "de i'rab op het tweede deel",
+        "sakran: een diptoot (zijn vrouwelijke vorm is sakra)",
+        "nadman: verbogen (zijn vrouwelijke vorm is nadmana)"
+      ],
+      "diagram": {
+        "caption": "De samenstelling en de alif en nun (blz. 5)",
+        "labels": {
+          "Word": "Woord",
+          "Kind": "Soort",
+          "Ruling": "Oordeel",
+          "blended name": "samengesmolten naam",
+          "diptote": "diptoot",
+          "name by iḍāfa": "naam door idafa",
+          "as an iḍāfa": "als een idafa",
+          "name by isnād": "naam door isnad",
+          "told as said": "weergegeven als gezegd",
+          "alif and nūn, a name": "alif en nun, een naam",
+          "alif and nūn, a plant": "alif en nun, een plant",
+          "declined": "verbogen",
+          "adjective: sakrā": "bijv. nw.: sakra",
+          "adjective: nadmāna": "bijv. nw.: nadmana",
+          "adjective, no feminine": "bijv. nw., geen vr. vorm",
+          "disputed": "omstreden"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Zet in nasb na ra'aytu: Hadramawt; 'Abd al-Rahman; Ta'abbata sharran.",
+          "answer": "Ra'aytu Hadramawta (een samengesmolten naam, een diptoot); ra'aytu 'Abda al-Rahmani (een idafa: het eerste deel neemt de i'rab, het tweede is majrur); ra'aytu Ta'abbata sharran (een zin, weergegeven zoals hij is)."
+        },
+        {
+          "prompt": "'Atshan “dorstig” heeft als vrouwelijke vorm 'atsha; sayfan “lang” heeft als vrouwelijke vorm sayfana. Welk is een diptoot?",
+          "answer": "'Atshan is een diptoot: er is geen 'atshana (en er is wel 'atsha). Sayfan wordt verbogen, want sayfana bestaat."
+        },
+        {
+          "prompt": "Waarom is rahman omstreden, en sakran niet?",
+          "answer": "Rahman heeft geen fa'lana en geen fa'la: volgens de voorwaarde “geen fa'lana” is het een diptoot, volgens de voorwaarde “er bestaat een fa'la” wordt het verbogen. Sakran heeft sakra en geen sakrana: een diptoot volgens beide."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "De samenstelling telt als oorzaak als de naam…",
+          "options": [
+            "door idafa is",
+            "samengesmolten is, noch door idafa noch door isnad",
+            "door isnad is",
+            "een willekeurige samenstelling is"
+          ],
+          "explanation": "Zoals Ba'labakk."
+        },
+        {
+          "prompt": "Ta'abbata sharran, als naam, is…",
+          "options": [
+            "een diptoot",
+            "verbogen",
+            "weergegeven zoals het gezegd werd",
+            "met een vaste kasra"
+          ],
+          "explanation": "Een naam uit een zin."
+        },
+        {
+          "prompt": "De alif en nun in een naamwoord tellen alleen met…",
+          "options": [
+            "de eigennaam",
+            "het meervoud",
+            "het bijvoeglijk naamwoord",
+            "de ta'"
+          ],
+          "explanation": "Zoals 'Imran."
+        },
+        {
+          "prompt": "Sa'dan, een plant, is…",
+          "options": [
+            "een diptoot",
+            "mabni",
+            "vreemd",
+            "verbogen"
+          ],
+          "explanation": "Een soortnaam: de alif en nun tellen niet."
+        },
+        {
+          "prompt": "Nadman “tafelgenoot” wordt verbogen, omdat…",
+          "options": [
+            "het een naamwoord is",
+            "nadmana bestaat",
+            "het drie letters heeft",
+            "het vreemd is"
+          ],
+          "explanation": "Er bestaat een fa'lana, dus de voorwaarde faalt."
+        },
+        {
+          "prompt": "Welk woord is omstreden?",
+          "options": [
+            "sakran",
+            "nadman",
+            "rahman",
+            "'Imran"
+          ],
+          "explanation": "Het heeft geen fa'lana en geen fa'la."
+        },
+        {
+          "prompt": "In ja'a Ma'di Karibu staat de i'rab op…",
+          "options": [
+            "het tweede deel",
+            "het eerste deel",
+            "beide delen",
+            "geen van beide: het is mabni"
+          ],
+          "explanation": "De samengesmolten naam wordt aan zijn eind verbogen."
+        }
+      ],
+      "text": [
+        "De samenstelling (tarkib): haar voorwaarde is het eigennaam zijn, en dat ze noch door idafa noch door isnad is, zoals Ba'labakka.",
+        "De alif en de nun: als ze in een naamwoord staan, is de voorwaarde het eigennaam zijn, zoals 'Imrana; of in een bijvoeglijk naamwoord, het ontbreken van een fa'lana, en er is gezegd: het bestaan van een fa'la. Vandaar het meningsverschil over rahman “barmhartig”, niet over sakran “dronken” en nadman “tafelgenoot”."
+      ]
+    },
+    "18": {
+      "title": "Het patroon van het werkwoord",
+      "body": [
+        "De laatste oorzaak, het patroon van het werkwoord (wazn al-fi'l), wordt op een van twee manieren vervuld. Ten eerste, “dat het alleen bij het werkwoord hoort”: een patroon dat in naamwoorden niet voorkomt, zoals fa''ala (shammara) en fu'ila (duriba). Een man die Shammar of Durib heet, draagt het eigen patroon van het werkwoord, en met de eigennaam is de naam een diptoot: ja'a Shammaru, ra'aytu Duriba.",
+        "Ten tweede, “dat er aan zijn begin een toevoeging is zoals de toevoeging van het werkwoord, terwijl [het naamwoord] de ta' niet aanneemt”: een naamwoord dat begint met een van de letters waarmee de mudari' begint (a, n, y, t), op een patroon dat het werkwoord ook heeft, en dat de ta' van het vrouwelijke niet kan aannemen. Ahmad, Yazid, Taghlib en Narjis zijn zulke namen: zoals ahmadu “ik prijs”, yazidu “hij vermeerdert”, taghlibu “zij overwint” en nadribu “wij slaan”.",
+        "“Vandaar is ahmaru een diptoot en wordt ya'malun verbogen.” Ahmar “rood” staat op af'al en kan de ta' niet aannemen: zijn vrouwelijke vorm is hamra', nooit ahmara. Dus telt zijn patroon, en met het bijvoeglijk naamwoord maakt het twee oorzaken. Ya'mal, een sterke kameel die hard werkt, staat op yaf'al, zoals het werkwoord ya'malu, maar het neemt de ta' aan: naqatun ya'malatun “een hardwerkende kamelin”. De ta' die een naamwoord afsluit, sluit nooit zo een werkwoord af; een naamwoord dat haar aanneemt, lijkt niet op het werkwoord, zijn patroon telt niet, en het wordt verbogen.",
+        "De valkuil: een woord kan het patroon hebben en toch om een andere reden verbogen worden. Arba' in niswatin arba'in staat op af'al en neemt geen ta', toch werd het in les 13 verbogen, omdat zijn tweede oorzaak, het bijvoeglijk naamwoord, alleen bijkomstig is. Tel altijd beide oorzaken."
+      ],
+      "terms": [
+        "het patroon van het werkwoord, als oorzaak",
+        "een patroon dat alleen in het werkwoord voorkomt, zoals fu'ila",
+        "de voorvoegsels van de mudari': a, n, y, t",
+        "de ta' van het vrouwelijke aannemend"
+      ],
+      "examples": [
+        "een naam op het patroon van het werkwoord",
+        "ahmar: een diptoot",
+        "ya'mal neemt de ta' aan, dus ya'malun wordt verbogen"
+      ],
+      "diagram": {
+        "caption": "Het patroon van het werkwoord (blz. 5)",
+        "labels": {
+          "Word": "Woord",
+          "Pattern": "Patroon",
+          "Takes the tāʾ?": "Neemt de ta'?",
+          "Ruling": "Oordeel",
+          "faʿʿala, the verb's alone": "fa''ala, alleen werkwoord",
+          "—": "—",
+          "diptote": "diptoot",
+          "fuʿila, the verb's alone": "fu'ila, alleen werkwoord",
+          "afʿal, with a prefix": "af'al, met voorvoegsel",
+          "no": "nee",
+          "no: ḥamrāʾ": "nee: hamra'",
+          "yafʿal, with a prefix": "yaf'al, met voorvoegsel",
+          "yes: yaʿmala": "ja: ya'mala",
+          "declined": "verbogen"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Diptoot of verbogen? Yashkur (een naam); akhdar “groen”; ya'mal; Durib (een naam).",
+          "answer": "Yashkur: een diptoot (een voorvoegsel van de mudari', geen ta', met de eigennaam). Akhdar: een diptoot (af'al, geen ta', zijn vrouwelijke vorm is khadra'; met het bijvoeglijk naamwoord). Ya'mal: verbogen (het neemt de ta' aan). Durib: een diptoot (een patroon alleen van het werkwoord, met de eigennaam)."
+        },
+        {
+          "prompt": "Op welke twee manieren wordt het patroon van het werkwoord vervuld?",
+          "answer": "Een patroon dat alleen in het werkwoord voorkomt (shammara, duriba); of een patroon dat begint met een toevoeging zoals die van het werkwoord (a, n, y, t), in een naamwoord dat de ta' niet aanneemt."
+        },
+        {
+          "prompt": "Waarom verliest ya'mal de oorzaak, hoewel zijn patroon yaf'al is?",
+          "answer": "Omdat het de ta' van het vrouwelijke aanneemt (ya'mala); een naamwoord dat de ta' aanneemt, lijkt niet op het werkwoord."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Welk patroon hoort alleen bij het werkwoord?",
+          "options": [
+            "af'al",
+            "fa''ala",
+            "fa'lan",
+            "mafa'il"
+          ],
+          "explanation": "Zoals shammara."
+        },
+        {
+          "prompt": "Ahmar is een diptoot; zijn oorzaken zijn…",
+          "options": [
+            "de eigennaam en de 'adl",
+            "het vrouwelijke en het bijvoeglijk naamwoord",
+            "het patroon van het werkwoord en het bijvoeglijk naamwoord",
+            "het meervoud"
+          ],
+          "explanation": "Af'al, en oorspronkelijk een bijvoeglijk naamwoord."
+        },
+        {
+          "prompt": "Ya'mal wordt verbogen, omdat…",
+          "options": [
+            "het de ta' aanneemt",
+            "het een werkwoord is",
+            "het vreemd is",
+            "het drie letters heeft"
+          ],
+          "explanation": "Naqatun ya'malatun."
+        },
+        {
+          "prompt": "Welke letters maken “een toevoeging zoals de toevoeging van het werkwoord”?",
+          "options": [
+            "de keelletters",
+            "alif en nun",
+            "de zwakke letters",
+            "a, n, y, t: de voorvoegsels van de mudari'"
+          ],
+          "explanation": "De letters waarmee de mudari' begint."
+        },
+        {
+          "prompt": "Narjis, als naam, is een diptoot, omdat zijn eerste letter…",
+          "options": [
+            "een stamletter is",
+            "een voorvoegsel is zoals dat van het werkwoord, en het neemt geen ta'",
+            "een zwakke letter is",
+            "verdubbeld is"
+          ],
+          "explanation": "Zoals nadribu."
+        },
+        {
+          "prompt": "Durib als mannennaam is…",
+          "options": [
+            "verbogen",
+            "vast",
+            "een diptoot",
+            "weergegeven als gezegd"
+          ],
+          "explanation": "Een patroon alleen van het werkwoord, met de eigennaam."
+        },
+        {
+          "prompt": "De vrouwelijke vorm van ahmar is…",
+          "options": [
+            "ahmara",
+            "humra",
+            "ahmara'",
+            "hamra'"
+          ],
+          "explanation": "Dus ahmar neemt nooit de ta' aan."
+        }
+      ],
+      "text": [
+        "Het patroon van het werkwoord (wazn al-fi'l): zijn voorwaarde is dat het alleen bij het werkwoord hoort, zoals Shammara en Duriba; of dat er aan zijn begin een toevoeging is zoals de toevoeging van het werkwoord, terwijl [het naamwoord] de ta' niet aanneemt. Vandaar is ahmaru “rood” een diptoot en wordt ya'malun “een hardwerkende kameel” verbogen."
+      ]
+    },
+    "19": {
+      "title": "De eigennaam die onbepaald gemaakt wordt; Sibawayh en al-Akhfash",
+      "body": [
+        "Het hoofdstuk sluit met een regel die volgt uit alle voorwaarden ervoor: “wat een werkzame eigennaam in zich heeft, wordt verbogen wanneer het onbepaald gemaakt wordt.” Een naam wordt onbepaald gemaakt wanneer hij gebruikt wordt voor ieder die zo heet: ja'ani 'Umaru wa-'Umarun akharu “'Umar kwam naar me, en een andere 'Umar”; rubba Talhatin laqituhu “menige Talha heb ik ontmoet”. De tweede 'Umar en de Talha zijn niet meer één bekende persoon, en ze worden verbogen.",
+        "Het boek bewijst het uit de voorwaarden. De eigennaam, waar hij werkzaam is, komt alleen samen met de oorzaken waarvan hij zelf de voorwaarde is (het vrouwelijke, met de ta' en naar de betekenis, de vreemde herkomst, de samenstelling, en de alif en nun in een naamwoord), en daarnaast alleen met de 'adl of het patroon van het werkwoord, die nooit in één woord samenkomen, want geen patroon van de 'adl is een patroon van het werkwoord. Neem de naam weg: bij de eerste groep blijft niets over, omdat hun voorwaarde weg is; bij de 'adl of het patroon van het werkwoord blijft één oorzaak over. Hoe dan ook wordt het naamwoord verbogen.",
+        "Eén geval is omstreden: ahmar als eigennaam, onbepaald gemaakt. Het begon als een bijvoeglijk naamwoord op het patroon van het werkwoord; als naam nam de naam de plaats van het bijvoeglijk naamwoord in naast het patroon; onbepaald gemaakt verliest het de naam. Al-Akhfash verbuigt het: de naam is weg, en er blijft één oorzaak over. Sibawayh houdt het een diptoot, “door het oorspronkelijke bijvoeglijk naamwoord na de onbepaaldheid in aanmerking te nemen”: zodra de naam weg is, houdt niets het oude bijvoeglijk naamwoord tegen om weer te tellen. Dus zegt Sibawayh marartu bi-Ahmara wa-Ahmara akhara, al-Akhfash wa-Ahmarin akhara.",
+        "“En het type Hatim bindt hem niet.” Hatim was een bijvoeglijk naamwoord, “beslissend”, voordat het een naam was, dus zou men Sibawayh kunnen vragen: waarom neem je niet ook zijn oorspronkelijke bijvoeglijk naamwoord in aanmerking, en maak je Hatim een diptoot? Omdat zolang Hatim een naam is, het bijvoeglijk naamwoord en de naam samen zouden moeten tellen, en ze zijn tegengestelden, het ene algemeen, het andere bijzonder: “twee tegengestelden in één oordeel in aanmerking nemen”. In ahmar dat onbepaald gemaakt is, is de naam weg, en telt het bijvoeglijk naamwoord alleen.",
+        "“En de hele klasse neemt met de lam of de idafa de jarr met de kasra”: elke diptoot neemt de kasra weer wanneer hij al- heeft of mudaf is, marartu bi-al-ahmari “ik ging voorbij de rode”, sallaytu fi masajidikum “ik bad in jullie moskeeën”, wa-antum 'akifuna fi al-masajidi “terwijl jullie je terugtrekken in de moskeeën” (al-Baqara 2:187). Met al- of idafa staat het naamwoord ver van het werkwoord, dat geen van beide aanneemt."
+      ],
+      "terms": [
+        "het onbepaald maken van een naamwoord",
+        "een werkzame eigennaam: een die als oorzaak telt",
+        "twee tegengestelden, die niet in één woord of één oordeel kunnen samenkomen",
+        "het type Hatim: een oorspronkelijk bijvoeglijk naamwoord dat een naam is geworden"
+      ],
+      "examples": [
+        "de tweede 'Umar, onbepaald, wordt verbogen",
+        "Sibawayh: nog steeds een diptoot",
+        "al-Akhfash: verbogen",
+        "met al-, de kasra (al-Baqara 2:187)"
+      ],
+      "diagram": {
+        "caption": "Een eigennaam die onbepaald gemaakt wordt (blz. 5)",
+        "labels": {
+          "Name": "Naam",
+          "Causes as a name": "Oorzaken als naam",
+          "Left when indefinite": "Over als onbepaald",
+          "Ruling": "Oordeel",
+          "the tāʾ and the name": "de ta' en de naam",
+          "none": "geen",
+          "declined": "verbogen",
+          "foreignness and the name": "vreemde herkomst en de naam",
+          "alif and nūn and the name": "alif en nun en de naam",
+          "ʿadl and the name": "'adl en de naam",
+          "ʿadl": "'adl",
+          "verb pattern and the name": "werkwoordpatroon en de naam",
+          "the verb pattern": "het werkwoordpatroon",
+          "verb pattern and the name, once an adjective": "werkwoordpatroon en naam, eens bijv. nw.",
+          "the pattern, and the adjective?": "het patroon, en het bijv. nw.?",
+          "disputed": "omstreden"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Maak elke naam onbepaald in een zin en geef zijn uitgang: Zaynab; Yazid; 'Uthman.",
+          "answer": "Ja'atni Zaynabu wa-Zaynabun ukhra: verbogen (het vrouwelijke naar de betekenis heeft de naam nodig). Ja'ani Yazidu wa-Yazidun akharu: verbogen (alleen het patroon blijft over). Ja'ani 'Uthmanu wa-'Uthmanun akharu: verbogen (de alif en nun hebben de naam nodig)."
+        },
+        {
+          "prompt": "Waarom komen de 'adl en het patroon van het werkwoord nooit in één woord samen?",
+          "answer": "Omdat de patronen van de 'adl (fu'al in 'Umar, fu'al [met lange a] in thulath, maf'al in mathlath) geen patronen van het werkwoord zijn; de twee zijn tegengestelden, dus een naam heeft er hoogstens één van."
+        },
+        {
+          "prompt": "Geef het meningsverschil over ahmar als naam die onbepaald gemaakt is.",
+          "answer": "Al-Akhfash verbuigt het, want de naam is weg en alleen het patroon van het werkwoord blijft over. Sibawayh houdt het een diptoot, omdat hij het oorspronkelijke bijvoeglijk naamwoord weer in aanmerking neemt zodra de naam weg is: het patroon en het bijvoeglijk naamwoord maken twee oorzaken."
+        },
+        {
+          "prompt": "Waarom bindt Hatim Sibawayh niet?",
+          "answer": "Om Hatim een diptoot te maken, zou men zijn oorspronkelijke bijvoeglijk naamwoord in aanmerking moeten nemen terwijl het nog een naam is, en het bijvoeglijk naamwoord en de naam zijn tegengestelden die niet samen in één oordeel kunnen tellen. In ahmar dat onbepaald gemaakt is, is de naam weg, dus telt het bijvoeglijk naamwoord alleen, met het patroon."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Een eigennaam die onbepaald gemaakt wordt, wordt…",
+          "options": [
+            "mabni",
+            "verbogen",
+            "altijd een diptoot",
+            "bepaald"
+          ],
+          "explanation": "“Idha nukkira surifa.”"
+        },
+        {
+          "prompt": "Hoeveel oorzaken blijven er over bij Talha als het onbepaald gemaakt wordt?",
+          "options": [
+            "geen",
+            "één",
+            "twee",
+            "drie"
+          ],
+          "explanation": "De ta' had de naam nodig."
+        },
+        {
+          "prompt": "'Umar dat onbepaald gemaakt wordt, houdt…",
+          "options": [
+            "de naam",
+            "het vrouwelijke",
+            "alleen de 'adl",
+            "niets"
+          ],
+          "explanation": "Eén oorzaak: het wordt verbogen."
+        },
+        {
+          "prompt": "De 'adl en het patroon van het werkwoord zijn…",
+          "options": [
+            "altijd samen",
+            "dezelfde oorzaak",
+            "alleen in meervouden te vinden",
+            "tegengestelden die nooit samenkomen"
+          ],
+          "explanation": "Geen patroon van de 'adl is een patroon van het werkwoord."
+        },
+        {
+          "prompt": "Wie houdt ahmar, een naam die onbepaald gemaakt is, een diptoot?",
+          "options": [
+            "al-Akhfash",
+            "Sibawayh",
+            "de Kufiërs",
+            "niemand"
+          ],
+          "explanation": "Door het oorspronkelijke bijvoeglijk naamwoord in aanmerking te nemen."
+        },
+        {
+          "prompt": "Elke diptoot neemt de kasra wanneer hij…",
+          "options": [
+            "al- heeft of mudaf is",
+            "in nasb staat",
+            "een eigennaam is",
+            "meervoud is"
+          ],
+          "explanation": "“Bi-l-lami aw al-idafati.”"
+        },
+        {
+          "prompt": "Waarom bindt Hatim Sibawayh niet?",
+          "options": [
+            "Hatim is vreemd",
+            "Hatim heeft drie letters",
+            "de naam en het bijvoeglijk naamwoord kunnen als tegengestelden niet samen tellen",
+            "Hatim is een meervoud"
+          ],
+          "explanation": "“Twee tegengestelden in één oordeel.”"
+        }
+      ],
+      "text": [
+        "Wat een werkzame eigennaam ('alamiyya) in zich heeft, wordt verbogen wanneer het onbepaald gemaakt wordt. Want het is duidelijk geworden dat zij, waar zij werkzaam is, alleen samenkomt met datgene waarin zij een voorwaarde is, behalve de 'adl en het patroon van het werkwoord; en die twee zijn tegengestelden, dus er kan maar een van beide [in een naamwoord] zijn. Dus wanneer het onbepaald gemaakt wordt, blijft het zonder oorzaak, of met één oorzaak.",
+        "Sibawayh verschilt van al-Akhfash over zoiets als ahmar als eigennaam wanneer het onbepaald gemaakt wordt, door het oorspronkelijke bijvoeglijk naamwoord na de onbepaaldheid in aanmerking te nemen; en het type Hatim bindt hem niet, vanwege wat zou volgen: twee tegengestelden in één oordeel in aanmerking nemen. De hele klasse neemt met de lam of de idafa de jarr met de kasra."
+      ]
+    }
+  }
+}
