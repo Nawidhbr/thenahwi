@@ -63,7 +63,7 @@ exercises (`tasks`) and a test. Each book's print, and how its text was checked,
 | `marah` | Marāḥ al-arwāḥ | sarf, intermediate | c. 1316/1898–99 (Arabic; [scan](https://archive.org/details/mecmuatussarf)) | 191 | 62 |
 | `izhar` | Iẓhār al-asrār | nahw, intermediate | Constantinople 1302/1885 (Arabic; [scan](https://archive.org/details/20260623_20260623_1051)) | 172 | 52 |
 | `hidaya` | Hidāyat al-naḥw | nahw, intermediate | Kanpur 1300/1883 (Arabic; [scan](https://archive.org/details/AAlexandrina-092498)) | 287 | 72 |
-| `kafiya` | al-Kāfiya | nahw, advanced | Constantinople 1302/1885 (Arabic; [scan](https://archive.org/details/20260623_20260623_1051)) | 22 of the book's opening (pp. 2–5) | 19 so far |
+| `kafiya` | al-Kāfiya | nahw, advanced | Constantinople 1302/1885 (Arabic; [scan](https://archive.org/details/20260623_20260623_1051)) | 42 so far (pp. 2–8: the opening and the marfūʿ nouns) | 38 so far |
 | `alfiyya` | al-Alfiyya | nahw, advanced | Cairo 1896 (Arabic, verse; [scan](https://archive.org/details/hdhkitbmajmminmu00jazauoft)) | 36, vv. 1–71 (pp. 130–133) | 26 so far |
 
 How each text was transcribed and checked, and every doubtful reading for the teacher, is in

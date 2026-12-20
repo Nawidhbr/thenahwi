@@ -26,7 +26,8 @@ Everything is a draft until a teacher has reviewed it (the About page says so on
 | 16 | `alfiyya` | al-Alfiyya (verse) | Ibn Mālik (d. 672/1274) | ar | naḥw | advanced | north-african |
 
 The advanced books come in stages, a part at a time (`soon` in the primer, `docs/content.md`): al-Kāfiya first (since
-19 December 2026: pp. 2–5 of the Jawāʾib print, 19 lessons; notes in `primers/notes/kafiya.md`), then the Alfiyya
+19 December 2026: pp. 2–5 of the Jawāʾib print, 19 lessons; 20 December: the marfūʿ nouns, pp. 5–8, lessons 20–38; notes in
+`primers/notes/kafiya.md`), then the Alfiyya
 (since 20 December 2026: vv. 1–71, pp. 130–133 of the Cairo print of 1896, 26 lessons; notes in
 `primers/notes/alfiyya.md`), al-Shāfiya and al-Fawāʾid al-Ḍiyāʾiyya of Jāmī.
 

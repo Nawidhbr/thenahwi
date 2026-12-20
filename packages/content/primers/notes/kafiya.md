@@ -28,12 +28,20 @@
 - Old spellings normalised: «في ما» → فِيمَا (p. 3, twice); «كثلث» → كَثُلَاثَ. The print writes «رحمن» without the
   alif: we keep its letters and write the dagger alif (رَحْمٰنَ).
 
-## What is done (19 December 2026)
+## What is done (19–20 December 2026)
 
 Pp. 2–5, the whole opening of the book up to the heading «المرفوعات»: 22 passages in 19 lessons (the word and speech;
 the noun, muʿrab and mabnī, iʿrāb, the governor, the nine classes of the noun's iʿrāb; the diptote and its nine
-causes). The rest of the book (pp. 5–45: the marfūʿ, manṣūb and majrūr nouns, the followers, the fixed noun, the other
-chapters of the noun, the verb, the particle) is in preparation and is listed in `soon` of `primers/kafiya.json`.
+causes).
+
+Added 20 December 2026: **pp. 5–8, the marfūʿ nouns** (part `marfuat`), from the heading «المرفوعات» to the heading
+«المنصوبات»: 20 passages in lessons 20–38 (the fāʿil and its order, the verb left out, tanāzuʿ, the object whose doer
+is not named, the mubtadaʾ and the khabar, the khabar of inna, the khabar of lā, the ism of mā and lā). Read from the
+page images at 300 dpi (p. 6 at 500 dpi), the frame only; the lithograph read beside it for pp. 5–8 (its pp. 5–7). The
+next part, the manṣūb nouns, begins at the foot of p. 8 («هو ما اشتمل على علم المفعولية فمنه المفعول المطلق»).
+
+The rest of the book (pp. 8–45: the manṣūb and majrūr nouns, the followers, the fixed noun, the other chapters of the
+noun, the verb, the particle) is in preparation and is listed in `soon` of `primers/kafiya.json`.
 
 ## Readings to note
 
@@ -90,3 +98,72 @@ chapters of the noun, the verb, the particle) is in preparation and is listed in
   the adjective.
 - Lesson 14: Māh and Jūr are called names of towns in Persia.
 - Lesson 16: the tanwīn of jawārin is called the tanwīn of compensation (ʿiwaḍ), the common view.
+
+## Readings to note: the marfūʿ nouns (pp. 5–8)
+
+- p. 5 «المرفوعات هو ما اشتمل»: the plural heading with the singular pronoun, as in both prints; kept (lesson 20 explains
+  it). The print's ornament around «فمنه الفاعل» and the other headings («مفعول ما لم يسم فاعله», «خبر ان واخواتها»,
+  «خبر لا التي لنفي الجنس», «اسم ما ولا المشبهتين بليس») are dropped, the heading kept as the first words of its passage.
+- **p. 6 «وامتنع ضرب غلامه زيدا او اذا انتفى الاعراب»**: the Jawāʾib print reads «او اذا», which gives no sense (the
+  sentence that follows is a new rule, not an alternative); the lithograph reads «واذا». We read وَإِذَا. Check.
+- p. 6 «اذا انتفى الاعراب لفظا فيهما والقرينة»: the lithograph has no «لفظا»; we keep the Jawāʾib's لَفْظًا.
+  وَالْقَرِينَةُ vowelled in rafʿ, coordinated with الْإِعْرَابُ (both absent).
+- p. 6 «او اتصل مفعوله وهو غير متصل به وجب تأخيره»: so the Jawāʾib print; the lithograph has no «به». Kept.
+- p. 6 «وليبك يزيد ضارع لخصومة»: the first hemistich of a verse whose poet is disputed; vowelled لِيُبْكَ (passive, with
+  the lām of command), ضَارِعٌ the fāʿil of a verb left out. Given inline, not as a verse line, since the print quotes
+  only the half.
+- p. 6 «وان احد من المشركين استجارك» (al-Tawba 9:6) and the other Qurʾānic examples (al-Baqara 2:221 on p. 7) are given
+  without brackets, as the book gives them.
+- p. 6 «مختلفين»: vowelled مُخْتَلِفَيْنِ, a ḥāl of the two verbs.
+- p. 6 «وجاز خلافا للفراء»: both prints. Lesson 25 reads it as “letting the second govern is allowed, against al-Farrāʾ”,
+  with al-Farrāʾ's reason as our Hidāyat al-naḥw gives it. Check.
+- p. 6 «الا ان يمنع مانع فتظهر»: vowelled فَتُظْهِرَ, in naṣb after the fāʾ, coordinated with يَمْنَعَ.
+- p. 6 «وقول امرئ القيس * كفاني ولم اطلب قليل من المال * ليس منه»: the print sets the half-verse between stars; we give it
+  inline with a colon, since it is a single hemistich quoted in prose.
+- p. 6 «الى فُعِلَ او يُفْعَلُ»: the print itself vowels the two patterns (and «ضُرِبَ» on p. 7):
+  our vowels agree with them.
+- p. 7 «والخبر هو المجرد المسند به»: so both prints (lesson 30 notes it).
+- p. 7 «وما احد خير منك»: vowelled خَيْرٌ, as mubtadaʾ and khabar (the way of Tamīm), since the book gives it as an
+  example of an indefinite mubtadaʾ; in the Ḥijāzī reading it would be خَيْرًا. Check.
+- p. 7 «وشر اهر ذا ناب»: vowelled شَرٌّ أَهَرَّ ذَا نَابٍ.
+- p. 7 «على التمرة مثلها زبدا»: vowelled زُبْدًا (a tamyīz).
+- p. 8 «وفي ما التزم في موضعه غيره»: written فِيمَا, as on p. 3; الْتُزِمَ passive, غَيْرُهُ its subject.
+- p. 8 «لو لا زيد»: written لَوْلَا. «او ضربي زيدا قائما»: the print has «او» here where the other examples are joined by
+  «و»; kept (أَوْ).
+- p. 8 «وكل رجل وضيعته»: vowelled ضَيْعَتُهُ.
+- p. 8 «ولا رجل افضل منك»: أَفْضَلَ, the khabar of lā like laysa, in naṣb.
+
+## Points raised while writing the lessons on the marfūʿ nouns (for the teacher)
+
+- Lesson 20 gives the parts of the definition of the fāʿil and what each keeps out (the object, the mubtadaʾ in Zaydun
+  qāma, the object whose doer is not named), and counts the maṣdar and the noun of preference among what resembles the
+  verb.
+- Lesson 21: the commentators' report that some grammarians allowed ḍaraba ghulāmuhu Zaydan on the strength of verse is
+  given without names.
+- Lesson 22 uses the common examples ḍaraba Mūsā ʿĪsā, ḍarabat Mūsā Sulmā and akala al-kummathrā Yaḥyā for the iʿrāb
+  absent with and without a qarīna, and innamā for “what means illā”.
+- Lesson 23: ḍāriʿun as the fāʿil of an unspoken yabkīhi; the verb before aḥadun in al-Tawba 9:6 left out by necessity.
+- Lessons 25–26: al-Kisāʾī drops the first verb's fāʿil; al-Farrāʾ does not let the second govern when the first wants a
+  fāʿil. The case of “unless something prevents it” (lesson 26) is described as a verb of the heart whose second object,
+  as a pronoun, would have to agree with two words of different number; no example is given. Check, and give the
+  commentators' example if wanted.
+- Lesson 26: the verse of Imruʾ al-Qays is explained with its first half (fa-law anna mā asʿā li-adnā maʿīshatin) and
+  the next verse (glory as his aim), from memory of the common explanation: check the wording.
+- Lesson 27: the reasons why the second object of ʿalimtu, the third of aʿlamtu, the mafʿūl lahu and the mafʿūl maʿahu
+  do not stand in for the doer are ours, after the commentators.
+- Lesson 28: the first object of aʿṭaytu is called more fitting because it is the taker, a sort of doer.
+- Lesson 29: the adjective-mubtadaʾ's fāʿil “fills the place of the khabar”; a-qāʾimāni al-Zaydāni read only as khabar
+  put first.
+- Lesson 31: sharrun aharra dhā nābin read as a restriction (mā aharra dhā nābin illā sharrun); salāmun ʿalayka as a
+  prayer.
+- Lesson 32: the ʿāʾid left out in al-sammanu manawāni bi-dirhamin; the ẓarf supplied with istaqarra by the more common
+  (Baṣran) view, with the reason of the ṣila.
+- Lesson 33: man in man abūka is the mubtadaʾ, as the book places it.
+- Lesson 34: the reason the khabar of anna comes first is given as keeping anna from the head of the sentence, where it
+  could be taken for inna.
+- Lesson 35: the fāʾ after inna, with al-Burūj 85:10 as the evidence of those who keep it.
+- Lesson 36: the supplied khabars (mawjūdun, ḥāṣilun idh kāna, maqrūnāni, qasamī) are the commentators' common ones.
+- Lesson 37 gives the reason for the fixed order after inna as its being a weak governor (a particle working like a verb).
+- Lesson 38: the Banū Tamīm always leave out the khabar of lā; lā like laysa needs an indefinite ism and khabar; the
+  khabar of kāna is not among the marfūʿāt because Ibn al-Ḥājib treats kāna among the verbs.
+
