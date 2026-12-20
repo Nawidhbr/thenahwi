@@ -110,10 +110,12 @@ describe("a book in stages", () => {
     for (const p of primers()) expect(primerUnfinished(p.id)).toBe(p.soon.length > 0);
     expect(primerUnfinished("kafiya")).toBe(true);
     expect(primerUnfinished("alfiyya")).toBe(true);
+    expect(primerUnfinished("shafiya")).toBe(true);
     expect(primerUnfinished("hidaya")).toBe(false);
   });
-  it("stands on level 3 of the Indian and Ottoman paths", () => {
-    expect(pathLevel(t("en"), "kafiya")).toBe("Indian path · level 3 · Ottoman path · level 3");
+  it("stands on level 3 of the Indian and Ottoman paths, after al-Shāfiya's ṣarf on the Indian path", () => {
+    expect(pathLevel(t("en"), "kafiya")).toBe("Indian path · level 3b · Ottoman path · level 3");
+    expect(pathLevel(t("en"), "shafiya")).toBe("Indian path · level 3a");
   });
   it("puts the Alfiyya on level 3 of the North-African path", () => {
     expect(pathLevel(t("en"), "alfiyya")).toBe("North-African path · level 3");

@@ -24,12 +24,14 @@ Everything is a draft until a teacher has reviewed it (the About page says so on
 | 14 | `hidaya` | Hidāyat al-naḥw | attributed (Sirāj al-Dīn ʿUthmān al-Awadhī?) | ar | naḥw | intermediate | indian |
 | 15 | `kafiya` | al-Kāfiya | Ibn al-Ḥājib (d. 646/1249) | ar | naḥw | advanced | indian (and ottoman) |
 | 16 | `alfiyya` | al-Alfiyya (verse) | Ibn Mālik (d. 672/1274) | ar | naḥw | advanced | north-african |
+| 17 | `shafiya` | al-Shāfiya | Ibn al-Ḥājib (d. 646/1249) | ar | ṣarf | advanced | indian |
 
 The advanced books come in stages, a part at a time (`soon` in the primer, `docs/content.md`): al-Kāfiya first (since
 19 December 2026: pp. 2–5 of the Jawāʾib print, 19 lessons; 20 December: the marfūʿ nouns, pp. 5–8, lessons 20–38; notes in
 `primers/notes/kafiya.md`), then the Alfiyya
 (since 20 December 2026: vv. 1–71, pp. 130–133 of the Cairo print of 1896, 26 lessons; notes in
-`primers/notes/alfiyya.md`), al-Shāfiya and al-Fawāʾid al-Ḍiyāʾiyya of Jāmī.
+`primers/notes/alfiyya.md`) and al-Shāfiya (since 20 December 2026: pp. 2–3 of the Cairo print of 1312/1894, 17
+lessons; notes in `primers/notes/shafiya.md`), then al-Fawāʾid al-Ḍiyāʾiyya of Jāmī.
 
 ## Where the work goes
 

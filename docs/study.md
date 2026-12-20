@@ -231,7 +231,7 @@ from all the book's lessons, answers shuffled, 20 right to pass (`EXAM_SIZE`, `E
 the average score with its stars and today's date, with a field for the reader's name (not stored) and "Print or save
 as PDF" (print styles show only the certificate). Before that it shows how many lessons are passed. It says that it is
 a record of the reader's own study, not an ijāza, and how many lessons a teacher has reviewed. A book put on the site in
-stages (a primer with parts in `soon`, al-Kāfiya) has neither exam nor certificate until it is whole: its certificate
+stages (a primer with parts in `soon`, al-Kāfiya, al-Shāfiya) has neither exam nor certificate until it is whole: its certificate
 page only says so, its book page names the parts in preparation instead of linking the certificate, and the progress
 page shows "More lessons in preparation" where the certificate link would be (`primerUnfinished`, `lib/course.ts`). Book pages link to it,
 and so do the last lesson's card and al-Mabādiʾ's last "complete" page.
