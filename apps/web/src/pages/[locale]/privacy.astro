@@ -54,7 +54,7 @@ const parentSite = PARENT.url.replace(/^https?:\/\//, "");
       <h2>{ui.privacy.statsTitle}</h2>
       <p>{ui.privacy.stats}</p>
       <h2>{ui.privacy.contactTitle}</h2>
-      <p>{fmt(ui.privacy.contact, { email: SITE.email })}</p>
+      <p>{fmt(ui.privacy.contact, { email: SITE.email, parentSite })}</p>
       <h2>{ui.privacy.errorsTitle}</h2>
       <p>{ui.privacy.errors}</p>
     </article>

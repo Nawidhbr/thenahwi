@@ -160,10 +160,13 @@ pipeline is in `docs/news.md`.
   month: the head, then each month under an ink rule, each entry a row with its date and kind (in blue) in a column at
   the start. Add an entry to `config/updates.ts` whenever something a reader would notice goes live.
 - **Contact** `/contact/` (the head, the form beside a soft panel with the address and what to write about): a form (name, email, subject, page, message; `#topic=` and `page=` fill it in, as a fragment or a query) posted to
-  `api/contact.js`, which mails it through Resend to `SITE.email` (info@themantiqi.com, The Mantiqi's address) with the writer as Reply-To
-  (env `RESEND_API_KEY`, optional `CONTACT_FROM`, `CONTACT_TO`). Without a key, or on an error, the reader's own mail
-  program opens with the message filled in. A hidden field and a minimum time keep robots out; nothing is stored,
-  and the privacy page says so.
+  `api/contact.js`, which checks it and forwards it to The Mantiqi's contact function (`https://themantiqi.com/api/contact/`,
+  with `site: "nahwi"`), which mails it through Resend with The Mantiqi's key to `SITE.email` (info@themantiqi.com, The
+  Mantiqi's address) with the writer as Reply-To and The Nahwi in the subject (decisions 2026-12-20; tested in
+  `test/contact.test.ts`). With `RESEND_API_KEY` set in this project's Vercel (optional `CONTACT_FROM`, `CONTACT_TO`)
+  it would mail from here instead; none is set. On an error the reader's own mail program opens with the message
+  filled in. A hidden field and a minimum time keep robots out (they are dropped here, never forwarded); nothing is
+  stored on either site, and the privacy page says so, and that a message passes through The Mantiqi's server.
 
 Interface text of the knowledge base is in the `kb` dictionary.
 

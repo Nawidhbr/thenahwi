@@ -6,8 +6,9 @@ The database for optional accounts, progress on every device and licences for fu
 ## The Nahwi's schema in The Mantiqi's project
 
 The Nahwi has no Supabase project of its own: it shares The Mantiqi's (EU, Frankfurt; decisions 2026-12-18), whose
-public URL and publishable key are in `apps/web/src/config/supabase-public.ts`; the secret key goes only into Vercel
-(`SUPABASE_SERVICE_ROLE_KEY`, the same secret key as The Mantiqi's). The Mantiqi's data is in the schema `public`;
+public URL and publishable key are in `apps/web/src/config/supabase-public.ts`; the secret key would go only into
+Vercel (`SUPABASE_SERVICE_ROLE_KEY`, the same secret key as The Mantiqi's), for The Nahwi's own webhooks, which take no
+sales since 19 December 2026 (every sale goes through The Mantiqi's webhook): it is not needed there. The Mantiqi's data is in the schema `public`;
 The Nahwi's is in its own schema `nahwi`, made by **`nahwi-schema.sql`**: every object of `migrations/` (in this
 repository written for `public`, as The Mantiqi has them), made again in the same order in `nahwi`, safe to run more
 than once, all in one transaction. Accounts (`auth.users`) are shared: one account for both sites.

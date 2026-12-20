@@ -13,7 +13,11 @@ social accounts and news, so steps 3 (mailboxes), 13 (social accounts) and 14 (n
 accounts are shared too (decisions 2026-12-18): The Nahwi uses The Mantiqi's Supabase project, with its data in its
 own schema `nahwi`, so the sign-in mails (step 7), Google's sign-in (step 8) and Apple's on the website (step 11) are
 The Mantiqi's. The payments are shared too (decisions 2026-12-19): one subscription for both sites, sold through The
-Mantiqi's Paddle account at its prices (step 9), and gifts through The Mantiqi's Stripe link (step 10, done).
+Mantiqi's Paddle account at its prices (step 9), and gifts through The Mantiqi's Stripe link (step 10, done). The
+contact form's mail goes through The Mantiqi's contact function and Resend key (step 7, done; decisions 2026-12-20).
+So The Nahwi's Vercel needs no secret key at all: no `RESEND_API_KEY` and, since 19 December 2026, no
+`SUPABASE_SERVICE_ROLE_KEY` (only `api/paddle.js` and `api/revenuecat.js` read it, and every sale now goes through The
+Mantiqi's webhook).
 
 **Done (26 November 2026):** step 2 (the repository `Nawidhbr/thenahwi`), step 4 (the Vercel project `thenahwi` in
 nawidhbr's projects, root `./`, `SITE_URL` and `INDEXING=on`), the domain part of step 3 (thenahwi.com at Yourname:
@@ -33,8 +37,9 @@ Analytics → Enable).
 
 On since then: the paywall and the checkout (19 December 2026, step 9: thenahwi.com approved by Paddle as a website of The
 Mantiqi's account, `nahwi.mantiqi_licences()` run in the shared project, `PAYWALL=on` and `CHECKOUT=on` in Vercel
-production; the owner's one real test payment is still to make), the gift button (19 December 2026: The Mantiqi's Stripe link, step 10), Sign in with Apple on the website (19 December 2026: `APPLE_SIGN_IN = true`, with The Mantiqi's Services
-ID in the shared Supabase project, step 11), accounts (18 December 2026: the schema `nahwi` in The Mantiqi's Supabase project, step 6, owner a moderator; `SUPABASE_SERVICE_ROLE_KEY` in Vercel is still to be set by the owner before payments), the uptime check (6 December 2026; it skips the accounts while Supabase is not set up) and the eight
+production; the owner's one real test payment is still to make), the contact form (20 December 2026: without a key of
+its own it forwards each message to The Mantiqi's contact function, which mails it to info@themantiqi.com, step 7), the gift button (19 December 2026: The Mantiqi's Stripe link, step 10), Sign in with Apple on the website (19 December 2026: `APPLE_SIGN_IN = true`, with The Mantiqi's Services
+ID in the shared Supabase project, step 11), accounts (18 December 2026: the schema `nahwi` in The Mantiqi's Supabase project, step 6, owner a moderator; no `SUPABASE_SERVICE_ROLE_KEY` in Vercel: not needed since 19 December 2026, as only The Nahwi's own webhooks read it and every sale goes through The Mantiqi's), the uptime check (6 December 2026; it skips the accounts while Supabase is not set up) and the eight
 languages besides English (27 November). The e2e tests of the parts still off are skipped while they are off (`e2e/flags.ts`), not deleted: they run again by
 themselves once a part is on.
 
@@ -69,13 +74,20 @@ themselves once a part is on.
    (its site URL, mail templates, SMTP and Google provider stay The Mantiqi's and serve both sites). Still to do, in
    this order (`supabase/README.md`, "The Nahwi's schema in The Mantiqi's project"): run `supabase/nahwi-schema.sql`
    in the project's SQL Editor; add `nahwi` to the exposed schemas (Project Settings → Data API), after `public`; make
-   the owner a moderator of The Nahwi (`insert into nahwi.moderators …`); set `SUPABASE_SERVICE_ROLE_KEY` in Vercel
-   (The Mantiqi's secret key). Then `ACCOUNTS = true` in `config/site.ts`, and the privacy page shows the account part
+   the owner a moderator of The Nahwi (`insert into nahwi.moderators …`). (`SUPABASE_SERVICE_ROLE_KEY`, The Mantiqi's
+   secret key, is not needed in this project's Vercel since 19 December 2026: only `api/paddle.js` and
+   `api/revenuecat.js` read it, and every sale goes through The Mantiqi's webhook, step 9.) Then `ACCOUNTS = true` in `config/site.ts`, and the privacy page shows the account part
    by itself (with "one account for both sites"), with its link to the page on deleting an account
    (`/en/delete-account/`, and `#data` on it): give both in Google Play's Data safety form (`store/android/README.md`).
-7. **Resend.** For the contact form only: add `thenahwi.com` as a domain, put its DNS records at the registrar, make
-   an API key, and set it in Vercel as `RESEND_API_KEY` (with `CONTACT_FROM`, `CONTACT_TO`). The sign-in mails are The
-   Mantiqi's (its SMTP and templates in the shared Supabase project, step 6): nothing to set up for them here.
+7. **Resend.** Done on 20 December 2026 without a key of its own (decisions 2026-12-20): with no `RESEND_API_KEY` in
+   this project's Vercel, `api/contact.js` checks each message and forwards it to The Mantiqi's contact function
+   (`https://themantiqi.com/api/contact/`, with `site: "nahwi"` and the page's own time), which mails it with The
+   Mantiqi's Resend key to info@themantiqi.com, the writer as Reply-To, the subject `[The Nahwi · <topic>] <name>`;
+   the privacy page says that a message passes through The Mantiqi's server. Nothing to set: no domain in Resend, no
+   DNS records, no key. (To mail from here instead: thenahwi.com as a domain in Resend with its DNS records, an API key
+   as `RESEND_API_KEY` in Vercel, with `CONTACT_FROM`, `CONTACT_TO`, and the privacy page's contact text changed.) The
+   sign-in mails are The Mantiqi's (its SMTP and templates in the shared Supabase project, step 6): nothing to set up
+   for them here either.
 8. **Sign in with Google.** Done by step 6: the shared project's Google provider is The Mantiqi's, and it sends the
    reader back to thenahwi.com (a redirect URL of the project). Google's consent screen names The Mantiqi.
 9. **Paddle (subscriptions): one subscription for both sites** (decisions 2026-12-19). The Nahwi has no Paddle
@@ -94,7 +106,8 @@ themselves once a part is on.
       **not** add `https://thenahwi.com/api/paddle/` as a notification destination: The Mantiqi's webhook handles every
       sale, and a second destination would write each one twice.
    3. Check that `SUPABASE_SERVICE_ROLE_KEY` is set in The Mantiqi's Vercel (its webhook writes The Nahwi's hearts
-      refills into `nahwi.profiles` too); The Nahwi's Vercel needs no Paddle variable.
+      refills into `nahwi.profiles` too); The Nahwi's Vercel needs no Paddle variable and no
+      `SUPABASE_SERVICE_ROLE_KEY`.
    4. Run `npm run check:payments` locally, then set **`PAYWALL=on` and `CHECKOUT=on` in The Nahwi's Vercel**
       (production) and redeploy. Make one real test payment on thenahwi.com and check that the licence appears on both
       sites' account pages, then cancel or refund it (`docs/operations.md`, "Turning payments on").
@@ -141,7 +154,9 @@ themselves once a part is on.
 ## Shared with The Mantiqi
 
 - The owner's GitHub account, Apple Developer team, The Mantiqi's Paddle account (one subscription for both sites,
-  decisions 2026-12-19) and The Mantiqi's Stripe gift link.
+  decisions 2026-12-19), The Mantiqi's Stripe gift link and The Mantiqi's contact function with its Resend key (the
+  contact form, decisions 2026-12-20): a change to The Mantiqi's `api/contact.js` changes what The Nahwi's messages
+  look like, and its `site: "nahwi"` must keep working.
 - The Supabase project, with The Nahwi's data in the schema `nahwi` and one account for both sites (decisions
   2026-12-18): a change to its auth settings (site URL, mail templates, SMTP, providers) changes both sites, and
   nothing in this repository may change The Mantiqi's schema `public`.

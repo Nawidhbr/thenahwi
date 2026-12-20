@@ -12,7 +12,9 @@ commented out. Accounts (18 December 2026) and Sign in with Apple on the website
 through The Mantiqi's shared Supabase project, and the gift button (19 December 2026, The Mantiqi's Stripe link).
 Payments are The Mantiqi's too (decisions 2026-12-19): one subscription for both sites, sold through The Mantiqi's
 Paddle account and written by its webhook; here the paywall and the checkout are on since 19 December 2026 (Paddle
-approved thenahwi.com that day).
+approved thenahwi.com that day). The contact form's mail is The Mantiqi's too (decisions 2026-12-20): `api/contact.js` forwards each
+message to The Mantiqi's contact function, which mails it with The Mantiqi's Resend key. The Nahwi's Vercel needs no
+secret key: no `RESEND_API_KEY` and no `SUPABASE_SERVICE_ROLE_KEY`.
 
 ## Services
 
@@ -20,11 +22,11 @@ approved thenahwi.com that day).
 | --- | --- | --- |
 | GitHub (`Nawidhbr/thenahwi`, private) | the code and content; Actions run the checks, uptime and IndexNow (the Paddle prices workflow only by hand, and it writes nothing while the prices are The Mantiqi's) | repository settings → Secrets |
 | Vercel | builds and serves the site and the functions in `api/` (contact, error, paddle, revenuecat) | project settings → Environment variables (names below) |
-| Domain registrar Yourname | thenahwi.com; DNS | keep the Google Search Console TXT record and the Resend records |
+| Domain registrar Yourname | thenahwi.com; DNS | keep the Google Search Console TXT record (no Resend records are needed: the contact form mails through The Mantiqi) |
 | Google Search Console | indexing reports, the sitemap | verified by the TXT record |
 | IndexNow | tells Bing and others about new pages | key file `apps/web/public/<key>.txt`, `indexnow.yml` daily |
 | Supabase (EU, Frankfurt): The Mantiqi's project, shared (decisions 2026-12-18) | accounts (one for both sites), progress, licences, comments, in the schema `nahwi` beside The Mantiqi's `public` | The Mantiqi's dashboard: the SQL Editor (`supabase/nahwi-schema.sql`), Data API → Exposed schemas (`public` first, then `nahwi`), Authentication (redirect URLs, which include `https://thenahwi.com/**` and `thenahwi://auth`; the providers, SMTP, mail templates and site URL are The Mantiqi's and serve both sites) |
-| Resend | contact-form mail to info@themantiqi.com (The Mantiqi's address, decisions 2026-11-26); the sign-in mails are The Mantiqi's, sent through its SMTP in the shared Supabase project | the domain's DNS records; the API key in Vercel |
+| Resend: The Mantiqi's account, shared (decisions 2026-12-20) | contact-form mail to info@themantiqi.com (The Mantiqi's address, decisions 2026-11-26): `api/contact.js` forwards each checked message to `https://themantiqi.com/api/contact/` with `site: "nahwi"`, and The Mantiqi's function mails it with its own key, the subject `[The Nahwi · <topic>] <name>` and a line `Site: The Nahwi (thenahwi.com)`; the sign-in mails are The Mantiqi's too, sent through its SMTP in the shared Supabase project | nothing here: The Mantiqi's API key in its Vercel. A `RESEND_API_KEY` in this project's Vercel would make the form mail from here instead (then thenahwi.com must be a domain in Resend, and the privacy page's `privacy.contact` must change) |
 | Google Cloud | the OAuth client for "Sign in with Google": The Mantiqi's, in the shared Supabase project, so Google's consent screen names The Mantiqi | its client id and secret are in Supabase's Google provider (The Mantiqi's) |
 | Apple Developer Program (the owner's, taken 24 November 2026 for The Mantiqi; one membership covers every site and app) | "Sign in with Apple" (`APPLE_SIGN_IN` in `config/site.ts`; on the website through The Mantiqi's Services ID in the shared Supabase project, since 19 December 2026) and the iPhone app (`store/ios/`); one membership covers every site and app of the owner | Certificates, IDs & Profiles: the App ID, the Services ID, the key; the client secret in Supabase's Apple provider; App Store Connect: the app, its two in-app products, the Paid Apps agreement |
 | RevenueCat (to open) | the iPhone app's purchases through Apple: checks Apple's receipts and tells the site by webhook | project "The Nahwi": the App Store app with its In-App Purchase key, the entitlement `full`, the offering `default`, the webhook `https://thenahwi.com/api/revenuecat/` |
@@ -45,8 +47,8 @@ Set in Vercel unless noted. Build-time switches take effect on the next deploy.
 | `ANALYTICS` | `off` turns Vercel Web Analytics off (on by default in production) |
 | `PAYWALL`, `CHECKOUT` | `on` turns the access locks and the subscribe buttons on (both `on` in production since 19 December 2026, after Paddle approved thenahwi.com in The Mantiqi's account; `docs/accounts-payments.md`, `docs/setup-new-site.md` step 9) |
 | `DONATE_URL` | overrides the gift link (default: The Mantiqi's Stripe link) |
-| `RESEND_API_KEY`, `CONTACT_FROM`, `CONTACT_TO` | the contact form's mail |
-| `SUPABASE_SERVICE_ROLE_KEY` | server functions only (the Paddle and RevenueCat webhooks): the shared project's secret key, the same as The Mantiqi's; the functions write only into the schema `nahwi` (Content-Profile) |
+| `RESEND_API_KEY`, `CONTACT_FROM`, `CONTACT_TO` | not needed (since 20 December 2026): without `RESEND_API_KEY` the contact form forwards to The Mantiqi's contact function, which mails with The Mantiqi's key (decisions 2026-12-20); with it the form would mail from here through Resend (and the privacy page's contact text would have to change) |
+| `SUPABASE_SERVICE_ROLE_KEY` | not needed since 19 December 2026: only The Nahwi's own webhooks read it (`api/paddle.js`, `api/revenuecat.js`), and every sale goes through The Mantiqi's webhook (the Paddle webhook here is no destination; the iPhone app sells nothing yet). Set it (the shared project's secret key, the same as The Mantiqi's; the functions write only into the schema `nahwi`, Content-Profile) only if one of those webhooks is ever used |
 | `PADDLE_WEBHOOK_SECRET` | the signature check of this repository's own Paddle webhook, which is no destination in Paddle since sales go through The Mantiqi's (not needed) |
 | `REVENUECAT_WEBHOOK_AUTH` | the Authorization header value of RevenueCat's webhook (`api/revenuecat.js`) |
 | `REVENUECAT_IOS_KEY` | build time: turns buying through Apple on in the iPhone app with this public key, instead of `revenueCatKey` in `config/app.ts` (`npm run check:payments` sets a test one) |
@@ -88,8 +90,10 @@ that catches its own error passes it to `window.__report(e, where)`. The privacy
   finder (the Saturday task then finds no issue), no IndexNow, no Paddle prices. Run `npm run check` locally meanwhile.
 - **A check fails on GitHub**: the Actions log names the failing step; run `npm run check` locally to see it again.
   Two processes writing `packages/content/generated/` at once can break a build; run it again alone.
-- **Contact messages do not arrive**: check `RESEND_API_KEY` in Vercel and the domain in Resend. Readers still have
-  the fallback (their own mail program opens).
+- **Contact messages do not arrive**: they go through The Mantiqi (decisions 2026-12-20). Post a test message on
+  thenahwi.com/en/contact/: a 503 `unconfigured` means The Mantiqi's Vercel has lost its `RESEND_API_KEY`, a 502 that
+  The Mantiqi's function could not be reached or could not send (its log in The Mantiqi's Vercel project, `contact`;
+  the domain themantiqi.com in Resend). Readers still have the fallback (their own mail program opens).
 - **Sign-in mails do not arrive**: Supabase → Authentication → SMTP (Resend) and the mail templates (the 6-digit code
   must stay in them). They are The Mantiqi's, in the shared project: a change there changes both sites' mails.
 - **"The schema must be one of the following" (PGRST106, HTTP 406) on every request of The Nahwi**: `nahwi` is not
@@ -170,7 +174,7 @@ day), so look again before the number of readers grows.
 ## Handing over
 
 Someone taking over needs access to: the GitHub repository, the Vercel project, the domain at Yourname, Google Search
-Console, Supabase (The Mantiqi's project, shared), Resend, the Google Cloud project, the Google Play Console (the
+Console, Supabase (The Mantiqi's project, shared), Resend (The Mantiqi's, for the contact form and the sign-in mails), the Google Cloud project, the Google Play Console (the
 account "AQLI Soft", The Mantiqi's), Paddle, Stripe, the mailbox info@themantiqi.com (Zoho Mail, The Mantiqi's; the
 site's social accounts are registered on it: the Telegram channel t.me/thenahwi and Instagram @the_nahwi, listed in
 `SITE.social` in `apps/web/src/config/site.ts`, which the footer, the contact page and the Organization's `sameAs`

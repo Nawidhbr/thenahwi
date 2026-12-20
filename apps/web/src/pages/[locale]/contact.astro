@@ -8,8 +8,8 @@ import contactScript from "../../scripts/contact.js?url";
 
 /**
  * How to reach The Nahwi: a form (name, email, subject, page, message) that sends through /api/contact
- * (api/contact.js, Resend) to SITE.email; if that fails, the reader's own mail program opens with the message
- * filled in. `#topic=correction&page=…` (or the same as a query) fills in the subject and the page.
+ * (api/contact.js, which forwards it to The Mantiqi's contact function, or mails it through Resend itself when this
+ * project has a key) to SITE.email; if that fails, the reader's own mail program opens with the message filled in. `#topic=correction&page=…` (or the same as a query) fills in the subject and the page.
  */
 export const getStaticPaths = localePaths;
 const { locale } = Astro.params as { locale: string };

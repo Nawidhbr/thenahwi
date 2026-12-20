@@ -77,8 +77,9 @@ they say otherwise. `docs/setup-new-site.md` says in which order to turn them on
   too), and described on the privacy page (`privacy.comments`).
 - `e2e/account.spec.ts` answers every Supabase request itself, and refuses (and fails the test on) any request to the
   REST API that does not name the schema `nahwi` (`e2e/supabase.ts`, also in `comments` and `app-ios`); a test signs in
-  an account without a profile at The Nahwi. The service-role key is only in Vercel (`SUPABASE_SERVICE_ROLE_KEY`, the
-  shared project's), read by server functions.
+  an account without a profile at The Nahwi. The service-role key is read only by The Nahwi's own webhooks
+  (`api/paddle.js`, `api/revenuecat.js`) and would live only in Vercel (`SUPABASE_SERVICE_ROLE_KEY`, the shared
+  project's); since 19 December 2026 every sale goes through The Mantiqi's webhook, so it is not needed here.
 
 ## Access (`config/pricing.ts`, rules in `lib/progress.js`)
 
