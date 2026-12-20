@@ -142,11 +142,14 @@ access on one site has it on the other. How:
 - **The Nahwi's own webhook** (`api/paddle.js`, writing `nahwi.licences`) and `nahwi.licences` stay in place but take
   no new sales: **do not add `https://thenahwi.com/api/paddle/` as a notification destination in The Mantiqi's Paddle
   account**, or every subscription would be written twice and a hearts refill handled twice.
-- **The apps:** the Android app sells nothing (as before). The Nahwi's iPhone app, once it sells, would write its
-  Apple purchases through its own RevenueCat project into `nahwi.licences`, which The Mantiqi does not read: decide
-  before it sells (for example The Nahwi's app in The Mantiqi's RevenueCat project, whose webhook writes
-  `public.licences`), and keep the "both sites" line out of the App Store window until then (it is only in the web
-  subscribe window, `subscribe.bothSites`).
+- **The apps:** the Android app sells nothing (as before). The Nahwi's iPhone app sells nothing yet (`revenueCatKey`
+  empty). Before it sells, the owner chooses (`store/ios/README.md`, "Before selling in the iPhone app"): **A**, The
+  Nahwi's app as a second App Store app in The Mantiqi's RevenueCat project, whose webhook writes `public.licences`,
+  which The Nahwi reads already, so one subscription opens both sites in the apps too and no secret is needed here
+  (recommended); or **B**, a RevenueCat project of its own, whose webhook (`api/revenuecat.js` here) writes
+  `nahwi.licences`, which The Mantiqi does not read, with `REVENUECAT_WEBHOOK_AUTH` and `SUPABASE_SERVICE_ROLE_KEY`
+  back in this project's Vercel. Keep the "both sites" line out of the App Store window until A is chosen (it is only
+  in the web subscribe window, `subscribe.bothSites`).
 
 ## Prices and Paddle
 
@@ -216,8 +219,17 @@ bridge is on the page (or with `?source=ios` for the session, to try it in a bro
   `thenahwi://auth?code=…`, which the page exchanges (PKCE). Apple signs in natively: the app gets Apple's identity
   token for the hashed nonce, and `signInWithIdToken` checks it; the name Apple gives the first time is kept as
   `full_name`. In Supabase: `thenahwi://auth` among the redirect URLs (added on 18 December 2026), and
-  `com.thenahwi.app` among the Apple provider's Client IDs, after The Mantiqi's own (still to add before the app
-  ships: until then Supabase refuses the app's Apple token).
+  `com.thenahwi.app` among the Apple provider's Client IDs, after The Mantiqi's own (added on 20 December 2026).
+- **Deleting an account that signed in with Apple** (App Review 5.1.1(v); ported from The Mantiqi on 20 December
+  2026): in the app, the account page first opens Apple's sheet once more for a fresh authorization code and sends it,
+  with the reader's Supabase token, to `/api/apple-revoke/` (`api/_apple.js`): the function asks Supabase whose token
+  it is (with the project's public key, so The Nahwi needs no Supabase secret for it), trades the code for Apple's
+  refresh token for `com.thenahwi.app` (only when the code's Apple ID is the account's) and revokes it, so The Nahwi
+  leaves the reader's "Sign in with Apple" list. Nothing is stored. The client secret is a JWT signed there and then
+  with a Sign in with Apple key enabled for `com.thenahwi.app`, whose ID and text are `APPLE_SIGNIN_KEY_ID` and
+  `APPLE_SIGNIN_KEY` in Vercel (without them the function answers 503). The account is deleted whatever the answer: a
+  reader who closes the sheet can remove the app in Settings → their name → Sign in with Apple. On the website nothing
+  is revoked (Apple asks it of apps).
 - **Buying** (`lib/app-store.ts`, `components/AppStoreDialog.astro`; on once RevenueCat's public key is set,
   `config/app-store.ts`): every `[data-subscribe]` opens the App Store window instead of Paddle's. The reader signs in
   first; RevenueCat is told the account's id (`appUserID`), shows Apple's price for the reader's country for the two
@@ -226,7 +238,8 @@ bridge is on the page (or with `?source=ios` for the session, to try it in a bro
   Annual and Monthly), and Apple takes the payment. The window shows what Apple
   asks (price and period, the renewal, how to cancel, the terms, Apple's EULA, the privacy policy) and "Restore
   purchases". After a purchase the account page waits for the licence, as after Paddle.
-- **The licence** comes from RevenueCat's webhook, `api/revenuecat.js` (logic in `api/_revenuecat.js`, tested in
+- **The licence** comes from RevenueCat's webhook: with option A (above) The Mantiqi's, into `public.licences`; with
+  option B this repository's `api/revenuecat.js` (logic in `api/_revenuecat.js`, tested in
   `test/revenuecat.test.js`): checked by its Authorization header (`REVENUECAT_WEBHOOK_AUTH`), it upserts `licences` by
   `provider_id` `apple:<original transaction>`: a subscription stays open to the end of the period paid for plus
   `GRACE_DAYS`, to its end once cancelled, through Apple's grace period on a billing problem, and ends at once on a

@@ -50,7 +50,8 @@ Set in Vercel unless noted. Build-time switches take effect on the next deploy.
 | `RESEND_API_KEY`, `CONTACT_FROM`, `CONTACT_TO` | not needed (since 20 December 2026): without `RESEND_API_KEY` the contact form forwards to The Mantiqi's contact function, which mails with The Mantiqi's key (decisions 2026-12-20); with it the form would mail from here through Resend (and the privacy page's contact text would have to change) |
 | `SUPABASE_SERVICE_ROLE_KEY` | not needed since 19 December 2026: only The Nahwi's own webhooks read it (`api/paddle.js`, `api/revenuecat.js`), and every sale goes through The Mantiqi's webhook (the Paddle webhook here is no destination; the iPhone app sells nothing yet). Set it (the shared project's secret key, the same as The Mantiqi's; the functions write only into the schema `nahwi`, Content-Profile) only if one of those webhooks is ever used |
 | `PADDLE_WEBHOOK_SECRET` | the signature check of this repository's own Paddle webhook, which is no destination in Paddle since sales go through The Mantiqi's (not needed) |
-| `REVENUECAT_WEBHOOK_AUTH` | the Authorization header value of RevenueCat's webhook (`api/revenuecat.js`) |
+| `REVENUECAT_WEBHOOK_AUTH` | the Authorization header value of RevenueCat's webhook (`api/revenuecat.js`); only with option B of `store/ios/README.md` (a RevenueCat project of The Nahwi's own), not with option A |
+| `APPLE_SIGNIN_KEY_ID`, `APPLE_SIGNIN_KEY` | the Key ID and the text of a Sign in with Apple key (`.p8`) enabled for `com.thenahwi.app`: revoking Apple's token when an account is deleted in the iPhone app (`api/apple-revoke.js`, 503 without them); set by the owner |
 | `REVENUECAT_IOS_KEY` | build time: turns buying through Apple on in the iPhone app with this public key, instead of `revenueCatKey` in `config/app.ts` (`npm run check:payments` sets a test one) |
 | `PADDLE_API_KEY`, `PADDLE_API` | GitHub secret for `paddle-prices.mjs`; not set and not needed while the prices are The Mantiqi's (the script then sends nothing); `PADDLE_API` points it at another API address (the sandbox) for a test |
 | `OPENALEX_KEY` | GitHub secret for the news finder (OpenAlex refuses without one) |
@@ -133,14 +134,13 @@ that catches its own error passes it to `window.__report(e, where)`. The privacy
   ID, key or secret of its own, and needs none while that holds; nothing in its own Apple setup is needed for the
   website. To check it: the project's `/auth/v1/authorize?provider=apple&redirect_to=https%3A%2F%2Fthenahwi.com%2Fen%2Faccount%2F`
   answers 302 to appleid.apple.com with `client_id=com.themantiqi.web`; sign in once on `/en/account/` with an Apple
-  ID (also with "Hide My Email"). Still to do, for the iPhone app only, in the Apple Developer account and Supabase:
-  1. Identifiers → App IDs, if it is not there yet: an App ID `com.thenahwi.app` (the Android package's name, for one
-     name everywhere) with Sign in with Apple ticked, "Enable as a primary App ID" (and Associated Domains and Push for the app). Leave
-     the server-to-server notification endpoint empty (Supabase does not use it).
-  2. Supabase → Authentication → Sign In / Providers → Apple (The Mantiqi's provider in the shared project): add
-     `com.thenahwi.app` to its Client IDs after The Mantiqi's own (`com.themantiqi.web` stays first, and its secret
-     stays); never replace them, or Apple sign-in stops on both sites. Until then Supabase refuses the app's native
-     Apple sign-in (`lib/app-signin.ts`), which `e2e/app-ios.spec.ts` checks only against a stand-in.
+  ID (also with "Hide My Email"). For the iPhone app, done on 20 December 2026: the App ID `com.thenahwi.app` (Sign in
+  with Apple, Associated Domains and Push Notifications), and `com.thenahwi.app` added to the Client IDs of the shared
+  project's Apple provider after The Mantiqi's own (`com.themantiqi.web,com.themantiqi.app,com.thenahwi.app`:
+  `com.themantiqi.web` stays first, and its secret stays; never replace them, or Apple sign-in stops on both sites),
+  so Supabase accepts the app's native Apple sign-in (`lib/app-signin.ts`). Revoking on deletion in the app
+  (`api/apple-revoke.js`) needs a key enabled for `com.thenahwi.app` in Vercel (`store/ios/README.md`, "Before sending
+  it for review").
   Should The Nahwi ever want Apple's screen to name it, it needs a Services ID `com.thenahwi.web` of its own
   (description "The Nahwi"), which the shared project cannot use beside The Mantiqi's: its one Apple provider signs in
   on the web with the first of its Client IDs and the one secret made for it.
@@ -149,11 +149,13 @@ that catches its own error passes it to `window.__report(e, where)`. The privacy
   A missed renewal makes every Apple sign-in fail with `invalid_client` until the new secret is saved; the other ways
   to sign in keep working; `APPLE_SIGN_IN = false` hides the button meanwhile.
 - **The iPhone app** (`store/ios/README.md` has every step): a Capacitor app that opens the site, built in Xcode on the
-  owner's Mac (Xcode 26 or later) and sent to TestFlight and the App Store from there. Before the first build, in
-  the shared Supabase project: the redirect URL `thenahwi://auth` (added on 18 December 2026) and the Client ID
-  `com.thenahwi.app` added after The Mantiqi's own in the Apple provider. Buying full access goes through Apple and RevenueCat: the products in App Store Connect, the
-  entitlement `full` and offering `default` in RevenueCat, its public key in `config/app.ts`, the webhook secret in
-  Vercel. A change to the site needs no new build; a new build is needed for a new plug-in, icon or start address, and
+  owner's Mac (Xcode 26 or later) and sent to TestFlight and the App Store from there ("Owner: build and submit" in
+  that README). In the shared Supabase project: the redirect URL `thenahwi://auth` (added on 18 December 2026) and the
+  Client ID `com.thenahwi.app` after The Mantiqi's own in the Apple provider (added on 20 December 2026). Buying full
+  access goes through Apple and RevenueCat, and sells nothing until the owner has chosen option A (The Mantiqi's
+  RevenueCat project and webhook: one subscription for both) or B (a project and webhook of The Nahwi's own): the
+  products in App Store Connect, the entitlement `full` and offering `default` in RevenueCat, its public key in
+  `config/app.ts`, and with B the webhook secret in Vercel. A change to the site needs no new build; a new build is needed for a new plug-in, icon or start address, and
   once a year for Apple's newest SDK. A purchase whose licence did not arrive: look up the reader in RevenueCat
   (Customers, by the account's id), resend the event from there, and check the function's log in Vercel.
 - **The Android app** (`store/android/README.md` has every step): a Play developer account, the package from

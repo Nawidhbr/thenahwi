@@ -2,7 +2,8 @@
 // Google or with Apple, and, once signed in, the progress saved, a password to set, sign out, download my data and
 // delete my account. Bundled by Astro.
 import { supabase } from "../lib/supabase-client";
-import { oauthSignIn } from "../lib/app-signin";
+import { oauthSignIn, revokeAppleInApp, usesApple } from "../lib/app-signin";
+import { bridge } from "../lib/native";
 import { forgetSync, sync } from "../lib/account-sync";
 import { readLicences } from "../lib/licences";
 import { emailSignin, setPassword } from "../lib/email-signin";
@@ -333,6 +334,11 @@ export function start() {
   $("[data-delete-no]").addEventListener("click", () => { confirmBox.hidden = true; });
   $("[data-delete-yes]").addEventListener("click", async () => {
     say();
+    // In the app, an account that signed in with Apple also leaves Apple's list (5.1.1(v)); never in the way.
+    if (bridge() && current && usesApple(current.user)) {
+      const { data: fresh } = await supabase.auth.getSession();
+      await revokeAppleInApp(fresh.session?.access_token ?? current.access_token);
+    }
     const { error } = await supabase.rpc("delete_my_account");
     if (error) { say(explain(error, "other")); return; }
     await leave();

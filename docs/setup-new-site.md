@@ -31,8 +31,9 @@ Analytics → Enable).
 
 | Part | Off by | Turned on by |
 | --- | --- | --- |
-| The iPhone app's purchases | `revenueCatKey` and `appStoreId` empty in `config/app.ts` | step 11 |
-| Sign in with Apple in the iPhone app | `com.thenahwi.app` not yet among the Client IDs of the shared project's Apple provider (the website's Apple sign-in is on) | step 11 |
+| The iPhone app's purchases | `revenueCatKey` empty in `config/app.ts`, until the owner chooses where they go (`store/ios/README.md`, "Before selling in the iPhone app") | step 11 |
+| The iPhone app in the App Store, and its badge under every page | `appStoreId` empty in `config/app.ts`, `SITE.apps.appStore` null (the button says "coming soon") | step 11, after Apple's approval |
+| Revoking Apple's token when an account is deleted in the iPhone app | no `APPLE_SIGNIN_KEY_ID`/`APPLE_SIGNIN_KEY` in Vercel (`api/apple-revoke.js` answers 503; the account is deleted all the same) | step 11 |
 | The teacher on the About page, reviews | `TEACHER = null` in `config/about.ts`; `reviews.json` empty | step 1 |
 
 On since then: the paywall and the checkout (19 December 2026, step 9: thenahwi.com approved by Paddle as a website of The
@@ -127,11 +128,19 @@ themselves once a part is on.
     `redirect_to=https://thenahwi.com/en/account/` answers 302 to appleid.apple.com with `client_id=com.themantiqi.web`,
     and `https://thenahwi.com/**` is among its redirect URLs. Then `APPLE_SIGN_IN = true`. Mails to readers who hide
     their address go through Apple's relay from The Mantiqi's addresses, which The Mantiqi registered; The Nahwi sends
-    readers no mail of its own. Still to do, for the iPhone app only: the App ID `com.thenahwi.app` if it is not there
-    yet (Sign in with Apple, Associated Domains, Push), and `com.thenahwi.app` added to the provider's Client IDs after The Mantiqi's own, never in their
-    place (until then the app's native Apple sign-in would be refused by Supabase). For the iPhone app:
-    `store/ios/README.md` step by step (App Store Connect app, the two subscriptions, RevenueCat project "The Nahwi"
-    with its webhook `https://thenahwi.com/api/revenuecat/`, `revenueCatKey` in `config/app.ts`). The app's icon and
+    readers no mail of its own. **For the iPhone app, done on 20 December 2026:** the App ID `com.thenahwi.app` (team
+    `75M6B2GXZ2`, with Associated Domains, Push Notifications and Sign in with Apple), and `com.thenahwi.app` added to
+    the shared project's Apple provider's Client IDs after The Mantiqi's own (now
+    `com.themantiqi.web,com.themantiqi.app,com.thenahwi.app`; the website's sign-in still answers 302 with
+    `client_id=com.themantiqi.web`), so Supabase accepts the app's native Apple sign-in. The repository is ready for the
+    first build (20 December 2026): the Xcode project, the listing in eight App Store languages (`store/ios/listing/`),
+    the screenshots made again, and the revoking of Apple's token on deleting an account (`api/apple-revoke.js`, ported
+    from The Mantiqi). **Still to do, by the owner** (`store/ios/README.md`, "Owner: build and submit"): build and upload
+    in Xcode on the Mac, the app in App Store Connect (listing, App Privacy, age rating, screenshots, review note and demo
+    account), choose where the app's purchases go (option A, The Mantiqi's RevenueCat project, so that one
+    subscription opens both sites, or option B, a project of its own; "Before selling in the iPhone app") before the
+    first submission, and `APPLE_SIGNIN_KEY_ID` and `APPLE_SIGNIN_KEY` in Vercel (a Sign in with Apple key enabled for
+    `com.thenahwi.app`). After approval: `appStoreId` and `SITE.apps.appStore`. The app's icon and
     launch screen are made with the site's icons by `node apps/web/scripts/make-icons.mjs`; `node
     store/ios/scripts/make-assets.mjs` only writes the app's web files (`store/ios/www`). The App Store screenshots
     (`store/ios/screenshots/`) are made from the built site by `node apps/web/scripts/make-screenshots.mjs`.

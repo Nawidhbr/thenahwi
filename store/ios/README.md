@@ -3,7 +3,190 @@
 The app is the website in a native frame: a Capacitor 8 app (`com.thenahwi.app`) that opens thenahwi.com in a web
 view, so every change to the site is in the app at once. A new build is needed only for a change on the native side
 (a plug-in, the icon, the start address). Apple does not accept a bare website, so the app adds what a website cannot
-do; all of it lives in the site's code (`apps/web/src/lib/app-ios.ts` and friends) and runs only in the app.
+do; all of it lives in the site's code (`apps/web/src/lib/app-ios.ts` and friends) and runs only in the app. It is
+built like The Mantiqi's app (`themantiqi/store/ios`), which was built on the owner's Mac and is in App Store Connect
+since 19 December 2026.
+
+**Status (20 December 2026).** Everything in the repository is ready: the Xcode project (bundle ID `com.thenahwi.app`,
+team `75M6B2GXZ2`, version 1.0, build 1, Sign in with Apple and Associated Domains `applinks:thenahwi.com` in
+`App.entitlements`, no export-compliance question: `ITSAppUsesNonExemptEncryption` is false), the icon and launch
+screen, the offline page, the pinned plug-ins, the listing in eight App Store languages (`listing/`), the screenshots
+(`screenshots/`), and revoking Apple's token when an account is deleted in the app (`api/apple-revoke.js`). Done
+outside the repository: the App ID `com.thenahwi.app` in Apple Developer with Associated Domains, Push Notifications
+and Sign in with Apple (20 December 2026), `com.thenahwi.app` among the shared Supabase project's Apple Client IDs,
+after The Mantiqi's (20 December 2026: `com.themantiqi.web,com.themantiqi.app,com.thenahwi.app`; the website's sign-in
+still answers 302 with `com.themantiqi.web`), and the redirect URL `thenahwi://auth` (18 December 2026). **The app
+sells nothing yet** (`revenueCatKey` is empty in `apps/web/src/config/app.ts`): it shows no subscribe button, no
+Paddle and no gift. Where its purchases go is still to decide: "Before selling in the iPhone app" below.
+
+## Owner: build and submit
+
+What is left is on the Mac and in App Store Connect. Decide first how the app will sell (below): App Review is likely
+to refuse an app that unlocks full access bought on the website while it offers no In-App Purchase itself (3.1.1 and
+3.1.3(b): content bought elsewhere may be used in the app only if it can also be bought in the app). A TestFlight
+build (steps 1–3) needs no decision; the first submission (step 5) should wait for it.
+
+1. **The Mac.** Xcode 26 or later (Capacitor 8): on macOS Sequoia 15.6 or later Xcode 26.3 from
+   developer.apple.com/download/all, on macOS Tahoe 26.6 or later the newest Xcode from the App Store; Node 22 or later;
+   signed in to Xcode (Settings → Accounts) with the Apple ID of team `75M6B2GXZ2`, as for The Mantiqi.
+2. **Build.** In Terminal, in a fresh copy of the repository (or after `git pull`):
+
+   ```sh
+   cd thenahwi/store/ios
+   npm ci              # Capacitor and the plug-ins, at the versions in package-lock.json
+   npx cap sync ios    # copies www/ and capacitor.config.json into the Xcode project, resolves the Swift packages
+   npx cap open ios    # opens ios/App/App.xcodeproj in Xcode
+   ```
+
+   In Xcode, target **App** → **Signing & Capabilities**: "Automatically manage signing" on, Team: the owner's team
+   (`75M6B2GXZ2`). Sign in with Apple and Associated Domains (`applinks:thenahwi.com`, `webcredentials:thenahwi.com`)
+   show already (from `App.entitlements`); Xcode makes the profiles itself. Leave General → Version at 1.0 and Build at
+   1 for the first upload, and raise Build by one for every later upload.
+3. **Try it, then upload.** Run it on an iPhone on the cable or a simulator (the ▶ button): it opens the study portal;
+   sign in with a code, a password, Google and Apple (also "Hide My Email"); turn the reminder on; tap a thenahwi.com
+   link in Notes (it should open the app); flight mode after the first start (the course opens offline); delete a test
+   account that signed in with Apple (afterwards the app is gone from Settings → your name → Sign in with Apple, once
+   the key of "Before sending it for review" is set). Then: destination **Any iOS Device (arm64)** → **Product →
+   Archive** → in the Organizer **Distribute App → App Store Connect → Upload** (defaults). The build shows in App Store
+   Connect → TestFlight after about 15 minutes of processing; test it there on a phone too.
+4. **App Store Connect → Apps → + → New App**: platform iOS, name **The Nahwi**, primary language **English (U.K.)**
+   (as The Mantiqi), bundle ID **com.thenahwi.app** (in the list since the App ID exists), SKU **thenahwi-ios**, user
+   access Full. Then fill in, as for The Mantiqi on 19 December 2026:
+   - **App Information**: subtitle from `listing/en.md`; category **Education**, secondary **Reference**; content
+     rights: "Yes, it contains third-party content, and I have the rights" (public-domain prints, licensed photos);
+     age rating questionnaire: user-generated content **yes** (moderated before it appears, with reporting and
+     blocking), every other question no (no violence, mature themes, gambling, contests, or web browsing outside the
+     site); expect 13+, as The Mantiqi got. Add the localizations Dutch, Arabic, Urdu, Turkish, Indonesian, Russian,
+     French (France) (and English (U.S.) and French (Canada) with the same texts if wanted); the App Store has no
+     Persian, so Persian readers see the English page while the app itself is in Persian.
+   - **App Privacy**: privacy policy URL `https://thenahwi.com/<code>/privacy/` in every language; then the data types
+     in "App Privacy" below (they mirror Google Play's Data safety in `store/android/README.md`), and Publish.
+   - **Pricing and Availability**: free; all countries except China mainland (it asks for a security assessment and an
+     AIGC filing), as The Mantiqi.
+   - **Version 1.0** (iOS App → 1.0 Prepare for Submission), in each language: promotional text, description,
+     keywords, support URL and marketing URL from `listing/<code>.md`; screenshots (the "App Previews and Screenshots"
+     tab shows only when the window is wide): `screenshots/iphone-1…7-*.jpg` for the 6.9" iPhone (1320×2868) and
+     `screenshots/ipad-1…7-*.jpg` for the 13" iPad (2064×2752), in the order of their numbers; if App Store Connect
+     offers only a smaller iPhone slot (The Mantiqi's took 1206×2622), make copies of that size on the Mac with
+     `mkdir -p small && sips -z 2622 1206 iphone-*.jpg --out small/`. Copyright: `2026` and the name of the developer
+     account, as on The Mantiqi's page. Build: choose 1.0 (1). Release: automatically after approval.
+   - **App Review Information**: sign-in required: yes; a demo account that the owner makes on thenahwi.com (an email
+     address with a password, so the reviewer can sign in without a code); contact details; the note for App Review
+     below. The DAC7 information under App Compliance, if the account still asks for it (it is the developer
+     account's, so once for both apps).
+5. **Submit** (after the decision on selling): Add for Review → Submit. With purchases (option A or B below) the
+   subscription group and both subscriptions go into the same submission, with a review screenshot each (the App
+   Store window in the app, from TestFlight): Apple reviews the first subscriptions only together with an app version.
+6. **When it is approved**: tell Claude the app's number from its apps.apple.com address. It goes into `appStoreId`
+   in `config/app.ts` and `SITE.apps.appStore` in `config/site.ts`, which turns the "App Store – coming soon" button
+   under every page into Apple's badge, and an entry goes into `config/updates.ts`.
+
+## Before selling in the iPhone app
+
+On the website one subscription opens both sites (decisions 2026-12-19; `docs/accounts-payments.md`, "One
+subscription for both sites"). The iPhone app sells through Apple and RevenueCat instead (`lib/app-store.ts`,
+`components/AppStoreDialog.astro`): it starts selling once RevenueCat's public Apple key is in `revenueCatKey`
+(`config/app.ts`). Until then nothing is sold, the subscribe buttons are hidden in the app, and readers who have full
+access from the website keep it after signing in. Two ways, the owner's choice; **A is recommended**: it keeps "one
+subscription for both" true in the app too and needs no secret in The Nahwi's Vercel.
+
+Both need, in App Store Connect, on The Nahwi's app: **Monetization → Subscriptions**: a group "Full access" with two
+auto-renewable subscriptions, "Yearly" `com.thenahwi.full.yearly` (one year) and "Monthly" `com.thenahwi.full.monthly`
+(one month), with The Mantiqi's prices (the Netherlands as the base: €12.00 a month and €119.99 a year; £10.00 and
+£99.99, $10.00 and $99.99; the other countries as Apple converts them), multiseat purchases allowed (decisions
+2026-11-25), available in the same countries as the app, a review screenshot each. The Paid Apps agreement, the bank
+and tax forms and the Small Business Program belong to the developer account and are done already (The Mantiqi).
+Apple keeps subscription groups per app, so the two apps' subscriptions stay two products whatever is chosen below.
+
+**Option A: The Nahwi's app in The Mantiqi's RevenueCat project** (one subscription for both, as on the web).
+- RevenueCat, project "The Mantiqi" → Apps → **+ New → App Store**: name "The Nahwi", bundle ID `com.thenahwi.app`,
+  the In-App Purchase key that The Mantiqi's app uses (an In-App Purchase key belongs to the developer account, so the
+  same .p8 with its Key ID and Issuer ID serves both apps).
+- Products → add `com.thenahwi.full.yearly` and `com.thenahwi.full.monthly` for that app and attach both to the
+  existing entitlement **`full`**; in the offering **`default`** add them to the packages **Annual** and **Monthly**
+  (a package holds one product per app).
+- API keys → the new app's public Apple key (`appl_…`): give it to Claude for `revenueCatKey` (it is public).
+- Nothing else: The Mantiqi's webhook (`https://themantiqi.com/api/revenuecat/`) already receives every event of the
+  project and writes the licence into The Mantiqi's `public.licences` by the reader's account id, which is the same
+  account on both sites (it filters on the store, not on the product: `themantiqi/api/_revenuecat.js`); The Nahwi reads
+  it through `nahwi.mantiqi_licences()` as it reads Paddle's. RevenueCat gives the entitlement to the same account in
+  both apps. No `REVENUECAT_WEBHOOK_AUTH` or `SUPABASE_SERVICE_ROLE_KEY` in The Nahwi's Vercel, and The Nahwi's own
+  webhook (`api/revenuecat.js`) stays unused.
+- In the repository (Claude, once the key is there): `revenueCatKey`; the "both sites" line in the App Store window as
+  in the web subscribe window (`subscribe.bothSites`); the terms' part "Buying in the iPhone app" as The Mantiqi's;
+  the listing's subscription paragraph with its option-A sentence (`listing/<code>.md`); `npm run check:payments`.
+- Mind: a reader could still subscribe in both apps (two Apple products, paid twice); check in TestFlight what the
+  App Store window shows to an account that already has full access, and hide the subscribe buttons there if needed.
+
+**Option B: a RevenueCat project of The Nahwi's own** (an iPhone purchase opens The Nahwi only).
+- RevenueCat: a new project "The Nahwi" with an App Store app (`com.thenahwi.app`, the same In-App Purchase key), the
+  two products, the entitlement `full`, the offering `default` with Annual and Monthly; the public key for
+  `revenueCatKey`.
+- Integrations → Webhooks: `https://thenahwi.com/api/revenuecat/` (with the slash) and an Authorization header value,
+  a long random string, which also goes into The Nahwi's Vercel as `REVENUECAT_WEBHOOK_AUTH`; and
+  `SUPABASE_SERVICE_ROLE_KEY` back in The Nahwi's Vercel (the webhook writes `nahwi.licences`). Send a test event: the
+  function answers 200 with `kept: false`.
+- Then an iPhone purchase opens The Nahwi only (The Mantiqi does not read `nahwi.licences`), while the website's
+  subscription opens both: the App Store window, the terms and the listing must say so, and the "both sites" line
+  stays out of the app.
+
+## Note for App Review
+
+Paste into App Review Information → Notes, with the demo account filled in. While the app sells nothing:
+
+> The Nahwi teaches classical Arabic grammar (sarf and nahw, morphology and syntax) as traditional madrasas teach it,
+> book by book. The app is the thenahwi.com study portal in a native frame and adds what the website cannot: Sign in
+> with Apple (native), Google sign-in in the system window, daily review reminders as local notifications, haptics,
+> home-screen shortcuts and Universal Links; once installed, the lessons work offline. An account is optional (an
+> email code, a password, Google or Apple) and can be deleted in the app (Account → Delete account); deleting an
+> account that used Sign in with Apple revokes Apple's token. Questions and remarks under the lessons are user
+> content: every message is read by a moderator before it appears; every published message has "Report"; three
+> reports take it off the page; a moderator can block the writer; the terms (linked beside the send button) allow no
+> objectionable content or abuse. Demo account: [email] / [password].
+
+Once the app sells (option A or B), add after "Universal Links": "buying full access through In-App Purchase (any
+full-access button, such as on a locked lesson; monthly and yearly auto-renewable subscriptions, with Restore
+purchases)", and at the end: "A reader who bought full access on the website keeps it after signing in (3.1.3(b));
+the app shows no other way to pay." With option A also: "The same subscription opens our sister app The Mantiqi
+(com.themantiqi.app), with the same account."
+
+## App Privacy (answers, from the privacy page)
+
+They mirror Google Play's Data safety (`store/android/README.md`, "In the Play Console after accounts went on"); check
+them against `/en/privacy/` before publishing. Nothing is used for tracking; nothing is sold or shared with data
+brokers. The account is one account for The Nahwi and The Mantiqi (one Supabase project).
+
+| Apple's type | Linked to the reader | Purpose | What it is |
+| --- | --- | --- | --- |
+| Contact info → Email address | yes | app functionality | the account (code, password, Google or Apple; Apple may hide it) |
+| Contact info → Name | yes | app functionality | the name from Google or Apple, and the name given with a message |
+| User content → Other user content | yes | app functionality | the questions and remarks under the lessons |
+| User content → Customer support | no | customer support | the contact form, sent on by email, not stored on the site |
+| Identifiers → User ID | yes | app functionality | the account's id |
+| Usage data → Product interaction | yes | app functionality | test scores, steps seen, hearts and the madrasa path, kept with the account |
+| Diagnostics → Crash data / Other diagnostic data | no | app functionality | a script error's page, message and browser name |
+
+Add, only when they apply: **Purchases → Purchase history** (yes, app functionality) once the app sells (RevenueCat);
+**Usage data → Product interaction** (not linked, analytics) once Vercel Web Analytics is enabled for the project
+(page views without cookies or IP address). The reminders are made on the phone and send nothing. Without an account
+nothing leaves the phone but the error reports.
+
+## Before sending it for review
+
+- Comments under lessons are content from users (1.2): every published message has "Report", three reports take it
+  off the page, the moderation page blocks a writer, and the terms forbid objectionable content
+  (`docs/study.md`, "Questions and remarks"). The note for App Review says so.
+- Deleting an account that signed in with Apple (5.1.1(v)): in the app the account page asks Apple's sheet once more
+  and `api/apple-revoke.js` revokes Apple's token (ported from The Mantiqi, `docs/accounts-payments.md`). It works once
+  the owner puts **`APPLE_SIGNIN_KEY_ID` and `APPLE_SIGNIN_KEY`** in The Nahwi's Vercel: the Key ID and the text of a
+  Sign in with Apple key that is enabled for `com.thenahwi.app` (until then it answers 503 and the account is deleted
+  all the same). A key serves the primary App ID it was made for and the App IDs grouped with it: either edit the App
+  ID `com.thenahwi.app` → Sign in with Apple → "Group with an existing primary App ID" `com.themantiqi.app` and use
+  The Mantiqi's key, or make a new key (Keys → +, Sign in with Apple, primary App ID `com.thenahwi.app`) and keep its
+  .p8 with the owner. No Supabase secret is needed for it.
+- The app's own texts (`app` in `apps/web/src/i18n/en.json`) follow the site's translation pass.
+
+## What the app adds
 
 | In the app | How |
 | --- | --- |
@@ -11,7 +194,8 @@ do; all of it lives in the site's code (`apps/web/src/lib/app-ios.ts` and friend
 | No Paddle, no gift, no prices pages | `data-app="ios"` on `<html>`, set before paint (`global.css`) |
 | Google sign-in in the system's window | `ios/App/App/WebAuthPlugin.swift` (ASWebAuthenticationSession) → `thenahwi://auth?code=…`; `lib/app-signin.ts` |
 | Sign in with Apple, natively (Face ID) | `@capacitor-community/apple-sign-in` → `signInWithIdToken`; `lib/app-signin.ts` |
-| Full access bought through Apple | RevenueCat (`@revenuecat/purchases-capacitor`), `lib/app-store.ts`, `components/AppStoreDialog.astro`; webhook `api/revenuecat.js` writes the licence |
+| Full access bought through Apple (off until `revenueCatKey` is set: "Before selling in the iPhone app") | RevenueCat (`@revenuecat/purchases-capacitor`), `lib/app-store.ts`, `components/AppStoreDialog.astro`; the licence from RevenueCat's webhook (option A: The Mantiqi's; option B: `api/revenuecat.js` here) |
+| Deleting an account that used Apple also revokes Apple's token (5.1.1(v)) | `revokeAppleInApp` in `lib/app-signin.ts`, `api/apple-revoke.js` |
 | The daily reminder as a notification, with the lessons due that day | `@capacitor/local-notifications`, planned two weeks ahead (`lib/app-rules.js`) |
 | "Your hearts are full again" | the same, at the moment from `heartsFullAt` (`lib/progress.js`) |
 | A tap of the phone on a right or wrong answer | `@capacitor/haptics` |
@@ -21,7 +205,7 @@ do; all of it lives in the site's code (`apps/web/src/lib/app-ios.ts` and friend
 | thenahwi.com links open the app | Universal Links: `apps/web/public/.well-known/apple-app-site-association`, `App.entitlements` |
 | Offline | the site's service worker (allowed in the web view by `WKAppBoundDomains`); `www/offline.html` when there is no copy yet |
 
-Tests: `apps/web/test/app-ios.test.ts`, `app-rules.test.js`, `revenuecat.test.js`, `e2e/app-ios.spec.ts` (a stand-in for
+Tests: `apps/web/test/app-ios.test.ts`, `app-rules.test.js`, `revenuecat.test.js`, `apple-revoke.test.js`, `e2e/app-ios.spec.ts` (a stand-in for
 the native bridge) and part 7 and 8 of `npm run check:payments` (buying through Apple).
 
 ## What is in this folder
@@ -33,7 +217,8 @@ the native bridge) and part 7 and 8 of `npm run check:payments` (buying through 
 | `ios/App/` | the Xcode project (Swift Package Manager, no CocoaPods): `App.xcodeproj`, `App/` with the Swift files, `Info.plist`, `App.entitlements`, the launch screen (`Base.lproj/LaunchScreen.storyboard`) and `Assets.xcassets` (the icon, the launch image and its colour) |
 | `www/` | `offline.html` and a fallback `index.html`; made by `scripts/make-assets.mjs` |
 | `scripts/make-assets.mjs` | writes `www/`; run it from the repository root after a change to the offline text |
-| `screenshots/` | the App Store screenshots: `iphone-*.jpg` (6.9", 1320×2868) and `ipad-*.jpg` (13", 2064×2752), seven each |
+| `listing/<code>.md` | the App Store texts in the eight App Store languages (en, nl, ar, ur, tr, id, ru, fr; the App Store has no Persian): subtitle, promotional text, keywords, description with their lengths, the subscription paragraph for when the app sells, and the URLs |
+| `screenshots/` | the App Store screenshots: `iphone-*.jpg` (6.9", 1320×2868) and `ipad-*.jpg` (13", 2064×2752), seven each, made from the built site by `apps/web/scripts/make-screenshots.mjs` (`npm run build`, then `node apps/web/scripts/make-screenshots.mjs`, which also makes the Android and manifest shots) as a reader some weeks in, opened as in the app (`?source=ios`); made again on 20 December 2026 |
 
 `ios/App/App/public` and `ios/App/App/capacitor.config.json` are made by `npx cap sync ios` and are not in git.
 
@@ -60,74 +245,6 @@ blue; `docs/redesign-atlas.md`, "Apps and icons"):
   colour of the old look.
 - **The offline page** (`www/offline.html`) has the Atlas colours and the header's mark, light and dark.
 
-After a change to the icon or the launch screen the app needs a new build (step 6) and, for readers, a new version in
+After a change to the icon or the launch screen the app needs a new build (the checklist above, steps 2 and 3) and, for readers, a new version in
 the App Store. iOS keeps a copy of the launch screen: on a test phone delete the app and install it again (or restart
 the phone) to see a new one.
-
-## The steps (owner)
-
-What only the owner can do (accounts, keys, the Mac, paying) is marked; the rest is in the repository.
-
-1. **The Mac.** Capacitor 8 needs Xcode 26 or later: on macOS Sequoia 15.6 or later, Xcode 26.3 from
-   developer.apple.com/download/all; on macOS Tahoe 26.6 or later, the newest Xcode from the App Store. Node 22 or later.
-2. **Apple Developer → Certificates, IDs & Profiles → Identifiers → `com.thenahwi.app`** (owner): tick **Associated
-   Domains** (Sign in with Apple is on already; In-App Purchase is on by default). With automatic signing Xcode does this
-   too.
-3. **Supabase → Authentication** (owner; The Mantiqi's project, shared, decisions 2026-12-18):
-   - URL Configuration → Redirect URLs: `thenahwi://auth` (without it Google's sign-in in the app never returns; added
-     on 18 December 2026);
-   - Sign In / Providers → Apple → Client IDs: add `com.thenahwi.app` at the end, after The Mantiqi's own ids (it lets
-     Supabase accept Apple's token from the app); never replace or reorder The Mantiqi's, whose Services ID must stay
-     first for its website.
-4. **App Store Connect** (owner): Apps → New App: iOS, name "The Nahwi", primary language English, bundle ID
-   `com.thenahwi.app`, SKU `thenahwi-ios`. Then:
-   - Business → Agreements: the Paid Apps agreement, with the bank account and the tax forms;
-   - the App Store Small Business Program (15% instead of 30%);
-   - Monetization → Subscriptions: the group "Full access" with two **auto-renewable** subscriptions, "Yearly"
-     (`com.thenahwi.full.yearly`, one year) and "Monthly" (`com.thenahwi.full.monthly`, one month), made on
-     25 November 2026 with their English names and prices: £199.99 and £19.99 as the base in the UK (Apple has no
-     £200.00 or £20.00 price point; the site's prices are £200 and £20 there, €240 and €24 in the euro), the other
-     countries as Apple converts them (€229.99 and €22.99 in the euro). Multiseat purchases stay allowed, sold in the
-     App Store, Apple Business and Apple School Manager (`docs/accounts-payments.md`, "Seats"). Still to set: the
-     availability, and a review screenshot each;
-   - Users and Access → Integrations → In-App Purchase: generate a key (.p8) for RevenueCat. It stays with the owner.
-5. **RevenueCat** (owner; free up to $2,500 of revenue a month): a project "The Nahwi" with an App Store app
-   (bundle ID, the In-App Purchase key with its Key ID and Issuer ID); import the two products; an entitlement **`full`**
-   attached to both; the offering **`default`** with the packages Annual and Monthly. Then:
-   - API keys → the Apple public key (`appl_…`): this one is public; it goes in `apps/web/src/config/app.ts`
-     (`revenueCatKey`), which turns buying in the app on;
-   - Integrations → Webhooks: URL `https://thenahwi.com/api/revenuecat/` (with the slash), and an Authorization header
-     value: a long random string, which also goes in Vercel as `REVENUECAT_WEBHOOK_AUTH` (owner; never in the
-     repository or a chat). Send a test event: the function answers 200 with `kept: false`.
-6. **Build and run** (owner, on the Mac):
-
-   ```sh
-   cd store/ios
-   npm install
-   npx cap sync ios
-   npx cap open ios
-   ```
-
-   In Xcode: the App target → Signing & Capabilities → Team: the owner's team, "Automatically manage signing". Run it on
-   an iPhone (cable) or a simulator. To send a build to TestFlight: Product → Archive → Distribute App → App Store
-   Connect. Raise the build number (General → Build) for every upload.
-7. **Test on a phone** (TestFlight): the start in the reader's language; signing in with a code, a password, Google and
-   Apple (also "Hide My Email"); the reminder and the hearts note; a purchase and "Restore purchases" with a sandbox
-   account (TestFlight purchases are free), and a seat assigned in the sandbox (Apple's "Testing multiseat
-  subscriptions") giving that person access; a thenahwi.com link from Notes opening the app; flight mode after the first
-   start (the course opens offline).
-8. **The listing** (to come, as for Android in `store/android/`): name, subtitle, description and keywords in nine
-   languages, the App Privacy answers (from the privacy page, with RevenueCat for purchases), age rating, and for App
-   Review a test account and a note on where full access is bought. The screenshots are ready in `screenshots/`: seven
-   for a 6.9" iPhone (1320×2868) and seven for a 13" iPad (2064×2752), as a reader some weeks in, opened as in the app
-   (`?source=ios`). They are made from the built site by `apps/web/scripts/make-screenshots.mjs` (with the store
-   screenshots for Android and the manifest's: `node apps/web/scripts/make-screenshots.mjs` after `npm run build`);
-   make them again after a visible change to those pages.
-
-## Before sending it for review
-
-- Comments under lessons are content from users: Apple (1.2) asks for a way to report a comment and to block abuse; a
-  "report this" button is still to be built.
-- Deleting an account that signed in with Apple should also revoke Apple's token (5.1.1(v)); the account page deletes
-  the account but does not yet tell Apple.
-- The app's texts (`app` in `apps/web/src/i18n/en.json`) are in English only until the translation pass.

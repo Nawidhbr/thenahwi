@@ -73,7 +73,39 @@ export async function nonce(): Promise<{ raw: string; hashed: string }> {
   return { raw, hashed: Array.from(digest, (b) => b.toString(16).padStart(2, "0")).join("") };
 }
 
-type AppleAnswer = { response: { identityToken: string; givenName: string | null; familyName: string | null } };
+type AppleAnswer = { response: { identityToken: string; authorizationCode?: string; givenName: string | null; familyName: string | null } };
+
+/** Whether an account signed in with Apple (at any time: it may have Google or email too). */
+export function usesApple(user: { app_metadata?: { provider?: string; providers?: string[] }; identities?: { provider?: string }[] } | null | undefined): boolean {
+  if (!user) return false;
+  return user.app_metadata?.provider === "apple" || !!user.app_metadata?.providers?.includes("apple") || !!user.identities?.some((i) => i.provider === "apple");
+}
+
+/**
+ * Before an account that signed in with Apple is deleted in the app: Apple's sheet once more, for a fresh code that
+ * the server trades for Apple's token and revokes (App Review 5.1.1(v); api/apple-revoke.js). Never throws: the
+ * account is deleted whatever happens here; a reader who closes the sheet can remove the app in Apple's settings.
+ */
+export async function revokeAppleInApp(accessToken: string): Promise<"revoked" | "closed" | "failed"> {
+  let code: string | undefined;
+  try {
+    const { response } = await call<AppleAnswer>("SignInWithApple", "authorize", { clientId: IOS_APP.bundleId, redirectURI: location.origin + "/", scopes: "" });
+    code = response?.authorizationCode;
+  } catch (e) {
+    return closedByReader(e) ? "closed" : "failed";
+  }
+  if (!code) return "failed";
+  try {
+    const r = await fetch("/api/apple-revoke/", {
+      method: "POST",
+      headers: { authorization: `Bearer ${accessToken}`, "content-type": "application/json" },
+      body: JSON.stringify({ code }),
+    });
+    return r.ok ? "revoked" : "failed";
+  } catch {
+    return "failed";
+  }
+}
 
 async function appleInApp(supabase: AuthClient) {
   const n = await nonce();

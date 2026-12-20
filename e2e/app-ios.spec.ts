@@ -137,8 +137,8 @@ test("closing the sign-in window is no error", async ({ page }) => {
 });
 
 // The site's side of the native flow only: Supabase is answered here. For real, Supabase accepts Apple's token for the
-// app only once com.thenahwi.app is among the Apple provider's Client IDs (docs/setup-new-site.md, step 11), which is
-// still to do before the iPhone app ships; the website's Apple sign-in (on since 19 December 2026) does not need it.
+// app because com.thenahwi.app is among the shared project's Apple provider's Client IDs, after The Mantiqi's own
+// (added on 20 December 2026; docs/setup-new-site.md, step 11).
 test("in the app, Apple signs in natively and Supabase checks Apple's token with the nonce", async ({ page }) => {
   test.skip(!/export const APPLE_SIGN_IN = true/.test(readFileSync(new URL("../apps/web/src/config/site.ts", import.meta.url), "utf8")), "Sign in with Apple is off (config/site.ts)");
   const seen = await fakeSupabase(page);
@@ -170,4 +170,60 @@ test("in the app each answer taps the phone, and a test plans the hearts note", 
   const note = (await calls(page)).filter((c) => c.plugin === "LocalNotifications" && c.method === "schedule").at(-1);
   const at = Date.parse(String((note?.options.notifications as { schedule: { at: string } }[])[0].schedule.at));
   expect(at - Date.now()).toBeGreaterThan(110 * 60 * 1000);
+});
+
+// Deleting an account in the app (App Review 5.1.1(v); api/apple-revoke.js, ported from The Mantiqi).
+test("deleting an account that signed in with Apple asks Apple once more and revokes its token first", async ({ page }) => {
+  const appleUser = { ...user, app_metadata: { provider: "apple", providers: ["apple"] }, identities: [{ provider: "apple", id: "001234.abc", identity_data: { sub: "001234.abc" } }] };
+  const order: string[] = [];
+  await page.route(`${SUPABASE}/**`, async (route: Route) => {
+    const req = route.request();
+    const url = new URL(req.url());
+    const miss = wrongSchema(req);
+    if (miss) { schemaMisses.push(miss); return route.fulfill(schemaRefusal(miss)); }
+    if (url.pathname === "/rest/v1/rpc/delete_my_account") order.push("delete");
+    const json = (data: unknown) => route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(data) });
+    if (url.pathname === "/auth/v1/user") return json(appleUser);
+    if (url.pathname === "/rest/v1/profiles") return json([{ madrasa: null }]);
+    if (url.pathname === "/rest/v1/rpc/delete_my_account") return json(null);
+    return json([]);
+  });
+  let revoke: { auth: string | null; body: unknown } | null = null;
+  await page.route("**/api/apple-revoke/", async (route: Route) => {
+    order.push("revoke");
+    revoke = { auth: route.request().headers().authorization ?? null, body: route.request().postDataJSON() };
+    return route.fulfill({ status: 200, contentType: "application/json", body: '{"ok":true}' });
+  });
+  await bridge(page, { "SignInWithApple.authorize": { response: { identityToken: "x.y.z", authorizationCode: "fresh-code", givenName: null, familyName: null } } });
+  await page.addInitScript((s) => {
+    if (sessionStorage.getItem("seeded")) return;
+    localStorage.setItem("nahwi-auth", JSON.stringify(s));
+    sessionStorage.setItem("seeded", "1");
+  }, { ...session(), user: appleUser });
+  await page.goto("/en/account/");
+  await expect(page.locator("html")).toHaveAttribute("data-signed-in", "", { timeout: 10000 });
+  await page.locator("[data-delete]").click();
+  await page.locator("[data-delete-yes]").click();
+  await expect.poll(() => order).toEqual(["revoke", "delete"]);
+  expect(revoke).toEqual({ auth: "Bearer test-access", body: { code: "fresh-code" } });
+  expect((await calls(page)).filter((c) => c.plugin === "SignInWithApple").at(-1)?.options.clientId).toBe("com.thenahwi.app");
+});
+
+test("an account without Apple is deleted in the app without asking Apple", async ({ page }) => {
+  await fakeSupabase(page);
+  let asked = false;
+  await page.route("**/api/apple-revoke/", (route: Route) => { asked = true; return route.fulfill({ status: 200, body: "{}" }); });
+  await bridge(page);
+  await page.addInitScript((s) => {
+    if (sessionStorage.getItem("seeded")) return;
+    localStorage.setItem("nahwi-auth", JSON.stringify(s));
+    sessionStorage.setItem("seeded", "1");
+  }, session());
+  await page.goto("/en/account/");
+  await expect(page.locator("html")).toHaveAttribute("data-signed-in", "", { timeout: 10000 });
+  await page.locator("[data-delete]").click();
+  await page.locator("[data-delete-yes]").click();
+  await expect(page.locator("[data-delete]")).toBeHidden();
+  expect(asked).toBe(false);
+  expect((await calls(page)).some((c) => c.plugin === "SignInWithApple")).toBe(false);
 });
