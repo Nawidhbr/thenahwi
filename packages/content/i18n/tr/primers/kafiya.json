@@ -1,0 +1,2451 @@
+{
+  "title": "Kafiye",
+  "summary": "Kafiye, “yeterli olan”, İbnü'l-Hacib'in (ö. 646/1249) kısa nahiv kitabıdır; asırlarca Osmanlı ve Hint medresesinin ileri nahvi olmuş, Birgivi'nin İzhar'ından ya da Hidayetü'n-nahv'den sonra okunmuş, sonra Molla Cami'nin şerhi el-Fevaidü'z-Ziyaiyye ile yeniden okunmuştur. En az sözle tarif eder, taksim eder ve şart koyar: kelime ve kelam; isim, i'rabı ve gayr-i munsarif, merfu, mansub ve mecrur isimler, tevabi' ve mebni isim; fiil; ve harf. Dersler 1302/1885 İstanbul baskısını takip eder ve siteye kısım kısım gelir: ilk on dokuzu girişi, ismin i'rabını ve gayr-i munsarifi (s. 2–5) kapsar; kitabın geri kalanı hazırlanıyor.",
+  "parts": {
+    "introduction": "Kelime ve kelam",
+    "muarab": "Mu'reb isim ve i'rabı",
+    "ghayr-munsarif": "Gayr-i munsarif",
+    "marfuat": "Merfu isimler",
+    "mansubat": "Mansub isimler",
+    "majrurat": "Mecrur isim",
+    "followers": "Tevabi'",
+    "mabni": "Mebni isim",
+    "noun-rules": "Ma'rife ve nekire, sayı, cinsiyet ve müştak isimler",
+    "verb": "Fiil",
+    "particle": "Harf"
+  },
+  "lessons": {
+    "1": {
+      "title": "Kelime ve üç kısmı",
+      "body": [
+        "İbnü'l-Hacib mukaddimesiz başlar: ilk sözleri kelimenin tarifidir. “Kelime, tek bir ma'na için vaz' edilmiş bir lafızdır.” Tarifin her parçası bir şeyi dışarıda bırakır. Lafız: harflerden oluşan ağız sesi; bu yüzden bir işaret ya da yazılmış bir satır kelime değildir. Vaz' edilmiş (vudı'a): ma'nasını Arapların uzlaşmasıyla almış; bu yüzden deyz gibi, tersten okunmuş Zeyd gibi, ma'nasız bir ses kelime değildir. Tek bir ma'na için (li-ma'nen müfredin): bu yüzden ğulamü Zeydin “Zeyd'in kölesi” gibi bir mürekkeb, iki ma'na için iki kelime, tek bir kelime değildir.",
+        "Sonra taksim: kelime “ya isimdir ya fiildir ya harftir”. Kitap bu üçünü ezberlenecek bir liste olarak bırakmaz; dördüncüsünün olamayacağını gösterir. Kelime ya kendi başına bir ma'naya delalet eder ya etmez: etmezse harftir. Ederse, o ma'na ya üç zamandan biriyle, mazi, hal ve istikballe, birleşir ya birleşmez: birleşmezse isimdir; birleşirse fiildir. Her soru evet ya da hayırla cevaplanır, bu yüzden hiçbir şey dışarıda kalamaz; şarihler buna hasrın vechi (vech-i hasr) der.",
+        "“Kendi başına bir ma'na” (fi nefsiha), başka bir kelime onu tamamlamadan, yalnız kelimeden anlaşılan ma'nadır. Raculün “bir adam” ve darabe “vurdu” ma'nalarını kendi başlarına verir. Min “-den” bir şeyin başlangıcı demektir, ama hangi başlangıç olduğu ancak ardından başka bir kelime gelince anlaşılır: mine'l-Basrati “Basra'dan”. Ma'nası başka bir şeydedir ve bu, harfin alametidir.",
+        "Son cümle kolayca gözden kaçar: “bununla her birinin tarifi bilinmiş olur.” Taksim üç tarifi zaten içinde taşır. Harf, kendi başına olmayan bir ma'naya delalet eden kelimedir; isim, kendi başına bir ma'naya delalet eden ve bir zamanla birleşmeyen kelime; fiil, kendi başına bir ma'naya delalet eden ve zamanlardan biriyle birleşen kelime. Kitap her birini kendi kısmının başında tekrar eder (isim iki ders sonra) ve her defasında bu taksimden çıkarılmıştır; bu yüzden sözlerini tam olarak öğrenin."
+      ],
+      "terms": [
+        "lafız: harflerden oluşan ağız sesi",
+        "vaz': Arapların bir kelimeyi ma'nasına tayin etmesi",
+        "tek bir ma'na, mürekkebin ma'nası değil",
+        "kendi başına bir ma'na, yalnız kelimeden anlaşılan",
+        "üç zaman: mazi, hal ve istikbal"
+      ],
+      "examples": [
+        "isim: kendi başına bir ma'na, zamansız",
+        "fiil: kendi başına bir ma'na, mazi ile birleşmiş",
+        "min: ma'nası, başlangıç, ancak el-Basra ile görünür"
+      ],
+      "diagram": {
+        "caption": "Kelimenin üç kısım olduğunu ispat eden taksim (s. 2)",
+        "labels": {
+          "The word": "Kelime",
+          "no meaning in itself": "kendi başına ma'na yok",
+          "a meaning in itself": "kendi başına bir ma'na",
+          "joined with a time": "bir zamanla birleşmiş",
+          "not joined with a time": "zamanla birleşmemiş"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Kelimenin tarifinin üç parçasını ve her birinin neyi dışarıda bıraktığını söyleyin.",
+          "answer": "Lafız, işaret ya da yazı gibi ağız sesi olmayanı dışarıda bırakır. Vaz' edilmiş (vudı'a), deyz gibi ma'nasız sesi dışarıda bırakır. Tek bir ma'na için (li-ma'nen müfredin), ğulamü Zeydin gibi mürekkebi dışarıda bırakır."
+        },
+        {
+          "prompt": "Kitabın iki sorusunu sorarak her kelimeyi ayırın: kitabün, yektübü, ala, emsi.",
+          "answer": "Kitabün “bir kitap”: kendi başına bir ma'na, zaman yok: isim. Yektübü “yazıyor”: kendi başına bir ma'na, hal ya da istikballe birleşmiş: fiil. Ala “üzerinde”: ma'nası ancak ardından gelenle görünür: harf. Emsi “dün”: ma'nası bizzat bir zamandır, zamanla birleşmiş bir olay değil; bu yüzden isimdir."
+        },
+        {
+          "prompt": "Kelimenin neden dördüncü bir kısmı olamaz?",
+          "answer": "Çünkü taksim evet ve hayırla ilerler: kendi başına bir ma'na ya var ya yok; bir zamanla ya birleşmiş ya değil. Her kelime her soruya şu ya da bu şekilde cevap verir, bu yüzden her kelime ya harftir ya isimdir ya fiildir."
+        },
+        {
+          "prompt": "Ğulamü Zeydin neden tek bir kelime değildir?",
+          "answer": "Ma'nası tek değildir: ğulamü köle demektir, Zeydin de Zeyd. Lafzın her parçası ma'nanın bir parçasına işaret eder, bu yüzden iki kelimeden bir mürekkebdir."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Kitabın tarifinde “lafız” neyi dışarıda bırakır?",
+          "options": [
+            "ma'nasız bir sesi",
+            "bir işareti ya da yazılmış bir satırı",
+            "mürekkebi",
+            "harfi"
+          ],
+          "explanation": "Kelime harflerden oluşan bir ağız sesidir; söylenmeyen kelime değildir."
+        },
+        {
+          "prompt": "Tarifin hangi parçası deyz gibi ma'nasız bir sesi dışarıda bırakır?",
+          "options": [
+            "lafız",
+            "müfred, tek",
+            "vudı'a, vaz' edilmiş",
+            "fi nefsiha, kendi başına"
+          ],
+          "explanation": "Kelime Araplar tarafından bir ma'na için vaz' edilmiş olmalıdır; deyz hiç öyle olmamıştır."
+        },
+        {
+          "prompt": "Ğulamü Zeydin tek bir kelime değildir, çünkü…",
+          "options": [
+            "ma'nası yoktur",
+            "lafız değildir",
+            "bir harf içerir",
+            "ma'nası tek değildir"
+          ],
+          "explanation": "İki ma'na için iki kelime: köle ve Zeyd."
+        },
+        {
+          "prompt": "Kendi başına bir ma'naya delalet etmeyen kelime…",
+          "options": [
+            "harftir",
+            "isimdir",
+            "fiildir",
+            "kelamdır"
+          ],
+          "explanation": "Taksimin ilk sorusu: kendi başına ma'na yok, harf."
+        },
+        {
+          "prompt": "Kendi başına bir ma'nası olan ve üç zamandan biriyle birleşen kelime…",
+          "options": [
+            "isimdir",
+            "fiildir",
+            "harftir",
+            "mürekkebdir"
+          ],
+          "explanation": "Fiil: ma'nası, bir olay, bir zamanla gelir."
+        },
+        {
+          "prompt": "Taksim neden dördüncü bir kısma yer bırakmaz?",
+          "options": [
+            "Sibeveyh yalnız üç saymıştır",
+            "kitap bunu delilsiz söyler",
+            "içindeki her soru evet ya da hayırla cevaplanır",
+            "Arapçada üç hal vardır"
+          ],
+          "explanation": "Evet ve hayırla yapılan bir taksim dışarıda hiçbir şey bırakmaz."
+        },
+        {
+          "prompt": "“Bununla her birinin tarifi bilinmiş olur” ne demektir?",
+          "options": [
+            "tarifler kitabın sonunda gelir",
+            "üçü tarife muhtaç değildir",
+            "tarifler hocaya bırakılmıştır",
+            "tarifler taksimden çıkar"
+          ],
+          "explanation": "Taksimin her kolu bir kısmın tarifidir."
+        }
+      ],
+      "text": [
+        "Kelime, tek bir ma'na için vaz' edilmiş bir lafızdır. İsim, fiil ve harftir; çünkü ya kendi başına bir ma'naya delalet eder ya etmez. İkincisi harftir. Birincisi ya üç zamandan biriyle birleşir ya birleşmez: ikincisi isim, birincisi fiildir. Bununla her birinin tarifi bilinmiş olur."
+      ]
+    },
+    "2": {
+      "title": "Kelam: isnadla iki kelime",
+      "body": [
+        "“Kelam, isnadla iki kelimeyi içine alandır.” İki kelime en azıdır: tek bir kelime, ne kadar ma'na taşırsa taşısın, kelam değildir. Ama iki kelime de yetmez. İsnadla, birinin diğerine söylenen ve hakkında söylenen olarak nispet edilmesiyle bağlanmaları gerekir; öyle ki dinleyen tam bir fayda elde etsin ve ardından susmak yerinde olsun. Zeydün kaimün “Zeyd ayaktadır” kelamdır. Ğulamü Zeydin “Zeyd'in kölesi” ve raculün alimün “alim bir adam” ikişer kelimedir, izafetle ve vasıfla bağlanmışlardır, ama hiçbir şey söylenmemiştir ve dinleyen devamını bekler.",
+        "İbn Acurrum kelamı mürekkeb ve müfid (bir ma'na ifade eden) bir lafız diye tarif eder. İbnü'l-Hacib tarifine müfid koymaz: onun kullandığı anlamda isnad zaten tam bir ma'na veren nispettir, ve onun sırasını takip eden Hidayetü'n-nahv onu tam böyle açıklar. İşte Kafiye'nin üslubunun ilk alameti: tarifteki her söz önemlidir ve hiçbir şey iki defa söylenmez.",
+        "“Bu ancak iki isimde ya da bir isim ile bir fiilde olur.” Sebebi kelimenin kısımlarındadır. İsnadın iki tarafa ihtiyacı vardır: müsned (söylenen) ve müsnedün ileyh (hakkında söylenen). İsim her iki taraf olabilir: Zeydün kaimün'de Zeydün hakkında haber verilir, kaimün de onun hakkında söylenir. Fiil yalnız müsned olabilir: kame Zeydün “Zeyd kalktı”da kame Zeyd hakkında söylenir. Harf ikisi de olamaz. Bu yüzden iki isim kelam olur (cümle-i ismiyye), bir fiil ile bir isim kelam olur (cümle-i fi'liyye), başka hiçbir şey olmaz: ne iki fiil, ne bir fiil ile bir harf, ne bir isim ile bir harf.",
+        "Medrese kaideyi ya Zeydü “ey Zeyd!” ile sınar: bir harf ve bir isim, yine de tam bir söz. Cevap şudur: ya, bir fiilin, ed'u “çağırıyorum”un yerini tutar; kelam aslında failiyle bir fiildir, Zeyd de çağrılandır. Kaide yerinde durur ve nida mansub isimler arasında yeniden gelir."
+      ],
+      "terms": [
+        "kelam: isnadla birleşmiş iki kelime",
+        "isnad: ma'na tam olacak şekilde bir kelimeyi diğerine nispet etmek",
+        "bir şey hakkında söylenen",
+        "hakkında bir şey söylenen"
+      ],
+      "examples": [
+        "iki kelime, ama isnad yok: kelam değil",
+        "iki isim: kelam, cümle-i ismiyye",
+        "bir fiil ve bir isim: kelam, cümle-i fi'liyye",
+        "ya, ed'u “çağırıyorum” yerine geçer: bir fiil ve bir isim"
+      ],
+      "diagram": {
+        "caption": "Kelamı ne meydana getirebilir (s. 2)",
+        "labels": {
+          "Two words": "İki kelime",
+          "Example": "Örnek",
+          "Speech?": "Kelam mı?",
+          "noun and noun": "isim ve isim",
+          "yes: nominal": "evet: ismiyye",
+          "verb and noun": "fiil ve isim",
+          "yes: verbal": "evet: fi'liyye",
+          "noun and noun by iḍāfa": "izafetle isim ve isim",
+          "no: no isnād": "hayır: isnad yok",
+          "particle and noun": "harf ve isim",
+          "verb and verb": "fiil ve fiil",
+          "no: nothing to tell of": "hayır: haber verilecek yok"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Bunlardan hangisi kelamdır, neden ya da neden değil? kame Zeydün; kitabü Zeydin; Allahü ekberu; fi'l-mescidi.",
+          "answer": "Kame Zeydün: kelam, bir isim hakkında söylenmiş bir fiil. Kitabü Zeydin: kelam değil, hiçbir şey söylenmeden izafetle bağlanmış iki isim. Allahü ekberu: kelam, iki isim, ekberu Allahü hakkında söylenmiş. Fi'l-mescidi: kelam değil, isnadsız bir harf ve bir isim."
+        },
+        {
+          "prompt": "Fiil neden müsnedün ileyh olamaz?",
+          "answer": "Çünkü fiil her zaman bir şey hakkında söylenendir: kame, Zeyd hakkında kalktığını söyler. Hakkında bir şey söylenen ancak isim olabilir."
+        },
+        {
+          "prompt": "Ya Zeydü'yü kaidenin ışığında açıklayın.",
+          "answer": "Kelam olamayan bir harf ve bir isim gibi görünür; ama ya, ed'u “çağırıyorum” fiilinin yerini tutar, bu yüzden failiyle bir fiildir ve Zeyd çağrılandır."
+        },
+        {
+          "prompt": "“İsnadla” sözü “iki kelime”ye ne ekler?",
+          "answer": "İkisinin söylenen ve hakkında söylenen olarak birbirine nispet edildiğini, öyle ki dinleyenin tam bir fayda elde ettiğini. Başka bir şekilde, izafetle ya da vasıfla bağlanmış iki kelime kelam değildir."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Kelamın içerebileceği en az şey…",
+          "options": [
+            "bir kelime",
+            "iki kelime",
+            "üç kelime",
+            "bir fiil"
+          ],
+          "explanation": "“İsnadla iki kelimeyi içine alan.”"
+        },
+        {
+          "prompt": "Kelamın iki kelimesini ne bağlar?",
+          "options": [
+            "izafet",
+            "vasıf",
+            "bir harf",
+            "isnad"
+          ],
+          "explanation": "İsnad olmadan iki kelime hiçbir şey söylemez."
+        },
+        {
+          "prompt": "Ğulamü Zeydin kelam değildir, çünkü…",
+          "options": [
+            "isnad yoktur",
+            "yalnız bir kelimesi vardır",
+            "bir harfi vardır",
+            "ismi yoktur"
+          ],
+          "explanation": "İzafetle bağlanmış iki isim: hiçbir şey hakkında bir şey söylenmez."
+        },
+        {
+          "prompt": "Hangi ikili kelam olabilir?",
+          "options": [
+            "iki fiil",
+            "bir fiil ve bir harf",
+            "bir fiil ve bir isim",
+            "bir harf ve bir isim"
+          ],
+          "explanation": "Fiil isim hakkında söylenir: kame Zeydün."
+        },
+        {
+          "prompt": "Hangi kelime kısmı hem söylenen hem de hakkında söylenen olabilir?",
+          "options": [
+            "isim",
+            "fiil",
+            "harf",
+            "hiçbiri"
+          ],
+          "explanation": "Zeydün hakkında haber verilir; kaimün onun hakkında söylenir."
+        },
+        {
+          "prompt": "Ya Zeydü'de ya harfi neyin yerini tutar?",
+          "options": [
+            "bir ismin",
+            "ed'u “çağırıyorum” fiilinin",
+            "bir zamirin",
+            "harf-i tarifin"
+          ],
+          "explanation": "Bu yüzden kaide bozulmaz: bir fiil ve bir isim."
+        },
+        {
+          "prompt": "İbnü'l-Hacib tarifine neden “müfid” eklemez?",
+          "options": [
+            "kelamın tam olması gerekmez",
+            "müfid bir sarf terimidir",
+            "onu hocaya bırakır",
+            "isnad zaten tam ma'nalı bir nispet demektir"
+          ],
+          "explanation": "Kafiye'de hiçbir şey iki defa söylenmez."
+        }
+      ],
+      "text": [
+        "Kelam, isnadla iki kelimeyi içine alandır; bu da ancak iki isimde ya da bir isim ile bir fiilde olur."
+      ]
+    },
+    "3": {
+      "title": "İsim ve hassaları",
+      "body": [
+        "İsim “kendi başına bir ma'naya delalet eden, üç zamandan biriyle birleşmeyen”dir: birinci dersin taksiminin verdiği tarif. Raculün “bir adam”, ilmün “ilim” ve Zeydün ma'nalarını kendi başlarına verir ve hiçbiri bir zaman bildirmez.",
+        "Sonra hassaları, isimde bulunup başka hiçbir kelime kısmında bulunmayan alametler: “lamın girmesi”, harf-i tarif, er-raculü “adam” gibi; “cer”, bi-Zeydin “Zeyd ile”deki Zeydin gibi; “tenvin”, Zeydün'ün -n'si; “ona isnad”, hakkında bir şey söylenen olmak, Zeydün kaimün'deki Zeydün gibi; ve “izafet”, ğulamü Zeydin'deki ğulamü gibi. İzafet burada ismin muzaf olması demektir, çünkü ikinci terim mecrurdur ve cer zaten listededir.",
+        "“Hassalarındandır” (ve min havassıhi): bir kısmı, hepsi değil. Tesniye, cem', tasğir ve nida da ismin hassalarıdır. Bir hassa yalnız bir yönde işler: bulunduğu yerde kelime isimdir; bulunmadığı yerde kelime yine isim olabilir. Hüve “o” ve haza “bu” ne el- ne tenvin alır, ve isimdirler.",
+        "Ona isnad beşin içinde en uzağa varandır, çünkü ismin ne olduğundan çıkar: hakkında bir şey söylenen ancak isim olabilir (ikinci ders). Diğer alametlerin hiçbirini almayan bir kelime, hakkında bir şey söylendiğinde yine isim olduğunu gösterir, ene kaimün “ben ayaktayım”daki ene “ben” gibi."
+      ],
+      "terms": [
+        "ismin hassaları, başka hiçbir kelime kısmında bulunmayan",
+        "ta'rif lamı, harf-i tarif el-",
+        "tenvin: son harekeden sonraki -n",
+        "ona isnad: hakkında bir şey söylenen olmak",
+        "izafetin birinci terimi"
+      ],
+      "examples": [
+        "ta'rif lamı",
+        "cer, tenvinle",
+        "izafet: ğulamü muzaftır",
+        "el- ve tenvin almayan, hakkında haber verilen bir zamir"
+      ],
+      "diagram": {
+        "caption": "Kitapta ismin hassaları (s. 2)",
+        "labels": {
+          "Property": "Hassa",
+          "Arabic": "Arapça",
+          "Example": "Örnek",
+          "the lām": "lam",
+          "jarr": "cer",
+          "tanwīn": "tenvin",
+          "predication to it": "ona isnad",
+          "iḍāfa": "izafet"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Her kelimenin isim olduğunu gösteren hassayı söyleyin: el-kitabü; kitabün; fi beytin'deki beytin; babü'd-dari'deki babü.",
+          "answer": "El-kitabü: lam. Kitabün: tenvin. Beytin: cer (ve tenvin). Babü: izafet, muzaftır; ed-dari lamı ve ceri gösterir."
+        },
+        {
+          "prompt": "Hüve ne el- ne tenvin alır. İsim olduğunu nereden biliyoruz?",
+          "answer": "Hakkında bir şey söylenebilir, hüve kaimün “o ayaktadır” gibi: ona isnad ismin hassasıdır, diğer alametlerin yokluğu ise hiçbir şey ispat etmez."
+        },
+        {
+          "prompt": "Kitap neden “hassaları şunlardır” değil de “hassalarındandır” der?",
+          "answer": "Çünkü liste tam değildir: tesniye, cem', tasğir ve nida da ismin hassalarıdır."
+        },
+        {
+          "prompt": "İzafetin ikinci terimi olmak neden ayrı bir hassa olarak sayılmaz?",
+          "answer": "Çünkü ikinci terim mecrurdur ve cer zaten listededir; izafet burada ismin birinci terim olması demektir."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "İsim fiilden şu yönden ayrılır: ma'nası…",
+          "options": [
+            "kendi başına değildir",
+            "bir zamanla birleşmiştir",
+            "bir zamanla birleşmemiştir",
+            "her zaman ma'rifedir"
+          ],
+          "explanation": "Kendi başına bir ma'na, zamansız."
+        },
+        {
+          "prompt": "Kitabın saydığı hassalardan hangisi değildir?",
+          "options": [
+            "tenvin",
+            "cer",
+            "lam",
+            "sakin te"
+          ],
+          "explanation": "Darabet'teki gibi sakin te fiilin alametidir."
+        },
+        {
+          "prompt": "Ğulamü Zeydin'de izafet hassası kime aittir?",
+          "options": [
+            "ğulamü, birinci terim",
+            "Zeydin, ikinci terim",
+            "ikisine",
+            "hiçbirine"
+          ],
+          "explanation": "Zeydin ceri gösterir; ğulamü izafeti."
+        },
+        {
+          "prompt": "Hüve ne el- ne tenvin alır. O…",
+          "options": [
+            "harftir",
+            "isimdir",
+            "fiildir",
+            "kelime değildir"
+          ],
+          "explanation": "Hakkında bir şey söylenebilir: hüve kaimün."
+        },
+        {
+          "prompt": "İsmin bir hassası şunu gösterir:",
+          "options": [
+            "her isim onu alır",
+            "bulunmadığı yerde kelime isim değildir",
+            "bulunduğu yerde kelime isimdir",
+            "isim mu'rebdir"
+          ],
+          "explanation": "Hassa bulunduğu yerde ispat eder; yokluğu hiçbir şey ispat etmez."
+        },
+        {
+          "prompt": "“Ve min havassıhi” bize listenin… olduğunu söyler.",
+          "options": [
+            "tam",
+            "hassaların bir kısmı",
+            "fiil için",
+            "yalnız alemler için"
+          ],
+          "explanation": "Min: bir kısmı."
+        },
+        {
+          "prompt": "Zeydün kaimün'de Zeydün hangi hassayı gösterir?",
+          "options": [
+            "izafet",
+            "lam",
+            "cer",
+            "ona isnad"
+          ],
+          "explanation": "Onun hakkında bir şey, kaimün, söylenir."
+        }
+      ],
+      "text": [
+        "İsim, kendi başına bir ma'naya delalet eden ve üç zamandan biriyle birleşmeyendir. Hassalarından lamın [ta'rif lamının] girmesi, cer, tenvin, ona isnad ve izafettir."
+      ]
+    },
+    "4": {
+      "title": "Mu'reb ve mebni: mu'reb ismin hükmü",
+      "body": [
+        "“O, mu'reb ve mebnidir”: isim ya mu'rebdir, sonu değişir, ya mebnidir, sonu sabit kalır. Kitap burada mu'rebi tarif eder ve mebniyi isim kısmının sonlarında kendi babına bırakır. “Mu'reb, aslen mebni olana benzemeyen mürekkeb [isim]dir.” Demek ki iki şart.",
+        "Mürekkeb: isim, kendisinde amel eden şeyle bir cümlede bulunmalıdır. Kame Zeydün'deki Zeydün mu'rebdir. Tek başına söylenen ya da bir sayımda söylenen Zeyd, zeyd, amr, bekr, mu'reb değildir, çünkü onda hiçbir şey amel etmez; İbnü'l-Hacib böyle bir ismi o babda mebniler arasında sayacaktır.",
+        "Aslen mebni olana (mebniyyü'l-asl) benzememek: aslen fiil-i mazi, emr ve harf mebnidir. Bunlardan birine benzeyen bir isim onun sabit sonunu paylaşır. Kame ha'ula'i “bunlar kalktı”daki ha'ula'i “bunlar” mürekkebdir, ama sonu hiç değişmez: ism-i işaret harfe benzer, çünkü ma'nasını tamamlamak için işaret edilen bir şeye muhtaçtır, tıpkı harfin başka bir kelimeye muhtaç olması gibi. Zamirler, ism-i mevsuller ve diğer mebni isimler kendi babında gelir.",
+        "Sonra hükmü: “amillerin ihtilafıyla sonunun lafzen ya da takdiren ihtilaf etmesi.” İbnü'l-Hacib mu'rebi onu mu'reb yapan şeyle tarif eder ve sonunun değişmesini ondan çıkan şey olarak verir. Değişme yalnız sondadır ve amillerden kaynaklanır: ca'e Zeydün, ra'eytü Zeyden, merartü bi-Zeydin, harekeler duyulur. Musa'da değişme farz edilir: ca'e Musa, ra'eytü Musa, merartü bi-Musa aynı duyulur, yine de Musa mu'rebdir, ref'i, nasbı ve ceri takdiridir (9. ders).",
+        "Tuzak: mu'reb “duyulabilen bir harekeli” demek değildir. Musa hiçbir zaman bir hareke göstermez ve mu'rebdir; ha'ula'i her zaman kesreyle biter ve mebnidir. Karar veren, duyulan şey değil, sonun amile tabi olup olmadığıdır."
+      ],
+      "terms": [
+        "mu'reb isim: mürekkeb ve aslen mebni olana benzemeyen",
+        "mebni isim, sonu sabit kalan",
+        "başka bir kelimeyle, amiliyle, birleşmiş",
+        "aslen mebni: fiil-i mazi, emr ve harf",
+        "lafzen ya da takdiren"
+      ],
+      "examples": [
+        "mürekkeb, ama harfe benzer: mebni",
+        "son lafzen değişir",
+        "son takdiren değişir"
+      ],
+      "diagram": {
+        "caption": "Mu'reb mi değil mi (s. 2)",
+        "labels": {
+          "Example": "Örnek",
+          "The noun": "İsim",
+          "Put together?": "Mürekkeb mi?",
+          "Like a mabnī?": "Mebniye benzer mi?",
+          "So": "Öyleyse",
+          "Zaydun": "Zeydün",
+          "yes": "evet",
+          "no": "hayır",
+          "muʿrab": "mu'reb",
+          "Zayd, counted": "Zeyd, sayımda",
+          "not muʿrab": "mu'reb değil",
+          "hāʾulāʾi": "ha'ula'i",
+          "yes: the particle": "evet: harfe",
+          "mabnī": "mebni",
+          "Mūsā": "Musa",
+          "muʿrab, implied": "mu'reb, takdiri"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "İsim mu'reb midir? Sebebini söyleyin: kame'r-raculü; ra'eytü haza; vahid, isnan, selase, sayarken söylenmiş.",
+          "answer": "Er-raculü: mu'reb, kame ile mürekkeb ve aslen mebni olana benzemiyor. Haza: mebni, harfe benzeyen bir ism-i işaret. Sayılan sayılar: mu'reb değil, çünkü bir amille mürekkeb değiller."
+        },
+        {
+          "prompt": "Aslen mebni olan üç şeyi sayın.",
+          "answer": "Fiil-i mazi, emr ve harf."
+        },
+        {
+          "prompt": "Sonu sesçe hiç değişmediği halde Musa neden mu'rebdir?",
+          "answer": "Çünkü mürekkebdir ve aslen mebni olana benzemez; değişmesi takdiridir: elif hareke taşıyamaz, bu yüzden ref'i, nasbı ve ceri farz edilir."
+        },
+        {
+          "prompt": "Mu'rebin tarifi ile hükmü arasındaki fark nedir?",
+          "answer": "Tarif, bir ismi neyin mu'reb yaptığını söyler: mürekkeb olmak ve aslen mebni olana benzememek. Hüküm, bundan ne çıktığını söyler: sonu amillerle, lafzen ya da takdiren, ihtilaf eder."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Kitapta mu'reb şu isimdir:",
+          "options": [
+            "mürekkeb olan ve aslen mebni olana benzemeyen",
+            "ma'rife olan",
+            "her zaman tenvinli olan",
+            "cümlede değil, tek başına olan"
+          ],
+          "explanation": "İki şart: mürekkeb ve mebniyyü'l-asla benzememek."
+        },
+        {
+          "prompt": "Aslen mebni olan nedir?",
+          "options": [
+            "isim ve fiil",
+            "fiil-i mazi, emr ve harf",
+            "muzari",
+            "alem"
+          ],
+          "explanation": "Bu üçü asılları itibarıyla mebnidir."
+        },
+        {
+          "prompt": "Kame ha'ula'i'deki ha'ula'i…",
+          "options": [
+            "lafzen mu'reb",
+            "takdiren mu'reb",
+            "mebni: harfe benzer",
+            "isim değil"
+          ],
+          "explanation": "Mürekkeb, ama harfe benzer."
+        },
+        {
+          "prompt": "Bir sayımda tek başına söylenen Zeyd…",
+          "options": [
+            "merfu",
+            "mansub",
+            "takdiren mu'reb",
+            "mu'reb değil: mürekkeb değil"
+          ],
+          "explanation": "Onda hiçbir şey amel etmez."
+        },
+        {
+          "prompt": "Mu'rebin sonunun değişmesine ne sebep olur?",
+          "options": [
+            "amiller",
+            "konuşanın tercihi",
+            "vakf",
+            "kelimenin uzunluğu"
+          ],
+          "explanation": "“Amillerin ihtilafıyla.”"
+        },
+        {
+          "prompt": "Ca'e Musa ve ra'eytü Musa'da Musa'nın i'rabı…",
+          "options": [
+            "yoktur",
+            "takdiridir",
+            "lafzidir",
+            "yalnız mahallidir"
+          ],
+          "explanation": "Elif hareke taşımaz; i'rab farz edilir."
+        },
+        {
+          "prompt": "Bir ismin mu'reb olduğunu ne gösterir?",
+          "options": [
+            "her zaman harekeyle biter",
+            "el- alır",
+            "sonu amiline tabidir",
+            "tenvini vardır"
+          ],
+          "explanation": "Duyulan şey değil, sonun amile tabi olup olmadığı."
+        }
+      ],
+      "text": [
+        "O, mu'reb ve mebnidir. Mu'reb, [başka bir kelimeyle] mürekkeb olan ve aslen mebni olana (mebniyyü'l-asl) benzemeyen [isim]dir; hükmü, amillerin ihtilafıyla sonunun lafzen ya da takdiren ihtilaf etmesidir."
+      ]
+    },
+    "5": {
+      "title": "İ'rab ve üç çeşidi",
+      "body": [
+        "“İ'rab, [mu'rebin] sonunun, üzerine nöbetleşe gelen ma'nalara delalet etmek için, kendisiyle ihtilaf ettiği şeydir.” İbnü'l-Hacib'e göre i'rab duyulan ya da farz edilen bir şeydir: zamme, fetha, kesre ve 8. dersin gösterdiği gibi vav, elif ve ya. Değişmenin kendisi değil, sonun kendisiyle değiştiği şeydir. Hidayetü'n-nahv ona uyar: i'rab, sonun kendisiyle ihtilaf ettiği şeydir, “zamme, fetha, kesre, vav, elif ve ya gibi”.",
+        "Son niçin değişir? “Üzerine nöbetleşe gelen ma'nalara delalet etmek için” (el-me'ani'l-mu'tevire): tek bir isim fail, mef'ul ya da izafetin ikinci terimi olabilir ve bu ma'nalar ona birbiri ardınca gelir. İ'rab olmasa darabe Zeydün Amren “Zeyd Amr'ı dövdü”, darabe Zeyden Amrun “Amr Zeyd'i dövdü”den ayırt edilemezdi; sıra ne olursa olsun, sonlar kimin ne yaptığını söyler.",
+        "“Çeşitleri ref', nasb ve cerdir”: isim için üç. Cezm fiile aittir ve muzari ile gelir. Her çeşit bir ma'nanın alametidir (alem): ref' fail olmanın (failiyyet) alameti, nasb mef'ul olmanın (mef'uliyyet) alameti, cer izafetin alameti. Bu tek cümle isim kısmının bütün planıdır: merfu isimler failin alametini taşıyanlardır (fail, onunla birlikte mübteda, haberi ve diğerleri), mansub isimler mef'ulün alametini taşıyanlar, mecrur isim de muzafün ileyhtir.",
+        "Adlar bilerek geniş tutulmuştur. Hal, temyiz ve kane'nin haberi mansubdur, çünkü kitap onları mef'uliyyet alametini taşıyanlar olarak mef'ullerle birlikte sayar; merartü bi-Zeydin'deki Zeydin gibi bir cer harfinden sonraki isim de, harf aracılığıyla fiile bağlanmış muzafün ileyh sayılır. Gelecek kısımlar her adı doldurur."
+      ],
+      "terms": [
+        "mu'rebin sonunun kendisiyle ihtilaf ettiği şey",
+        "bir isme nöbetleşe gelen ma'nalar: fail, mef'ul, izafet",
+        "fail olmanın alameti: ref'",
+        "mef'ul olmanın alameti: nasb",
+        "izafetin alameti: cer"
+      ],
+      "examples": [
+        "Zeyd Amr'ı dövdü",
+        "Amr Zeyd'i dövdü: sıra değil, sonlar kimin yaptığını söyler",
+        "cer, izafetin alameti"
+      ],
+      "diagram": {
+        "caption": "İsmin i'rabının üç çeşidi (s. 3)",
+        "labels": {
+          "Kind": "Çeşit",
+          "The mark of": "Alameti",
+          "Example": "Örnek",
+          "rafʿ": "ref'",
+          "being a doer": "fail olmak",
+          "naṣb": "nasb",
+          "being an object": "mef'ul olmak",
+          "jarr": "cer",
+          "iḍāfa": "izafet"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Sonları okuyup kimin ne yaptığını söyleyin: ekreme Zeyden Amrun; nasara Amrun Zeyden.",
+          "answer": "İkisinde de Amrun merfudur, failin alameti; Zeyden mansubdur, mef'ulün alameti: Amr Zeyd'e ikram etti; Amr Zeyd'e yardım etti. Sıra değişti, ma'na değişmedi."
+        },
+        {
+          "prompt": "Kitapta i'rab nedir: değişme mi, yoksa sonun kendisiyle değiştiği şey mi?",
+          "answer": "Sonun kendisiyle değiştiği şey: harekeler ve harfler (zamme, fetha, kesre; vav, elif, ya), değişmenin kendisi değil."
+        },
+        {
+          "prompt": "İsmin i'rabı neden dört değil de üç çeşittir?",
+          "answer": "Cezm fiile, muzariye aittir; ismin ref'i, nasbı ve ceri vardır."
+        },
+        {
+          "prompt": "Her biri kitabın hangi grubuna girer: fail, hal, muzafün ileyh?",
+          "answer": "Fail: merfu isimler, fail olma alametiyle. Hal: mansub isimler, mef'ul olma alametiyle. Muzafün ileyh: mecrur isimler, izafet alametiyle."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Kitapta i'rab…",
+          "options": [
+            "sonun değişmesidir",
+            "sonun kendisiyle değiştiği şeydir",
+            "son harftir",
+            "amildir"
+          ],
+          "explanation": "Zamme, fetha, kesre ve harfler: sonun kendisiyle ihtilaf ettiği şey."
+        },
+        {
+          "prompt": "Ref' neyin alametidir (alem)?",
+          "options": [
+            "izafetin",
+            "mef'ul olmanın",
+            "fail olmanın",
+            "vakfın"
+          ],
+          "explanation": "“Ref' failiyyetin alametidir.”"
+        },
+        {
+          "prompt": "Nasb neyin alametidir?",
+          "options": [
+            "mef'ul olmanın",
+            "fail olmanın",
+            "izafetin",
+            "ma'rifeliğin"
+          ],
+          "explanation": "“Nasb mef'uliyyetin alametidir.”"
+        },
+        {
+          "prompt": "İsim hangi i'rab çeşidini almaz?",
+          "options": [
+            "ref'",
+            "nasb",
+            "cer",
+            "cezm"
+          ],
+          "explanation": "Cezm fiilindir."
+        },
+        {
+          "prompt": "“Üzerine nöbetleşe gelen” ma'nalar…",
+          "options": [
+            "üç zaman",
+            "harflerin ma'naları",
+            "fail, mef'ul ve izafet",
+            "müfred, tesniye ve cem'"
+          ],
+          "explanation": "Tek bir isme birbiri ardınca gelirler."
+        },
+        {
+          "prompt": "Darabe Zeyden Amrun'da kim dövdü?",
+          "options": [
+            "Zeyd",
+            "Amr",
+            "ikisi",
+            "bilinemez"
+          ],
+          "explanation": "Amrun merfudur, failin alameti."
+        },
+        {
+          "prompt": "Hal mansub isimler arasındadır, çünkü…",
+          "options": [
+            "mef'ul olma alametini taşır",
+            "her zaman bir fiilin ardından gelir",
+            "nekiredir",
+            "tenvinle biter"
+          ],
+          "explanation": "Kitap her mansub ismi mef'ullerle birlikte sayar."
+        }
+      ],
+      "text": [
+        "İ'rab, [mu'rebin] sonunun, üzerine nöbetleşe gelen ma'nalara delalet etmek için, kendisiyle ihtilaf ettiği şeydir. Çeşitleri ref', nasb ve cerdir: ref' fail olmanın (failiyyet) alameti, nasb mef'ul olmanın (mef'uliyyet) alameti, cer de izafetin alametidir."
+      ]
+    },
+    "6": {
+      "title": "Amil",
+      "body": [
+        "“Amil, i'rabı gerektiren ma'nanın kendisiyle kaim olduğu şeydir.” Sıra şudur: bir amil, sonra bir ma'na, sonra onu gösteren i'rab. Kame Zeydün'de Zeyd ancak kame onun hakkında söylendiği için faildir; kame'yi kaldırın, fail kalmaz. Demek ki kame, fail olma ma'nasının Zeyd'de kendisiyle kaim olduğu şeydir, o ma'na da ref'i gerektirir: kame, Zeydün'ün amilidir.",
+        "“Kaim olur” (yetekavvemü): amil zammenin sesini yapmaz; ma'nayı meydana getirir, ma'na da alameti ister. Bu yüzden kitap i'rabı ma'nalarla tarif etti, şimdi de amili ma'nayla tarif ediyor: üçü tek bir zincirdir.",
+        "Tarif “kendisiyle kaim olduğu şey” der, “kendisiyle kaim olduğu kelime” demez. Amil bir kelime (lafzi) olabilir, kame, ra'eytü ya da bi-Zeydin'in ba'sı gibi, ya da ma'nevi olabilir. Zeydün kaimün'deki mübtedanın önünde bir kelime yoktur: kitap onu lafzi amillerden soyulmuş isim diye tarif edecek, şarihler de onun ma'nevi amiline ibtida, başta durması, der.",
+        "Avamil'i (Osmanlı yolu) ya da el-Avamilü'l-mie'yi (Hint yolu) okumuş bir talebe amilleri bir liste olarak bilir; burada tariflerini alırlar. Gelecek kısımların her kaidesini zinciri akılda tutarak okuyun: hangi amil, hangi ma'na, hangi alamet."
+      ],
+      "terms": [
+        "amil: i'rabı gerektiren ma'nanın kendisiyle kaim olduğu şey",
+        "kaim olur, ayakta durur",
+        "i'rabı gerektiren ma'na: fail olmak, mef'ul olmak, izafet",
+        "ma'nevi amil, kelime olmayan"
+      ],
+      "examples": [
+        "kame: amil; fail olmak: ma'na; zamme: alamet",
+        "ba, Zeydin'de amel eder",
+        "mübteda: lafzi amil yok"
+      ],
+      "diagram": {
+        "caption": "Amil, ma'na, alamet (s. 3)",
+        "labels": {
+          "Sentence": "Cümle",
+          "Governor": "Amil",
+          "Meaning": "Ma'na",
+          "Sign": "Alamet",
+          "being a doer": "fail olmak",
+          "ḍamma": "zamme",
+          "being an object": "mef'ul olmak",
+          "fatḥa": "fetha",
+          "iḍāfa": "izafet",
+          "kasra": "kesre",
+          "abstract": "ma'nevi",
+          "told about": "hakkında haber verilen"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "İsmin amilini, ma'nasını ve alametini söyleyin: ca'e'l-hakku; kara'tü'l-kitabe; nezeltü fi'd-dari.",
+          "answer": "El-hakku: amil ca'e, fail olmak, zamme. El-kitabe: amil kara'tü, mef'ul olmak, fetha. Ed-dari: amil fi, izafet (fiil harf aracılığıyla isme bağlanmış), kesre."
+        },
+        {
+          "prompt": "Kitap neden “kendisiyle kaim olduğu kelime” değil de “kendisiyle kaim olduğu şey” der?",
+          "answer": "Çünkü amil kelime olmayan, ma'nevi bir şey olabilir; lafzi bir amili olmadan merfu olan mübtedada olduğu gibi."
+        },
+        {
+          "prompt": "Sıraya koyup açıklayın: alamet, amil, ma'na.",
+          "answer": "Amil, sonra onun kaim kıldığı ma'na, sonra ma'nayı gösteren i'rab alameti: kame Zeyd'i fail yapar, fail olmak da zammeyi ister."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Amil, … kendisiyle kaim olduğu şeydir.",
+          "options": [
+            "harekenin sesinin",
+            "i'rabı gerektiren ma'nanın",
+            "kelimenin kendisinin",
+            "cümlenin"
+          ],
+          "explanation": "Ma'nayı meydana getirir; ma'na alameti ister."
+        },
+        {
+          "prompt": "Kame Zeydün'de Zeydün'ün amili…",
+          "options": [
+            "Zeyd",
+            "zamme",
+            "kame",
+            "tenvin"
+          ],
+          "explanation": "Zeyd kame ile faildir."
+        },
+        {
+          "prompt": "Zincirde önce ne gelir?",
+          "options": [
+            "amil",
+            "ma'na",
+            "alamet",
+            "vakf"
+          ],
+          "explanation": "Amil, ma'na, alamet."
+        },
+        {
+          "prompt": "Zeydün kaimün'deki mübtedanın…",
+          "options": [
+            "hiç amili yoktur",
+            "amili kaimündür",
+            "takdiri bir harfi vardır",
+            "ma'nevi bir amili vardır"
+          ],
+          "explanation": "Lafzi amillerden soyulmuştur."
+        },
+        {
+          "prompt": "Merartü bi-Zeydin'de Zeydin'de ne amel eder?",
+          "options": [
+            "merartü",
+            "ba",
+            "tenvin",
+            "hiçbir şey"
+          ],
+          "explanation": "Cer harfi."
+        },
+        {
+          "prompt": "Amil neden ma'nayla tarif edilir?",
+          "options": [
+            "alameti isteyen ma'nadır",
+            "amiller her zaman fiildir",
+            "amilleri saymak için",
+            "yüz amil vardır"
+          ],
+          "explanation": "Amil ma'nayı kaim kılar; ma'na i'rabı gerektirir."
+        },
+        {
+          "prompt": "Kelime olan bir amile ne denir?",
+          "options": [
+            "ma'nevi",
+            "mukadder",
+            "lafzi",
+            "mahalli"
+          ],
+          "explanation": "Lafzi, söylenen; ma'nevi, soyut."
+        }
+      ],
+      "text": [
+        "Amil, i'rabı gerektiren ma'nanın kendisiyle kaim olduğu şeydir."
+      ]
+    },
+    "7": {
+      "title": "Harekelerle alametler: üç grup",
+      "body": [
+        "Şimdi alametler. Kitap mu'reb isimleri aldıkları alametlere göre gruplara ayırır; öyle kısa ki talebe her örneği kendisi tamamlamalıdır. Birinci grup: “munsarif müfred ve munsarif cem'-i mükesser: ref'de zamme, nasbda fetha, cerde kesre ile.” Ca'e Zeydün, ra'eytü Zeyden, merartü bi-Zeydin; ca'e ricalün “adamlar geldi”, ra'eytü ricalen, merartü bi-ricalin. Bunlar alametlerin aslıdır; diğer her grup bunlardan ayrılır.",
+        "“Müfred” burada ne tesniye ne cem' demektir; “munsarif” ise kesre ve tenvin alan, tam çekilen demektir, gayr-i munsarif babının göstereceği gibi. İki söz de gereklidir: mesacidü “mescitler” gibi munsarif olmayan bir cem'-i mükesser bu gruba değil, üçüncü gruba girer.",
+        "İkinci grup: “cem'-i müennes-i salim: zamme ve kesre ile.” Nasbı, ceri gibi kesreyledir: hünne müslimatün “onlar Müslüman kadınlardır”, ra'eytü müslimatin, merartü bi-müslimatin. Tuzak, ona nasbda fetha vermektir (müslimaten): kitabın kaidesine göre hiçbir zaman fetha almaz.",
+        "Üçüncü grup: “gayr-i munsarif: zamme ve fetha ile.” Ceri fetha iledir: ca'e Ahmedü, ra'eytü Ahmede, merartü bi-Ahmede; mesacide, Zeynebe, İbrahime de böyle. Son iki grubun her biri bir alameti ikinci bir hale ödünç verir: cem'-i müennes-i salim nasbı cerle birleştirir, gayr-i munsarif ceri nasbla. Bu üç grup harekelerle i'rabdır; sırada harfler var."
+      ],
+      "terms": [
+        "munsarif müfred, tam çekilen",
+        "cem'-i mükesser",
+        "cem'-i müennes-i salim",
+        "gayr-i munsarif: kesre ve tenvin yok"
+      ],
+      "examples": [
+        "munsarif bir cem'-i mükesser",
+        "kesreyle nasb",
+        "fethayla cer"
+      ],
+      "diagram": {
+        "caption": "Harekelerle i'rab (s. 3)",
+        "labels": {
+          "Class": "Grup",
+          "Rafʿ": "Ref'",
+          "Naṣb": "Nasb",
+          "Jarr": "Cer",
+          "singular, munṣarif": "müfred, munsarif",
+          "broken plural, munṣarif": "cem'-i mükesser, munsarif",
+          "sound feminine plural": "cem'-i müennes-i salim",
+          "diptote": "gayr-i munsarif",
+          "diptote broken plural": "gayr-i munsarif cem'"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Her ismi ra'eytü'den sonra nasb, merartü bi-'den sonra cer haline koyun: kütübün; talibatün; Zeynebü.",
+          "answer": "Ra'eytü kütüben, merartü bi-kütübin (munsarif bir cem'-i mükesser). Ra'eytü talibatin, merartü bi-talibatin (cem'-i müennes-i salim: ikisinde de kesre). Ra'eytü Zeynebe, merartü bi-Zeynebe (gayr-i munsarif: ikisinde de fetha)."
+        },
+        {
+          "prompt": "Kitap cem'-i mükesser için neden “munsarif” demek zorundadır?",
+          "answer": "Çünkü bazı cem'-i mükesserler gayr-i munsariftir, mesacidü ve mesabihu gibi; üçüncü grubun alametlerini, cerde fethayı, alırlar."
+        },
+        {
+          "prompt": "Hataları düzeltin: ra'eytü'l-müslimate; merartü bi-İbrahimin.",
+          "answer": "Ra'eytü'l-müslimati: cem'-i müennes-i salim nasbda kesre alır. Merartü bi-İbrahime: gayr-i munsarif tenvin almaz ve cerde fetha alır."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Cem'-i müennes-i salim nasbda ne alır?",
+          "options": [
+            "fetha",
+            "kesre",
+            "zamme",
+            "ya"
+          ],
+          "explanation": "“Zamme ve kesre ile.”"
+        },
+        {
+          "prompt": "Gayr-i munsarif cerde ne alır?",
+          "options": [
+            "fetha",
+            "kesre",
+            "ya",
+            "tenvinli kesre"
+          ],
+          "explanation": "“Zamme ve fetha ile.”"
+        },
+        {
+          "prompt": "Munsarif bir cem'-i mükesser olan ricalün cerde…",
+          "options": [
+            "ricale",
+            "ricalü",
+            "ricalin",
+            "ricali"
+          ],
+          "explanation": "Birinci grup: cerde kesre."
+        },
+        {
+          "prompt": "Mesacidü nereye girer?",
+          "options": [
+            "munsarif müfrede",
+            "cem'-i müennes-i salime",
+            "esma-i sitteye",
+            "gayr-i munsarife"
+          ],
+          "explanation": "Munsarif olmayan bir cem'-i mükesser."
+        },
+        {
+          "prompt": "Bu metinde “müfred” ne demektir?",
+          "options": [
+            "ne tesniye ne cem'",
+            "tek bir kelime",
+            "el- almamış isim",
+            "alem"
+          ],
+          "explanation": "Tesniye ve cem'in karşıtı olarak müfred."
+        },
+        {
+          "prompt": "Hangisi doğrudur?",
+          "options": [
+            "ra'eytü müslimaten",
+            "ra'eytü müslimatin",
+            "merartü bi-Ahmedin",
+            "ca'e Ahmede"
+          ],
+          "explanation": "Cem'-i müennes-i salim nasbda kesre alır."
+        },
+        {
+          "prompt": "Munsarif müfred kaç halde farklı bir hareke gösterir?",
+          "options": [
+            "bir",
+            "iki",
+            "üç",
+            "hiç"
+          ],
+          "explanation": "Zamme, fetha, kesre: her hal için bir tane."
+        }
+      ],
+      "text": [
+        "Munsarif müfred ve munsarif cem'-i mükesser, ref'de zamme, nasbda fetha ve cerde kesre iledir. Cem'-i müennes-i salim: zamme ve kesre ile. Gayr-i munsarif: zamme ve fetha ile."
+      ]
+    },
+    "8": {
+      "title": "Harflerle alametler: esma-i sitte, tesniye, cem'-i salim",
+      "body": [
+        "Sonraki üç grup harflerle i'rab edilir. Önce esma-i sitte: “ahuke, ebuke, hamuki, henuke, fuke ve zu malin, mütekellim yasından başkasına muzaf olarak: vav, elif ve ya ile.” Ca'e ahuke “kardeşin geldi”, ra'eytü ahake, merartü bi-ahike; ebuke, ebake, ebike; zu malin, za malin, zi malin de böyle. Ham, kadının kocası tarafından bir akrabası; hen, adı anılmak istenmeyen bir şey; fu ise ağızdır ve bu harfleri ancak mimi olmadan alır (femün harekelerle i'rab edilir).",
+        "En önemli şart kitaptadır: muzaf olmak, ama mütekellim yasına değil. Muzaf olmayınca altısı harekeleri alır: ca'e ahun, ra'eytü ahan, merartü bi-ahin. Yaya muzaf olunca ğulami'nin takdiri i'rabına girerler (9. ders): üç halde de ahi. Bu yüzden kitap onları -ke zamiriyle verir; ardından geleni olmadan hiç durmayan zu ise bir isimle verilir.",
+        "Sonra elif ve ya: “tesniye, zamire muzaf kila ve isnani”. Ca'e'r-raculani, ra'eytü'r-raculeyni, merartü bi'r-raculeyni; ca'eni kilahüma, ra'eytü kileyhima; isnani, isneyni. Ardından bir isim gelen kila her halde elifini korur, ca'e kile'r-raculeyni, ra'eytü kile'r-raculeyni; o zaman asan gibidir, i'rabı takdiridir. İsnani ayrıca anılır, çünkü kullanılan bir müfredin tesniyesi değildir.",
+        "Sonra vav ve ya: “cem'-i müzekker-i salim, ulu ve kardeşleriyle işrune”: ca'e müslimune, ra'eytü müslimine, merartü bi-müslimine; ulu ilmin “ilim sahipleri”, uli ilmin; işrune, işrine, selasune'den tis'une'ye kadar da böyle. Ulu'nun kendi harflerinden bir müfredi yoktur; işrune de aşr “on”un gerçek cem'i değildir, öyle olsaydı en az otuz demek olurdu; cem'-i salim gibi i'rab edildikleri için onunla sayılırlar.",
+        "Üç gruptaki tuzak: tesniye ve cem', nunun harekesiyle değil, nundan önceki harfle i'rab edilir; nunun harekesi olduğu gibi kalır, tesniyede kesre, cem'de fetha."
+      ],
+      "terms": [
+        "esma-i sitte: ah, eb, ham, hen, fu, zu",
+        "tesniye",
+        "ikisi de: yalnız bir zamire muzaf olduğunda tesniye gibi",
+        "cem'-i müzekker-i salim",
+        "sahipleri: kendi harflerinden müfredi olmayan bir cem'"
+      ],
+      "examples": [
+        "vav, elif ve ya",
+        "muzaf değil: harekelerle i'rab edilir",
+        "bir isimden önce kila: elifi kalır",
+        "ref'de ulu, vav ile"
+      ],
+      "diagram": {
+        "caption": "Harflerle i'rab (s. 3)",
+        "labels": {
+          "Class": "Grup",
+          "Rafʿ": "Ref'",
+          "Naṣb": "Nasb",
+          "Jarr": "Cer",
+          "the six nouns": "esma-i sitte",
+          "the six nouns: dhū": "esma-i sitte: zu",
+          "the dual": "tesniye",
+          "kilā with a pronoun": "zamirle kila",
+          "ithnāni": "isnani",
+          "sound masculine plural": "cem'-i müzekker-i salim",
+          "ulū": "ulu",
+          "ʿishrūna": "işrune"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Ebuke ve fuke'yi üç halde verin.",
+          "answer": "Ebuke, ebake, ebike; fuke, fake, fike."
+        },
+        {
+          "prompt": "Ahi “kardeşim” neden harflerle i'rab edilmez?",
+          "answer": "Çünkü esma-i sitte harfleri ancak mütekellim yasından başkasına muzaf olduklarında alır; yayla birlikte ahi, ğulami gibi, üç halde de takdiri i'rablıdır."
+        },
+        {
+          "prompt": "Ca'e kile'r-raculeyni'de kila harflerle i'rab edilir mi? Ya ra'eytü'r-raculeyni kileyhima'da?",
+          "answer": "Birincisinde hayır: bir isimden önce kila elifini korur, i'rabı takdiridir. İkincisinde evet: bir zamire muzaf olarak nasbda ya alır."
+        },
+        {
+          "prompt": "Ra'eytü'den sonra nasb haline koyun: el-muallimune; işrune raculen; ulu'l-emri.",
+          "answer": "Ra'eytü'l-muallimine; ra'eytü işrine raculen; ra'eytü uli'l-emri: hepsi ya ile."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Ahuke ref'de neyle merfudur?",
+          "options": [
+            "zamme",
+            "vav",
+            "elif",
+            "takdiri zamme"
+          ],
+          "explanation": "Esma-i sitte: vav, elif ve ya."
+        },
+        {
+          "prompt": "Esma-i sitte harfleri ancak şu durumda alır:",
+          "options": [
+            "mütekellim yasından başkasına muzaf olunca",
+            "el- ile ma'rife olunca",
+            "cem' olunca",
+            "alem olunca"
+          ],
+          "explanation": "Kitabın şartı budur."
+        },
+        {
+          "prompt": "Kila elif ve yayı neye muzaf olunca alır?",
+          "options": [
+            "bir isme",
+            "hiçbir şeye",
+            "bir zamire",
+            "bir fiile"
+          ],
+          "explanation": "Kilahüma, kileyhima; bir isimden önce elifi kalır."
+        },
+        {
+          "prompt": "Cem'-i müzekker-i salim nasbda ne alır?",
+          "options": [
+            "vav",
+            "elif",
+            "fetha",
+            "ya"
+          ],
+          "explanation": "Müslimine, nasbda ve cerde."
+        },
+        {
+          "prompt": "Hangisi cem'-i müzekker-i salimle birlikte sayılır?",
+          "options": [
+            "isnani",
+            "işrune",
+            "kila",
+            "zu"
+          ],
+          "explanation": "İşrune ve kardeşleri, bir de ulu."
+        },
+        {
+          "prompt": "Ra'eytü …, “babanı gördüm”.",
+          "options": [
+            "ebuke",
+            "ebike",
+            "ebake",
+            "ebuke [kısa u ile]"
+          ],
+          "explanation": "Elifle nasb."
+        },
+        {
+          "prompt": "Ca'e ahun'da ahun neyle i'rab edilir?",
+          "options": [
+            "harekelerle: muzaf değil",
+            "harflerle",
+            "takdirle",
+            "takdiri bir vavla"
+          ],
+          "explanation": "İzafet olmadan esma-i sitte harekeleri alır."
+        }
+      ],
+      "text": [
+        "Ahuke “kardeşin”, ebuke “baban”, hamuki “kayınpederin”, henuke “şeyin”, fuke “ağzın” ve zu malin “mal sahibi”, mütekellim yasından başkasına muzaf olduklarında: vav, elif ve ya ile. Tesniye, zamire muzaf kila “ikisi de” ve isnani “iki”: elif ve ya ile. Cem'-i müzekker-i salim, ulu “sahipleri” ve işrune “yirmi” ile kardeşleri: vav ve ya ile."
+      ]
+    },
+    "9": {
+      "title": "Takdiri ve lafzi i'rab",
+      "body": [
+        "Son gruplar alameti duyulmayanlardır. “Takdir, [alameti] taşıyamayanda olur, asan ve ğulami gibi, her halde.” Asan “bir değnek”te son harf eliftir ve hiçbir hareke taşıyamaz; bu yüzden hazihi asan, ra'eytü asan ve merartü bi-asan aynı duyulur, zamme, fetha ve kesre elif üzerinde farz edilir. Ğulami “kölem”de yadan önceki harfin yaya uygun bir kesresi olmalıdır, bu yüzden i'rab alametine yer kalmaz: o da üç halde farz edilir.",
+        "“Ya da onu ağır bulanda, ref' ve cerde kadın gibi.” Kadın “bir kadı” zamme ve kesreyi yası üzerinde taşıyabilirdi (kadıyün, kadıyin), ama Araplar onları ağır bulup düşürdüler: ca'e kadın, merartü bi-kadın. Fetha hafiftir, bu yüzden nasb duyulur: ra'eytü kadıyen. İki kelime arasındaki fark buradadır: asan'da hiçbir şey duyulamaz, kadın'da bir hal duyulur.",
+        "“Ve ref'de müslimiyye gibisi”: mütekellim yasına muzaf cem'-i müzekker-i salim. Ref'i müslimuye olmalıydı; vav ile ya birleşti, birincisi sakin, vav yaya çevrilip onda idgam edildi ve önündeki zamme kesreye döndü: müslimiyye. Ref' alameti olan vav artık duyulmaz: takdiridir. Nasb ve cerde ya her zamanki gibi duyulur: ra'eytü müslimiyye, merartü bi-müslimiyye.",
+        "“Ve bunların dışındaki her şeyde lafzi”: burada anılmayan her mu'reb isim alametini gösterir. Bununla ismin i'rabının grupları tamamlanır, toplam dokuz: üçü harekelerle, üçü harflerle, üçü takdiri (asan ve ğulami; kadın; müslimiyye). Her birini bir örnekle öğrenin; kitabın geri kalanı onları bilinmiş sayar."
+      ],
+      "terms": [
+        "takdir: alamet duyulmaz, farz edilir",
+        "teazzür: harf harekeyi taşıyamaz",
+        "istiskal: hareke söylenebilir, ama ağır bulunduğu için kaçınılır",
+        "lafzi i'rab"
+      ],
+      "examples": [
+        "hiçbir şey duyulmaz: elif hareke taşımaz",
+        "yadan önce zamme farz edilir",
+        "nasb duyulur: fetha hafiftir",
+        "ref' vavı takdiridir"
+      ],
+      "diagram": {
+        "caption": "Üç takdiri grup (s. 3)",
+        "labels": {
+          "Noun": "İsim",
+          "Rafʿ": "Ref'",
+          "Naṣb": "Nasb",
+          "Jarr": "Cer",
+          "Why": "Neden",
+          "implied": "takdiri",
+          "impossible": "teazzür",
+          "heavy": "istiskal",
+          "implied wāw": "takdiri vav",
+          "the yāʾ": "ya"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "El-feta, ed-da'i ve kitabi'yi üç halde verin ve hangi alametlerin duyulduğunu söyleyin.",
+          "answer": "El-feta: ca'e'l-feta, ra'eytü'l-feta, merartü bi'l-feta, hepsi takdiri (elif üzerinde teazzür). Ed-da'i: ca'e'd-da'i, ra'eytü'd-da'iye, merartü bi'd-da'i: nasb duyulur, ref' ve cer takdiri (istiskal). Kitabi: üç halde de kitabi, takdiri (teazzür: yadan önceki kesre)."
+        },
+        {
+          "prompt": "Nasb neden kadın'da duyulur da asan'da duyulmaz?",
+          "answer": "Kadın'da harekeler ya üzerinde yalnız ağırdır, fetha ise söylenecek kadar hafiftir (kadıyen); asan'da elif hiçbir hareke taşıyamaz."
+        },
+        {
+          "prompt": "Müslimuye'nin nasıl müslimiyye olduğunu gösterin.",
+          "answer": "Vav ile ya birleşir, birincisi sakin; vav yaya çevrilir ve mütekellim yasında idgam edilir; önündeki zamme yaya uymak için kesreye döner: müslimiyye. Ref' vavı artık takdiridir."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Asan'ın i'rabı neden takdiridir?",
+          "options": [
+            "elif hareke taşıyamaz",
+            "hareke ağırdır",
+            "mebnidir",
+            "gayr-i munsariftir"
+          ],
+          "explanation": "Teazzür."
+        },
+        {
+          "prompt": "Kadın'ın alameti hangi halde duyulur?",
+          "options": [
+            "ref'",
+            "cer",
+            "nasb",
+            "hiçbiri"
+          ],
+          "explanation": "Ra'eytü kadıyen: fetha hafiftir."
+        },
+        {
+          "prompt": "Ğulami'nin i'rabı takdiridir…",
+          "options": [
+            "yalnız ref'de",
+            "yalnız cerde",
+            "ref' ve cerde",
+            "üç halde de"
+          ],
+          "explanation": "“Her halde” (mutlakan)."
+        },
+        {
+          "prompt": "Kadın'ın ref'deki i'rabı neden dolayı takdiridir?",
+          "options": [
+            "teazzür",
+            "istiskal",
+            "vakf",
+            "izafet"
+          ],
+          "explanation": "Kadıyün söylenebilir, ama ağırdır."
+        },
+        {
+          "prompt": "Ca'e müslimiyye'de takdiri olan nedir?",
+          "options": [
+            "ya",
+            "elif",
+            "ref' vavı",
+            "nun"
+          ],
+          "explanation": "Müslimuye, müslimiyye oldu."
+        },
+        {
+          "prompt": "Ra'eytü …, “bir kadı gördüm”.",
+          "options": [
+            "kadın",
+            "kadıyen",
+            "kadi",
+            "kadıyün"
+          ],
+          "explanation": "Nasb duyulur."
+        },
+        {
+          "prompt": "Kitap ismin i'rabı için toplam kaç grup verir?",
+          "options": [
+            "üç",
+            "altı",
+            "dört",
+            "dokuz"
+          ],
+          "explanation": "Üçü harekelerle, üçü harflerle, üçü takdiri."
+        }
+      ],
+      "text": [
+        "Takdir, [lafzi alameti] taşıyamayanda olur, asan “bir değnek” ve ğulami “kölem” gibi, her halde; ya da onu ağır bulanda, ref' ve cerde kadın “bir kadı” gibi, ve ref'de müslimiyye “Müslümanlarım” gibisinde. Lafzi [i'rab] bunların dışındaki her şeydedir."
+      ]
+    },
+    "10": {
+      "title": "Gayr-i munsarif ve dokuz sebebi",
+      "body": [
+        "“Gayr-i munsarif, dokuz sebepten ikisinin ya da ikisinin yerini tutan birinin bulunduğu isimdir.” Sarf, ismin tam çekimi, kesresi ve tenvinidir; sebep (illet, sebeb de denir) onu engelleyen şeydir. Her sebep, fiilin isme göre ikinci derecede olması gibi, ismin ikinci derecede olduğu bir yöndür; bunlardan ikisi ismi fiile benzetir ve ona fiilin hiç almadığı şey, kesre ve tenvin, verilmez. Bir tanesi onu o kadar uzağa çekmeye yetmez: Muhammedün bir alemdir, tek sebep, ve munsariftir.",
+        "Dokuzu, kitabın naklettiği iki beyitte verilir: adl (asli sigadan bir değişiklik), vasf, te'nis, ma'rife, ucme, cem', terkib, önünde elif bulunan zaid nun, ve vezn-i fiil. Beyitleri öğrenin: onları bilen talebe her ismi sınayabilir. “Ve bu söz bir yaklaştırmadır” diye biterler; şarihler bu sözü birden fazla şekilde okur, ama okuyucu için ders açıktır: liste sebepleri yalnızca adlandırır. Her birinin şartları vardır, sonraki derslerde tek tek verilir, ve şartı olmadan bir sebep muteber değildir.",
+        "Sonra dokuz örnek, beyitlerin sırasıyla her sebep için bir tane: adl için Ömer, vasf için ahmer “kırmızı”, te'nis için Talha, ma'rife için Zeyneb, ucme için İbrahim, cem' için mesacid “mescitler”, terkib için Ma'dikerib, elif ve nun için İmran, vezn-i fiil için Ahmed. Her biri ikinci sebebini de taşır: Ömer, Talha, İbrahim, Ma'dikerib, İmran ve Ahmed alemdir, Zeyneb hem müennes hem bir addır, ahmer vezn-i fiil üzere bir vasıftır, mesacid'in cem'i de tek başına iki sayılır.",
+        "Kitabın sözü gayr-i munsarif, “çekilmeyen”dir; sonrasında böyle bir isim için mümteni', “engellenmiş”, çekilen için de munsarif der."
+      ],
+      "terms": [
+        "tam çekim: ismin kesresi ve tenvini",
+        "gayr-i munsarif, kesre ve tenvinden engellenmiş",
+        "çekimi engelleyen sebep",
+        "alemiyyet: alem olmak",
+        "vezn-i fiil"
+      ],
+      "examples": [
+        "iki sebep: adl ve alemiyyet",
+        "yalnız bir sebep: munsarif",
+        "ikisinin yerini tutan bir sebep"
+      ],
+      "diagram": {
+        "caption": "Dokuz sebep ve kitabın örnekleri (s. 3)",
+        "labels": {
+          "Cause": "Sebep",
+          "Example": "Örnek",
+          "With": "Yanında",
+          "ʿadl": "adl",
+          "proper name": "alemiyyet",
+          "the adjective": "vasf",
+          "verb pattern": "vezn-i fiil",
+          "the feminine": "te'nis",
+          "definiteness": "ma'rife",
+          "foreignness": "ucme",
+          "the plural": "cem'",
+          "counts as two": "iki sayılır",
+          "compounding": "terkib",
+          "alif and nūn": "elif ve nun"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "İki beyti okuyun ve dokuz sebebi Türkçe sayın.",
+          "answer": "Adlün ve vasfün ve te'nisün ve ma'rifetün / ve ucmetün sümme cem'un sümme terkibü / ve'n-nunu zaideten min kabliha elifün / ve veznü fi'lin ve haze'l-kavlü takribü: adl, vasf, te'nis, ma'rife, ucme, cem', terkib, zaid elif ve nun, vezn-i fiil."
+        },
+        {
+          "prompt": "İki sebebi bulun: Fatımatü; Yezidü; Osmanü; Ba'lebekkü.",
+          "answer": "Fatıma: te'nis ve alemiyyet. Yezid: vezn-i fiil (yezidü “artırır” gibi) ve alemiyyet. Osman: zaid elif ve nun ve alemiyyet. Ba'lebekk: terkib ve alemiyyet."
+        },
+        {
+          "prompt": "Muhammedün alem olduğu halde neden munsariftir?",
+          "answer": "Yalnız bir sebebi vardır, alemiyyet; gayr-i munsarif iki sebep ya da ikisinin yerini tutan bir sebep ister."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Gayr-i munsarifin…",
+          "options": [
+            "bir sebebi vardır",
+            "iki sebebi ya da ikisinin yerini tutan biri vardır",
+            "üç sebebi vardır",
+            "dokuz sebebin hepsi vardır"
+          ],
+          "explanation": "“Dokuzdan iki sebep ya da ikisinin yerini tutan biri.”"
+        },
+        {
+          "prompt": "Gayr-i munsarif neyi kaybeder?",
+          "options": [
+            "zamme ve fethayı",
+            "elif ve lamı",
+            "bütün i'rabını",
+            "kesre ve tenvini"
+          ],
+          "explanation": "Fiilin hiç almadığı şeyi."
+        },
+        {
+          "prompt": "Kitabın örneklerinden hangisi vezn-i fiili temsil eder?",
+          "options": [
+            "Ahmed",
+            "Ömer",
+            "Zeyneb",
+            "İmran"
+          ],
+          "explanation": "Son sebep, son örnek."
+        },
+        {
+          "prompt": "Mesacid neyin örneğidir?",
+          "options": [
+            "adl",
+            "terkib",
+            "cem'",
+            "ucme"
+          ],
+          "explanation": "Altıncı sebep, altıncı örnek."
+        },
+        {
+          "prompt": "Muhammedün munsariftir, çünkü…",
+          "options": [
+            "alem değildir",
+            "yalnız bir sebebi vardır",
+            "yabancıdır",
+            "el- almıştır"
+          ],
+          "explanation": "Tek başına alemiyyet bir sebeptir."
+        },
+        {
+          "prompt": "Hangisi dokuz sebepten biri değildir?",
+          "options": [
+            "adl",
+            "terkib",
+            "tesniye",
+            "vezn-i fiil"
+          ],
+          "explanation": "Tesniye harflerle i'rab edilir, engellenmez."
+        },
+        {
+          "prompt": "İmran hangi sebebi gösterir?",
+          "options": [
+            "te'nis",
+            "adl",
+            "cem'",
+            "zaid elif ve nun"
+          ],
+          "explanation": "Alemiyyetle birlikte."
+        }
+      ],
+      "text": [
+        "Gayr-i munsarif, dokuz sebepten ikisinin ya da ikisinin yerini tutan birinin bulunduğu isimdir. Onlar şunlardır: adlün ve vasfün ve te'nisün ve ma'rifetün / ve ucmetün sümme cem'un sümme terkibü / ve'n-nunu zaideten min kabliha elifün / ve veznü fi'lin ve haze'l-kavlü takribü “Adl, vasf, te'nis ve ma'rife, / ucme, sonra cem', sonra terkib, / önünde elif bulunan zaid nun, / ve vezn-i fiil; bu söz de bir yaklaştırmadır”; Ömere, ahmere “kırmızı”, Talhate, Zeynebe, İbrahime, mesacide “mescitler”, Ma'dikeribe, İmrane ve Ahmede gibi."
+      ]
+    },
+    "11": {
+      "title": "Gayr-i munsarifin hükmü; iki sayılan sebepler",
+      "body": [
+        "“Hükmü, kesre ve tenvinin olmamasıdır”: ca'e Ahmedü, ra'eytü Ahmede, merartü bi-Ahmede, 7. dersin dediği gibi fethayla cer. Kaide en az sözle verilmiştir: gayr-i munsarifin eksiği tam olarak fiilin eksiğidir, i'rabının geri kalanı korunur.",
+        "“Zaruret ya da tenasüb için munsarif yapılabilir.” Zaruret (zarure) şairindir: bir hece daha isteyen bir mısra, gayr-i munsarife tenvinini ya da kesresini verebilir. Tenasüb, gayr-i munsarifin munsarif kelimelerin yanında durup onlar gibi duyulmak için çekilmesidir. Kitabın örneği Kur'an'dandır (el-İnsan 76:4), selasilen ve ağlalen “zincirler ve bukağılar”, Nafi' ve başkalarının okuyuşuyla: selasil, ağlalen'e uymak için çekilir. Hafs'ın kıraatinde selasile'dir, tenvinsiz; ikisi de Kur'an kıraatidir.",
+        "“İkisinin yerini tutan, cem' ve iki te'nis elifidir.” Bunlar iki sayılan sebeplerdir. Mesacid ve mesabih gibi müntehe'l-cümu' sigası bir cem'dir, ve artık cem' yapılamayan bir cem': iki kat cem'. Te'nis elifi, hubla “hamile”de kısa (maksure), hamra' “kırmızı (müe.)” ve sahra' “çöl”de uzun (memdude), kelimeyi müennes yapar ve ona bağlıdır, te ise öyle değildir: te gelir gider (kaimetün, kaimün), elif hiç ayrılmaz. Bu yüzden sahra'ü, ne alem ne vasıf olduğu halde gayr-i munsariftir.",
+        "Kitabın henüz söylemediği bir şey: gayr-i munsarif el- ile ya da izafette yeniden kesre alır, bi'l-ahmeri, bi-Ahmediküm. Bu, dokuz sebepten sonra babın sonunda gelir (19. ders)."
+      ],
+      "terms": [
+        "zaruret: bir beytin vezninin gerektirdiği",
+        "yanındaki kelimelere tenasüb",
+        "iki te'nis elifi, kısa (hubla) ve uzun (hamra')",
+        "müntehe'l-cümu' sigası, mesacid gibi"
+      ],
+      "examples": [
+        "fethayla cer, tenvin yok",
+        "tenasüb için munsarif (el-İnsan 76:4, Nafi' kıraatinde)",
+        "ikisinin yerini tutan bir sebep: te'nis elifi"
+      ],
+      "diagram": {
+        "caption": "İki sayılan sebepler (s. 3–4)",
+        "labels": {
+          "Stands for two causes": "İki sebebin yerini tutar",
+          "the furthest plural": "müntehe'l-cümu'",
+          "the short alif": "kısa elif",
+          "the long alif": "uzun elif"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Bi-'den sonra cer haline koyun: Ahmedü; sahra'ü; mesacidü.",
+          "answer": "Bi-Ahmede, bi-sahra'e, bi-mesacide: fetha, tenvin yok."
+        },
+        {
+          "prompt": "Hubla'nın tek sebebi olduğu halde neden gayr-i munsariftir?",
+          "answer": "Te'nis elifi iki sebebin yerini tutar: kelimeyi müennes yapar ve ona bağlıdır."
+        },
+        {
+          "prompt": "Gayr-i munsarif hangi iki durumda munsarif yapılabilir?",
+          "answer": "Şiirde zaruret için ve yanındaki munsarif kelimelere tenasüb için, selasilen ve ağlalen gibi."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Gayr-i munsarifin hükmü…",
+          "options": [
+            "kesre ve tenvin yok",
+            "zamme yok",
+            "i'rab yok",
+            "tenvinsiz kesre"
+          ],
+          "explanation": "“En la kesre ve la tenvin.”"
+        },
+        {
+          "prompt": "Nafi' kıraatinde selasilen munsariftir…",
+          "options": [
+            "hata olarak",
+            "vezin için",
+            "ağlalen'e tenasüb için",
+            "müfred olduğu için"
+          ],
+          "explanation": "Tenasüb."
+        },
+        {
+          "prompt": "Hangi sebepler ikisinin yerini tutar?",
+          "options": [
+            "alemiyyet ve adl",
+            "cem' ve te'nis elifleri",
+            "vasf ve vezn-i fiil",
+            "ucme ve terkib"
+          ],
+          "explanation": "“Cem' ve iki te'nis elifi.”"
+        },
+        {
+          "prompt": "Sahra'ü neden gayr-i munsariftir?",
+          "options": [
+            "alemiyyet",
+            "adl",
+            "ucme",
+            "uzun te'nis elifi"
+          ],
+          "explanation": "İki sayılan bir sebep."
+        },
+        {
+          "prompt": "Te'nis elifi neden iki sayılır?",
+          "options": [
+            "uzundur",
+            "kelimeyi müennes yapar ve ondan hiç ayrılmaz",
+            "sondadır",
+            "illet harfidir"
+          ],
+          "explanation": "Te'nis, bir de kelimeye bağlılığı."
+        },
+        {
+          "prompt": "Merartü bi-Ahmede'de cer neyle gösterilir?",
+          "options": [
+            "fetha",
+            "kesre",
+            "takdiri kesre",
+            "ya"
+          ],
+          "explanation": "Gayr-i munsarifin ceri."
+        },
+        {
+          "prompt": "Zaruret neye aittir?",
+          "options": [
+            "Kur'an'a",
+            "çocukların konuşmasına",
+            "nesre",
+            "şiire"
+          ],
+          "explanation": "Bir beytin vezninin gerektirdiği."
+        }
+      ],
+      "text": [
+        "Hükmü, kesre ve tenvinin olmamasıdır. Zaruret ya da tenasüb için munsarif yapılabilir, selasilen ve ağlalen “zincirler ve bukağılar” gibi. [İki sebebin] yerini tutan da cem' ve iki te'nis elifidir."
+      ]
+    },
+    "12": {
+      "title": "Adl, tahkiki ve takdiri",
+      "body": [
+        "“Adl, [ismin] asli sigasından çıkmasıdır.” Kelime bir sigada duyulur, ma'nası ise başka bir sigaya, bıraktığı sigaya aittir. İki çeşittir. Tahkiki (tahkikan): gayr-i munsarifliğin kendisinden başka bir şey kelimenin değiştiğini gösterdiğinde. Takdiri (takdiren): tek işaret Arapların kelimeyi çekmemesi olduğunda ve ikinci bir sebep bulunamadığında.",
+        "Tahkiki olanlar. Sülase ve meslese “üçer üçer” demektir: ma'naları selaseten selaseten, iki kez söylenen sayıdır, kısa siga tekrarlananın yerini tutar, mesna ve sülase ve rüba'a “ikişer, üçer ve dörder” (en-Nisa 4:3) gibi. Uhar “diğerleri (müe. cem')”, uhra'nın cem'i, bir ism-i tafdil sigasıdır; el- ve min olmadan tek siga olan aher'i koruması gerekirdi; uhar denmesi değişikliktir. Cüme' “hepsi”, müennes cem'lerin te'kid sözü, hamra'nın cem'i hümr gibi cem'a'nın cem'i olarak cüm' olmalıydı. Sülase, meslese ve uhar'da ikinci sebep vasftır.",
+        "Takdiri olanlar: Ömer ve Züfer. Araplar onları hiç çekmez; alem tek sebeptir ve ikincisi görünmez; bu yüzden nahiv alimleri onların Amir ve Zafir'den değiştirildiğini farz eder. Adl burada duyulana uymak için yapılmış bir farzdır, kimsenin duyduğu bir değişiklik değil.",
+        "“Ve Benu Temim'de Katami babı”: Katami ve Hazami gibi fe'ali vezninde kadın adları. Hicaz ehli onları her halde kesre üzere mebni kılar; Benu Temim gayr-i munsarif sayar, Katamu, Katame, ve onlara göre kelime Katıme'den değiştirilmiş farz edilir. Kitap lehçeyi anar, çünkü kelime yalnız onda gayr-i munsariftir; Hicazlılara göre hiç mu'reb değildir."
+      ],
+      "terms": [
+        "ismin asli sigasından çıkması",
+        "tahkiki adl: değişiklik gayr-i munsariflikten ayrı olarak görünür",
+        "takdiri adl, gayr-i munsarifin ikinci bir sebebi olsun diye farz edilen",
+        "değiştirilmiş kelime (ma'dul)"
+      ],
+      "examples": [
+        "“ikişer, üçer ve dörder” (en-Nisa 4:3): iki kez söylenen sayılardan değiştirilmiş",
+        "“başka günlerden bir sayı” (el-Bakara 2:184): uhara, fethayla mecrur",
+        "Ömer, Amir'den değiştirildiği farz edilir"
+      ],
+      "diagram": {
+        "caption": "Kitabın örneklerinde adl (s. 4)",
+        "labels": {
+          "Word": "Kelime",
+          "Changed from": "Asıl",
+          "Kind": "Çeşit",
+          "Second cause": "İkinci sebep",
+          "real": "tahkiki",
+          "the adjective": "vasf",
+          "—": "—",
+          "supposed": "takdiri",
+          "proper name": "alemiyyet",
+          "supposed: Tamīm": "takdiri: Temim"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Ömerü'de hangi adl vardır, tahkiki mi takdiri mi, uharu'da hangisi? Nereden biliyoruz?",
+          "answer": "Ömerü: takdiri. Yalnız Arapların onu çekmediğini biliyoruz, bu yüzden ikinci bir sebep, Amir'den bir değişiklik, farz edilir. Uharu: tahkiki. İsm-i tafdilin kaidesi, gayr-i munsarifliğinden ayrı olarak sigasının değiştiğini gösterir."
+        },
+        {
+          "prompt": "Katam'ı Hicaz'ın ve Temim'in söylediği gibi üç halde söyleyin.",
+          "answer": "Hicaz: her halde Katami, kesre üzere mebni. Temim: Katamu, Katame, bi-Katame, gayr-i munsarif."
+        },
+        {
+          "prompt": "Mesna ve sülase ve rüba'a ne demektir, kelimeler neden gayr-i munsariftir?",
+          "answer": "“İkişer ikişer, üçer üçer ve dörder dörder”: her biri iki kez söylenen sayıdan değiştirilmiştir ve her biri bir vasıftır: adl ve vasf."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Adl…",
+          "options": [
+            "ismin asli sigasından çıkmasıdır",
+            "ma'na değişikliğidir",
+            "bir harfin düşmesidir",
+            "bir cem' sigasıdır"
+          ],
+          "explanation": "“Hurucühu an sigatihi'l-asliyye.”"
+        },
+        {
+          "prompt": "Ömer'in neden değiştirildiği farz edilir?",
+          "options": [
+            "Amr",
+            "Amir",
+            "Ümran",
+            "Ma'mer"
+          ],
+          "explanation": "Züfer'in Zafir'den olduğu gibi."
+        },
+        {
+          "prompt": "Ömer'in adli neden takdiri diye adlandırılır?",
+          "options": [
+            "yabancıdır",
+            "te'nis elifi vardır",
+            "gayr-i munsarif olmasından başka değişikliği gösteren bir şey yoktur",
+            "cem'dir"
+          ],
+          "explanation": "Ada ikinci bir sebep vermek için adl farz edilir."
+        },
+        {
+          "prompt": "Sülase ne demektir?",
+          "options": [
+            "üç",
+            "üçüncü",
+            "üçte bir",
+            "üçer üçer"
+          ],
+          "explanation": "Selaseten selaseten'den değiştirilmiş."
+        },
+        {
+          "prompt": "Benu Temim'de Katam…",
+          "options": [
+            "gayr-i munsariftir",
+            "kesre üzere mebnidir",
+            "tam munsariftir",
+            "fetha üzere mebnidir"
+          ],
+          "explanation": "Onlara göre Katıme'den değiştirilmiştir."
+        },
+        {
+          "prompt": "Hangisi tahkiki adldir?",
+          "options": [
+            "Züfer",
+            "uhar",
+            "Ömer",
+            "Temim'de Katam"
+          ],
+          "explanation": "İsm-i tafdilin kaidesi değişikliği gösterir."
+        },
+        {
+          "prompt": "Hicaz ehline göre Katami…",
+          "options": [
+            "gayr-i munsariftir",
+            "takdiren mu'rebdir",
+            "kesre üzere mebnidir",
+            "munsariftir"
+          ],
+          "explanation": "Bu yüzden onlara göre hiç gayr-i munsarif değildir."
+        }
+      ],
+      "text": [
+        "Adl, [ismin] asli sigasından çıkmasıdır, tahkikan, sülase ve meslese “üçer üçer”, uhara “diğerleri (cem')” ve cüme'a “hepsi (müe. cem')” gibi, ya da takdiren, Ömere, Züfere ve Benu Temim'de Katami babı gibi."
+      ]
+    },
+    "13": {
+      "title": "Vasf",
+      "body": [
+        "“Vasf: şartı, aslında vasıf olmasıdır.” Muteber olan, kelimenin ilk vaz' edilişidir, şimdi nasıl kullanıldığı değil. “Bu yüzden [ad olarak kullanılmanın] galebesi ona zarar vermez” (galebe): Arapların çoğunlukla bir şeyin adı olarak kullanmaya başladığı bir vasıf, vasıflık sebebini korur. Esved “siyah” ve erkam “benekli” yılan türlerinin adı olmuş, edhem “koyu renkli” bukağının adı olmuştur; gayr-i munsarif kalırlar, çünkü her biri aslında ef'al vezninde, vezn-i fiil üzere bir vasıftır.",
+        "“Bu yüzden merartü bi-nisvetin erba'in'de erba'ün munsariftir”: erba' “dört” burada kadınları vasfeder ve iki sebep gibi görünen ef'al veznindedir. Ama erba' aslında bir sayıdır, vasıf değil; vasıf olarak kullanılması arızidir, bu yüzden geriye tek sebep, vezn-i fiil, kalır ve munsariftir.",
+        "“Ef'a, ecdel ve ahyel'i gayr-i munsarif yapmak zayıftır.” Bunlar aslında isimdir, hayvan adları: engerek, şahin ve bir kuş. Bazı Araplar onları, şahinin kuvveti (cedl) ya da kuşun benekleri (hilan) gibi bir vasıf ma'nası taşıyorlarmış gibi çekmediler. Kitap bunu zayıf sayar: munsariftirler, ef'an, ecdelün, ahyelün.",
+        "Metin tek bir kaideyi iki yöne çevirir: aslında vasıf olan, ad olsa da vasıf kalır (esved); aslında isim olan da, vasıf olarak kullanılsa (erba') ya da bir vasıf saklıyor gibi görünse (ecdel) de vasıf olmaz. Her örnekte ikinci sebep vezn-i fiildir, ef'al; vasf alemiyyetle hiçbir zaman birleşmez, 19. dersin göstereceği gibi."
+      ],
+      "terms": [
+        "vasıf olmak, gayr-i munsarifin sebebi olarak",
+        "ilk vaz'ıyla vasıf olan",
+        "galebe: bir vasfın çoğunlukla ad olarak kullanılmaya başlaması",
+        "arızi vasıf: vasıf olarak kullanılan bir isim, erba' gibi"
+      ],
+      "examples": [
+        "esved, yılan: yine gayr-i munsarif",
+        "erba'in munsarif: aslında bir sayı",
+        "ecdel munsarif, kitabın tercih ettiği gibi"
+      ],
+      "diagram": {
+        "caption": "Aslında vasıf mı, değil mi (s. 4)",
+        "labels": {
+          "Word": "Kelime",
+          "Used for": "Kullanıldığı şey",
+          "Adjective in origin?": "Aslında vasıf mı?",
+          "Ruling": "Hüküm",
+          "a snake": "bir yılan",
+          "yes": "evet",
+          "diptote": "gayr-i munsarif",
+          "a fetter": "bir bukağı",
+          "four women": "dört kadın",
+          "no: a number": "hayır: sayı",
+          "declined": "munsarif",
+          "the viper": "engerek",
+          "no": "hayır",
+          "declined (stronger)": "munsarif (daha kuvvetli)",
+          "the falcon": "şahin",
+          "a bird": "bir kuş"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Edhem bir bukağıyı adlandırdığı halde neden gayr-i munsarif kalır?",
+          "answer": "Çünkü aslında bir vasıftır, “koyu renkli”, vezn-i fiil üzeredir; ad olarak kullanılmanın galebesi de vasfa zarar vermez."
+        },
+        {
+          "prompt": "Merartü bi-nisvetin erba'in'de erba'in neden munsariftir?",
+          "answer": "Ef'al veznindedir, ama yalnız arızi olarak vasıftır: erba' aslında bir sayıdır. Tek sebebi olduğu için munsariftir."
+        },
+        {
+          "prompt": "Kitap ecdel için hangi okuyuşu tercih eder, neden?",
+          "answer": "Munsarif olanı, ecdelün: ecdel aslında bir isimdir, şahin; onu farz edilen bir vasıf ma'nası için gayr-i munsarif yapmak zayıftır."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Vasfın sebep olarak şartı, onun… olmasıdır.",
+          "options": [
+            "şimdi vasıf",
+            "aslında vasıf",
+            "alem",
+            "müennes"
+          ],
+          "explanation": "“Vasfen fi'l-asl.”"
+        },
+        {
+          "prompt": "Bir yılanın adı olarak esved…",
+          "options": [
+            "gayr-i munsariftir",
+            "munsariftir",
+            "mebnidir",
+            "yabancıdır"
+          ],
+          "explanation": "Ad olarak galebesi ona zarar vermez."
+        },
+        {
+          "prompt": "Nisvetin erba'in'de erba' munsariftir, çünkü…",
+          "options": [
+            "müennestir",
+            "el- almıştır",
+            "yalnız arızi olarak vasıftır: aslında bir sayı",
+            "cem'dir"
+          ],
+          "explanation": "Tek sebep: vezn-i fiil."
+        },
+        {
+          "prompt": "Galebe ne demektir?",
+          "options": [
+            "tenvinin düşmesi",
+            "iki sebebin birleşmesi",
+            "siga değişikliği",
+            "bir vasfın ad olarak kullanılmaya başlaması"
+          ],
+          "explanation": "Yılan için esved gibi."
+        },
+        {
+          "prompt": "Kitap ecdel'in gayr-i munsarif okuyuşuna ne der?",
+          "options": [
+            "en iyisi",
+            "zayıf",
+            "Kur'an'da bir hata",
+            "Temimce"
+          ],
+          "explanation": "“Ve duafe men'u …”"
+        },
+        {
+          "prompt": "Edhem, esved ve erkam'da ikinci sebep…",
+          "options": [
+            "alemiyyet",
+            "cem'",
+            "vezn-i fiil",
+            "adl"
+          ],
+          "explanation": "Ef'al, a'lemü “bilirim”in vezni."
+        },
+        {
+          "prompt": "Kitabın tercih ettiği görüşe göre hangisi munsariftir?",
+          "options": [
+            "esved, yılan",
+            "edhem, bukağı",
+            "ahmer",
+            "ahyel, kuş"
+          ],
+          "explanation": "Aslında bir isim."
+        }
+      ],
+      "text": [
+        "Vasf: şartı, aslında vasıf olmasıdır; bu yüzden [ad olarak kullanılmanın] galebesi ona zarar vermez. Bu yüzden merartü bi-nisvetin erba'in “dört kadına uğradım”da erba'ün munsariftir; yılan için esvedü “siyah” ve erkamü “benekli”, bukağı için edhemü “koyu renkli” ise gayr-i munsariftir; yılan için ef'an “engerek”, şahin için ecdelin ve bir kuş için ahyelin'i gayr-i munsarif yapmak ise zayıftır."
+      ]
+    },
+    "14": {
+      "title": "Te'nis",
+      "body": [
+        "Te'nis üç şekilde sebeptir. Te ile olanda “şartı alemiyyettir”: Talhatü, Fatımatü ve Hamzetü gayr-i munsariftir, kaimetün “ayakta duran (müe.)” ve şeceratün “bir ağaç” ise munsariftir, çünkü te tek başına bir sebeptir. Te bir erkek adında bile muteberdir: Talha ve Hamza erkekti. Üçüncü şekil, te'nis elifi, hiçbir şarta muhtaç değildir, çünkü iki sebebin yerini tutar (11. ders).",
+        "“Ma'nevi müennes de öyledir”: Zeyneb, Hind ve Su'ad gibi te'nis alameti olmayan müennes bir ad da alem olmalıdır. Sonra kitap, tesirinin “kesin” olması (tehattüm-i te'sir) için bir şart ekler: üçten fazla harf (Zeyneb), ya da ortası harekeli (Sekar, Cehennem'in bir adı), ya da ucme (Mah ve Cur, İran'da şehir adları). Üçünden hiçbiri bulunmayınca, Hind gibi, üç harfli, ortası sakin ve Arapça olunca, ikisi de caizdir: Hindü ve Hindün.",
+        "“Bir müzekkere onunla ad verilirse, şartı üçten fazla harftir”: müennes bir kelimeyle adlandırılmış bir erkek. Kadem “ayak” müennestir, ama üç harflidir: erkek adı olarak munsariftir, Kademün. Akreb “akrep” dört harfli bir müennestir: erkek adı olarak gayr-i munsariftir, Akrebü. Bir erkeğe ad verilince kelimenin te'nisi zayıflar ve onu sebep olarak tutan yalnız tenin yerini tutan dördüncü harftir.",
+        "Metni bir merdiven gibi okuyun. Te ile, alemiyyet yeter. Alamet olmadan alemiyyet gerekir ve, kesin olması için, bir kuvvet daha: uzunluk, harekeli orta ya da ucme. Bir erkeğe verilen müennes kelime uzunluğa muhtaçtır. Te'nis ne kadar zayıfsa, kitap kelimeden o kadar çok şey ister."
+      ],
+      "terms": [
+        "te ile te'nis, Talha gibi",
+        "ma'nevi te'nis, alametsiz, Zeyneb gibi",
+        "tesirin kesinliği: gayr-i munsariflik zorunlu olur",
+        "harekeli orta harf, Sekar'daki gibi"
+      ],
+      "examples": [
+        "te ile bir erkek adı: gayr-i munsarif",
+        "Hind: ikisi de caiz",
+        "“Sizi Sekar'a ne soktu?” (el-Müddessir 74:42)",
+        "iki erkek, Kadem (munsarif) ve Akreb (gayr-i munsarif)"
+      ],
+      "diagram": {
+        "caption": "Sebep olarak te'nis (s. 4)",
+        "labels": {
+          "Name": "Ad",
+          "Kind": "Çeşit",
+          "Condition met": "Bulunan şart",
+          "Ruling": "Hüküm",
+          "with the tāʾ": "te ile",
+          "proper name": "alemiyyet",
+          "diptote": "gayr-i munsarif",
+          "by meaning": "ma'nevi",
+          "over three letters": "üçten fazla harf",
+          "vowelled middle": "harekeli orta",
+          "foreign": "ucme",
+          "none of the three": "üçünden hiçbiri",
+          "both allowed": "ikisi de caiz",
+          "a man's name": "erkek adı",
+          "three letters only": "yalnız üç harf",
+          "declined": "munsarif"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Gayr-i munsarif mi, munsarif mi, ikisi de mi? Su'ad; Da'd; Leyla; Hamza.",
+          "answer": "Su'ad: gayr-i munsarif (ma'nevi müennes, alem, üçten fazla harf). Da'd: ikisi de caiz (üç harf, ortası sakin, Arapça). Leyla: gayr-i munsarif (te'nis elifi iki sebebin yerini tutar). Hamza: gayr-i munsarif (alemiyyetle te)."
+        },
+        {
+          "prompt": "Kadem erkek adı olarak neden munsariftir de Akreb değildir?",
+          "answer": "Çünkü bir erkeğe ad verilen müennes kelime üçten fazla harfe muhtaçtır: Kadem'in üç, Akreb'in dört harfi vardır."
+        },
+        {
+          "prompt": "Kaimetün'ün tesi olduğu halde neden munsariftir?",
+          "answer": "Te ancak alemiyyetle sebep sayılır; kaime bir vasıftır, alem değildir, bu yüzden tek sebebi vardır."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Te'nis tesi ancak neyle sebep sayılır?",
+          "options": [
+            "vasf",
+            "alemiyyet",
+            "cem'",
+            "adl"
+          ],
+          "explanation": "“Şartı alemiyyettir.”"
+        },
+        {
+          "prompt": "Hind munsarif yapılabilir, çünkü…",
+          "options": [
+            "yabancıdır",
+            "tesi vardır",
+            "üç harfli, ortası sakin ve Arapçadır",
+            "erkek adıdır"
+          ],
+          "explanation": "Üç kuvvetten hiçbiri onda yoktur."
+        },
+        {
+          "prompt": "Sekar neden dolayı gayr-i munsarif olmak zorundadır?",
+          "options": [
+            "harekeli orta harfi",
+            "uzunluğu",
+            "ucmesi",
+            "te"
+          ],
+          "explanation": "Üç harf, ama ortası harekeli."
+        },
+        {
+          "prompt": "Mah ve Cur gayr-i munsarif olmak zorundadır, çünkü…",
+          "options": [
+            "uzundurlar",
+            "cem'dirler",
+            "vasıftırlar",
+            "yabancıdırlar"
+          ],
+          "explanation": "Ucme tesiri kesin kılar."
+        },
+        {
+          "prompt": "Erkek adı olarak Akreb…",
+          "options": [
+            "munsariftir",
+            "gayr-i munsariftir",
+            "mebnidir",
+            "ikisi de"
+          ],
+          "explanation": "Üçten fazla harf."
+        },
+        {
+          "prompt": "Erkek adı olarak Kadem munsariftir, çünkü…",
+          "options": [
+            "yabancıdır",
+            "ortası harekelidir",
+            "vasıftır",
+            "yalnız üç harflidir"
+          ],
+          "explanation": "Erkeğe ad olunca üçten fazlasına muhtaçtır."
+        },
+        {
+          "prompt": "Kaimetün munsariftir, çünkü…",
+          "options": [
+            "tesi bir alemle değildir",
+            "müzekkerdir",
+            "cem'dir",
+            "yabancıdır"
+          ],
+          "explanation": "Tek sebep."
+        }
+      ],
+      "text": [
+        "Te ile te'nis: şartı alemiyyettir; ma'nevi müennes de öyledir. Tesirinin kesin olmasının şartı üçten fazla harf, ya da orta harfin harekeli olması, ya da ucmedir: bu yüzden Hindün munsarif yapılabilir, Zeynebü, Sekaru, Mahu ve Curu ise gayr-i munsariftir. Bir müzekkere onunla ad verilirse şartı üçten fazla harftir: bu yüzden Kademün munsarif, Akrebü gayr-i munsariftir."
+      ]
+    },
+    "15": {
+      "title": "Ma'rife ve ucme",
+      "body": [
+        "“Ma'rife: şartı alemiyyet olmasıdır.” Ma'rife isimlerden yalnız alem sebep sayılır. Diğerleri sayılamaz: zamir, ism-i işaret ve ism-i mevsul mebnidir, meselenin dışındadır; el- ya da izafetle ma'rife olmuş bir isim ise her halükarda kesre alır (19. ders). Bu yüzden dokuzun listesinde ma'rife alem demektir ve kitap bundan sonra ona alemiyyet der.",
+        "Ucme: “şartı, yabancı dilde alem olmasıdır.” Ad Arapçaya zaten ad olarak girmelidir, İbrahim, İsmail ve Ya'kub gibi. Arapçaya alınmış yabancı bir cins isim, licam “gem” gibi, artık Arapça bir kelimedir; ucmesi muteber değildir, sonradan bir erkeğe onunla ad verilse bile.",
+        "Sonra baskı şöyle okur: “ya da orta harfin harekeli olması, ya da üçten fazla harf”, ve örnekler bunun nasıl kastedildiğini gösterir: “bu yüzden Nuhun munsariftir, Şeterü ve İbrahimü gayr-i munsariftir.” Nuh yabancı bir alemdir, yine de munsariftir: yabancı dilde ad olmak tek başına yetmez. Şeter üç harfli ve ortası harekelidir, İbrahim üçten fazla: bunlar gayr-i munsariftir. Demek ki birinci şart her zaman gerekir, onunla birlikte de diğer ikisinden biri; Hidayetü'n-nahv'in açıkça dediği gibi: yabancı dilde, üçten fazla harfli ya da üç harfli ve ortası harekeli bir alem.",
+        "Orta harf neden önemli olsun? Nuh ve Lut gibi ortası sakin kısa bir ad dile hafiftir ve hafifliği ikinci sebebine ağır basar; Kur'an ikisini de munsarif okur: inna erselna Nuhan “Biz Nuh'u gönderdik”. Uzunluk ya da harekeli orta, adı engellenecek kadar ağırlaştırır. Aynı hafifliğe Hind'de rastlamıştık."
+      ],
+      "terms": [
+        "ma'rife: sebep olarak yalnız alemin ma'rifeliği",
+        "ucme: Arapçadan başka bir dilden alınmış ad olmak",
+        "yabancı dilde zaten alem olmak",
+        "üçten fazla harf"
+      ],
+      "examples": [
+        "licam: yabancı, ama kendi dilinde ad değil: munsarif",
+        "“Biz Nuh'u gönderdik” (Nuh 71:1): Nuh munsarif",
+        "İbrahim: yabancı, ad, üçten fazla harf"
+      ],
+      "diagram": {
+        "caption": "Ucme ve şartları (s. 4)",
+        "labels": {
+          "Name": "Ad",
+          "A name in its language?": "Kendi dilinde ad mı?",
+          "Over three, or vowelled middle?": "Üçten fazla ya da harekeli orta?",
+          "Ruling": "Hüküm",
+          "yes": "evet",
+          "over three letters": "üçten fazla harf",
+          "diptote": "gayr-i munsarif",
+          "vowelled middle": "harekeli orta",
+          "neither": "hiçbiri",
+          "declined": "munsarif",
+          "no: a common noun": "hayır: cins isim",
+          "—": "—"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Gayr-i munsarif mi, munsarif mi? Ya'kub; Lut; İshak; licam.",
+          "answer": "Ya'kub: gayr-i munsarif (yabancı bir ad, üçten fazla harf). Lut: munsarif (üç harf, ortası sakin). İshak: gayr-i munsarif (üçten fazla harf). Licam: munsarif (kendi dilinde cins isim, ad değil)."
+        },
+        {
+          "prompt": "Ma'rife sebep olarak neden yalnız alem demektir?",
+          "answer": "Diğer ma'rife isimler ya mebnidir (zamirler, işaret ve mevsul isimleri) ya da el- veya izafetle ma'rifedir, bunlarla da her gayr-i munsarif kesre alır; bu yüzden sebep olarak iş görebilen yalnız alemdir."
+        },
+        {
+          "prompt": "Baskı “ya da orta harfin harekeli olması” diye okur. Örnekler kastedileni nasıl gösterir?",
+          "answer": "Nuh yabancı bir alemdir, yine de munsariftir, demek ki ad tek başına yetmez. Şeter (harekeli orta) ve İbrahim (üçten fazla harf) gayr-i munsariftir. Demek ki ad gereklidir, diğer ikisinden biriyle birlikte."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Ma'rife isimlerden hangisi gayr-i munsarifin sebebi olabilir?",
+          "options": [
+            "zamir",
+            "el- almış isim",
+            "alem",
+            "ism-i işaret"
+          ],
+          "explanation": "“Şartı alemiyyet olmasıdır.”"
+        },
+        {
+          "prompt": "Ucme ancak kelime… ise muteberdir.",
+          "options": [
+            "yabancı dilde bir alem",
+            "Farsça",
+            "bir cem'",
+            "uzun"
+          ],
+          "explanation": "“Alemiyyet fi'l-acemiyye.”"
+        },
+        {
+          "prompt": "Nuh munsariftir, çünkü…",
+          "options": [
+            "Arapçadır",
+            "üç harfli ve ortası sakindir",
+            "ad değildir",
+            "el- almıştır"
+          ],
+          "explanation": "Munsarif olacak kadar hafiftir."
+        },
+        {
+          "prompt": "Şeter neden dolayı gayr-i munsariftir?",
+          "options": [
+            "uzunluğu",
+            "te",
+            "adl",
+            "harekeli orta harfi"
+          ],
+          "explanation": "Üç harf, ortası harekeli."
+        },
+        {
+          "prompt": "Farsçadan alınmış licam…",
+          "options": [
+            "gayr-i munsariftir",
+            "munsariftir: Farsçada ad değildi",
+            "mebnidir",
+            "yabancı ve addır"
+          ],
+          "explanation": "Bir cins isim, artık Arapça bir kelime."
+        },
+        {
+          "prompt": "Cerde İbrahim: merartü bi-…",
+          "options": [
+            "İbrahimin",
+            "İbrahimi",
+            "İbrahime",
+            "İbrahimü"
+          ],
+          "explanation": "Gayr-i munsarif: fetha, tenvin yok."
+        },
+        {
+          "prompt": "Örnekler baskıdaki “ya da”yı nasıl okur?",
+          "options": [
+            "üçünden biri yeter",
+            "yalnız uzunluk muteberdir",
+            "yabancı adlar her zaman gayr-i munsariftir",
+            "ad gerekir, diğer ikisinden biriyle"
+          ],
+          "explanation": "Yabancı bir ad olan Nuh munsariftir."
+        }
+      ],
+      "text": [
+        "Ma'rife: şartı alemiyyet olmasıdır.",
+        "Ucme: şartı, yabancı dilde alem olması, ya da orta harfin harekeli olması, ya da üçten fazla harftir: bu yüzden Nuhun munsariftir, Şeterü ve İbrahimü gayr-i munsariftir."
+      ]
+    },
+    "16": {
+      "title": "Cem'",
+      "body": [
+        "“Cem': şartı, he olmaksızın müntehe'l-cümu' sigasıdır.” Müntehe'l-cümu', üçüncü harfi elif olan ve elifinden sonra iki harf bulunan bir cem'-i mükesserdir, mesacid “mescitler” gibi, ya da ortası sakin üç harf, mesabih “kandiller” gibi. Ona “en son” denir, çünkü bir daha cem' yapılamaz; bu yüzden tek başına iki sebebin yerini tutar (11. ders).",
+        "“He olmaksızın”: ferazin'in cem'i olan ferazine “vezirler (satrançta)” sigaya sahiptir, ama sonundaki he onu müfred gibi yapar ve munsariftir: ferazinetün. He, cem'in ağırlığını giderir.",
+        "Kitap sonra kaidenin sınırındaki iki kelimeyi karara bağlar. Hadacir, sırtlanın adı olarak tek bir hayvanı adlandırır, yine de gayr-i munsariftir: cem'den (hadacir “koca karınlılar”) nakledilmiştir ve cem'in sigasını korur. Seravil “şalvar” cem' sigasında tek bir giysidir. Arapların çoğu onu çekmez ve iki açıklama verilir: vezindeki Arapça kelimeler gibi (mesabih gibi) muamele görmüş yabancı bir kelime olduğu, ya da farz edilen bir müfredin, sirvale'nin, Arapça cem'i olduğu. Onu çekenler, olduğu gibi müfred sayarlar, ve o zaman “bir müşkil yoktur”.",
+        "Son olarak: “ref' ve cerde cevarin gibisi kadın gibidir.” Cariye'nin cem'i olan cevari “cariyeler”, ya ile biten bir müntehe'l-cümu'dur. Ref' ve cerde yasını kaybeder ve kadın gibi tenvin alır: hazihi cevarin, merartü bi-cevarin. Nasbda ya, gayr-i munsarifin fethası ile ve tenvinsiz duyulur: ra'eytü cevariye. Cevarin'in tenvini munsarif bir ismin tenvini değildir: nahiv alimleri ona yanın yerini tutan ivaz tenvini der."
+      ],
+      "terms": [
+        "müntehe'l-cümu' sigası, bir daha cem' yapılamayan",
+        "menkul: bir kullanımdan diğerine aktarılmış kelime, cem'den ada geçen gibi",
+        "ivaz tenvini, düşen bir harfin yerini tutan"
+      ],
+      "examples": [
+        "fethayla cer",
+        "munsarif: he",
+        "ref' ve cerde kadın gibi; nasbda gayr-i munsarif"
+      ],
+      "diagram": {
+        "caption": "Sebep olarak cem' (s. 4–5)",
+        "labels": {
+          "Word": "Kelime",
+          "Ruling": "Hüküm",
+          "Why": "Neden",
+          "diptote": "gayr-i munsarif",
+          "the furthest plural": "müntehe'l-cümu'",
+          "declined": "munsarif",
+          "the hāʾ": "he",
+          "a name carried over from the plural": "cem'den nakledilmiş ad",
+          "diptote, mostly": "çoğunlukla gayr-i munsarif",
+          "foreign, or the plural of sirwāla": "yabancı, ya da sirvale'nin cem'i",
+          "in rafʿ and jarr": "ref' ve cerde"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Gayr-i munsarif mi, munsarif mi? menazilü; sanadiku; sayakıletün; devabbü.",
+          "answer": "Menazil: gayr-i munsarif (eliften sonra iki harf). Sanadik: gayr-i munsarif (eliften sonra üç harf, ortası sakin). Sayakıle: munsarif (he). Devabb: gayr-i munsarif (eliften sonra şeddeli bir harf)."
+        },
+        {
+          "prompt": "Cevari'yi üç halde verin.",
+          "answer": "Hazihi cevarin, ra'eytü cevariye, merartü bi-cevarin."
+        },
+        {
+          "prompt": "Hadacir tek bir sırtlanı adlandırdığı halde neden gayr-i munsariftir?",
+          "answer": "Çünkü cem'den nakledilmiştir ve tek başına iki sebebin yerini tutan müntehe'l-cümu' sigasını korur."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Cem' ancak şunda sebep sayılır:",
+          "options": [
+            "her cem'-i mükesserde",
+            "cem'-i salimde",
+            "he olmaksızın müntehe'l-cümu' sigasında",
+            "alemlerin cem'lerinde"
+          ],
+          "explanation": "“Sigatü müntehe'l-cümu' bi-gayri ha.”"
+        },
+        {
+          "prompt": "Ferazine neden munsariftir?",
+          "options": [
+            "he'si",
+            "ma'nası",
+            "ucmesi",
+            "uzunluğu"
+          ],
+          "explanation": "He onu müfred gibi yapar."
+        },
+        {
+          "prompt": "Ra'eytü …, “cariyeler gördüm”.",
+          "options": [
+            "cevarin",
+            "cevariye",
+            "cevariyen",
+            "cevari"
+          ],
+          "explanation": "Nasbda ya, fetha ile ve tenvinsiz duyulur."
+        },
+        {
+          "prompt": "Sırtlanın adı olan Hadacir gayr-i munsariftir, çünkü…",
+          "options": [
+            "müennestir",
+            "vasıftır",
+            "yabancıdır",
+            "cem'den nakledilmiştir"
+          ],
+          "explanation": "Cem'in sigasını korur."
+        },
+        {
+          "prompt": "Seravil çekilmediğinde ne olduğu söylenir?",
+          "options": [
+            "serave'nin cem'i",
+            "yabancı, ya da farz edilen sirvale'nin cem'i",
+            "bir alem",
+            "bir tesniye"
+          ],
+          "explanation": "Kitaptaki iki açıklama."
+        },
+        {
+          "prompt": "Merartü bi-cevarin'deki tenvin…",
+          "options": [
+            "munsarif bir ismin tenvini",
+            "bir hata",
+            "yanın yerine bir ivaz tenvini",
+            "tenasüb tenvini"
+          ],
+          "explanation": "Düşen yanın yerini tutar."
+        },
+        {
+          "prompt": "Hangisi müntehe'l-cümu' sigasındadır?",
+          "options": [
+            "rical",
+            "kütüb",
+            "müslimun",
+            "mesabih"
+          ],
+          "explanation": "Eliften sonra üç harf, ortası sakin."
+        }
+      ],
+      "text": [
+        "Cem': şartı, he olmaksızın müntehe'l-cümu' sigasıdır, mesacide “mescitler” ve mesabiha “kandiller” gibi. Ferazinetün “vezirler (satrançta)” ise munsariftir; sırtlanın adı olarak Hadacirü gayr-i munsariftir, çünkü cem'den nakledilmiştir. Seravilü “şalvar” çekilmediğinde, ki çoğu budur, onun vezindeşine hamledilmiş yabancı bir kelime olduğu söylenmiş, Arapça olup takdiren sirvaletin'in cem'i olduğu da söylenmiştir; çekildiğinde ise bir müşkil yoktur. Ref' ve cerde cevarin “cariyeler” gibisi kadın gibidir."
+      ]
+    },
+    "17": {
+      "title": "Terkib, zaid elif ve nun",
+      "body": [
+        "Terkib: “şartı alemiyyettir ve izafetle ya da isnadla olmamasıdır, Ba'lebekk gibi.” Tek bir ad olacak şekilde kaynaşmış iki kelime, Ba'lebekk (bir şehir), Hadramevt ve Ma'dikerib gibi, gayr-i munsarif olur, i'rab ikinci parça üzerindedir: ca'e Ma'dikeribü, ra'eytü Ma'dikeribe. İzafetten yapılmış bir ad, Abdullah gibi, izafetin i'rabını korur: Abdullahi, Abdellahi. Bir cümleden yapılmış bir ad, Teebbete şerran “kötülüğü koltuğunun altına aldı” denen şair gibi, her halde söylendiği gibi hikaye edilir.",
+        "Elif ve nun: “bir isimde iseler şartı alemiyyettir, İmran gibi.” İmran, Osman ve Mervan gayr-i munsariftir; bir bitkinin adı olan sa'dan ve -an ile biten diğer cins isimler munsariftir.",
+        "Bir vasıfta şart başkadır: “fa'lane'nin bulunmaması, ve denmiştir ki: fa'la'nın bulunması.” Sekran “sarhoş”un müennesi sekra'dır, sekrane değil: iki şarta göre de gayr-i munsarif. Nedman “nedim”in müennesi nedmane'dir: iki şarta göre de munsarif. İki şart ancak iki siganın hiçbirinin bulunmadığı yerde ayrılır, o da yalnız Allah için söylenen, müennesi olmayan rahman “çok merhametli”dir: birinci şarta göre (fa'lane yok) gayr-i munsarif, ikinci şarta göre (fa'la yok) munsariftir. “Bu yüzden ihtilaf rahman'dadır, sekran ve nedman'da değil.”",
+        "Müennes siga neden karar versin? Zaid elif ve nun sebep sayılır, çünkü hamra'daki iki te'nis elifine benzerler: sonda iki zaid harf, ardından te'nis tesi gelemez. Vasfın bir fa'lane'si olduğunda, onlardan sonra bir te gelir, benzerlik bozulur ve sebep kaybolur."
+      ],
+      "terms": [
+        "terkib: tek bir ad olacak şekilde kaynaşmış iki kelime",
+        "zaid elif ve nun, İmran'daki gibi",
+        "-an ile biten vasıf ve iki muhtemel müennesi"
+      ],
+      "examples": [
+        "i'rab ikinci parça üzerinde",
+        "sekran: gayr-i munsarif (müennesi sekra)",
+        "nedman: munsarif (müennesi nedmane)"
+      ],
+      "diagram": {
+        "caption": "Terkib, elif ve nun (s. 5)",
+        "labels": {
+          "Word": "Kelime",
+          "Kind": "Çeşit",
+          "Ruling": "Hüküm",
+          "blended name": "kaynaşmış ad",
+          "diptote": "gayr-i munsarif",
+          "name by iḍāfa": "izafetle ad",
+          "as an iḍāfa": "izafet gibi",
+          "name by isnād": "isnadla ad",
+          "told as said": "hikaye edilir",
+          "alif and nūn, a name": "elif ve nun, alem",
+          "alif and nūn, a plant": "elif ve nun, bitki",
+          "declined": "munsarif",
+          "adjective: sakrā": "vasıf: sekra",
+          "adjective: nadmāna": "vasıf: nedmane",
+          "adjective, no feminine": "vasıf, müennesi yok",
+          "disputed": "ihtilaflı"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Ra'eytü'den sonra nasb haline koyun: Hadramevt; Abdurrahman; Teebbete şerran.",
+          "answer": "Ra'eytü Hadramevte (kaynaşmış ad, gayr-i munsarif); ra'eytü Abde'r-Rahmani (izafet: birinci parça i'rabı alır, ikincisi mecrurdur); ra'eytü Teebbete şerran (bir cümle, olduğu gibi hikaye edilir)."
+        },
+        {
+          "prompt": "Atşan “susamış”ın müennesi atşa'dır; seyfan “uzun boylu”nun müennesi seyfane'dir. Hangisi gayr-i munsariftir?",
+          "answer": "Atşan gayr-i munsariftir: atşane yoktur (atşa ise vardır). Seyfan munsariftir, çünkü seyfane vardır."
+        },
+        {
+          "prompt": "Rahman neden ihtilaflıdır da sekran değildir?",
+          "answer": "Rahman'ın ne fa'lane'si ne fa'la'sı vardır: “fa'lane yok” şartına göre gayr-i munsarif, “fa'la var” şartına göre munsariftir. Sekran'ın sekra'sı var, sekrane'si yok: ikisine göre de gayr-i munsarif."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Terkib, ad şöyle olursa sebep sayılır:",
+          "options": [
+            "izafetle",
+            "kaynaşmış, ne izafetle ne isnadla",
+            "isnadla",
+            "herhangi bir mürekkeb"
+          ],
+          "explanation": "Ba'lebekk gibi."
+        },
+        {
+          "prompt": "Ad olarak Teebbete şerran…",
+          "options": [
+            "gayr-i munsariftir",
+            "munsariftir",
+            "söylendiği gibi hikaye edilir",
+            "kesre üzere mebnidir"
+          ],
+          "explanation": "Bir cümleden yapılmış ad."
+        },
+        {
+          "prompt": "Bir isimdeki elif ve nun ancak neyle muteberdir?",
+          "options": [
+            "alemiyyet",
+            "cem'",
+            "vasf",
+            "te"
+          ],
+          "explanation": "İmran gibi."
+        },
+        {
+          "prompt": "Bir bitki olan sa'dan…",
+          "options": [
+            "gayr-i munsariftir",
+            "mebnidir",
+            "yabancıdır",
+            "munsariftir"
+          ],
+          "explanation": "Cins isim: elif ve nun muteber değildir."
+        },
+        {
+          "prompt": "Nedman “nedim” munsariftir, çünkü…",
+          "options": [
+            "isimdir",
+            "nedmane vardır",
+            "üç harflidir",
+            "yabancıdır"
+          ],
+          "explanation": "Bir fa'lane vardır, bu yüzden şart bulunmaz."
+        },
+        {
+          "prompt": "Hangi kelime ihtilaflıdır?",
+          "options": [
+            "sekran",
+            "nedman",
+            "rahman",
+            "İmran"
+          ],
+          "explanation": "Ne fa'lane'si ne fa'la'sı vardır."
+        },
+        {
+          "prompt": "Ca'e Ma'dikeribü'de i'rab nerededir?",
+          "options": [
+            "ikinci parçada",
+            "birinci parçada",
+            "iki parçada",
+            "hiçbirinde: mebnidir"
+          ],
+          "explanation": "Kaynaşmış ad sonundan i'rab edilir."
+        }
+      ],
+      "text": [
+        "Terkib: şartı alemiyyettir ve izafetle ya da isnadla olmamasıdır, Ba'lebekke gibi.",
+        "Elif ve nun: bir isimde iseler şart alemiyyettir, İmrane gibi; ya da bir vasıfta iseler fa'lane'nin bulunmaması, ve denmiştir ki: fa'la'nın bulunması. Bu yüzden ihtilaf rahman “çok merhametli”dedir, sekran “sarhoş” ve nedman “nedim”de değil."
+      ]
+    },
+    "18": {
+      "title": "Vezn-i fiil",
+      "body": [
+        "Son sebep, vezn-i fiil, iki yoldan biriyle bulunur. Birincisi, “fiile has olması”: isimlerde bulunmayan bir vezin, fe''ale (şemmere) ve fu'ile (duribe) gibi. Şemmer ya da Durib adlı bir adam fiilin kendine has veznini taşır ve alemiyyetle ad gayr-i munsarif olur: ca'e Şemmerü, ra'eytü Duribe.",
+        "İkincisi, “başında fiilin ziyadesi gibi bir ziyade bulunması, [ismin] te kabul etmemesi”: muzarinin başladığı harflerden biriyle (e, n, y, t) başlayan, fiilin de sahip olduğu bir vezinde olan ve te'nis tesini alamayan bir isim. Ahmed, Yezid, Tağlib ve Nercis böyle adlardır: ahmedü “hamd ederim”, yezidü “artırır”, tağlibü “galip gelir (müe.)” ve nadribü “vururuz” gibi.",
+        "“Bu yüzden ahmerü gayr-i munsarif, ya'melün munsariftir.” Ahmer “kırmızı” ef'al veznindedir ve te alamaz: müennesi hamra'dır, hiçbir zaman ahmere değil. Bu yüzden vezni muteberdir ve vasfla birlikte iki sebep yapar. Ya'mel, çok çalışan güçlü bir deve, ya'melü fiili gibi yef'al veznindedir, ama te alır: nakatün ya'meletün “çok çalışan bir dişi deve”. Bir ismi bitiren te bir fiili hiçbir zaman böyle bitirmez; onu alan bir isim fiile benzemez, vezni muteber değildir ve munsariftir.",
+        "Tuzak: bir kelime vezne sahip olup başka bir sebepten yine munsarif olabilir. Nisvetin erba'in'deki erba' ef'al veznindedir ve te almaz, yine de 13. derste munsarif oldu, çünkü ikinci sebebi, vasf, yalnız arızidir. Her zaman iki sebebi de sayın."
+      ],
+      "terms": [
+        "vezn-i fiil, sebep olarak",
+        "yalnız fiilde bulunan vezin, fu'ile gibi",
+        "muzari harfleri: e, n, y, t",
+        "te'nis tesini kabul eden"
+      ],
+      "examples": [
+        "vezn-i fiil üzere bir ad",
+        "ahmer: gayr-i munsarif",
+        "ya'mel te alır, bu yüzden ya'melün munsariftir"
+      ],
+      "diagram": {
+        "caption": "Vezn-i fiil (s. 5)",
+        "labels": {
+          "Word": "Kelime",
+          "Pattern": "Vezin",
+          "Takes the tāʾ?": "Te alır mı?",
+          "Ruling": "Hüküm",
+          "faʿʿala, the verb's alone": "fe''ale, fiile has",
+          "—": "—",
+          "diptote": "gayr-i munsarif",
+          "fuʿila, the verb's alone": "fu'ile, fiile has",
+          "afʿal, with a prefix": "ef'al, ziyadeli",
+          "no": "hayır",
+          "no: ḥamrāʾ": "hayır: hamra'",
+          "yafʿal, with a prefix": "yef'al, ziyadeli",
+          "yes: yaʿmala": "evet: ya'mele",
+          "declined": "munsarif"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Gayr-i munsarif mi, munsarif mi? Yeşkür (bir ad); ahdar “yeşil”; ya'mel; Durib (bir ad).",
+          "answer": "Yeşkür: gayr-i munsarif (muzari harfi, te yok, alemiyyetle). Ahdar: gayr-i munsarif (ef'al, te yok, müennesi hadra'; vasfla). Ya'mel: munsarif (te alır). Durib: gayr-i munsarif (fiile has vezin, alemiyyetle)."
+        },
+        {
+          "prompt": "Vezn-i fiil hangi iki yolla bulunur?",
+          "answer": "Yalnız fiilde bulunan bir vezin (şemmere, duribe); ya da te kabul etmeyen bir isimde, fiilin ziyadesi gibi bir ziyadeyle (e, n, y, t) başlayan bir vezin."
+        },
+        {
+          "prompt": "Ya'mel'in vezni yef'al olduğu halde neden sebebi kaybeder?",
+          "answer": "Çünkü te'nis tesini kabul eder (ya'mele); te kabul eden bir isim fiile benzemez."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Hangi vezin fiile hastır?",
+          "options": [
+            "ef'al",
+            "fe''ale",
+            "fa'lan",
+            "mefa'il"
+          ],
+          "explanation": "Şemmere gibi."
+        },
+        {
+          "prompt": "Ahmer gayr-i munsariftir; sebepleri…",
+          "options": [
+            "alemiyyet ve adl",
+            "te'nis ve vasf",
+            "vezn-i fiil ve vasf",
+            "cem'"
+          ],
+          "explanation": "Ef'al, ve aslında vasıf."
+        },
+        {
+          "prompt": "Ya'mel munsariftir, çünkü…",
+          "options": [
+            "te alır",
+            "fiildir",
+            "yabancıdır",
+            "üç harflidir"
+          ],
+          "explanation": "Nakatün ya'meletün."
+        },
+        {
+          "prompt": "“Fiilin ziyadesi gibi bir ziyade”yi hangi harfler yapar?",
+          "options": [
+            "boğaz harfleri",
+            "elif ve nun",
+            "illet harfleri",
+            "e, n, y, t: muzari harfleri"
+          ],
+          "explanation": "Muzarinin başladığı harfler."
+        },
+        {
+          "prompt": "Ad olarak Nercis gayr-i munsariftir, çünkü ilk harfi…",
+          "options": [
+            "asli bir harftir",
+            "fiilinki gibi bir ziyadedir ve te almaz",
+            "illet harfidir",
+            "şeddelidir"
+          ],
+          "explanation": "Nadribü gibi."
+        },
+        {
+          "prompt": "Erkek adı olarak Durib…",
+          "options": [
+            "munsariftir",
+            "mebnidir",
+            "gayr-i munsariftir",
+            "hikaye edilir"
+          ],
+          "explanation": "Fiile has vezin, alemiyyetle."
+        },
+        {
+          "prompt": "Ahmer'in müennesi…",
+          "options": [
+            "ahmere",
+            "hümra",
+            "ahmera'",
+            "hamra'"
+          ],
+          "explanation": "Bu yüzden ahmer hiçbir zaman te almaz."
+        }
+      ],
+      "text": [
+        "Vezn-i fiil: şartı, fiile has olmasıdır, Şemmere ve Duribe gibi; ya da başında fiilin ziyadesi gibi bir ziyade bulunması, [ismin] te kabul etmemesi. Bu yüzden ahmerü “kırmızı” gayr-i munsarif, ya'melün “çok çalışan deve” munsariftir."
+      ]
+    },
+    "19": {
+      "title": "Nekire yapılan alem; Sibeveyh ve Ahfeş",
+      "body": [
+        "Bab, önceki bütün şartlardan çıkan bir kaideyle kapanır: “içinde müessir bir alemiyyet bulunan, nekire yapıldığında munsarif olur.” Bir ad, o adı taşıyan herkes için kullanıldığında nekire yapılır: ca'eni Ömerü ve Ömerün aharu “bana Ömer geldi, bir de başka bir Ömer”; rubbe Talhatin lakıtühu “nice Talha'ya rastladım”. İkinci Ömer ve Talha artık bilinen tek bir kişi değildir ve munsariftir.",
+        "Kitap bunu şartlardan ispat eder. Alemiyyet, müessir olduğu yerde, yalnız bizzat kendisinin şart olduğu sebeplerle birleşir (te ile ve ma'nevi te'nis, ucme, terkib, bir isimde elif ve nun), bunların dışında da yalnız adl ya da vezn-i fiille; bu ikisi tek bir kelimede hiç birleşmez, çünkü adlin hiçbir vezni fiilin vezni değildir. Adı kaldırın: birinci grupla hiçbir şey kalmaz, çünkü şartları gitmiştir; adl ya da vezn-i fiille bir sebep kalır. Her iki durumda da isim munsariftir.",
+        "Bir durum ihtilaflıdır: nekire yapılmış alem olarak ahmer. Vezn-i fiil üzere bir vasıf olarak başladı; ad olunca alemiyyet vezin yanında vasfın yerini aldı; nekire yapılınca alemiyyeti kaybeder. Ahfeş onu munsarif yapar: alemiyyet gitmiştir, tek sebep kalır. Sibeveyh gayr-i munsarif tutar, “nekireden sonra asli vasfı itibara alarak”: alemiyyet gidince eski vasfın yeniden sayılmasına hiçbir şey engel olmaz. Bu yüzden Sibeveyh merartü bi-Ahmere ve Ahmere ahare der, Ahfeş ve Ahmerin ahare.",
+        "“Hatim babı da onu bağlamaz.” Hatim ad olmadan önce bir vasıftı, “hükmeden”, bu yüzden Sibeveyh'e sorulabilir: onun asli vasfını da neden itibara alıp Hatim'i gayr-i munsarif yapmıyorsun? Çünkü Hatim ad iken vasf ile alemiyyetin birlikte sayılması gerekirdi, ve onlar zıttır, biri umumi, diğeri hususi: “tek bir hükümde iki zıddı itibara almak”. Nekire yapılmış ahmer'de alemiyyet gitmiştir ve vasf tek başına sayılır.",
+        "“Ve bütün bab, lam ya da izafetle, kesreyle mecrur olur”: her gayr-i munsarif, el- aldığında ya da muzaf olduğunda yeniden kesre alır, merartü bi'l-ahmeri “kırmızıya uğradım”, salleytü fi mesacidiküm “mescitlerinizde namaz kıldım”, ve entüm akifune fi'l-mesacidi “siz mescitlerde itikafta iken” (el-Bakara 2:187). El- ya da izafetle isim, ikisini de almayan fiilden uzaktır."
+      ],
+      "terms": [
+        "tenkir: bir ismi nekire yapmak",
+        "müessir alemiyyet: sebep sayılan alemiyyet",
+        "iki zıt: tek bir kelimede ya da tek bir hükümde birleşemeyen",
+        "Hatim babı: aslında vasıf olup ad olan"
+      ],
+      "examples": [
+        "ikinci Ömer, nekire, munsariftir",
+        "Sibeveyh: yine gayr-i munsarif",
+        "Ahfeş: munsarif",
+        "el- ile kesre (el-Bakara 2:187)"
+      ],
+      "diagram": {
+        "caption": "Nekire yapılan bir alem (s. 5)",
+        "labels": {
+          "Name": "Ad",
+          "Causes as a name": "Ad iken sebepleri",
+          "Left when indefinite": "Nekire olunca kalan",
+          "Ruling": "Hüküm",
+          "the tāʾ and the name": "te ve alemiyyet",
+          "none": "hiçbiri",
+          "declined": "munsarif",
+          "foreignness and the name": "ucme ve alemiyyet",
+          "alif and nūn and the name": "elif-nun ve alemiyyet",
+          "ʿadl and the name": "adl ve alemiyyet",
+          "ʿadl": "adl",
+          "verb pattern and the name": "vezn-i fiil ve alemiyyet",
+          "the verb pattern": "vezn-i fiil",
+          "verb pattern and the name, once an adjective": "vezin ve alemiyyet, eskiden vasıf",
+          "the pattern, and the adjective?": "vezin, ve vasf?",
+          "disputed": "ihtilaflı"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Her adı bir cümlede nekire yapın ve sonunu verin: Zeyneb; Yezid; Osman.",
+          "answer": "Ca'etni Zeynebü ve Zeynebün uhra: munsarif (ma'nevi te'nis alemiyyete muhtaçtır). Ca'eni Yezidü ve Yezidün aharu: munsarif (yalnız vezin kalır). Ca'eni Osmanü ve Osmanün aharu: munsarif (elif ve nun alemiyyete muhtaçtır)."
+        },
+        {
+          "prompt": "Adl ve vezn-i fiil neden tek bir kelimede hiç birleşmez?",
+          "answer": "Çünkü adlin vezinleri (Ömer'de fu'al, sülase'de fu'al [elifle], meslese'de mef'al) fiilin vezinleri değildir; ikisi zıttır, bu yüzden bir adda ancak biri bulunur."
+        },
+        {
+          "prompt": "Nekire yapılmış alem olarak ahmer hakkındaki ihtilafı anlatın.",
+          "answer": "Ahfeş onu munsarif yapar, çünkü alemiyyet gitmiştir ve yalnız vezn-i fiil kalır. Sibeveyh gayr-i munsarif tutar, alemiyyet gidince asli vasfı yeniden itibara alarak: vezin ve vasf iki sebep yapar."
+        },
+        {
+          "prompt": "Hatim neden Sibeveyh'i bağlamaz?",
+          "answer": "Hatim'i gayr-i munsarif yapmak için, o hala ad iken asli vasfını itibara almak gerekirdi; vasf ile alemiyyet ise tek bir hükümde birlikte sayılamayan iki zıttır. Nekire yapılmış ahmer'de alemiyyet gitmiştir, bu yüzden vasf vezinle birlikte tek başına sayılır."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Nekire yapılan alem…",
+          "options": [
+            "mebni olur",
+            "munsarif olur",
+            "her zaman gayr-i munsarif olur",
+            "ma'rife olur"
+          ],
+          "explanation": "“İza nükkire surife.”"
+        },
+        {
+          "prompt": "Nekire yapılan Talha'nın kaç sebebi kalır?",
+          "options": [
+            "hiç",
+            "bir",
+            "iki",
+            "üç"
+          ],
+          "explanation": "Te alemiyyete muhtaçtı."
+        },
+        {
+          "prompt": "Nekire yapılan Ömer neyi korur?",
+          "options": [
+            "alemiyyeti",
+            "te'nisi",
+            "yalnız adli",
+            "hiçbir şeyi"
+          ],
+          "explanation": "Tek sebep: munsariftir."
+        },
+        {
+          "prompt": "Adl ve vezn-i fiil…",
+          "options": [
+            "her zaman birliktedir",
+            "aynı sebeptir",
+            "yalnız cem'lerde bulunur",
+            "hiç birleşmeyen iki zıttır"
+          ],
+          "explanation": "Adlin hiçbir vezni fiilin vezni değildir."
+        },
+        {
+          "prompt": "Nekire yapılmış alem olarak ahmer'i kim gayr-i munsarif tutar?",
+          "options": [
+            "Ahfeş",
+            "Sibeveyh",
+            "Kufeliler",
+            "hiç kimse"
+          ],
+          "explanation": "Asli vasfı itibara alarak."
+        },
+        {
+          "prompt": "Her gayr-i munsarif ne zaman kesre alır?",
+          "options": [
+            "el- aldığında ya da muzaf olduğunda",
+            "nasbda iken",
+            "alem iken",
+            "cem' iken"
+          ],
+          "explanation": "“Bi'l-lami evi'l-izafeti.”"
+        },
+        {
+          "prompt": "Hatim neden Sibeveyh'i bağlamaz?",
+          "options": [
+            "Hatim yabancıdır",
+            "Hatim üç harflidir",
+            "zıt oldukları için alemiyyet ve vasf birlikte sayılamaz",
+            "Hatim cem'dir"
+          ],
+          "explanation": "“Tek bir hükümde iki zıt.”"
+        }
+      ],
+      "text": [
+        "İçinde müessir bir alemiyyet bulunan, nekire yapıldığında munsarif olur. Çünkü açıkça görüldü ki o, müessir olduğu yerde, yalnız kendisinin şart olduğu şeyle birleşir, adl ve vezn-i fiil hariç; bu ikisi de zıttır, bu yüzden [bir isimde] ancak biri bulunabilir. Bu yüzden nekire yapıldığında ya sebepsiz kalır ya da tek bir sebeple kalır.",
+        "Sibeveyh, nekire yapıldığında alem olarak ahmer gibisi hakkında, nekireden sonra asli vasfı itibara alarak Ahfeş'e muhalefet eder; Hatim babı da onu bağlamaz, çünkü bundan lazım gelecek olan şudur: tek bir hükümde iki zıddı itibara almak. Bütün bab, lam ya da izafetle, kesreyle mecrur olur."
+      ]
+    }
+  }
+}
