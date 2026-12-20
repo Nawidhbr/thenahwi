@@ -162,8 +162,11 @@ themselves once a part is on.
     print of 1896, in 26 lessons; the rest, from the proper name to the taṣrīf, is listed in `soon` of
     `primers/alfiyya.json`); al-Shāfiya is begun (20 December 2026: its opening, pp. 2–3 of the Cairo print of
     1312/1894, in 17 lessons, from the definition of taṣrīf to the patterns of the past; the rest, from the meanings of
-    the patterns to writing, is listed in `soon` of `primers/shafiya.json`; notes in `primers/notes/shafiya.md`); then
-    Sharḥ Jāmī (`docs/content.md`, "The paths and their books": a public-domain print first).
+    the patterns to writing, is listed in `soon` of `primers/shafiya.json`; notes in `primers/notes/shafiya.md`); and so
+    is Sharḥ Jāmī (20 December 2026: its opening up to the diptote, quoted from pp. 2–19 of an Ottoman print of
+    1303/1885–86, in 19 lessons; the rest, from the diptote to the particle, is listed in `soon` of `primers/jami.json`;
+    notes in `primers/notes/jami.md`). A public-domain print first for every book (`docs/content.md`, "The paths and
+    their books").
     Translations follow in their own pass (`docs/i18n.md`), each language from its `GLOSSARY.md`.
 
 ## Shared with The Mantiqi

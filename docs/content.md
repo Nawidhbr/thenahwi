@@ -19,8 +19,8 @@ by itself. A primer's `subject` must match its lane (checked by the validation).
 
 | Path | 0 · introduction (all paths) | 1 · beginner | 2 · intermediate | 3 · advanced |
 | --- | --- | --- | --- | --- |
-| Indian | `mabadi` | ṣarf: Mīzān al-ṣarf (`mizan`) · naḥw: Naḥw-i Mīr (`nahwmir`), al-ʿAwāmil al-miʾa (`awamilmia`) | naḥw: Hidāyat al-naḥw (`hidaya`) | ṣarf: al-Shāfiya (`shafiya`, in stages) · naḥw: al-Kāfiya (`kafiya`, in stages), Sharḥ Jāmī |
-| Ottoman | `mabadi` | ṣarf: al-Amthila (`amthila`), Bināʾ al-afʿāl (`bina`), al-Maqṣūd (`maqsud`) | ṣarf: al-ʿIzzī (`izzi`), Marāḥ al-arwāḥ (`marah`) · naḥw: Birgivī's al-ʿAwāmil (`awamil`), Iẓhār al-asrār (`izhar`) | naḥw: al-Kāfiya (`kafiya`, in stages), Sharḥ Jāmī |
+| Indian | `mabadi` | ṣarf: Mīzān al-ṣarf (`mizan`) · naḥw: Naḥw-i Mīr (`nahwmir`), al-ʿAwāmil al-miʾa (`awamilmia`) | naḥw: Hidāyat al-naḥw (`hidaya`) | ṣarf: al-Shāfiya (`shafiya`, in stages) · naḥw: al-Kāfiya (`kafiya`, in stages), Sharḥ Jāmī (`jami`, in stages) |
+| Ottoman | `mabadi` | ṣarf: al-Amthila (`amthila`), Bināʾ al-afʿāl (`bina`), al-Maqṣūd (`maqsud`) | ṣarf: al-ʿIzzī (`izzi`), Marāḥ al-arwāḥ (`marah`) · naḥw: Birgivī's al-ʿAwāmil (`awamil`), Iẓhār al-asrār (`izhar`) | naḥw: al-Kāfiya (`kafiya`, in stages), Sharḥ Jāmī (`jami`, in stages) |
 | North-African | `mabadi` | naḥw: al-Ājurrūmiyya (`ajurrumiyya`) | ṣarf: al-ʿIzzī, Lāmiyyat al-afʿāl (`lamiyya`) · naḥw: Qaṭr al-nadā (`qatr`) | naḥw: the Alfiyya (`alfiyya`, in stages) |
 
 The Ottoman path reads ṣarf first, as its madrasas did (the five books of the *ṣarf cümlesi* before naḥw: its naḥw
@@ -41,7 +41,7 @@ level across both lanes, ṣarf first (1a, 1b …, `pathLevel`), and name al-Mab
 | --- | --- | --- | --- |
 | `mabadi` | al-Mabādiʾ: the first terms of ṣarf and naḥw (27 terms, ṣarf first) | terms | none: our own text (`matn/mabadi.json`, `edition: null`) |
 
-The madrasa books of the paths (levels 1 and 2, and on level 3 al-Kāfiya, the Alfiyya and al-Shāfiya) are made by the pipeline in `docs/books-pipeline.md` (transcription from a
+The madrasa books of the paths (levels 1 and 2, and on level 3 al-Kāfiya, the Alfiyya, al-Shāfiya and Sharḥ Jāmī) are made by the pipeline in `docs/books-pipeline.md` (transcription from a
 public-domain print, translation, lessons), each a primer course (`primers/<id>.json`) with the whole original, its
 translation into English and (`i18n/<code>/primers/<id>.json`, `text` only) Indonesian, Turkish, Urdu and Persian — or
 Arabic instead of Persian for a Persian original — and per lesson an explanation, terms, examples, a diagram, written
@@ -66,6 +66,7 @@ exercises (`tasks`) and a test. Each book's print, and how its text was checked,
 | `kafiya` | al-Kāfiya | nahw, advanced | Constantinople 1302/1885 (Arabic; [scan](https://archive.org/details/20260623_20260623_1051)) | 42 so far (pp. 2–8: the opening and the marfūʿ nouns) | 38 so far |
 | `alfiyya` | al-Alfiyya | nahw, advanced | Cairo 1896 (Arabic, verse; [scan](https://archive.org/details/hdhkitbmajmminmu00jazauoft)) | 36, vv. 1–71 (pp. 130–133) | 26 so far |
 | `shafiya` | al-Shāfiya | sarf, advanced | Cairo 1312/1894 (Arabic; [scan](https://archive.org/details/ldpd_14439762_000)) | 19 of the book's opening (pp. 2–3) | 17 so far |
+| `jami` | Sharḥ Jāmī (al-Fawāʾid al-Ḍiyāʾiyya) | nahw, advanced | Ottoman print, no place named, 1303/1885–86 (Arabic; [scan](https://archive.org/details/molla-cami-kafiye-serhi)) | 64 quoted from pp. 2–19 (a selection) | 19 so far |
 
 How each text was transcribed and checked, and every doubtful reading for the teacher, is in
 `packages/content/primers/notes/<id>.md`.
@@ -91,14 +92,16 @@ exists, the lessons follow its order and the page names it, but its text is not 
   `diagram`, `terms`). No lesson should show only the book's text and its translation. A mixed commentary
   (`mixed: true`, sharḥ mamzūj, as most commentaries on the Ājurrūmiyya and the Alfiyya are) marks the matn's words
   with {…} in the Arabic and every translation; pages show them in orange bold.
-- **Primers** (`primers/<id>.json`, schema `Primer`; the 17 books of the table above): a book taught in our own
+- **Primers** (`primers/<id>.json`, schema `Primer`; the 18 books of the table above): a book taught in our own
   lessons in the order of an edition: body, terms with Arabic, examples (each with `after`, the paragraph it is shown under), an optional
   `diagram`, a test (quiz ids `<id>-<n>-<k>`). Where a public-domain print exists (`textEdition`), each lesson carries
   its passage of the original (`text`: original, page, English). The Persian primers of the Indian path (Mīzān al-ṣarf,
   Naḥw-i Mīr) are taught in English lessons with the Persian original; they are never put into Arabic by us. Verse (the
   Alfiyya, the Lāmiyya) is stored line by line, hemistichs split by " * ". Prose that runs into verse (the two verses on the causes of the diptote in al-Kāfiya) is stored line by line too, its prose lines without " * "; `components/PrimerOriginal.astro` shows each run of prose lines as a paragraph and each verse line as two halves. A primer whose `textEdition.selection` is
-  true is our lessons with quotations: `text` holds only the passages quoted.
-  A book put on the site in stages (al-Kāfiya, since 19 December 2026; the Alfiyya and al-Shāfiya, since 20 December 2026) lists its parts not yet done in `soon` (id, title,
+  true is our lessons with quotations: `text` holds only the passages quoted. Sharḥ Jāmī is one (since 20 December
+  2026): a long mixed commentary, it is quoted, not given whole; each quotation is a stretch of the print without
+  cuts, the words of al-Kāfiya inside it between «…», and it has no text page of its own.
+  A book put on the site in stages (al-Kāfiya, since 19 December 2026; the Alfiyya, al-Shāfiya and Sharḥ Jāmī, since 20 December 2026) lists its parts not yet done in `soon` (id, title,
   Arabic, transliteration, in the book's order after `parts`): its page shows them as quiet cards "in preparation", its
   text page names them, its last lesson so far says that more are coming instead of "the last lesson", and it has no
   exam or certificate until `soon` is empty (`primerUnfinished` in `lib/course.ts`; the certificate page and the

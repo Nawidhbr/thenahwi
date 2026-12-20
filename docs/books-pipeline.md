@@ -25,13 +25,15 @@ Everything is a draft until a teacher has reviewed it (the About page says so on
 | 15 | `kafiya` | al-Kāfiya | Ibn al-Ḥājib (d. 646/1249) | ar | naḥw | advanced | indian (and ottoman) |
 | 16 | `alfiyya` | al-Alfiyya (verse) | Ibn Mālik (d. 672/1274) | ar | naḥw | advanced | north-african |
 | 17 | `shafiya` | al-Shāfiya | Ibn al-Ḥājib (d. 646/1249) | ar | ṣarf | advanced | indian |
+| 18 | `jami` | al-Fawāʾid al-Ḍiyāʾiyya (Sharḥ Jāmī), quoted | ʿAbd al-Raḥmān Jāmī (d. 898/1492) | ar | naḥw | advanced | indian (and ottoman) |
 
 The advanced books come in stages, a part at a time (`soon` in the primer, `docs/content.md`): al-Kāfiya first (since
 19 December 2026: pp. 2–5 of the Jawāʾib print, 19 lessons; 20 December: the marfūʿ nouns, pp. 5–8, lessons 20–38; notes in
 `primers/notes/kafiya.md`), then the Alfiyya
 (since 20 December 2026: vv. 1–71, pp. 130–133 of the Cairo print of 1896, 26 lessons; notes in
 `primers/notes/alfiyya.md`) and al-Shāfiya (since 20 December 2026: pp. 2–3 of the Cairo print of 1312/1894, 17
-lessons; notes in `primers/notes/shafiya.md`), then al-Fawāʾid al-Ḍiyāʾiyya of Jāmī.
+lessons; notes in `primers/notes/shafiya.md`), then al-Fawāʾid al-Ḍiyāʾiyya of Jāmī (since 20 December 2026: quoted
+from pp. 2–19 of an Ottoman print of 1303/1885–86, 19 lessons; notes in `primers/notes/jami.md`).
 
 ## Where the work goes
 

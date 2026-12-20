@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { levelNumber, needsOn, pathBooks, pathLevel, primerUnfinished, primers, subOf, trackSteps } from "../src/lib/course";
+import { levelNumber, needsOn, pathBooks, pathLevel, primerHasText, primerUnfinished, primers, subOf, trackSteps } from "../src/lib/course";
 import { t } from "../src/i18n";
 import { INTRODUCTION, MADRASAS, levelCourses } from "../src/config/madrasas";
 
@@ -111,11 +111,21 @@ describe("a book in stages", () => {
     expect(primerUnfinished("kafiya")).toBe(true);
     expect(primerUnfinished("alfiyya")).toBe(true);
     expect(primerUnfinished("shafiya")).toBe(true);
+    expect(primerUnfinished("jami")).toBe(true);
     expect(primerUnfinished("hidaya")).toBe(false);
   });
+  // Level 3 numbers its courses across both lanes, ṣarf first: al-Shāfiya, al-Kāfiya, Sharḥ Jāmī on the Indian path.
   it("stands on level 3 of the Indian and Ottoman paths, after al-Shāfiya's ṣarf on the Indian path", () => {
-    expect(pathLevel(t("en"), "kafiya")).toBe("Indian path · level 3b · Ottoman path · level 3");
+    expect(pathLevel(t("en"), "kafiya")).toBe("Indian path · level 3b · Ottoman path · level 3a");
+    expect(pathLevel(t("en"), "jami")).toBe("Indian path · level 3c · Ottoman path · level 3b");
     expect(pathLevel(t("en"), "shafiya")).toBe("Indian path · level 3a");
+  });
+  // Sharḥ Jāmī is quoted, not given whole (textEdition.selection, docs/content.md): every lesson quotes it, and it has no text page.
+  it("Sharḥ Jāmī quotes its print in every lesson", () => {
+    const j = primers().find((p) => p.id === "jami")!;
+    expect(j.textEdition?.selection).toBe(true);
+    expect(primerHasText(j)).toBe(false);
+    expect(j.parts.flatMap((x) => x.lessons).every((l) => l.text.length > 0)).toBe(true);
   });
   it("puts the Alfiyya on level 3 of the North-African path", () => {
     expect(pathLevel(t("en"), "alfiyya")).toBe("North-African path · level 3");
