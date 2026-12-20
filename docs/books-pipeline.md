@@ -23,10 +23,12 @@ Everything is a draft until a teacher has reviewed it (the About page says so on
 | 13 | `izhar` | Iẓhār al-asrār | al-Birgivī | ar | naḥw | intermediate | ottoman |
 | 14 | `hidaya` | Hidāyat al-naḥw | attributed (Sirāj al-Dīn ʿUthmān al-Awadhī?) | ar | naḥw | intermediate | indian |
 | 15 | `kafiya` | al-Kāfiya | Ibn al-Ḥājib (d. 646/1249) | ar | naḥw | advanced | indian (and ottoman) |
+| 16 | `alfiyya` | al-Alfiyya (verse) | Ibn Mālik (d. 672/1274) | ar | naḥw | advanced | north-african |
 
 The advanced books come in stages, a part at a time (`soon` in the primer, `docs/content.md`): al-Kāfiya first (since
-19 December 2026: pp. 2–5 of the Jawāʾib print, 19 lessons; notes in `primers/notes/kafiya.md`), then al-Shāfiya,
-al-Fawāʾid al-Ḍiyāʾiyya of Jāmī and the Alfiyya.
+19 December 2026: pp. 2–5 of the Jawāʾib print, 19 lessons; notes in `primers/notes/kafiya.md`), then the Alfiyya
+(since 20 December 2026: vv. 1–71, pp. 130–133 of the Cairo print of 1896, 26 lessons; notes in
+`primers/notes/alfiyya.md`), al-Shāfiya and al-Fawāʾid al-Ḍiyāʾiyya of Jāmī.
 
 ## Where the work goes
 

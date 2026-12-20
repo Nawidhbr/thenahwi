@@ -147,8 +147,11 @@ themselves once a part is on.
 15. **Uptime.** On since 6 December 2026 (`.github/workflows/uptime.yml`, every three hours); since the shared Supabase project's address is in the code (18 December 2026), its auth health is checked too, as The Mantiqi's check does.
 16. **More content.** The books still in preparation on the paths, level 3 above all: al-Kāfiya is begun (19
     December 2026: its opening, pp. 2–5 of the Jawāʾib print of 1302/1885, in 19 lessons; the rest, from the marfūʿ
-    nouns to the particle, is listed in `soon` of `primers/kafiya.json`), then Sharḥ Jāmī, al-Shāfiya and the Alfiyya
-    (`docs/content.md`, "The paths and their books": a public-domain print first).
+    nouns to the particle, is listed in `soon` of `primers/kafiya.json`); the Alfiyya is begun (20 December 2026: vv.
+    1–71, the opening, speech, the inflected and the fixed, and the definite with the pronoun, pp. 130–133 of the Cairo
+    print of 1896, in 26 lessons; the rest, from the proper name to the taṣrīf, is listed in `soon` of
+    `primers/alfiyya.json`); then Sharḥ Jāmī and al-Shāfiya (`docs/content.md`, "The paths and their books": a
+    public-domain print first).
     Translations follow in their own pass (`docs/i18n.md`), each language from its `GLOSSARY.md`.
 
 ## Shared with The Mantiqi
