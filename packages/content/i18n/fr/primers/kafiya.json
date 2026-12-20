@@ -1,0 +1,2451 @@
+{
+  "title": "al-Kâfiya",
+  "summary": "Al-Kâfiya, « la suffisante », est le court livre de nahw d'Ibn al-Hâjib (m. 646/1249), pendant des siècles le nahw avancé de la madrasa ottomane et indienne : lu après l'Izhâr d'al-Birgivî ou après Hidâyat al-nahw, puis relu avec le commentaire de Jâmî, al-Fawâ'id al-Diyâ'iyya. Il définit, divise et pose des conditions en aussi peu de termes que possible : le mot et le discours ; le nom, avec son i'râb et le diptote, les noms marfû', mansûb et majrûr, les suivants et le nom mabnî ; le verbe ; et la particule. Les leçons suivent l'impression de Constantinople de 1302/1885 et arrivent sur le site par étapes : les dix-neuf premières couvrent l'ouverture, l'i'râb du nom et le diptote (p. 2–5), et le reste du livre est en préparation.",
+  "parts": {
+    "introduction": "Le mot et le discours",
+    "muarab": "Le nom déclinable et son i'râb",
+    "ghayr-munsarif": "Le diptote",
+    "marfuat": "Les noms marfû'",
+    "mansubat": "Les noms mansûb",
+    "majrurat": "Le nom majrûr",
+    "followers": "Les suivants",
+    "mabni": "Le nom mabnî",
+    "noun-rules": "Déterminé et indéterminé, nombre, genre et noms dérivés",
+    "verb": "Le verbe",
+    "particle": "La particule"
+  },
+  "lessons": {
+    "1": {
+      "title": "Le mot et ses trois sortes",
+      "body": [
+        "Ibn al-Hâjib commence sans préface : ses premiers mots sont la définition du mot. « Le mot (kalima) est une énonciation établie pour un sens unique. » Chaque partie de la définition exclut quelque chose. Énonciation (lafz) : un son de la bouche fait de lettres ; un geste ou une ligne écrite n'est donc pas un mot. Établie (wudi'a) : qui a reçu son sens par la convention des Arabes ; un son sans sens, comme dayz, Zayd lu à l'envers, n'est donc pas un mot. Pour un sens unique (li-ma'nan mufradin) : un composé comme ghulâmu Zaydin « le serviteur de Zayd », deux mots pour deux sens, n'est donc pas un seul mot.",
+        "Puis la division : le mot « est un nom, un verbe ou une particule ». Le livre ne laisse pas les trois comme une liste à apprendre par cœur ; il montre qu'il ne peut y en avoir de quatrième. Ou bien le mot indique un sens par lui-même, ou bien non : s'il ne le fait pas, c'est la particule. S'il le fait, ou bien ce sens est joint à l'un des trois temps, passé, présent et futur, ou bien non : s'il ne l'est pas, c'est le nom ; s'il l'est, le verbe. Chaque question reçoit un oui ou un non, et rien ne peut donc tomber dehors ; les commentateurs appellent cela le fondement de la limitation (wajh al-hasr).",
+        "« Un sens par lui-même » (fî nafsihâ) est un sens compris à partir du mot seul, sans qu'un autre mot vienne le compléter. Rajulun « un homme » et daraba « il a frappé » donnent leur sens par eux-mêmes. Min « de » signifie le commencement de quelque chose, mais quel commencement, on ne le comprend que lorsqu'un autre mot suit : min al-Basrati « de Basra ». Son sens est dans autre chose, et c'est la marque de la particule.",
+        "La dernière phrase se lit trop vite : « par là, la définition de chacun d'eux est connue. » La division contient déjà les trois définitions. La particule est un mot qui indique un sens qui n'est pas en lui-même ; le nom, un mot qui indique un sens par lui-même, non joint à un temps ; le verbe, un mot qui indique un sens par lui-même, joint à l'un des temps. Le livre reprend chacune en tête de sa propre partie (le nom dans deux leçons), et chaque fois elle est tirée de cette division : apprenez donc ses termes exactement."
+      ],
+      "terms": [
+        "une énonciation : un son de la bouche fait de lettres",
+        "l'établissement : l'attribution par les Arabes d'un mot à son sens",
+        "un sens unique, non celui d'un composé",
+        "un sens par lui-même, compris à partir du mot seul",
+        "les trois temps : passé, présent et futur"
+      ],
+      "examples": [
+        "un nom : un sens par lui-même, sans temps",
+        "un verbe : un sens par lui-même, joint au passé",
+        "min : son sens, le commencement, n'apparaît qu'avec al-Basra"
+      ],
+      "diagram": {
+        "caption": "La division qui prouve qu'il y a trois sortes de mots (p. 2)",
+        "labels": {
+          "The word": "Le mot",
+          "no meaning in itself": "pas de sens par lui-même",
+          "a meaning in itself": "un sens par lui-même",
+          "joined with a time": "joint à un temps",
+          "not joined with a time": "non joint à un temps"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Donnez les trois parties de la définition du mot et ce que chacune exclut.",
+          "answer": "Énonciation (lafz) exclut ce qui n'est pas un son de la bouche, comme un geste ou l'écriture. Établie (wudi'a) exclut le son sans sens, comme dayz. Pour un sens unique (li-ma'nan mufradin) exclut le composé, comme ghulâmu Zaydin."
+        },
+        {
+          "prompt": "Classez chaque mot en posant les deux questions du livre : kitâbun, yaktubu, 'alâ, amsi.",
+          "answer": "Kitâbun « un livre » : un sens par lui-même, sans temps : un nom. Yaktubu « il écrit » : un sens par lui-même, joint au présent ou au futur : un verbe. 'Alâ « sur » : son sens n'apparaît qu'avec ce qui suit : une particule. Amsi « hier » : son sens est lui-même un temps, non un événement joint à un temps ; c'est donc un nom."
+        },
+        {
+          "prompt": "Pourquoi ne peut-il y avoir de quatrième sorte de mot ?",
+          "answer": "Parce que la division procède par oui et par non : un sens par lui-même ou non ; joint à un temps ou non. Tout mot répond à chaque question d'une façon ou de l'autre ; tout mot est donc une particule, un nom ou un verbe."
+        },
+        {
+          "prompt": "Pourquoi ghulâmu Zaydin n'est-il pas un seul mot ?",
+          "answer": "Son sens n'est pas unique : ghulâmu signifie le serviteur et Zaydin signifie Zayd. Chaque partie de l'énonciation renvoie à une partie du sens ; c'est donc un composé de deux mots."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Dans la définition du livre, « énonciation » (lafz) exclut…",
+          "options": [
+            "un son sans sens",
+            "un geste ou une ligne écrite",
+            "le composé",
+            "la particule"
+          ],
+          "explanation": "Un mot est un son de la bouche fait de lettres ; ce qui n'est pas prononcé n'est pas une kalima."
+        },
+        {
+          "prompt": "Quelle partie de la définition exclut un son sans sens comme dayz ?",
+          "options": [
+            "lafz, énonciation",
+            "mufrad, unique",
+            "wudi'a, établie",
+            "fî nafsihâ, par lui-même"
+          ],
+          "explanation": "Un mot doit être établi par les Arabes pour un sens ; dayz ne l'a jamais été."
+        },
+        {
+          "prompt": "Ghulâmu Zaydin n'est pas un seul mot parce que…",
+          "options": [
+            "il n'a pas de sens",
+            "ce n'est pas une énonciation",
+            "il contient une particule",
+            "son sens n'est pas unique"
+          ],
+          "explanation": "Deux mots pour deux sens : le serviteur, et Zayd."
+        },
+        {
+          "prompt": "Un mot qui n'indique pas un sens par lui-même est…",
+          "options": [
+            "une particule",
+            "un nom",
+            "un verbe",
+            "un discours"
+          ],
+          "explanation": "La première question de la division : pas de sens par lui-même, la particule."
+        },
+        {
+          "prompt": "Un mot ayant un sens par lui-même, joint à l'un des trois temps, est…",
+          "options": [
+            "un nom",
+            "un verbe",
+            "une particule",
+            "un composé"
+          ],
+          "explanation": "Le verbe : son sens, un événement, vient avec un temps."
+        },
+        {
+          "prompt": "Pourquoi la division ne laisse-t-elle aucune place à une quatrième sorte ?",
+          "options": [
+            "Sîbawayh n'en comptait que trois",
+            "le livre le dit sans preuve",
+            "chacune de ses questions reçoit un oui ou un non",
+            "l'arabe a trois cas"
+          ],
+          "explanation": "Une division par oui et par non ne laisse rien dehors."
+        },
+        {
+          "prompt": "« Par là, la définition de chacun d'eux est connue » signifie…",
+          "options": [
+            "les définitions viennent à la fin du livre",
+            "les trois n'ont pas besoin de définition",
+            "les définitions sont laissées au maître",
+            "les définitions découlent de la division"
+          ],
+          "explanation": "Chaque branche de la division est la définition d'une sorte."
+        }
+      ],
+      "text": [
+        "Le mot (kalima) est une énonciation établie pour un sens unique. Il est nom, verbe ou particule ; car ou bien il indique un sens par lui-même, ou bien non. Le second est la particule. Le premier est ou bien joint à l'un des trois temps, ou bien non : le second est le nom, et le premier le verbe. Par là, la définition de chacun d'eux est connue."
+      ]
+    },
+    "2": {
+      "title": "Le discours : deux mots par attribution",
+      "body": [
+        "« Le discours (kalâm) est ce qui contient deux mots par attribution (isnâd). » Deux mots, c'est le minimum : un seul mot, quoi qu'il signifie, n'est pas un discours. Mais deux mots ne suffisent pas non plus. Ils doivent être joints par l'isnâd, le rapport de l'un à l'autre comme ce qui est dit et ce dont on le dit, de sorte que l'auditeur reçoive une information complète, après laquelle on peut à bon droit se taire. Zaydun qâ'imun « Zayd est debout » est un discours. Ghulâmu Zaydin « le serviteur de Zayd » et rajulun 'âlimun « un homme savant » sont chacun deux mots, joints par l'idâfa et par la qualification, mais rien n'est dit, et l'auditeur attend la suite.",
+        "Ibn Âjurrûm définit le discours comme une énonciation composée qui donne un sens complet (mufîd). Ibn al-Hâjib ne met pas de mufîd dans sa définition : l'isnâd, tel qu'il l'emploie, est déjà le rapport qui donne un sens complet, et Hidâyat al-nahw, qui suit son ordre, l'explique précisément ainsi. Voici le premier signe de la manière de la Kâfiya : chaque terme d'une définition compte, et rien n'est dit deux fois.",
+        "« Et cela ne se réalise que dans deux noms, ou dans un nom et un verbe. » La raison tient aux sortes de mots. L'isnâd a besoin de deux côtés, le musnad (ce qui est dit) et le musnad ilayhi (ce dont on le dit). Le nom peut être l'un ou l'autre : dans Zaydun qâ'imun, on informe sur Zaydun, et qâ'imun est dit de lui. Le verbe ne peut être que le musnad : dans qâma Zaydun « Zayd s'est levé », qâma est dit de Zayd. La particule ne peut être ni l'un ni l'autre. Deux noms font donc un discours (la phrase nominale), un verbe et un nom font un discours (la phrase verbale), et rien d'autre : ni deux verbes, ni un verbe et une particule, ni un nom et une particule.",
+        "La madrasa éprouve la règle sur yâ Zaydu « ô Zayd ! » : une particule et un nom, et pourtant un énoncé complet. La réponse est que yâ tient la place d'un verbe, ad'û « j'appelle » ; le discours est en réalité un verbe avec son agent, et Zayd est celui qu'on appelle. La règle tient, et le vocatif revient parmi les noms mansûb."
+      ],
+      "terms": [
+        "le discours : deux mots joints par attribution",
+        "l'attribution : rapporter un mot à un autre de sorte que le sens soit complet",
+        "ce qui est dit de quelque chose",
+        "ce dont quelque chose est dit"
+      ],
+      "examples": [
+        "deux mots, mais pas d'attribution : pas de discours",
+        "deux noms : un discours, une phrase nominale",
+        "un verbe et un nom : un discours, une phrase verbale",
+        "yâ tient lieu de ad'û, « j'appelle » : un verbe et un nom"
+      ],
+      "diagram": {
+        "caption": "Ce qui peut faire un discours (p. 2)",
+        "labels": {
+          "Two words": "Deux mots",
+          "Example": "Exemple",
+          "Speech?": "Discours ?",
+          "noun and noun": "nom et nom",
+          "yes: nominal": "oui : nominale",
+          "verb and noun": "verbe et nom",
+          "yes: verbal": "oui : verbale",
+          "noun and noun by iḍāfa": "nom et nom par idâfa",
+          "no: no isnād": "non : pas d'isnâd",
+          "particle and noun": "particule et nom",
+          "verb and verb": "verbe et verbe",
+          "no: nothing to tell of": "non : rien dont informer"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Lequel de ces énoncés est un discours, et pourquoi (ou pourquoi pas) ? qâma Zaydun ; kitâbu Zaydin ; Allâhu akbaru ; fî al-masjidi.",
+          "answer": "Qâma Zaydun : un discours, un verbe dit d'un nom. Kitâbu Zaydin : pas un discours, deux noms joints par l'idâfa sans que rien soit dit. Allâhu akbaru : un discours, deux noms, akbaru dit d'Allâhu. Fî al-masjidi : pas un discours, une particule et un nom sans attribution."
+        },
+        {
+          "prompt": "Pourquoi un verbe ne peut-il pas être le musnad ilayhi ?",
+          "answer": "Parce que le verbe est toujours ce qui est dit de quelque chose : qâma dit de Zayd qu'il s'est levé. Seul le nom peut être ce dont quelque chose est dit."
+        },
+        {
+          "prompt": "Expliquez yâ Zaydu à la lumière de la règle.",
+          "answer": "On dirait une particule et un nom, qui ne peuvent faire un discours ; mais yâ tient la place du verbe ad'û « j'appelle » : c'est donc un verbe avec son agent, et Zayd est celui qu'on appelle."
+        },
+        {
+          "prompt": "Qu'ajoute « par attribution » à « deux mots » ?",
+          "answer": "Que les deux sont rapportés l'un à l'autre comme ce qui est dit et ce dont on le dit, de sorte que l'auditeur reçoive une information complète. Deux mots joints autrement, par l'idâfa ou la qualification, ne sont pas un discours."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Le minimum que puisse contenir un discours est…",
+          "options": [
+            "un mot",
+            "deux mots",
+            "trois mots",
+            "un verbe"
+          ],
+          "explanation": "« Ce qui contient deux mots par attribution. »"
+        },
+        {
+          "prompt": "Qu'est-ce qui joint les deux mots d'un discours ?",
+          "options": [
+            "l'idâfa",
+            "la qualification",
+            "une particule",
+            "l'attribution (isnâd)"
+          ],
+          "explanation": "Sans isnâd, deux mots ne disent rien."
+        },
+        {
+          "prompt": "Ghulâmu Zaydin n'est pas un discours parce que…",
+          "options": [
+            "il n'y a pas d'attribution",
+            "il n'a qu'un mot",
+            "il a une particule",
+            "il n'a pas de nom"
+          ],
+          "explanation": "Deux noms joints par l'idâfa : rien n'est dit de rien."
+        },
+        {
+          "prompt": "Quelle paire peut faire un discours ?",
+          "options": [
+            "deux verbes",
+            "un verbe et une particule",
+            "un verbe et un nom",
+            "une particule et un nom"
+          ],
+          "explanation": "Le verbe est dit du nom : qâma Zaydun."
+        },
+        {
+          "prompt": "Quelle sorte de mot peut être à la fois ce qui est dit et ce dont on le dit ?",
+          "options": [
+            "le nom",
+            "le verbe",
+            "la particule",
+            "aucune"
+          ],
+          "explanation": "On informe sur Zaydun ; qâ'imun est dit de lui."
+        },
+        {
+          "prompt": "Dans yâ Zaydu, la particule yâ tient lieu de…",
+          "options": [
+            "un nom",
+            "le verbe ad'û, « j'appelle »",
+            "un pronom",
+            "l'article"
+          ],
+          "explanation": "La règle n'est donc pas rompue : un verbe et un nom."
+        },
+        {
+          "prompt": "Pourquoi Ibn al-Hâjib n'ajoute-t-il pas « mufîd » à sa définition ?",
+          "options": [
+            "le discours n'a pas à être complet",
+            "mufîd est un terme du sarf",
+            "il le laisse au maître",
+            "l'isnâd signifie déjà un rapport au sens complet"
+          ],
+          "explanation": "Dans la Kâfiya, rien n'est dit deux fois."
+        }
+      ],
+      "text": [
+        "Le discours (kalâm) est ce qui contient deux mots par attribution (isnâd) ; et cela ne se réalise que dans deux noms, ou dans un nom et un verbe."
+      ]
+    },
+    "3": {
+      "title": "Le nom et ses propriétés",
+      "body": [
+        "Le nom est « ce qui indique un sens par lui-même, non joint à l'un des trois temps » : la définition que donnait la division de la première leçon. Rajulun « un homme », 'ilmun « la science » et Zaydun donnent chacun leur sens par eux-mêmes, et aucun n'indique un temps.",
+        "Puis ses propriétés (khawâss), des marques qui se trouvent dans le nom et dans aucune autre sorte de mot : « l'entrée du lâm », l'article, comme al-rajulu « l'homme » ; « le jarr », comme Zaydin dans bi-Zaydin « par Zayd » ; « le tanwîn », le -n de Zaydun ; « l'attribution à lui », le fait d'être ce dont quelque chose est dit, comme Zaydun dans Zaydun qâ'imun ; et « l'idâfa », comme ghulâmu dans ghulâmu Zaydin. L'idâfa signifie ici que le nom est le premier terme (mudâf), car le second terme est majrûr, et le jarr est déjà dans la liste.",
+        "« Parmi ses propriétés » (wa-min khawâssihi) : certaines, non toutes. Le duel, le pluriel, le diminutif et le vocatif sont aussi des propriétés du nom. Une propriété ne joue que dans un sens : là où elle se trouve, le mot est un nom ; là où elle manque, le mot peut quand même être un nom. Huwa « il » et hâdhâ « ceci » ne prennent ni al- ni tanwîn, et ce sont des noms.",
+        "L'attribution à lui va le plus loin des cinq, parce qu'elle découle de ce qu'est le nom : seul le nom peut être ce dont quelque chose est dit (la deuxième leçon). Un mot qui ne prend aucune des autres marques montre donc encore qu'il est un nom lorsque quelque chose est dit de lui, comme anâ « je » dans anâ qâ'imun « je suis debout »."
+      ],
+      "terms": [
+        "les propriétés du nom, qui ne se trouvent dans aucune autre sorte de mot",
+        "le lâm de la détermination, l'article al-",
+        "le tanwîn : le -n après la dernière voyelle",
+        "l'attribution à lui : être ce dont quelque chose est dit",
+        "le premier terme d'une idâfa"
+      ],
+      "examples": [
+        "le lâm de la détermination",
+        "le jarr, avec le tanwîn",
+        "l'idâfa : ghulâmu est mudâf",
+        "un pronom sans al- ni tanwîn, dont on informe"
+      ],
+      "diagram": {
+        "caption": "Les propriétés du nom dans le livre (p. 2)",
+        "labels": {
+          "Property": "Propriété",
+          "Arabic": "Arabe",
+          "Example": "Exemple",
+          "the lām": "le lâm",
+          "jarr": "jarr",
+          "tanwīn": "tanwîn",
+          "predication to it": "attribution à lui",
+          "iḍāfa": "idâfa"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Nommez la propriété qui montre que chaque mot est un nom : al-kitâbu ; kitâbun ; baytin dans fî baytin ; bâbu dans bâbu al-dâri.",
+          "answer": "Al-kitâbu : le lâm. Kitâbun : le tanwîn. Baytin : le jarr (et le tanwîn). Bâbu : l'idâfa, il est mudâf ; al-dâri montre le lâm et le jarr."
+        },
+        {
+          "prompt": "Huwa ne prend ni al- ni tanwîn. Comment savons-nous que c'est un nom ?",
+          "answer": "On peut dire quelque chose de lui, comme huwa qâ'imun « il est debout » : l'attribution à lui est une propriété du nom, et l'absence des autres marques ne prouve rien."
+        },
+        {
+          "prompt": "Pourquoi le livre dit-il « parmi ses propriétés » et non « ses propriétés sont » ?",
+          "answer": "Parce que la liste n'est pas complète : le duel, le pluriel, le diminutif et le vocatif sont aussi des propriétés du nom."
+        },
+        {
+          "prompt": "Pourquoi le fait d'être le second terme d'une idâfa n'est-il pas nommé comme propriété à part ?",
+          "answer": "Parce que le second terme est majrûr, et le jarr est déjà dans la liste ; l'idâfa signifie ici que le nom est le premier terme."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Le nom diffère du verbe en ce que son sens est…",
+          "options": [
+            "non par lui-même",
+            "joint à un temps",
+            "non joint à un temps",
+            "toujours déterminé"
+          ],
+          "explanation": "Un sens par lui-même, sans temps."
+        },
+        {
+          "prompt": "Laquelle ne fait pas partie des propriétés que nomme le livre ?",
+          "options": [
+            "le tanwîn",
+            "le jarr",
+            "le lâm",
+            "le tâ' quiescent"
+          ],
+          "explanation": "Le tâ' quiescent, comme dans darabat, est un signe du verbe."
+        },
+        {
+          "prompt": "Dans ghulâmu Zaydin, la propriété d'idâfa appartient à…",
+          "options": [
+            "ghulâmu, le premier terme",
+            "Zaydin, le second terme",
+            "aux deux",
+            "à aucun des deux"
+          ],
+          "explanation": "Zaydin montre le jarr ; ghulâmu montre l'idâfa."
+        },
+        {
+          "prompt": "Huwa ne prend ni al- ni tanwîn. C'est…",
+          "options": [
+            "une particule",
+            "un nom",
+            "un verbe",
+            "pas un mot"
+          ],
+          "explanation": "On peut dire quelque chose de lui : huwa qâ'imun."
+        },
+        {
+          "prompt": "Une propriété du nom montre que…",
+          "options": [
+            "tout nom la prend",
+            "là où elle manque, le mot n'est pas un nom",
+            "là où elle se trouve, le mot est un nom",
+            "le nom est mu'rab"
+          ],
+          "explanation": "Une propriété prouve là où elle se trouve ; son absence ne prouve rien."
+        },
+        {
+          "prompt": "« Wa-min khawâssihi » nous dit que la liste est…",
+          "options": [
+            "complète",
+            "une partie des propriétés",
+            "pour le verbe",
+            "seulement pour les noms propres"
+          ],
+          "explanation": "Min : certaines d'entre elles."
+        },
+        {
+          "prompt": "Quelle propriété Zaydun montre-t-il dans Zaydun qâ'imun ?",
+          "options": [
+            "l'idâfa",
+            "le lâm",
+            "le jarr",
+            "l'attribution à lui"
+          ],
+          "explanation": "Quelque chose, qâ'imun, est dit de lui."
+        }
+      ],
+      "text": [
+        "Le nom (ism) est ce qui indique un sens par lui-même, non joint à l'un des trois temps. Parmi ses propriétés sont l'entrée du lâm [de la détermination], le jarr, le tanwîn, l'attribution à lui (isnâd ilayhi) et l'idâfa."
+      ]
+    },
+    "4": {
+      "title": "Mu'rab et mabnî : la règle du nom déclinable",
+      "body": [
+        "« Il est mu'rab ou mabnî » : le nom est soit déclinable, sa finale changeant, soit indéclinable, sa finale restant la même. Le livre définit ici le mu'rab et laisse le mabnî à son propre chapitre, tard dans la partie sur le nom. « Le mu'rab est le [nom] assemblé qui ne ressemble pas à ce qui est mabnî par origine. » Deux conditions, donc.",
+        "Assemblé (murakkab) : le nom doit se trouver dans une phrase avec ce qui le régit. Zaydun dans qâma Zaydun est mu'rab. Zayd dit seul, ou dans une énumération, zayd, 'amr, bakr, ne l'est pas, car rien ne le régit ; Ibn al-Hâjib comptera un tel nom parmi les mabnî dans ce chapitre.",
+        "Ne ressemblant pas à ce qui est mabnî par origine (mabnî al-asl) : par origine, le passé, l'impératif et la particule sont mabnî. Un nom qui ressemble à l'un d'eux partage sa finale fixe. Hâ'ulâ'i « ceux-ci » dans qâma hâ'ulâ'i « ceux-ci se sont levés » est assemblé, et pourtant sa finale ne change jamais : le démonstratif est comme la particule, car il a besoin d'une chose montrée pour compléter son sens, comme la particule a besoin d'un autre mot. Les pronoms, les relatifs et les autres noms mabnî viennent dans leur chapitre.",
+        "Puis sa règle (hukm) : « que sa finale diffère avec la différence des régissants, de façon apparente ou sous-entendue. » Ibn al-Hâjib définit le mu'rab par ce qui le rend tel, et donne le changement de sa finale comme ce qui en découle. Le changement n'est qu'à la fin, et il est causé par les régissants : jâ'a Zaydun, ra'aytu Zaydan, marartu bi-Zaydin, avec les voyelles entendues. Dans Mûsâ, le changement est supposé : jâ'a Mûsâ, ra'aytu Mûsâ, marartu bi-Mûsâ sonnent de même, et pourtant Mûsâ est mu'rab, son raf', son nasb et son jarr sous-entendus (leçon 9).",
+        "Le piège : mu'rab ne veut pas dire « avec une voyelle qu'on entend ». Mûsâ n'en montre jamais, et il est mu'rab ; hâ'ulâ'i finit toujours par une kasra, et il est mabnî. Ce qui décide, c'est si la finale suit le régissant, non ce qu'on entend."
+      ],
+      "terms": [
+        "le nom déclinable : assemblé, et ne ressemblant pas à ce qui est mabnî par origine",
+        "le nom indéclinable, dont la finale reste la même",
+        "assemblé avec un autre mot, son régissant",
+        "mabnî par origine : le passé, l'impératif et la particule",
+        "de façon apparente ou sous-entendue"
+      ],
+      "examples": [
+        "assemblé, mais semblable à la particule : mabnî",
+        "la finale change de façon apparente",
+        "la finale change de façon sous-entendue"
+      ],
+      "diagram": {
+        "caption": "Mu'rab ou non (p. 2)",
+        "labels": {
+          "Example": "Exemple",
+          "The noun": "Le nom",
+          "Put together?": "Assemblé ?",
+          "Like a mabnī?": "Comme un mabnî ?",
+          "So": "Donc",
+          "Zaydun": "Zaydun",
+          "yes": "oui",
+          "no": "non",
+          "muʿrab": "mu'rab",
+          "Zayd, counted": "Zayd, énuméré",
+          "not muʿrab": "pas mu'rab",
+          "hāʾulāʾi": "hâ'ulâ'i",
+          "yes: the particle": "oui : la particule",
+          "mabnī": "mabnî",
+          "Mūsā": "Mûsâ",
+          "muʿrab, implied": "mu'rab, sous-entendu"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Le nom est-il mu'rab ? Donnez la raison : qâma al-rajulu ; ra'aytu hâdhâ ; wâhid, ithnân, thalâtha, dits en comptant.",
+          "answer": "Al-rajulu : mu'rab, assemblé avec qâma et ne ressemblant pas à ce qui est mabnî par origine. Hâdhâ : mabnî, un démonstratif, qui ressemble à la particule. Les nombres comptés : pas mu'rab, car ils ne sont pas assemblés avec un régissant."
+        },
+        {
+          "prompt": "Nommez les trois choses qui sont mabnî par origine.",
+          "answer": "Le passé, l'impératif et la particule."
+        },
+        {
+          "prompt": "Pourquoi Mûsâ est-il mu'rab bien que sa finale ne change jamais à l'oreille ?",
+          "answer": "Parce qu'il est assemblé et ne ressemble pas à ce qui est mabnî par origine ; son changement est sous-entendu : l'alif ne peut porter de voyelle, son raf', son nasb et son jarr sont donc supposés."
+        },
+        {
+          "prompt": "Quelle est la différence entre la définition du mu'rab et sa règle ?",
+          "answer": "La définition dit ce qui rend un nom mu'rab : être assemblé et ne pas ressembler à ce qui est mabnî par origine. La règle dit ce qui en découle : sa finale diffère avec les régissants, de façon apparente ou sous-entendue."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Le mu'rab, dans le livre, est le nom qui est…",
+          "options": [
+            "assemblé et ne ressemblant pas à ce qui est mabnî par origine",
+            "déterminé",
+            "toujours avec tanwîn",
+            "seul, hors d'une phrase"
+          ],
+          "explanation": "Deux conditions : murakkab, et pas de ressemblance avec le mabnî al-asl."
+        },
+        {
+          "prompt": "Qu'est-ce qui est mabnî par origine ?",
+          "options": [
+            "le nom et le verbe",
+            "le passé, l'impératif et la particule",
+            "le mudâri'",
+            "le nom propre"
+          ],
+          "explanation": "Ces trois sont mabnî par leur origine."
+        },
+        {
+          "prompt": "Hâ'ulâ'i dans qâma hâ'ulâ'i est…",
+          "options": [
+            "mu'rab, de façon apparente",
+            "mu'rab, de façon sous-entendue",
+            "mabnî : il ressemble à la particule",
+            "pas un nom"
+          ],
+          "explanation": "Assemblé, mais il ressemble à la particule."
+        },
+        {
+          "prompt": "Zayd dit seul, dans une énumération, est…",
+          "options": [
+            "marfû'",
+            "mansûb",
+            "mu'rab de façon sous-entendue",
+            "pas mu'rab : il n'est pas assemblé"
+          ],
+          "explanation": "Rien ne le régit."
+        },
+        {
+          "prompt": "Le changement de la finale du mu'rab est causé par…",
+          "options": [
+            "les régissants",
+            "le choix du locuteur",
+            "la pause",
+            "la longueur du mot"
+          ],
+          "explanation": "« Avec la différence des régissants. »"
+        },
+        {
+          "prompt": "Dans jâ'a Mûsâ et ra'aytu Mûsâ, l'i'râb de Mûsâ est…",
+          "options": [
+            "absent",
+            "sous-entendu",
+            "apparent",
+            "seulement de position"
+          ],
+          "explanation": "L'alif ne porte pas de voyelle ; l'i'râb est supposé."
+        },
+        {
+          "prompt": "Qu'est-ce qui montre qu'un nom est mu'rab ?",
+          "options": [
+            "il finit toujours par une voyelle",
+            "il a al-",
+            "sa finale suit son régissant",
+            "il a le tanwîn"
+          ],
+          "explanation": "Non ce qu'on entend, mais si la finale suit le régissant."
+        }
+      ],
+      "text": [
+        "Il est déclinable (mu'rab) ou indéclinable (mabnî). Le mu'rab est le [nom] assemblé [avec un autre mot] qui ne ressemble pas à ce qui est mabnî par origine (mabnî al-asl) ; sa règle est que sa finale diffère avec la différence des régissants, de façon apparente ou sous-entendue."
+      ]
+    },
+    "5": {
+      "title": "L'i'râb et ses trois sortes",
+      "body": [
+        "« L'i'râb est ce par quoi la finale [du mu'rab] diffère, pour indiquer les sens qui se succèdent sur lui. » Pour Ibn al-Hâjib, l'i'râb est une chose entendue ou supposée : la damma, la fatha, la kasra et, comme le montre la leçon 8, le wâw, l'alif et le yâ'. Ce n'est pas le changement lui-même, mais ce par quoi la finale change. Hidâyat al-nahw le suit : l'i'râb est ce par quoi la finale diffère, « comme la damma, la fatha, la kasra, le wâw, l'alif et le yâ' ».",
+        "Pourquoi la finale change-t-elle ? « Pour indiquer les sens qui se succèdent sur lui » (al-ma'ânî al-mu'tawira) : un même nom peut être un agent, un complément ou le second terme d'une idâfa, et ces sens viennent sur lui l'un après l'autre. Sans i'râb, daraba Zaydun 'Amran « Zayd a frappé 'Amr » ne pourrait se distinguer de daraba Zaydan 'Amrun « 'Amr a frappé Zayd » ; les finales disent qui a fait quoi, quel que soit l'ordre.",
+        "« Ses sortes sont le raf', le nasb et le jarr » : trois pour le nom. Le jazm appartient au verbe et vient avec le mudâri'. Chaque sorte est la marque ('alam) d'un sens : le raf', la marque du fait d'être agent (fâ'iliyya), le nasb, la marque du fait d'être complément (maf'ûliyya), le jarr, la marque de l'idâfa. Cette seule phrase est le plan de toute la partie sur le nom : les noms marfû' sont ceux qui portent la marque de l'agent (le fâ'il, et avec lui le mubtada', son khabar et les autres), les noms mansûb ceux qui portent la marque du complément, et le nom majrûr est le mudâf ilayhi.",
+        "Les noms sont larges à dessein. Le hâl, le tamyîz et le khabar de kâna sont mansûb parce que le livre les compte avec les compléments, comme portant la marque de la maf'ûliyya ; et un nom après une particule du jarr, comme Zaydin dans marartu bi-Zaydin, compte comme mudâf ilayhi, relié au verbe par la particule. Les parties suivantes remplissent chaque nom."
+      ],
+      "terms": [
+        "ce par quoi la finale du mu'rab diffère",
+        "les sens qui se succèdent sur un nom : agent, complément, idâfa",
+        "la marque du fait d'être agent : le raf'",
+        "la marque du fait d'être complément : le nasb",
+        "la marque de l'idâfa : le jarr"
+      ],
+      "examples": [
+        "Zayd a frappé 'Amr",
+        "'Amr a frappé Zayd : les finales, non l'ordre, disent qui l'a fait",
+        "le jarr, marque de l'idâfa"
+      ],
+      "diagram": {
+        "caption": "Les trois sortes de l'i'râb du nom (p. 3)",
+        "labels": {
+          "Kind": "Sorte",
+          "The mark of": "La marque de",
+          "Example": "Exemple",
+          "rafʿ": "raf'",
+          "being a doer": "être agent",
+          "naṣb": "nasb",
+          "being an object": "être complément",
+          "jarr": "jarr",
+          "iḍāfa": "idâfa"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Lisez les finales et dites qui a fait quoi : akrama Zaydan 'Amrun ; nasara 'Amrun Zaydan.",
+          "answer": "Dans les deux, 'Amrun est marfû', la marque de l'agent, et Zaydan mansûb, la marque du complément : 'Amr a honoré Zayd ; 'Amr a aidé Zayd. L'ordre a changé, le sens non."
+        },
+        {
+          "prompt": "Qu'est-ce que l'i'râb dans le livre : le changement, ou ce par quoi la finale change ?",
+          "answer": "Ce par quoi la finale change : les voyelles et les lettres (damma, fatha, kasra ; wâw, alif, yâ'), non le changement lui-même."
+        },
+        {
+          "prompt": "Pourquoi le nom a-t-il trois sortes d'i'râb et non quatre ?",
+          "answer": "Le jazm appartient au verbe, le mudâri' ; le nom a le raf', le nasb et le jarr."
+        },
+        {
+          "prompt": "À quel groupe du livre appartient chacun : le fâ'il, le hâl, le mudâf ilayhi ?",
+          "answer": "Le fâ'il : les noms marfû', avec la marque du fait d'être agent. Le hâl : les noms mansûb, avec la marque du fait d'être complément. Le mudâf ilayhi : les noms majrûr, avec la marque de l'idâfa."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Dans le livre, l'i'râb est…",
+          "options": [
+            "le changement de la finale",
+            "ce par quoi la finale change",
+            "la dernière lettre",
+            "le régissant"
+          ],
+          "explanation": "La damma, la fatha, la kasra et les lettres : ce par quoi la finale diffère."
+        },
+        {
+          "prompt": "Le raf' est la marque ('alam) de…",
+          "options": [
+            "l'idâfa",
+            "le fait d'être complément",
+            "le fait d'être agent",
+            "la pause"
+          ],
+          "explanation": "« Le raf' est la marque de la fâ'iliyya. »"
+        },
+        {
+          "prompt": "Le nasb est la marque de…",
+          "options": [
+            "le fait d'être complément",
+            "le fait d'être agent",
+            "l'idâfa",
+            "la détermination"
+          ],
+          "explanation": "« Le nasb est la marque de la maf'ûliyya. »"
+        },
+        {
+          "prompt": "Quelle sorte d'i'râb le nom ne prend-il pas ?",
+          "options": [
+            "le raf'",
+            "le nasb",
+            "le jarr",
+            "le jazm"
+          ],
+          "explanation": "Le jazm est au verbe."
+        },
+        {
+          "prompt": "Les sens « qui se succèdent sur lui » sont…",
+          "options": [
+            "les trois temps",
+            "les sens des particules",
+            "l'agent, le complément et l'idâfa",
+            "le singulier, le duel et le pluriel"
+          ],
+          "explanation": "Ils viennent sur un même nom l'un après l'autre."
+        },
+        {
+          "prompt": "Dans daraba Zaydan 'Amrun, qui a frappé ?",
+          "options": [
+            "Zayd",
+            "'Amr",
+            "les deux",
+            "on ne peut le savoir"
+          ],
+          "explanation": "'Amrun est marfû', la marque de l'agent."
+        },
+        {
+          "prompt": "Le hâl est parmi les noms mansûb parce que…",
+          "options": [
+            "il porte la marque du fait d'être complément",
+            "il suit toujours un verbe",
+            "il est indéterminé",
+            "il finit par le tanwîn"
+          ],
+          "explanation": "Le livre compte tout nom mansûb avec les compléments."
+        }
+      ],
+      "text": [
+        "L'i'râb est ce par quoi la finale [du mu'rab] diffère, pour indiquer les sens qui se succèdent sur lui. Ses sortes sont le raf', le nasb et le jarr : le raf' est la marque du fait d'être agent (fâ'iliyya), le nasb la marque du fait d'être complément (maf'ûliyya), et le jarr la marque de l'idâfa."
+      ]
+    },
+    "6": {
+      "title": "Le régissant",
+      "body": [
+        "« Le régissant ('âmil) est ce par quoi s'établit le sens qui requiert l'i'râb. » L'ordre est : un régissant, puis un sens, puis l'i'râb qui le marque. Dans qâma Zaydun, Zayd n'est agent que parce que qâma est dit de lui ; enlevez qâma et il n'y a plus d'agent. Qâma est donc ce par quoi le sens d'être agent s'établit en Zayd, et ce sens requiert le raf' : qâma est le régissant de Zaydun.",
+        "« S'établit » (yataqawwamu) : le régissant ne produit pas le son de la damma ; il fait naître le sens, et le sens appelle le signe. C'est pourquoi le livre a défini l'i'râb par les sens, et maintenant le régissant par le sens : les trois forment une seule chaîne.",
+        "La définition dit « ce par quoi », non « le mot par lequel ». Un régissant peut être un mot (lafzî), comme qâma, ra'aytu ou le bâ' de bi-Zaydin, ou abstrait (ma'nawî). Le mubtada' dans Zaydun qâ'imun n'a pas de mot devant lui : le livre le définira comme le nom libre des régissants exprimés, et les commentateurs appellent son régissant abstrait l'ibtidâ', le fait de se tenir en tête.",
+        "Un élève qui a lu al-'Awâmil (la voie ottomane) ou al-'Awâmil al-mi'a (la voie indienne) connaît les régissants comme une liste ; ici ils reçoivent leur définition. Lisez chaque règle des parties suivantes en ayant la chaîne à l'esprit : quel régissant, quel sens, quel signe."
+      ],
+      "terms": [
+        "le régissant : ce par quoi s'établit le sens qui requiert l'i'râb",
+        "s'établit, vient à se tenir",
+        "le sens qui requiert l'i'râb : être agent, être complément, l'idâfa",
+        "le régissant abstrait, qui n'est pas un mot"
+      ],
+      "examples": [
+        "qâma : le régissant ; être agent : le sens ; la damma : le signe",
+        "le bâ' régit Zaydin",
+        "le mubtada' : pas de régissant exprimé"
+      ],
+      "diagram": {
+        "caption": "Régissant, sens, signe (p. 3)",
+        "labels": {
+          "Sentence": "Phrase",
+          "Governor": "Régissant",
+          "Meaning": "Sens",
+          "Sign": "Signe",
+          "being a doer": "être agent",
+          "ḍamma": "damma",
+          "being an object": "être complément",
+          "fatḥa": "fatha",
+          "iḍāfa": "idâfa",
+          "kasra": "kasra",
+          "abstract": "abstrait",
+          "told about": "dont on informe"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Nommez le régissant, le sens et le signe du nom : jâ'a al-haqqu ; qara'tu al-kitâba ; nazaltu fî al-dâri.",
+          "answer": "Al-haqqu : régissant jâ'a, être agent, la damma. Al-kitâba : régissant qara'tu, être complément, la fatha. Al-dâri : régissant fî, l'idâfa (le verbe relié au nom par la particule), la kasra."
+        },
+        {
+          "prompt": "Pourquoi le livre dit-il « ce par quoi » et non « le mot par lequel » ?",
+          "answer": "Parce qu'un régissant peut être abstrait, et non un mot, comme pour le mubtada', qui est au raf' sans régissant exprimé."
+        },
+        {
+          "prompt": "Mettez en ordre et expliquez : le signe, le régissant, le sens.",
+          "answer": "Le régissant, puis le sens qu'il établit, puis le signe d'i'râb qui marque le sens : qâma fait de Zayd un agent, et le fait d'être agent appelle la damma."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Le régissant est ce par quoi s'établit…",
+          "options": [
+            "le son de la voyelle",
+            "le sens qui requiert l'i'râb",
+            "le mot lui-même",
+            "la phrase"
+          ],
+          "explanation": "Il fait naître le sens ; le sens appelle le signe."
+        },
+        {
+          "prompt": "Dans qâma Zaydun, le régissant de Zaydun est…",
+          "options": [
+            "Zayd",
+            "la damma",
+            "qâma",
+            "le tanwîn"
+          ],
+          "explanation": "Zayd est agent par qâma."
+        },
+        {
+          "prompt": "Qu'est-ce qui vient en premier dans la chaîne ?",
+          "options": [
+            "le régissant",
+            "le sens",
+            "le signe",
+            "la pause"
+          ],
+          "explanation": "Régissant, sens, signe."
+        },
+        {
+          "prompt": "Le mubtada' dans Zaydun qâ'imun a…",
+          "options": [
+            "aucun régissant",
+            "qâ'imun pour régissant",
+            "une particule sous-entendue",
+            "un régissant abstrait"
+          ],
+          "explanation": "Il est libre des régissants exprimés."
+        },
+        {
+          "prompt": "Dans marartu bi-Zaydin, Zaydin est régi par…",
+          "options": [
+            "marartu",
+            "le bâ'",
+            "le tanwîn",
+            "rien"
+          ],
+          "explanation": "La particule du jarr."
+        },
+        {
+          "prompt": "Pourquoi le régissant est-il défini par le sens ?",
+          "options": [
+            "le sens est ce qui appelle le signe",
+            "les régissants sont toujours des verbes",
+            "pour compter les régissants",
+            "il y a cent régissants"
+          ],
+          "explanation": "Le régissant établit le sens ; le sens requiert l'i'râb."
+        },
+        {
+          "prompt": "Un régissant qui est un mot est appelé…",
+          "options": [
+            "ma'nawî",
+            "muqaddar",
+            "lafzî",
+            "mahallî"
+          ],
+          "explanation": "Lafzî, exprimé ; ma'nawî, abstrait."
+        }
+      ],
+      "text": [
+        "Le régissant ('âmil) est ce par quoi s'établit le sens qui requiert l'i'râb."
+      ]
+    },
+    "7": {
+      "title": "Les signes par voyelles : trois catégories",
+      "body": [
+        "Viennent maintenant les signes. Le livre range les noms mu'rab en catégories selon les signes qu'ils prennent, si brièvement que l'élève doit fournir lui-même chaque exemple. La première catégorie : « le singulier pleinement décliné (munsarif) et le pluriel brisé pleinement décliné : avec la damma au raf', la fatha au nasb et la kasra au jarr. » Jâ'a Zaydun, ra'aytu Zaydan, marartu bi-Zaydin ; jâ'a rijâlun « des hommes sont venus », ra'aytu rijâlan, marartu bi-rijâlin. Ce sont les signes dans leur origine ; toute autre catégorie s'en écarte.",
+        "« Singulier » (mufrad) signifie ici ni duel ni pluriel, et « munsarif » signifie pleinement décliné, prenant la kasra et le tanwîn, comme le montrera le chapitre du diptote. Les deux termes sont nécessaires : un pluriel brisé qui n'est pas munsarif, comme masâjidu « mosquées », appartient à la troisième catégorie, non à celle-ci.",
+        "La deuxième catégorie : « le pluriel féminin sain : avec la damma et la kasra. » Son nasb est par la kasra, comme son jarr : hunna muslimâtun « elles sont musulmanes », ra'aytu muslimâtin, marartu bi-muslimâtin. Le piège est de lui donner une fatha au nasb (muslimâtan) : selon la règle du livre, il n'en prend jamais.",
+        "La troisième catégorie : « le diptote : avec la damma et la fatha. » Son jarr est par la fatha : jâ'a Ahmadu, ra'aytu Ahmada, marartu bi-Ahmada ; et de même masâjida, Zaynaba, Ibrâhîma. Les deux dernières catégories prêtent chacune un signe à un second état : le pluriel féminin sain met le nasb avec le jarr, le diptote met le jarr avec le nasb. Ces trois catégories sont l'i'râb par les voyelles ; les lettres viennent ensuite."
+      ],
+      "terms": [
+        "le singulier, pleinement décliné",
+        "le pluriel brisé",
+        "le pluriel féminin sain",
+        "le diptote : ni kasra ni tanwîn"
+      ],
+      "examples": [
+        "un pluriel brisé, munsarif",
+        "le nasb par la kasra",
+        "le jarr par la fatha"
+      ],
+      "diagram": {
+        "caption": "L'i'râb par les voyelles (p. 3)",
+        "labels": {
+          "Class": "Catégorie",
+          "Rafʿ": "Raf'",
+          "Naṣb": "Nasb",
+          "Jarr": "Jarr",
+          "singular, munṣarif": "singulier, munsarif",
+          "broken plural, munṣarif": "pluriel brisé, munsarif",
+          "sound feminine plural": "pluriel féminin sain",
+          "diptote": "diptote",
+          "diptote broken plural": "pluriel brisé diptote"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Mettez chaque nom au nasb après ra'aytu et au jarr après marartu bi- : kutubun ; tâlibâtun ; Zaynabu.",
+          "answer": "Ra'aytu kutuban, marartu bi-kutubin (un pluriel brisé, munsarif). Ra'aytu tâlibâtin, marartu bi-tâlibâtin (le pluriel féminin sain : la kasra dans les deux). Ra'aytu Zaynaba, marartu bi-Zaynaba (un diptote : la fatha dans les deux)."
+        },
+        {
+          "prompt": "Pourquoi le livre doit-il dire « munsarif » du pluriel brisé ?",
+          "answer": "Parce que certains pluriels brisés sont des diptotes, comme masâjidu et masâbîhu ; ils prennent les signes de la troisième catégorie, la fatha au jarr."
+        },
+        {
+          "prompt": "Corrigez les fautes : ra'aytu al-muslimâta ; marartu bi-Ibrâhîmin.",
+          "answer": "Ra'aytu al-muslimâti : le pluriel féminin sain prend la kasra au nasb. Marartu bi-Ibrâhîma : un diptote ne prend pas de tanwîn et a la fatha au jarr."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Au nasb, le pluriel féminin sain prend…",
+          "options": [
+            "la fatha",
+            "la kasra",
+            "la damma",
+            "le yâ'"
+          ],
+          "explanation": "« Avec la damma et la kasra. »"
+        },
+        {
+          "prompt": "Au jarr, le diptote prend…",
+          "options": [
+            "la fatha",
+            "la kasra",
+            "le yâ'",
+            "la kasra avec tanwîn"
+          ],
+          "explanation": "« Avec la damma et la fatha. »"
+        },
+        {
+          "prompt": "Rijâlun, pluriel brisé munsarif, au jarr est…",
+          "options": [
+            "rijâla",
+            "rijâlu",
+            "rijâlin",
+            "rijâlî"
+          ],
+          "explanation": "La première catégorie : la kasra au jarr."
+        },
+        {
+          "prompt": "Masâjidu va avec…",
+          "options": [
+            "le singulier munsarif",
+            "le pluriel féminin sain",
+            "les six noms",
+            "le diptote"
+          ],
+          "explanation": "Un pluriel brisé qui n'est pas munsarif."
+        },
+        {
+          "prompt": "« Mufrad » dans ce passage signifie…",
+          "options": [
+            "ni duel ni pluriel",
+            "un seul mot",
+            "un nom sans al-",
+            "le nom propre"
+          ],
+          "explanation": "Le singulier, par opposition au duel et au pluriel."
+        },
+        {
+          "prompt": "Laquelle est correcte ?",
+          "options": [
+            "ra'aytu muslimâtan",
+            "ra'aytu muslimâtin",
+            "marartu bi-Ahmadin",
+            "jâ'a Ahmada"
+          ],
+          "explanation": "Le pluriel féminin sain prend la kasra au nasb."
+        },
+        {
+          "prompt": "Dans combien d'états le singulier munsarif montre-t-il une voyelle différente ?",
+          "options": [
+            "un",
+            "deux",
+            "trois",
+            "aucun"
+          ],
+          "explanation": "Damma, fatha, kasra : une pour chaque état."
+        }
+      ],
+      "text": [
+        "Le singulier pleinement décliné (munsarif) et le pluriel brisé pleinement décliné sont donc avec la damma au raf', la fatha au nasb et la kasra au jarr. Le pluriel féminin sain : avec la damma et la kasra. Le diptote (ghayr al-munsarif) : avec la damma et la fatha."
+      ]
+    },
+    "8": {
+      "title": "Les signes par lettres : les six noms, le duel, le pluriel sain",
+      "body": [
+        "Les trois catégories suivantes se déclinent par des lettres. D'abord les six noms : « akhûka, abûka, hamûki, hanûka, fûka et dhû mâlin, mudâf à autre chose que le yâ' du locuteur : avec le wâw, l'alif et le yâ'. » Jâ'a akhûka « ton frère est venu », ra'aytu akhâka, marartu bi-akhîka ; et de même abûka, abâka, abîka ; dhû mâlin, dhâ mâlin, dhî mâlin. Le ham est un parent par alliance de la femme du côté de son mari, le han une chose qu'on évite de nommer, et fû la bouche, qui ne prend ces lettres que sans son mîm (famun se décline par les voyelles).",
+        "La condition qui compte le plus est dans le livre : mudâf, et non au yâ' du locuteur. Non mudâf, les six prennent les voyelles : jâ'a akhun, ra'aytu akhan, marartu bi-akhin. Mudâf au yâ', ils tombent sous l'i'râb sous-entendu de ghulâmî (leçon 9) : akhî dans les trois états. C'est pourquoi le livre les donne avec le pronom -ka ; dhû, qui ne se tient jamais sans ce qui le suit, est donné avec un nom.",
+        "Puis l'alif et le yâ' : « le duel, kilâ mudâf à un pronom, et ithnâni ». Jâ'a al-rajulâni, ra'aytu al-rajulayni, marartu bi-al-rajulayni ; jâ'anî kilâhumâ, ra'aytu kilayhimâ ; ithnâni, ithnayni. Kilâ suivi d'un nom garde son alif dans tous les états, jâ'a kilâ al-rajulayni, ra'aytu kilâ al-rajulayni, et il est alors comme 'asan, avec un i'râb sous-entendu. Ithnâni est nommé à part parce qu'il n'est le duel d'aucun singulier en usage.",
+        "Puis le wâw et le yâ' : « le pluriel masculin sain, ulû et 'ishrûna avec ses sœurs » : jâ'a muslimûna, ra'aytu muslimîna, marartu bi-muslimîna ; ulû 'ilmin « gens de science », ulî 'ilmin ; 'ishrûna, 'ishrîna, et de même thalâthûna jusqu'à tis'ûna. Ulû n'a pas de singulier tiré de ses propres lettres, et 'ishrûna n'est pas un vrai pluriel de 'ashr « dix », qui signifierait au moins trente ; on les compte avec le pluriel sain parce qu'ils se déclinent comme lui.",
+        "Le piège dans les trois catégories : le duel et le pluriel se déclinent par la lettre qui précède le nûn, non par la voyelle du nûn, qui reste telle quelle, kasra au duel et fatha au pluriel."
+      ],
+      "terms": [
+        "les six noms : akh, ab, ham, han, fû, dhû",
+        "le duel",
+        "les deux : comme le duel seulement quand il est mudâf à un pronom",
+        "le pluriel masculin sain",
+        "possesseurs de : un pluriel sans singulier tiré de ses lettres"
+      ],
+      "examples": [
+        "le wâw, l'alif et le yâ'",
+        "non mudâf : décliné par les voyelles",
+        "kilâ devant un nom : son alif reste",
+        "ulû au raf', avec le wâw"
+      ],
+      "diagram": {
+        "caption": "L'i'râb par les lettres (p. 3)",
+        "labels": {
+          "Class": "Catégorie",
+          "Rafʿ": "Raf'",
+          "Naṣb": "Nasb",
+          "Jarr": "Jarr",
+          "the six nouns": "les six noms",
+          "the six nouns: dhū": "les six noms : dhû",
+          "the dual": "le duel",
+          "kilā with a pronoun": "kilâ avec un pronom",
+          "ithnāni": "ithnâni",
+          "sound masculine plural": "pluriel masculin sain",
+          "ulū": "ulû",
+          "ʿishrūna": "'ishrûna"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Donnez abûka et fûka dans les trois états.",
+          "answer": "Abûka, abâka, abîka ; fûka, fâka, fîka."
+        },
+        {
+          "prompt": "Pourquoi akhî « mon frère » ne se décline-t-il pas par les lettres ?",
+          "answer": "Parce que les six noms ne prennent les lettres que lorsqu'ils sont mudâf à autre chose que le yâ' du locuteur ; avec le yâ', akhî a un i'râb sous-entendu dans les trois états, comme ghulâmî."
+        },
+        {
+          "prompt": "Kilâ se décline-t-il par les lettres dans jâ'a kilâ al-rajulayni ? Et dans ra'aytu al-rajulayni kilayhimâ ?",
+          "answer": "Dans le premier, non : kilâ devant un nom garde son alif, avec un i'râb sous-entendu. Dans le second, oui : mudâf à un pronom, il prend le yâ' au nasb."
+        },
+        {
+          "prompt": "Mettez au nasb après ra'aytu : al-mu'allimûna ; 'ishrûna rajulan ; ulû al-amri.",
+          "answer": "Ra'aytu al-mu'allimîna ; ra'aytu 'ishrîna rajulan ; ra'aytu ulî al-amri : tous avec le yâ'."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Akhûka est au raf' par…",
+          "options": [
+            "la damma",
+            "le wâw",
+            "l'alif",
+            "une damma sous-entendue"
+          ],
+          "explanation": "Les six noms : le wâw, l'alif et le yâ'."
+        },
+        {
+          "prompt": "Les six noms ne prennent les lettres que lorsqu'ils sont…",
+          "options": [
+            "mudâf à autre chose que le yâ' du locuteur",
+            "déterminés par al-",
+            "au pluriel",
+            "des noms propres"
+          ],
+          "explanation": "C'est la condition du livre."
+        },
+        {
+          "prompt": "Kilâ prend l'alif et le yâ' lorsqu'il est mudâf à…",
+          "options": [
+            "un nom",
+            "rien",
+            "un pronom",
+            "un verbe"
+          ],
+          "explanation": "Kilâhumâ, kilayhimâ ; devant un nom, son alif reste."
+        },
+        {
+          "prompt": "Au nasb, le pluriel masculin sain prend…",
+          "options": [
+            "le wâw",
+            "l'alif",
+            "la fatha",
+            "le yâ'"
+          ],
+          "explanation": "Muslimîna, au nasb et au jarr."
+        },
+        {
+          "prompt": "Lequel est compté avec le pluriel masculin sain ?",
+          "options": [
+            "ithnâni",
+            "'ishrûna",
+            "kilâ",
+            "dhû"
+          ],
+          "explanation": "'Ishrûna et ses sœurs, et ulû."
+        },
+        {
+          "prompt": "Ra'aytu …, « j'ai vu ton père ».",
+          "options": [
+            "abûka",
+            "abîka",
+            "abâka",
+            "abuka"
+          ],
+          "explanation": "Le nasb par l'alif."
+        },
+        {
+          "prompt": "Dans jâ'a akhun, akhun se décline par…",
+          "options": [
+            "les voyelles : il n'est pas mudâf",
+            "les lettres",
+            "la supposition",
+            "un wâw sous-entendu"
+          ],
+          "explanation": "Sans idâfa, les six noms prennent les voyelles."
+        }
+      ],
+      "text": [
+        "Akhûka « ton frère », abûka « ton père », hamûki « ton beau-père », hanûka « ta chose », fûka « ta bouche » et dhû mâlin « possesseur de richesse », lorsqu'ils sont mudâf à autre chose que le yâ' du locuteur : avec le wâw, l'alif et le yâ'. Le duel, kilâ « les deux » mudâf à un pronom, et ithnâni « deux » : avec l'alif et le yâ'. Le pluriel masculin sain, ulû « possesseurs », et 'ishrûna « vingt » et ses sœurs : avec le wâw et le yâ'."
+      ]
+    },
+    "9": {
+      "title": "L'i'râb sous-entendu et l'i'râb apparent",
+      "body": [
+        "Les dernières catégories sont celles dont le signe ne s'entend pas. « La supposition (taqdîr) est dans ce qui ne peut [porter le signe], comme 'asan et ghulâmî, dans tous les états. » Dans 'asan « un bâton », la dernière lettre est un alif, qui ne peut porter aucune voyelle ; hâdhihi 'asan, ra'aytu 'asan et marartu bi-'asan sonnent donc de même, et la damma, la fatha et la kasra sont supposées sur l'alif. Dans ghulâmî « mon serviteur », la lettre avant le yâ' doit avoir une kasra pour convenir au yâ' : il ne reste donc pas de place pour le signe de l'i'râb, qui est lui aussi supposé, dans les trois états.",
+        "« Ou dans ce qui le trouve lourd, comme qâdin au raf' et au jarr. » Qâdin « un juge » pourrait porter la damma et la kasra sur son yâ' (qâdiyun, qâdiyin), mais les Arabes les ont trouvées lourdes et les ont laissées tomber : jâ'a qâdin, marartu bi-qâdin. La fatha est légère, le nasb s'entend donc : ra'aytu qâdiyan. Là est la différence entre les deux mots : dans 'asan rien ne peut s'entendre, dans qâdin un état le peut.",
+        "« Et ce qui est comme muslimiyya au raf' » : le pluriel masculin sain mudâf au yâ' du locuteur. Son raf' devrait être muslimûya ; le wâw et le yâ' se sont rencontrés, le premier sans voyelle, le wâw est donc devenu un yâ' et s'est fondu dans l'autre, et la damma qui le précédait est devenue une kasra : muslimiyya. Le wâw, signe du raf', ne s'entend plus : il est sous-entendu. Au nasb et au jarr, le yâ' s'entend comme toujours : ra'aytu muslimiyya, marartu bi-muslimiyya.",
+        "« Et l'apparent (lafzî) dans tout le reste » : tout nom mu'rab qui n'est pas nommé ici montre son signe. Avec cela, les catégories de l'i'râb du nom sont complètes, neuf en tout : trois par les voyelles, trois par les lettres, et trois sous-entendues ('asan et ghulâmî ; qâdin ; muslimiyya). Apprenez-les avec un exemple chacune ; la suite du livre les tient pour acquises."
+      ],
+      "terms": [
+        "la supposition : le signe est supposé, non entendu",
+        "l'impossibilité : la lettre ne peut porter la voyelle",
+        "la lourdeur : la voyelle pourrait se dire, mais on l'évite",
+        "l'i'râb apparent"
+      ],
+      "examples": [
+        "rien ne s'entend : l'alif ne porte pas de voyelle",
+        "la damma supposée avant le yâ'",
+        "le nasb s'entend : la fatha est légère",
+        "le wâw du raf' sous-entendu"
+      ],
+      "diagram": {
+        "caption": "Les trois catégories sous-entendues (p. 3)",
+        "labels": {
+          "Noun": "Nom",
+          "Rafʿ": "Raf'",
+          "Naṣb": "Nasb",
+          "Jarr": "Jarr",
+          "Why": "Pourquoi",
+          "implied": "sous-entendu",
+          "impossible": "impossible",
+          "heavy": "lourd",
+          "implied wāw": "wâw sous-entendu",
+          "the yāʾ": "le yâ'"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Donnez al-fatâ, al-dâ'î et kitâbî dans les trois états, et dites quels signes s'entendent.",
+          "answer": "Al-fatâ : jâ'a al-fatâ, ra'aytu al-fatâ, marartu bi-al-fatâ, tous sous-entendus (impossibles sur l'alif). Al-dâ'î : jâ'a al-dâ'î, ra'aytu al-dâ'iya, marartu bi-al-dâ'î : le nasb s'entend, le raf' et le jarr sont sous-entendus (lourdeur). Kitâbî : kitâbî dans les trois, sous-entendu (impossible : la kasra avant le yâ')."
+        },
+        {
+          "prompt": "Pourquoi le nasb s'entend-il dans qâdin et non dans 'asan ?",
+          "answer": "Dans qâdin, les voyelles sont seulement lourdes sur le yâ', et la fatha est assez légère pour être dite (qâdiyan) ; dans 'asan, l'alif ne peut porter aucune voyelle."
+        },
+        {
+          "prompt": "Montrez comment muslimûya devient muslimiyya.",
+          "answer": "Le wâw et le yâ' se rencontrent, le premier sans voyelle ; le wâw devient un yâ' et se fond dans le yâ' du locuteur ; la damma qui le précède devient une kasra pour convenir au yâ' : muslimiyya. Le wâw du raf' est désormais sous-entendu."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Pourquoi l'i'râb de 'asan est-il sous-entendu ?",
+          "options": [
+            "l'alif ne peut porter de voyelle",
+            "la voyelle est lourde",
+            "il est mabnî",
+            "c'est un diptote"
+          ],
+          "explanation": "Impossibilité (ta'adhdhur)."
+        },
+        {
+          "prompt": "Dans quel état le signe de qâdin s'entend-il ?",
+          "options": [
+            "le raf'",
+            "le jarr",
+            "le nasb",
+            "aucun"
+          ],
+          "explanation": "Ra'aytu qâdiyan : la fatha est légère."
+        },
+        {
+          "prompt": "Ghulâmî a un i'râb sous-entendu…",
+          "options": [
+            "seulement au raf'",
+            "seulement au jarr",
+            "au raf' et au jarr",
+            "dans les trois états"
+          ],
+          "explanation": "« Dans tous les états » (mutlaqan)."
+        },
+        {
+          "prompt": "L'i'râb de qâdin au raf' est sous-entendu à cause de…",
+          "options": [
+            "l'impossibilité",
+            "la lourdeur",
+            "la pause",
+            "l'idâfa"
+          ],
+          "explanation": "Qâdiyun pourrait se dire, mais il est lourd."
+        },
+        {
+          "prompt": "Dans jâ'a muslimiyya, qu'est-ce qui est sous-entendu ?",
+          "options": [
+            "le yâ'",
+            "l'alif",
+            "le wâw du raf'",
+            "le nûn"
+          ],
+          "explanation": "Muslimûya est devenu muslimiyya."
+        },
+        {
+          "prompt": "Ra'aytu …, « j'ai vu un juge ».",
+          "options": [
+            "qâdin",
+            "qâdiyan",
+            "qâdî",
+            "qâdiyun"
+          ],
+          "explanation": "Le nasb s'entend."
+        },
+        {
+          "prompt": "Combien de catégories de l'i'râb du nom le livre donne-t-il en tout ?",
+          "options": [
+            "trois",
+            "six",
+            "quatre",
+            "neuf"
+          ],
+          "explanation": "Trois par les voyelles, trois par les lettres, trois sous-entendues."
+        }
+      ],
+      "text": [
+        "La supposition (taqdîr) est dans ce qui ne peut [porter le signe apparent], comme 'asan « un bâton » et ghulâmî « mon serviteur », dans tous les états ; ou dans ce qui le trouve lourd, comme qâdin « un juge » au raf' et au jarr, et ce qui est comme muslimiyya « mes musulmans » au raf'. L'[i'râb] apparent est dans tout le reste."
+      ]
+    },
+    "10": {
+      "title": "Le diptote et ses neuf causes",
+      "body": [
+        "« Le diptote (ghayr al-munsarif) est ce qui a deux causes parmi neuf, ou l'une d'elles qui tient la place des deux. » Le sarf est la pleine déclinaison du nom, sa kasra et son tanwîn ; une cause ('illa, appelée aussi sabab) est ce qui l'en empêche. Chaque cause est une manière dont le nom est second, comme le verbe est second par rapport au nom ; deux d'entre elles rendent le nom semblable au verbe, et il se voit refuser ce que le verbe n'a jamais, la kasra et le tanwîn. Une seule est trop faible pour l'entraîner si loin : Muhammadun est un nom propre, une cause, et il est décliné.",
+        "Les neuf sont données dans deux vers que le livre cite : le 'adl (un changement de la forme d'origine), la qualité d'adjectif (wasf), le féminin (ta'nîth), la détermination (ma'rifa), l'origine étrangère ('ujma), le pluriel (jam'), la composition (tarkîb), le nûn ajouté précédé d'un alif, et le schème du verbe (wazn al-fi'l). Apprenez les vers : l'élève qui les connaît peut éprouver n'importe quel nom. Ils finissent par « et cette parole est une approximation » ; les commentateurs lisent ces mots de plus d'une façon, mais la leçon pour le lecteur est claire : la liste ne fait que nommer les causes. Chacune a des conditions, données une à une dans les leçons qui suivent, et sans sa condition une cause ne compte pas.",
+        "Puis neuf exemples, un pour chaque cause dans l'ordre des vers : 'Umar pour le 'adl, ahmar « rouge » pour l'adjectif, Talha pour le féminin, Zaynab pour la détermination, Ibrâhîm pour l'origine étrangère, masâjid « mosquées » pour le pluriel, Ma'dî Karib pour la composition, 'Imrân pour l'alif et le nûn, et Ahmad pour le schème du verbe. Chacun contient aussi sa seconde cause : 'Umar, Talha, Ibrâhîm, Ma'dî Karib, 'Imrân et Ahmad sont des noms propres, Zaynab est féminin en plus d'être un nom, ahmar est un adjectif sur le schème du verbe, et le pluriel de masâjid compte double à lui seul.",
+        "Le terme du livre est ghayr al-munsarif, « non décliné » ; dans ce qui suit, il dit mumtani', « empêché », d'un tel nom, et munsarif d'un nom qui est décliné."
+      ],
+      "terms": [
+        "la pleine déclinaison : la kasra et le tanwîn du nom",
+        "le diptote, empêché de prendre la kasra et le tanwîn",
+        "une cause qui empêche la déclinaison",
+        "la qualité de nom propre",
+        "le schème du verbe"
+      ],
+      "examples": [
+        "deux causes : le 'adl et le nom propre",
+        "une seule cause : décliné",
+        "une cause qui en vaut deux"
+      ],
+      "diagram": {
+        "caption": "Les neuf causes et les exemples du livre (p. 3)",
+        "labels": {
+          "Cause": "Cause",
+          "Example": "Exemple",
+          "With": "Avec",
+          "ʿadl": "'adl",
+          "proper name": "nom propre",
+          "the adjective": "l'adjectif",
+          "verb pattern": "schème du verbe",
+          "the feminine": "le féminin",
+          "definiteness": "détermination",
+          "foreignness": "origine étrangère",
+          "the plural": "le pluriel",
+          "counts as two": "compte double",
+          "compounding": "composition",
+          "alif and nūn": "alif et nûn"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Récitez les deux vers et nommez les neuf causes en français.",
+          "answer": "'Adlun wa-wasfun wa-ta'nîthun wa-ma'rifatun / wa-'ujmatun thumma jam'un thumma tarkîbu / wa-l-nûnu zâ'idatan min qablihâ alifun / wa-waznu fi'lin wa-hâdhâ al-qawlu taqrîbu : le 'adl, la qualité d'adjectif, le féminin, la détermination, l'origine étrangère, le pluriel, la composition, l'alif et le nûn ajoutés, le schème du verbe."
+        },
+        {
+          "prompt": "Trouvez les deux causes : Fâtimatu ; Yazîdu ; 'Uthmânu ; Ba'labakku.",
+          "answer": "Fâtima : le féminin et le nom propre. Yazîd : le schème du verbe (comme yazîdu « il augmente ») et le nom propre. 'Uthmân : l'alif et le nûn ajoutés et le nom propre. Ba'labakk : la composition et le nom propre."
+        },
+        {
+          "prompt": "Pourquoi Muhammadun est-il décliné bien qu'il soit un nom propre ?",
+          "answer": "Il n'a qu'une cause, la qualité de nom propre ; un diptote en demande deux, ou une qui en vaille deux."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Un diptote a…",
+          "options": [
+            "une cause",
+            "deux causes, ou une qui en vaut deux",
+            "trois causes",
+            "les neuf causes"
+          ],
+          "explanation": "« Deux causes parmi neuf, ou l'une d'elles qui tient la place des deux. »"
+        },
+        {
+          "prompt": "Que perd un diptote ?",
+          "options": [
+            "la damma et la fatha",
+            "l'alif et le lâm",
+            "tout son i'râb",
+            "la kasra et le tanwîn"
+          ],
+          "explanation": "Ce que le verbe n'a jamais."
+        },
+        {
+          "prompt": "Parmi les exemples du livre, lequel représente le schème du verbe ?",
+          "options": [
+            "Ahmad",
+            "'Umar",
+            "Zaynab",
+            "'Imrân"
+          ],
+          "explanation": "La dernière cause, le dernier exemple."
+        },
+        {
+          "prompt": "Masâjid est l'exemple de…",
+          "options": [
+            "le 'adl",
+            "la composition",
+            "le pluriel",
+            "l'origine étrangère"
+          ],
+          "explanation": "La sixième cause, le sixième exemple."
+        },
+        {
+          "prompt": "Muhammadun est décliné parce que…",
+          "options": [
+            "ce n'est pas un nom propre",
+            "il n'a qu'une cause",
+            "il est étranger",
+            "il a al-"
+          ],
+          "explanation": "Un nom propre seul est une seule cause."
+        },
+        {
+          "prompt": "Laquelle n'est pas une des neuf causes ?",
+          "options": [
+            "le 'adl",
+            "la composition",
+            "le duel",
+            "le schème du verbe"
+          ],
+          "explanation": "Le duel se décline par les lettres ; il n'est pas empêché."
+        },
+        {
+          "prompt": "'Imrân montre quelle cause ?",
+          "options": [
+            "le féminin",
+            "le 'adl",
+            "le pluriel",
+            "l'alif et le nûn ajoutés"
+          ],
+          "explanation": "Avec le nom propre."
+        }
+      ],
+      "text": [
+        "Le diptote (ghayr al-munsarif) est ce qui a deux causes parmi neuf, ou l'une d'elles qui tient la place des deux. Ce sont : 'adlun wa-wasfun wa-ta'nîthun wa-ma'rifatun / wa-'ujmatun thumma jam'un thumma tarkîbu / wa-l-nûnu zâ'idatan min qablihâ alifun / wa-waznu fi'lin wa-hâdhâ al-qawlu taqrîbu « Le changement ('adl), l'adjectif, le féminin et la détermination, / l'origine étrangère, puis le pluriel, puis la composition, / et le nûn ajouté précédé d'un alif, / et le schème du verbe ; et cette parole est une approximation » ; comme 'Umara, ahmara « rouge », Talhata, Zaynaba, Ibrâhîma, masâjida « mosquées », Ma'dî Kariba, 'Imrâna et Ahmada."
+      ]
+    },
+    "11": {
+      "title": "La règle du diptote ; les causes qui comptent double",
+      "body": [
+        "« Sa règle est qu'[il ne prend] ni kasra ni tanwîn » : jâ'a Ahmadu, ra'aytu Ahmada, marartu bi-Ahmada, le jarr par la fatha, comme le disait la leçon 7. La règle est dite en aussi peu de termes que possible : ce qui manque au diptote est exactement ce qui manque au verbe, et le reste de son i'râb est gardé.",
+        "« Il peut être décliné par nécessité ou par concordance. » La nécessité (darûra) est celle du poète : un vers qui a besoin d'une syllabe de plus peut donner à un diptote son tanwîn ou sa kasra. La concordance (tanâsub), c'est quand un diptote se tient à côté de mots déclinés et est décliné pour sonner comme eux. L'exemple du livre vient du Coran (al-Insân 76:4), salâsilan wa-aghlâlan « des chaînes et des carcans », selon la lecture de Nâfi' et d'autres : salâsil est décliné pour s'accorder avec aghlâlan. Dans la lecture de Hafs, c'est salâsila, sans tanwîn ; les deux sont des lectures du Coran.",
+        "« Ce qui tient la place des deux est le pluriel et les deux alifs du féminin. » Ce sont les causes qui comptent double. Le pluriel de la forme extrême, comme masâjid et masâbîh, est un pluriel, et un pluriel qu'on ne peut mettre plus loin au pluriel : deux fois pluriel. L'alif du féminin, bref dans hublâ « enceinte » et long dans hamrâ' « rouge (f.) » et sahrâ' « désert », rend le mot féminin et lui est attaché, ce que n'est pas le tâ' : le tâ' va et vient (qâ'imatun, qâ'imun), l'alif ne le quitte jamais. Sahrâ'u est donc un diptote, bien qu'il ne soit ni nom propre ni adjectif.",
+        "Une chose que le livre n'a pas encore dite : un diptote reprend la kasra avec al- ou dans l'idâfa, bi-al-ahmari, bi-Ahmadikum. Cela vient à la fin du chapitre (leçon 19), après les neuf causes."
+      ],
+      "terms": [
+        "la nécessité : ce qu'exige le mètre d'un vers",
+        "la concordance avec les mots voisins",
+        "les deux alifs du féminin, bref (hublâ) et long (hamrâ')",
+        "la forme du pluriel extrême, comme masâjid"
+      ],
+      "examples": [
+        "le jarr par la fatha, sans tanwîn",
+        "décliné par concordance (al-Insân 76:4, dans la lecture de Nâfi')",
+        "une cause qui en vaut deux : l'alif du féminin"
+      ],
+      "diagram": {
+        "caption": "Les causes qui comptent double (p. 3–4)",
+        "labels": {
+          "Stands for two causes": "Vaut deux causes",
+          "the furthest plural": "le pluriel extrême",
+          "the short alif": "l'alif bref",
+          "the long alif": "l'alif long"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Mettez au jarr après bi- : Ahmadu ; sahrâ'u ; masâjidu.",
+          "answer": "Bi-Ahmada, bi-sahrâ'a, bi-masâjida : la fatha, et pas de tanwîn."
+        },
+        {
+          "prompt": "Pourquoi hublâ est-il un diptote alors qu'il n'a qu'une cause ?",
+          "answer": "Son alif du féminin tient la place de deux causes : il rend le mot féminin, et il lui est attaché."
+        },
+        {
+          "prompt": "En quelles deux occasions un diptote peut-il être décliné ?",
+          "answer": "Par nécessité en poésie, et par concordance avec les mots déclinés voisins, comme salâsilan wa-aghlâlan."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "La règle du diptote est…",
+          "options": [
+            "ni kasra ni tanwîn",
+            "pas de damma",
+            "pas d'i'râb",
+            "la kasra sans tanwîn"
+          ],
+          "explanation": "« An lâ kasra wa-lâ tanwîn. »"
+        },
+        {
+          "prompt": "Salâsilan, dans la lecture de Nâfi', est décliné…",
+          "options": [
+            "par erreur",
+            "pour le mètre",
+            "par concordance avec aghlâlan",
+            "parce qu'il est singulier"
+          ],
+          "explanation": "Concordance (tanâsub)."
+        },
+        {
+          "prompt": "Quelles causes valent deux ?",
+          "options": [
+            "le nom propre et le 'adl",
+            "le pluriel et les alifs du féminin",
+            "l'adjectif et le schème du verbe",
+            "l'origine étrangère et la composition"
+          ],
+          "explanation": "« Le pluriel et les deux alifs du féminin. »"
+        },
+        {
+          "prompt": "Sahrâ'u est un diptote à cause de…",
+          "options": [
+            "le nom propre",
+            "le 'adl",
+            "l'origine étrangère",
+            "l'alif long du féminin"
+          ],
+          "explanation": "Une cause qui compte double."
+        },
+        {
+          "prompt": "L'alif du féminin compte double parce que…",
+          "options": [
+            "il est long",
+            "il rend le mot féminin et ne le quitte jamais",
+            "il est à la fin",
+            "c'est une lettre faible"
+          ],
+          "explanation": "Le féminin, et son attachement au mot."
+        },
+        {
+          "prompt": "Dans marartu bi-Ahmada, le jarr est marqué par…",
+          "options": [
+            "la fatha",
+            "la kasra",
+            "une kasra sous-entendue",
+            "le yâ'"
+          ],
+          "explanation": "Le jarr du diptote."
+        },
+        {
+          "prompt": "La nécessité (darûra) relève de…",
+          "options": [
+            "le Coran",
+            "la parole des enfants",
+            "la prose",
+            "la poésie"
+          ],
+          "explanation": "Ce qu'exige le mètre d'un vers."
+        }
+      ],
+      "text": [
+        "Sa règle est qu'[il ne prend] ni kasra ni tanwîn. Il peut être décliné par nécessité ou par concordance, comme salâsilan wa-aghlâlan « des chaînes et des carcans ». Ce qui tient la place des deux [causes] est le pluriel et les deux alifs du féminin."
+      ]
+    },
+    "12": {
+      "title": "Le 'adl, réel et supposé",
+      "body": [
+        "« Le 'adl est le fait [pour le nom] de quitter sa forme d'origine. » Le mot s'entend sous une forme alors que son sens appartient à une autre, la forme qu'il a quittée. Il est de deux sortes. Réel (tahqîqan) : quand quelque chose, en dehors du diptote lui-même, montre que le mot a été changé. Supposé (taqdîran) : quand le seul indice est que les Arabes ne déclinent pas le mot, et qu'aucune seconde cause ne se trouve.",
+        "Les réels. Thulâtha et mathlatha signifient « trois par trois » : leur sens est thalâthatan thalâthatan, le nombre dit deux fois, et la forme courte tient lieu de la forme répétée, comme dans mathnâ wa-thulâtha wa-rubâ'a « deux, trois et quatre » (al-Nisâ' 4:3). Ukhar « autres (f. pl.) », pluriel d'ukhrâ, est une forme d'élatif qui, sans al- et sans min, aurait dû garder la forme unique âkhar ; qu'on dise ukhar, c'est là le changement. Juma' « toutes », le mot d'insistance des pluriels féminins, aurait dû être jum' comme pluriel de jam'â', comme humr l'est de hamrâ'. Dans thulâth, mathlath et ukhar, la seconde cause est la qualité d'adjectif.",
+        "Les supposés : 'Umar et Zufar. Les Arabes ne les déclinent jamais ; un nom propre est une cause, et aucune seconde ne se voit ; les grammairiens supposent donc qu'ils ont été changés de 'Âmir et Zâfir. Le 'adl est ici une supposition faite pour s'accorder avec ce qui a été entendu, non un changement que quelqu'un aurait entendu.",
+        "« Et le type de Qatâmi chez les Banû Tamîm » : des noms de femmes sur le schème fa'âli, comme Qatâmi et Hadhâmi. Les gens du Hijâz les fixent sur la kasra dans tous les états ; les Banû Tamîm les traitent comme des diptotes, Qatâmu, Qatâma, et pour eux le mot est supposé changé de Qâtima. Le livre nomme le dialecte parce que c'est seulement en lui que le mot est un diptote ; pour les gens du Hijâz, il n'est pas mu'rab du tout."
+      ],
+      "terms": [
+        "le fait pour le nom de quitter sa forme d'origine",
+        "le 'adl réel : le changement se montre en dehors du diptote",
+        "le 'adl supposé, admis pour que le diptote ait une seconde cause",
+        "le mot changé"
+      ],
+      "examples": [
+        "« deux, trois et quatre » (al-Nisâ' 4:3) : changés des nombres dits deux fois",
+        "« un nombre d'autres jours » (al-Baqara 2:184) : ukhara au jarr par la fatha",
+        "'Umar, supposé changé de 'Âmir"
+      ],
+      "diagram": {
+        "caption": "Le 'adl dans les exemples du livre (p. 4)",
+        "labels": {
+          "Word": "Terme",
+          "Changed from": "Changé de",
+          "Kind": "Sorte",
+          "Second cause": "Seconde cause",
+          "real": "réel",
+          "the adjective": "l'adjectif",
+          "—": "—",
+          "supposed": "supposé",
+          "proper name": "nom propre",
+          "supposed: Tamīm": "supposé : Tamîm"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Quel 'adl, réel ou supposé, y a-t-il dans 'Umaru, et lequel dans ukharu ? Comment le savons-nous ?",
+          "answer": "'Umaru : supposé. Nous savons seulement que les Arabes ne le déclinent pas ; on suppose donc une seconde cause, un changement à partir de 'Âmir. Ukharu : réel. La règle de l'élatif montre que la forme a été changée, indépendamment du fait qu'il soit diptote."
+        },
+        {
+          "prompt": "Dites Qatâm dans les trois états, comme le Hijâz et comme Tamîm le disent.",
+          "answer": "Hijâz : Qatâmi dans tous les états, fixé sur la kasra. Tamîm : Qatâmu, Qatâma, bi-Qatâma, un diptote."
+        },
+        {
+          "prompt": "Que signifie mathnâ wa-thulâtha wa-rubâ'a, et pourquoi ces mots sont-ils des diptotes ?",
+          "answer": "« Deux par deux, trois par trois et quatre par quatre » : chacun est changé du nombre dit deux fois, et chacun est un adjectif : le 'adl et la qualité d'adjectif."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Le 'adl est…",
+          "options": [
+            "le fait pour le nom de quitter sa forme d'origine",
+            "un changement de sens",
+            "la chute d'une lettre",
+            "une forme de pluriel"
+          ],
+          "explanation": "« Khurûjuhu 'an sîghatihi al-asliyya. »"
+        },
+        {
+          "prompt": "'Umar est supposé changé de…",
+          "options": [
+            "'Amr",
+            "'Âmir",
+            "'Umrân",
+            "Ma'mar"
+          ],
+          "explanation": "Comme Zufar de Zâfir."
+        },
+        {
+          "prompt": "Pourquoi le 'adl de 'Umar est-il dit supposé ?",
+          "options": [
+            "il est étranger",
+            "il a l'alif du féminin",
+            "rien ne montre le changement, sinon qu'il est diptote",
+            "c'est un pluriel"
+          ],
+          "explanation": "Le 'adl est supposé pour donner au nom une seconde cause."
+        },
+        {
+          "prompt": "Thulâtha signifie…",
+          "options": [
+            "trois",
+            "le troisième",
+            "un tiers",
+            "trois par trois"
+          ],
+          "explanation": "Changé de thalâthatan thalâthatan."
+        },
+        {
+          "prompt": "Chez les Banû Tamîm, Qatâm est…",
+          "options": [
+            "un diptote",
+            "fixé sur la kasra",
+            "pleinement décliné",
+            "fixé sur la fatha"
+          ],
+          "explanation": "Pour eux, il est changé de Qâtima."
+        },
+        {
+          "prompt": "Lequel est un 'adl réel ?",
+          "options": [
+            "Zufar",
+            "ukhar",
+            "'Umar",
+            "Qatâm chez Tamîm"
+          ],
+          "explanation": "La règle de l'élatif montre le changement."
+        },
+        {
+          "prompt": "Chez les gens du Hijâz, Qatâmi est…",
+          "options": [
+            "un diptote",
+            "mu'rab par supposition",
+            "fixé sur la kasra",
+            "décliné"
+          ],
+          "explanation": "Pour eux, ce n'est donc pas du tout un diptote."
+        }
+      ],
+      "text": [
+        "Le 'adl est le fait [pour le nom] de quitter sa forme d'origine, réellement, comme thulâtha et mathlatha « trois par trois », ukhara « autres (pl.) » et juma'a « toutes (f. pl.) », ou par supposition, comme 'Umara, Zufara, et le type de Qatâmi chez les Banû Tamîm."
+      ]
+    },
+    "13": {
+      "title": "La qualité d'adjectif",
+      "body": [
+        "« L'adjectif (wasf) : sa condition est qu'il soit adjectif par origine. » Ce qui compte, c'est la manière dont le mot a d'abord été établi, non la manière dont on l'emploie maintenant. « Le fait qu'il soit dominé [par l'usage comme nom] ne lui nuit donc pas » (ghalaba) : un adjectif que les Arabes en sont venus à employer surtout comme nom d'une chose garde sa cause d'adjectif. Aswad « noir » et arqam « tacheté » en sont venus à nommer des espèces de serpents, adham « sombre » à nommer l'entrave ; ils restent diptotes, car chacun est adjectif par origine sur le schème du verbe, af'al.",
+        "« C'est pourquoi arba'un est décliné dans marartu bi-niswatin arba'in » : arba' « quatre » qualifie ici les femmes et est sur le schème af'al, ce qui ressemble à deux causes. Mais arba' est un nombre par origine, non un adjectif ; son emploi comme adjectif est accidentel, il ne reste donc qu'une cause, le schème du verbe, et il est décliné.",
+        "« Et faire un diptote d'af'â, d'ajdal et d'akhyal est faible. » Ce sont des noms par origine, des noms d'animaux : la vipère, le faucon et un oiseau. Certains Arabes ne les déclinaient pas, comme s'ils renfermaient un sens d'adjectif, la force (jadl) du faucon ou les taches (khîlân) de l'oiseau. Le livre juge cela faible : ils sont déclinés, af'an, ajdalun, akhyalun.",
+        "Le passage tourne une même règle dans les deux sens : un adjectif par origine le reste même s'il devient un nom (aswad), et un nom par origine ne devient pas adjectif même s'il est employé comme tel (arba') ou semble en cacher un (ajdal). Dans chaque exemple, la seconde cause est le schème du verbe, af'al ; l'adjectif ne s'associe jamais au nom propre, comme le montrera la leçon 19."
+      ],
+      "terms": [
+        "la qualité d'adjectif, comme cause du diptote",
+        "un adjectif par son premier établissement",
+        "la domination : le fait pour un adjectif d'être employé surtout comme nom",
+        "un adjectif accidentel : un nom employé comme tel, comme arba'"
+      ],
+      "examples": [
+        "aswad, le serpent : toujours diptote",
+        "arba'in décliné : un nombre par origine",
+        "ajdal décliné, comme le préfère le livre"
+      ],
+      "diagram": {
+        "caption": "Adjectif par origine ou non (p. 4)",
+        "labels": {
+          "Word": "Terme",
+          "Used for": "Employé pour",
+          "Adjective in origin?": "Adjectif par origine ?",
+          "Ruling": "Statut",
+          "a snake": "un serpent",
+          "yes": "oui",
+          "diptote": "diptote",
+          "a fetter": "une entrave",
+          "four women": "quatre femmes",
+          "no: a number": "non : un nombre",
+          "declined": "décliné",
+          "the viper": "la vipère",
+          "no": "non",
+          "declined (stronger)": "décliné (plus fort)",
+          "the falcon": "le faucon",
+          "a bird": "un oiseau"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Pourquoi adham reste-t-il diptote alors qu'il nomme une entrave ?",
+          "answer": "Parce qu'il est adjectif par origine, « sombre », sur le schème du verbe, et que sa domination par l'usage comme nom ne nuit pas à l'adjectif."
+        },
+        {
+          "prompt": "Pourquoi arba'in est-il décliné dans marartu bi-niswatin arba'in ?",
+          "answer": "Il est sur le schème af'al, mais il n'est adjectif que par accident : arba' est un nombre par origine. N'ayant qu'une cause, il est décliné."
+        },
+        {
+          "prompt": "Quelle lecture le livre préfère-t-il pour ajdal, et pourquoi ?",
+          "answer": "La lecture déclinée, ajdalun : ajdal est un nom par origine, le faucon, et en faire un diptote pour un sens d'adjectif supposé est faible."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "La condition de l'adjectif comme cause est qu'il soit…",
+          "options": [
+            "adjectif maintenant",
+            "adjectif par origine",
+            "nom propre",
+            "féminin"
+          ],
+          "explanation": "« Wasfan fî al-asl. »"
+        },
+        {
+          "prompt": "Aswad, nom d'un serpent, est…",
+          "options": [
+            "un diptote",
+            "décliné",
+            "mabnî",
+            "étranger"
+          ],
+          "explanation": "La domination comme nom ne lui nuit pas."
+        },
+        {
+          "prompt": "Arba' dans niswatin arba'in est décliné parce que…",
+          "options": [
+            "il est féminin",
+            "il a al-",
+            "il n'est adjectif que par accident : un nombre par origine",
+            "c'est un pluriel"
+          ],
+          "explanation": "Une seule cause : le schème du verbe."
+        },
+        {
+          "prompt": "Ghalaba signifie…",
+          "options": [
+            "la chute du tanwîn",
+            "la rencontre de deux causes",
+            "un changement de forme",
+            "le fait pour un adjectif d'être employé comme nom"
+          ],
+          "explanation": "Comme aswad pour un serpent."
+        },
+        {
+          "prompt": "Le livre juge la lecture diptote d'ajdal…",
+          "options": [
+            "la meilleure",
+            "faible",
+            "une erreur dans le Coran",
+            "tamîmite"
+          ],
+          "explanation": "« Wa-du'ifa man'u … »"
+        },
+        {
+          "prompt": "Dans adham, aswad et arqam, la seconde cause est…",
+          "options": [
+            "le nom propre",
+            "le pluriel",
+            "le schème du verbe",
+            "le 'adl"
+          ],
+          "explanation": "Af'al, le schème d'a'lamu « je sais »."
+        },
+        {
+          "prompt": "Lequel est décliné selon l'avis que préfère le livre ?",
+          "options": [
+            "aswad, le serpent",
+            "adham, l'entrave",
+            "ahmar",
+            "akhyal, l'oiseau"
+          ],
+          "explanation": "Un nom par origine."
+        }
+      ],
+      "text": [
+        "L'adjectif (wasf) : sa condition est qu'il soit adjectif par origine ; le fait qu'il soit dominé [par l'usage comme nom] (ghalaba) ne lui nuit donc pas. C'est pourquoi arba'un est décliné dans marartu bi-niswatin arba'in « je suis passé près de quatre femmes », tandis qu'aswadu « noir » et arqamu « tacheté », pour le serpent, et adhamu « sombre », pour l'entrave, sont diptotes ; et faire un diptote d'af'an « vipère », pour le serpent, d'ajdalin, pour le faucon, et d'akhyalin, pour un oiseau, est faible."
+      ]
+    },
+    "14": {
+      "title": "Le féminin",
+      "body": [
+        "Le féminin (ta'nîth) est une cause de trois manières. Avec le tâ', « sa condition est la qualité de nom propre » : Talhatu, Fâtimatu et Hamzatu sont diptotes, tandis que qâ'imatun « debout (f.) » et shajaratun « un arbre » sont déclinés, car le tâ' seul est une seule cause. Le tâ' compte même dans un nom d'homme : Talha et Hamza étaient des hommes. La troisième manière, l'alif du féminin, n'a besoin d'aucune condition, puisqu'il vaut deux causes (leçon 11).",
+        "« Et le féminin par le sens (ma'nawî) de même » : un nom féminin sans marque du féminin, comme Zaynab, Hind et Su'âd, doit aussi être un nom propre. Le livre ajoute alors une condition pour que son effet soit « obligatoire » (tahattum ta'thîrihi) : plus de trois lettres (Zaynab), ou une lettre médiane voyellée (Saqar, un nom de l'Enfer), ou l'origine étrangère (Mâh et Jûr, noms de villes de Perse). Là où aucune des trois ne se vérifie, comme dans Hind, trois lettres avec une médiane quiescente et arabe, les deux sont permis : Hindu et Hindun.",
+        "« Si un masculin est nommé par lui, sa condition est plus de trois lettres » : un homme nommé d'un mot féminin. Qadam « pied » est féminin, mais a trois lettres : comme nom d'homme, il est décliné, Qadamun. 'Aqrab « scorpion » est féminin avec quatre lettres : comme nom d'homme, il est diptote, 'Aqrabu. Donné à un homme, le féminin du mot s'affaiblit, et seule la quatrième lettre, qui tient la place du tâ', en garde une cause.",
+        "Lisez le passage comme une échelle. Avec le tâ', le nom propre suffit. Sans marque, le nom propre est nécessaire et, pour que l'effet soit obligatoire, une force de plus : la longueur, une médiane voyellée ou l'origine étrangère. Un mot féminin donné à un homme a besoin de la longueur. Plus le féminin est faible, plus le livre en demande au mot."
+      ],
+      "terms": [
+        "le féminin par le tâ', comme Talha",
+        "le féminin par le sens, sans marque, comme Zaynab",
+        "le caractère obligatoire de l'effet : le diptote devient nécessaire",
+        "une lettre médiane voyellée, comme dans Saqar"
+      ],
+      "examples": [
+        "un nom d'homme avec le tâ' : un diptote",
+        "Hind : les deux sont permis",
+        "« qu'est-ce qui vous a menés à Saqar ? » (al-Muddaththir 74:42)",
+        "deux hommes, Qadam (décliné) et 'Aqrab (diptote)"
+      ],
+      "diagram": {
+        "caption": "Le féminin comme cause (p. 4)",
+        "labels": {
+          "Name": "Nom",
+          "Kind": "Sorte",
+          "Condition met": "Condition remplie",
+          "Ruling": "Statut",
+          "with the tāʾ": "avec le tâ'",
+          "proper name": "nom propre",
+          "diptote": "diptote",
+          "by meaning": "par le sens",
+          "over three letters": "plus de trois lettres",
+          "vowelled middle": "médiane voyellée",
+          "foreign": "étranger",
+          "none of the three": "aucune des trois",
+          "both allowed": "les deux permis",
+          "a man's name": "un nom d'homme",
+          "three letters only": "trois lettres seulement",
+          "declined": "décliné"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Diptote, décliné, ou les deux ? Su'âd ; Da'd ; Laylâ ; Hamza.",
+          "answer": "Su'âd : diptote (féminin par le sens, nom propre, plus de trois lettres). Da'd : les deux permis (trois lettres, médiane quiescente, arabe). Laylâ : diptote (l'alif du féminin vaut deux). Hamza : diptote (le tâ' avec le nom propre)."
+        },
+        {
+          "prompt": "Pourquoi Qadam, nom d'homme, est-il décliné, alors que 'Aqrab ne l'est pas ?",
+          "answer": "Parce qu'un mot féminin donné à un homme a besoin de plus de trois lettres : Qadam en a trois, 'Aqrab quatre."
+        },
+        {
+          "prompt": "Pourquoi qâ'imatun est-il décliné bien qu'il ait le tâ' ?",
+          "answer": "Le tâ' ne compte comme cause qu'avec le nom propre ; qâ'ima est un adjectif, non un nom propre, il n'a donc qu'une cause."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Le tâ' du féminin ne compte comme cause qu'avec…",
+          "options": [
+            "l'adjectif",
+            "le nom propre",
+            "le pluriel",
+            "le 'adl"
+          ],
+          "explanation": "« Sa condition est la 'alamiyya. »"
+        },
+        {
+          "prompt": "Hind peut être décliné parce qu'il…",
+          "options": [
+            "est étranger",
+            "a le tâ'",
+            "a trois lettres, une médiane quiescente, et est arabe",
+            "est un nom d'homme"
+          ],
+          "explanation": "Aucune des trois forces n'est en lui."
+        },
+        {
+          "prompt": "Saqar doit être diptote à cause de…",
+          "options": [
+            "sa lettre médiane voyellée",
+            "sa longueur",
+            "son origine étrangère",
+            "le tâ'"
+          ],
+          "explanation": "Trois lettres, mais la médiane est voyellée."
+        },
+        {
+          "prompt": "Mâh et Jûr doivent être diptotes parce qu'ils sont…",
+          "options": [
+            "longs",
+            "des pluriels",
+            "des adjectifs",
+            "étrangers"
+          ],
+          "explanation": "L'origine étrangère rend l'effet obligatoire."
+        },
+        {
+          "prompt": "'Aqrab comme nom d'homme est…",
+          "options": [
+            "décliné",
+            "diptote",
+            "mabnî",
+            "les deux"
+          ],
+          "explanation": "Plus de trois lettres."
+        },
+        {
+          "prompt": "Qadam comme nom d'homme est décliné parce que…",
+          "options": [
+            "il est étranger",
+            "il a une médiane voyellée",
+            "c'est un adjectif",
+            "il n'a que trois lettres"
+          ],
+          "explanation": "Donné à un homme, il lui en faut plus de trois."
+        },
+        {
+          "prompt": "Qâ'imatun est décliné parce que…",
+          "options": [
+            "son tâ' n'accompagne pas un nom propre",
+            "il est masculin",
+            "c'est un pluriel",
+            "il est étranger"
+          ],
+          "explanation": "Une seule cause."
+        }
+      ],
+      "text": [
+        "Le féminin (ta'nîth) par le tâ' : sa condition est la qualité de nom propre ('alamiyya) ; et le féminin par le sens de même. La condition pour que son effet soit obligatoire est plus de trois lettres, ou une lettre médiane voyellée, ou l'origine étrangère : ainsi Hindun peut être décliné, tandis que Zaynabu, Saqaru, Mâhu et Jûru sont diptotes. Si un masculin est nommé par lui, sa condition est plus de trois lettres : ainsi Qadamun est décliné et 'Aqrabu diptote."
+      ]
+    },
+    "15": {
+      "title": "La détermination et l'origine étrangère",
+      "body": [
+        "« La détermination (ma'rifa) : sa condition est qu'elle soit [la détermination d']un nom propre. » Parmi les noms déterminés, seul le nom propre compte comme cause. Les autres ne le peuvent pas : le pronom, le démonstratif et le relatif sont mabnî, hors de la question, et un nom déterminé par al- ou par l'idâfa prend de toute façon la kasra (leçon 19). Dans la liste des neuf, la détermination signifie donc le nom propre, et le livre l'appelle désormais 'alamiyya.",
+        "L'origine étrangère ('ujma) : « sa condition est qu'il soit nom propre dans la langue étrangère. » Le nom doit entrer en arabe déjà comme nom, comme Ibrâhîm, Ismâ'îl et Ya'qûb. Un nom commun étranger passé en arabe, comme lijâm « bride », est désormais un terme arabe ; son origine étrangère ne compte pas, même si un homme en est nommé plus tard.",
+        "Puis l'impression porte : « ou une lettre médiane voyellée, ou plus de trois lettres », et les exemples montrent comment l'entendre : « ainsi Nûhun est décliné, et Shataru et Ibrâhîmu sont diptotes. » Nûh est un nom propre étranger, et pourtant décliné : être un nom dans la langue étrangère ne suffit pas seul. Shatar a trois lettres avec une médiane voyellée, Ibrâhîm plus de trois : ce sont des diptotes. La première condition est donc toujours requise, et avec elle l'une des deux autres, comme le dit en toutes lettres Hidâyat al-nahw : un nom propre dans la langue étrangère, de plus de trois lettres, ou de trois avec une médiane voyellée.",
+        "Pourquoi la lettre médiane compterait-elle ? Un nom court à médiane quiescente, comme Nûh et Lût, est léger sur la langue, et sa légèreté l'emporte sur sa seconde cause ; le Coran les décline tous deux : innâ arsalnâ Nûhan « Nous avons envoyé Nûh ». La longueur ou une médiane voyellée rend le nom assez lourd pour être empêché. Nous avons rencontré la même légèreté dans Hind."
+      ],
+      "terms": [
+        "la détermination : comme cause, seulement celle du nom propre",
+        "l'origine étrangère : être un nom pris d'une autre langue que l'arabe",
+        "être déjà nom propre dans la langue étrangère",
+        "plus de trois lettres"
+      ],
+      "examples": [
+        "lijâm : étranger, mais pas un nom propre dans sa langue : décliné",
+        "« Nous avons envoyé Nûh » (Nûh 71:1) : Nûh décliné",
+        "Ibrâhîm : étranger, nom propre, plus de trois lettres"
+      ],
+      "diagram": {
+        "caption": "L'origine étrangère et ses conditions (p. 4)",
+        "labels": {
+          "Name": "Nom",
+          "A name in its language?": "Nom propre dans sa langue ?",
+          "Over three, or vowelled middle?": "Plus de trois, ou médiane voyellée ?",
+          "Ruling": "Statut",
+          "yes": "oui",
+          "over three letters": "plus de trois lettres",
+          "diptote": "diptote",
+          "vowelled middle": "médiane voyellée",
+          "neither": "ni l'un ni l'autre",
+          "declined": "décliné",
+          "no: a common noun": "non : un nom commun",
+          "—": "—"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Diptote ou décliné ? Ya'qûb ; Lût ; Ishâq ; lijâm.",
+          "answer": "Ya'qûb : diptote (un nom étranger, plus de trois lettres). Lût : décliné (trois lettres, médiane quiescente). Ishâq : diptote (plus de trois lettres). Lijâm : décliné (un nom commun dans sa langue, non un nom propre)."
+        },
+        {
+          "prompt": "Pourquoi la détermination, comme cause, ne signifie-t-elle que le nom propre ?",
+          "answer": "Les autres noms déterminés sont mabnî (pronoms, démonstratifs, relatifs) ou déterminés par al- ou l'idâfa, avec lesquels tout diptote prend la kasra ; seul le nom propre peut donc agir comme cause."
+        },
+        {
+          "prompt": "L'impression porte « ou une lettre médiane voyellée ». Comment les exemples montrent-ils ce qu'il faut entendre ?",
+          "answer": "Nûh est un nom propre étranger et pourtant décliné : le nom seul ne suffit donc pas. Shatar (médiane voyellée) et Ibrâhîm (plus de trois lettres) sont diptotes. Le nom est donc requis, avec l'une des deux autres."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Parmi les noms déterminés, lequel peut être cause du diptote ?",
+          "options": [
+            "le pronom",
+            "le nom avec al-",
+            "le nom propre",
+            "le démonstratif"
+          ],
+          "explanation": "« Sa condition est qu'elle soit 'alamiyya. »"
+        },
+        {
+          "prompt": "L'origine étrangère ne compte que si le terme est…",
+          "options": [
+            "un nom propre dans la langue étrangère",
+            "persan",
+            "un pluriel",
+            "long"
+          ],
+          "explanation": "« 'Alamiyya fî al-'ajamiyya. »"
+        },
+        {
+          "prompt": "Nûh est décliné parce que…",
+          "options": [
+            "il est arabe",
+            "il a trois lettres avec une médiane quiescente",
+            "ce n'est pas un nom propre",
+            "il a al-"
+          ],
+          "explanation": "Assez léger pour être décliné."
+        },
+        {
+          "prompt": "Shatar est diptote à cause de…",
+          "options": [
+            "sa longueur",
+            "le tâ'",
+            "le 'adl",
+            "sa lettre médiane voyellée"
+          ],
+          "explanation": "Trois lettres, la médiane voyellée."
+        },
+        {
+          "prompt": "Lijâm, pris du persan, est…",
+          "options": [
+            "un diptote",
+            "décliné : ce n'était pas un nom propre en persan",
+            "mabnî",
+            "étranger et nom propre"
+          ],
+          "explanation": "Un nom commun, désormais terme arabe."
+        },
+        {
+          "prompt": "Ibrâhîm au jarr : marartu bi-…",
+          "options": [
+            "Ibrâhîmin",
+            "Ibrâhîmi",
+            "Ibrâhîma",
+            "Ibrâhîmu"
+          ],
+          "explanation": "Un diptote : la fatha, sans tanwîn."
+        },
+        {
+          "prompt": "Comment les exemples lisent-ils le « ou » de l'impression ?",
+          "options": [
+            "l'une des trois suffit",
+            "seule la longueur compte",
+            "les noms étrangers sont toujours diptotes",
+            "le nom est requis, avec l'une des deux autres"
+          ],
+          "explanation": "Nûh, nom étranger, est décliné."
+        }
+      ],
+      "text": [
+        "La détermination (ma'rifa) : sa condition est qu'elle soit [la détermination d']un nom propre.",
+        "L'origine étrangère ('ujma) : sa condition est qu'il soit nom propre dans la langue étrangère, ou une lettre médiane voyellée, ou plus de trois lettres : ainsi Nûhun est décliné, et Shataru et Ibrâhîmu sont diptotes."
+      ]
+    },
+    "16": {
+      "title": "Le pluriel",
+      "body": [
+        "« Le pluriel (jam') : sa condition est la forme du pluriel extrême (sîghat muntahâ al-jumû') sans hâ'. » Le pluriel extrême est un pluriel brisé dont la troisième lettre est un alif suivi de deux lettres, comme masâjid « mosquées », ou de trois dont celle du milieu est quiescente, comme masâbîh « lampes ». On l'appelle extrême parce qu'on ne peut le remettre au pluriel ; c'est pourquoi il vaut à lui seul deux causes (leçon 11).",
+        "« Sans hâ' » : farâzina « reines (aux échecs) », pluriel de farzân, a la forme, mais le hâ' [ه] à sa fin le rend semblable à un singulier, et il est décliné : farâzinatun. Le hâ' ôte le poids du pluriel.",
+        "Le livre tranche ensuite deux termes au bord de la règle. Hadâjir, comme nom de la hyène, nomme un seul animal, et pourtant c'est un diptote : il a été transféré du pluriel (hadâjir « ventrus ») et garde la forme du pluriel. Sarâwîl « pantalon » est un seul vêtement avec la forme d'un pluriel. La plupart des Arabes ne le déclinent pas, et on en donne deux explications : que c'est un terme étranger traité comme les termes arabes de son schème (comme masâbîh), ou que c'est un pluriel arabe d'un singulier supposé, sirwâla. Ceux qui le déclinent le traitent comme le singulier qu'il est, et alors « il n'y a pas de difficulté ».",
+        "Enfin : « ce qui est comme jawârin, au raf' et au jarr, est comme qâdin. » Jawârî « servantes », pluriel de jâriya, est un pluriel extrême qui finit par un yâ'. Au raf' et au jarr, il perd son yâ' et prend un tanwîn, comme qâdin : hâdhihi jawârin, marartu bi-jawârin. Au nasb, le yâ' s'entend, avec la fatha du diptote et sans tanwîn : ra'aytu jawâriya. Le tanwîn de jawârin n'est pas le tanwîn d'un nom décliné : les grammairiens l'appellent le tanwîn de compensation, qui tient lieu du yâ'."
+      ],
+      "terms": [
+        "la forme du pluriel extrême, qu'on ne peut remettre au pluriel",
+        "transféré : un terme passé d'un usage à un autre, comme un pluriel à un nom propre",
+        "le tanwîn de compensation, qui tient lieu d'une lettre tombée"
+      ],
+      "examples": [
+        "le jarr par la fatha",
+        "décliné : le hâ'",
+        "comme qâdin au raf' et au jarr ; diptote au nasb"
+      ],
+      "diagram": {
+        "caption": "Le pluriel comme cause (p. 4–5)",
+        "labels": {
+          "Word": "Terme",
+          "Ruling": "Statut",
+          "Why": "Pourquoi",
+          "diptote": "diptote",
+          "the furthest plural": "le pluriel extrême",
+          "declined": "décliné",
+          "the hāʾ": "le hâ'",
+          "a name carried over from the plural": "un nom transféré du pluriel",
+          "diptote, mostly": "diptote, le plus souvent",
+          "foreign, or the plural of sirwāla": "étranger, ou pluriel de sirwâla",
+          "in rafʿ and jarr": "au raf' et au jarr"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Diptote ou décliné ? manâzilu ; sanâdîqu ; sayâqilatun ; dawâbbu.",
+          "answer": "Manâzil : diptote (deux lettres après l'alif). Sanâdîq : diptote (trois lettres après l'alif, celle du milieu quiescente). Sayâqila : décliné (le hâ'). Dawâbb : diptote (une lettre redoublée après l'alif)."
+        },
+        {
+          "prompt": "Donnez jawârî dans les trois états.",
+          "answer": "Hâdhihi jawârin, ra'aytu jawâriya, marartu bi-jawârin."
+        },
+        {
+          "prompt": "Pourquoi Hadâjir est-il un diptote alors qu'il nomme une seule hyène ?",
+          "answer": "Parce qu'il est transféré du pluriel et garde la forme du pluriel extrême, qui vaut à elle seule deux causes."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Le pluriel ne compte comme cause que dans…",
+          "options": [
+            "tout pluriel brisé",
+            "le pluriel sain",
+            "la forme du pluriel extrême, sans hâ'",
+            "les pluriels de noms propres"
+          ],
+          "explanation": "« Sîghat muntahâ al-jumû' bi-ghayri hâ'. »"
+        },
+        {
+          "prompt": "Farâzina est décliné à cause de…",
+          "options": [
+            "son hâ'",
+            "son sens",
+            "son origine étrangère",
+            "sa longueur"
+          ],
+          "explanation": "Le hâ' le rend semblable à un singulier."
+        },
+        {
+          "prompt": "Ra'aytu …, « j'ai vu des servantes ».",
+          "options": [
+            "jawârin",
+            "jawâriya",
+            "jawâriyan",
+            "jawârî"
+          ],
+          "explanation": "Au nasb, le yâ' s'entend, avec la fatha et sans tanwîn."
+        },
+        {
+          "prompt": "Hadâjir, nom de la hyène, est un diptote parce que…",
+          "options": [
+            "il est féminin",
+            "c'est un adjectif",
+            "il est étranger",
+            "il est transféré du pluriel"
+          ],
+          "explanation": "Il garde la forme du pluriel."
+        },
+        {
+          "prompt": "Sarâwîl, quand il n'est pas décliné, est dit…",
+          "options": [
+            "un pluriel de sarâwa",
+            "étranger, ou le pluriel d'un sirwâla supposé",
+            "un nom propre",
+            "un duel"
+          ],
+          "explanation": "Les deux explications du livre."
+        },
+        {
+          "prompt": "Dans marartu bi-jawârin, le tanwîn est…",
+          "options": [
+            "celui d'un nom décliné",
+            "une erreur",
+            "un tanwîn de compensation pour le yâ'",
+            "le tanwîn de concordance"
+          ],
+          "explanation": "Il tient lieu du yâ' tombé."
+        },
+        {
+          "prompt": "Lequel a la forme du pluriel extrême ?",
+          "options": [
+            "rijâl",
+            "kutub",
+            "muslimûn",
+            "masâbîh"
+          ],
+          "explanation": "Trois lettres après l'alif, celle du milieu quiescente."
+        }
+      ],
+      "text": [
+        "Le pluriel (jam') : sa condition est la forme du pluriel extrême (sîghat muntahâ al-jumû') sans hâ', comme masâjida « mosquées » et masâbîha « lampes ». Quant à farâzinatun « reines (aux échecs) », il est décliné ; et Hadâjiru, comme nom de la hyène, est diptote, parce qu'il est transféré du pluriel. Sarâwîlu « pantalon », quand il n'est pas décliné, et c'est le plus courant, on a dit que c'est un terme étranger traité comme son semblable de schème, et on a dit qu'il est arabe, pluriel de sirwâlatin par supposition ; et quand il est décliné, il n'y a pas de difficulté. Ce qui est comme jawârin « servantes », au raf' et au jarr, est comme qâdin."
+      ]
+    },
+    "17": {
+      "title": "La composition, et l'alif et le nûn ajoutés",
+      "body": [
+        "La composition (tarkîb) : « sa condition est la qualité de nom propre, et qu'elle ne soit ni par idâfa ni par isnâd, comme Ba'labakk. » Deux mots fondus en un seul nom, comme Ba'labakk (une ville), Hadramawt et Ma'dî Karib, font un diptote, avec l'i'râb sur la seconde partie : jâ'a Ma'dî Karibu, ra'aytu Ma'dî Kariba. Un nom fait d'une idâfa, comme 'Abd Allâh, garde l'i'râb de l'idâfa : 'Abdu Allâhi, 'Abda Allâhi. Un nom fait d'une phrase, comme le poète appelé Ta'abbata sharran « il a porté le mal sous son bras », est rapporté tel qu'il a été dit, dans tous les états.",
+        "L'alif et le nûn : « s'ils sont dans un nom, la condition est la qualité de nom propre, comme 'Imrân. » 'Imrân, 'Uthmân et Marwân sont diptotes ; sa'dân, nom d'une plante, et les autres noms communs en -ân sont déclinés.",
+        "Dans un adjectif, la condition est autre : « l'absence d'un fa'lâna, et l'on a dit : la présence d'un fa'lâ. » Sakrân « ivre » a pour féminin sakrâ, non sakrâna : diptote, selon l'une et l'autre condition. Nadmân « compagnon de table » a pour féminin nadmâna : décliné, selon l'une et l'autre. Les deux conditions ne divergent que là où aucune des deux formes n'existe, et c'est rahmân « tout miséricordieux », dit de Dieu seul, sans féminin : selon la première condition (pas de fa'lâna), c'est un diptote ; selon la seconde (pas de fa'lâ), il est décliné. « D'où le désaccord sur rahmân, non sur sakrân et nadmân. »",
+        "Pourquoi la forme du féminin déciderait-elle ? L'alif et le nûn ajoutés comptent comme cause parce qu'ils ressemblent aux deux alifs du féminin de hamrâ' : deux lettres ajoutées à la fin, après lesquelles aucun tâ' du féminin ne peut venir. Là où l'adjectif a un fa'lâna, un tâ' vient bien après eux, la ressemblance est rompue, et la cause est perdue."
+      ],
+      "terms": [
+        "la composition : deux mots fondus en un seul nom",
+        "l'alif et le nûn ajoutés, comme dans 'Imrân",
+        "l'adjectif en -ân et ses deux féminins possibles"
+      ],
+      "examples": [
+        "l'i'râb sur la seconde partie",
+        "sakrân : diptote (son féminin est sakrâ)",
+        "nadmân : décliné (son féminin est nadmâna)"
+      ],
+      "diagram": {
+        "caption": "La composition, et l'alif et le nûn (p. 5)",
+        "labels": {
+          "Word": "Terme",
+          "Kind": "Sorte",
+          "Ruling": "Statut",
+          "blended name": "nom fondu",
+          "diptote": "diptote",
+          "name by iḍāfa": "nom par idâfa",
+          "as an iḍāfa": "comme une idâfa",
+          "name by isnād": "nom par isnâd",
+          "told as said": "rapporté tel quel",
+          "alif and nūn, a name": "alif et nûn, nom propre",
+          "alif and nūn, a plant": "alif et nûn, une plante",
+          "declined": "décliné",
+          "adjective: sakrā": "adjectif : sakrâ",
+          "adjective: nadmāna": "adjectif : nadmâna",
+          "adjective, no feminine": "adjectif, sans féminin",
+          "disputed": "controversé"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Mettez au nasb après ra'aytu : Hadramawt ; 'Abd al-Rahmân ; Ta'abbata sharran.",
+          "answer": "Ra'aytu Hadramawta (un nom fondu, diptote) ; ra'aytu 'Abda al-Rahmâni (une idâfa : la première partie prend l'i'râb, la seconde est majrûr) ; ra'aytu Ta'abbata sharran (une phrase, rapportée telle quelle)."
+        },
+        {
+          "prompt": "'Atshân « assoiffé » a pour féminin 'atshâ ; sayfân « grand » a pour féminin sayfâna. Lequel est diptote ?",
+          "answer": "'Atshân est diptote : il n'y a pas de 'atshâna (et il y a 'atshâ). Sayfân est décliné, car sayfâna existe."
+        },
+        {
+          "prompt": "Pourquoi rahmân est-il controversé, et non sakrân ?",
+          "answer": "Rahmân n'a ni fa'lâna ni fa'lâ : selon la condition « pas de fa'lâna », c'est un diptote ; selon la condition « un fa'lâ existe », il est décliné. Sakrân a sakrâ et pas de sakrâna : diptote selon les deux."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "La composition compte comme cause si le nom est…",
+          "options": [
+            "par idâfa",
+            "fondu, ni par idâfa ni par isnâd",
+            "par isnâd",
+            "n'importe quel composé"
+          ],
+          "explanation": "Comme Ba'labakk."
+        },
+        {
+          "prompt": "Ta'abbata sharran, comme nom, est…",
+          "options": [
+            "un diptote",
+            "décliné",
+            "rapporté tel qu'il a été dit",
+            "fixé sur la kasra"
+          ],
+          "explanation": "Un nom fait d'une phrase."
+        },
+        {
+          "prompt": "L'alif et le nûn dans un nom ne comptent qu'avec…",
+          "options": [
+            "le nom propre",
+            "le pluriel",
+            "l'adjectif",
+            "le tâ'"
+          ],
+          "explanation": "Comme 'Imrân."
+        },
+        {
+          "prompt": "Sa'dân, une plante, est…",
+          "options": [
+            "un diptote",
+            "mabnî",
+            "étranger",
+            "décliné"
+          ],
+          "explanation": "Un nom commun : l'alif et le nûn ne comptent pas."
+        },
+        {
+          "prompt": "Nadmân « compagnon de table » est décliné parce que…",
+          "options": [
+            "c'est un nom",
+            "nadmâna existe",
+            "il a trois lettres",
+            "il est étranger"
+          ],
+          "explanation": "Un fa'lâna existe, la condition n'est donc pas remplie."
+        },
+        {
+          "prompt": "Quel terme est controversé ?",
+          "options": [
+            "sakrân",
+            "nadmân",
+            "rahmân",
+            "'Imrân"
+          ],
+          "explanation": "Il n'a ni fa'lâna ni fa'lâ."
+        },
+        {
+          "prompt": "Dans jâ'a Ma'dî Karibu, l'i'râb est sur…",
+          "options": [
+            "la seconde partie",
+            "la première partie",
+            "les deux parties",
+            "aucune : il est mabnî"
+          ],
+          "explanation": "Le nom fondu se décline à sa fin."
+        }
+      ],
+      "text": [
+        "La composition (tarkîb) : sa condition est la qualité de nom propre, et qu'elle ne soit ni par idâfa ni par isnâd, comme Ba'labakka.",
+        "L'alif et le nûn : s'ils sont dans un nom, la condition est la qualité de nom propre, comme 'Imrâna ; ou dans un adjectif, l'absence d'un fa'lâna, et l'on a dit : la présence d'un fa'lâ. D'où le désaccord sur rahmân « tout miséricordieux », non sur sakrân « ivre » et nadmân « compagnon de table »."
+      ]
+    },
+    "18": {
+      "title": "Le schème du verbe",
+      "body": [
+        "La dernière cause, le schème du verbe (wazn al-fi'l), se réalise de l'une de deux manières. D'abord, « qu'il soit propre au verbe » : un schème qu'on ne trouve pas dans les noms, comme fa''ala (shammara) et fu'ila (duriba). Un homme nommé Shammar ou Durib porte le schème propre du verbe, et avec le nom propre, le nom est diptote : jâ'a Shammaru, ra'aytu Duriba.",
+        "Ensuite, « qu'il y ait à son début une addition comme l'addition du verbe, [le nom] n'acceptant pas le tâ' » : un nom qui commence par l'une des lettres par lesquelles commence le mudâri' (a, n, y, t), sur un schème que le verbe a aussi, et qui ne peut prendre le tâ' du féminin. Ahmad, Yazîd, Taghlib et Narjis sont de tels noms : comme ahmadu « je loue », yazîdu « il augmente », taghlibu « elle l'emporte » et nadribu « nous frappons ».",
+        "« D'où ahmaru est diptote et ya'malun décliné. » Ahmar « rouge » est sur af'al et ne peut prendre le tâ' : son féminin est hamrâ', jamais ahmara. Son schème compte donc, et avec l'adjectif il fait deux causes. Ya'mal, un chameau robuste qui travaille dur, est sur yaf'al, comme le verbe ya'malu, mais il prend le tâ' : nâqatun ya'malatun « une chamelle qui travaille dur ». Le tâ' qui termine un nom ne termine jamais un verbe de cette façon ; un nom qui le prend ne ressemble pas au verbe, son schème ne compte pas, et il est décliné.",
+        "Le piège : un terme peut avoir le schème et être pourtant décliné pour une autre raison. Arba' dans niswatin arba'in est sur af'al et ne prend pas de tâ', et pourtant il a été décliné à la leçon 13, parce que sa seconde cause, l'adjectif, n'est qu'accidentelle. Comptez toujours les deux causes."
+      ],
+      "terms": [
+        "le schème du verbe, comme cause",
+        "un schème propre au verbe, comme fu'ila",
+        "les préfixes du mudâri' : a, n, y, t",
+        "qui accepte le tâ' du féminin"
+      ],
+      "examples": [
+        "un nom sur le schème du verbe",
+        "ahmar : un diptote",
+        "ya'mal accepte le tâ', ya'malun est donc décliné"
+      ],
+      "diagram": {
+        "caption": "Le schème du verbe (p. 5)",
+        "labels": {
+          "Word": "Terme",
+          "Pattern": "Schème",
+          "Takes the tāʾ?": "Prend le tâ' ?",
+          "Ruling": "Statut",
+          "faʿʿala, the verb's alone": "fa''ala, propre au verbe",
+          "—": "—",
+          "diptote": "diptote",
+          "fuʿila, the verb's alone": "fu'ila, propre au verbe",
+          "afʿal, with a prefix": "af'al, avec préfixe",
+          "no": "non",
+          "no: ḥamrāʾ": "non : hamrâ'",
+          "yafʿal, with a prefix": "yaf'al, avec préfixe",
+          "yes: yaʿmala": "oui : ya'mala",
+          "declined": "décliné"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Diptote ou décliné ? Yashkur (un nom) ; akhdar « vert » ; ya'mal ; Durib (un nom).",
+          "answer": "Yashkur : diptote (un préfixe du mudâri', pas de tâ', avec le nom propre). Akhdar : diptote (af'al, pas de tâ', son féminin est khadrâ' ; avec l'adjectif). Ya'mal : décliné (il accepte le tâ'). Durib : diptote (un schème propre au verbe, avec le nom propre)."
+        },
+        {
+          "prompt": "De quelles deux manières le schème du verbe se réalise-t-il ?",
+          "answer": "Un schème qu'on ne trouve que dans le verbe (shammara, duriba) ; ou un schème commençant par une addition comme celle du verbe (a, n, y, t), dans un nom qui n'accepte pas le tâ'."
+        },
+        {
+          "prompt": "Pourquoi ya'mal perd-il la cause alors que son schème est yaf'al ?",
+          "answer": "Parce qu'il accepte le tâ' du féminin (ya'mala) ; un nom qui accepte le tâ' ne ressemble pas au verbe."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Quel schème est propre au verbe ?",
+          "options": [
+            "af'al",
+            "fa''ala",
+            "fa'lân",
+            "mafâ'il"
+          ],
+          "explanation": "Comme shammara."
+        },
+        {
+          "prompt": "Ahmar est un diptote ; ses causes sont…",
+          "options": [
+            "le nom propre et le 'adl",
+            "le féminin et l'adjectif",
+            "le schème du verbe et l'adjectif",
+            "le pluriel"
+          ],
+          "explanation": "Af'al, et adjectif par origine."
+        },
+        {
+          "prompt": "Ya'mal est décliné parce que…",
+          "options": [
+            "il accepte le tâ'",
+            "c'est un verbe",
+            "il est étranger",
+            "il a trois lettres"
+          ],
+          "explanation": "Nâqatun ya'malatun."
+        },
+        {
+          "prompt": "Quelles lettres font « une addition comme l'addition du verbe » ?",
+          "options": [
+            "les lettres de la gorge",
+            "l'alif et le nûn",
+            "les lettres faibles",
+            "a, n, y, t : les préfixes du mudâri'"
+          ],
+          "explanation": "Les lettres par lesquelles commence le mudâri'."
+        },
+        {
+          "prompt": "Narjis, comme nom, est un diptote parce que sa première lettre…",
+          "options": [
+            "est une lettre radicale",
+            "est un préfixe comme celui du verbe, et il n'accepte pas le tâ'",
+            "est une lettre faible",
+            "est redoublée"
+          ],
+          "explanation": "Comme nadribu."
+        },
+        {
+          "prompt": "Durib comme nom d'homme est…",
+          "options": [
+            "décliné",
+            "fixe",
+            "un diptote",
+            "rapporté tel quel"
+          ],
+          "explanation": "Un schème propre au verbe, avec le nom propre."
+        },
+        {
+          "prompt": "Le féminin d'ahmar est…",
+          "options": [
+            "ahmara",
+            "humrâ",
+            "ahmarâ'",
+            "hamrâ'"
+          ],
+          "explanation": "Ahmar n'accepte donc jamais le tâ'."
+        }
+      ],
+      "text": [
+        "Le schème du verbe (wazn al-fi'l) : sa condition est qu'il soit propre au verbe, comme Shammara et Duriba ; ou qu'il y ait à son début une addition comme l'addition du verbe, [le nom] n'acceptant pas le tâ'. D'où ahmaru « rouge » est diptote et ya'malun « un chameau qui travaille dur » est décliné."
+      ]
+    },
+    "19": {
+      "title": "Le nom propre rendu indéterminé ; Sîbawayh et al-Akhfash",
+      "body": [
+        "Le chapitre se clôt sur une règle qui découle de toutes les conditions précédentes : « ce qui contient une qualité de nom propre efficace est décliné quand il est rendu indéterminé. » Un nom est rendu indéterminé lorsqu'on l'emploie de quiconque le porte : jâ'anî 'Umaru wa-'Umarun âkharu « 'Umar est venu à moi, et un autre 'Umar » ; rubba Talhatin laqîtuhu « combien de Talha ai-je rencontrés ». Le second 'Umar et le Talha ne sont plus une seule personne connue, et ils sont déclinés.",
+        "Le livre le prouve à partir des conditions. Le nom propre, là où il est efficace, ne se joint qu'aux causes dont il est lui-même la condition (le féminin, par le tâ' et par le sens, l'origine étrangère, la composition, et l'alif et le nûn dans un nom) et, en dehors d'elles, seulement au 'adl ou au schème du verbe, qui ne se rencontrent jamais dans un même terme, car aucun schème du 'adl n'est un schème du verbe. Ôtez le nom : avec le premier groupe, il ne reste rien, puisque leur condition a disparu ; avec le 'adl ou le schème du verbe, il reste une cause. Dans les deux cas, le nom est décliné.",
+        "Un cas est controversé : ahmar comme nom propre, rendu indéterminé. Il a commencé comme adjectif sur le schème du verbe ; devenu nom, le nom propre a pris la place de l'adjectif à côté du schème ; rendu indéterminé, il perd le nom propre. Al-Akhfash le décline : le nom est parti, et il reste une cause. Sîbawayh le garde diptote, « en considérant l'adjectif d'origine après l'indétermination » : une fois le nom parti, rien n'empêche l'ancien adjectif de compter à nouveau. Sîbawayh dit donc marartu bi-Ahmara wa-Ahmara âkhara, al-Akhfash wa-Ahmarin âkhara.",
+        "« Et le type de Hâtim ne l'engage pas. » Hâtim était un adjectif, « qui tranche », avant d'être un nom, et l'on pourrait demander à Sîbawayh : pourquoi ne pas considérer aussi son adjectif d'origine, et faire de Hâtim un diptote ? Parce que tant que Hâtim est un nom propre, l'adjectif et le nom propre devraient compter ensemble, et ce sont des contraires, l'un général, l'autre particulier : « considérer deux contraires dans un même statut ». Dans ahmar rendu indéterminé, le nom propre est parti, et l'adjectif compte seul.",
+        "« Et toute la catégorie, avec le lâm ou l'idâfa, prend le jarr par la kasra » : tout diptote reprend la kasra lorsqu'il a al- ou qu'il est mudâf, marartu bi-al-ahmari « je suis passé près du rouge », sallaytu fî masâjidikum « j'ai prié dans vos mosquées », wa-antum 'âkifûna fî al-masâjidi « alors que vous êtes en retraite dans les mosquées » (al-Baqara 2:187). Avec al- ou l'idâfa, le nom est loin du verbe, qui ne prend ni l'un ni l'autre."
+      ],
+      "terms": [
+        "le fait de rendre un nom indéterminé",
+        "une qualité de nom propre efficace : qui compte comme cause",
+        "deux contraires, qui ne peuvent se rencontrer dans un même terme ni un même statut",
+        "le type de Hâtim : un adjectif d'origine devenu nom propre"
+      ],
+      "examples": [
+        "le second 'Umar, indéterminé, est décliné",
+        "Sîbawayh : toujours diptote",
+        "al-Akhfash : décliné",
+        "avec al-, la kasra (al-Baqara 2:187)"
+      ],
+      "diagram": {
+        "caption": "Un nom propre rendu indéterminé (p. 5)",
+        "labels": {
+          "Name": "Nom",
+          "Causes as a name": "Causes comme nom propre",
+          "Left when indefinite": "Reste à l'indéterminé",
+          "Ruling": "Statut",
+          "the tāʾ and the name": "le tâ' et le nom propre",
+          "none": "aucune",
+          "declined": "décliné",
+          "foreignness and the name": "origine étrangère et nom propre",
+          "alif and nūn and the name": "alif et nûn et nom propre",
+          "ʿadl and the name": "'adl et nom propre",
+          "ʿadl": "'adl",
+          "verb pattern and the name": "schème du verbe et nom propre",
+          "the verb pattern": "le schème du verbe",
+          "verb pattern and the name, once an adjective": "schème et nom propre, jadis adjectif",
+          "the pattern, and the adjective?": "le schème, et l'adjectif ?",
+          "disputed": "controversé"
+        }
+      },
+      "tasks": [
+        {
+          "prompt": "Rendez chaque nom indéterminé dans une phrase et donnez sa finale : Zaynab ; Yazîd ; 'Uthmân.",
+          "answer": "Jâ'atnî Zaynabu wa-Zaynabun ukhrâ : décliné (le féminin par le sens a besoin du nom propre). Jâ'anî Yazîdu wa-Yazîdun âkharu : décliné (seul le schème reste). Jâ'anî 'Uthmânu wa-'Uthmânun âkharu : décliné (l'alif et le nûn ont besoin du nom propre)."
+        },
+        {
+          "prompt": "Pourquoi le 'adl et le schème du verbe ne se rencontrent-ils jamais dans un même terme ?",
+          "answer": "Parce que les schèmes du 'adl (fu'al dans 'Umar, fu'âl dans thulâth, maf'al dans mathlath) ne sont pas des schèmes du verbe ; les deux sont contraires, un nom en a donc au plus un."
+        },
+        {
+          "prompt": "Exposez le désaccord sur ahmar comme nom propre rendu indéterminé.",
+          "answer": "Al-Akhfash le décline, car le nom propre est parti et seul le schème du verbe reste. Sîbawayh le garde diptote, en considérant à nouveau l'adjectif d'origine une fois le nom propre parti : le schème et l'adjectif font deux causes."
+        },
+        {
+          "prompt": "Pourquoi Hâtim n'engage-t-il pas Sîbawayh ?",
+          "answer": "Pour faire de Hâtim un diptote, il faudrait considérer son adjectif d'origine alors qu'il est encore nom propre, et l'adjectif et le nom propre sont des contraires qui ne peuvent compter ensemble dans un même statut. Dans ahmar rendu indéterminé, le nom propre est parti, et l'adjectif compte donc seul, avec le schème."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Un nom propre rendu indéterminé devient…",
+          "options": [
+            "mabnî",
+            "décliné",
+            "toujours diptote",
+            "déterminé"
+          ],
+          "explanation": "« Idhâ nukkira surifa. »"
+        },
+        {
+          "prompt": "Talha rendu indéterminé a combien de causes restantes ?",
+          "options": [
+            "aucune",
+            "une",
+            "deux",
+            "trois"
+          ],
+          "explanation": "Le tâ' avait besoin du nom propre."
+        },
+        {
+          "prompt": "'Umar rendu indéterminé garde…",
+          "options": [
+            "le nom propre",
+            "le féminin",
+            "le 'adl seulement",
+            "rien"
+          ],
+          "explanation": "Une cause : il est décliné."
+        },
+        {
+          "prompt": "Le 'adl et le schème du verbe sont…",
+          "options": [
+            "toujours ensemble",
+            "la même cause",
+            "propres aux pluriels",
+            "des contraires qui ne se rencontrent jamais"
+          ],
+          "explanation": "Aucun schème du 'adl n'est un schème du verbe."
+        },
+        {
+          "prompt": "Qui garde diptote ahmar, nom propre rendu indéterminé ?",
+          "options": [
+            "al-Akhfash",
+            "Sîbawayh",
+            "les Koufiens",
+            "personne"
+          ],
+          "explanation": "En considérant l'adjectif d'origine."
+        },
+        {
+          "prompt": "Tout diptote prend la kasra lorsqu'il…",
+          "options": [
+            "a al- ou est mudâf",
+            "est au nasb",
+            "est un nom propre",
+            "est au pluriel"
+          ],
+          "explanation": "« Bi-l-lâmi aw al-idâfati. »"
+        },
+        {
+          "prompt": "Pourquoi Hâtim n'engage-t-il pas Sîbawayh ?",
+          "options": [
+            "Hâtim est étranger",
+            "Hâtim a trois lettres",
+            "le nom propre et l'adjectif, étant contraires, ne peuvent compter ensemble",
+            "Hâtim est un pluriel"
+          ],
+          "explanation": "« Deux contraires dans un même statut. »"
+        }
+      ],
+      "text": [
+        "Ce qui contient une qualité de nom propre ('alamiyya) efficace est décliné quand il est rendu indéterminé. Car il est apparu que, là où elle est efficace, elle ne se joint qu'à ce dont elle est la condition, excepté le 'adl et le schème du verbe ; et ces deux sont contraires, il ne peut donc y avoir que l'un d'eux [dans un nom]. Quand il est rendu indéterminé, il reste donc sans cause, ou avec une seule cause.",
+        "Sîbawayh diverge d'al-Akhfash au sujet de ce qui est comme ahmar, nom propre rendu indéterminé, en considérant l'adjectif d'origine après l'indétermination ; et le type de Hâtim ne l'engage pas, à cause de ce qui s'ensuivrait : considérer deux contraires dans un même statut. Toute la catégorie, avec le lâm ou l'idâfa, prend le jarr par la kasra."
+      ]
+    }
+  }
+}
