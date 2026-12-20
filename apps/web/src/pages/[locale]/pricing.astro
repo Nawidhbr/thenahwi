@@ -9,6 +9,8 @@ import { CHECKOUT, LOW_COUNTRIES, PADDLE, PRICES } from "../../config/pricing";
  * access on the soft ground under a blue rule.
  * Full access is a subscription, monthly or yearly. With CHECKOUT on, it opens Paddle's checkout (scripts/checkout.ts),
  * and the prices show the reader's own country's; otherwise full access shows "opens soon".
+ * A reader whose full access is known (html[data-access="paid"], head-study.js, kept up to date by lib/account-sync.ts)
+ * sees "You have full access, until …" with a link to the account page instead of the buttons (scripts/checkout.ts).
  */
 export const getStaticPaths = localePaths;
 const { locale } = Astro.params as { locale: string };
@@ -52,13 +54,17 @@ const plans = P.plans;
       <p class="price-alt" data-price-line={plans.full.perYear}>{fmt(plans.full.perYear, { price: money(PRICES.base.yearly) })}</p>
       <ul>{(plans.full.items as string[]).map((x) => <li>{x}</li>)}</ul>
       {CHECKOUT ? (
-        <div class="price-checkout" data-checkout data-locale={locale} data-vars={JSON.stringify({ token: PADDLE.clientToken, monthly: PADDLE.monthly, yearly: PADDLE.yearly, low: LOW_COUNTRIES, perYear: plans.full.unitYear })}>
+        <div class="price-checkout" data-buy data-checkout data-locale={locale} data-vars={JSON.stringify({ token: PADDLE.clientToken, monthly: PADDLE.monthly, yearly: PADDLE.yearly, low: LOW_COUNTRIES, perYear: plans.full.unitYear })}>
           <a class="price-cta" href={`/${locale}/pricing/`} data-subscribe="yearly">{plans.full.ctaYearly}</a>
           <a class="price-cta-text" href={`/${locale}/pricing/`} data-subscribe="monthly">{plans.full.ctaMonthly}</a>
         </div>
       ) : (
-        <span class="price-cta price-cta-soon" aria-disabled="true">{plans.full.soon}</span>
+        <span class="price-cta price-cta-soon" aria-disabled="true" data-buy>{plans.full.soon}</span>
       )}
+      <div class="price-have" data-have hidden data-vars={JSON.stringify({ until: plans.full.haveUntil, open: plans.full.haveOpen })}>
+        <p class="price-have-text" data-have-text>{plans.full.haveOpen}</p>
+        <a class="price-cta-text" href={`/${locale}/account/`}>{plans.full.haveLink} →</a>
+      </div>
       <p class="price-fine">{plans.full.yearlyFine} {plans.full.cancel} {P.localNote}</p>
     </article>
     </div>
@@ -92,6 +98,7 @@ const plans = P.plans;
 
 <script>
   // Only does something when the checkout box is on the page (CHECKOUT on).
-  import { start } from "../../scripts/checkout";
+  import { showAccess, start } from "../../scripts/checkout";
   start();
+  showAccess();
 </script>

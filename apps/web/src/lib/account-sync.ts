@@ -4,7 +4,7 @@
 import { supabase } from "./supabase-client";
 import { cleanScores, cleanVisited, licenceOf, mergeMadrasa, mergeScores, mergeVisited } from "./sync-merge.js";
 import { readLicences } from "./licences";
-import { mergeHearts } from "./progress.js";
+import { accessOf, mergeHearts } from "./progress.js";
 
 /** The hearts (lib/progress.js), kept with the profile so a cleared browser does not refill them. */
 const HEARTS = "nahwi-hearts";
@@ -62,7 +62,15 @@ async function run(force: boolean): Promise<SyncResult | null> {
   const p = withHearts ? p0 : await supabase.from("profiles").select("madrasa").eq("id", user).maybeSingle();
   // Full access (config/pricing.ts): kept in the browser so the head script can set locks before paint. From The
   // Nahwi's licences and The Mantiqi's: one subscription for both sites (lib/licences.ts).
-  if (!l.error) write(ACCESS, licenceOf(l.data || [], Date.now()));
+  if (!l.error) {
+    const licence = licenceOf(l.data || [], Date.now());
+    write(ACCESS, licence);
+    // The same rule as head-study.js (staff read everything), so what the page offers follows what the account has:
+    // the pricing page shows "You have full access" instead of the buttons (scripts/checkout.ts) without a reload.
+    const staff = localStorage.getItem(MODERATOR) === "1";
+    document.documentElement.dataset.access = staff ? "paid" : accessOf(true, licence, Date.now());
+    window.dispatchEvent(new Event("nahwi:access"));
+  }
   if (s.error) throw s.error;
   if (v.error) throw v.error;
 

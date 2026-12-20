@@ -175,6 +175,15 @@ access on one site has it on the other. How:
   `nahwi.mantiqi_licences()`). The pricing page's own prices are localised by `scripts/checkout.ts`. The pricing page
   (a fifth item under full access and a question) and the subscribe window (`subscribe.bothSites`) say that one
   subscription opens The Mantiqi too.
+- A reader who already has full access (here, or The Mantiqi's licence read through `nahwi.mantiqi_licences()`, or
+  staff) is offered nothing to buy (since 20 December 2026): `html[data-access="paid"]` (set before paint by
+  `head-study.js` from `nahwi-access`, and set again by `lib/account-sync.ts` after every sync, which then sends
+  `nahwi:access`) hides the pricing page's buttons (`[data-buy]`) and the support window's subscribe link
+  (`account.css`), and the pricing page shows "You have full access, until <date>." (`pricing.plans.full.haveUntil`;
+  without an end, as for lifetime, a code for good or staff, "You have full access.", like the account page) with a
+  link to the account page, where Paddle's links to cancel or change the payment method are (`showAccess` in
+  `scripts/checkout.ts`). Signed out, free, ended or not yet known: the buttons as before. The access note never shows
+  to such a reader (it stands only on a page locked by access). Tested in `npm run check:payments`.
 - The look (Atlas, `atlas/account.css`): the pricing page has a soft band with the h1, then the three levels side by
   side under an ink rule, full access on the soft ground under a blue rule; the questions are rows that open. The
   subscribe, support and App Store windows are square with a hairline and one shadow, a soft panel beside the steps (a

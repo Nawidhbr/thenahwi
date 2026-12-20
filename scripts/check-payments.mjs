@@ -73,7 +73,7 @@ const iosBridge = () => {
 };
 // licence: a licence of The Nahwi's own (nahwi.licences), also kept in the browser; mantiqi: one kept with The Mantiqi
 // (public.licences, read through nahwi.mantiqi_licences(): one subscription for both sites), which the browser learns
-// only from the account sync.
+// only from the account sync. licence "open": a licence without an end (lifetime, a code for good, staff).
 async function ctx({ signedIn = false, licence = null, mantiqi = null, scores = null, android = false, ios = false } = {}) {
   const c = await browser.newContext();
   const errors = [];
@@ -92,7 +92,7 @@ async function ctx({ signedIn = false, licence = null, mantiqi = null, scores = 
     if (p === "/rest/v1/rpc/merge_scores") return j([]);
     if (p === "/rest/v1/rpc/merge_visited") return j([]);
     if (p === "/rest/v1/profiles") return j([{ madrasa: null }]);
-    if (p === "/rest/v1/licences") return j(licence ? [{ starts_at: "2026-01-01T00:00:00Z", ends_at: licence, manage_url: null, update_url: null }] : []);
+    if (p === "/rest/v1/licences") return j(licence ? [{ starts_at: "2026-01-01T00:00:00Z", ends_at: licence === "open" ? null : licence, manage_url: null, update_url: null }] : []);
     if (p === "/rest/v1/rpc/mantiqi_licences") return j(mantiqi ? [{ starts_at: "2026-01-01T00:00:00Z", ends_at: mantiqi, manage_url: "https://buyer.paddle.com/cancel", update_url: null }] : []);
     return j({});
   });
@@ -100,7 +100,7 @@ async function ctx({ signedIn = false, licence = null, mantiqi = null, scores = 
     if (sessionStorage.getItem("seeded")) return;
     sessionStorage.setItem("seeded", "1");
     if (signedIn) localStorage.setItem("nahwi-auth", JSON.stringify(session));
-    if (licence) localStorage.setItem("nahwi-access", JSON.stringify({ paid: true, until: licence }));
+    if (licence) localStorage.setItem("nahwi-access", JSON.stringify({ paid: true, until: licence === "open" ? null : licence }));
     if (scores) { localStorage.setItem("scores", JSON.stringify(scores)); localStorage.setItem("madrasa", madrasa); }
   }, { signedIn, session, licence, scores, madrasa: MADRASA });
   if (ios) await c.addInitScript(iosBridge);
@@ -130,6 +130,7 @@ ok("payments on in the build (paywall)", study.paywall === true, String(study.pa
   ok("pricing shows Paddle's prices, monthly and yearly", text.includes("€120") && text.includes("€12") && !/for life/i.test(text), text.replace(/\n+/g, " | ").slice(0, 200));
   ok("pricing says one subscription opens The Mantiqi too", /The Mantiqi too: one subscription opens both sites/.test(text));
   ok("pricing has a subscribe button", await vis(page, "main [data-subscribe]"));
+  ok("pricing: no full-access notice when signed out", !(await vis(page, "[data-have]")));
   await page.locator("main [data-subscribe]").first().click();
   await page.waitForTimeout(800);
   ok("subscribe window opens", await page.locator("[data-sub-dialog]").evaluate((d) => d.open));
@@ -216,7 +217,54 @@ const all = Object.fromEntries(terms.map((s) => [s, 10]));
   await page.waitForTimeout(1500);
   ok("paid: account shows full access", /full access, until/i.test(await page.locator("[data-plan]").innerText()), await page.locator("[data-plan]").innerText());
   ok("paid: upgrade link hidden", !(await vis(page, "[data-plan-upgrade]")));
+  // The pricing page: "You have full access, until …" with the account page, and nothing to buy.
+  await page.goto(`${BASE}/en/pricing/`);
+  await page.waitForTimeout(800);
+  const have = await page.locator("[data-have]").innerText().catch(() => "");
+  const day = new Intl.DateTimeFormat("en", { dateStyle: "long" }).format(new Date(until));
+  ok("paid: pricing says you have full access, until the licence's end", await vis(page, "[data-have]") && have.includes(`You have full access, until ${day}.`), have);
+  ok("paid: pricing links to the account page", (await page.locator("[data-have] a").getAttribute("href")) === "/en/account/");
+  ok("paid: pricing offers no subscribe button", (await page.locator("main [data-subscribe]").evaluateAll((els) => els.filter((e) => e.offsetParent).length)) === 0);
+  if (await page.locator("[data-support-dialog]").count()) {
+    await page.locator("[data-support]:visible").first().click();
+    await page.waitForTimeout(300);
+    ok("paid: the support window offers no subscription", await page.locator("[data-support-dialog]").evaluate((d) => d.open) && !(await vis(page, "[data-support-dialog] [data-subscribe]")));
+  }
   ok("no script errors (paid)", errors.length === 0, errors.join(" ; "));
+  await c.close();
+}
+// 5a. Full access without an end (lifetime, a code for good, staff): the notice without a date, as the account page.
+{
+  const { c, page, errors } = await ctx({ signedIn: true, licence: "open" });
+  await page.goto(`${BASE}/en/pricing/`);
+  await page.waitForTimeout(1200);
+  const have = await page.locator("[data-have]").innerText().catch(() => "");
+  ok("open licence: pricing says you have full access, without a date", /^You have full access\.$/m.test(have) && !/until/.test(have), have);
+  ok("open licence: pricing offers no subscribe button", (await page.locator("main [data-subscribe]").evaluateAll((els) => els.filter((e) => e.offsetParent).length)) === 0);
+  ok("no script errors (open licence)", errors.length === 0, errors.join(" ; "));
+  await c.close();
+}
+// 5c. An ended licence: the buttons as before, no notice.
+{
+  const { c, page, errors } = await ctx({ signedIn: true, licence: new Date(Date.now() - 2 * 86400e3).toISOString() });
+  await page.goto(`${BASE}/en/pricing/`);
+  await page.waitForTimeout(1200);
+  ok("ended licence: pricing has the subscribe buttons", await vis(page, "main [data-subscribe]"));
+  ok("ended licence: no full-access notice", !(await vis(page, "[data-have]")));
+  ok("no script errors (ended licence)", errors.length === 0, errors.join(" ; "));
+  await c.close();
+}
+// 5d. The Mantiqi's licence, the pricing page opened first: the browser knows nothing yet, so the buttons show until
+// the account sync reads the licence; then the notice takes their place without a reload.
+{
+  const until = new Date(Date.now() + 100 * 86400e3).toISOString();
+  const { c, page, errors } = await ctx({ signedIn: true, mantiqi: until });
+  await page.goto(`${BASE}/en/pricing/`);
+  await page.waitForTimeout(1500);
+  const have = await page.locator("[data-have]").innerText().catch(() => "");
+  ok("The Mantiqi's licence: pricing says you have full access after the sync", /You have full access, until /.test(have), have);
+  ok("The Mantiqi's licence: pricing offers no subscribe button after the sync", (await page.locator("main [data-subscribe]").evaluateAll((els) => els.filter((e) => e.offsetParent).length)) === 0);
+  ok("no script errors (The Mantiqi's licence, pricing)", errors.length === 0, errors.join(" ; "));
   await c.close();
 }
 // 5b. Full access bought on either site is kept with The Mantiqi (one subscription for both sites, 2026-12-19): the
