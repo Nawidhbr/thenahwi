@@ -14,19 +14,22 @@ Sarf ve nahiv kitaplarını medresede olduğu gibi ders ders okuyun: harekeli Ar
 
 nahiv,sarf,arapça,dil bilgisi,emsile,bina,izzi,avamil,kafiye,elfiyye,tasrif,irab,medrese,nahw
 
-## Description (1736/4000)
+## Description (2241/4000)
 
 The Nahwi, sarf ve nahvi, yani Arapçanın kelime ve cümle ilmini, medresenin okuttuğu gibi öğretir: önce sarf, sonra nahiv; kitap kitap, Arapça metin hep yanınızda.
 
-• Herkes için bir giriş olan Mebadi, yani iki ilmin ilk terimleri; ardından seviye seviye okunan üç medrese yolu (Hint, Osmanlı ve Kuzey Afrika).
+• Herkes için bir giriş olan Mebadi, yani iki ilmin ilk terimleri; ardından seviye seviye okunan üç medrese yolu (Hint, Osmanlı ve Kuzey Afrika): şimdiye dek 580 derste on sekiz medrese kitabı.
+• 3. seviye başladı: Kafiye (38 ders), Molla Cami (19), Şafiye (17) ve Elfiyye (26); her kitabın devamı bölüm bölüm geliyor.
 • Her ders kısa bir testle biter; sonraki ders iki yıldızla açılır.
 • Tikrar: öğrendikleriniz kalıcı olsun diye takvimli tekrar; bildiğiniz fiillerden yapılmış alıştırmalar ve günlük bir hatırlatma ile.
+• Hesabınızla her dersin altında soru sorabilir veya not bırakabilirsiniz; her mesajı yayımlanmadan önce bir moderatör okur.
 • Tasrif aracı: her sahih sülasi fiil kendi babında ve mezid bablarında; mazi ve muzari on dört siganın hepsinde, ma'lum ve meçhul; emir, ism-i fail, ism-i mef'ul ve masdar ile birlikte.
 • Her Arapça sözcük tam harekeli, çeviriyazısıyla.
 • El kitaplarını (Kafiye, Şafiye, İzzi, Elfiyye, Acurrumiyye, Katrü'n-neda), şerhlerini ve onları yazan nahivcileri ele alan ücretsiz bir ansiklopedi; yanında nahivcilerin iki klasik biyografi sözlüğü: İbnü'l-Enbari'nin Nüzhetü'l-elibba'sı ve Süyuti'nin Buğyetü'l-vuat'ı.
 • Kitap kitap ilerlemeniz, günlük hedef ve bitirdiğiniz her kitap için bir belge.
-• Türkçe, İngilizce, Felemenkçe, Arapça, Urduca, Farsça, Endonezce, Rusça ve Fransızca.
-• Hesap gerekmez, reklam yoktur; yüklendikten sonra dersler internetsiz de çalışır.
+• Türkçe, İngilizce, Felemenkçe, Arapça, Urduca, Farsça, Endonezce, Rusça ve Fransızca: site, Mebadi ve kitapların dersleri, Kafiye'nin ilk 19 dersi de dahil; 3. seviyenin en yeni dersleri önce İngilizce gelir.
+• Başlamak için hesap gerekmez, reklam yoktur; yüklendikten sonra dersler internetsiz de çalışır.
+• The Nahwi ve klasik mantık için kardeşi The Mantiqi için tek hesap.
 
 Herkese ücretsiz: ansiklopedi ve her kitaptan üç deneme dersi. Ücretsiz bir hesapla (e-postayla gelen kod, şifre, Google veya Apple) Mebadi'nin tamamı da açılır ve ilerlemeniz bütün cihazlarınızda olur.
 
