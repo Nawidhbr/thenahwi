@@ -33,8 +33,9 @@ Analytics → Enable).
 | --- | --- | --- |
 | The iPhone app's purchases | `revenueCatKey` empty in `config/app.ts`, until the owner chooses where they go (`store/ios/README.md`, "Before selling in the iPhone app") | step 11 |
 | The iPhone app in the App Store, and its badge under every page | `appStoreId` empty in `config/app.ts`, `SITE.apps.appStore` null (the button says "coming soon") | step 11, after Apple's approval |
-| Revoking Apple's token when an account is deleted in the iPhone app | no `APPLE_SIGNIN_KEY_ID`/`APPLE_SIGNIN_KEY` in Vercel (`api/apple-revoke.js` answers 503; the account is deleted all the same) | step 11 |
+| Revoking Apple's token when an account is deleted in the iPhone app | no `APPLE_SIGNIN_KEY_ID`/`APPLE_SIGNIN_KEY` in Vercel (`api/apple-revoke.js` answers 503, checked on 25 December 2026; the account is deleted all the same) | step 11 |
 | The teacher on the About page, reviews | `TEACHER = null` in `config/about.ts`; `reviews.json` empty | step 1 |
+| Vercel Web Analytics | not enabled in the Vercel project: every page loads `/_vercel/insights/script.js`, which answers 404 (and logs an error in the console) until it is; the privacy page already says page views are counted | the owner: Vercel → project `thenahwi` → Analytics → Enable (checked on 25 December 2026: still 404) |
 
 On since then: the paywall and the checkout (19 December 2026, step 9: thenahwi.com approved by Paddle as a website of The
 Mantiqi's account, `nahwi.mantiqi_licences()` run in the shared project, `PAYWALL=on` and `CHECKOUT=on` in Vercel
@@ -51,8 +52,8 @@ themselves once a part is on.
    (`/en/tools/tasrif/`) first. Then fill `TEACHER` in `apps/web/src/config/about.ts` (name, title, photo if wanted)
    and enter only the reviews actually given (`docs/content.md`, "Reviews").
 2. **The repository.** Make an empty private repository `Nawidhbr/thenahwi` on GitHub (no README, no licence), then
-   push the local `main` there, once the owner says so. Add the repository secrets later as the steps need them
-   (`OPENALEX_KEY` at step 14; no `PADDLE_API_KEY`: the prices are The Mantiqi's, step 9).
+   push the local `main` there, once the owner says so. No repository secret is needed (no `OPENALEX_KEY`: the news is The Mantiqi's, step 14; no `PADDLE_API_KEY`: the
+   prices are The Mantiqi's, step 9).
 3. **Domain and mail.** Register `thenahwi.com` (and, if wanted, `thesarfi.com`, only to redirect to
    `https://thenahwi.com/en/`: a redirect at the registrar or a second domain in Vercel). No mailbox on the domain is
    needed: the contact address is The Mantiqi's `info@themantiqi.com`, and the sign-in mails are The Mantiqi's (step 6).
@@ -72,12 +73,12 @@ themselves once a part is on.
    placeholder stood (`api/_signin.js`, `api/paddle.js`, `api/revenuecat.js`, `scripts/check-payments.mjs`, the e2e
    specs through `e2e/supabase.ts`, `connect-src` of the CSP in `vercel.json`); every request names the schema `nahwi`;
    in The Mantiqi's Authentication settings the redirect URLs `https://thenahwi.com/**` and `thenahwi://auth` are added
-   (its site URL, mail templates, SMTP and Google provider stay The Mantiqi's and serve both sites). Still to do, in
-   this order (`supabase/README.md`, "The Nahwi's schema in The Mantiqi's project"): run `supabase/nahwi-schema.sql`
-   in the project's SQL Editor; add `nahwi` to the exposed schemas (Project Settings → Data API), after `public`; make
-   the owner a moderator of The Nahwi (`insert into nahwi.moderators …`). (`SUPABASE_SERVICE_ROLE_KEY`, The Mantiqi's
+   (its site URL, mail templates, SMTP and Google provider stay The Mantiqi's and serve both sites). Also done on 18
+   December 2026, in this order (`supabase/README.md`, "The Nahwi's schema in The Mantiqi's project"):
+   `supabase/nahwi-schema.sql` run in the project's SQL Editor; `nahwi` added to the exposed schemas (Project Settings
+   → Data API), after `public`; the owner made a moderator of The Nahwi (`insert into nahwi.moderators …`). (`SUPABASE_SERVICE_ROLE_KEY`, The Mantiqi's
    secret key, is not needed in this project's Vercel since 19 December 2026: only `api/paddle.js` and
-   `api/revenuecat.js` read it, and every sale goes through The Mantiqi's webhook, step 9.) Then `ACCOUNTS = true` in `config/site.ts`, and the privacy page shows the account part
+   `api/revenuecat.js` read it, and every sale goes through The Mantiqi's webhook, step 9.) Then `ACCOUNTS = true` in `config/site.ts` (on since 18 December 2026), and the privacy page shows the account part
    by itself (with "one account for both sites"), with its link to the page on deleting an account
    (`/en/delete-account/`, and `#data` on it): give both in Google Play's Data safety form (`store/android/README.md`).
 7. **Resend.** Done on 20 December 2026 without a key of its own (decisions 2026-12-20): with no `RESEND_API_KEY` in

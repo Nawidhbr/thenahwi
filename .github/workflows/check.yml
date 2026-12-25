@@ -4,7 +4,7 @@
 # Vercel deploys on its own; a red cross here means something is wrong before or after it goes live.
 name: Check
 
-# Only for pull requests (the weekly news) and by hand: every push to main has already passed `npm run check` locally,
+# Only for pull requests and by hand: every push to main has already passed `npm run check` locally,
 # and the private repository's Actions minutes are counted. A change to Markdown alone is skipped.
 on:
   pull_request:

@@ -7,8 +7,7 @@ file or anywhere in the repository: only their names.
 Mantiqi; for The Nahwi only some of them are set up, and some are The Mantiqi's own, shared: the Apple Developer
 Program, the GitHub account and, since 18 December 2026, the Supabase project (decisions 2026-12-18: The Nahwi's data
 in its own schema `nahwi`, one account for both sites; `supabase/README.md`). `docs/setup-new-site.md` is the
-checklist, in order; tick it off there and correct this file as each service comes in. Some scheduled workflows are
-commented out. Accounts (18 December 2026) and Sign in with Apple on the website (19 December 2026) are on, both
+checklist, in order; tick it off there and correct this file as each service comes in. Accounts (18 December 2026) and Sign in with Apple on the website (19 December 2026) are on, both
 through The Mantiqi's shared Supabase project, and the gift button (19 December 2026, The Mantiqi's Stripe link).
 Payments are The Mantiqi's too (decisions 2026-12-19): one subscription for both sites, sold through The Mantiqi's
 Paddle account and written by its webhook; here the paywall and the checkout are on since 19 December 2026 (Paddle
@@ -21,10 +20,10 @@ secret key: no `RESEND_API_KEY` and no `SUPABASE_SERVICE_ROLE_KEY`.
 | Service | What it does | Where its settings are |
 | --- | --- | --- |
 | GitHub (`Nawidhbr/thenahwi`, private) | the code and content; Actions run the checks, uptime and IndexNow (the Paddle prices workflow only by hand, and it writes nothing while the prices are The Mantiqi's) | repository settings → Secrets |
-| Vercel | builds and serves the site and the functions in `api/` (contact, error, paddle, revenuecat) | project settings → Environment variables (names below) |
+| Vercel | builds and serves the site and the functions in `api/` (contact, error, sign-in, apple-revoke, paddle, revenuecat) | project settings → Environment variables (names below) |
 | Domain registrar Yourname | thenahwi.com; DNS | keep the Google Search Console TXT record (no Resend records are needed: the contact form mails through The Mantiqi) |
 | Google Search Console | indexing reports, the sitemap | verified by the TXT record |
-| IndexNow | tells Bing and others about new pages | key file `apps/web/public/<key>.txt`, `indexnow.yml` daily |
+| IndexNow | tells Bing and others about new pages | key file `apps/web/public/<key>.txt`, `indexnow.yml` on Tuesday and Saturday |
 | Supabase (EU, Frankfurt): The Mantiqi's project, shared (decisions 2026-12-18) | accounts (one for both sites), progress, licences, comments, in the schema `nahwi` beside The Mantiqi's `public` | The Mantiqi's dashboard: the SQL Editor (`supabase/nahwi-schema.sql`), Data API → Exposed schemas (`public` first, then `nahwi`), Authentication (redirect URLs, which include `https://thenahwi.com/**` and `thenahwi://auth`; the providers, SMTP, mail templates and site URL are The Mantiqi's and serve both sites) |
 | Resend: The Mantiqi's account, shared (decisions 2026-12-20) | contact-form mail to info@themantiqi.com (The Mantiqi's address, decisions 2026-11-26): `api/contact.js` forwards each checked message to `https://themantiqi.com/api/contact/` with `site: "nahwi"`, and The Mantiqi's function mails it with its own key, the subject `[The Nahwi · <topic>] <name>` and a line `Site: The Nahwi (thenahwi.com)`; the sign-in mails are The Mantiqi's too, sent through its SMTP in the shared Supabase project | nothing here: The Mantiqi's API key in its Vercel. A `RESEND_API_KEY` in this project's Vercel would make the form mail from here instead (then thenahwi.com must be a domain in Resend, and the privacy page's `privacy.contact` must change) |
 | Google Cloud | the OAuth client for "Sign in with Google": The Mantiqi's, in the shared Supabase project, so Google's consent screen names The Mantiqi | its client id and secret are in Supabase's Google provider (The Mantiqi's) |
@@ -32,7 +31,7 @@ secret key: no `RESEND_API_KEY` and no `SUPABASE_SERVICE_ROLE_KEY`.
 | RevenueCat (to open) | the iPhone app's purchases through Apple: checks Apple's receipts and tells the site by webhook | project "The Nahwi": the App Store app with its In-App Purchase key, the entitlement `full`, the offering `default`, the webhook `https://thenahwi.com/api/revenuecat/` |
 | Paddle: The Mantiqi's account, shared (decisions 2026-12-19) | subscriptions (merchant of record): one subscription for both sites, at The Mantiqi's prices | The Mantiqi's dashboard: thenahwi.com among the approved websites; the products and prices are The Mantiqi's (written by its `paddle-prices.yml`; copied into `config/pricing.json` here); the only webhook destination is `https://themantiqi.com/api/paddle/` (never add thenahwi.com's) |
 | Stripe: The Mantiqi's account, shared (decisions 2026-12-19) | the gift Payment Link | The Mantiqi's link is the default of `SUPPORT.donateUrl` in `config/site.ts` |
-| Vercel Web Analytics | cookieless page counts, production only | Vercel project → Analytics |
+| Vercel Web Analytics (not enabled yet on 25 December 2026: the pages load its script, which answers 404 until it is) | cookieless page counts, production only; the privacy page says it is used | Vercel project → Analytics → Enable |
 | Unsplash | the photos of Arabic inscriptions, chosen by the owner (credit kept in `config/photos.ts`) | nothing to set |
 | Google Play (live since 18 December 2026, in The Mantiqi's developer account "AQLI Soft") | the Android app, a Trusted Web Activity of the site (`com.thenahwi.app`, https://play.google.com/store/apps/details?id=com.thenahwi.app) | Play Console; the package and listing in `store/android/` |
 
@@ -54,7 +53,6 @@ Set in Vercel unless noted. Build-time switches take effect on the next deploy.
 | `APPLE_SIGNIN_KEY_ID`, `APPLE_SIGNIN_KEY` | the Key ID and the text of a Sign in with Apple key (`.p8`) enabled for `com.thenahwi.app`: revoking Apple's token when an account is deleted in the iPhone app (`api/apple-revoke.js`, 503 without them); set by the owner |
 | `REVENUECAT_IOS_KEY` | build time: turns buying through Apple on in the iPhone app with this public key, instead of `revenueCatKey` in `config/app.ts` (`npm run check:payments` sets a test one) |
 | `PADDLE_API_KEY`, `PADDLE_API` | GitHub secret for `paddle-prices.mjs`; not set and not needed while the prices are The Mantiqi's (the script then sends nothing); `PADDLE_API` points it at another API address (the sandbox) for a test |
-| `OPENALEX_KEY` | GitHub secret for the news finder (OpenAlex refuses without one) |
 
 ## What runs by itself
 
@@ -63,15 +61,14 @@ Set in Vercel unless noted. Build-time switches take effect on the next deploy.
 - **Every three hours**: `uptime.yml` checks the main pages and Supabase's auth health; it opens an
   issue labelled `uptime` when one is down or slow and closes it when it is back.
 - **Tuesday and Saturday**: `indexnow.yml` sends the sitemap to IndexNow.
-- **Every Saturday**: the news finder and the news task (`docs/news.md`).
+- **News**: nothing here. The Mantiqi's daily finder and news task gather the news, field `nahw` included (`docs/news.md`).
 - **Paddle prices**: nothing. `paddle-prices.yml` runs only by hand, and writes nothing while `config/pricing.json`
   holds The Mantiqi's prices (`writtenBy`); The Mantiqi's own workflow writes them.
 
 ## Actions minutes
 
 The repository is private, so GitHub Actions counts minutes (GitHub Pro: 3,000 a month; every job at least one).
-Roughly: the uptime watch about 240 a month (every three hours), IndexNow about 9 (twice a week), the news finder
-about 8, a check run 6–10 minutes (only on pull requests and by hand). Pushing to main costs no minutes; run
+Roughly: the uptime watch about 240 a month (every three hours), IndexNow about 9 (twice a week), a check run 6–10 minutes (only on pull requests and by hand). Pushing to main costs no minutes; run
 `npm run check` locally before pushing, and push in batches.
 
 ## Monitoring
@@ -87,8 +84,8 @@ that catches its own error passes it to `window.__report(e, where)`. The privacy
 - **Every workflow fails within seconds** ("recent account payments have failed or your spending limit needs to be
   increased"): the private repository has used its free Actions minutes for the month. GitHub → Settings → Billing:
   set a spending limit, take GitHub Pro (3,000 minutes a month, taken on 14 November 2026) or wait for the monthly
-  reset. Until then nothing runs: no checks, no uptime watch, no news
-  finder (the Saturday task then finds no issue), no IndexNow, no Paddle prices. Run `npm run check` locally meanwhile.
+  reset. Until then nothing runs: no checks, no uptime watch, no IndexNow.
+  (The news is The Mantiqi's and runs on its own minutes.) Run `npm run check` locally meanwhile.
 - **A check fails on GitHub**: the Actions log names the failing step; run `npm run check` locally to see it again.
   Two processes writing `packages/content/generated/` at once can break a build; run it again alone.
 - **Contact messages do not arrive**: they go through The Mantiqi (decisions 2026-12-20). Post a test message on
@@ -169,16 +166,16 @@ that catches its own error passes it to `window.__report(e, where)`. The privacy
 
 ## Costs to check once a year
 
-The plans of Vercel, Supabase, Resend and the domain; the Apple Developer Program (renews each November); Paddle's and Stripe's fees per payment; the Claude plan that
-runs the scheduled task. The free plans have limits (Supabase may pause an idle free project; Resend limits mails per
+The plans of Vercel, Supabase, Resend and the domain; the Apple Developer Program (renews each November); Paddle's and Stripe's fees per payment (The Mantiqi's
+accounts). The free plans have limits (Supabase may pause an idle free project; Resend limits mails per
 day), so look again before the number of readers grows.
 
 ## Handing over
 
 Someone taking over needs access to: the GitHub repository, the Vercel project, the domain at Yourname, Google Search
 Console, Supabase (The Mantiqi's project, shared), Resend (The Mantiqi's, for the contact form and the sign-in mails), the Google Cloud project, the Google Play Console (the
-account "AQLI Soft", The Mantiqi's), Paddle, Stripe, the mailbox info@themantiqi.com (Zoho Mail, The Mantiqi's; the
-site's social accounts are registered on it: the Telegram channel t.me/thenahwi and Instagram @the_nahwi, listed in
-`SITE.social` in `apps/web/src/config/site.ts`, which the footer, the contact page and the Organization's `sameAs`
-show), and a Claude account for the news task (or the news can be reviewed by hand from the Saturday issue). With these, `README.md`,
+account "AQLI Soft", The Mantiqi's), Paddle, Stripe, the mailbox info@themantiqi.com (Zoho Mail, The Mantiqi's; The
+Mantiqi's social accounts, which The Nahwi shares, are registered on it: Instagram @the_mantiqi, Telegram t.me/themantiqi
+and X @TheMantiqi, listed in `SITE.social` in `apps/web/src/config/site.ts`, which the footer, the contact page and the
+Organization's `sameAs` show). The news needs nothing of its own: it is The Mantiqi's (`docs/news.md`). With these, `README.md`,
 `CLAUDE.md` and this folder are enough to run the site.

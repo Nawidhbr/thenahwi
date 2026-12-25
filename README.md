@@ -15,7 +15,7 @@ packages/content    All content as JSON, its schema and validation (writes gener
 packages/engine     The taṣrīf engine: conjugation of the sound triliteral verb, its bābs and augmented forms,
                     participles and maṣdars, and the exercises made from them (with tests)
 api/                Vercel functions: contact form, error reports, Paddle webhook
-scripts/            Site check, local server for the tests, IndexNow, Paddle prices, news finder
+scripts/            Site check, payments check, local server for the tests, IndexNow, Paddle prices
 e2e/                Playwright tests against the built site
 supabase/           Database schema for accounts, with its tests
 archive/            Kept for later, not built (the Keystatic editing screen)

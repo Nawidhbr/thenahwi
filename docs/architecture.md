@@ -8,11 +8,11 @@ An npm-workspaces monorepo, Node 22+:
 
 | Path | What it is |
 | --- | --- |
-| `apps/web` | The website: Astro, fully static output (135 pages in English now; each language adds its own). |
+| `apps/web` | The website: Astro, fully static output (about 3,500 pages in English, nearly as many in each of the eight other languages: some 31,800 in all on 25 December 2026). |
 | `packages/content` | All content as JSON (terms, texts, lessons, tests, translations, the encyclopedia, news), its schema (`src/schema.ts`) and the validation that writes the bundles in `generated/`. |
 | `packages/engine` | The taṣrīf engine (`src/tasrif.ts`): the sound triliteral verb in the six bābs of form I and forms II–VIII and X (with the assimilation of form VIII), past and present in all fourteen persons, active and passive, the moods, imperative and prohibition, the participles and the maṣdar; checked by `test/tasrif.test.ts`. It also generates exercise questions (`src/exercises.ts`). |
-| `api/` | Vercel server functions: `contact.js`, `error.js`, `paddle.js` and `revenuecat.js` (their logic in `_paddle.js` and `_revenuecat.js`). |
-| `scripts/` | Build and maintenance scripts: the site check, the local server for the tests, IndexNow, the Paddle prices, the news finder. |
+| `api/` | Vercel server functions: `contact.js`, `error.js`, `sign-in.js`, `apple-revoke.js`, `paddle.js` and `revenuecat.js` (their logic in `_signin.js`, `_apple.js`, `_paddle.js` and `_revenuecat.js`). |
+| `scripts/` | Build and maintenance scripts: the site check, the payments check, the local server for the tests, IndexNow, the Paddle prices (written by The Mantiqi; the script sends nothing here), the taṣrīf tables. The news finder is The Mantiqi's (`docs/news.md`). |
 | `e2e/` | Playwright tests against the built site. |
 | `supabase/` | The database schema for accounts (migrations, as The Mantiqi has them in `public`; `nahwi-schema.sql`, the same in The Nahwi's schema `nahwi` of The Mantiqi's shared project) and its tests on plain Postgres. |
 | `store/` | The apps: `android/` (the Play listing for a Trusted Web Activity of the site) and `ios/` (the Capacitor project of the iPhone app; `store/ios/README.md`). Not workspaces: Vercel never installs them. |
@@ -34,16 +34,18 @@ The site never reads the content JSON files directly: `npm run validate -w @nahw
   main pages on desktop, phone and a 360-pixel phone without sideways scrolling or script errors. It builds with
   payments off; `npm run check:payments` builds with `CHECKOUT` and `PAYWALL` on and walks what only that shows
   (`scripts/check-payments.mjs`, `docs/accounts-payments.md`).
-- GitHub Actions `check.yml` runs the same on pull requests (the weekly news) and by hand, not on pushes to `main`:
+- GitHub Actions `check.yml` runs the same on pull requests and by hand, not on pushes to `main`:
   those have passed `npm run check` locally, and the private repository's Actions minutes count. A newer run cancels
   one still going; a change to Markdown alone is skipped. Vercel deploys `main` to
   production; other branches get preview deployments, which are never indexed.
 
 ## Pages and scripts
 
-- Pages live under `apps/web/src/pages/[locale]/`; every URL starts with the locale. `/en/tools/` and the entries of
-  Bughyat al-wuʿāt (`/en/tabaqat/bughya/<id>/`, about 2,200 pages, too many to build in every language before they
-  are translated) are English only (`ENGLISH_ONLY`; the language menu leads elsewhere through `englishOnlyFallback`).
+- Pages live under `apps/web/src/pages/[locale]/`; every URL starts with the locale. `/en/tools/` (the conjugation
+  tables) and the moderation page are English only. The entries of Bughyat al-wuʿāt (`/<locale>/tabaqat/bughya/<id>/`,
+  about 2,200 pages) are built in English, in Arabic (the print alone) and in each language an entry is translated
+  into, which since 13 December 2026 is every language (`pageIn` in `i18n/index.ts`; the language menu leads elsewhere
+  through `englishOnlyFallback` where a page is missing).
   Moved pages keep their old addresses as permanent redirects in `vercel.json` (the Nuzha's entries moved from
   `/tabaqat/<id>/` to `/tabaqat/nuzhat/<id>/` on 27 November 2026).
 - A list too long for one page gets pages of its own, and a small JSON file for the search over all of it, read by the
@@ -141,5 +143,7 @@ the app; Vercel's trailing-slash redirect leaves `/.well-known/` alone.
   publishable key read from `config/supabase-public.ts`, so a paused project is noticed) every three hours, and opens an
   issue labelled `uptime` when one is down or slow; it closes the issue again when all is well. GitHub mails the
   owner about a new issue.
-- Analytics: Vercel Web Analytics (cookieless), production only. The privacy page says what is measured and stored
+- Analytics: Vercel Web Analytics (cookieless), production only. The pages load `/_vercel/insights/script.js`, which
+  answers 404 until Web Analytics is enabled in the Vercel project (project → Analytics → Enable; not done yet on 25
+  December 2026, `docs/setup-new-site.md`). The privacy page says what is measured and stored
   (`privacy` in the UI dictionaries); keep it in step.
