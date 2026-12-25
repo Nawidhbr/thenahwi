@@ -1,7 +1,10 @@
 // Makes the screenshots of the site for the app stores and the manifest, and the Google Play feature graphic, from the
-// built site (apps/web/dist: `npm run build`), as a reader some weeks in: al-Mabadi (level 0, the introduction)
-// passed, 27 of 27, and the Indian path chosen, so level 1 is next; five lessons due for review, a test on most days
-// of the last month; not signed in. Light mode, English.
+// built site (apps/web/dist: `npm run build`), as a reader some months in on the Indian path: al-Mabadi (level 0, the
+// introduction) and levels 1 and 2 passed, and on level 3 al-Kafiya passed up to lesson 19 and al-Shafiya up to lesson
+// 6, so al-Kafiya's lesson 20 is next; five lessons due for review, a test on most days of the last month; signed in
+// (with Google) and with full access from the one subscription for The Nahwi and The Mantiqi, so the header shows the
+// account's initial. Supabase is answered here, as in the end-to-end tests: nothing is sent to it. Light mode,
+// English.
 //
 //   apps/web/public/screenshots/narrow-*.webp   540×960   the manifest (installing the site), 360×640 at 1.5
 //   apps/web/public/screenshots/wide-*.webp     1280×720  the manifest
@@ -32,19 +35,20 @@ const dist = `${root}apps/web/dist`;
 const PORT = Number(process.env.PORT ?? 4391);
 const SITE = `http://localhost:${PORT}`;
 
-// The pages (the same as before the redesign): [name, path].
+// The pages: [name, path]. The sixth was the glossary's al-masdar until 25 December 2026; it is now a lesson of level 3,
+// al-Kafiya's lesson 20, the one this reader is at.
 const PAGES = {
   home: "/en/",
   study: "/en/study/",
   term: "/en/terms/kalam/",
   tasrif: "/en/tools/tasrif/",
   progress: "/en/study/progress/",
-  glossary: "/en/glossary/masdar/",
+  kafiya: "/en/study/kafiya/20/",
   scholar: "/en/scholars/ibn-malik/",
 };
 for (const path of Object.values(PAGES)) if (!existsSync(`${dist}${path}index.html`)) throw new Error(`${path} is not in apps/web/dist: build the site first`);
 
-const ALL = ["home", "study", "term", "tasrif", "progress", "glossary", "scholar"];
+const ALL = ["home", "study", "term", "tasrif", "progress", "kafiya", "scholar"];
 const SETS = [
   // folder, file name (n = 1-based number, name = page), pages, viewport, scale, query (source), user agent (ua), type
   { dir: "apps/web/public/screenshots", file: (n, name) => `narrow-${name}.webp`, pages: ["home", "study", "progress"], viewport: { width: 360, height: 640 }, scale: 1.5, mobile: true, type: "webp" },
@@ -86,25 +90,61 @@ const stillFilm = async (poster) => {
   }
 };
 
-// The reader: al-Mabadi's terms passed with 8 to 10 out of 10.
+// The reader: al-Mabadi's terms, every lesson of the Indian path's levels 1 and 2, al-Kafiya 1–19 and al-Shafiya 1–6
+// passed with 8 to 10 out of 10.
 const data = readFileSync(`${dist}/en/study-data.js`, "utf8");
 const vars = JSON.parse(data.slice(data.indexOf("{"), data.indexOf("};") + 1));
 const terms = vars.path.filter((p) => !p.t && p.q !== undefined).map((p) => p.s);
-const scores = Object.fromEntries(terms.map((s, i) => [s, i % 5 === 0 ? 8 : i % 3 === 0 ? 9 : 10]));
-const reader = ([scores, visited]) => {
+const curriculum = JSON.parse(readFileSync(`${root}packages/content/curriculum.json`, "utf8"));
+const indian = curriculum.paths.find((p) => p.id === "indian");
+const lessonsOf = (id, upTo = Infinity) => Object.values(vars.tracks).find((t) => t.id === id).l.slice(0, upTo).map((p) => p.s);
+const passed = [
+  ...terms,
+  ...indian.levels.filter((l) => l.n < 3).flatMap((l) => [...(l.sarf ?? []), ...(l.nahw ?? [])]).flatMap((id) => lessonsOf(id)),
+  ...lessonsOf("kafiya", 19),
+  ...lessonsOf("shafiya", 6),
+];
+const scores = Object.fromEntries(passed.map((s, i) => [s, i % 5 === 0 ? 8 : i % 3 === 0 ? 9 : 10]));
+
+// The account: signed in with Google, full access until next year from The Mantiqi's licences (one subscription for
+// both sites). The session is put where supabase-js keeps it (AUTH_STORAGE_KEY, "nahwi-auth"), and every request to
+// the project is answered by `supabase` below.
+const SUPABASE = readFileSync(`${root}apps/web/src/config/supabase-public.ts`, "utf8").match(/url: "([^"]+)"/)[1];
+const user = { id: "11111111-1111-1111-1111-111111111111", aud: "authenticated", role: "authenticated", email: "amina@example.org", app_metadata: { provider: "google" }, user_metadata: { full_name: "Amina", name: "Amina" }, created_at: "2026-10-01T12:00:00Z" };
+const session = () => ({ access_token: "screenshots", refresh_token: "screenshots", token_type: "bearer", expires_in: 3600, expires_at: Math.floor(Date.now() / 1000) + 3600, user });
+const licence = { starts_at: new Date(Date.now() - 60 * 86400e3).toISOString(), ends_at: new Date(Date.now() + 300 * 86400e3).toISOString(), manage_url: null, update_url: null };
+const supabase = async (route) => {
+  const req = route.request();
+  const json = (body) => route.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*", "access-control-allow-headers": "*" }, body: JSON.stringify(body) });
+  if (req.method() === "OPTIONS") return json({});
+  let sent = null;
+  try { sent = req.postDataJSON(); } catch {}
+  switch (new URL(req.url()).pathname) {
+    case "/auth/v1/user": return json(user);
+    case "/auth/v1/token": return json(session());
+    case "/rest/v1/rpc/merge_scores": return json(Object.entries(sent?.incoming ?? {}).map(([key, score]) => ({ key, score })));
+    case "/rest/v1/rpc/merge_visited": return json(sent?.incoming ?? []);
+    case "/rest/v1/profiles": return json([{ madrasa: "indian" }]);
+    case "/rest/v1/rpc/mantiqi_licences": return json([licence]);
+    case "/rest/v1/rpc/is_moderator": return json(false);
+    default: return json([]);
+  }
+};
+const reader = ([scores, visited, session]) => {
   try {
     if (localStorage.getItem("scores")) return;
+    localStorage.setItem("nahwi-auth", session);
     const day = (n) => {
       const d = new Date();
       d.setDate(d.getDate() + n);
       return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
     };
-    const slugs = JSON.parse(visited);
     localStorage.setItem("scores", scores);
     localStorage.setItem("visited", visited);
     localStorage.setItem("madrasa", "indian");
     // Five lessons due (from the last days), the others later.
-    localStorage.setItem("nahwi-review", JSON.stringify(Object.fromEntries(slugs.map((s, i) => [s, i < 5 ? { due: day(i - 5), n: 1 } : { due: day(1 + ((i * 3) % 20)), n: 2 + (i % 3) }]))));
+    const done = Object.keys(JSON.parse(scores));
+    localStorage.setItem("nahwi-review", JSON.stringify(Object.fromEntries(done.map((s, i) => [s, i < 5 ? { due: day(i - 5), n: 1 } : { due: day(1 + ((i * 3) % 20)), n: 2 + (i % 3) }]))));
     // A test or more on most days of the last month, today's goal met.
     const days = {};
     for (let k = 0; k < 30; k++) if (k % 4 !== 3) days[day(-k)] = 1 + (k % 3);
@@ -124,8 +164,9 @@ try {
   for (const set of SETS) {
     mkdirSync(`${root}${set.dir}`, { recursive: true });
     const ctx = await browser.newContext({ viewport: set.viewport, deviceScaleFactor: set.scale, isMobile: !!set.mobile, hasTouch: !!set.mobile, userAgent: UA[set.ua], colorScheme: "light", locale: "en-GB", reducedMotion: "reduce" });
-    await ctx.route((url) => !url.href.startsWith(SITE), (route) => route.abort());
-    await ctx.addInitScript(reader, [JSON.stringify(scores), JSON.stringify(terms)]);
+    await ctx.route((url) => !url.href.startsWith(SITE) && !url.href.startsWith(SUPABASE), (route) => route.abort());
+    await ctx.route(`${SUPABASE}/**`, supabase);
+    await ctx.addInitScript(reader, [JSON.stringify(scores), JSON.stringify(terms), JSON.stringify(session())]);
     const page = await ctx.newPage();
     // The first page marks the session as the app's (head-settings.js).
     await page.goto(`${SITE}/en/${set.source ? `?source=${set.source}` : ""}`, { waitUntil: "networkidle" });

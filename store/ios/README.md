@@ -218,7 +218,7 @@ the native bridge) and part 7 and 8 of `npm run check:payments` (buying through 
 | `www/` | `offline.html` and a fallback `index.html`; made by `scripts/make-assets.mjs` |
 | `scripts/make-assets.mjs` | writes `www/`; run it from the repository root after a change to the offline text |
 | `listing/<code>.md` | the App Store texts in the eight App Store languages (en, nl, ar, ur, tr, id, ru, fr; the App Store has no Persian): subtitle, promotional text, keywords, description with their lengths, the subscription paragraph for when the app sells, and the URLs |
-| `screenshots/` | the App Store screenshots: `iphone-*.jpg` (6.9", 1320×2868) and `ipad-*.jpg` (13", 2064×2752), seven each, made from the built site by `apps/web/scripts/make-screenshots.mjs` (`npm run build`, then `node apps/web/scripts/make-screenshots.mjs`, which also makes the Android and manifest shots) as a reader some weeks in, opened as in the app (`?source=ios`); made again on 20 December 2026 |
+| `screenshots/` | the App Store screenshots: `iphone-*.jpg` (6.9", 1320×2868) and `ipad-*.jpg` (13", 2064×2752), seven each, made from the built site by `apps/web/scripts/make-screenshots.mjs` (`npm run build`, then `node apps/web/scripts/make-screenshots.mjs`, which also makes the Android and manifest shots) as a reader some months in (on level 3 of the Indian path, signed in with full access), opened as in the app (`?source=ios`); the sixth is al-Kafiya's lesson 20 since 25 December 2026 (before, the glossary's al-masdar); made again on 25 December 2026 |
 
 `ios/App/App/public` and `ios/App/App/capacitor.config.json` are made by `npx cap sync ios` and are not in git.
 

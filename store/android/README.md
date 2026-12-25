@@ -17,7 +17,7 @@ website links to the app with Google's own badge under every page (`SITE.apps` i
 | Path | What |
 | --- | --- |
 | `listing/<code>.md` | the store listing in nine languages: title (max. 30), short description (max. 80), full description (max. 4,000), with their lengths |
-| `screenshots/phone-*.png` | seven phone screenshots, 1080×1920 (9:16), for "Phone screenshots" |
+| `screenshots/phone-*.png` | seven phone screenshots, 1080×1920 (9:16), for "Phone screenshots": home, study portal, a term of al-Mabadi, the conjugation tool, progress, al-Kafiya's lesson 20 (level 3; the glossary's al-masdar until 25 December 2026) and Ibn Malik |
 | `screenshots/tablet-*.png` | the same seven pages on a tablet, 1800×3200 (9:16), for the 7-inch and 10-inch tablet screenshots |
 | `screenshots/wide-*.png` | two 1280×720 shots, for "Chromebook" screenshots if wanted |
 | `feature-graphic.png` | the feature graphic, 1024×500: the icon, the name in Noto Kufi Arabic with النَّحْوِيّ, one line in Inter |
@@ -26,8 +26,9 @@ website links to the app with Google's own badge under every page (`SITE.apps` i
 All of it is in the house style "Atlas" (since 2 December 2026; `docs/redesign-atlas.md`, "Apps and icons"): the icon
 is the header's mark, an ink square with the letter in white, made with the site's other icons by
 `apps/web/scripts/make-icons.mjs`. The screenshots and the feature graphic are made from the built site with
-Playwright, as a reader some weeks in (al-Mabadi, the introduction, passed and the Indian path chosen; five lessons due
-for review), opened as in the app (`?source=android`), with the home page's film still on its first frame:
+Playwright, as a reader some months in on the Indian path (al-Mabadi and levels 1 and 2 passed, on level 3 at al-Kafiya's
+lesson 20; five lessons due for review; signed in, with full access, so the header shows the account's initial),
+opened as in the app (`?source=android`), with the home page's film still on its first frame:
 `node apps/web/scripts/make-screenshots.mjs` from the repository root after `npm run build` (it also makes the
 iPhone's and the manifest's). Google Play takes up to 8 MB an image, at 9:16 or 16:9. Make them again after a visible
 change.
