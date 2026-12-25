@@ -1,7 +1,9 @@
 // Buying full access in the iPhone app (components/AppStoreDialog.astro), through Apple's in-app purchase and
 // RevenueCat (store/ios). The reader signs in first, so the purchase is linked to the account: RevenueCat knows the
 // reader by the account's id, and its webhook (api/revenuecat.js) writes the same licence as a Paddle payment, which
-// then opens everything on the website and the other devices too. Loaded on first use, by lib/app-ios.ts.
+// then opens everything on the website and the other devices too. The Mantiqi's and The Nahwi's apps are in one
+// RevenueCat project (decisions 2026-12-25), so a subscription bought in either opens both sites. Loaded on first use,
+// by lib/app-ios.ts.
 import { supabase } from "./supabase-client";
 import { oauthSignIn, type Provider } from "./app-signin";
 import { IOS_APP } from "../config/app";
@@ -46,7 +48,7 @@ async function setup() {
   let offerings: Offerings | null = null;
 
   const say = (msg = "", kind: "error" | "ok" = "error") => { status.textContent = msg; status.dataset.kind = kind; status.hidden = !msg; };
-  const step = (name: "plan" | "signin") => {
+  const step = (name: "plan" | "signin" | "have") => {
     for (const el of dialog.querySelectorAll<HTMLElement>("[data-store-step]")) el.hidden = el.dataset.storeStep !== name;
   };
   const chosen = (): Plan => ((form.elements.namedItem("plan") as RadioNodeList).value === "monthly" ? "monthly" : "yearly");
@@ -117,6 +119,8 @@ async function setup() {
     if (!dialog.open) dialog.showModal();
     const { data } = await supabase.auth.getSession();
     if (!data.session) { step("signin"); return; }
+    // Full access already (bought on either site or in either app, a code, staff): nothing to buy, so not twice.
+    if (document.documentElement.dataset.access === "paid") { step("have"); return; }
     step("plan");
     if (!offerings) await loadPrices(data.session.user.id);
   };

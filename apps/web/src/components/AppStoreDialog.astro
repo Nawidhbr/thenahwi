@@ -4,6 +4,9 @@
  * [data-subscribe]): the same two plans as on the website, at Apple's price for the reader's country, with what Apple
  * asks a purchase window to show (the price and period, the renewal, how to cancel, the terms and the privacy policy)
  * and a button to restore purchases. Rendered once RevenueCat's key is set (config/app-store.ts); shown only in the app.
+ * One subscription opens The Mantiqi and The Nahwi, also when bought in either iPhone app (both apps are in one
+ * RevenueCat project, decisions 2026-12-25), so the panel says so, and a reader who has full access already (from
+ * either site or app, html[data-access="paid"]) is shown that instead of the plans, so as not to pay twice.
  */
 import { t } from "../i18n";
 import { APP_STORE_KEY } from "../config/app-store";
@@ -15,6 +18,7 @@ const ui = t(locale);
 const S = ui.subscribe;
 const A = ui.account;
 const X = ui.app.store;
+const P = ui.pricing.plans.full;
 const vars = {
   key: APP_STORE_KEY,
   texts: {
@@ -29,7 +33,7 @@ const vars = {
     <div class="sub-panel">
       <p class="kicker">{S.kicker}</p>
       <h2 id="store-title">{S.title}</h2>
-      <ul class="account-perks">{(S.perks as string[]).map((p) => <li>{p}</li>)}</ul>
+      <ul class="account-perks">{(S.perks as string[]).map((p) => <li>{p}</li>)}<li data-both-sites>{S.bothSites}</li></ul>
     </div>
     <div class="sub-main">
       <button type="button" class="sub-close" data-store-close aria-label={S.close}>
@@ -62,6 +66,11 @@ const vars = {
           <a href={`/${locale}/privacy/`}>{X.privacy}</a>
         </p>
       </form>
+
+      <div class="sub-step" data-store-step="have" hidden>
+        <p>{P.haveOpen}</p>
+        <a class="account-primary" href={`/${locale}/account/`}>{P.haveLink}</a>
+      </div>
 
       <div class="sub-step" data-store-step="signin" hidden>
         <h3 class="account-h">{S.signinTitle}</h3>

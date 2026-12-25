@@ -14,7 +14,7 @@ Learn sarf and nahw from the books of the madrasa one lesson at a time, with ful
 
 nahw,sarf,arabic,grammar,ajurrumiyya,alfiyya,kafiya,shafiya,izzi,tasrif,i'rab,madrasa,dars nizami
 
-## Description (2390/4000)
+## Description (2759/4000)
 
 The Nahwi teaches sarf and nahw, Arabic morphology and syntax, the way the madrasa teaches them: sarf first, then nahw, book after book, with the Arabic text beside you.
 
@@ -31,21 +31,14 @@ The Nahwi teaches sarf and nahw, Arabic morphology and syntax, the way the madra
 • No account needed to begin, and no advertisements; once installed, the lessons work offline.
 • One account for The Nahwi and its sister for classical logic, The Mantiqi.
 
+Full access, every path, book and level, is an auto-renewable subscription, monthly or yearly, paid through your Apple Account. It renews unless you cancel it at least 24 hours before the end of the period; manage or cancel it in Settings → your name → Subscriptions. The same subscription opens The Mantiqi, the sister app for classical logic, with the same account.
+
 Free for everyone: the encyclopedia and three preview lessons in every book. With a free account (a code by email, a password, Google or Apple) also the whole of al-Mabadi', and your progress on all your devices.
 
 Every explanation, test and translation is a draft until a qualified teacher of nahw and sarf has reviewed it, and each lesson says whether it has been reviewed.
 
 Terms of service: https://thenahwi.com/en/terms-of-service/
 Privacy: https://thenahwi.com/en/privacy/
-
-## Once the app sells: the subscription paragraph (267)
-
-Put it in the description just before "Free for everyone" when buying in the app is on (Apple asks for it, 3.1.2); the
-second sentence only with option A of `README.md` (one subscription for The Nahwi and The Mantiqi).
-
-Full access, every path, book and level, is an auto-renewable subscription, monthly or yearly, paid through your Apple Account. It renews unless you cancel it at least 24 hours before the end of the period; manage or cancel it in Settings → your name → Subscriptions.
-
-Option A only: The same subscription opens The Mantiqi, the sister app for classical logic, with the same account.
 
 ## URLs
 

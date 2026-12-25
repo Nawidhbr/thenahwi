@@ -314,6 +314,7 @@ const all = Object.fromEntries(terms.map((s) => [s, 10]));
   await page.waitForTimeout(800);
   ok("iPhone: the App Store window opens, not Paddle's", await page.locator("[data-store-dialog]").evaluate((d) => d.open) && !(await page.locator("[data-sub-dialog]").evaluate((d) => d.open).catch(() => false)));
   const store = await page.locator("[data-store-dialog]").innerText();
+  ok("iPhone: the window says one subscription opens both sites, in the apps too", /One subscription for/.test(store) && store.includes("The Mantiqi"), store.replace(/\n+/g, " | ").slice(0, 300));
   ok("iPhone: Apple's prices, the renewal terms and restore", store.includes("€239,99") && store.includes("€23,99") && /renews automatically/i.test(store) && /restore purchases/i.test(store), store.replace(/\n+/g, " | ").slice(0, 200));
   // The account page takes ?paid=1 out of the address once read, so the navigation itself is what counts.
   const went = [];
@@ -342,6 +343,20 @@ const all = Object.fromEntries(terms.map((s) => [s, 10]));
   const buy = calls.find((x) => x.plugin === "Purchases" && x.method === "purchasePackage");
   ok("iPhone: RevenueCat knows the reader by the account's id", conf?.options?.appUserID === user.id && /^appl_/.test(conf?.options?.apiKey || ""), JSON.stringify(conf?.options));
   ok("iPhone: the yearly package is bought", buy?.options?.aPackage?.packageType === "ANNUAL", JSON.stringify(buy?.options?.aPackage?.identifier));
+  await c.close();
+}
+// 9. iPhone app, a reader who has full access already (from either site or either app): nothing to buy, so not twice.
+{
+  const { c, page, errors } = await ctx({ signedIn: true, licence: "2027-12-31T00:00:00Z", scores: all, ios: true });
+  await page.goto(`${BASE}/en/study/?subscribe=yearly`);
+  await page.waitForFunction(() => "appStore" in document.documentElement.dataset, null, { timeout: 5000 }).catch(() => {});
+  await page.waitForTimeout(800);
+  const open = await page.locator("[data-store-dialog]").evaluate((d) => d.open).catch(() => false);
+  ok("iPhone, full access: the window says so and links to the account page", open && (await vis(page, '[data-store-step="have"]')) && /You have full access/.test(await page.locator("[data-store-dialog]").innerText()));
+  ok("iPhone, full access: no plans and no buy button", !(await vis(page, "[data-store-buy]")) && !(await vis(page, '[data-store-step="plan"]')));
+  const calls = await page.evaluate(() => window.__native || []).catch(() => []);
+  ok("iPhone, full access: RevenueCat is not asked to sell", !calls.some((x) => x.plugin === "Purchases" && /getOfferings|purchasePackage/.test(x.method)), calls.map((x) => `${x.plugin}.${x.method}`).join(", "));
+  ok("no script errors (iPhone, full access)", errors.length === 0, errors.join(" ; "));
   await c.close();
 }
 ok("every request to Supabase names The Nahwi's schema", schemaMisses.length === 0, schemaMisses.join(" ; "));

@@ -181,6 +181,9 @@ test("in the apps the terms leave out paying: no full access to buy, no Paddle, 
   await expect(terms).not.toContainText("Paddle", { useInnerText: true });
   await expect(terms).not.toContainText("refund", { useInnerText: true });
   await expect(page.locator('.crumbs a[href="/en/pricing/"]')).toBeHidden();
+  // The Android app sells nothing, so buying through Apple is left out there too.
+  await expect(page.locator("#buying-in-the-iphone-app")).toBeHidden();
+  await expect(page.locator("#buying-in-the-iphone-app + p")).toBeHidden();
   // What is free, and the rest of the terms, stay.
   await expect(page.locator("#free-access + p")).toContainText("three preview lessons", { useInnerText: true });
   await expect(page.locator("#questions-and-remarks")).toBeVisible();
@@ -191,11 +194,18 @@ test("in the apps the terms leave out paying: no full access to buy, no Paddle, 
   await expect(ios.locator("html")).toHaveAttribute("data-app", "ios");
   for (const id of paid) await expect(ios.locator(`#${id}`)).toBeHidden();
   await expect(ios.locator(".legal")).not.toContainText("Paddle", { useInnerText: true });
+  // Buying in the iPhone app (decisions 2026-12-25): Apple's renewal, cancelling and refunds, and both sites.
+  await expect(ios.locator("#buying-in-the-iphone-app")).toBeVisible();
+  const apple = ios.locator("#buying-in-the-iphone-app + p");
+  await expect(apple).toContainText("renews automatically");
+  await expect(apple).toContainText("Settings (your name → Subscriptions)");
+  await expect(apple).toContainText("reportaproblem.apple.com");
+  await expect(apple).toContainText("opens both sites");
   await ios.close();
   // On the website (a new tab, so no app in its session) every part is there.
   const web = await page.context().newPage();
   await web.goto("/en/terms-of-service/");
-  for (const id of paid) await expect(web.locator(`#${id}`)).toBeVisible();
+  for (const id of [...paid, "buying-in-the-iphone-app"]) await expect(web.locator(`#${id}`)).toBeVisible();
   await expect(web.locator("#payment + p")).toContainText("Paddle.com is the Merchant of Record");
   await expect(web.locator('.crumbs a[href="/en/pricing/"]')).toBeVisible();
   await web.close();

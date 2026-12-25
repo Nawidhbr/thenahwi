@@ -14,7 +14,7 @@ Sarf ve nahiv kitaplarını medresede olduğu gibi ders ders okuyun: harekeli Ar
 
 nahiv,sarf,arapça,dil bilgisi,emsile,bina,izzi,avamil,kafiye,elfiyye,tasrif,irab,medrese,nahw
 
-## Description (2241/4000)
+## Description (2621/4000)
 
 The Nahwi, sarf ve nahvi, yani Arapçanın kelime ve cümle ilmini, medresenin okuttuğu gibi öğretir: önce sarf, sonra nahiv; kitap kitap, Arapça metin hep yanınızda.
 
@@ -31,21 +31,14 @@ The Nahwi, sarf ve nahvi, yani Arapçanın kelime ve cümle ilmini, medresenin o
 • Başlamak için hesap gerekmez, reklam yoktur; yüklendikten sonra dersler internetsiz de çalışır.
 • The Nahwi ve klasik mantık için kardeşi The Mantiqi için tek hesap.
 
+Bütün yollara, kitaplara ve seviyelere tam erişim, aylık ya da yıllık, otomatik yenilenen bir aboneliktir ve Apple hesabınız üzerinden ödenir. Dönemin bitiminden en az 24 saat önce iptal etmediğiniz sürece yenilenir; Ayarlar → adınız → Abonelikler bölümünden yönetebilir ya da iptal edebilirsiniz. Aynı abonelik, aynı hesapla, mantık için kardeş uygulama The Mantiqi'yi de açar.
+
 Herkese ücretsiz: ansiklopedi ve her kitaptan üç deneme dersi. Ücretsiz bir hesapla (e-postayla gelen kod, şifre, Google veya Apple) Mebadi'nin tamamı da açılır ve ilerlemeniz bütün cihazlarınızda olur.
 
 Her açıklama, test ve tercüme, nahiv ve sarfta yetkin bir hoca gözden geçirene kadar taslaktır; her ders gözden geçirilip geçirilmediğini belirtir.
 
 Kullanım koşulları: https://thenahwi.com/tr/terms-of-service/
 Gizlilik: https://thenahwi.com/tr/privacy/
-
-## Once the app sells: the subscription paragraph (297)
-
-Put it in the description just before "Herkese ücretsiz" when buying in the app is on; the second sentence only with
-option A of `README.md`.
-
-Bütün yollara, kitaplara ve seviyelere tam erişim, aylık ya da yıllık, otomatik yenilenen bir aboneliktir ve Apple hesabınız üzerinden ödenir. Dönemin bitiminden en az 24 saat önce iptal etmediğiniz sürece yenilenir; Ayarlar → adınız → Abonelikler bölümünden yönetebilir ya da iptal edebilirsiniz.
-
-Option A only: Aynı abonelik, aynı hesapla, mantık için kardeş uygulama The Mantiqi'yi de açar.
 
 ## URLs
 

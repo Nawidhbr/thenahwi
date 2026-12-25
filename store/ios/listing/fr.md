@@ -14,7 +14,7 @@ Lisez les livres de sarf et de nahw leçon par leçon, avec l’arabe vocalisé,
 
 nahw,sarf,arabe,grammaire,conjugaison,ajurrumiyya,alfiyya,kafiya,tasrif,i'rab,madrasa,islam,syntaxe
 
-## Description (2625/4000)
+## Description (3039/4000)
 
 The Nahwi enseigne le sarf et le nahw, la morphologie et la syntaxe de l'arabe, comme la madrasa les enseigne : d'abord le sarf, puis le nahw, livre après livre, avec le texte arabe à côté.
 
@@ -31,21 +31,14 @@ The Nahwi enseigne le sarf et le nahw, la morphologie et la syntaxe de l'arabe, 
 • Sans compte pour commencer et sans publicité ; une fois l'application installée, les leçons fonctionnent hors ligne.
 • Un seul compte pour The Nahwi et The Mantiqi, son pendant pour la logique classique.
 
+L’accès complet à tous les cursus, livres et niveaux est un abonnement à renouvellement automatique, mensuel ou annuel, payé avec votre compte Apple. Il se renouvelle sauf résiliation au moins 24 heures avant la fin de la période ; vous le gérez ou le résiliez dans Réglages → votre nom → Abonnements. Le même abonnement ouvre aussi The Mantiqi, l’application sœur pour la logique classique, avec le même compte.
+
 Gratuit pour tous : l'encyclopédie et trois leçons d'essai dans chaque livre. Avec un compte gratuit (un code par e-mail, un mot de passe, Google ou Apple), aussi tout al-Mabadi', et votre progression sur tous vos appareils.
 
 Chaque explication, test et traduction reste un brouillon jusqu'à sa révision par un enseignant qualifié du nahw et du sarf, et chaque leçon indique si elle a été revue.
 
 Conditions d’utilisation : https://thenahwi.com/fr/terms-of-service/
 Confidentialité : https://thenahwi.com/fr/privacy/
-
-## Once the app sells: the subscription paragraph (301)
-
-Put it in the description just before « Gratuit pour tous » when buying in the app is on; the second sentence only with
-option A of `README.md`.
-
-L’accès complet à tous les cursus, livres et niveaux est un abonnement à renouvellement automatique, mensuel ou annuel, payé avec votre compte Apple. Il se renouvelle sauf résiliation au moins 24 heures avant la fin de la période ; vous le gérez ou le résiliez dans Réglages → votre nom → Abonnements.
-
-Option A only: Le même abonnement ouvre aussi The Mantiqi, l’application sœur pour la logique classique, avec le même compte.
 
 ## URLs
 

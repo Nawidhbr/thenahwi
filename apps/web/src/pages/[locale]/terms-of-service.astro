@@ -20,6 +20,9 @@ const anchors = (t("en").legal.terms.sections as string[][]).map(([h]) => h.toLo
 // (data-store-hide, styles/atlas/chrome.css: Android and iPhone; as The Mantiqi leaves out its refund part). The free
 // access stays. Tested in e2e/tools.spec.ts.
 const APP_HIDDEN = new Set(["full-access", "payment", "cancelling-and-refunds"]);
+// Buying through Apple (the iPhone app's own part, decisions 2026-12-25) stays on the website and in the iPhone app, and
+// is left out in the Android app, which sells nothing (data-android-hide, styles/atlas/chrome.css).
+const ANDROID_HIDDEN = new Set(["buying-in-the-iphone-app"]);
 ---
 
 <BaseLayout title={D.title} description={D.description} path="/terms-of-service/" locale={locale} bleed>
@@ -34,10 +37,11 @@ const APP_HIDDEN = new Set(["full-access", "payment", "cancelling-and-refunds"])
     <article class="legal">
       {(D.sections as string[][]).map(([h, body], i) => {
         const hide = APP_HIDDEN.has(anchors[i]) ? "" : undefined;
+        const android = ANDROID_HIDDEN.has(anchors[i]) ? "" : undefined;
         return (
           <>
-            <h2 id={anchors[i]} data-store-hide={hide}>{h}</h2>
-            <p data-store-hide={hide}>{fmt(body, vars)}</p>
+            <h2 id={anchors[i]} data-store-hide={hide} data-android-hide={android}>{h}</h2>
+            <p data-store-hide={hide} data-android-hide={android}>{fmt(body, vars)}</p>
           </>
         );
       })}

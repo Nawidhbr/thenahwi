@@ -14,7 +14,7 @@ Baca kitab-kitab nahwu dan sharaf pelajaran demi pelajaran, dengan teks Arab ber
 
 nahwu,sharaf,bahasa arab,jurumiyah,alfiyah,izzi,qathrun nada,tashrif,i'rab,kitab kuning,santri
 
-## Description (2590/4000)
+## Description (2996/4000)
 
 The Nahwi mengajarkan sharaf dan nahwu, ilmu bentuk kata dan susunan kalimat bahasa Arab, sebagaimana madrasah mengajarkannya: sharaf lebih dulu, lalu nahwu, kitab demi kitab, dengan teks Arab di samping Anda.
 
@@ -31,21 +31,14 @@ The Nahwi mengajarkan sharaf dan nahwu, ilmu bentuk kata dan susunan kalimat bah
 • Tanpa akun untuk memulai dan tanpa iklan; setelah dipasang, pelajaran tetap berjalan tanpa internet.
 • Satu akun untuk The Nahwi dan saudaranya untuk ilmu mantik, The Mantiqi.
 
+Akses penuh ke setiap jalur, kitab, dan tingkat adalah langganan yang diperpanjang otomatis, bulanan atau tahunan, dibayar melalui Akun Apple Anda. Langganan diperpanjang kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir; kelola atau batalkan di Pengaturan → nama Anda → Langganan. Langganan yang sama juga membuka The Mantiqi, aplikasi saudaranya untuk ilmu mantiq, dengan akun yang sama.
+
 Gratis untuk semua: ensiklopedia dan tiga pelajaran contoh di setiap kitab. Dengan akun gratis (kode lewat email, kata sandi, Google, atau Apple) juga seluruh al-Mabadi', dan kemajuan Anda di semua perangkat Anda.
 
 Setiap penjelasan, ujian, dan terjemahan masih berupa draf sampai ditinjau oleh guru nahwu dan sharaf yang berwenang, dan setiap pelajaran menyebutkan apakah sudah ditinjau.
 
 Ketentuan layanan: https://thenahwi.com/id/terms-of-service/
 Privasi: https://thenahwi.com/id/privacy/
-
-## Once the app sells: the subscription paragraph (296)
-
-Put it in the description just before "Gratis untuk semua" when buying in the app is on; the second sentence only with
-option A of `README.md`.
-
-Akses penuh ke setiap jalur, kitab, dan tingkat adalah langganan yang diperpanjang otomatis, bulanan atau tahunan, dibayar melalui Akun Apple Anda. Langganan diperpanjang kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir; kelola atau batalkan di Pengaturan → nama Anda → Langganan.
-
-Option A only: Langganan yang sama juga membuka The Mantiqi, aplikasi saudaranya untuk ilmu mantiq, dengan akun yang sama.
 
 ## URLs
 

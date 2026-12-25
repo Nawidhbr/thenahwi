@@ -255,7 +255,7 @@
     "comments": "Jika Anda menulis pertanyaan atau catatan di bawah sebuah pelajaran, akun Anda menyimpan pesan itu, nama yang Anda isi (atau bahwa Anda memilih menulis tanpa nama), pelajarannya, dan bahasanya. Seorang moderator membacanya sebelum diterbitkan; setelah diterbitkan, semua orang melihat pesan itu dengan nama yang Anda isi, atau sebagai “seorang santri”, tetapi tidak pernah alamat email Anda. Anda dapat menghapus pesan kapan saja, dan menghapus akun akan menghapus semuanya. Siapa pun dapat melaporkan pesan yang telah diterbitkan: laporan hanya menyimpan jumlah laporan pada pesan itu dan waktunya, tidak ada apa pun tentang pelapornya; browser Anda mengingat pesan mana yang Anda laporkan. Jika seorang moderator memblokir akun karena penyalahgunaan, akun itu dan waktu pemblokirannya disimpan sampai blokirnya dibuka atau akunnya dihapus.",
     "paymentsTitle": "Jika Anda membayar",
     "payments": "Akses penuh dijual oleh Paddle sebagai merchant of record, berdasarkan kebijakan privasi Paddle sendiri: Paddle mengelola detail pembayaran, alamat penagihan, dan tanda terima Anda, dan kami tidak pernah melihat nomor kartu Anda; di dasbor Paddle kami melihat apa yang dibutuhkan penjual, seperti alamat email, negara, dan pembayaran Anda. Untuk menampilkan harga bagi negara Anda, halaman harga dan jendela berlangganan memuat skrip Paddle dari server Paddle, yang melihat alamat IP Anda. Akun Anda hanya menyimpan apa yang diperlukan akses penuh: nomor langganan Anda, status dan tanggalnya, serta tautan Paddle untuk membatalkannya atau mengubah cara pembayaran. Jika Anda menghapus akun, data ini terhapus dari pihak kami; Paddle menyimpan catatan pembayarannya selama yang diwajibkan hukum.",
-    "appStore": "Di aplikasi iPhone, akses penuh dibeli melalui Apple. RevenueCat, yang mengurus pembelian ini untuk kami, menerima nomor akun Anda (id acak, bukan nama atau alamat Anda) dan apa yang Anda beli; Apple mengurus pembayarannya, dan kami tidak pernah melihat detail pembayaran Anda. Akun Anda menyimpan data yang sama seperti untuk langganan di situs web: nomornya, status dan tanggalnya, serta tautan Apple untuk mengelolanya.",
+    "appStore": "Di aplikasi iPhone, akses penuh dibeli melalui Apple. RevenueCat, yang mengurus pembelian ini untuk kami, menerima nomor akun Anda (id acak, bukan nama atau alamat Anda) dan apa yang Anda beli; Apple mengurus pembayarannya, dan kami tidak pernah melihat detail pembayaran Anda. Akun Anda menyimpan data yang sama seperti untuk langganan di situs web: nomornya, status dan tanggalnya, serta tautan Apple untuk mengelolanya. Aplikasi The Nahwi dan The Mantiqi berbagi satu akun RevenueCat, dan karena satu langganan membuka kedua situs, pembelian disimpan di The Mantiqi, seperti langganan yang dibeli di situs web.",
     "gifts": "Hadiah melalui tombol dukungan dibayar di halaman The Mantiqi sendiri di Stripe, yang dipakai bersama oleh kedua situs, berdasarkan kebijakan privasi Stripe; situs ini sendiri tidak menyimpan apa pun darinya."
   },
   "account": {
@@ -451,7 +451,7 @@
       ],
       [
         "Apakah akses penuh juga membuka The Mantiqi?",
-        "Ya. The Nahwi adalah situs dari The Mantiqi, yang mengajarkan mantiq, ilmu logika madrasah, dengan cara yang sama, dan satu langganan membuka kedua situs dengan akun yang sama: akses penuh yang dibeli di salah satu situs berlaku di keduanya."
+        "Ya. The Nahwi adalah situs dari The Mantiqi, yang mengajarkan mantiq, ilmu logika madrasah, dengan cara yang sama, dan satu langganan membuka kedua situs dengan akun yang sama: akses penuh yang dibeli di salah satu situs berlaku di keduanya. Hal ini juga berlaku di aplikasi iPhone: langganan yang dibeli di aplikasi The Nahwi atau di aplikasi The Mantiqi membuka keduanya."
       ]
     ],
     "terms": "Ketentuan layanan",
@@ -521,7 +521,7 @@
         ],
         [
           "Akun",
-          "Akun bersifat pilihan. Anda masuk dengan alamat email, dengan Google, atau dengan Apple. Jaga keamanan akses ke email Anda, karena email masuk membuka akun Anda. Anda dapat menghapus akun kapan saja di halaman akun. Satu akun berlaku untuk The Nahwi dan The Mantiqi, karena The Nahwi adalah situs dari The Mantiqi; menghapusnya di salah satu situs menghapusnya di keduanya."
+          "Akun bersifat pilihan. Anda masuk dengan alamat email (dengan kode atau kata sandi), dengan Google, atau dengan Apple. Jaga keamanan akses ke email Anda, karena email masuk membuka akun Anda. Anda dapat menghapus akun kapan saja di halaman akun. Satu akun berlaku untuk The Nahwi dan The Mantiqi, karena The Nahwi adalah situs dari The Mantiqi; menghapusnya di salah satu situs menghapusnya di keduanya."
         ],
         [
           "Akses gratis",
@@ -534,6 +534,10 @@
         [
           "Pembayaran",
           "Proses pemesanan kami dijalankan oleh penjual daring kami, Paddle.com. Paddle.com adalah Merchant of Record untuk semua pesanan kami. Paddle melayani semua pertanyaan pelanggan dan menangani pengembalian dan pengembalian dana. Harga sudah termasuk PPN atau pajak penjualan dan dapat berbeda per negara. Langganan diperpanjang pada akhir setiap periode sampai Anda membatalkannya. Akses penuh untuk kedua situs dijual melalui The Mantiqi, sehingga halaman pembayaran dan tanda terima Anda dari Paddle dapat menyebut nama The Mantiqi."
+        ],
+        [
+          "Membeli di aplikasi iPhone",
+          "Di aplikasi iPhone, akses penuh dibeli melalui Apple: Apple menagih Akun Apple Anda, dan langganan diperpanjang otomatis kecuali Anda membatalkannya paling lambat 24 jam sebelum periode berakhir. Anda mengelola atau membatalkannya di Pengaturan iPhone (nama Anda → Langganan), dan meminta pengembalian dana kepada Apple (reportaproblem.apple.com) menurut ketentuan Apple. Akses penuh yang dibeli di aplikasi juga berlaku di situs web jika Anda masuk dengan akun yang sama, dan sebaliknya. Hal ini juga berlaku untuk aplikasi iPhone The Mantiqi: langganan yang dibeli di salah satu aplikasi, milik The Nahwi atau The Mantiqi, membuka kedua situs, untuk akun yang sama."
         ],
         [
           "Pembatalan dan pengembalian dana",

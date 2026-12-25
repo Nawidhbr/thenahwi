@@ -142,14 +142,17 @@ access on one site has it on the other. How:
 - **The Nahwi's own webhook** (`api/paddle.js`, writing `nahwi.licences`) and `nahwi.licences` stay in place but take
   no new sales: **do not add `https://thenahwi.com/api/paddle/` as a notification destination in The Mantiqi's Paddle
   account**, or every subscription would be written twice and a hearts refill handled twice.
-- **The apps:** the Android app sells nothing (as before). The Nahwi's iPhone app sells nothing yet (`revenueCatKey`
-  empty). Before it sells, the owner chooses (`store/ios/README.md`, "Before selling in the iPhone app"): **A**, The
-  Nahwi's app as a second App Store app in The Mantiqi's RevenueCat project, whose webhook writes `public.licences`,
-  which The Nahwi reads already, so one subscription opens both sites in the apps too and no secret is needed here
-  (recommended); or **B**, a RevenueCat project of its own, whose webhook (`api/revenuecat.js` here) writes
-  `nahwi.licences`, which The Mantiqi does not read, with `REVENUECAT_WEBHOOK_AUTH` and `SUPABASE_SERVICE_ROLE_KEY`
-  back in this project's Vercel. Keep the "both sites" line out of the App Store window until A is chosen (it is only
-  in the web subscribe window, `subscribe.bothSites`).
+- **The apps:** the Android app sells nothing (as before). The iPhone app sells through Apple in **The Mantiqi's
+  RevenueCat project** (option A, chosen by the owner on 25 December 2026; decisions 2026-12-25; `store/ios/README.md`,
+  "Selling in the iPhone app"): `com.thenahwi.app` is a second App Store app there, with its own products
+  `com.thenahwi.full.monthly` (€12.00) and `com.thenahwi.full.yearly` (€119.99) attached to The Mantiqi's entitlement
+  `full` and offering `default`. The Mantiqi's webhook writes their events into `public.licences` like its own app's
+  (it keeps `com.themantiqi.full.*`, `com.thenahwi.full.*` and anything that unlocks `full`), which The Nahwi reads
+  already, so one subscription opens both sites in the apps too, whichever app sold it, and no secret is needed here.
+  The app starts selling once the key is in `IOS_APP.revenueCatKey` (`config/app.ts`; empty until then). The App Store
+  window carries the "both sites" line (`subscribe.bothSites`), as the web subscribe window does. Option B (a
+  RevenueCat project of The Nahwi's own, with `api/revenuecat.js` here writing `nahwi.licences`) was not chosen; that
+  webhook stays in the repository unused.
 
 ## Prices and Paddle
 
@@ -232,15 +235,17 @@ bridge is on the page (or with `?source=ios` for the session, to try it in a bro
   is revoked (Apple asks it of apps).
 - **Buying** (`lib/app-store.ts`, `components/AppStoreDialog.astro`; on once RevenueCat's public key is set,
   `config/app-store.ts`): every `[data-subscribe]` opens the App Store window instead of Paddle's. The reader signs in
-  first; RevenueCat is told the account's id (`appUserID`), shows Apple's price for the reader's country for the two
+  first (a reader who has full access already, from either site or either app, `html[data-access="paid"]`, is shown
+  "You have full access" and a link to the account page instead of the plans, so as not to pay twice; tested in
+  `npm run check:payments`); RevenueCat is told the account's id (`appUserID`), shows Apple's price for the reader's country for the two
   plans (two auto-renewing subscriptions in the group "Full access", `com.thenahwi.full.yearly` and
   `com.thenahwi.full.monthly`, both unlocking the entitlement `full`, in the offering `default` as the packages
   Annual and Monthly), and Apple takes the payment. The window shows what Apple
   asks (price and period, the renewal, how to cancel, the terms, Apple's EULA, the privacy policy) and "Restore
   purchases". After a purchase the account page waits for the licence, as after Paddle.
-- **The licence** comes from RevenueCat's webhook: with option A (above) The Mantiqi's, into `public.licences`; with
-  option B this repository's `api/revenuecat.js` (logic in `api/_revenuecat.js`, tested in
-  `test/revenuecat.test.js`): checked by its Authorization header (`REVENUECAT_WEBHOOK_AUTH`), it upserts `licences` by
+- **The licence** comes from The Mantiqi's RevenueCat webhook (option A, above), into `public.licences`, read here
+  through `nahwi.mantiqi_licences()`; it works as this repository's own copy, `api/revenuecat.js` (logic in
+  `api/_revenuecat.js`, tested in `test/revenuecat.test.js`, unused): checked by its Authorization header (`REVENUECAT_WEBHOOK_AUTH`), it upserts `licences` by
   `provider_id` `apple:<original transaction>`: a subscription stays open to the end of the period paid for plus
   `GRACE_DAYS`, to its end once cancelled, through Apple's grace period on a billing problem, and ends at once on a
   refund. `manage_url` is Apple's subscriptions page, so the
@@ -358,6 +363,14 @@ its reviewer (not that every lesson says whether it is reviewed), and the privac
 the iPhone apps of both sites. The support window claims no teacher while `TEACHER` is null. `test/legal-texts.test.ts`
 holds these in all nine languages.
 
+Since 25 December 2026 the terms have a part "Buying in the iPhone app" (`#buying-in-the-iphone-app`, after "Payment",
+as The Mantiqi's, without naming Paddle): Apple charges the Apple Account, the subscription renews unless cancelled 24
+hours before the end of the period, it is managed and cancelled in the iPhone's Settings, refunds are asked of Apple
+under Apple's terms, and a subscription bought in either iPhone app opens both sites; it shows on the website and in
+the iPhone app and is left out in the Android app (`data-android-hide`). "Accounts" names every way to sign in (a code
+or a password, Google, Apple), the pricing page's question on The Mantiqi names the iPhone apps, and the privacy
+page's paragraph on RevenueCat (`privacy.appStore`, shown once the key is set) says that the two apps share The
+Mantiqi's RevenueCat account and that the purchase is kept with The Mantiqi; in all nine languages.
 Since 19 December 2026 the terms say that one subscription covers The Nahwi and The Mantiqi ("Full access") and that
 full access is sold through The Mantiqi, whose name Paddle's checkout and receipt may show ("Payment"); the pricing
 page asks and answers the same. Since 18 December 2026 (as The Mantiqi's terms since its commit 6ac4bb7) the terms say
@@ -371,8 +384,8 @@ parts of a translation in the order of the English. In the apps (`data-app`, And
 every part on paying outside the store, with `data-store-hide` as The Mantiqi leaves out its refund part: "Full
 access" (the subscription, buying for a class, lifetime access), "Payment" (Paddle) and "Cancelling and refunds", and
 the prices in the crumbs; "Free access" and the rest stay (`APP_HIDDEN`, tested in `e2e/tools.spec.ts`). When full
-access is sold in an app (Apple, or Google Play Billing), its terms get a part of their own there, as The Mantiqi's
-"Buying in the iPhone app".
+access is sold in an app, its terms get a part of their own there: "Buying in the iPhone app" since 25 December 2026
+(above); Google Play Billing has none, since the Android app sells nothing.
 
 `/<locale>/delete-account/` (`deleteAccount` in the UI dictionaries, in all nine languages; as The Mantiqi's, its
 commit 722e6c5) says step by step how to delete an account, on the website and in the apps for Android (Google Play)

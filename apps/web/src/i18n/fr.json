@@ -255,7 +255,7 @@
     "comments": "Si vous écrivez une question ou une remarque sous une leçon, votre compte conserve le message, le nom que vous donnez (ou votre choix d'écrire sans nom), la leçon et la langue. Un modérateur le lit avant sa publication ; une fois publié, tout le monde voit le message avec le nom que vous avez donné, ou comme « un apprenant », mais jamais votre adresse e-mail. Vous pouvez supprimer un message à tout moment, et la suppression de votre compte les supprime tous. Chacun peut signaler un message publié : un signalement ne conserve qu'un compteur sur le message et l'heure, rien sur la personne qui l'a signalé ; votre navigateur retient les messages que vous avez signalés. Si un modérateur bloque un compte pour abus, le compte et la date du blocage sont conservés jusqu'à ce qu'il soit débloqué ou supprimé.",
     "paymentsTitle": "Si vous payez",
     "payments": "L'accès complet est vendu par Paddle, le revendeur officiel (merchant of record), selon la politique de confidentialité de Paddle : Paddle traite vos données de paiement, votre adresse de facturation et vos reçus, et nous ne voyons jamais votre numéro de carte ; dans le tableau de bord de Paddle, nous voyons ce dont un vendeur a besoin, comme votre adresse e-mail, votre pays et vos paiements. Pour afficher le prix de votre pays, la page des tarifs et la fenêtre d'abonnement chargent le script de Paddle depuis les serveurs de Paddle, qui voient votre adresse IP. Votre compte ne conserve que ce dont l'accès complet a besoin : le numéro de votre abonnement, son statut et ses dates, et les liens de Paddle pour le résilier ou changer de moyen de paiement. Supprimer votre compte efface ces données de notre côté ; Paddle conserve ses relevés de paiement aussi longtemps que la loi l'exige.",
-    "appStore": "Dans l'application iPhone, l'accès complet s'achète par Apple. RevenueCat, qui gère ces achats pour nous, reçoit le numéro de votre compte (un identifiant aléatoire, ni votre nom ni votre adresse) et ce que vous avez acheté ; Apple traite le paiement, et nous ne voyons jamais vos données de paiement. Votre compte conserve la même chose que pour un abonnement sur le site : son numéro, son statut et ses dates, et le lien d'Apple pour le gérer.",
+    "appStore": "Dans l'application iPhone, l'accès complet s'achète par Apple. RevenueCat, qui gère ces achats pour nous, reçoit le numéro de votre compte (un identifiant aléatoire, ni votre nom ni votre adresse) et ce que vous avez acheté ; Apple traite le paiement, et nous ne voyons jamais vos données de paiement. Votre compte conserve la même chose que pour un abonnement sur le site : son numéro, son statut et ses dates, et le lien d'Apple pour le gérer. Les apps de The Nahwi et de The Mantiqi partagent un même compte RevenueCat, et comme un seul abonnement ouvre les deux sites, l'achat est conservé chez The Mantiqi, comme un abonnement acheté sur le site.",
     "gifts": "Un don par le bouton de soutien se paie sur la page de The Mantiqi chez Stripe, que les deux sites partagent, selon la politique de confidentialité de Stripe ; le site lui-même n'en conserve rien."
   },
   "account": {
@@ -451,7 +451,7 @@
       ],
       [
         "L'accès complet ouvre-t-il aussi The Mantiqi ?",
-        "Oui. The Nahwi est un site de The Mantiqi, qui enseigne de la même manière le mantiq, la logique de la madrasa, et un seul abonnement ouvre les deux sites avec le même compte : l'accès complet acheté sur l'un des sites vaut sur les deux."
+        "Oui. The Nahwi est un site de The Mantiqi, qui enseigne de la même manière le mantiq, la logique de la madrasa, et un seul abonnement ouvre les deux sites avec le même compte : l'accès complet acheté sur l'un des sites vaut sur les deux. Il en va de même dans les apps iPhone : un abonnement acheté dans l'app de The Nahwi ou dans celle de The Mantiqi ouvre les deux."
       ]
     ],
     "terms": "Conditions d'utilisation",
@@ -521,7 +521,7 @@
         ],
         [
           "Comptes",
-          "Un compte est facultatif. Vous vous connectez avec votre adresse e-mail, avec Google ou avec Apple. Protégez l'accès à votre messagerie, car un e-mail de connexion ouvre votre compte. Vous pouvez supprimer votre compte à tout moment sur la page de votre compte. Un seul compte vaut pour The Nahwi et pour The Mantiqi, dont The Nahwi est un site ; le supprimer sur l'un des deux sites le supprime sur les deux."
+          "Un compte est facultatif. Vous vous connectez avec votre adresse e-mail (avec un code ou un mot de passe), avec Google ou avec Apple. Protégez l'accès à votre messagerie, car un e-mail de connexion ouvre votre compte. Vous pouvez supprimer votre compte à tout moment sur la page de votre compte. Un seul compte vaut pour The Nahwi et pour The Mantiqi, dont The Nahwi est un site ; le supprimer sur l'un des deux sites le supprime sur les deux."
         ],
         [
           "Accès gratuit",
@@ -534,6 +534,10 @@
         [
           "Paiement",
           "Notre processus de commande est géré par notre revendeur en ligne Paddle.com. Paddle.com est le revendeur officiel (Merchant of Record) de toutes nos commandes. Paddle traite toutes les demandes du service client et gère les retours et les remboursements. Les prix incluent la TVA ou la taxe de vente éventuelle et peuvent varier selon le pays. Un abonnement se renouvelle à la fin de chaque période jusqu'à ce que vous le résiliiez. L'accès complet aux deux sites est vendu par l'intermédiaire de The Mantiqi ; la page de paiement et votre reçu de Paddle peuvent donc porter le nom de The Mantiqi."
+        ],
+        [
+          "Achat dans l'app iPhone",
+          "Dans l'app iPhone, l'accès complet s'achète par Apple : Apple débite votre compte Apple, et l'abonnement se renouvelle automatiquement sauf résiliation au moins 24 heures avant la fin de la période. Vous le gérez ou le résiliez dans les Réglages de votre iPhone (votre nom → Abonnements), et vous demandez un remboursement à Apple (reportaproblem.apple.com), selon les conditions d'Apple. L'accès complet acheté dans l'app vaut aussi sur le site lorsque vous vous connectez avec le même compte, et inversement. Il en va de même pour l'app iPhone de The Mantiqi : un abonnement acheté dans l'une ou l'autre app, celle de The Nahwi ou celle de The Mantiqi, ouvre les deux sites, pour le même compte."
         ],
         [
           "Résiliation et remboursements",

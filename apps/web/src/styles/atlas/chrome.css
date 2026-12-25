@@ -262,7 +262,8 @@
 html[data-app="android"] [data-support],
 html[data-app="android"] [data-subscribe],
 html[data-app="android"] [data-checkout],
-html[data-app="android"] [data-store-hide] { display: none !important; }
+html[data-app="android"] [data-store-hide],
+html[data-app="android"] [data-android-hide] { display: none !important; }
 /* In the iPhone app no gift, no Paddle (its checkout, the hearts refill) and no links to the prices or refunds pages:
    full access is bought through Apple there (lib/app-ios.ts), so the subscribe buttons stay. Parts made for the app
    only (data-ios-only) show there and nowhere else; data-not-ios hides their web counterpart. */

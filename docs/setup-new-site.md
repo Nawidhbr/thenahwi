@@ -31,7 +31,7 @@ Analytics → Enable).
 
 | Part | Off by | Turned on by |
 | --- | --- | --- |
-| The iPhone app's purchases | `revenueCatKey` empty in `config/app.ts`, until the owner chooses where they go (`store/ios/README.md`, "Before selling in the iPhone app") | step 11 |
+| The iPhone app's purchases | `IOS_APP.revenueCatKey` empty in `config/app.ts`, until The Nahwi's app is in The Mantiqi's RevenueCat project with its products (option A, chosen on 25 December 2026; `store/ios/README.md`, "Selling in the iPhone app") | step 11, with the key |
 | The iPhone app in the App Store, and its badge under every page | `appStoreId` empty in `config/app.ts`, `SITE.apps.appStore` null (the button says "coming soon") | step 11, after Apple's approval |
 | Revoking Apple's token when an account is deleted in the iPhone app | no `APPLE_SIGNIN_KEY_ID`/`APPLE_SIGNIN_KEY` in Vercel (`api/apple-revoke.js` answers 503, checked on 25 December 2026; the account is deleted all the same) | step 11 |
 | The teacher on the About page, reviews | `TEACHER = null` in `config/about.ts`; `reviews.json` empty | step 1 |
@@ -138,9 +138,9 @@ themselves once a part is on.
     the screenshots made again, and the revoking of Apple's token on deleting an account (`api/apple-revoke.js`, ported
     from The Mantiqi). **Still to do, by the owner** (`store/ios/README.md`, "Owner: build and submit"): build and upload
     in Xcode on the Mac, the app in App Store Connect (listing, App Privacy, age rating, screenshots, review note and demo
-    account), choose where the app's purchases go (option A, The Mantiqi's RevenueCat project, so that one
-    subscription opens both sites, or option B, a project of its own; "Before selling in the iPhone app") before the
-    first submission, and `APPLE_SIGNIN_KEY_ID` and `APPLE_SIGNIN_KEY` in Vercel (a Sign in with Apple key enabled for
+    account), the app's two subscriptions and its place in The Mantiqi's RevenueCat project (option A, chosen on 25
+    December 2026, so that one subscription opens both sites; "Selling in the iPhone app"), whose public key goes into
+    `IOS_APP.revenueCatKey` before the first submission, and `APPLE_SIGNIN_KEY_ID` and `APPLE_SIGNIN_KEY` in Vercel (a Sign in with Apple key enabled for
     `com.thenahwi.app`). After approval: `appStoreId` and `SITE.apps.appStore`. The app's icon and
     launch screen are made with the site's icons by `node apps/web/scripts/make-icons.mjs`; `node
     store/ios/scripts/make-assets.mjs` only writes the app's web files (`store/ios/www`). The App Store screenshots
