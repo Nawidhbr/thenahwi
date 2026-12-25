@@ -244,7 +244,7 @@
     "accountTitle": "Si vous vous connectez",
     "account": "Lorsque vous vous connectez, avec votre adresse e-mail ou avec Google, votre compte conserve votre adresse e-mail, les résultats de vos tests, les étapes que vous avez vues et le cursus de madrasa que vous avez choisi, afin que vous puissiez continuer sur un autre appareil. Si vous vous connectez avec Google, Google nous transmet aussi votre nom et l'adresse de votre photo de profil ; nous ne demandons rien de plus. Le compte est hébergé chez Supabase dans l'Union européenne (Francfort), qui garde aussi, pour la sécurité et pour une durée limitée, un journal des connexions (heure et adresse IP) ; les e-mails de connexion sont envoyés par Resend. Votre session est conservée dans le stockage local de votre navigateur, non dans un cookie. Sur la page de votre compte, vous pouvez télécharger tout ce qui est conservé à votre sujet, ou supprimer votre compte, ce qui l'efface aussitôt avec tout son contenu.",
     "accountShared": "Un seul compte pour les deux sites : The Nahwi est un site de The Mantiqi ({parentSite}), et les deux partagent leurs comptes. Un compte créé sur l'un des sites est le même compte sur l'autre, enregistré une seule fois dans le même projet Supabase ; ce que chaque site conserve pour lui (progression, cœurs et messages) reste séparé, et aucun des deux sites n'affiche ce qui appartient à l'autre. C'est pourquoi les e-mails de connexion et l'écran de connexion de Google portent le nom de The Mantiqi. L'accès complet fait exception : un seul abonnement couvre les deux sites et il est conservé chez The Mantiqi, quel que soit le site où il a été acheté ; The Nahwi lit donc chez The Mantiqi si votre compte a l'accès complet, jusqu'à quand, et les liens pour gérer votre abonnement. Supprimer votre compte sur l'un des deux sites le supprime sur les deux, avec tout ce qui est conservé pour lui sur les deux.",
-    "accountApple": "Si vous vous connectez avec Apple, l'écran de connexion d'Apple porte le nom de The Mantiqi, puisque les deux sites partagent leurs comptes. Sur ce site, Apple ne nous transmet que votre adresse e-mail, ou, si vous choisissez de la masquer, une adresse d'Apple qui vous fait suivre nos e-mails ; Apple ne transmet pas votre nom. Apple ne donne votre nom qu'à l'application iPhone de The Mantiqi, la première fois que vous vous y connectez, et le compte partagé le conserve ensuite.",
+    "accountApple": "Si vous vous connectez avec Apple, l'écran de connexion d'Apple porte le nom de The Mantiqi, puisque les deux sites partagent leurs comptes. Sur ce site, Apple ne nous transmet que votre adresse e-mail, ou, si vous choisissez de la masquer, une adresse d'Apple qui vous fait suivre nos e-mails ; Apple ne transmet pas votre nom. Apple ne donne votre nom qu'aux applications iPhone de The Nahwi et de The Mantiqi, la première fois que vous vous y connectez, et le compte partagé le conserve ensuite.",
     "deleteLink": "Comment supprimer votre compte étape par étape, et ce qui est supprimé ou conservé : {link}.",
     "deleteLinkText": "Supprimer votre compte",
     "accountPassword": "Si vous définissez un mot de passe, Supabase n'en conserve qu'une forme brouillée (un hachage), jamais le mot de passe lui-même ; nous ne pouvons pas le voir.",
@@ -447,7 +447,7 @@
       ],
       [
         "Le contenu est-il vérifié ?",
-        "Toutes les explications sont des brouillons jusqu'à leur relecture par un enseignant qualifié de grammaire arabe ; chaque leçon indique si elle a été relue."
+        "Toutes les explications sont des brouillons jusqu'à leur relecture par un enseignant qualifié de grammaire arabe ; une leçon relue porte le nom de son relecteur."
       ],
       [
         "L'accès complet ouvre-t-il aussi The Mantiqi ?",
@@ -499,7 +499,7 @@
     "link": "Soutenir",
     "kicker": "Soutenir The Nahwi",
     "title": "Aidez à garder la grammaire de la madrasa à portée de main",
-    "body": "The Nahwi est fait par une seule personne, avec un enseignant qui vérifie les leçons. L'encyclopédie reste gratuite pour tous ; votre soutien paie de nouveaux livres, des traductions et le temps de l'enseignant.",
+    "body": "The Nahwi est fait par une seule personne. L'encyclopédie reste gratuite pour tous ; votre soutien paie de nouveaux livres, des traductions et un enseignant qualifié pour relire les leçons.",
     "donateTitle": "Faire un don",
     "donateBody": "Le montant de votre choix, donné une fois, sur la page de The Mantiqi chez Stripe : The Nahwi est un site de The Mantiqi.",
     "donateCta": "Donner",
@@ -521,7 +521,7 @@
         ],
         [
           "Comptes",
-          "Un compte est facultatif. Vous vous connectez avec votre adresse e-mail ou avec Google. Protégez l'accès à votre messagerie, car un e-mail de connexion ouvre votre compte. Vous pouvez supprimer votre compte à tout moment sur la page de votre compte. Un seul compte vaut pour The Nahwi et pour The Mantiqi, dont The Nahwi est un site ; le supprimer sur l'un des deux sites le supprime sur les deux."
+          "Un compte est facultatif. Vous vous connectez avec votre adresse e-mail, avec Google ou avec Apple. Protégez l'accès à votre messagerie, car un e-mail de connexion ouvre votre compte. Vous pouvez supprimer votre compte à tout moment sur la page de votre compte. Un seul compte vaut pour The Nahwi et pour The Mantiqi, dont The Nahwi est un site ; le supprimer sur l'un des deux sites le supprime sur les deux."
         ],
         [
           "Accès gratuit",
@@ -529,7 +529,7 @@
         ],
         [
           "Accès complet",
-          "L'accès complet, un abonnement payant, ouvre chaque cursus, chaque livre et chaque niveau. Une madrasa ou un enseignant peut acheter un accès pour une classe. L'accès complet est un abonnement, mensuel ou annuel, qui se renouvelle jusqu'à ce que vous le résiliiez. Un accès à vie acheté avant le 25 novembre 2026 reste valable aussi longtemps que le site fonctionne ; nous ne pouvons pas garantir l'avenir, mais nous ferons de notre mieux pour faire vivre le site et vous accompagner. Un seul abonnement couvre The Nahwi et The Mantiqi, dont The Nahwi est un site : l'accès complet acheté sur l'un des sites ouvre les deux, pour le même compte."
+          "L'accès complet, un abonnement payant, ouvre chaque cursus, chaque livre et chaque niveau. Une madrasa ou un enseignant peut acheter un accès pour une classe. L'accès complet est un abonnement, mensuel ou annuel, qui se renouvelle jusqu'à ce que vous le résiliiez. Un accès à vie acheté sur The Mantiqi avant le 25 novembre 2026 reste valable aussi longtemps que le site fonctionne ; nous ne pouvons pas garantir l'avenir, mais nous ferons de notre mieux pour faire vivre le site et vous accompagner. Un seul abonnement couvre The Nahwi et The Mantiqi, dont The Nahwi est un site : l'accès complet acheté sur l'un des sites ouvre les deux, pour le même compte."
         ],
         [
           "Paiement",
@@ -541,7 +541,7 @@
         ],
         [
           "Le contenu",
-          "Les explications, traductions et tests sont écrits pour l'étude et sont des brouillons jusqu'à leur relecture par un enseignant qualifié ; chaque leçon indique si elle a été relue. Ils ne remplacent pas un enseignant. Les textes anciens sont donnés d'après des éditions du domaine public ; nos traductions, explications et tests appartiennent à The Nahwi. Vous pouvez les citer pour l'étude et l'enseignement en mentionnant le site, mais non copier les cours dans leur ensemble ni les proposer ailleurs."
+          "Les explications, traductions et tests sont écrits pour l'étude et sont des brouillons jusqu'à leur relecture par un enseignant qualifié ; une leçon relue porte le nom de son relecteur. Ils ne remplacent pas un enseignant. Les textes anciens sont donnés d'après des éditions du domaine public ; nos traductions, explications et tests appartiennent à The Nahwi. Vous pouvez les citer pour l'étude et l'enseignement en mentionnant le site, mais non copier les cours dans leur ensemble ni les proposer ailleurs."
         ],
         [
           "Questions et remarques",
@@ -575,7 +575,7 @@
         ],
         [
           "Résilier",
-          "Vous pouvez résilier un abonnement à tout moment, par le lien de votre reçu Paddle ou depuis la page de votre compte. Votre accès continue jusqu'à la fin de la période que vous avez payée ; le reste d'une période commencée n'est pas remboursé. Un achat à vie effectué avant le 25 novembre 2026 est remboursé par Paddle selon sa politique de remboursement ; l'accès complet prend alors fin."
+          "Vous pouvez résilier un abonnement à tout moment, par le lien de votre reçu Paddle ou depuis la page de votre compte. Votre accès continue jusqu'à la fin de la période que vous avez payée ; le reste d'une période commencée n'est pas remboursé. Un achat à vie effectué sur The Mantiqi avant le 25 novembre 2026 est remboursé par Paddle selon sa politique de remboursement ; l'accès complet prend alors fin."
         ],
         [
           "Comment demander",

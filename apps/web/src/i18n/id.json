@@ -244,7 +244,7 @@
     "accountTitle": "Jika Anda masuk",
     "account": "Saat Anda masuk, dengan alamat email atau dengan Google, akun Anda menyimpan alamat email Anda, nilai tes Anda, langkah yang telah Anda lihat dan jalur madrasah yang Anda pilih, agar Anda dapat melanjutkan di perangkat lain. Jika Anda masuk dengan Google, Google juga memberi kami nama Anda dan alamat foto profil Anda; kami tidak meminta lebih. Akun disimpan di Supabase di Uni Eropa (Frankfurt), yang juga menyimpan catatan masuk (waktu dan alamat IP) untuk keamanan selama waktu terbatas; email masuk dikirim melalui Resend. Sesi Anda disimpan di penyimpanan lokal browser, bukan di cookie. Di halaman akun Anda dapat mengunduh semua yang disimpan tentang Anda, atau menghapus akun Anda, yang menghapusnya beserta seluruh isinya seketika.",
     "accountShared": "Satu akun untuk kedua situs: The Nahwi adalah situs dari The Mantiqi ({parentSite}), dan keduanya berbagi akun. Akun yang dibuat di salah satu situs adalah akun yang sama di situs yang lain, disimpan sekali dalam proyek Supabase yang sama; apa yang disimpan tiap situs untuknya (kemajuan, hati, dan pesan) tetap terpisah, dan tidak ada situs yang menampilkan milik situs lainnya. Karena itu email untuk masuk dan layar masuk Google menyebut nama The Mantiqi. Pengecualiannya adalah akses penuh: satu langganan mencakup kedua situs dan disimpan di The Mantiqi, di situs mana pun ia dibeli, sehingga The Nahwi membaca dari The Mantiqi apakah akun Anda memiliki akses penuh, sampai kapan, dan tautan untuk mengelola langganan Anda. Menghapus akun Anda di salah satu situs menghapusnya di keduanya, beserta semua yang disimpan untuknya di keduanya.",
-    "accountApple": "Jika Anda masuk dengan Apple, layar masuk Apple menyebut nama The Mantiqi, karena kedua situs berbagi akun. Di situs ini Apple hanya memberi kami alamat email Anda, atau, jika Anda memilih menyembunyikannya, sebuah alamat Apple yang meneruskan email kami kepada Anda; nama Anda tidak diteruskan. Apple memberikan nama Anda hanya kepada aplikasi iPhone The Mantiqi, saat pertama kali Anda masuk di sana, lalu akun bersama menyimpannya.",
+    "accountApple": "Jika Anda masuk dengan Apple, layar masuk Apple menyebut nama The Mantiqi, karena kedua situs berbagi akun. Di situs ini Apple hanya memberi kami alamat email Anda, atau, jika Anda memilih menyembunyikannya, sebuah alamat Apple yang meneruskan email kami kepada Anda; nama Anda tidak diteruskan. Apple memberikan nama Anda hanya kepada aplikasi iPhone The Nahwi dan The Mantiqi, saat pertama kali Anda masuk di sana, lalu akun bersama menyimpannya.",
     "deleteLink": "Cara menghapus akun Anda langkah demi langkah, dan apa yang dihapus serta apa yang disimpan: {link}.",
     "deleteLinkText": "Hapus akun Anda",
     "accountPassword": "Jika Anda memilih kata sandi, Supabase hanya menyimpan bentuk acaknya (hash), tidak pernah kata sandinya sendiri; kami tidak dapat melihatnya.",
@@ -447,7 +447,7 @@
       ],
       [
         "Apakah isinya diperiksa?",
-        "Semua penjelasan masih berupa draf sampai diperiksa oleh seorang guru tata bahasa Arab yang berwenang; setiap pelajaran menyebutkan apakah sudah diperiksa."
+        "Semua penjelasan masih berupa draf sampai diperiksa oleh seorang guru tata bahasa Arab yang berwenang; pelajaran yang sudah diperiksa menyebutkan nama pemeriksanya."
       ],
       [
         "Apakah akses penuh juga membuka The Mantiqi?",
@@ -499,7 +499,7 @@
     "link": "Dukung",
     "kicker": "Dukung The Nahwi",
     "title": "Bantu agar tata bahasa madrasah tetap mudah dijangkau",
-    "body": "The Nahwi dibuat oleh satu orang, bersama seorang guru yang memeriksa pelajarannya. Ensiklopedia tetap gratis untuk semua orang; dukungan Anda membiayai kitab baru, terjemahan, dan waktu sang guru.",
+    "body": "The Nahwi dibuat oleh satu orang. Ensiklopedia tetap gratis untuk semua orang; dukungan Anda membiayai kitab baru, terjemahan, dan seorang guru yang berwenang untuk memeriksa pelajarannya.",
     "donateTitle": "Berikan donasi",
     "donateBody": "Berapa pun jumlah yang Anda pilih, sekali, di halaman The Mantiqi di Stripe: The Nahwi adalah situs dari The Mantiqi.",
     "donateCta": "Berdonasi",
@@ -521,7 +521,7 @@
         ],
         [
           "Akun",
-          "Akun bersifat pilihan. Anda masuk dengan alamat email atau dengan Google. Jaga keamanan akses ke email Anda, karena email masuk membuka akun Anda. Anda dapat menghapus akun kapan saja di halaman akun. Satu akun berlaku untuk The Nahwi dan The Mantiqi, karena The Nahwi adalah situs dari The Mantiqi; menghapusnya di salah satu situs menghapusnya di keduanya."
+          "Akun bersifat pilihan. Anda masuk dengan alamat email, dengan Google, atau dengan Apple. Jaga keamanan akses ke email Anda, karena email masuk membuka akun Anda. Anda dapat menghapus akun kapan saja di halaman akun. Satu akun berlaku untuk The Nahwi dan The Mantiqi, karena The Nahwi adalah situs dari The Mantiqi; menghapusnya di salah satu situs menghapusnya di keduanya."
         ],
         [
           "Akses gratis",
@@ -529,7 +529,7 @@
         ],
         [
           "Akses penuh",
-          "Akses penuh, yaitu langganan berbayar, membuka setiap jalur, kitab, dan tingkat. Sebuah madrasah atau guru dapat membeli akses untuk satu kelas. Akses penuh adalah langganan, bulanan atau tahunan, yang diperpanjang sampai Anda membatalkannya. Akses seumur hidup yang dibeli sebelum 25 November 2026 tetap berlaku selama situs ini berjalan; kami tidak dapat menjamin masa depan, tetapi kami akan berusaha sebaik mungkin menjaga situs tetap berjalan dan mendukung Anda. Satu langganan mencakup The Nahwi dan The Mantiqi, yang menaungi The Nahwi: akses penuh yang dibeli di salah satu situs membuka keduanya, untuk akun yang sama."
+          "Akses penuh, yaitu langganan berbayar, membuka setiap jalur, kitab, dan tingkat. Sebuah madrasah atau guru dapat membeli akses untuk satu kelas. Akses penuh adalah langganan, bulanan atau tahunan, yang diperpanjang sampai Anda membatalkannya. Akses seumur hidup yang dibeli di The Mantiqi sebelum 25 November 2026 tetap berlaku selama situs ini berjalan; kami tidak dapat menjamin masa depan, tetapi kami akan berusaha sebaik mungkin menjaga situs tetap berjalan dan mendukung Anda. Satu langganan mencakup The Nahwi dan The Mantiqi, yang menaungi The Nahwi: akses penuh yang dibeli di salah satu situs membuka keduanya, untuk akun yang sama."
         ],
         [
           "Pembayaran",
@@ -541,7 +541,7 @@
         ],
         [
           "Isi",
-          "Penjelasan, terjemahan, dan tes ditulis untuk belajar dan masih berupa draf sampai diperiksa oleh seorang guru yang berwenang; setiap pelajaran menyebutkan apakah sudah diperiksa. Semua itu tidak menggantikan guru. Teks-teks lama disajikan dari cetakan berdomain publik; terjemahan, penjelasan, dan tes kami adalah milik The Nahwi. Anda boleh mengutipnya untuk belajar dan mengajar dengan menyebut situs ini, tetapi tidak boleh menyalin kursusnya secara utuh atau menawarkannya di tempat lain."
+          "Penjelasan, terjemahan, dan tes ditulis untuk belajar dan masih berupa draf sampai diperiksa oleh seorang guru yang berwenang; pelajaran yang sudah diperiksa menyebutkan nama pemeriksanya. Semua itu tidak menggantikan guru. Teks-teks lama disajikan dari cetakan berdomain publik; terjemahan, penjelasan, dan tes kami adalah milik The Nahwi. Anda boleh mengutipnya untuk belajar dan mengajar dengan menyebut situs ini, tetapi tidak boleh menyalin kursusnya secara utuh atau menawarkannya di tempat lain."
         ],
         [
           "Pertanyaan dan catatan",
@@ -575,7 +575,7 @@
         ],
         [
           "Pembatalan",
-          "Anda dapat membatalkan langganan kapan saja, melalui tautan di tanda terima dari Paddle atau dari halaman akun Anda. Akses Anda berlanjut sampai akhir periode yang telah dibayar; sisa periode yang sudah berjalan tidak dikembalikan. Pembelian seumur hidup sebelum 25 November 2026 dikembalikan dananya oleh Paddle sesuai kebijakan pengembaliannya; akses penuh lalu berakhir."
+          "Anda dapat membatalkan langganan kapan saja, melalui tautan di tanda terima dari Paddle atau dari halaman akun Anda. Akses Anda berlanjut sampai akhir periode yang telah dibayar; sisa periode yang sudah berjalan tidak dikembalikan. Pembelian seumur hidup di The Mantiqi sebelum 25 November 2026 dikembalikan dananya oleh Paddle sesuai kebijakan pengembaliannya; akses penuh lalu berakhir."
         ],
         [
           "Cara mengajukan",

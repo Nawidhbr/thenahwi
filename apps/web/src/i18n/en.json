@@ -244,7 +244,7 @@
     "accountTitle": "If you sign in",
     "account": "When you sign in, with your email address or with Google, your account keeps your email address, the scores of your tests, the steps you have seen and the madrasa path you chose, so that you can continue on another device. If you sign in with Google, Google also gives us your name and the address of your profile picture; we ask for nothing more. The account is stored with Supabase in the European Union (Frankfurt), which also keeps a log of sign-ins (time and IP address) for security for a limited time; the sign-in mails are sent through Resend. Your session is kept in your browser's local storage, not in a cookie. On your account page you can download everything stored about you, or delete your account, which removes it and everything in it at once.",
     "accountShared": "One account for both sites: The Nahwi is a site of The Mantiqi ({parentSite}), and the two share their accounts. An account made on either site is the same account on the other, stored once in the same Supabase project; what each site keeps for it (progress, hearts and messages) is kept apart, and neither site shows the other's. That is why the sign-in mails and Google's sign-in screen name The Mantiqi. Full access is the exception: one subscription covers both sites and is kept with The Mantiqi, whichever site it was bought on, so The Nahwi reads from The Mantiqi whether your account has full access, until when, and the links to manage your subscription. Deleting your account on either site deletes it on both, with everything kept for it on both.",
-    "accountApple": "If you sign in with Apple, Apple's sign-in screen names The Mantiqi, since the two sites share their accounts. On this website Apple gives us only your email address, or, if you choose to hide it, an address of Apple's that forwards our mails to you; it does not pass on your name. Apple gives your name only to The Mantiqi's iPhone app, the first time you sign in there, and the shared account then keeps it.",
+    "accountApple": "If you sign in with Apple, Apple's sign-in screen names The Mantiqi, since the two sites share their accounts. On this website Apple gives us only your email address, or, if you choose to hide it, an address of Apple's that forwards our mails to you; it does not pass on your name. Apple gives your name only to the iPhone apps of The Nahwi and The Mantiqi, the first time you sign in there, and the shared account then keeps it.",
     "deleteLink": "How to delete your account, step by step, and what is deleted and kept: {link}.",
     "deleteLinkText": "Delete your account",
     "accountPassword": "If you set a password, Supabase keeps only a scrambled form of it (a hash), never the password itself; we cannot see it.",
@@ -447,7 +447,7 @@
       ],
       [
         "Is the content checked?",
-        "All explanations are drafts until reviewed by a qualified teacher of Arabic grammar; each lesson says whether it has been reviewed."
+        "All explanations are drafts until reviewed by a qualified teacher of Arabic grammar; a lesson that has been reviewed names its reviewer."
       ],
       [
         "Does full access also open The Mantiqi?",
@@ -499,7 +499,7 @@
     "link": "Support",
     "kicker": "Support The Nahwi",
     "title": "Help keep the grammar of the madrasa within reach",
-    "body": "The Nahwi is made by one person, with a teacher who checks the lessons. The encyclopedia stays free for everyone; your support pays for new books, translations and the teacher's time.",
+    "body": "The Nahwi is made by one person. The encyclopedia stays free for everyone; your support pays for new books, translations and a qualified teacher to review the lessons.",
     "donateTitle": "Give a gift",
     "donateBody": "Any amount you choose, given once, on The Mantiqi's page at Stripe: The Nahwi is a site of The Mantiqi.",
     "donateCta": "Give",
@@ -521,7 +521,7 @@
         ],
         [
           "Accounts",
-          "An account is optional. You sign in with your email address or with Google. Keep access to your email account safe, since a sign-in mail opens your account. You can delete your account at any time on your account page. One account serves both The Nahwi and The Mantiqi, of which The Nahwi is a site; deleting it on either site deletes it on both."
+          "An account is optional. You sign in with your email address, with Google or with Apple. Keep access to your email account safe, since a sign-in mail opens your account. You can delete your account at any time on your account page. One account serves both The Nahwi and The Mantiqi, of which The Nahwi is a site; deleting it on either site deletes it on both."
         ],
         [
           "Free access",
@@ -529,7 +529,7 @@
         ],
         [
           "Full access",
-          "Full access, a paid subscription, opens every path, book and level. A madrasa or teacher can buy access for a class. Full access is a subscription, monthly or yearly, which renews until you cancel it. Lifetime access bought before 25 November 2026 stays valid for as long as the site runs; we cannot guarantee the future, but we will do our best to keep the site going and to support you. One subscription covers The Nahwi and The Mantiqi, of which The Nahwi is a site: full access bought on either site opens both, for the same account."
+          "Full access, a paid subscription, opens every path, book and level. A madrasa or teacher can buy access for a class. Full access is a subscription, monthly or yearly, which renews until you cancel it. Lifetime access bought on The Mantiqi before 25 November 2026 stays valid for as long as the site runs; we cannot guarantee the future, but we will do our best to keep the site going and to support you. One subscription covers The Nahwi and The Mantiqi, of which The Nahwi is a site: full access bought on either site opens both, for the same account."
         ],
         [
           "Payment",
@@ -541,7 +541,7 @@
         ],
         [
           "The content",
-          "The explanations, translations and tests are written for study and are drafts until reviewed by a qualified teacher; each lesson says whether it has been reviewed. They do not replace a teacher. The old texts are given from public-domain prints; our translations, explanations and tests belong to The Nahwi. You may quote them for study and teaching with a reference to the site, but not copy the courses as a whole or offer them elsewhere."
+          "The explanations, translations and tests are written for study and are drafts until reviewed by a qualified teacher; a lesson that has been reviewed names its reviewer. They do not replace a teacher. The old texts are given from public-domain prints; our translations, explanations and tests belong to The Nahwi. You may quote them for study and teaching with a reference to the site, but not copy the courses as a whole or offer them elsewhere."
         ],
         [
           "Questions and remarks",
@@ -575,7 +575,7 @@
         ],
         [
           "Cancelling",
-          "You can cancel a subscription at any time, from the link in your receipt from Paddle or from your account page. Your access continues until the end of the period you have paid for; the rest of a period that has begun is not refunded. A lifetime purchase made before 25 November 2026 is refunded by Paddle under its refund policy; full access then ends."
+          "You can cancel a subscription at any time, from the link in your receipt from Paddle or from your account page. Your access continues until the end of the period you have paid for; the rest of a period that has begun is not refunded. A lifetime purchase made on The Mantiqi before 25 November 2026 is refunded by Paddle under its refund policy; full access then ends."
         ],
         [
           "How to ask",

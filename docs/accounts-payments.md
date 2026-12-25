@@ -351,6 +351,13 @@ gift link that gifts are paid on Stripe's page (`privacy.gifts`). What needs an 
 on: the part "If you sign in", and the sentence that an account keeps the hearts too (`privacy.heartsAccount`, after
 `privacy.hearts`; since 18 December 2026).
 
+Since 25 December 2026 (`LEGAL_UPDATED` in `config/about.ts`) the terms name all three ways to sign in (email,
+Google, Apple), the lifetime access they keep valid is The Mantiqi's (bought there before 25 November 2026; The Nahwi
+never sold it, and The Mantiqi's licences count here), the terms and the prices page say that a reviewed lesson names
+its reviewer (not that every lesson says whether it is reviewed), and the privacy page says that Apple gives the name to
+the iPhone apps of both sites. The support window claims no teacher while `TEACHER` is null. `test/legal-texts.test.ts`
+holds these in all nine languages.
+
 Since 19 December 2026 the terms say that one subscription covers The Nahwi and The Mantiqi ("Full access") and that
 full access is sold through The Mantiqi, whose name Paddle's checkout and receipt may show ("Payment"); the pricing
 page asks and answers the same. Since 18 December 2026 (as The Mantiqi's terms since its commit 6ac4bb7) the terms say
