@@ -1,5 +1,5 @@
 import { getBackground, getTabaqat, hasTabaqatEntry, tabaqatEntriesOf, tabaqatIn, TABAQAT_ORIGINAL, type BackgroundPerson, type TabaqatBook, type TabaqatBookIn, type TabaqatEntry } from "@nahwi/content";
-import { LIVE_LOCALES, RTL, t } from "../i18n";
+import { fmt, LIVE_LOCALES, RTL, t } from "../i18n";
 import { diedHijri, hijriCentury, honestDied, kbPath, lastPlace } from "./kb";
 
 /**
@@ -202,3 +202,45 @@ export const entryInList = (b: TabaqatBook, e: Pick<TabaqatEntry, "n" | "id">, l
   const s = sectionOf(b, e);
   return `${s ? sectionHref(locale, b, s.n) : kbPath.tabaqat(locale, b.id)}#e-${e.id}`;
 };
+
+/** The name an entry's page is titled by: as the print heads it on an Arabic page, else its name in the language. */
+export const entryTitleName = (e: Pick<TabaqatEntry, "name" | "heading">, locale: string) => (arabicAlone(locale) ? e.heading : e.name);
+
+const titleNames = new Map<string, Map<string, number>>();
+/** How many entries of all the ṭabaqāt books are titled by this name in a language (cached per language). */
+export function entriesNamed(name: string, locale: string): number {
+  let counts = titleNames.get(locale);
+  if (!counts) {
+    counts = new Map();
+    for (const b of tabaqatBooks(locale)) for (const e of b.entries) counts.set(entryTitleName(e, locale), (counts.get(entryTitleName(e, locale)) ?? 0) + 1);
+    titleNames.set(locale, counts);
+  }
+  return counts.get(name) ?? 0;
+}
+
+/**
+ * The search title of an entry's page: the name and the book ("<name> in Nuzhat al-alibbāʾ") when that fits in 65
+ * characters, else the name alone. A name alone that another entry has too (the same man in the other book, or a name
+ * the print gives twice) would give two pages one title, so then the name is cut at a word, with "…", for the book to
+ * fit, and `suffix` (the entry's number, for a name given twice in one book) follows it.
+ */
+export function entryPageTitle(withBook: (name: string) => string, name: string, shared: boolean, suffix = "", max = 65): string {
+  const full = withBook(name + suffix);
+  if (full.length <= max || !shared) return full.length <= max ? full : name + suffix;
+  const words = name.split(" ");
+  while (words.length > 1) {
+    words.pop();
+    const cut = withBook(`${words.join(" ").replace(/[,;:]$/, "")}…${suffix}`);
+    if (cut.length <= max) return cut;
+  }
+  return withBook(`${words[0]}…${suffix}`);
+}
+
+/** The search title of an entry's page in a language (pages/[locale]/tabaqat/[book]/[id].astro), unique among all entries. */
+export function entrySearchTitle(book: TabaqatBookIn, e: TabaqatEntry, locale: string): string {
+  const name = entryTitleName(e, locale);
+  const twice = book.entries.filter((x) => entryTitleName(x, locale) === name).length > 1;
+  const n = new Intl.NumberFormat(locale).format(e.n);
+  const suffix = twice ? ` (${fmt(t(locale).kb.tabaqat.entryN, { n })})` : "";
+  return entryPageTitle((x) => fmt(bookText(locale, book).entryTitle, { name: x }), name, entriesNamed(name, locale) > 1, suffix);
+}

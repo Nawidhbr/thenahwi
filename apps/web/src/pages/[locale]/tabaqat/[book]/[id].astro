@@ -7,7 +7,7 @@ import { dirOf, fmt, LIVE_LOCALES, t } from "../../../../i18n";
 import { placeName } from "../../../../lib/localize";
 import { kbPath, scholarPhoto, shortName } from "../../../../lib/kb";
 import { breadcrumbs, tabaqatChapter } from "../../../../lib/structured-data";
-import { arabicAlone, BOOK_PHOTO, bookText, ltrRun, entryDied, entryHref, entryInList, entryLocale, entryPerson, entryPlace, firstPage, scanHref, sectionHref, sectionOf, tabaqatBooks, tabaqatEntriesFor } from "../../../../lib/tabaqat";
+import { arabicAlone, BOOK_PHOTO, bookText, ltrRun, entryDied, entryHref, entryInList, entryLocale, entryPerson, entryPlace, entrySearchTitle, entryTitleName, firstPage, scanHref, sectionHref, sectionOf, tabaqatBooks, tabaqatEntriesFor } from "../../../../lib/tabaqat";
 
 import copyTextScript from "../../../../scripts/copy-text.js?url";
 /**
@@ -50,9 +50,10 @@ const path = kbPath.tabaqat(locale, book.id, e.id);
 const alone = arabicAlone(locale);
 const own = !!e.lang;
 // The title names the man and the book; a long name goes alone. An Arabic page names him as the print heads him.
-const name = alone ? e.heading : e.name;
-const withBook = fmt(B.entryTitle, { name });
-const title = withBook.length <= 65 ? withBook : name;
+// Two entries may not share a title: a name another entry has too keeps the book in the title (cut to fit), and a
+// name the print gives twice in one book adds the entry's number (`entryPageTitle`).
+const name = entryTitleName(e, locale);
+const title = entrySearchTitle(book, e, locale);
 const diedText = died ? fmt(T.diedIn, { died }) : "";
 const ed = book.edition;
 const description = alone

@@ -120,6 +120,12 @@ the app; Vercel's trailing-slash redirect leaves `/.well-known/` alone.
   markup the difference with what a reader without access sees could be taken for cloaking.
   `npm run check:payments` tests it.
 - The sitemap leaves out every page that is noindex or personal (the root redirect, offline, account, moderation, progress, completion and certificate pages, the term lessons and the hidden `/en/tools/`), and `scripts/check-site.mjs` fails a build with indexing on that lists a noindex page or one whose canonical is elsewhere.
+- Search titles of the ṭabaqāt's entries: "<name> in <book>" when it fits in 65 characters, else the name alone; a name
+  that another entry has too keeps the book, cut at a word with "…", and a name the print gives twice in one book adds
+  "(Entry <n>)" (`entrySearchTitle` in `lib/tabaqat.ts`, `test/tabaqat-titles.test.ts`; since 25 December 2026, when four
+  pairs of English entries shared a title). The check of one title per English page runs only in a build with
+  indexing on (every page is noindex without it), so `npm run check` does not see it: build with `INDEXING=on` and run
+  `scripts/check-site.mjs` before a change to titles.
 - Search titles: a scholar page adds the year of death in the reader's language ("al-Abharī (d. 663/1265)") when it fits, so that the Latin name alone is not the same title in every language; a lesson's description starts with the lesson's title, then the book, then the first sentence of the explanation, so that no two lessons share one. The glossary titles in Arabic, Urdu and Persian carry no Latin transliteration and follow what people type ("کلی کا معنی").
 - The sitemap gives a lastmod only where it is known (home and news: the newest news date). Untranslated pages put
   their canonical on the English page and stay out of the sitemap (`docs/i18n.md`).
