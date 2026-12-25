@@ -184,6 +184,18 @@ export function primerIn(p: Primer, code = "en"): Primer {
   };
 }
 
+/**
+ * Whether a primer, or one of its lessons, has our own translation in a language (i18n/<code>/primers/<id>.json):
+ * the book once its title and summary are translated, a lesson once its entry is there. English always. A page whose
+ * text is still the English one counts as English for search engines (apps/web/src/lib/translated.ts).
+ */
+export function hasPrimerTranslation(code: string, id: string, n?: number): boolean {
+  if (code === "en") return true;
+  const t = (primerI18n as unknown as Record<string, Record<string, PrimerTranslation>>)[code]?.[id];
+  if (!t) return false;
+  return n === undefined ? !!t.summary : !!t.lessons?.[String(n)]?.body;
+}
+
 /** The languages a primer's passages are translated into (i18n/<code>/primers/<id>.json `text`), offered beside the page's own. */
 export const TEXT_LANGUAGES = ["en", "id", "tr", "ur", "fa", "ar"] as const;
 

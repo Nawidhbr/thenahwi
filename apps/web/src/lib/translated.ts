@@ -1,4 +1,4 @@
-import { getBackground, getLibrary, getTabaqat, hasBackgroundTranslation, hasLibraryTranslation, hasTabaqatAppendix, hasTabaqatBookTexts, hasTabaqatEntry } from "@nahwi/content";
+import { getBackground, getLibrary, getPrimers, getTabaqat, hasBackgroundTranslation, hasPrimerTranslation, hasLibraryTranslation, hasTabaqatAppendix, hasTabaqatBookTexts, hasTabaqatEntry } from "@nahwi/content";
 
 /**
  * Whether a page exists in its own language, or still shows the English text (the knowledge base is translated later).
@@ -9,6 +9,10 @@ import { getBackground, getLibrary, getTabaqat, hasBackgroundTranslation, hasLib
 const KB = /^\/(nahw|curricula|books|scholars|news|updates|glossary|tabaqat)\//;
 export function isTranslated(locale: string, path: string): boolean {
   if (locale === "en") return true;
+  // A book of the study portal and its lessons are translated book by book, after the interface (docs/i18n.md): until
+  // a lesson's translation is there, its page shows the English lesson, and counts as English.
+  const study = path.match(/^\/study\/([^/]+)\/(?:(\d+)\/)?$/);
+  if (study && getPrimers().some((p) => p.id === study[1])) return hasPrimerTranslation(locale, study[1], study[2] ? Number(study[2]) : undefined);
   if (path !== "/" && !KB.test(path)) return true; // the study portal, about, privacy: translated with the interface
   const parts = path.split("/").filter(Boolean);
   // The generations of the grammarians gather every scholar, like the scholars page.
