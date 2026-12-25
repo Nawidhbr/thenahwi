@@ -149,7 +149,7 @@ access on one site has it on the other. How:
   `full` and offering `default`. The Mantiqi's webhook writes their events into `public.licences` like its own app's
   (it keeps `com.themantiqi.full.*`, `com.thenahwi.full.*` and anything that unlocks `full`), which The Nahwi reads
   already, so one subscription opens both sites in the apps too, whichever app sold it, and no secret is needed here.
-  The app starts selling once the key is in `IOS_APP.revenueCatKey` (`config/app.ts`; empty until then). The App Store
+  The app sells since its key went into `IOS_APP.revenueCatKey` (`config/app.ts`, 25 December 2026). The App Store
   window carries the "both sites" line (`subscribe.bothSites`), as the web subscribe window does. Option B (a
   RevenueCat project of The Nahwi's own, with `api/revenuecat.js` here writing `nahwi.licences`) was not chosen; that
   webhook stays in the repository unused.

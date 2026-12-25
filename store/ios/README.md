@@ -20,10 +20,10 @@ still answers 302 with `com.themantiqi.web`), and the redirect URL `thenahwi://a
 **Selling: option A, chosen on 25 December 2026** (decisions 2026-12-25; "Selling in the iPhone app" below): the app
 sells full access through Apple in The Mantiqi's RevenueCat project, so one subscription opens both sites, also when
 bought in either iPhone app. The code is in place (`lib/app-store.ts`, `components/AppStoreDialog.astro`, the
-pinned `@revenuecat/purchases-capacitor`) and The Mantiqi's webhook takes The Nahwi's products. The app starts selling
-once The Nahwi's public Apple SDK key from RevenueCat is in **`IOS_APP.revenueCatKey`** in `apps/web/src/config/app.ts`;
-until then it shows no subscribe button, no Paddle and no gift, and readers who have full access from the website keep
-it after signing in.
+pinned `@revenuecat/purchases-capacitor`) and The Mantiqi's webhook takes The Nahwi's products. The app sells
+since The Nahwi's public Apple SDK key from RevenueCat went into **`IOS_APP.revenueCatKey`** in
+`apps/web/src/config/app.ts` (25 December 2026; empty, it would show no subscribe button); it never shows Paddle or a
+gift, and readers who have full access from the website keep it after signing in.
 
 ## Owner: build and submit
 
@@ -65,7 +65,8 @@ site (the app opens the site, so no new build is needed for the key itself).
    (English (U.K.) primary, English (U.S.), Dutch, Arabic, Urdu, Turkish, Indonesian, Russian, French), App Privacy
    (the URL in every language, the data types below, published), Pricing and Availability (free, 174 countries, not
    China mainland), and version 1.0's texts in every language with the 1206×2622 iPhone shots (used for every size and
-   language) and the 13" iPad shots are done. Left: the build (step 3), choosing it under Build, the demo account and
+   language) and the 13" iPad shots are done. RevenueCat is set up and the key is in the code ("Selling in the iPhone app").
+   Left: the build (step 3), choosing it under Build, the demo account and
    the contact details under App Review Information, a review screenshot for each subscription, and Submit.
    - **App Information**: subtitle from `listing/en.md`; category **Education**, secondary **Reference**; content
      rights: "Yes, it contains third-party content, and I have the rights" (public-domain prints, licensed photos);
@@ -131,11 +132,16 @@ Owner's checklist:
    the In-App Purchase key that The Mantiqi's app uses (an In-App Purchase key belongs to the developer account, so the
    same .p8 with its Key ID and Issuer ID serves both apps). Products → add `com.thenahwi.full.monthly` and
    `com.thenahwi.full.yearly` for that app, attach both to the entitlement `full`, and add them to the packages Annual
-   and Monthly of the offering `default` (a package holds one product per app).
+   and Monthly of the offering `default` (a package holds one product per app). Done on 25 December 2026 (app
+   `appfc4905441b`).
 3. **The key**: RevenueCat → API keys → the new app's public Apple key (`appl_…`, public): give it to Claude for
    `IOS_APP.revenueCatKey`; with it the App Store window, the subscribe buttons and the privacy page's paragraph on
-   RevenueCat (`privacy.appStore`) appear in the app; add an entry to `config/updates.ts` then.
+   RevenueCat (`privacy.appStore`) appear in the app. Done on 25 December 2026; the entry in `config/updates.ts`
+   follows when the app is on the App Store (step 6 of "Owner: build and submit").
 4. **Nothing else** in The Mantiqi's RevenueCat project: its webhook already serves every app of the project.
+   Optional: RevenueCat → the app → "Apple Server Notification URL" → Reveal, and paste that address (it holds a
+   secret, so the owner copies it) into App Store Connect → App Information → App Store Server Notifications →
+   Production Server URL, so that renewals and refunds reach RevenueCat at once.
 5. **TestFlight, with a sandbox account** (Settings → App Store → Sandbox Account on the phone; TestFlight purchases
    are free): signed in with a free account, a locked lesson's full-access button opens the App Store window, which
    says that one subscription opens The Nahwi and The Mantiqi; buy the monthly plan; the account page waits and then

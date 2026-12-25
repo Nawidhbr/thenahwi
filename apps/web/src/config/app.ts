@@ -11,12 +11,12 @@ export const IOS_APP = {
   /**
    * RevenueCat's public Apple SDK key (appl_…) of The Nahwi's app, from The Mantiqi's RevenueCat project (option A,
    * decisions 2026-12-25: one subscription for both sites, also in the apps) → API keys → "The Nahwi (App Store)".
-   * Empty until that app and its products (com.thenahwi.full.monthly, com.thenahwi.full.yearly, in the entitlement
-   * "full" and the offering "default") are set up; until then the app sells nothing and hides every subscribe button
-   * (lib/app-ios.ts). REVENUECAT_IOS_KEY at build time sets it too (config/app-store.ts, which pages read; browser code
+   * Set on 25 December 2026, once that app and its products (com.thenahwi.full.monthly, com.thenahwi.full.yearly, in
+   * the entitlement "full" and the offering "default") were set up; empty, the app sells nothing and hides every
+   * subscribe button (lib/app-ios.ts). REVENUECAT_IOS_KEY at build time sets it too (config/app-store.ts, which pages read; browser code
    * never needs it). Never The Mantiqi's own key: each app has its own.
    */
-  revenueCatKey: "",
+  revenueCatKey: "appl_nIXDzMwdTtsLpLaddfzXBMexUfU",
   /** The entitlement in RevenueCat that both subscriptions (monthly and yearly) unlock: full access, The Mantiqi's. */
   entitlement: "full",
   /** The app's id in the App Store (the number in its apps.apple.com address), once it is there. */
