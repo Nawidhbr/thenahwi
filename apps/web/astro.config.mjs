@@ -2,6 +2,7 @@ import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import { SITE } from "./src/config/site.ts";
 import { isTranslated } from "./src/lib/translated.ts";
+import { getMatn } from "@nahwi/content";
 import { readFileSync } from "node:fs";
 
 // The date of the newest news item: the home page (its news strip) and the news page change with it.
@@ -14,6 +15,9 @@ const newsDate = (() => {
     return undefined;
   }
 })();
+
+// The text of al-Mabādiʾ (/<locale>/text/mabadi/) is noindex while it has no passages (pages/[locale]/text/mabadi.astro).
+const mabadiText = getMatn().sections.some((s) => s.segments.length > 0);
 
 const site = (process.env.SITE_URL ?? "https://thenahwi.com").replace(/\/+$/, "");
 
@@ -28,7 +32,7 @@ export default defineConfig({
       // The root only redirects to /en/; the offline page is a fallback; completion pages, certificates, the hidden tools (noindex), the progress page, the account page and the moderation page are personal; a term lesson (/terms/<slug>/) is noindex, its free glossary entry being the page for the word. None of them belongs in the sitemap.
       // Pages that still show the English text (see lib/translated.ts) are left out; their canonical is the English page.
       filter: (page) => {
-        if (page === `${site}/` || page.endsWith("/offline/") || page.endsWith("/account/") || page.endsWith("/moderate/") || page.endsWith("/study/progress/") || page.includes("/complete/") || page.includes("/certificate/") || page.includes("/tools/") || /\/[a-z]{2}\/terms\/[^/]+\/$/.test(new URL(page).pathname)) return false;
+        if (page === `${site}/` || page.endsWith("/offline/") || page.endsWith("/account/") || page.endsWith("/moderate/") || page.endsWith("/study/progress/") || page.includes("/complete/") || page.includes("/certificate/") || page.includes("/tools/") || (!mabadiText && page.endsWith("/text/mabadi/")) || /\/[a-z]{2}\/terms\/[^/]+\/$/.test(new URL(page).pathname)) return false;
         const m = new URL(page).pathname.match(/^\/([a-z]{2})(\/.*)$/);
         return !m || isTranslated(m[1], m[2]);
       },
