@@ -59,6 +59,14 @@ site (the app opens the site, so no new build is needed for the key itself).
 4. **App Store Connect → Apps → + → New App**: platform iOS, name **The Nahwi**, primary language **English (U.K.)**
    (as The Mantiqi), bundle ID **com.thenahwi.app** (in the list since the App ID exists), SKU **thenahwi-ios**, user
    access Full. Then fill in, as for The Mantiqi on 19 December 2026:
+
+   **Status on 25 December 2026**: the app exists (Apple ID 6852164346), and App Information (subtitle, Education +
+   Reference, content rights, age rating: the questionnaire came out at **4+**, not 13+), the nine localizations
+   (English (U.K.) primary, English (U.S.), Dutch, Arabic, Urdu, Turkish, Indonesian, Russian, French), App Privacy
+   (the URL in every language, the data types below, published), Pricing and Availability (free, 174 countries, not
+   China mainland), and version 1.0's texts in every language with the 1206×2622 iPhone shots (used for every size and
+   language) and the 13" iPad shots are done. Left: the build (step 3), choosing it under Build, the demo account and
+   the contact details under App Review Information, a review screenshot for each subscription, and Submit.
    - **App Information**: subtitle from `listing/en.md`; category **Education**, secondary **Reference**; content
      rights: "Yes, it contains third-party content, and I have the rights" (public-domain prints, licensed photos);
      age rating questionnaire: user-generated content **yes** (moderated before it appears, with reporting and
