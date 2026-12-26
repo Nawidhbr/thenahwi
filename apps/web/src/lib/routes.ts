@@ -33,8 +33,10 @@ export function offlinePages(locale = "en"): string[] {
     `/${locale}/books/`,
     `/${locale}/scholars/`,
     `/${locale}/scholars/generations/`,
-    // The ṭabaqāt: the overview and the Nuzha's page; the Bughya's long list and all entries are saved once read, like the scholars.
+    // The ṭabaqāt: the overview and the pages of al-Sīrāfī and the Nuzha; the Bughya's long list and all entries are
+    // saved once read, like the scholars.
     `/${locale}/tabaqat/`,
+    `/${locale}/tabaqat/akhbar/`,
     `/${locale}/tabaqat/nuzhat/`,
     `/${locale}/news/`,
     ...KB_BOOKS.map((b) => kbPath.book(locale, b.id)),

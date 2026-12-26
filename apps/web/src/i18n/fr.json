@@ -960,8 +960,8 @@
       "pathsLead": "{books} livres en {lessons} leçons : al-Mabâdi', l'introduction (niveau 0), puis niveau par niveau selon les cursus de trois traditions de madrasa.",
       "pathMeta": "{levels} niveaux · {books} livres",
       "tabaqatTitle": "Les tabaqat des grammairiens",
-      "tabaqatLead": "Deux histoires classiques des grammairiens, chacune en entier sur le site, notice par notice, dans l'arabe de sa première édition avec notre traduction anglaise.",
-      "tabaqatAll": "Les deux livres"
+      "tabaqatLead": "Trois histoires classiques des grammairiens, chacune en entier sur le site, notice par notice, dans l'arabe de sa première édition avec notre traduction anglaise.",
+      "tabaqatAll": "Les trois livres"
     },
     "curricula": {
       "title": "Cursus",
@@ -1055,8 +1055,11 @@
       },
       "generationsLink": "Les générations des grammairiens",
       "generationsLead": "Les mêmes savants par école et par génération, comme les anciens livres de tabaqât les présentent, et par siècle.",
+      "akhbarLink": "Les Akhbâr al-nahwiyyîn al-Basriyyîn, le livre entier",
+      "akhbarLead": "L'histoire des grammairiens basriens d'al-Sîrâfî, notice par notice, en arabe et en anglais, chacune reliée à la page de son savant.",
       "tabaqatLink": "La Nuzhat al-alibbâ', le livre entier",
       "tabaqatLead": "L'histoire des grammairiens d'Ibn al-Anbârî, notice par notice, en arabe et en anglais, chacune reliée à la page de son savant.",
+      "inAkhbar": "Akhbâr al-nahwiyyîn, notice {n}",
       "inNuzhat": "Nuzhat al-alibbâ', notice {n}",
       "inBughya": "Bughyat al-wu'ât, notice {n}",
       "bughyaLink": "La Bughyat al-wu'ât, le livre entier",
@@ -1240,6 +1243,8 @@
       "died": "m.",
       "undated": "Année de mort inconnue",
       "grammarianOne": "1 grammairien",
+      "akhbarShort": "Akhbâr {n}",
+      "akhbarLabel": "Sa notice dans les Akhbâr al-nahwiyyîn d'al-Sîrâfî (notice {n})",
       "nuzhatShort": "Nuzhat {n}",
       "nuzhatLabel": "Sa notice dans la Nuzhat al-alibbâ' (notice {n})",
       "bughyaShort": "Bughya {n}",
@@ -1286,6 +1291,7 @@
       "scholarLead": "Vie, œuvres, école et sources",
       "noScholar": "Il n'a pas encore de page dans l'encyclopédie.",
       "notes": "Notes sur la lecture",
+      "gap": "Le texte de cette page manque ici : la page est illisible dans la numérisation de l'édition.",
       "prev": "Notice précédente",
       "next": "Notice suivante",
       "all": "Toutes les notices",
@@ -1321,15 +1327,16 @@
       "entryDescriptionArabic": "{name}{died} : notice {n} de {book}, en arabe vocalisé d'après l'édition ({place}, {year}).",
       "overview": {
         "title": "Les tabaqât des grammairiens, notice par notice",
-        "description": "Deux histoires classiques des grammairiens, en entier : la Nuzhat al-alibbâ' d'Ibn al-Anbârî et la Bughyat al-wu'ât d'al-Suyûtî, en arabe vocalisé avec notre anglais.",
-        "kicker": "Deux livres, notice par notice",
-        "lead": "La vie des grammairiens telle que la racontent les ouvrages classiques de tabaqât : deux livres, chacun en entier sur le site, dans l'arabe de sa première édition avec notre traduction anglaise, chaque notice reliée à la page de son savant.",
+        "description": "Trois histoires classiques des grammairiens, en entier : les Akhbâr d'al-Sîrâfî, la Nuzhat d'Ibn al-Anbârî et la Bughya d'al-Suyûtî, en arabe vocalisé avec notre anglais.",
+        "kicker": "Trois livres, notice par notice",
+        "lead": "La vie des grammairiens telle que la racontent les ouvrages classiques de tabaqât : trois livres, chacun en entier sur le site, dans l'arabe de sa première édition avec notre traduction anglaise, chaque notice reliée à la page de son savant.",
         "booksKicker": "Les livres",
-        "booksTitle": "Deux ouvrages de tabaqât",
+        "booksTitle": "Trois ouvrages de tabaqât",
         "open": "Ouvrir le livre",
         "progress": "{n} notices sur environ {m} à ce jour",
         "order": {
           "death": "Par ordre de décès",
+          "generation": "Par générations",
           "alphabetical": "Par ordre des noms"
         },
         "nuzhatSummary": "Ibn al-Anbârî (m. 577/1181) : l'histoire des grammairiens d'Abû al-Aswad al-Du'alî à ses propres maîtres, par ordre de décès, en 181 notices brèves.",
@@ -1340,10 +1347,23 @@
           "print": "Édition",
           "entries": "Notices"
         },
-        "togetherKicker": "Deux livres, une encyclopédie",
-        "togetherTitle": "Le récit et l'ouvrage de référence",
-        "together": "La Nuzhat est le récit des six premiers siècles, assez courte pour être lue d'un bout à l'autre ; la Bughya est l'ouvrage de référence pour toute la tradition jusqu'à l'époque d'al-Suyûtî, où l'on cherche un grammairien. La page de chaque savant renvoie à ses notices dans les deux livres, et la page des générations place les savants dans les listes d'al-Zubaydî.",
+        "togetherKicker": "Trois livres, une encyclopédie",
+        "togetherTitle": "Le plus ancien témoin, le récit et l'ouvrage de référence",
+        "together": "Les Akhbâr d'al-Sîrâfî sont le plus ancien des trois livres, écrit à Bagdad au IVe siècle par un Basrien : l'école de Bassora d'Abû al-Aswad à ses propres maîtres, racontée de maître en disciple. La Nuzhat est le récit des six premiers siècles, assez courte pour être lue d'un bout à l'autre ; la Bughya est l'ouvrage de référence pour toute la tradition jusqu'à l'époque d'al-Suyûtî, où l'on cherche un grammairien. La page de chaque savant renvoie à ses notices dans les trois livres, et la page des générations place les savants dans les listes d'al-Zubaydî.",
         "generations": "Les générations des grammairiens"
+      },
+      "akhbar": {
+        "title": "Akhbâr al-nahwiyyîn al-Basriyyîn : les Basriens d'al-Sîrâfî",
+        "description": "Les récits d'al-Sîrâfî sur les grammairiens de Bassora, le livre entier : chaque notice en arabe vocalisé d'après l'édition de Krenkow (1936), avec notre anglais.",
+        "lead": "L'histoire des grammairiens de Bassora d'al-Sîrâfî, d'Abû al-Aswad al-Du'alî aux maîtres de sa jeunesse : le livre entier, notice par notice, dans l'arabe de sa première édition, avec notre traduction anglaise.",
+        "summary": "Al-Sîrâfî (m. 368/979) : les grammairiens de Bassora d'Abû al-Aswad al-Du'alî à ses propres maîtres, de maître en disciple ; le plus ancien des trois.",
+        "introTitle": "L'histoire des grammairiens basriens d'al-Sîrâfî",
+        "entriesTitle": "Les grammairiens par siècle",
+        "entriesLead": "Chaque notice sous le siècle de l'hégire où son homme est mort, avec son numéro dans le livre, l'année de sa mort et sa ville ; le livre lui-même va de maître en disciple, génération après génération.",
+        "entryTitle": "{name} dans les Akhbâr al-nahwiyyîn",
+        "entryDescription": "{name}{died} : notice {n} des Akhbâr al-nahwiyyîn al-Basriyyîn d'al-Sîrâfî, en arabe vocalisé d'après l'édition de Krenkow (Beyrouth, 1936), avec notre traduction anglaise.",
+        "closing": "La conclusion de l'auteur et le colophon",
+        "readBookLead": "Chaque notice des Akhbâr d'al-Sîrâfî en arabe et en anglais, reliée aux pages des savants."
       },
       "bughya": {
         "title": "La Bughyat al-wu'ât : les tabaqât des grammairiens d'al-Suyûtî",
@@ -1962,6 +1982,7 @@
     "balagha": "balagha (rhétorique)"
   },
   "places": {
+    "beirut": "Beyrouth",
     "cairo": "Le Caire",
     "calcutta": "Calcutta",
     "cambridge": "Cambridge",

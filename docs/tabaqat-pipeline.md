@@ -88,6 +88,55 @@ above hold, with these differences:
   that begins with its page must name a page of its part (`loadTabaqat`). Shown in a fold under the paragraphs, as on an
   entry's page (`TabaqatParagraphs`, `notes`).
 
+# The third book: al-Sīrāfī's Akhbār al-naḥwiyyīn al-Baṣriyyīn (from 27 December 2026)
+
+The owner's wish (27 December 2026): add the classical biographical works of the grammarians that are free of
+copyright and add something. The choice is Abū Saʿīd al-Sīrāfī (d. 368/979), **Akhbār al-naḥwiyyīn al-Baṣriyyīn
+wa-marātibihim wa-akhdh baʿḍihim ʿan baʿḍ**, the oldest account of the school of Basra, from teacher to pupil, from
+Abū al-Aswad to the author's own teachers Ibn al-Sarrāj and Mabramān (why this one and not the others:
+`docs/decisions.md`, 2026-12-27). Book id `akhbar`: `/<locale>/tabaqat/akhbar/` and `/<locale>/tabaqat/akhbar/<id>/`.
+The rules of the first book hold, with these differences:
+
+- **The print:** the first print, edited by Fritz Krenkow (1872–1953), Bibliotheca Arabica IX of the Institut d'Études
+  Orientales of Algiers, Beirut: al-Maṭbaʿa al-Kāthūlīkiyya, and Paris: Paul Geuthner, 1936 (ix + 116 pp.); free of
+  copyright since 1 January 2024, 70 years after the editor's death. The scan is the Bibliotheca Alexandrina's copy on
+  the Internet Archive (`AAlexandrina-110562`, 136 PDF pages), **PDF page = print page + 2** (PDF 15 = p. 13, the
+  basmala; PDF 111 = p. 109, the colophon), with the Internet Archive's page viewer as `pageUrl`. The text is the main
+  body of pp. 13–109 only: Krenkow's Arabic introduction (pp. 3–9), his footnotes and his indexes are not taken over (a
+  reading he corrects may be named in an entry's notes), and the manuscript's folio marks he sets in the text ([147])
+  are left out. The later Cairo edition (al-Zaynī and Khafājī, 1955) is under copyright and never used.
+- **Entries:** the print heads most men ("أخبار التوزي"); where al-Sīrāfī names several men in one passage (the last
+  pages: Abū Dhakwān with ʿAsal ibn Dhakwān and Abū Yaʿlā ibn Abī Zurʿa, al-Zajjāj with Ibn Kaysān, Ibn al-Sarrāj with
+  Mabramān, Ibn Shuqayr with Ibn al-Khayyāṭ), the entry bears the first name and its notes name the others. 27 entries,
+  the author's one-line opening as `preface` (p. 13) and the copyist's colophon (ʿAlī ibn Shādhān al-Rāzī, Jumādā
+  al-ūlā 376) as `closing` (p. 109). 26 entries are tied to a scholar page; Abū Dhakwān has none yet.
+- **Order and pages:** `order: "generation"` (the book's own order, teacher to pupil; the overview says "By
+  generation"); the book's page lists the entries by century of death, as the Nuzha's. The entry pages are built as the
+  Bughya's (`entryLanguages: "en"`): in English, in Arabic (the print alone) and in each language an entry is translated
+  into; until then the other languages link to the English entry. On the site the books stand in the order of their
+  authors' dates (`BOOK_ORDER` in `lib/tabaqat.ts`): al-Sīrāfī, the Nuzha, the Bughya.
+- **Who did it:** a lead (format, pages, merge, docs) and four chunk workers by print page (13–36, 37–60, 61–84,
+  85–109), each following its last entry onto the next pages, in `packages/content/staging/akhbar/` (gitignored, as
+  the other books' staging: PLAN.md, STATUS.md, `chunk-<k>.json`, `READY-<k>`). The lead merged them as they were: the
+  entry ids, the order of the paragraphs and their numbers are the chunks' (the translators work from the chunks), only
+  `n` runs through the book. The chunk boundaries were checked: Yūnus ends on the first line of p. 38 where al-Khalīl
+  begins, al-Aṣmaʿī runs from p. 58 to p. 67 where Abū ʿUbayda begins, al-Māzinī ends on p. 85 above the heading of
+  al-Tawwazī; nothing is missing or doubled.
+- **A missing page:** a page the scan does not show is an entry's `gaps` (`{ "after": <paragraphs before it>, "page":
+  "77" }`): the reader sees a short note where it falls (`kb.tabaqat.gap`, `TabaqatParagraphs`), and the entry's notes
+  say what is lost.
+
+**Open (27 December 2026):**
+
+- **P. 77 of the print** (in al-Māzinī's entry: the end of his audience with the caliph al-Wāthiq and the opening of
+  the poem that goes on at the top of p. 78) is faded away in the only scan to hand (the PDF and the JP2 files of
+  `AAlexandrina-110562` alike). It must be transcribed from another copy of Krenkow's print (Columbia's in Arabic
+  Collections Online, https://hdl.handle.net/2333.1/1ns1rrt0, whose viewer was down for maintenance on 27 December),
+  then the `gaps` line removed from `mazini` and its notes corrected.
+- The translations into nl, ur, fa, tr, id, ru and fr (entries, preface, closing and our introduction), delivered in
+  `staging/akhbar/i18n/<code>.json` and merged into `i18n/<code>/tabaqat/akhbar.json` by the coordinator.
+- A scholar page for Abū Dhakwān (al-Qāsim ibn Ismāʿīl) and for Mabramān, should the owner want them.
+
 # Translating the ṭabaqāt (from 6 December 2026)
 
 Both books are translated from our English, with the Arabic beside it, into nl, ur, fa, tr, id, ru and fr. **Not into

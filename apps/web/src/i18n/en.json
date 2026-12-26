@@ -960,8 +960,8 @@
       "pathsLead": "{books} books in {lessons} lessons: al-Mabadi', the introduction (level 0), then level by level along the paths of three madrasa traditions.",
       "pathMeta": "{levels} levels · {books} books",
       "tabaqatTitle": "The tabaqat of the grammarians",
-      "tabaqatLead": "Two classical histories of the grammarians, each on the site whole, entry by entry, in the Arabic of its first print with our English.",
-      "tabaqatAll": "The two books"
+      "tabaqatLead": "Three classical histories of the grammarians, each on the site whole, entry by entry, in the Arabic of its first print with our English.",
+      "tabaqatAll": "The three books"
     },
     "curricula": {
       "title": "Curricula",
@@ -1055,8 +1055,11 @@
       },
       "generationsLink": "The generations of the grammarians",
       "generationsLead": "The same scholars by school and generation, as the old ṭabaqāt books set them out, and by century.",
+      "akhbarLink": "Akhbār al-naḥwiyyīn al-Baṣriyyīn, the whole book",
+      "akhbarLead": "Al-Sīrāfī's history of the Basran grammarians, entry by entry, in Arabic and English, each tied to its scholar's page.",
       "tabaqatLink": "Nuzhat al-alibbāʾ, the whole book",
       "tabaqatLead": "Ibn al-Anbārī's history of the grammarians, entry by entry, in Arabic and English, each tied to its scholar's page.",
+      "inAkhbar": "Akhbār al-naḥwiyyīn, entry {n}",
       "inNuzhat": "Nuzhat al-alibbāʾ, entry {n}",
       "inBughya": "Bughyat al-wuʿāt, entry {n}",
       "bughyaLink": "Bughyat al-wuʿāt, the whole book",
@@ -1240,6 +1243,8 @@
       "died": "d.",
       "undated": "Year of death not known",
       "grammarianOne": "1 grammarian",
+      "akhbarShort": "Akhbār {n}",
+      "akhbarLabel": "His entry in al-Sīrāfī's Akhbār al-naḥwiyyīn (entry {n})",
       "nuzhatShort": "Nuzhat {n}",
       "nuzhatLabel": "His entry in Nuzhat al-alibbāʾ (entry {n})",
       "bughyaShort": "Bughya {n}",
@@ -1286,6 +1291,7 @@
       "scholarLead": "Life, works, school and sources",
       "noScholar": "He has no page in the encyclopedia yet.",
       "notes": "Notes on the reading",
+      "gap": "The text of this page is missing here: the page cannot be read in the scan of the print.",
       "prev": "Previous entry",
       "next": "Next entry",
       "all": "All entries",
@@ -1321,15 +1327,16 @@
       "entryDescriptionArabic": "{name}{died} in {book} (entry {n}): the Arabic of the {place} print of {year}, vocalised.",
       "overview": {
         "title": "The ṭabaqāt of the grammarians, entry by entry",
-        "description": "Two classical histories of the grammarians, whole: Ibn al-Anbārī's Nuzhat al-alibbāʾ and al-Suyūṭī's Bughyat al-wuʿāt, in vocalised Arabic with our English.",
-        "kicker": "Two books, entry by entry",
-        "lead": "The lives of the grammarians as the classical ṭabaqāt works tell them: two books, each on the site whole, in the Arabic of its first print with our English, every entry tied to its scholar's page.",
+        "description": "Three classical histories of the grammarians, whole: al-Sīrāfī's Akhbār, Ibn al-Anbārī's Nuzha and al-Suyūṭī's Bughya, in vocalised Arabic with our English.",
+        "kicker": "Three books, entry by entry",
+        "lead": "The lives of the grammarians as the classical ṭabaqāt works tell them: three books, each on the site whole, in the Arabic of its first print with our English, every entry tied to its scholar's page.",
         "booksKicker": "The books",
-        "booksTitle": "Two ṭabaqāt works",
+        "booksTitle": "Three ṭabaqāt works",
         "open": "Open the book",
         "progress": "{n} of about {m} entries so far",
         "order": {
           "death": "In order of death",
+          "generation": "By generation",
           "alphabetical": "In order of name"
         },
         "nuzhatSummary": "Ibn al-Anbārī (d. 577/1181): the story of the grammarians from Abū al-Aswad al-Duʾalī to his own teachers, in order of death, in 181 short entries.",
@@ -1340,10 +1347,23 @@
           "print": "Print",
           "entries": "Entries"
         },
-        "togetherKicker": "Two books, one encyclopedia",
-        "togetherTitle": "The story and the reference",
-        "together": "The Nuzha is the story of the first six centuries, short enough to read through; the Bughya is the reference for the whole tradition up to al-Suyūṭī's time, to look a grammarian up in. Every scholar's page links to his entries in both, and the generations page sets the scholars in al-Zubaydī's lists.",
+        "togetherKicker": "Three books, one encyclopedia",
+        "togetherTitle": "The oldest witness, the story and the reference",
+        "together": "Al-Sīrāfī's Akhbār is the oldest of the three, written in Baghdad in the fourth century by a Basran: the school of Basra from Abū al-Aswad to his own teachers, told from teacher to pupil. The Nuzha is the story of the first six centuries, short enough to read through; the Bughya is the reference for the whole tradition up to al-Suyūṭī's time, to look a grammarian up in. Every scholar's page links to his entries in all three, and the generations page sets the scholars in al-Zubaydī's lists.",
         "generations": "The generations of the grammarians"
+      },
+      "akhbar": {
+        "title": "Akhbār al-naḥwiyyīn al-Baṣriyyīn: al-Sīrāfī's Basrans",
+        "description": "Al-Sīrāfī's reports of the Basran grammarians, the whole book: every entry in vocalised Arabic from Krenkow's print of 1936, with our English.",
+        "lead": "Al-Sīrāfī's history of the grammarians of Basra, from Abū al-Aswad al-Duʾalī to the teachers of his own youth: the whole book, entry by entry, in the Arabic of its first print with our English.",
+        "summary": "Al-Sīrāfī (d. 368/979): the grammarians of Basra from Abū al-Aswad al-Duʾalī to his own teachers, from teacher to pupil; the oldest of the three.",
+        "introTitle": "Al-Sīrāfī's history of the Basran grammarians",
+        "entriesTitle": "The grammarians by century",
+        "entriesLead": "Every entry under the hijri century in which its man died, with its number in the book, the year of death and the city; the book itself goes from teacher to pupil, generation by generation.",
+        "entryTitle": "{name} in Akhbār al-naḥwiyyīn",
+        "entryDescription": "{name}{died} in al-Sīrāfī's Akhbār al-naḥwiyyīn al-Baṣriyyīn (entry {n}): the Arabic of Krenkow's print, Beirut 1936, vocalised, with our English.",
+        "closing": "The author's closing and the colophon",
+        "readBookLead": "Every entry of al-Sīrāfī's Akhbār in Arabic and English, tied to the scholars' pages."
       },
       "bughya": {
         "title": "Bughyat al-wuʿāt: al-Suyūṭī's ṭabaqāt of the grammarians",
@@ -1962,6 +1982,7 @@
     "balagha": "balagha (rhetoric)"
   },
   "places": {
+    "beirut": "Beirut",
     "cairo": "Cairo",
     "calcutta": "Calcutta",
     "cambridge": "Cambridge",

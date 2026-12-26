@@ -108,3 +108,19 @@ test("a translated Bughya entry shows Dutch on /nl/ and its menu links to it", a
   await expect(page.locator(".tb-par .tb-ar").first()).toBeVisible();
   await expect(page.locator(".tb-par .tb-en[lang='en']")).toHaveCount(0);
 });
+
+// Al-Sīrāfī's Akhbār (since 27 December 2026): the overview shows the three books, oldest first; its page lists all 27
+// entries, and the page of the print that the scan does not show is marked in al-Māzinī's entry.
+test("the overview opens on three books, al-Sirafi's first, and his entries carry their gap", async ({ page }) => {
+  await page.goto("/en/tabaqat/");
+  const rows = page.locator(".tb-books tbody tr");
+  await expect(rows).toHaveCount(3);
+  await expect(rows.first().locator("a.name")).toHaveAttribute("href", "/en/tabaqat/akhbar/");
+  await page.goto("/en/tabaqat/akhbar/");
+  await expect(page.locator("h1")).toHaveCount(1);
+  await expect(page.locator(".tb-rows > li")).toHaveCount(27);
+  await page.goto("/en/tabaqat/akhbar/mazini/");
+  await expect(page.locator(".tb-gap")).toHaveCount(1);
+  await expect(page.locator(".tb-gap a.tb-page")).toHaveAttribute("href", /\/page\/n78\//);
+  await expect(page.locator(".tb-entry-aside a.link-card[href*='/tabaqat/nuzhat/']")).toHaveCount(1);
+});

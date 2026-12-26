@@ -71,6 +71,15 @@ exercises (`tasks`) and a test. Each book's print, and how its text was checked,
 How each text was transcribed and checked, and every doubtful reading for the teacher, is in
 `packages/content/primers/notes/<id>.md`.
 
+Outside the paths, the encyclopedia has three ṭabaqāt works whole, entry by entry (`tabaqat/<id>.json`; made as
+`docs/tabaqat-pipeline.md` says, shown as `docs/knowledge-base.md`, "The ṭabaqāt", says):
+
+| Id | Book | Print followed | Entries |
+| --- | --- | --- | --- |
+| `akhbar` | al-Sīrāfī (d. 368/979), Akhbār al-naḥwiyyīn al-Baṣriyyīn | Beirut 1936, ed. Krenkow ([scan](https://archive.org/details/AAlexandrina-110562)) | 27 |
+| `nuzhat` | Ibn al-Anbārī (d. 577/1181), Nuzhat al-alibbāʾ | Cairo 1294/1877 (lithograph; Cornell's copy in Arabic Collections Online) | 181 |
+| `bughya` | al-Suyūṭī (d. 911/1505), Bughyat al-wuʿāt | Cairo 1326/1908 ([scan](https://archive.org/details/AAlexandrina-140085)) | 2,205 |
+
 **Never reproduce a modern edition under copyright**, and never translate from one. Where only a modern edition
 exists, the lessons follow its order and the page names it, but its text is not shown.
 

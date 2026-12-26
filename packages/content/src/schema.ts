@@ -681,8 +681,9 @@ export type Reviews = z.infer<typeof Reviews>;
 export interface ReviewState { status: "draft" | "reviewed"; by?: string; date?: string }
 
 /**
- * A ṭabaqāt work put on the site whole, entry by entry (tabaqat/<id>.json; docs/tabaqat-pipeline.md): Ibn al-Anbārī's
- * Nuzhat al-alibbāʾ, the backbone of the scholars, and al-Suyūṭī's Bughyat al-wuʿāt, the full reference beside it. The
+ * A ṭabaqāt work put on the site whole, entry by entry (tabaqat/<id>.json; docs/tabaqat-pipeline.md): al-Sīrāfī's
+ * Akhbār al-naḥwiyyīn al-Baṣriyyīn, the oldest, Ibn al-Anbārī's Nuzhat al-alibbāʾ, the backbone of the scholars, and
+ * al-Suyūṭī's Bughyat al-wuʿāt, the full reference beside them. The
  * Arabic is transcribed from a public-domain print (`edition`, with its scan; PDF page = print page + `offset`) and
  * vocalised by us; the English is our own translation. Each entry is tied to its scholar's page (`person`) where there
  * is one. Checked by loadTabaqat: entries numbered 1, 2, 3 … in the book's order, ids unique, every person a page,
@@ -716,6 +717,12 @@ export const TabaqatEntry = z.object({
   person: z.string().optional(),
   /** Doubtful readings and misprints; never shown as part of the text. */
   notes: z.string().optional(),
+  /**
+   * Pages of the print that the scan does not show (al-Sīrāfī's p. 77, faded away in the only scan to hand): where each
+   * falls among the paragraphs (`after`: how many paragraphs come before it) and its page. The reader sees a short
+   * note there (components/TabaqatParagraphs.astro); the entry's `notes` say what is lost.
+   */
+  gaps: z.array(z.object({ after: z.number().int().min(0), page: z.string().regex(/^[0-9]{1,3}$/) })).optional(),
   /** The section of the book the entry stands in, vocalised, as the print heads it (an alphabetical book: "بَابُ الْمُحَمَّدِينَ"). */
   section: z.string().min(1).optional(),
 });
@@ -740,8 +747,11 @@ export const TabaqatBook = z.object({
   title: z.string().min(1),
   /** The title in short, for lists and links ("Bughyat al-wuʿāt"). */
   short: z.string().min(1).optional(),
-  /** The book's own order: by death (the Nuzha) or by name (the Bughya, with its sections). */
-  order: z.enum(["death", "alphabetical"]).default("death"),
+  /**
+   * The book's own order: by death (the Nuzha), by generation, from teacher to pupil (al-Sīrāfī's Akhbār), or by name
+   * (the Bughya, with its sections).
+   */
+  order: z.enum(["death", "generation", "alphabetical"]).default("death"),
   /**
    * The languages its entry pages are built in: every live language, or English only (a book too large to build in
    * every language before it is translated; the other languages link to the English entries).

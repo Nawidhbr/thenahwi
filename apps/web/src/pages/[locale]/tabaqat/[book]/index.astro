@@ -19,7 +19,8 @@ import copyTextScript from "../../../../scripts/copy-text.js?url";
  * A ṭabaqāt book (/<locale>/tabaqat/<book>/; Atlas): the head with its facts, our introduction beside the print, the
  * source note and the author's preface, the entries, the parts after the entries and the closing (the preface and the
  * closing each with the notes on the print's readings in a fold, as an entry's).
- * A book in order of death (the Nuzha, 181 entries) lists every entry here under the hijri century of death, with a
+ * A book in order of death or of generation (the Nuzha, 181 entries; al-Sīrāfī's Akhbār) lists every entry here under
+ * the hijri century of death, with a
  * search field (window.__hl, through scripts/scholars-filter.js) and a century dropdown. An alphabetical book (the
  * Bughya, 2,205 entries) is too long for one page: here it has the index of its sections, each a page of its own
  * (section/[n].astro), and a search of all its entries (scripts/tabaqat-search.js, reading entries.json). Each entry has
@@ -201,7 +202,7 @@ const searchVars = alphabetical
 
     {(book.appendix.length > 0 || book.closing.length > 0) && (
       <section class="atlas-section tb-after" id="after" aria-labelledby="tb-after-h">
-        <h2 id="tb-after-h">{book.appendix.length > 0 ? T.bughya.appendix : T.closing}</h2>
+        <h2 id="tb-after-h">{book.appendix.length > 0 ? T.bughya.appendix : B.closing}</h2>
         {book.appendix.length > 0 && (
           <ol class="rule-list tb-parts">
             {book.appendix.map((a) => {

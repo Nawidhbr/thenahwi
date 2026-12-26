@@ -32,7 +32,7 @@
       "permanent": true
     },
     {
-      "source": "/:locale/tabaqat/:id((?!nuzhat/|bughya/)[a-z0-9-]+)/",
+      "source": "/:locale/tabaqat/:id((?!nuzhat/|bughya/|akhbar/)[a-z0-9-]+)/",
       "destination": "/:locale/tabaqat/nuzhat/:id/",
       "permanent": true
     }

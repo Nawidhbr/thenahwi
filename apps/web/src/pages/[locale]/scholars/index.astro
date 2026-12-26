@@ -6,7 +6,7 @@ import { dirOf, fmt, localePaths, t } from "../../../i18n";
 import { century, diedYear, KB_BOOKS, KB_SECTIONS, kbPath, shortDied, shortName } from "../../../lib/kb";
 import type { BackgroundPerson } from "@nahwi/content";
 import { breadcrumbs } from "../../../lib/structured-data";
-import { BUGHYA_ID, NUZHAT_ID, tabaqatBook, tabaqatEntriesFor } from "../../../lib/tabaqat";
+import { AKHBAR_ID, BUGHYA_ID, NUZHAT_ID, tabaqatBook, tabaqatEntriesFor } from "../../../lib/tabaqat";
 
 import scholarsFilterScript from "../../../scripts/scholars-filter.js?url";
 /**
@@ -48,6 +48,7 @@ const bookList = KB_BOOKS.filter((b) => people.some((p) => p.books.includes(b.id
 const arrow = rtl ? "←" : "→";
 const links = [
   { href: kbPath.generations(locale), kicker: ui.kb.generations.bySchool, title: S.generationsLink, arabic: KB_SECTIONS.generations.arabic, sub: S.generationsLead },
+  { href: kbPath.tabaqat(locale, AKHBAR_ID), kicker: ui.kb.nav.tabaqat, title: S.akhbarLink, arabic: tabaqatBook(AKHBAR_ID)?.arabicTitle, sub: S.akhbarLead },
   { href: kbPath.tabaqat(locale, NUZHAT_ID), kicker: ui.kb.nav.tabaqat, title: S.tabaqatLink, arabic: tabaqatBook(NUZHAT_ID)?.arabicTitle, sub: S.tabaqatLead },
   { href: kbPath.tabaqat(locale, BUGHYA_ID), kicker: ui.kb.nav.tabaqat, title: S.bughyaLink, arabic: tabaqatBook(BUGHYA_ID)?.arabicTitle, sub: S.bughyaLead },
 ];
@@ -95,7 +96,7 @@ const links = [
                 <span class="sch-row-sub">{p.roles.map((r) => roles[r] ?? r).join(" · ")} — {p.summary}</span>
                 {p.arabic && <span class="kufi sch-row-ar" lang="ar">{p.arabic}</span>}
                 {tabaqatEntriesFor(p.slug, locale).length > 0 && (
-                  <span class="sch-row-tb">{tabaqatEntriesFor(p.slug, locale).map((x) => <a href={x.href}>{fmt(x.book.id === NUZHAT_ID ? S.inNuzhat : S.inBughya, { n: x.entry.n })}</a>)}</span>
+                  <span class="sch-row-tb">{tabaqatEntriesFor(p.slug, locale).map((x) => <a href={x.href}>{fmt(x.book.id === AKHBAR_ID ? S.inAkhbar : x.book.id === NUZHAT_ID ? S.inNuzhat : S.inBughya, { n: x.entry.n })}</a>)}</span>
                 )}
               </li>
             ))}

@@ -960,8 +960,8 @@
       "pathsLead": "{books} kitab dalam {lessons} pelajaran: al-Mabadi', pendahuluan (tingkat 0), lalu tingkat demi tingkat di jalur tiga tradisi madrasah.",
       "pathMeta": "{levels} tingkat · {books} kitab",
       "tabaqatTitle": "Thabaqat para ahli nahwu",
-      "tabaqatLead": "Dua sejarah klasik para ahli nahwu, masing-masing lengkap di situs ini, entri demi entri, dalam bahasa Arab cetakan pertamanya dengan terjemahan Inggris kami.",
-      "tabaqatAll": "Kedua kitab"
+      "tabaqatLead": "Tiga sejarah klasik para ahli nahwu, masing-masing lengkap di situs ini, entri demi entri, dalam bahasa Arab cetakan pertamanya dengan terjemahan Inggris kami.",
+      "tabaqatAll": "Ketiga kitab"
     },
     "curricula": {
       "title": "Kurikulum",
@@ -1055,8 +1055,11 @@
       },
       "generationsLink": "Thabaqat para ahli nahwu",
       "generationsLead": "Para ulama yang sama menurut mazhab dan generasi, sebagaimana disusun kitab-kitab thabaqat lama, dan menurut abad.",
+      "akhbarLink": "Akhbar al-Nahwiyyin al-Bashriyyin, seluruh kitab",
+      "akhbarLead": "Sejarah para ahli nahwu Bashrah karya as-Sirafi, entri demi entri, dalam bahasa Arab dan Inggris, masing-masing terhubung dengan halaman ulamanya.",
       "tabaqatLink": "Nuzhatul Alibba', seluruh kitab",
       "tabaqatLead": "Sejarah para ahli nahwu karya Ibnul Anbari, entri demi entri, dalam bahasa Arab dan Inggris, masing-masing terhubung dengan halaman ulamanya.",
+      "inAkhbar": "Akhbar al-Nahwiyyin, entri {n}",
       "inNuzhat": "Nuzhatul Alibba', entri {n}",
       "inBughya": "Bughyat al-Wu'at, entri {n}",
       "bughyaLink": "Bughyat al-Wu'at, seluruh kitab",
@@ -1240,6 +1243,8 @@
       "died": "w.",
       "undated": "Tahun wafat tidak diketahui",
       "grammarianOne": "1 ahli nahwu",
+      "akhbarShort": "Akhbar {n}",
+      "akhbarLabel": "Entrinya dalam Akhbar al-Nahwiyyin karya as-Sirafi (entri {n})",
       "nuzhatShort": "Nuzhah {n}",
       "nuzhatLabel": "Entrinya dalam Nuzhatul Alibba' (entri {n})",
       "bughyaShort": "Bughyah {n}",
@@ -1286,6 +1291,7 @@
       "scholarLead": "Riwayat hidup, karya, mazhab dan sumber",
       "noScholar": "Ia belum punya halaman dalam ensiklopedia.",
       "notes": "Catatan tentang bacaan",
+      "gap": "Teks halaman ini tidak ada di sini: halaman tersebut tidak terbaca dalam pindaian cetakannya.",
       "prev": "Entri sebelumnya",
       "next": "Entri berikutnya",
       "all": "Semua entri",
@@ -1321,15 +1327,16 @@
       "entryDescriptionArabic": "{name}{died} dalam {book} (entri {n}): bahasa Arab cetakan {place} tahun {year}, berharakat.",
       "overview": {
         "title": "Thabaqat para ahli nahwu, entri demi entri",
-        "description": "Dua sejarah klasik para ahli nahwu, lengkap: Nuzhatul Alibba' karya Ibnul Anbari dan Bughyat al-Wu'at karya al-Suyuti, dalam bahasa Arab berharakat.",
-        "kicker": "Dua kitab, entri demi entri",
-        "lead": "Riwayat hidup para ahli nahwu sebagaimana diceritakan kitab-kitab thabaqat klasik: dua kitab, masing-masing lengkap di situs ini, dalam bahasa Arab cetakan pertamanya dengan terjemahan Inggris kami, setiap entri terhubung dengan halaman ulamanya.",
+        "description": "Tiga sejarah klasik para ahli nahwu, lengkap: Akhbar karya as-Sirafi, Nuzhah karya Ibnul Anbari dan Bughyah karya al-Suyuti, dalam bahasa Arab berharakat.",
+        "kicker": "Tiga kitab, entri demi entri",
+        "lead": "Riwayat hidup para ahli nahwu sebagaimana diceritakan kitab-kitab thabaqat klasik: tiga kitab, masing-masing lengkap di situs ini, dalam bahasa Arab cetakan pertamanya dengan terjemahan Inggris kami, setiap entri terhubung dengan halaman ulamanya.",
         "booksKicker": "Kitab-kitab",
-        "booksTitle": "Dua kitab thabaqat",
+        "booksTitle": "Tiga kitab thabaqat",
         "open": "Buka kitab",
         "progress": "Sejauh ini {n} dari sekitar {m} entri",
         "order": {
           "death": "Menurut urutan wafat",
+          "generation": "Menurut generasi",
           "alphabetical": "Menurut urutan nama"
         },
         "nuzhatSummary": "Ibnul Anbari (w. 577/1181): kisah para ahli nahwu dari Abul Aswad ad-Du'ali sampai guru-gurunya sendiri, menurut urutan wafat, dalam 181 entri pendek.",
@@ -1340,10 +1347,23 @@
           "print": "Cetakan",
           "entries": "Entri"
         },
-        "togetherKicker": "Dua kitab, satu ensiklopedia",
-        "togetherTitle": "Kisah dan rujukan",
-        "together": "Nuzhah adalah kisah enam abad pertama, cukup pendek untuk dibaca sampai habis; Bughyah adalah rujukan bagi seluruh tradisi sampai masa al-Suyuti, tempat mencari seorang ahli nahwu. Halaman setiap ulama terhubung ke entri-entrinya di kedua kitab, dan halaman generasi para ahli nahwu menempatkan para ulama dalam daftar-daftar az-Zubaidi.",
+        "togetherKicker": "Tiga kitab, satu ensiklopedia",
+        "togetherTitle": "Saksi tertua, kisah dan rujukan",
+        "together": "Akhbar karya as-Sirafi adalah yang tertua dari ketiganya, ditulis di Baghdad pada abad keempat oleh seorang Bashrah: mazhab Bashrah dari Abul Aswad sampai guru-gurunya sendiri, diceritakan dari guru ke murid. Nuzhah adalah kisah enam abad pertama, cukup pendek untuk dibaca sampai habis; Bughyah adalah rujukan bagi seluruh tradisi sampai masa al-Suyuti, tempat mencari seorang ahli nahwu. Halaman setiap ulama terhubung ke entri-entrinya di ketiga kitab, dan halaman generasi para ahli nahwu menempatkan para ulama dalam daftar-daftar az-Zubaidi.",
         "generations": "Thabaqat para ahli nahwu"
+      },
+      "akhbar": {
+        "title": "Akhbar al-Nahwiyyin al-Bashriyyin: ahli nahwu Bashrah as-Sirafi",
+        "description": "Riwayat-riwayat as-Sirafi tentang ahli nahwu Bashrah, seluruh kitab: setiap entri dalam bahasa Arab berharakat dari cetakan Krenkow tahun 1936.",
+        "lead": "Sejarah para ahli nahwu Bashrah karya as-Sirafi, dari Abul Aswad ad-Du'ali sampai guru-guru masa mudanya: seluruh kitab, entri demi entri, dalam bahasa Arab cetakan pertamanya dengan terjemahan Inggris kami.",
+        "summary": "As-Sirafi (w. 368/979): para ahli nahwu Bashrah dari Abul Aswad ad-Du'ali sampai guru-gurunya sendiri, dari guru ke murid; yang tertua dari ketiganya.",
+        "introTitle": "Sejarah para ahli nahwu Bashrah karya as-Sirafi",
+        "entriesTitle": "Para ahli nahwu menurut abad",
+        "entriesLead": "Setiap entri di bawah abad hijriah tempat tokohnya wafat, dengan nomornya dalam kitab, tahun wafat dan kotanya; kitab itu sendiri berjalan dari guru ke murid, generasi demi generasi.",
+        "entryTitle": "{name} dalam Akhbar al-Nahwiyyin",
+        "entryDescription": "{name}{died} dalam Akhbar al-Nahwiyyin al-Bashriyyin karya as-Sirafi (entri {n}): bahasa Arab cetakan Krenkow, Beirut 1936, berharakat, dengan terjemahan Inggris kami.",
+        "closing": "Penutup pengarang dan kolofon",
+        "readBookLead": "Setiap entri Akhbar karya as-Sirafi dalam bahasa Arab dan Inggris, terhubung dengan halaman-halaman para ulama."
       },
       "bughya": {
         "title": "Bughyat al-Wu'at: thabaqat para ahli nahwu karya al-Suyuti",
@@ -1962,6 +1982,7 @@
     "balagha": "balaghah (retorika)"
   },
   "places": {
+    "beirut": "Beirut",
     "cairo": "Kairo",
     "calcutta": "Kalkuta",
     "cambridge": "Cambridge",

@@ -11,7 +11,7 @@ pipeline is in `docs/news.md`.
   Abū al-Aswad to Birgivī on a timeline of their hijri death years (`TIMELINE` in the page, the years from their pages; an
   SVG on wide screens, a list on phones); the six handbooks as a table with their sciences as tags (`sciences` in
   `config/kb-books.json`); the three madrasa paths as cards (first and last book, traditions, levels and books, from
-  `curriculum.json`; each leads to its path's article); the two ṭabaqāt books; the news of naḥw and ṣarf from The Mantiqi.
+  `curriculum.json`; each leads to its path's article); the three ṭabaqāt books; the news of naḥw and ṣarf from The Mantiqi.
 - **Articles**: `/nahw/` (About naḥw and ṣarf: what each is, why ṣarf comes first, the stories of the grammarians,
   the ṭabaqāt of the grammarians, Basra and Kufa) and `/curricula/` (articles
   with `book: "nahw"` or `"curricula"`). A curriculum article
@@ -47,7 +47,7 @@ pipeline is in `docs/news.md`.
   whole book on the site (a ṭabaqāt book) and to the courses that teach it. The summaries are translated in
   `i18n/<code>/background/library.json` (`getLibrary(locale)`; `docs/i18n.md`).
 - **Scholars** `/scholars/` and `/scholars/<slug>/` (`background/people/`; Atlas, styles in `atlas/scholars.css`). The
-  list: link cards to the generations and the two ṭabaqāt books, a search field and three dropdowns, kept in the hash
+  list: link cards to the generations and the three ṭabaqāt books, a search field and three dropdowns, kept in the hash
   (`#period=pre&role=translator`): period (before Islam, died before 632; early, to 1200; post-classical, 1200–1500;
   later madrasa, 1500–1900; modern), six broad role groups, and handbook; then the scholars by the century they died
   in, a row each under an ink rule (the name in Kufi over the whole row, the year, the roles and summary, his Arabic
@@ -74,12 +74,19 @@ pipeline is in `docs/news.md`.
   person's `name` is his full name and `known` the short one the lists show (`shortName`).
 - **The ṭabaqāt** `/tabaqat/` (`pages/[locale]/tabaqat/`, data in `packages/content/tabaqat/<book>.json`, schema
   `TabaqatBook` checked by `loadTabaqat`, bundle `generated/tabaqat.json` through `getTabaqat()`; helpers in
-  `lib/tabaqat.ts`, styles `.tb-…` in `atlas/scholars.css`; how the books are made: `docs/tabaqat-pipeline.md`): two
-  classical histories of the grammarians, each on the site whole, as the backbone of the scholars. `/tabaqat/` is the
+  `lib/tabaqat.ts`, styles `.tb-…` in `atlas/scholars.css`; how the books are made: `docs/tabaqat-pipeline.md`): three
+  classical histories of the grammarians, each on the site whole, as the backbone of the scholars, shown in the order
+  of their authors' dates (`BOOK_ORDER`: al-Sīrāfī, Ibn al-Anbārī, al-Suyūṭī). `/tabaqat/` is the
   overview of the books, a table (the book with its Arabic title and summary, its author, order, print and number of
   entries) and how they fit together; each book has `/tabaqat/<book>/` and each entry `/tabaqat/<book>/<id>/`
-  (`[book]/index.astro`, `[book]/[id].astro`, one template for both books, the book's own texts through `bookText`). The Nuzha's old addresses `/tabaqat/<id>/` redirect permanently to `/tabaqat/nuzhat/<id>/`
-  (`vercel.json`).
+  (`[book]/index.astro`, `[book]/[id].astro`, one template for all the books, the book's own texts through `bookText`). The Nuzha's old addresses `/tabaqat/<id>/` redirect permanently to `/tabaqat/nuzhat/<id>/`
+  (`vercel.json`; the rule leaves out every book's own address, so a new book's id goes into its lookahead).
+  - **Akhbār al-naḥwiyyīn al-Baṣriyyīn** `/tabaqat/akhbar/` (`akhbar.json`, `order: "generation"`,
+    `entryLanguages: "en"`; since 27 December 2026): al-Sīrāfī's history of the Basran grammarians, 27 entries from
+    Abū al-Aswad to Ibn Shuqayr, from Krenkow's print (Beirut 1936). Its page lists the entries by century, as the
+    Nuzha's; its entry pages are built in English, in Arabic and in the languages an entry is translated into, the others
+    linking to the English, as the Bughya's. A page of the print that the scan does not show is an entry's `gaps`
+    (al-Māzinī, p. 77): `TabaqatParagraphs` puts a short note (`kb.tabaqat.gap`) where it falls.
   - **Nuzhat al-alibbāʾ** `/tabaqat/nuzhat/` (`nuzhat.json`, `order: "death"`): Ibn al-Anbārī's history of the
     grammarians, 181 entries, every entry under the hijri century in which its man died.
   - **Bughyat al-wuʿāt** `/tabaqat/bughya/` (`bughya.json`, `order: "alphabetical"`): al-Suyūṭī's dictionary of the
@@ -118,17 +125,18 @@ pipeline is in `docs/news.md`.
     Arabic page the Arabic alone, the print's heading as the h1 with the transliteration under it, and a link card to
     the English page (decisions 2026-12-06); the notes on doubtful readings in a fold; the entries before and after as
     outlined links. At the side the facts (died, place, the pages of the print linked to the scan, the section), the
-    scholar's page as a soft card, his entry in the other book as a link card, and a word on the print. Number ranges
+    scholar's page as a soft card, his entries in the other books as link cards, and a word on the print. Number ranges
     stay left to right on right-to-left pages (`ltrRun`, `rangeVars`). The Gregorian year beside an entry's Hijri year
     of death is made honest when shown (`entryDied`, `honestDied` in `lib/kb.ts`, `test/tabaqat-dates.test.ts`): the
     books give only the Hijri year, so the scholar page's year is used where it has the same Hijri year, and otherwise
     both years the Hijri year falls in ("672/1273–74"); the data keep what the chunk workers wrote. Entries are numbered 1, 2, 3 … in the book's order; `person` ties an entry to
-    `background/people/<slug>.json` (the validation fails on a slug without a page). Each scholar page shows "In Nuzhat
-    al-alibbāʾ" and "In Bughyat al-wuʿāt" with his entries; the scholars list and the generations page put links to them
-    beside his name ("Nuzhat 15", "Bughya 1104"); the home page (under the masters), the scholars page, the library
-    entries `nuzhat-al-alibba` and `bughyat-al-wuat` and the menu (Ṭabaqāt, the overview) link to the books;
-    the entries are in the site search. Interface text in `kb.tabaqat` (the Bughya's own in `kb.tabaqat.bughya`, the
-    overview's in `kb.tabaqat.overview`). The pages are English (our translation) in every language until translated
+    `background/people/<slug>.json` (the validation fails on a slug without a page). Each scholar page shows his entries
+    in the three books as link cards ("In the ṭabaqāt"); the scholars list and the generations page put links to them
+    beside his name ("Akhbār 18", "Nuzhat 15", "Bughya 1104"); the home page (under the masters), the scholars page,
+    the library entries `akhbar-al-nahwiyyin`, `nuzhat-al-alibba` and `bughyat-al-wuat` and the menu (Ṭabaqāt, the
+    overview) link to the books; the entries are in the site search. Interface text in `kb.tabaqat` (the Nuzha's at its
+    top, the Bughya's own in `kb.tabaqat.bughya`, al-Sīrāfī's in `kb.tabaqat.akhbar`, the overview's in
+    `kb.tabaqat.overview`). The pages are English (our translation) in every language until translated
     (`i18n/<code>/tabaqat/<book>.json`, laid over the English by `tabaqatIn`; `docs/tabaqat-pipeline.md`, "Translating
     the ṭabaqāt"); a translated page counts as the language's own (`lib/translated.ts`), and the note on the print
     says whose text is shown (`printNote`, `printNoteTranslated`, `printNoteArabic`).

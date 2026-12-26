@@ -960,8 +960,8 @@
       "pathsLead": "{books} boeken in {lessons} lessen: al-Mabadi', de inleiding (niveau 0), daarna niveau voor niveau langs de paden van drie madrasatradities.",
       "pathMeta": "{levels} niveaus · {books} boeken",
       "tabaqatTitle": "De tabaqat van de grammatici",
-      "tabaqatLead": "Twee klassieke geschiedenissen van de grammatici, elk volledig op de site, vermelding voor vermelding, in het Arabisch van zijn eerste druk met ons Engels.",
-      "tabaqatAll": "De twee boeken"
+      "tabaqatLead": "Drie klassieke geschiedenissen van de grammatici, elk volledig op de site, vermelding voor vermelding, in het Arabisch van zijn eerste druk met ons Engels.",
+      "tabaqatAll": "De drie boeken"
     },
     "curricula": {
       "title": "Leerplannen",
@@ -1055,8 +1055,11 @@
       },
       "generationsLink": "De generaties van de grammatici",
       "generationsLead": "Dezelfde geleerden per school en generatie, zoals de oude tabaqat-boeken ze ordenen, en per eeuw.",
+      "akhbarLink": "Akhbar al-nahwiyyin al-Basriyyin, het hele boek",
+      "akhbarLead": "De geschiedenis van de Basrische grammatici van al-Sirafi, vermelding voor vermelding, in het Arabisch en het Engels, elk verbonden met de pagina van zijn geleerde.",
       "tabaqatLink": "Nuzhat al-alibba', het hele boek",
       "tabaqatLead": "De geschiedenis van de grammatici van Ibn al-Anbari, vermelding voor vermelding, in het Arabisch en het Engels, elk verbonden met de pagina van zijn geleerde.",
+      "inAkhbar": "Akhbar al-nahwiyyin, vermelding {n}",
       "inNuzhat": "Nuzhat al-alibba', vermelding {n}",
       "inBughya": "Bughyat al-wu'at, vermelding {n}",
       "bughyaLink": "Bughyat al-wu'at, het hele boek",
@@ -1240,6 +1243,8 @@
       "died": "gest.",
       "undated": "Sterfjaar onbekend",
       "grammarianOne": "1 grammaticus",
+      "akhbarShort": "Akhbar {n}",
+      "akhbarLabel": "Zijn vermelding in Akhbar al-nahwiyyin van al-Sirafi (vermelding {n})",
       "nuzhatShort": "Nuzhat {n}",
       "nuzhatLabel": "Zijn vermelding in Nuzhat al-alibba' (vermelding {n})",
       "bughyaShort": "Bughya {n}",
@@ -1286,6 +1291,7 @@
       "scholarLead": "Leven, werken, school en bronnen",
       "noScholar": "Hij heeft nog geen pagina in de encyclopedie.",
       "notes": "Aantekeningen bij de lezing",
+      "gap": "De tekst van deze pagina ontbreekt hier: de pagina is in de scan van de druk niet te lezen.",
       "prev": "Vorige vermelding",
       "next": "Volgende vermelding",
       "all": "Alle vermeldingen",
@@ -1321,15 +1327,16 @@
       "entryDescriptionArabic": "{name}{died} in {book} (vermelding {n}): het Arabisch van de druk van {place} uit {year}, gevocaliseerd.",
       "overview": {
         "title": "De tabaqat van de grammatici, vermelding voor vermelding",
-        "description": "Twee klassieke geschiedenissen van de grammatici, volledig: Ibn al-Anbari's Nuzhat al-alibba' en al-Suyuti's Bughyat al-wu'at, in gevocaliseerd Arabisch.",
-        "kicker": "Twee boeken, vermelding voor vermelding",
-        "lead": "De levens van de grammatici zoals de klassieke tabaqat-werken ze vertellen: twee boeken, elk volledig op de site, in het Arabisch van zijn eerste druk met ons Engels, elke vermelding verbonden met de pagina van haar geleerde.",
+        "description": "Drie klassieke geschiedenissen van de grammatici, volledig: al-Sirafi's Akhbar, Ibn al-Anbari's Nuzha en al-Suyuti's Bughya, in gevocaliseerd Arabisch met ons Engels.",
+        "kicker": "Drie boeken, vermelding voor vermelding",
+        "lead": "De levens van de grammatici zoals de klassieke tabaqat-werken ze vertellen: drie boeken, elk volledig op de site, in het Arabisch van zijn eerste druk met ons Engels, elke vermelding verbonden met de pagina van haar geleerde.",
         "booksKicker": "De boeken",
-        "booksTitle": "Twee tabaqat-werken",
+        "booksTitle": "Drie tabaqat-werken",
         "open": "Open het boek",
         "progress": "Tot nu toe {n} van ongeveer {m} vermeldingen",
         "order": {
           "death": "Op volgorde van overlijden",
+          "generation": "Per generatie",
           "alphabetical": "Op volgorde van naam"
         },
         "nuzhatSummary": "Ibn al-Anbari (gest. 577/1181): het verhaal van de grammatici van Abu al-Aswad al-Du'ali tot zijn eigen leraren, op volgorde van overlijden, in 181 korte vermeldingen.",
@@ -1340,10 +1347,23 @@
           "print": "Druk",
           "entries": "Vermeldingen"
         },
-        "togetherKicker": "Twee boeken, één encyclopedie",
-        "togetherTitle": "Het verhaal en het naslagwerk",
-        "together": "De Nuzha is het verhaal van de eerste zes eeuwen, kort genoeg om helemaal door te lezen; de Bughya is het naslagwerk voor de hele traditie tot de tijd van al-Suyuti, om een grammaticus in op te zoeken. De pagina van elke geleerde linkt naar zijn vermeldingen in allebei, en de pagina over de generaties plaatst de geleerden in de lijsten van al-Zubaydi.",
+        "togetherKicker": "Drie boeken, één encyclopedie",
+        "togetherTitle": "De oudste getuige, het verhaal en het naslagwerk",
+        "together": "Al-Sirafi's Akhbar is de oudste van de drie, in de vierde eeuw in Bagdad geschreven door een Basriër: de school van Basra van Abu al-Aswad tot zijn eigen leraren, van leraar op leerling verteld. De Nuzha is het verhaal van de eerste zes eeuwen, kort genoeg om helemaal door te lezen; de Bughya is het naslagwerk voor de hele traditie tot de tijd van al-Suyuti, om een grammaticus in op te zoeken. De pagina van elke geleerde linkt naar zijn vermeldingen in alle drie, en de pagina over de generaties plaatst de geleerden in de lijsten van al-Zubaydi.",
         "generations": "De generaties van de grammatici"
+      },
+      "akhbar": {
+        "title": "Akhbar al-nahwiyyin al-Basriyyin: de Basriërs van al-Sirafi",
+        "description": "De berichten van al-Sirafi over de grammatici van Basra, het hele boek: elke vermelding in gevocaliseerd Arabisch uit Krenkows druk van 1936, met ons Engels.",
+        "lead": "De geschiedenis van de grammatici van Basra van al-Sirafi, van Abu al-Aswad al-Du'ali tot de leraren van zijn eigen jeugd: het hele boek, vermelding voor vermelding, in het Arabisch van zijn eerste druk met ons Engels.",
+        "summary": "Al-Sirafi (gest. 368/979): de grammatici van Basra van Abu al-Aswad al-Du'ali tot zijn eigen leraren, van leraar op leerling; de oudste van de drie.",
+        "introTitle": "De geschiedenis van de Basrische grammatici van al-Sirafi",
+        "entriesTitle": "De grammatici per eeuw",
+        "entriesLead": "Elke vermelding onder de islamitische eeuw waarin haar man stierf, met haar nummer in het boek, het sterfjaar en de stad; het boek zelf gaat van leraar op leerling, generatie na generatie.",
+        "entryTitle": "{name} in Akhbar al-nahwiyyin",
+        "entryDescription": "{name}{died} in Akhbar al-nahwiyyin al-Basriyyin van al-Sirafi (vermelding {n}): het Arabisch van Krenkows druk, Beiroet 1936, gevocaliseerd, met ons Engels.",
+        "closing": "Het slot van de schrijver en het colofon",
+        "readBookLead": "Elke vermelding van al-Sirafi's Akhbar in het Arabisch en het Engels, verbonden met de pagina's van de geleerden."
       },
       "bughya": {
         "title": "Bughyat al-wu'at: de tabaqat van de grammatici van al-Suyuti",
@@ -1962,6 +1982,7 @@
     "balagha": "balagha (retorica)"
   },
   "places": {
+    "beirut": "Beiroet",
     "cairo": "Caïro",
     "calcutta": "Calcutta",
     "cambridge": "Cambridge",

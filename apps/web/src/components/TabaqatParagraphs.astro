@@ -11,6 +11,7 @@ import type { TabaqatBook, TabaqatParagraphIn } from "@nahwi/content";
  * On an Arabic page the Arabic stands alone (`arabicAlone`). A sub-heading of the print stands out as one. The page
  * loads scripts/copy-text.js. With `notes` (the preface's, a part's after the entries, the closing's: one line for each
  * place) the notes on the reading follow in a fold, as on an entry's page, in English until translated (`notesLang`).
+ * With `gaps` (an entry's pages that the scan does not show) a short note stands where each page is missing.
  */
 interface Props {
   book: TabaqatBook;
@@ -18,8 +19,9 @@ interface Props {
   locale: string;
   notes?: string;
   notesLang?: string;
+  gaps?: { after: number; page: string }[];
 }
-const { book, paragraphs, locale, notes, notesLang = "en" } = Astro.props;
+const { book, paragraphs, locale, notes, notesLang = "en", gaps = [] } = Astro.props;
 const alone = arabicAlone(locale);
 const rtl = dirOf(locale) === "rtl";
 // The language of the text under the Arabic, set on it where it is not the page's own (English on a page in another language).
@@ -48,7 +50,9 @@ const runs = (ar: string) => {
 
 <div class="tb-pars">
   {
-    paragraphs.map((x) => (
+    paragraphs.map((x, i) => (
+      <>
+      {gaps.filter((g) => g.after === i).map((g) => <p class="tb-gap"><a class="tb-page" href={scanHref(book, g.page)} rel="noopener">{fmt(P.page, { pages: g.page })}</a> {fmt(T.gap, { page: g.page })}</p>)}
       <div class:list={["tb-par", { "tb-sub": x.sub }]}>
         <p class="tb-par-tools">
           <a class="tb-page" href={scanHref(book, x.page)} rel="noopener" title={fmt(T.pageInScan, { page: x.page })}>{fmt(P.page, { pages: x.page })}</a>
@@ -59,8 +63,10 @@ const runs = (ar: string) => {
         </div>
         {x.en && !alone && <p class="tb-en" lang={langOf(x) === locale ? undefined : langOf(x)} dir={langOf(x) !== locale && rtl ? "ltr" : undefined}>{x.en}</p>}
       </div>
+      </>
     ))
   }
+  {gaps.filter((g) => g.after >= paragraphs.length).map((g) => <p class="tb-gap"><a class="tb-page" href={scanHref(book, g.page)} rel="noopener">{fmt(P.page, { pages: g.page })}</a> {fmt(T.gap, { page: g.page })}</p>)}
 </div>
 {notes && (
   <details class="tb-notes">
