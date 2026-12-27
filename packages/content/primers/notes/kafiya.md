@@ -68,8 +68,8 @@ noun, the verb, the particle) is in preparation and is listed in `soon` of `prim
   the rule they illustrate (diptotes without tanwīn, declined ones with it).
 - p. 4 **«(العجمة) شرطها أن تكون علمية في العجمية أو تحرك الأوسط أو زيادة على الثلاثة»**: both the Jawāʾib print
   and the lithograph read «أو» before «تحرك» (the lithograph has «في العجمة» for «في العجمية»); the examples (Nūḥ declined) need «و»: the proper name always, and with it
-  a vowelled middle or more than three letters, as Hidāyat al-naḥw puts it. We keep the print's «أَوْ» and lesson 15
-  explains the sense. A teacher should say whether to correct the text.
+  a vowelled middle or more than three letters, as Hidāyat al-naḥw puts it. The print's «أَوْ» was kept at
+  first; since the second reading (below) the text has «وَتَحَرُّكُ», with Jāmī p. 28.
 - p. 4–5 «وسراويل إذا لم يصرف وهو الأكثر فقد قيل إنه أعجمي حمل على موازنه وقيل عربي جمع سروالة تقديرا»: as printed.
 - p. 5 «إن كانا في اسم فشرطه العلمية»: كَانَا (masculine dual) as printed.
 - p. 5 «فانتفاء فعلانة وقيل وجود فعلى»: the pattern names vowelled فَعْلَانَةَ (as the name of a pattern, a diptote)
@@ -117,7 +117,7 @@ noun, the verb, the particle) is in preparation and is listed in `soon` of `prim
 - p. 6 «مختلفين»: vowelled مُخْتَلِفَيْنِ, a ḥāl of the two verbs.
 - p. 6 «وجاز خلافا للفراء»: both prints. Lesson 25 reads it as “letting the second govern is allowed, against al-Farrāʾ”,
   with al-Farrāʾ's reason as our Hidāyat al-naḥw gives it. Check.
-- p. 6 «الا ان يمنع مانع فتظهر»: vowelled فَتُظْهِرَ, in naṣb after the fāʾ, coordinated with يَمْنَعَ.
+- p. 6 «الا ان يمنع مانع فتظهر»: vowelled فَتُظْهِرُ since the second reading (below), with Jāmī's print; before, فَتُظْهِرَ, coordinated with يَمْنَعَ.
 - p. 6 «وقول امرئ القيس * كفاني ولم اطلب قليل من المال * ليس منه»: the print sets the half-verse between stars; we give it
   inline with a colon, since it is a single hemistich quoted in prose.
 - p. 6 «الى فُعِلَ او يُفْعَلُ»: the print itself vowels the two patterns (and «ضُرِبَ» on p. 7):
@@ -1108,3 +1108,59 @@ Corrected in the lessons (numbers as in this file):
 - 26-1: With a visible pronoun the nūn is treated as… → With a visible pronoun the nūn of emphasis is treated as…
 - 13-2: The wāw tells… → The coupling wāw tells…
 - 23-2: It tells of the femininity of… → The silent tāʾ of the feminine tells of the femininity of…
+
+## Second reading of lessons 1–38 (27 December 2026)
+
+By a second reader. These lessons had gone live without one. Lesson numbers here are those of the book.
+
+**The original.** Pp. 2–8 were transcribed anew from the page images (300 dpi, the frame only) and compared by script with the 42 passages:
+1154 words of the print, nothing missing, nothing twice, the pages right. The differences in letters were those already listed (بِأَحَدِ on
+p. 2, وَإِذَا on p. 6, and the old spellings فى ما, كثلث, لو لا). As a third witness the words of al-Kāfiya inside Jāmī's commentary
+(`primers/notes/jami.md`) were read at the doubtful places; the lithograph (its pp. 2–3) was read again for pp. 2–4. The eleven quotations of the
+Qurʾān were compared with the muṣḥaf: words, sura and verse are right (76:4 in the reading with tanwīn, as the lesson says).
+
+Changed in the original, 2:
+
+- **p. 4 «أو تحرك الأوسط أو زيادة على الثلاثة» → «وَتَحَرُّكُ الْأَوْسَطِ أَوْ زِيَادَةٌ عَلَى الثَّلَاثَةِ»** (the conditions of foreignness, lesson 15). So Jāmī p. 28, who
+  marks the wāw as al-Kāfiya's own word and calls what follows it «شرطها الثاني». Both the Jawāʾib print and the lithograph have «أو», but the
+  conclusion the book itself draws («فنوح منصرف») is impossible with it, and the lithograph is careless just here (it runs the sentences on
+  definiteness and foreignness into one). The lesson, a task and a question that turned on the “or” of the print were reworded.
+- **p. 6 «فَتُظْهِرَ» → «فَتُظْهِرُ»** (lesson 26): Jāmī's print has the ḍamma (p. 45), and the sense asks for it (“and then you say it”).
+
+Settled by Jāmī, no change: «بأحد» (p. 5); مُفْرَدٍ and مُفْرَدٌ both possible (p. 4); وَحَمُوكِ with kasra, «بكسر الكاف» (p. 16); مُضَافَةً and مُضَافًا as
+ḥāls (pp. 16–17); «وإذا انتفى الإعراب لفظا فيهما» (p. 39); «غير متصل به» (p. 40); وَضُرِبَ as a passive (p. 34); Sībawayh as the
+subject of «وخالف» (p. 35).
+
+**Corrected in the lessons:**
+
+- 5, task 1: “the meaning did not change” (the two verbs differ) → “the doer did not”.
+- 8: “the trap in all three classes” → “the last two”: the six nouns have no nūn.
+- 12: ukhar as an elative “without al- and without min” → “without al- and without iḍāfa”: it is without these two that an elative keeps one form.
+- 13, question 5: the wrong option “a mistake in the Qurʾān” → “a slip of the scribes”.
+- 14, task 1: the Arabic of the answer gave Daʿd one form only; now both, as the answer says.
+- 16: farzān → firzān (Jāmī p. 29 «أو فرزان بكسر الفاء»).
+- 18: arbaʿ “takes no tāʾ” was wrong (arbaʿatun); now: its tāʾ goes with masculine nouns and is not that of the feminine (Jāmī p. 34).
+- 20, question 5: the explanation said that no particle is like the verb in meaning, against inna and its sisters; now: it takes no fāʿil.
+- 23, question 1: “In the book” added, since others make Zaydun, in answer to man qāma?, a mubtadaʾ.
+- 29, question 6: “the adjective” was a second right answer (Jāmī p. 47: «مسندا إليه» keeps out the khabar and the second kind of mubtadaʾ) → “the ism of inna”.
+- 38: fīhā in lā ghulāma rajulin ẓarīfun fīhā is a second khabar in Jāmī's reading (p. 57); said in the lesson, and taken out of the options of
+  question 1, where it was a second right answer.
+- References to a lesson by its number, 24 places → by its subject (4, 5, 8, 11, 13–16, 18, 20, 22, 25, 29–31, 33, 34, 36–38).
+- Quiz prompts that leaned on another question or on the text, 23: 6-3, 7-5, 15-7, 17-6, 20-4, 20-7, 23-3, 23-7, 24-7, 25-1, 25-2, 25-3, 25-5, 25-6, 25-7, 26-1,
+  26-2, 26-4, 28-1, 28-2, 28-3, 29-6, 30-2.
+- `textEdition.note`: a slip of the print is no longer said to occur only “in a later part”.
+
+The right answers of lessons 20–38 stand mostly at the second place; left so, since the site shuffles the options. Every change of wording was
+carried into the eight translations.
+
+### For the teacher
+
+- p. 4 «وتحرك الأوسط»: the correction above, against both prints that we follow.
+- p. 4 «وباب قطام في بني تميم»: Jāmī's print vowels قَطَامَ (p. 25), as Tamīm say it; ours is قَطَامِ, the name as it is cited. Kept.
+- p. 8 «أو ضربي زيدا قائما»: Jāmī has «و» (p. 55); the Jawāʾib print's «أو» is kept. Other small differences of Jāmī's text, not taken over: «أن يلي الفعل» for
+  «فعله» (p. 39), «ويختار» for «فيختار» (p. 43), «المتضادين» for «متضادين» (p. 37), «نحو لا غلام رجل» for «مثل» (p. 57); «وصفا» on our p. 4 is with him
+  his own word (p. 25).
+- Lesson 25 gives al-Farrāʾ's view as the book does; Jāmī (p. 44) says that this report of him is not the well-known one. Not said in the lesson.
+- Lesson 38: the translation “clever in it” leaves the reading of fīhā open; a gloss on Jāmī p. 57 defends joining it to ẓarīfun.
+- From common knowledge, not from the print, and kept because well known: Nāfiʿ for salāsilan (76:4); 85:10 as the evidence for the fāʾ after inna; the verses named
+  in the lessons on the diptote (4:3, 2:184, 74:42, 71:1, 2:187). The next verse of Imruʾ al-Qays, told in lesson 26, is quoted by Jāmī (p. 45).

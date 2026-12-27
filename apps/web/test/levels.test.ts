@@ -97,7 +97,7 @@ describe("the books in preparation", () => {
   });
 });
 
-// A book put on the site in stages (a primer's `soon`, al-Kāfiya from 19 to 27 December 2026, the Alfiyya since 20 December):
+// A book put on the site in stages (a primer's `soon`, al-Kāfiya from 19 to 27 December 2026, the Alfiyya and al-Shāfiya from 20 to 27 December, Sharḥ Jāmī too; none is now):
 // its parts still in preparation come after its parts, under ids of their own, and while there are any it offers no exam and no certificate.
 describe("a book in stages", () => {
   it("names its parts in preparation apart from its parts", () => {
@@ -109,9 +109,9 @@ describe("a book in stages", () => {
   it("is unfinished while it has parts in preparation, and only then", () => {
     for (const p of primers()) expect(primerUnfinished(p.id)).toBe(p.soon.length > 0);
     expect(primerUnfinished("kafiya")).toBe(false);
-    expect(primerUnfinished("alfiyya")).toBe(true);
-    expect(primerUnfinished("shafiya")).toBe(true);
-    expect(primerUnfinished("jami")).toBe(true);
+    expect(primerUnfinished("alfiyya")).toBe(false);
+    expect(primerUnfinished("shafiya")).toBe(false);
+    expect(primerUnfinished("jami")).toBe(false);
     expect(primerUnfinished("hidaya")).toBe(false);
   });
   // Level 3 numbers its courses across both lanes, ṣarf first: al-Shāfiya, al-Kāfiya, Sharḥ Jāmī on the Indian path.
