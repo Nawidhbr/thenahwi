@@ -8301,7 +8301,7 @@
       "interdite",
       "irrégulière"
      ],
-     "explanation": "« Il est permis de compenser. »"
+     "explanation": "« Il est permis de compenser la suppression de la lettre ajoutée. »"
     },
     {
      "prompt": "Hurayjîm vient de…",
@@ -10100,6 +10100,2520 @@
       "un diminutif"
      ],
      "explanation": "Laban, le lait, et nabl, les flèches."
+    }
+   ]
+  },
+  "81": {
+   "title": "Le pluriel brisé, et les pluriels de fa'l",
+   "body": [
+    "L'arabe a deux sortes de pluriel. Le pluriel sain ajoute une finale et laisse le mot entier. Le pluriel brisé (jam' al-taksîr) change le mot lui-même : fals (une petite pièce de monnaie), fulûs. Ce chapitre traite du second. Ses schèmes ne peuvent pas se déduire du singulier avec certitude ; on les a entendus. Ce qui peut s'apprendre, c'est quel pluriel est habituel pour quelle sorte de singulier, et c'est ce que donne le livre.",
+    "Ses termes sont choisis pour cela. « Ghâlib », qui prévaut : le pluriel à attendre quand on ne sait rien d'autre. « Il est venu » : entendu dans un certain nombre de noms. « Irrégulier » : entendu dans un mot ou deux. L'ordre est celui des singuliers : les noms de trois lettres d'après leurs dix schèmes, puis ceux qui ont un tâ', puis les adjectifs, puis les noms qui ont une lettre ajoutée. Un nom et un adjectif du même schème sont tenus à part, puisqu'ils diffèrent souvent.",
+    "Quatre schèmes sont pour le petit nombre, de trois à dix : af'ul, af'âl, af'ila et fi'la. Les autres sont pour le grand nombre. Fals a un pluriel de chaque sorte : aflus et fulûs. Si un nom n'a qu'un seul pluriel, celui-ci sert pour les deux.",
+    "Quand le 'ayn est faible, comme dans thawb (un vêtement), af'ul mettrait une damma sur le wâw, ce qui est lourd ; af'âl prend donc sa place : athwâb. Fi'âl est venu aussi, comme zinâd de zand (un bâton à feu), mais non dans « la classe de sayl » (un torrent), dont la lettre du milieu est un yâ'. Puis les irréguliers : ri'lân de ra'l (une jeune autruche), butnân de batn (un ventre ; un creux du terrain), ghirada de ghard (une sorte de truffe), suquf de saqf (un toit) et anjida de najd (une terre élevée)."
+   ],
+   "terms": [
+    "le pluriel brisé, qui change la forme du singulier",
+    "le pluriel de petit nombre : af'ul, af'âl, af'ila, fi'la",
+    "le pluriel de grand nombre",
+    "le pluriel qui prévaut, celui qu'il faut attendre"
+   ],
+   "examples": [
+    "petit nombre et grand nombre",
+    "un 'ayn faible : af'âl",
+    "fi'âl, de zand",
+    "irréguliers"
+   ],
+   "text": [
+    "Le pluriel. Le nom trilitère : ce qui est comme fals a le plus souvent aflus et fulûs, et la classe de thawb athwâb. Zinâd est venu, en dehors de la classe de sayl ; ri'lân, butnân, ghirada, suquf et anjida sont irréguliers."
+   ],
+   "tasks": [
+    {
+     "prompt": "Quel pluriel attendriez-vous pour un nom comme ka'b (une cheville), si vous deviez en former un ? Répondez en transcription.",
+     "answer": "Ak'ub pour le petit nombre et ku'ûb pour le grand, puisque ka'b est fa'l avec des lettres saines, comme fals."
+    },
+    {
+     "prompt": "Pourquoi thawb ne suit-il pas fals ?",
+     "answer": "Parce que sa lettre du milieu est un wâw, et que dans af'ul ce wâw devrait porter une damma, ce qui est lourd. Af'âl lui donne une fatha : athwâb."
+    },
+    {
+     "prompt": "Quelle est la différence entre « il est venu » et « irrégulier » dans ce chapitre ?",
+     "answer": "Ce qui « est venu » a été entendu dans un certain nombre de noms de cette sorte, bien que ce ne soit pas le pluriel habituel. Ce qui est irrégulier a été entendu dans des mots isolés, et aucun autre nom ne peut être formé sur leur modèle."
+    }
+   ],
+   "diagram": {
+    "caption": "Les pluriels de fa'l (p. 6)",
+    "labels": {
+     "Singular": "Singulier",
+     "Plural": "Pluriel",
+     "Standing": "Statut",
+     "prevalent, few": "prévaut, petit nombre",
+     "prevalent, many": "prévaut, grand nombre",
+     "weak ʿayn": "'ayn faible",
+     "zand": "zand",
+     "came too": "est venu aussi",
+     "saqf": "saqf",
+     "irregular": "irrégulier",
+     "najd": "najd"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Un pluriel brisé est un pluriel qui…",
+     "options": [
+      "ajoute ûn ou în",
+      "est fautif",
+      "change la forme du singulier",
+      "ne s'emploie qu'en vers"
+     ],
+     "explanation": "Le mot est « brisé » et assemblé de nouveau."
+    },
+    {
+     "prompt": "Lequel est un pluriel de petit nombre ?",
+     "options": [
+      "aflus",
+      "fulûs",
+      "zinâd",
+      "suquf"
+     ],
+     "explanation": "Af'ul est l'un des quatre schèmes du petit nombre."
+    },
+    {
+     "prompt": "Le pluriel habituel de thawb est…",
+     "options": [
+      "athwub",
+      "thuwûb",
+      "thawâwib",
+      "athwâb"
+     ],
+     "explanation": "Un 'ayn faible appelle af'âl."
+    },
+    {
+     "prompt": "« Ghâlib » veut dire que le pluriel est…",
+     "options": [
+      "le seul permis",
+      "trouvé une seule fois",
+      "celui qu'il faut attendre",
+      "un pluriel du pluriel"
+     ],
+     "explanation": "Il prévaut, mais non sans exception."
+    },
+    {
+     "prompt": "On n'emploie pas fi'âl pour fa'l quand sa lettre du milieu est…",
+     "options": [
+      "un wâw",
+      "un yâ'",
+      "une hamza",
+      "une lettre saine"
+     ],
+     "explanation": "« En dehors de la classe de sayl. »"
+    },
+    {
+     "prompt": "Suquf, de saqf, est…",
+     "options": [
+      "le pluriel qui prévaut",
+      "un pluriel de petit nombre",
+      "un pluriel sain",
+      "irrégulier"
+     ],
+     "explanation": "Il est dans la liste des pluriels irréguliers du livre."
+    },
+    {
+     "prompt": "Les pluriels de petit nombre s'emploient pour…",
+     "options": [
+      "trois à dix",
+      "un à trois",
+      "dix à cent",
+      "deux exactement"
+     ],
+     "explanation": "La limite ordinaire du pluriel de petit nombre."
+    }
+   ]
+  },
+  "82": {
+   "title": "Les pluriels de fi'l et fu'l",
+   "body": [
+    "Fi'l a af'âl pour le petit nombre et fu'ûl [فُعُولٌ] pour le grand : himl (une charge), ahmâl, humûl. Fu'l a la même paire : qur', aqrâ', qurû'. Apprenez fa'l, fi'l et fu'l ensemble : tous trois ont fu'ûl pour le grand nombre, et fa'l seul a af'ul pour le petit.",
+    "Qur' est un mot du droit. Il désigne la période menstruelle ou le temps de pureté entre deux d'entre elles, et les hanafites et les shâfi'ites diffèrent sur celui des deux qui est visé dans « trois qurû' » (al-Baqara 2:228). Le grammairien y remarque autre chose : le verset compte trois, un petit nombre, avec un pluriel de grand nombre. L'une des formes peut s'employer pour l'autre.",
+    "D'autres pluriels sont venus pour fi'l : qidâh de qidh (un bois de flèche), arjul de rijl (un pied), sinwân de sinw (l'un de plusieurs palmiers issus d'une même souche), dhu'bân de dhi'b (un loup), qirada de qird (un singe). Et pour fu'l : qirata de qurt (une boucle d'oreille), khifâf de khuff (une bottine).",
+    "Fulk (un navire, des navires) mérite un second regard, parce que le singulier et le pluriel sonnent de même. Ce n'est pas un mot sans pluriel, car les Arabes comptent avec lui et l'emploient avec un verbe au féminin. Les savants disent que la damma du singulier est celle de qufl, et la damma du pluriel celle de humr : deux schèmes qui se trouvent coïncider.",
+    "Avec un wâw au milieu, fu'l a fi'lân : 'ûd (un bâton), 'îdân, où le wâw est changé en yâ' après la kasra. De même hût, hîtân."
+   ],
+   "terms": [
+    "un schème de grand nombre, comme qurû'",
+    "un schème de petit nombre, comme ahmâl",
+    "la période menstruelle, ou la pureté entre deux périodes",
+    "« il est venu sur » : entendu dans certains noms"
+   ],
+   "examples": [
+    "fi'l : petit nombre et grand nombre",
+    "fu'l : petit nombre et grand nombre",
+    "d'autres pluriels de fi'l",
+    "d'autres pluriels de fu'l",
+    "fu'l avec un wâw : fi'lân"
+   ],
+   "text": [
+    "Ce qui est comme himl a ahmâl et humûl ; il est venu aussi qidâh et arjul, et sinwân, dhu'bân et qirada.",
+    "Ce qui est comme qur' a aqrâ' et qurû' ; il est venu aussi qirata, khifâf et fulk ; et la classe de 'ûd a 'îdân."
+   ],
+   "tasks": [
+    {
+     "prompt": "Quels pluriels essaieriez-vous d'abord pour 'ilm (une science) et qufl (un cadenas) ? Répondez en transcription.",
+     "answer": "Pour 'ilm, a'lâm et 'ulûm, dont 'ulûm est en usage ; pour qufl, aqfâl et qufûl, dont aqfâl est le plus courant."
+    },
+    {
+     "prompt": "Que montre le verset des trois qurû' à propos des pluriels de petit et de grand nombre ?",
+     "answer": "Que l'un peut tenir lieu de l'autre : le nombre est petit, et pourtant on emploie le pluriel de grand nombre."
+    },
+    {
+     "prompt": "Comment sait-on que fulk, au pluriel, est bien un pluriel ?",
+     "answer": "Par son emploi : on le compte et il prend un verbe au féminin. Sa forme, dit-on, est d'un autre schème que celle du singulier, bien qu'elle sonne de même."
+    }
+   ],
+   "diagram": {
+    "caption": "Trois schèmes dont le milieu est quiescent (p. 6)",
+    "labels": {
+     "Singular": "Singulier",
+     "Few": "Petit nombre",
+     "Many": "Grand nombre",
+     "thiyāb": "thiyâb",
+     "aʿwād": "a'wâd"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel de grand nombre habituel de fi'l est…",
+     "options": [
+      "fu'ûl [فُعُولٌ]",
+      "af'ul",
+      "fi'lân",
+      "fu'ul [فُعُلٌ]"
+     ],
+     "explanation": "Himl, humûl."
+    },
+    {
+     "prompt": "Aqrâ' et qurû' sont les pluriels de…",
+     "options": [
+      "qâri'",
+      "qirâ'a",
+      "qarya",
+      "qur'"
+     ],
+     "explanation": "Petit nombre et grand nombre."
+    },
+    {
+     "prompt": "Sinwân est le pluriel de…",
+     "options": [
+      "sanam",
+      "sâni'",
+      "sinw",
+      "sun'"
+     ],
+     "explanation": "L'un de plusieurs palmiers issus d'une même souche."
+    },
+    {
+     "prompt": "Qird a pour pluriel…",
+     "options": [
+      "qurûda",
+      "qirada",
+      "aqrida",
+      "qurdân"
+     ],
+     "explanation": "Sur le schème fi'ala."
+    },
+    {
+     "prompt": "Fulk est un mot dont le pluriel…",
+     "options": [
+      "n'existe pas",
+      "est toujours aflâk",
+      "est un pluriel sain",
+      "a la même forme que le singulier"
+     ],
+     "explanation": "Deux schèmes qui coïncident."
+    },
+    {
+     "prompt": "Le pluriel de 'ûd est…",
+     "options": [
+      "'îdân",
+      "'ûdân",
+      "'uyûd",
+      "a'yâd"
+     ],
+     "explanation": "Le wâw devient yâ' après la kasra."
+    },
+    {
+     "prompt": "De fa'l, fi'l et fu'l, lequel a af'ul pour pluriel de petit nombre habituel ?",
+     "options": [
+      "fi'l",
+      "fa'l",
+      "fu'l",
+      "tous les trois"
+     ],
+     "explanation": "Fals, aflus ; les autres ont af'âl."
+    }
+   ]
+  },
+  "83": {
+   "title": "Les pluriels de fa'al, fa'il et fa'ul",
+   "body": [
+    "Voici maintenant les noms dont la deuxième lettre a une voyelle. Il y a sept schèmes de cette sorte, et tous sauf un ont af'âl pour pluriel de petit nombre ; la question est de savoir ce qu'ils ont d'autre.",
+    "Fa'al a af'âl et fi'âl : jamal (un chameau), ajmâl, jimâl. Avec un 'ayn faible, comme dans tâj (une couronne), dont l'alif était un wâw, le pluriel est fi'lân : tîjân. C'est le plus riche des trois schèmes, et six autres pluriels sont venus pour lui : dhukûr de dhakar (un mâle), azmun de zaman (un temps), khirbân de kharab (une outarde mâle), humlân de hamal (un agneau), jîra de jâr (un voisin) et hijlâ de hajal (des perdrix), sur un schème que presque aucun autre nom n'a.",
+    "Fa'il a af'âl « dans les deux », c'est-à-dire pour le petit et pour le grand nombre : fakhidh (une cuisse), afkhâdh. Il est venu aussi numûr [نُمُورٌ] et numur [نُمُرٌ], de namir (un léopard). Fa'ul a lui aussi af'âl dans les deux : 'ajuz (l'arrière-train), a'jâz ; et sibâ' est venu, de sabu' (une bête de proie).",
+    "Un mot a l'air d'un pluriel et n'en est pas un : « rajla n'est pas un pluriel brisé ». On le dit d'un certain nombre d'hommes, de rajul. Mais fa'la n'est pas parmi les schèmes du pluriel ; c'est donc un nom collectif (ism al-jam'), de la sorte qui a une leçon à elle à la fin du chapitre."
+   ],
+   "terms": [
+    "« dans les deux » : pour le petit et pour le grand nombre",
+    "un schème de grand nombre, comme tîjân",
+    "le fait de briser le singulier pour former un pluriel"
+   ],
+   "examples": [
+    "fa'al : petit nombre et grand nombre",
+    "fa'al avec un 'ayn faible",
+    "d'autres pluriels de fa'al",
+    "fa'il : dans les deux",
+    "de namir",
+    "fa'ul : dans les deux ; et sibâ' de sabu'"
+   ],
+   "text": [
+    "Ce qui est comme jamal a ajmâl et jimâl, et la classe de tâj tîjân ; il est venu aussi dhukûr, azmun, khirbân, humlân, jîra et hijlâ.",
+    "Ce qui est comme fakhidh a afkhâdh dans les deux, et il est venu aussi numûr [نُمُورٌ] et numur [نُمُرٌ]. Ce qui est comme 'ajuz a a'jâz dans les deux, et il est venu aussi sibâ' ; rajla n'est pas un pluriel brisé."
+   ],
+   "tasks": [
+    {
+     "prompt": "Que veut dire « dans les deux », et pour quels schèmes le livre le dit-il ici ?",
+     "answer": "Qu'un seul pluriel sert pour le petit et pour le grand nombre. Il le dit de fa'il, afkhâdh, et de fa'ul, a'jâz."
+    },
+    {
+     "prompt": "Pourquoi tîjân s'écrit-il avec un yâ' alors que tâj avait un wâw ?",
+     "answer": "Le schème est fi'lân ; le wâw se tiendrait donc quiescent après une kasra, et il y devient yâ', comme dans 'îdân."
+    },
+    {
+     "prompt": "Pourquoi rajla n'est-il pas compté comme un pluriel brisé ?",
+     "answer": "Parce que son schème, fa'la, n'est pas l'un des schèmes du pluriel. C'est un nom collectif."
+    }
+   ],
+   "diagram": {
+    "caption": "Les pluriels de fa'al, fa'il et fa'ul (p. 6)",
+    "labels": {
+     "Singular": "Singulier",
+     "Few": "Petit nombre",
+     "Many": "Grand nombre",
+     "Also came": "Est venu aussi"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Les pluriels habituels de jamal sont…",
+     "options": [
+      "ajmul et jumûl",
+      "jamlân et jumul",
+      "ajmila et jimla",
+      "ajmâl et jimâl"
+     ],
+     "explanation": "Petit nombre et grand nombre."
+    },
+    {
+     "prompt": "Le pluriel de tâj est…",
+     "options": [
+      "atwija",
+      "tuyûj",
+      "tîjân",
+      "tawâ'ij"
+     ],
+     "explanation": "Un 'ayn faible dans fa'al : fi'lân."
+    },
+    {
+     "prompt": "Jîra est un pluriel de…",
+     "options": [
+      "jur'a",
+      "jâr",
+      "jarra",
+      "jawr"
+     ],
+     "explanation": "Un voisin."
+    },
+    {
+     "prompt": "Fakhidh a afkhâdh pour…",
+     "options": [
+      "le petit nombre seulement",
+      "le grand nombre seulement",
+      "les vers seulement",
+      "le petit et le grand nombre également"
+     ],
+     "explanation": "« Dans les deux. »"
+    },
+    {
+     "prompt": "Numûr [نُمُورٌ] est le pluriel de…",
+     "options": [
+      "namir",
+      "namla",
+      "nahr",
+      "nimra"
+     ],
+     "explanation": "Un léopard, sur le schème fa'il."
+    },
+    {
+     "prompt": "Sibâ' vient d'un singulier du schème…",
+     "options": [
+      "fa'l",
+      "fa'ul",
+      "fi'l",
+      "fu'l"
+     ],
+     "explanation": "De sabu', une bête de proie."
+    },
+    {
+     "prompt": "Rajla est…",
+     "options": [
+      "un pluriel brisé",
+      "un pluriel sain",
+      "un nom collectif",
+      "un féminin singulier"
+     ],
+     "explanation": "« Rajla n'est pas un pluriel brisé. »"
+    }
+   ]
+  },
+  "84": {
+   "title": "Les pluriels des quatre derniers schèmes ; deux limites pour un 'ayn faible",
+   "body": [
+    "Trois des quatre schèmes qui restent ont af'âl dans les deux : 'inab (le raisin), a'nâb ; ibil (des chameaux), âbâl ; 'unuq (un cou), a'nâq. Pour le premier, il est venu aussi adlu' et dulû', de dila' (une côte).",
+    "Fu'al se tient à part. Son pluriel est fi'lân : surad (une pie-grièche), sirdân, dans les deux. Les savants expliquent que le schème est courant pour les animaux et prend un pluriel à lui. Il est venu aussi artâb, de rutab (des dattes fraîches), et ribâ', de ruba' (un chamelon né au printemps).",
+    "Avec cela, les dix schèmes sont au complet, et le livre ajoute ce qu'un 'ayn faible ne permet pas. « Ils se sont abstenus de af'ul » : la damma tomberait sur un wâw ou un yâ'. Pourtant, on a entendu aqwus de qaws (un arc), athwub de thawb, a'yun de 'ayn et anyub de nâb (une canine). Ils sont irréguliers au regard de la règle, bien que a'yun soit dans le Coran et dans toutes les bouches : irrégulier, en sarf, veut dire « en dehors de la règle », non « mauvais arabe ».",
+    "Deux autres schèmes sont partagés. Fi'âl [فِعَالٌ] est pour le wâw et non pour le yâ' : thawb a thiyâb, bayt (une maison) n'a pas de biyât. Fu'ûl [فُعُولٌ] est l'inverse : bayt a buyût, thawb n'a pas de thuwûb. Un wâw avec damma devant un autre wâw est lourd, et dans fi'âl le wâw devient un yâ', de sorte qu'un nom à yâ' se confondrait avec lui. Fu'ûj, de fawj (une troupe), et su'ûq, de sâq (une jambe), sont irréguliers ; tous deux changent le wâw en hamza pour le rendre supportable."
+   ],
+   "terms": [
+    "un nom dont la lettre radicale du milieu est faible",
+    "« ils se sont abstenus de » : un schème qu'on n'emploie pas",
+    "un schème de grand nombre ; avec un 'ayn faible, seulement pour le wâw"
+   ],
+   "examples": [
+    "fi'al [فِعَلٌ]",
+    "fi'il",
+    "fu'ul [فُعُلٌ]",
+    "fu'al a fi'lân",
+    "af'ul avec un 'ayn faible : irrégulier",
+    "fu'ûl [فُعُولٌ] avec un wâw : irrégulier"
+   ],
+   "text": [
+    "Ce qui est comme 'inab a a'nâb dans les deux, et adlu' et dulû' sont venus. Ce qui est comme ibil a âbâl dans les deux. Ce qui est comme surad a sirdân dans les deux, et artâb et ribâ' sont venus. Ce qui est comme 'unuq a a'nâq dans les deux.",
+    "Ils se sont abstenus de af'ul quand le 'ayn est faible ; aqwus, athwub, a'yun et anyub sont irréguliers. Ils se sont abstenus de fi'âl avec un yâ', non avec un wâw, comme de fu'ûl avec un wâw, non avec un yâ' ; fu'ûj et su'ûq sont irréguliers."
+   ],
+   "tasks": [
+    {
+     "prompt": "Donnez le pluriel de grand nombre de bayt et de thawb, et dites pourquoi ils diffèrent. Répondez en transcription.",
+     "answer": "Buyût et thiyâb. Avec un yâ' au milieu, on emploie fu'ûl, avec un wâw fi'âl, parce que fu'ûl donnerait deux wâw avec une damma, et que fi'âl ferait se ressembler les deux sortes."
+    },
+    {
+     "prompt": "A'yun se trouve dans le Coran. Comment le livre peut-il le dire irrégulier ?",
+     "answer": "Irrégulier veut dire qu'il quitte la règle de sa classe, qui n'a pas af'ul avec un 'ayn faible. Cela ne dit rien contre son emploi ni contre sa pureté."
+    },
+    {
+     "prompt": "Parcourez les dix schèmes du nom trilitère et dites lesquels ont af'âl pour pluriel habituel.",
+     "answer": "Tous, sauf fa'l avec des lettres saines, qui a af'ul, et fu'al, qui a fi'lân : fi'l, fu'l, fa'al, fa'il, fa'ul, fi'al [فِعَلٌ], fi'il et fu'ul [فُعُلٌ] l'ont, et fa'l avec un 'ayn faible l'a aussi."
+    }
+   ],
+   "diagram": {
+    "caption": "Les sept schèmes dont le milieu est voyellé (p. 6)",
+    "labels": {
+     "Pattern": "Schème",
+     "Singular": "Singulier",
+     "Usual plural": "Pluriel habituel",
+     "faʿal": "fa'al",
+     "faʿil": "fa'il",
+     "faʿul": "fa'ul",
+     "fiʿal": "fi'al",
+     "fiʿil": "fi'il",
+     "fuʿal": "fu'al",
+     "fuʿul": "fu'ul"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel de 'unuq est…",
+     "options": [
+      "'unûq [عُنُوقٌ]",
+      "a'nuq",
+      "a'nâq",
+      "'inqân"
+     ],
+     "explanation": "Af'âl dans les deux."
+    },
+    {
+     "prompt": "Quel schème a fi'lân pour pluriel habituel ?",
+     "options": [
+      "fi'al",
+      "fu'al",
+      "fi'il",
+      "fu'ul"
+     ],
+     "explanation": "Surad, sirdân."
+    },
+    {
+     "prompt": "Le pluriel de ibil est…",
+     "options": [
+      "ibâl",
+      "ubûl",
+      "iblân",
+      "âbâl"
+     ],
+     "explanation": "Af'âl : deux hamzas se rencontrent et deviennent â."
+    },
+    {
+     "prompt": "Pourquoi évite-t-on af'ul avec un 'ayn faible ?",
+     "options": [
+      "la damma se tiendrait sur une lettre faible",
+      "il n'a pas de pluriel",
+      "c'est un pluriel de grand nombre",
+      "il aurait l'air féminin"
+     ],
+     "explanation": "Une damma sur un wâw ou un yâ' est lourde."
+    },
+    {
+     "prompt": "Lequel est irrégulier ?",
+     "options": [
+      "a'nâb",
+      "aqwus",
+      "sirdân",
+      "âbâl"
+     ],
+     "explanation": "Af'ul avec un wâw au milieu."
+    },
+    {
+     "prompt": "Avec un yâ' au milieu, on n'emploie pas…",
+     "options": [
+      "fu'ûl",
+      "af'âl",
+      "fi'âl",
+      "de pluriel du tout"
+     ],
+     "explanation": "« Ils se sont abstenus de fi'âl avec un yâ'. »"
+    },
+    {
+     "prompt": "Su'ûq est le pluriel de…",
+     "options": [
+      "sâq",
+      "sûq",
+      "sâ'iq",
+      "sawîq"
+     ],
+     "explanation": "Une jambe ; irrégulier, puisque sa lettre du milieu est un wâw."
+    }
+   ]
+  },
+  "85": {
+   "title": "Les pluriels brisés des noms trilitères à tâ'",
+   "body": [
+    "Les noms trilitères qui se terminent par un tâ' sont pris dans le même ordre, d'après leurs voyelles. Avec un milieu quiescent, il y en a trois. Fa'la a fi'âl [فِعَالٌ] : qas'a (une écuelle), qisâ'. Fi'la a fi'al [فِعَلٌ] : liqha (une chamelle qui a du lait), liqah [لِقَحٌ]. Fu'la a fu'al : burqa (un sol de pierres et de sable), buraq. Les deux derniers sont faciles à retenir : la première voyelle reste, le tâ' s'en va, et la lettre du milieu prend une fatha.",
+    "À côté de ceux-ci, quelques autres sont venus. Pour fa'la : budûr et bidar, de badra (une bourse de dix mille dirhams), et nuwab, de nawba (un tour). Pour fi'la : liqâh [لِقَاحٌ], de liqha encore, et an'um, de ni'ma (un bienfait), que le Coran a comme pluriel de petit nombre (al-Nahl 16:112). Pour fu'la : hujûz, de hujza (l'endroit où se noue le pagne), et birâm, de burma (une marmite).",
+    "Avec un milieu voyellé : fa'ala a fi'âl, raqaba (un cou), riqâb. Il est venu aynuq, de nâqa (une chamelle), tiyar, de târa (une fois, un tour), et budn, de badana (un chameau pour le sacrifice à La Mecque). Aynuq est l'un des mots dont les lettres sont interverties : de nâqa on attend anwuq, et les lettres ont changé de place en chemin.",
+    "Fa'ila a fi'al : ma'ida (un estomac), mi'ad ; et fu'ala a fu'al : tukhama (une indigestion), tukham. Dans ce dernier, le pluriel semble n'être rien d'autre que le singulier sans son tâ'. C'est tout de même un vrai pluriel, car on l'emploie comme un féminin, tandis que tamr (des dattes), à côté de tamra, s'emploie comme un masculin singulier."
+   ],
+   "terms": [
+    "une écuelle : l'exemple de fa'la",
+    "le pluriel de fi'la, comme liqah [لِقَحٌ]",
+    "le pluriel de fu'la, comme buraq",
+    "le plus souvent"
+   ],
+   "examples": [
+    "fa'la : fi'âl",
+    "fi'la : fi'al ; fu'la : fu'al",
+    "d'autres qui sont venus",
+    "fa'ala : fi'âl",
+    "de nâqa, târa et badana",
+    "fa'ila et fu'ala"
+   ],
+   "text": [
+    "Le féminin. Ce qui est comme qas'a a qisâ' ; il est venu aussi budûr, bidar et nuwab. Ce qui est comme liqha a le plus souvent liqah [لِقَحٌ] ; il est venu aussi liqâh [لِقَاحٌ] et an'um. Ce qui est comme burqa a le plus souvent buraq ; il est venu aussi hujûz et birâm.",
+    "Ce qui est comme raqaba a riqâb ; il est venu aussi aynuq, tiyar et budn. Ce qui est comme ma'ida a mi'ad, et ce qui est comme tukhama, tukham."
+   ],
+   "tasks": [
+    {
+     "prompt": "Formez les pluriels habituels de qit'a (un morceau), ghurfa (une chambre) et jafna (une grande écuelle). Répondez en transcription.",
+     "answer": "Qita', ghuraf et jifân : fi'la a fi'al [فِعَلٌ], fu'la a fu'al, et fa'la a fi'âl [فِعَالٌ]."
+    },
+    {
+     "prompt": "Que s'est-il passé dans aynuq ?",
+     "answer": "Le nom est nâqa, de n-w-q, et le schème est af'ul, donc anwuq. Les lettres ont été interverties et le wâw est devenu un yâ'."
+    },
+    {
+     "prompt": "À quoi reconnaît-on que tukham est un pluriel et que tamr n'en est pas un ?",
+     "answer": "À leur emploi : tukham est traité comme un pluriel féminin, tamr comme un masculin singulier avec le sens d'une espèce."
+    }
+   ],
+   "diagram": {
+    "caption": "Les noms trilitères à tâ' (p. 6)",
+    "labels": {
+     "Pattern": "Schème",
+     "Singular": "Singulier",
+     "Plural": "Pluriel",
+     "faʿla": "fa'la",
+     "fiʿla": "fi'la",
+     "fuʿla": "fu'la",
+     "faʿala": "fa'ala",
+     "faʿila": "fa'ila",
+     "fuʿala": "fu'ala"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel habituel de fa'la, comme qas'a, est…",
+     "options": [
+      "fu'al",
+      "fi'âl",
+      "af'âl",
+      "fu'ûl"
+     ],
+     "explanation": "L'écuelle et les écuelles : qas'a, qisâ'."
+    },
+    {
+     "prompt": "Liqah [لِقَحٌ] est le pluriel de…",
+     "options": [
+      "laqûh",
+      "liqâh [لِقَاحٌ]",
+      "luqha",
+      "liqha"
+     ],
+     "explanation": "Fi'la a fi'al."
+    },
+    {
+     "prompt": "Fu'la a le plus souvent pour pluriel…",
+     "options": [
+      "fu'al",
+      "fi'al [فِعَلٌ]",
+      "fi'âl [فِعَالٌ]",
+      "af'ul"
+     ],
+     "explanation": "Burqa a pour pluriel buraq."
+    },
+    {
+     "prompt": "An'um est le pluriel de…",
+     "options": [
+      "na'am",
+      "ni'ma",
+      "na'îm [نَعِيمٌ]",
+      "nâ'im [نَاعِمٌ]"
+     ],
+     "explanation": "Un bienfait ; un pluriel de petit nombre."
+    },
+    {
+     "prompt": "Le pluriel habituel de raqaba est…",
+     "options": [
+      "ruqab",
+      "ruqûb",
+      "riqâb",
+      "arqiba"
+     ],
+     "explanation": "Fa'ala a fi'âl."
+    },
+    {
+     "prompt": "Aynuq est le pluriel de…",
+     "options": [
+      "nâqa",
+      "'unuq",
+      "nîqa",
+      "anqâ'"
+     ],
+     "explanation": "Avec ses lettres interverties."
+    },
+    {
+     "prompt": "Budn est le pluriel de…",
+     "options": [
+      "badan",
+      "bâdin",
+      "badûn",
+      "badana"
+     ],
+     "explanation": "Un chameau ou une vache pour le sacrifice."
+    }
+   ]
+  },
+  "86": {
+   "title": "Tamarât, kisarât, hujurât : la voyelle avant le pluriel féminin sain",
+   "body": [
+    "Le pluriel sain avec alif et tâ' laisse le mot entier, et pourtant il change quelque chose : dans un nom de trois lettres dont le milieu est quiescent, cette lettre du milieu prend une voyelle. Tamra (une datte) donne tamarât, avec fatha. La laisser quiescente, tamrât, n'est permis que lorsqu'un vers l'exige.",
+    "Si le singulier a une kasra en tête, deux voyelles sont possibles. La lettre du milieu peut prendre une fatha, la plus légère, ou une kasra, pour s'accorder à la première : kisra (un morceau), kisarât ou kisirât. Avec une damma en tête, il en est de même : hujra (une chambre), hujurât ou hujarât. La première de ces formes est la lecture de la plupart dans la sourate qui tire son nom de ce mot.",
+    "Les lettres faibles posent des limites. Après une fatha, un 'ayn faible reste quiescent : jawza (une noix), jawzât ; bayda (un œuf), baydât ; seule la tribu de Hudhayl « les a rendus égaux » et a dit jawazât. Après une kasra ou une damma, un 'ayn faible peut être quiescent ou prendre une fatha, comme dans dîma (une pluie continue) et dûla (un tour de fortune). Le même choix vaut là où accorder la voyelle serait pénible pour la dernière lettre : avec un wâw à la fin après une kasra, comme dans rishwa (un pot-de-vin), et avec un yâ' à la fin après une damma, comme dans ruqya (une incantation).",
+    "Les Banû Tamîm laissent parfois la lettre du milieu quiescente après une damma et une kasra dans les noms sains aussi : hujrât, kisrât. Et un nom géminé est quiescent dans tous les cas, car une voyelle séparerait les deux lettres semblables : shadda (un assaut), shaddât ; 'idda, 'iddât."
+   ],
+   "terms": [
+    "le pluriel sain avec alif et tâ'",
+    "ici : donner à un nom un pluriel sain",
+    "laisser une lettre quiescente",
+    "la nécessité, celle du vers",
+    "le géminé : la lettre du milieu et la dernière sont semblables"
+   ],
+   "examples": [
+    "fa'la : fatha",
+    "fi'la : fatha ou kasra",
+    "fu'la : damma ou fatha",
+    "un 'ayn faible après une fatha : quiescent, jawzât, baydât",
+    "quiescents ou avec fatha",
+    "chez les Tamîm"
+   ],
+   "text": [
+    "Quand on donne un pluriel sain à la classe de tamra, on dit tamarât, avec fatha, et la laisser quiescente est une nécessité du vers ; avec un 'ayn faible, elle est quiescente, comme jawza et bayda, et Hudhayl les rend égaux.",
+    "La classe de kisra a kisirât, avec fatha et avec kasra ; avec un 'ayn faible, comme dîma, et avec un wâw pour lâm faible, elle est quiescente ou prend une fatha.",
+    "Ce qui est comme hujra a hujurât, avec damma et avec fatha ; avec un 'ayn faible, et avec un yâ' pour lâm faible, elle est quiescente ou prend une fatha. Chez les Tamîm, ce qui est comme hujrât et kisrât est parfois laissé quiescent ; et le géminé est quiescent dans tous."
+   ],
+   "tasks": [
+    {
+     "prompt": "Formez tous les pluriels sains de sidra (un jujubier) et ghurfa (une chambre). Répondez en transcription.",
+     "answer": "Sidarât et sidirât, et chez les Tamîm sidrât. Ghurufât et ghurafât, et chez les Tamîm ghurfât."
+    },
+    {
+     "prompt": "Pourquoi rishwa ne peut-il pas avoir une kasra sur sa lettre du milieu au pluriel ?",
+     "answer": "Parce que la dernière lettre est un wâw, et qu'un wâw après deux kasras est lourd. La lettre du milieu est donc quiescente ou a une fatha."
+    },
+    {
+     "prompt": "Que se passe-t-il au pluriel d'un nom géminé comme 'idda, et pourquoi ?",
+     "answer": "Rien : 'iddât. Une voyelle sur la première des deux lettres semblables déferait le redoublement."
+    }
+   ],
+   "diagram": {
+    "caption": "La lettre du milieu avant -ât (p. 6)",
+    "labels": {
+     "Singular": "Singulier",
+     "Sound": "Sain",
+     "Weak ʿayn": "'Ayn faible",
+     "Weak lām": "Lâm faible",
+     "Doubled": "Géminé",
+     "faʿla": "fa'la",
+     "fatḥa": "fatha",
+     "sukūn": "sukûn",
+     "fiʿla": "fi'la",
+     "fatḥa, kasra": "fatha, kasra",
+     "sukūn, fatḥa": "sukûn, fatha",
+     "wāw: sukūn, fatḥa": "wâw : sukûn, fatha",
+     "fuʿla": "fu'la",
+     "fatḥa, ḍamma": "fatha, damma",
+     "yāʾ: sukūn, fatḥa": "yâ' : sukûn, fatha"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel sain de tamra est…",
+     "options": [
+      "tamrât",
+      "tamurât",
+      "tamirât",
+      "tamarât"
+     ],
+     "explanation": "La lettre du milieu prend une fatha ; le sukûn est pour le vers."
+    },
+    {
+     "prompt": "Kisra peut avoir…",
+     "options": [
+      "kisarât ou kisirât",
+      "kisrât seulement",
+      "kisurât",
+      "kasarât"
+     ],
+     "explanation": "Une fatha, ou une kasra pour s'accorder à la première voyelle."
+    },
+    {
+     "prompt": "Hujra peut avoir…",
+     "options": [
+      "hujrât seulement",
+      "hujurât ou hujarât",
+      "hijarât",
+      "hujirât"
+     ],
+     "explanation": "Une damma pour s'accorder, ou une fatha."
+    },
+    {
+     "prompt": "Le pluriel de bayda dans l'usage courant est…",
+     "options": [
+      "bayadât",
+      "bîdât",
+      "baydât",
+      "buyûdât"
+     ],
+     "explanation": "Un 'ayn faible après une fatha reste quiescent."
+    },
+    {
+     "prompt": "Qui a dit jawazât ?",
+     "options": [
+      "Hudhayl",
+      "Tamîm",
+      "Tayyi'",
+      "Kinâna"
+     ],
+     "explanation": "« Hudhayl les a rendus égaux. »"
+    },
+    {
+     "prompt": "Hujrât, avec un jîm quiescent, s'entend chez…",
+     "options": [
+      "Hudhayl",
+      "Quraysh",
+      "al-Azd",
+      "Tamîm"
+     ],
+     "explanation": "« Elle est parfois laissée quiescente chez les Tamîm. »"
+    },
+    {
+     "prompt": "La lettre du milieu d'un nom géminé est…",
+     "options": [
+      "toujours avec fatha",
+      "libre",
+      "toujours quiescente",
+      "supprimée"
+     ],
+     "explanation": "« Le géminé est quiescent dans tous. »"
+    }
+   ]
+  },
+  "87": {
+   "title": "Les adjectifs en -ât ; ard et ahl ; sana et ama",
+   "body": [
+    "Un adjectif garde son milieu quiescent : sa'ba (dure), sa'bât. La différence entre le nom et l'adjectif, qui parcourt tout le chapitre, s'entend ici dans une seule voyelle. Le nom est plus léger, puisqu'il se dit seul, et il supporte la voyelle ; l'adjectif s'appuie sur un autre mot et on le laisse tel quel.",
+    "Deux adjectifs ont la voyelle du nom : lajabât, de lajba (une brebis dont le lait s'est tari), et raba'ât, de rab'a (de taille moyenne). Le livre en donne la raison, « un regard vers la qualité de nom qu'ils avaient à l'origine » : c'étaient des noms avant qu'on les emploie pour qualifier, et le pluriel s'en souvient.",
+    "Certains noms sont féminins sans tâ' et prennent tout de même le pluriel en alif et tâ', ou s'emploient ainsi : ard (la terre), ahl (une maisonnée), 'urs (une noce), 'îr (une caravane). Ils suivent la règle des noms à tâ' qui ont la même première voyelle : aradât et ahalât comme tamarât, 'urusât comme hujurât, 'îrât ou 'iyarât comme le pluriel de dîma.",
+    "Dans « la classe de sana » (une année), le lâm s'est perdu et un tâ' en tient lieu. Ces mots peuvent prendre le pluriel en ûn, qui appartient en propre aux êtres masculins doués de raison, comme pour compenser la perte : sinûn, qilûn de qula (un bâton dans un jeu de garçons), thibûn de thuba (une troupe d'hommes). La première lettre prend une kasra, pour montrer que ce n'est pas un pluriel sain ordinaire, bien qu'on ait entendu qulûn avec damma. Ou bien ils prennent alif et tâ', avec le lâm ramené, comme sanawât et 'idawât (de 'ida, un arbre épineux), ou sans lui, comme thubât et hanât.",
+    "Enfin ama (une femme esclave), autrefois amawa. Son pluriel de petit nombre, af'ul, donne âmin [آمٍ] : les deux hamzas en tête font â, et le wâw de la fin devient yâ' après une kasra et tombe, comme dans qâdin. Le livre met à côté âkum, de akama (une butte), le même schème avec des lettres saines."
+   ],
+   "terms": [
+    "l'adjectif, opposé au nom (ism)",
+    "un regard vers le fait que le mot a été un nom",
+    "la classe des noms qui ont perdu leur lâm et ont un tâ' à sa place",
+    "les mots qui prennent ûn et în sans être des êtres masculins doués de raison"
+   ],
+   "examples": [
+    "des adjectifs avec la voyelle d'un nom",
+    "traités comme s'ils avaient un tâ'",
+    "les deux pluriels",
+    "le pluriel en ûn",
+    "avec le lâm ramené, et sans lui",
+    "af'ul dans un mot faible et dans un mot sain"
+   ],
+   "text": [
+    "Quant aux adjectifs, ils sont quiescents ; on a dit lajabât et raba'ât, par un regard vers la qualité de nom qu'ils avaient à l'origine. La règle de ce qui est comme ard, ahl, 'urs et 'îr est la même.",
+    "Dans la classe de sana sont venus sinûn, qilûn et thibûn, et sont venus aussi qulûn, sanawât, 'idawât, thubât et hanât. Âmin [آمٍ] est venu comme pluriel de ama, comme âkum."
+   ],
+   "tasks": [
+    {
+     "prompt": "Dakhma (grosse) et hafla (une réunion) sont tous deux fa'la. Formez leurs pluriels en transcription et expliquez la différence.",
+     "answer": "Dakhmât, puisque c'est un adjectif et que sa lettre du milieu reste quiescente. Hafalât, puisque c'est un nom et que sa lettre du milieu prend une fatha."
+    },
+    {
+     "prompt": "Pourquoi sana a-t-il un pluriel en ûn, alors qu'une année n'est pas un être masculin doué de raison ?",
+     "answer": "Il a perdu sa dernière lettre radicale, et le pluriel en ûn est donné aux mots de cette classe comme une sorte de dédommagement. La kasra de la première lettre le marque comme une chose à part."
+    },
+    {
+     "prompt": "Menez ama jusqu'à son pluriel âmin [آمٍ].",
+     "answer": "La racine est '-m-w et le schème af'ul, ce qui donne a'muw. La seconde hamza devient â après la première ; un wâw ne peut pas terminer un nom après une damma, la damma devient donc kasra et le wâw yâ' ; et le yâ' tombe avec le tanwîn comme dans qâdin."
+    }
+   ],
+   "diagram": {
+    "caption": "La classe de sana : ses deux pluriels (p. 6)",
+    "labels": {
+     "Singular": "Singulier",
+     "With wāw and nūn": "Avec wâw et nûn",
+     "With alif and tāʾ": "Avec alif et tâ'"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel de sa'ba (un adjectif) est…",
+     "options": [
+      "sa'bât",
+      "sa'abât",
+      "su'ubât",
+      "sa'ibât"
+     ],
+     "explanation": "« Quant aux adjectifs, ils sont quiescents. »"
+    },
+    {
+     "prompt": "Raba'ât a une fatha sur le bâ' parce que rab'a…",
+     "options": [
+      "est faible",
+      "était à l'origine un nom",
+      "est géminé",
+      "est masculin"
+     ],
+     "explanation": "« Un regard vers la qualité de nom qu'ils avaient à l'origine. »"
+    },
+    {
+     "prompt": "Aradât se forme comme…",
+     "options": [
+      "kisirât",
+      "sa'bât",
+      "tamarât",
+      "shaddât"
+     ],
+     "explanation": "Ard est traité comme s'il avait un tâ'."
+    },
+    {
+     "prompt": "Les pluriels de sana sont…",
+     "options": [
+      "sinûn et sanawât",
+      "asnân et sunûn",
+      "sanâ' et sinân",
+      "sunan et sinan"
+     ],
+     "explanation": "En ûn, et en ât avec le lâm ramené."
+    },
+    {
+     "prompt": "Dans thubât, le lâm perdu…",
+     "options": [
+      "est ramené",
+      "devient hamza",
+      "devient tâ'",
+      "n'est pas ramené"
+     ],
+     "explanation": "Comparez sanawât, où il l'est."
+    },
+    {
+     "prompt": "Âmin [آمٍ] est le pluriel de…",
+     "options": [
+      "umm",
+      "imâm",
+      "ama",
+      "amîn [أَمِينٌ]"
+     ],
+     "explanation": "Une femme esclave ; le schème est af'ul."
+    },
+    {
+     "prompt": "Le schème de âkum est…",
+     "options": [
+      "fâ'ul",
+      "af'ul",
+      "af'âl",
+      "fu'ul"
+     ],
+     "explanation": "De akama, une butte."
+    }
+   ]
+  },
+  "88": {
+   "title": "Les pluriels des adjectifs trilitères",
+   "body": [
+    "Les adjectifs ont les mêmes schèmes trilitères que les noms, mais moins de pluriels, car la plupart d'entre eux se contentent du pluriel sain. Fa'l a fi'âl : sa'b (dur), si'âb. Avec un yâ' au milieu, là où l'on n'emploie pas fi'âl, il a af'âl : shaykh (un vieil homme), ashyâkh.",
+    "Beaucoup d'autres sont venus pour fa'l, et la plupart sont ceux de mots à demi noms : dîfân de dayf (un hôte), wughdân de waghd (un homme vil), kuhûl de kahl (un homme qui n'est plus jeune), ritala de ratl (un garçon pas encore vigoureux), shîkha de shaykh, wurd de ward (un cheval alezan rosé), suhul de sahl (une étoffe de coton blanc) et sumahâ' de samh (généreux).",
+    "Les autres schèmes ont le plus souvent af'âl : jilf (un rustre), ajlâf, souvent, et ajluf rarement ; hurr (un homme libre), ahrâr ; batal (un héros), abtâl ; nakid (d'humeur revêche), ankâd ; yaquz (éveillé), ayqâz ; junub (en impureté majeure), ajnâb. De yaquz, le livre dit que « sa classe est le pluriel sain » : c'est yaquzûn que l'on attendrait.",
+    "Pour fa'al, il est venu aussi hisân de hasan (beau), ikhwân de akh (un frère, autrefois akhaw), dhukrân de dhakar (mâle) et nusuf de nasaf (une femme d'âge moyen). Fa'il [فَعِلٌ] a, à côté de ankâd, aussi wijâ', de waji' (qui souffre), et khushun, de khashin (rude) ; et il est venu un groupe en â : wajâ'â, habâtâ, de habit (gonflé d'avoir trop mangé), et hadhârâ, de hadhir (méfiant). Les mots de douleur et de dommage aiment cette finale ; elle reviendra avec les pluriels de fa'îl [فَعِيلٌ]."
+   ],
+   "terms": [
+    "l'adjectif",
+    "rare",
+    "« sa classe est le pluriel sain » : ce qu'on en attend",
+    "un pluriel pour les mots de douleur et de dommage, comme wajâ'â"
+   ],
+   "examples": [
+    "fa'l : fi'âl ; un yâ' au milieu : af'âl",
+    "d'autres pour fa'l",
+    "af'âl dans les autres schèmes",
+    "af'âl de nouveau",
+    "d'autres pour fa'al",
+    "d'autres pour fa'il"
+   ],
+   "text": [
+    "L'adjectif. Ce qui est comme sa'b a le plus souvent si'âb, et la classe de shaykh ashyâkh ; sont venus dîfân, wughdân, kuhûl, ritala, shîkha, wurd, suhul et sumahâ'. Ce qui est comme jilf a souvent ajlâf, et ajluf est rare. Ce qui est comme hurr a ahrâr.",
+    "Ce qui est comme batal a abtâl, et hisân, ikhwân, dhukrân et nusuf sont venus. Ce qui est comme nakid a ankâd, wijâ' et khushun, et wajâ'â, habâtâ et hadhârâ sont venus. Ce qui est comme yaquz a ayqâz, mais sa classe est le pluriel sain. Ce qui est comme junub a ajnâb."
+   ],
+   "tasks": [
+    {
+     "prompt": "Pourquoi shaykh n'a-t-il pas un pluriel sur fi'âl comme sa'b ?",
+     "answer": "Parce que sa lettre du milieu est un yâ', et que fi'âl ne s'emploie pas avec un yâ' à cette place. Il prend af'âl : ashyâkh."
+    },
+    {
+     "prompt": "Nommez trois pluriels de shaykh qui se trouvent dans la matière de ce chapitre ou dans l'usage courant, et indiquez lesquels le livre donne.",
+     "answer": "Ashyâkh et shîkha sont donnés par le livre. Shuyûkh, sur fu'ûl, est d'usage courant à côté d'eux."
+    },
+    {
+     "prompt": "Quel est le seul pluriel que vous pourriez essayer d'abord pour un adjectif de tout schème autre que fa'l ?",
+     "answer": "Af'âl : ajlâf, ahrâr, abtâl, ankâd, ayqâz et ajnâb l'ont tous."
+    }
+   ],
+   "diagram": {
+    "caption": "Les adjectifs de trois lettres (p. 6)",
+    "labels": {
+     "Pattern": "Schème",
+     "Singular": "Singulier",
+     "Plural": "Pluriel",
+     "faʿl": "fa'l",
+     "faʿl, with yāʾ": "fa'l, avec yâ'",
+     "fiʿl": "fi'l",
+     "fuʿl": "fu'l",
+     "faʿal": "fa'al",
+     "faʿil": "fa'il",
+     "faʿul": "fa'ul",
+     "fuʿul": "fu'ul"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel habituel de fa'l comme adjectif est…",
+     "options": [
+      "af'ul",
+      "fi'âl",
+      "fu'ûl",
+      "fi'lân"
+     ],
+     "explanation": "Sa'b, si'âb."
+    },
+    {
+     "prompt": "Le pluriel de batal est…",
+     "options": [
+      "butûl",
+      "bitâl",
+      "abtâl",
+      "batlâ"
+     ],
+     "explanation": "Un héros ; fa'al comme adjectif."
+    },
+    {
+     "prompt": "Ajluf, de jilf, est…",
+     "options": [
+      "rare",
+      "la forme habituelle",
+      "un pluriel de grand nombre",
+      "un pluriel sain"
+     ],
+     "explanation": "« Souvent ajlâf, et ajluf est rare. »"
+    },
+    {
+     "prompt": "Pour yaquz, le livre attend…",
+     "options": [
+      "fi'âl",
+      "fu'alâ'",
+      "aucun pluriel",
+      "le pluriel sain"
+     ],
+     "explanation": "« Sa classe est le pluriel sain. »"
+    },
+    {
+     "prompt": "Wajâ'â est le pluriel de…",
+     "options": [
+      "waj'",
+      "mawjû'",
+      "waji'",
+      "wajî'a"
+     ],
+     "explanation": "Waji' signifie « qui souffre »."
+    },
+    {
+     "prompt": "Ikhwân est le pluriel de…",
+     "options": [
+      "ukht",
+      "akh",
+      "khân",
+      "akhdar"
+     ],
+     "explanation": "Autrefois akhaw, sur le schème fa'al."
+    },
+    {
+     "prompt": "Sumahâ' est le pluriel de…",
+     "options": [
+      "samâha",
+      "samhâ'",
+      "simh",
+      "samh"
+     ],
+     "explanation": "Samh signifie généreux."
+    }
+   ]
+  },
+  "89": {
+   "title": "Le pluriel sain des adjectifs, au masculin et au féminin",
+   "body": [
+    "« Tous reçoivent le pluriel sain » : quels que soient les pluriels brisés qu'ils peuvent avoir, les adjectifs de la leçon précédente peuvent tous prendre ûn et în, à une condition, qu'ils qualifient des êtres masculins doués de raison. Sa'bûn, hasanûn et hadhirûn sont toujours justes quand il s'agit d'hommes. C'est la grande différence avec le nom, qui n'a le pluriel sain en ûn que comme nom propre.",
+    "Les adjectifs à tâ' vont plus loin. Ils n'ont, en règle générale, aucun pluriel brisé : « avec alif et tâ', et rien d'autre ». Ainsi 'abla (bien en chair) donne 'ablât, hulwa (douce) hulwât, hadhira (méfiante) hadhirât et yaquza (éveillée) yaquzât. La lettre du milieu garde ce qu'elle avait au singulier, un sukûn ou une voyelle, puisque ce sont des adjectifs.",
+    "« Sauf ce qui est comme 'abla » : le schème fa'la, et lui seul, a aussi fi'âl [فِعَالٌ]. Le livre donne 'ibâl, de 'abla lui-même, et kimâsh, de kamsha (d'une chamelle : à la petite mamelle). Ils suivent ici le masculin, car sa'b et sa'ba ont en commun si'âb.",
+    "On en a entendu un de plus : 'ilaj [عِلَجٌ], de 'ilja, le féminin de 'ilj (un homme trapu et rude). Son schème, fi'al [فِعَلٌ], est celui du nom liqha, liqah, et on le tient pour un mot qui était devenu presque un nom."
+   ],
+   "terms": [
+    "les êtres masculins doués de raison : la condition de ûn et în",
+    "le pluriel sain",
+    "« et rien d'autre »"
+   ],
+   "examples": [
+    "un milieu quiescent reste quiescent",
+    "un milieu voyellé garde sa voyelle",
+    "fa'la a aussi fi'âl",
+    "un mot isolé, traité comme un nom"
+   ],
+   "text": [
+    "Tous reçoivent le pluriel sain, pour les êtres masculins doués de raison. Leur féminin a alif et tâ' et rien d'autre, comme 'ablât, hulwât, hadhirât et yaquzât, sauf ce qui est comme 'abla, qui est venu sous les formes 'ibâl et kimâsh ; et l'on a dit 'ilaj [عِلَجٌ] comme pluriel de 'ilja."
+   ],
+   "tasks": [
+    {
+     "prompt": "Peut-on dire sa'bûn à propos de routes ? Expliquez.",
+     "answer": "Non. Le pluriel en ûn est pour les êtres masculins doués de raison. À propos de routes, on dit si'âb, ou sa'ba, ou sa'bât."
+    },
+    {
+     "prompt": "Comparez les pluriels de tamra et de 'abla en ât.",
+     "answer": "Tamra est un nom et donne tamarât, avec fatha sur le mîm. 'Abla est un adjectif et donne 'ablât, où le bâ' est laissé quiescent."
+    },
+    {
+     "prompt": "Quels adjectifs à tâ' ont un pluriel brisé ?",
+     "answer": "Ceux du schème fa'la, qui ont fi'âl [فِعَالٌ] : 'abla, 'ibâl ; et le seul mot 'ilja, avec 'ilaj [عِلَجٌ]."
+    }
+   ],
+   "diagram": {
+    "caption": "L'adjectif féminin au pluriel (p. 6)",
+    "labels": {
+     "Singular": "Singulier",
+     "With alif and tāʾ": "Avec alif et tâ'",
+     "Broken": "Brisé"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Les adjectifs prennent le pluriel en ûn quand ils qualifient…",
+     "options": [
+      "tout ce qui est masculin",
+      "des animaux",
+      "des êtres masculins doués de raison",
+      "des lieux"
+     ],
+     "explanation": "« Pour les êtres masculins doués de raison. »"
+    },
+    {
+     "prompt": "Un adjectif de trois lettres à tâ', comme hulwa, a le plus souvent…",
+     "options": [
+      "seulement le pluriel en ât",
+      "seulement un pluriel brisé",
+      "le pluriel en ûn",
+      "aucun pluriel"
+     ],
+     "explanation": "« Avec alif et tâ', et rien d'autre. »"
+    },
+    {
+     "prompt": "Le pluriel de hadhira est…",
+     "options": [
+      "hadhrât",
+      "hadharât",
+      "hudhurât",
+      "hadhirât"
+     ],
+     "explanation": "La kasra du singulier reste."
+    },
+    {
+     "prompt": "'Ibâl est le pluriel de…",
+     "options": [
+      "'âbil",
+      "'abâla",
+      "'abla",
+      "'ibla"
+     ],
+     "explanation": "Fa'la a fi'âl à côté du pluriel en ât."
+    },
+    {
+     "prompt": "Kimâsh montre que fa'la, comme adjectif, peut avoir…",
+     "options": [
+      "fu'al",
+      "fi'âl [فِعَالٌ]",
+      "fi'al [فِعَلٌ]",
+      "af'âl"
+     ],
+     "explanation": "Comme 'ibâl."
+    },
+    {
+     "prompt": "'Ilaj [عِلَجٌ] est le pluriel de…",
+     "options": [
+      "'ilâj [عِلَاجٌ]",
+      "'aluj",
+      "mu'âlaja",
+      "'ilja"
+     ],
+     "explanation": "Traité comme le nom liqha."
+    },
+    {
+     "prompt": "Le pluriel de hulwa garde un lâm quiescent parce que c'est…",
+     "options": [
+      "un adjectif",
+      "un nom",
+      "un mot faible",
+      "un mot géminé"
+     ],
+     "explanation": "Comparez le nom hujra, hujurât."
+    }
+   ]
+  },
+  "90": {
+   "title": "Les noms à voyelle longue en troisième place (1) : zamân, himâr, ghurâb",
+   "body": [
+    "Voici maintenant les noms à une lettre ajoutée, et d'abord ceux dont la lettre ajoutée est une voyelle longue avant la dernière. Il y en a cinq : un alif après une fatha, une kasra ou une damma, un yâ' et un wâw. Tous les cinq ont en commun un pluriel de petit nombre, af'ila, et c'est presque leur marque : zamân (un temps), azmina ; himâr (un âne), ahmira ; ghurâb (un corbeau), aghriba.",
+    "Avec fatha, fa'âl, af'ila est le pluriel habituel, et sont venus qudhul de qadhâl (l'arrière de la tête), ghizlân de ghazâl (une gazelle) et 'unûq de 'anâq (une chevrette). Avec kasra, fi'âl, il y en a un second d'habituel, fu'ul : himâr, humur ; et sont venus sîrân, de siwâr (un troupeau de bovins sauvages), et shamâ'il, de shimâl (la main gauche ; un trait de caractère).",
+    "Avec damma, fu'âl, le livre en nomme davantage : qurud de qurâd (une tique), ghirbân de ghurâb, qui est en fait le pluriel que tout le monde emploie, zuqqân de zuqâq (une ruelle), ghilma de ghulâm (un garçon), qui est peu fréquent, et dhubb de dhubâb (des mouches), qui est rare.",
+    "« Dans le féminin des trois », le pluriel est le plus souvent af'ul : 'anâq, a'nuq ; dhirâ' (un avant-bras), adhru' ; 'uqâb (un aigle), a'qub. Ces noms sont féminins sans tâ'. On sent que af'ila, avec son tâ', convient au masculin, et af'ul est laissé au féminin. C'est pourquoi amkun, de makân (un lieu), est irrégulier, car makân est masculin ; son pluriel régulier est amkina."
+   ],
+   "terms": [
+    "le pluriel de petit nombre des noms à voyelle longue en troisième place",
+    "une voyelle longue comme troisième lettre",
+    "les noms féminins parmi fa'âl, fi'âl et fu'âl"
+   ],
+   "examples": [
+    "fa'âl",
+    "fi'âl : petit nombre et grand nombre",
+    "d'autres pour fa'âl et fi'âl",
+    "fu'âl",
+    "d'autres pour fu'âl",
+    "le féminin : af'ul ; le dernier irrégulier, puisque makân est masculin"
+   ],
+   "text": [
+    "Ce à quoi est ajoutée une voyelle longue comme troisième lettre, dans le nom : ce qui est comme zamân a le plus souvent azmina, et qudhul, ghizlân et 'unûq sont venus. Ce qui est comme himâr a le plus souvent ahmira et humur, et sîrân et shamâ'il sont venus.",
+    "Ce qui est comme ghurâb a aghriba, et qurud, ghirbân et zuqqân sont venus ; ghilma est peu fréquent, et dhubb rare. Dans le féminin des trois sont venus le plus souvent a'nuq, adhru' et a'qub ; amkun est irrégulier."
+   ],
+   "tasks": [
+    {
+     "prompt": "Formez le pluriel de petit nombre de ta'âm (la nourriture), lisân (une langue, au masculin) et su'âl (une question). Répondez en transcription.",
+     "answer": "At'ima, alsina, as'ila : tous sur af'ila, puisque chacun a une voyelle longue en troisième place."
+    },
+    {
+     "prompt": "Lisân a à la fois alsina et alsun. Que peut-on en conclure, d'après la règle de cette leçon ?",
+     "answer": "Que le mot s'emploie au masculin comme au féminin : af'ila appartient au masculin et af'ul au féminin."
+    },
+    {
+     "prompt": "Pourquoi amkun est-il irrégulier, mais non adhru' ?",
+     "answer": "Dhirâ' est féminin, et le féminin de ces schèmes a af'ul. Makân est masculin et devrait avoir af'ila, amkina."
+    }
+   ],
+   "diagram": {
+    "caption": "Un alif en troisième place (p. 6)",
+    "labels": {
+     "Pattern": "Schème",
+     "Singular": "Singulier",
+     "Few": "Petit nombre",
+     "Many": "Grand nombre",
+     "faʿāl": "fa'âl",
+     "fiʿāl": "fi'âl",
+     "fuʿāl": "fu'âl",
+     "feminine": "féminin",
+     "ʿanāq": "'anâq",
+     "ʿuqāb": "'uqâb",
+     "ʿiqbān": "'iqbân"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel de petit nombre des noms comme zamân est…",
+     "options": [
+      "af'ila",
+      "af'ul",
+      "af'âl",
+      "fi'la"
+     ],
+     "explanation": "Zamân, azmina."
+    },
+    {
+     "prompt": "Humur est le pluriel de…",
+     "options": [
+      "ahmar",
+      "humra",
+      "hamîr",
+      "himâr"
+     ],
+     "explanation": "Fi'âl a fu'ul pour le grand nombre."
+    },
+    {
+     "prompt": "Aghriba est le pluriel de…",
+     "options": [
+      "gharîb [غَرِيبٌ]",
+      "gharb",
+      "ghurâb",
+      "ghârib [غَارِبٌ]"
+     ],
+     "explanation": "Un corbeau : le pluriel de petit nombre."
+    },
+    {
+     "prompt": "Les noms féminins des schèmes fa'âl, fi'âl et fu'âl ont le plus souvent pour pluriel…",
+     "options": [
+      "af'ila",
+      "af'ul",
+      "fi'lân",
+      "fu'ul"
+     ],
+     "explanation": "Adhru', a'qub, a'nuq."
+    },
+    {
+     "prompt": "Amkun est irrégulier parce que makân est…",
+     "options": [
+      "féminin",
+      "un adjectif",
+      "faible",
+      "masculin"
+     ],
+     "explanation": "Af'ul est pour le féminin."
+    },
+    {
+     "prompt": "Ghizlân est le pluriel de…",
+     "options": [
+      "ghazâl",
+      "ghazl",
+      "ghâzil",
+      "ghuzâla"
+     ],
+     "explanation": "Une gazelle."
+    },
+    {
+     "prompt": "Quel pluriel le livre dit-il rare ?",
+     "options": [
+      "aghriba",
+      "dhubb",
+      "azmina",
+      "humur"
+     ],
+     "explanation": "De dhubâb, des mouches."
+    }
+   ]
+  },
+  "91": {
+   "title": "Les noms à voyelle longue en troisième place (2) : raghîf et 'amûd",
+   "body": [
+    "Les deux derniers des cinq sont les noms à yâ' et à wâw en troisième place. Pour le petit nombre, ils ont af'ila, comme les autres : raghîf (un pain), arghifa ; 'amûd (un pilier), a'mida. Pour le grand nombre, ils ont fu'ul : rughuf, 'umud. Raghîf ajoute un troisième pluriel habituel, rughfân.",
+    "D'autres sont venus pour fa'îl : ansibâ' de nasîb (une part), fisâl de fasîl (un chamelon sevré), afâ'il de afîl (un jeune chameau) ; et zilmân de zalîm (une autruche mâle), qui est peu fréquent. D'autres pour fa'ûl : qi'dân de qa'ûd (un jeune chameau bon à monter), aflâ' de faluww (un poulain) et dhanâ'ib de dhanûb (un seau plein).",
+    "Une remarque concerne le nom géminé. Dans sarîr (un lit de repos), fu'ul réunirait deux lettres semblables, chacune avec une voyelle, et de tels noms se contentent le plus souvent de af'ila : asirra. « Parfois son géminé est venu comme surur [سُرُرٌ] », et il en est ainsi dans le Coran (al-Ghâshiya 88:13). Rien n'y est assimilé, puisque l'assimilation cacherait le schème.",
+    "Les cinq ensemble font un petit tableau qui mérite d'être su par cœur. Pour le petit nombre, ils s'accordent. Pour le grand nombre, fa'âl n'a rien de fixé ; fi'âl, fa'îl et fa'ûl ont en commun fu'ul ; et fu'âl et fa'îl ont en commun fu'lân ou fi'lân."
+   ],
+   "terms": [
+    "un pluriel de grand nombre pour fi'âl, fa'îl et fa'ûl",
+    "un pluriel de grand nombre, comme rughfân",
+    "« son géminé » : fa'îl dont la lettre du milieu et la dernière sont semblables",
+    "« parfois » : de ce qui n'est pas fréquent"
+   ],
+   "examples": [
+    "fa'îl : trois pluriels habituels",
+    "fa'ûl : deux pluriels habituels",
+    "d'autres pour fa'îl",
+    "d'autres pour fa'ûl",
+    "de sarîr, sans assimilation"
+   ],
+   "text": [
+    "Ce qui est comme raghîf a le plus souvent arghifa, rughuf et rughfân ; ansibâ', fisâl et afâ'il sont venus, et zilmân est peu fréquent ; parfois son géminé est venu, comme surur [سُرُرٌ].",
+    "Ce qui est comme 'amûd a a'mida et 'umud, et qi'dân, aflâ' et dhanâ'ib sont venus."
+   ],
+   "tasks": [
+    {
+     "prompt": "Formez les trois pluriels habituels de qamîs (une chemise) et de qadîb (une baguette). Répondez en transcription.",
+     "answer": "Qamîs : aqmisa, qumus, qumsân. Qadîb : aqdiba, qudub, qudbân. Les deux sont fa'îl et suivent raghîf."
+    },
+    {
+     "prompt": "Pourquoi surur [سُرُرٌ] n'est-il pas assimilé en surr ?",
+     "answer": "Parce que le schème fu'ul ne se verrait plus ; le nom aurait l'air d'être fu'l."
+    },
+    {
+     "prompt": "Qu'ont en commun les cinq sortes, zamân, himâr, ghurâb, raghîf et 'amûd ?",
+     "answer": "Une voyelle longue ajoutée comme troisième lettre, et le pluriel de petit nombre af'ila."
+    }
+   ],
+   "diagram": {
+    "caption": "Les noms à voyelle longue en troisième place (p. 6)",
+    "labels": {
+     "Pattern": "Schème",
+     "Singular": "Singulier",
+     "Few": "Petit nombre",
+     "Usual for many": "Habituel pour le grand nombre",
+     "faʿāl": "fa'âl",
+     "fiʿāl": "fi'âl",
+     "fuʿāl": "fu'âl",
+     "faʿīl": "fa'îl",
+     "faʿūl": "fa'ûl"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Arghifa est le pluriel de…",
+     "options": [
+      "raghf",
+      "râghif [رَاغِفٌ]",
+      "rughfa",
+      "raghîf [رَغِيفٌ]"
+     ],
+     "explanation": "Un pain ; le pluriel de petit nombre."
+    },
+    {
+     "prompt": "'Umud est le pluriel de…",
+     "options": [
+      "'imâma",
+      "'âmid",
+      "'amûd",
+      "'amd"
+     ],
+     "explanation": "Un pilier ; fa'ûl a fu'ul pour le grand nombre."
+    },
+    {
+     "prompt": "Lequel n'est pas l'un des pluriels habituels de raghîf ?",
+     "options": [
+      "arghifa",
+      "rughafâ'",
+      "rughuf",
+      "rughfân"
+     ],
+     "explanation": "Fu'alâ' appartient aux adjectifs."
+    },
+    {
+     "prompt": "Ansibâ' vient de…",
+     "options": [
+      "nusub",
+      "nasb",
+      "mansib",
+      "nasîb"
+     ],
+     "explanation": "Une part, une portion."
+    },
+    {
+     "prompt": "Surur [سُرُرٌ] est le pluriel de…",
+     "options": [
+      "sarîr",
+      "sirr",
+      "surra",
+      "surûr [سُرُورٌ]"
+     ],
+     "explanation": "Un lit de repos ; un fa'îl géminé."
+    },
+    {
+     "prompt": "Dhanâ'ib est le pluriel de…",
+     "options": [
+      "dhanab",
+      "dhanûb",
+      "dhanb",
+      "mudhnib"
+     ],
+     "explanation": "Un seau plein."
+    },
+    {
+     "prompt": "Des pluriels de fa'îl, le livre dit peu fréquent…",
+     "options": [
+      "rughfân",
+      "arghifa",
+      "zilmân",
+      "rughuf"
+     ],
+     "explanation": "De zalîm, une autruche mâle."
+    }
+   ]
+  },
+  "92": {
+   "title": "Les adjectifs à voyelle longue en troisième place",
+   "body": [
+    "Les cinq mêmes schèmes se retrouvent comme adjectifs, et ici le tableau change : af'ila, la marque des noms, a presque disparu, et fu'alâ' passe au premier rang. C'est le pluriel de l'éloge et du blâme, des qualités qui appartiennent aux êtres doués de raison.",
+    "Fa'âl : jabân (un lâche), jubanâ' ; il y a aussi sunu', de sanâ' (une femme habile de ses mains), et jiyâd, de jawâd (un cheval de race). Fi'âl : kinâz (d'une chamelle : à la chair ferme), kunuz ; et hijân (de chameaux : blancs et nobles), dont le pluriel sonne comme le singulier, comme pour fulk. Fu'âl : shujâ' (courageux), shuja'â', shij'ân (aussi shuj'ân, avec damma) et shij'a.",
+    "Fa'îl au sens du participe actif est le plus riche : karîm (généreux), kuramâ' et kirâm. Les autres appartiennent chacun à un mot : nudhur de nadhîr (un avertisseur), thunyân de thanî (un chameau dans sa sixième année), khisyân de khasî (un eunuque), ashrâf de sharîf (noble), asdiqâ' de sadîq (un ami), ashihha de shahîh (avide), zurûf de zarîf (spirituel). Deux indications aident. Un mot géminé ou faible prend af'ilâ' à la place de fu'alâ', comme shadîd, ashiddâ' ; et af'ila se trouve pour le géminé, comme ashihha.",
+    "Fa'ûl au sens du participe actif a le plus souvent fu'ul, pour les hommes comme pour les femmes : sabûr (patient), subur. Sont venus wudadâ', de wadûd (aimant), et a'dâ', de 'aduww (un ennemi). Il n'a pas de pluriel sain, parce que le mot ne prend pas de tâ' au féminin : on dit une femme patiente, imra'a sabûr."
+   ],
+   "terms": [
+    "un pluriel d'adjectifs pour les êtres doués de raison, comme kuramâ'",
+    "fa'îl au sens du participe actif",
+    "un pluriel surtout pour les adjectifs géminés et faibles ; ici aussi asdiqâ'"
+   ],
+   "examples": [
+    "fa'âl",
+    "fi'âl",
+    "fu'âl",
+    "fa'îl : les deux pluriels habituels",
+    "fa'îl : des mots isolés",
+    "fa'ûl"
+   ],
+   "text": [
+    "L'adjectif. Ce qui est comme jabân a jubanâ', sunu' et jiyâd. Ce qui est comme kinâz a kunuz et hijân. Ce qui est comme shujâ' a shuja'â', shij'ân et shij'a.",
+    "Ce qui est comme karîm a kuramâ', kirâm, nudhur, thunyân, khisyân, ashrâf, asdiqâ', ashihha et zurûf. Ce qui est comme sabûr a le plus souvent subur ; il est venu aussi wudadâ' et a'dâ'."
+   ],
+   "tasks": [
+    {
+     "prompt": "Formez les pluriels de 'alîm (savant) et ghayûr (jaloux). Répondez en transcription.",
+     "answer": "'Ulamâ', sur fu'alâ', comme de karîm ; ghuyur, sur fu'ul, comme de sabûr."
+    },
+    {
+     "prompt": "En quoi les noms et les adjectifs du schème fa'îl diffèrent-ils par leurs pluriels ?",
+     "answer": "Le nom a af'ila, fu'ul et fu'lân, comme raghîf. L'adjectif a fu'alâ' et fi'âl, comme karîm."
+    },
+    {
+     "prompt": "Qu'ont en commun hijân et fulk ?",
+     "answer": "Leur pluriel sonne de même que leur singulier, bien qu'on le compte comme un autre schème."
+    }
+   ],
+   "diagram": {
+    "caption": "Les mêmes schèmes comme adjectifs (p. 6)",
+    "labels": {
+     "Pattern": "Schème",
+     "Singular": "Singulier",
+     "First plural": "Premier pluriel",
+     "faʿāl": "fa'âl",
+     "fiʿāl": "fi'âl",
+     "fuʿāl": "fu'âl",
+     "faʿīl": "fa'îl",
+     "faʿūl": "fa'ûl"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Les deux pluriels habituels de karîm sont…",
+     "options": [
+      "akrima et kurum",
+      "karmâ et karâ'im",
+      "kuramâ' et kirâm",
+      "akârim et kurmân"
+     ],
+     "explanation": "Fu'alâ' et fi'âl."
+    },
+    {
+     "prompt": "Le pluriel de sabûr est le plus souvent…",
+     "options": [
+      "subarâ'",
+      "subur",
+      "sibâr",
+      "asbira"
+     ],
+     "explanation": "Fa'ûl comme adjectif a fu'ul."
+    },
+    {
+     "prompt": "Asdiqâ' est le pluriel de…",
+     "options": [
+      "sâdiq [صَادِقٌ]",
+      "sadaqa",
+      "sidq",
+      "sadîq [صَدِيقٌ]"
+     ],
+     "explanation": "Un ami, sur le schème fa'îl."
+    },
+    {
+     "prompt": "Jubanâ' est le pluriel de…",
+     "options": [
+      "jabân",
+      "jubn",
+      "jabîn [جَبِينٌ]",
+      "jâbin [جَابِنٌ]"
+     ],
+     "explanation": "Un lâche, sur le schème fa'âl."
+    },
+    {
+     "prompt": "Fu'alâ' est avant tout le pluriel…",
+     "options": [
+      "des noms d'outils",
+      "des qualités des êtres doués de raison",
+      "des noms de lieux",
+      "des chameaux"
+     ],
+     "explanation": "Comme kuramâ' et shuja'â'."
+    },
+    {
+     "prompt": "Nudhur, de nadhîr, signifie…",
+     "options": [
+      "des vœux",
+      "des choses rares",
+      "des avertisseurs",
+      "de petits nombres"
+     ],
+     "explanation": "Un mot unique en son genre parmi les fa'îl."
+    },
+    {
+     "prompt": "Sabûr n'a pas de pluriel en ûn parce qu'il…",
+     "options": [
+      "ne prend pas de tâ' au féminin",
+      "est un nom",
+      "est géminé",
+      "a quatre lettres radicales"
+     ],
+     "explanation": "On dit une femme patiente, imra'a sabûr."
+    }
+   ]
+  },
+  "93": {
+   "title": "Fa'îl pour celui qui subit : jarhâ, et mardâ d'après lui",
+   "body": [
+    "Jarîh n'est pas celui qui blesse, mais celui qui a été blessé : fa'îl peut avoir le sens du participe passif. Il a alors un pluriel à lui, fa'lâ : jarhâ (des blessés), asrâ (des captifs), qatlâ (des tués). Usârâ est venu aussi, de asîr (un captif). Qutalâ' et usarâ' sont irréguliers, car fu'alâ' appartient à l'autre fa'îl, celui de karîm.",
+    "Ce fa'îl n'a pas de pluriel sain, ni jarîhûn ni jarîhât, « afin qu'on le distingue du fa'îl d'origine ». Le fa'îl d'origine est l'actif, et il prend ûn : karîmûn. Il y a une seconde raison, bien connue par le féminin : jarîh se dit d'un homme et d'une femme sans tâ', et un adjectif qui ne prend pas le tâ' ne prend pas ces finales.",
+    "Le pluriel fa'lâ s'est ensuite étendu par son sens. Tous les mots ci-dessus parlent d'un dommage qui a frappé quelqu'un. Marîd (malade) est fa'îl au sens actif, mais la maladie frappe elle aussi un homme ; il a donc été « calqué sur jarhâ » : mardâ. Le livre appuie cela par des mots que l'on a calqués de plus loin encore : hâlik (qui périt), halkâ ; mayyit (mort), mawtâ [مَوْتَى] ; ajrab (galeux), jarbâ. Aucun d'eux n'est même fa'îl ; seul le sens de dommage les rattache à jarîh. S'ils ont pu avoir ce pluriel, marîd, qui a le schème de jarîh en plus du sens, en est « plus digne ».",
+    "Le même lien de sens explique ayâmâ, de ayyim (celui ou celle qui est sans conjoint), et yatâmâ, de yatîm (un orphelin). On les a calqués sur wajâ'â et habâtâ, les pluriels de douleur et de dommage rencontrés parmi les adjectifs trilitères. Les grammairiens appellent cela haml : donner à un mot le traitement d'un autre à cause d'une ressemblance entre eux."
+   ],
+   "terms": [
+    "fa'îl au sens du participe passif",
+    "son pluriel, le pluriel du dommage",
+    "calqué sur, traité d'après le modèle de",
+    "plus digne, qui y a plus de droit"
+   ],
+   "examples": [
+    "le pluriel du fa'îl passif",
+    "un qui est venu, et deux qui sont irréguliers",
+    "calqué sur jarhâ",
+    "de hâlik, mayyit et ajrab",
+    "calqués sur wajâ'â et habâtâ"
+   ],
+   "text": [
+    "Fa'îl au sens de maf'ûl a pour classe fa'lâ, comme jarhâ, asrâ et qatlâ ; usârâ est venu, et qutalâ' et usarâ' sont irréguliers. On ne lui donne pas le pluriel sain : on ne dit ni jarîhûn ni jarîhât, afin qu'on le distingue du fa'îl d'origine.",
+    "Ce qui est comme mardâ est calqué sur jarhâ ; et puisqu'ils ont calqué sur lui même ce qui est comme halkâ, mawtâ [مَوْتَى] et jarbâ, celui-ci en est plus digne ; de même qu'ils ont calqué ayâmâ et yatâmâ sur wajâ'â et habâtâ."
+   ],
+   "tasks": [
+    {
+     "prompt": "Qatîl (tué) et 'alîm (savant) sont tous deux fa'îl. Donnez le pluriel de chacun et la raison. Répondez en transcription là où le livre ne montre pas la forme.",
+     "answer": "Qatlâ, parce que qatîl signifie celui qui a été tué, un fa'îl passif. 'Ulamâ', parce que 'alîm est actif par le sens, comme karîm."
+    },
+    {
+     "prompt": "Pourquoi ne dit-on pas jarîhûn ?",
+     "answer": "Pour tenir le fa'îl passif à part de l'actif, qui a le pluriel en ûn ; et parce que jarîh, qui se dit des hommes et des femmes sans tâ', ne prend pas ces finales."
+    },
+    {
+     "prompt": "Expliquez ce que veut dire « calqué » pour mardâ.",
+     "answer": "Marîd n'est pas passif par le sens ; fa'lâ n'est donc pas son pluriel de droit. Mais la maladie est un dommage qui frappe quelqu'un, comme une blessure, et à cause de cette ressemblance on lui a donné le même pluriel."
+    }
+   ],
+   "diagram": {
+    "caption": "Les deux sens de fa'îl (p. 6)",
+    "labels": {
+     "faʿīl": "fa'îl",
+     "active: generous": "actif : généreux",
+     "passive: wounded": "passif : blessé",
+     "carried over: sick": "calqué : malade"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel propre à fa'îl au sens passif est…",
+     "options": [
+      "fu'alâ'",
+      "fa'lâ",
+      "fi'âl",
+      "af'ila"
+     ],
+     "explanation": "« Sa classe est fa'lâ. »"
+    },
+    {
+     "prompt": "Asrâ est le pluriel de…",
+     "options": [
+      "usra",
+      "âsir [آسِرٌ]",
+      "isâr",
+      "asîr [أَسِيرٌ]"
+     ],
+     "explanation": "Un captif, celui qui a été lié."
+    },
+    {
+     "prompt": "Lequel est irrégulier ?",
+     "options": [
+      "qutalâ'",
+      "qatlâ",
+      "jarhâ",
+      "asrâ"
+     ],
+     "explanation": "Fu'alâ' appartient au fa'îl actif."
+    },
+    {
+     "prompt": "Marîd a ce pluriel parce qu'il…",
+     "options": [
+      "est passif par la forme",
+      "est semblable au blessé par le sens",
+      "est féminin",
+      "a quatre lettres"
+     ],
+     "explanation": "Il est calqué sur jarhâ."
+    },
+    {
+     "prompt": "Mawtâ [مَوْتَى] est le pluriel de…",
+     "options": [
+      "mawt",
+      "mâ'it",
+      "mayyit",
+      "mawta [مَوْتَةٌ]"
+     ],
+     "explanation": "D'un autre schème que jarîh ; le sens de dommage les relie."
+    },
+    {
+     "prompt": "Jarîh se dit d'une femme…",
+     "options": [
+      "sans tâ'",
+      "avec un tâ'",
+      "avec un alif",
+      "jamais"
+     ],
+     "explanation": "Il n'a donc pas de pluriel en ûn ni en ât."
+    },
+    {
+     "prompt": "Yatâmâ a été calqué sur…",
+     "options": [
+      "kuramâ'",
+      "jarhâ",
+      "subur",
+      "wajâ'â"
+     ],
+     "explanation": "Un pluriel à la même finale, pour les mots de douleur et de dommage."
+    }
+   ]
+  },
+  "94": {
+   "title": "Les adjectifs féminins ; les pluriels de fâ'il",
+   "body": [
+    "Les adjectifs à voyelle longue en troisième place et à tâ' ont fi'âl, comme le masculin, et fa'â'il, qui leur est propre : sabîha (une femme au visage lumineux), sibâh, sabâ'ih. Khulafâ' est venu de khalîfa (un successeur, un calife), bien que fu'alâ' ne soit pas un pluriel pour les mots à tâ'. Le livre trouve qu'il vaut mieux le tirer de khalîf [خَلِيفٌ], qui a le même sens sans le tâ'. 'Ajûz (une vieille femme) est féminin par le sens et n'a pas de tâ' ; il a 'ajâ'iz.",
+    "Puis fâ'il, d'abord comme nom : kâhil (le haut du dos), kawâhil. L'alif ajouté devient un wâw, comme au diminutif, et un nouvel alif vient après lui. Sont venus aussi hujrân de hâjir (un creux qui retient l'eau) et jinnân de jânn (une sorte de serpent). Avec un tâ', il en est de même : kâthiba (le garrot d'un cheval), kawâthib. Le schème fâ'ilâ', avec l'alif long, a été « mis à son rang » : qâsi'â', nâfiqâ' et dâmmâ', des noms pour les trous du terrier d'une gerboise, et sâbiyâ', la membrane dans laquelle naît un petit animal, donnent qawâsi', nawâfiq, dawâmm et sawâbin.",
+    "Comme adjectif d'êtres masculins doués de raison, fâ'il évite ce pluriel et a fu''al [فُعَّلٌ] et fu''âl [فُعَّالٌ] : jâhil (ignorant), juhhal [جُهَّلٌ], juhhâl [جُهَّالٌ] ; et souvent fa'ala : fasaqa, de fâsiq (un pécheur). Avec un lâm faible, il a fu'ala, qui ne se trouve nulle part ailleurs : qâdin (un juge), qudât. Des mots isolés ont buzul de bâzil (un chameau dans sa neuvième année), shu'arâ' de shâ'ir (un poète), suhbân de sâhib (un compagnon), tijâr de tâjir (un marchand) et qu'ûd de qâ'id (assis).",
+    "Fawâris, de fâris (un cavalier), est irrégulier, car fawâ'il est réservé aux noms, aux féminins et à ce qui n'est pas doué de raison. On l'excuse en disant que personne ne penserait à des cavalières. Le féminin a fawâ'il et fu''al : nâ'ima (endormie), nawâ'im, nuwwam. De même hâ'id (qui a ses règles), qui n'a pas de tâ' puisque seule une femme peut être ainsi qualifiée : hawâ'id, huyyad."
+   ],
+   "terms": [
+    "le pluriel d'un féminin à voyelle longue en troisième place",
+    "le pluriel de fâ'il comme nom et de fâ'ila",
+    "« ils l'ont mis à son rang » : ont traité l'un comme l'autre",
+    "le pluriel de fâ'il avec un lâm faible : qudât"
+   ],
+   "examples": [
+    "l'adjectif féminin",
+    "mieux de khalîf [خَلِيفٌ] que de khalîfa ; féminin par le sens seulement",
+    "fâ'il et fâ'ila comme noms",
+    "de fâ'ilâ'",
+    "fâ'il comme adjectif",
+    "le féminin de fâ'il"
+   ],
+   "text": [
+    "Le féminin parmi les adjectifs : ce qui est comme sabîha a sibâh et sabâ'ih ; khulafâ' est venu, et le prendre pour le pluriel de khalîf [خَلِيفٌ] vaut mieux. Ce qui est comme 'ajûz a 'ajâ'iz.",
+    "Fâ'il du nom : ce qui est comme kâhil a kawâhil, et hujrân et jinnân sont venus. Le féminin, ce qui est comme kâthiba, a kawâthib ; et ils ont mis fâ'ilâ' à son rang et ont dit qawâsi', nawâfiq, dawâmm et sawâbin.",
+    "L'adjectif, ce qui est comme jâhil, a le plus souvent juhhal [جُهَّلٌ] et juhhâl [جُهَّالٌ], souvent fasaqa, qudât quand le lâm est faible, et buzul, shu'arâ', suhbân, tijâr et qu'ûd ; fawâris est irrégulier. Le féminin, ce qui est comme nâ'ima, a nawâ'im et nuwwam ; de même hawâ'id et huyyad."
+   ],
+   "tasks": [
+    {
+     "prompt": "Formez les pluriels de kâtib (un écrivain), ghâzin (un homme qui part en razzia) et 'âsima (une capitale), et nommez la sorte de chacun. Répondez en transcription.",
+     "answer": "Kâtib : kuttâb, et kataba, un adjectif d'être masculin doué de raison. Ghâzin : ghuzât, avec un lâm faible. 'Âsima : 'awâsim, avec un tâ'."
+    },
+    {
+     "prompt": "Pourquoi fawâris est-il irrégulier, et pourquoi n'a-t-il pas induit en erreur ?",
+     "answer": "Parce que fawâ'il n'est pas un pluriel pour les adjectifs d'êtres masculins doués de raison, mais pour les féminins, les noms et les choses. Aller à cheval à la guerre se disait des hommes ; personne ne le prendrait donc pour un féminin."
+    },
+    {
+     "prompt": "Qu'a le schème fu'ala qu'aucun autre pluriel n'a, et quels mots le prennent ?",
+     "answer": "On ne l'emploie que pour fâ'il dont la dernière lettre est faible : qudât, de qâdin. Le yâ' est devenu un alif après la fatha."
+    }
+   ],
+   "diagram": {
+    "caption": "Les pluriels de fâ'il (p. 6)",
+    "labels": {
+     "Kind": "Sorte",
+     "Singular": "Singulier",
+     "Plural": "Pluriel",
+     "noun": "nom",
+     "noun with tāʾ": "nom à tâ'",
+     "adjective": "adjectif",
+     "fāsiq": "fâsiq",
+     "weak lām": "lâm faible",
+     "qāḍin": "qâdin",
+     "feminine": "féminin"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel propre à un féminin comme sabîha est…",
+     "options": [
+      "fu'alâ'",
+      "fawâ'il",
+      "af'ila",
+      "fa'â'il"
+     ],
+     "explanation": "À côté de fi'âl : sabâ'ih, sibâh."
+    },
+    {
+     "prompt": "Le livre préfère tirer khulafâ' de…",
+     "options": [
+      "khalîf [خَلِيفٌ]",
+      "khalîfa",
+      "khâlif [خَالِفٌ]",
+      "khalaf"
+     ],
+     "explanation": "Fu'alâ' n'est pas pour les mots à tâ'."
+    },
+    {
+     "prompt": "Fâ'il comme nom a pour pluriel…",
+     "options": [
+      "fu''âl",
+      "fawâ'il",
+      "fa'ala",
+      "fu'ala"
+     ],
+     "explanation": "Comme kâhil, kawâhil."
+    },
+    {
+     "prompt": "Qudât est sur le schème…",
+     "options": [
+      "fu'âl",
+      "fu''al",
+      "fu'ala",
+      "fa'ala"
+     ],
+     "explanation": "Seulement pour un lâm faible."
+    },
+    {
+     "prompt": "Juhhâl [جُهَّالٌ] est le pluriel de…",
+     "options": [
+      "jâhil",
+      "jahl",
+      "jahûl",
+      "majhûl"
+     ],
+     "explanation": "Fâ'il comme adjectif a fu''âl [فُعَّالٌ]."
+    },
+    {
+     "prompt": "Quel pluriel est irrégulier ?",
+     "options": [
+      "kawâthib",
+      "nawâ'im",
+      "hawâ'id",
+      "fawâris"
+     ],
+     "explanation": "De fâris, un être masculin doué de raison."
+    },
+    {
+     "prompt": "Hâ'id n'a pas de tâ' parce que ce mot…",
+     "options": [
+      "est un nom de lieu",
+      "est un pluriel",
+      "ne peut se dire que d'une femme",
+      "est faible"
+     ],
+     "explanation": "Il n'y a rien à distinguer."
+    }
+   ]
+  },
+  "95": {
+   "title": "Les noms et les adjectifs à alif du féminin",
+   "body": [
+    "L'alif du féminin peut être bref ou long, et ici le livre en compte la place. Quand il est la quatrième lettre, le pluriel le supprime ou le garde. Parmi les noms, unthâ (une femelle) a inâth : l'alif est supprimé, et ce qui reste est mis au pluriel sur fi'âl. Sahrâ' (un désert) a sahârâ : le mot est ouvert après sa deuxième lettre et se termine en â.",
+    "Les adjectifs ont les deux mêmes manières, et c'est du mot que dépend celle qu'on emploie. Avec l'alif bref : 'atshâ (assoiffée), le féminin de 'atshân, 'itâsh ; harmâ (d'une brebis en chaleur), harâmâ. Avec l'alif long : bathâ' (un large lit de vallée), bitâh, et 'usharâ' (une chamelle pleine de dix mois), 'ishâr. « Quand les 'ishâr seront laissées à l'abandon » est l'un des signes du dernier jour dans le Coran (al-Takwîr 81:4).",
+    "À part de ceux-ci se tient fu'lâ [فُعْلَى] comme féminin de l'élatif af'al : al-sughrâ (la plus petite), al-sughar. Il a fu'al, comme s'il était fu'la [فُعْلَةٌ] avec un tâ', comme burqa, buraq. Avec al-, il peut prendre aussi alif et tâ', al-sughrayât.",
+    "Quand l'alif est la cinquième lettre ou plus loin, on ne fait pas de pluriel brisé, puisqu'il faudrait couper une lettre dans un mot long. Il n'y a que le pluriel sain : hubârâ (une outarde), hubârayât, où l'alif est changé en yâ' avant la finale."
+   ],
+   "terms": [
+    "l'alif comme quatrième lettre",
+    "fu'lâ comme féminin de l'élatif",
+    "un pluriel pour les mots à alif du féminin, comme sahârâ"
+   ],
+   "examples": [
+    "un nom, l'alif supprimé",
+    "un nom à alif long",
+    "des adjectifs, alif bref",
+    "des adjectifs, alif long",
+    "le féminin de l'élatif",
+    "l'alif comme cinquième lettre : seulement le pluriel sain"
+   ],
+   "text": [
+    "Le féminin à alif comme quatrième lettre : ce qui est comme unthâ a inâth, et ce qui est comme sahrâ', sahârâ. L'adjectif : ce qui est comme 'atshâ a 'itâsh, ce qui est comme harmâ, harâmâ, ce qui est comme bathâ', bitâh, et ce qui est comme 'usharâ', 'ishâr.",
+    "Fu'lâ de af'al, ce qui est comme al-sughrâ, a al-sughar. Avec l'alif comme cinquième lettre, ce qui est comme hubârâ a hubârayât."
+   ],
+   "tasks": [
+    {
+     "prompt": "Formez le pluriel de al-kubrâ et de al-wustâ. Répondez en transcription.",
+     "answer": "Al-kubar et al-wusat, sur fu'al, puisqu'ils sont le féminin des élatifs akbar et awsat ; al-kubrayât et al-wustayât sont possibles aussi."
+    },
+    {
+     "prompt": "Pourquoi hubârâ n'a-t-il que le pluriel sain ?",
+     "answer": "Son alif est la cinquième lettre, et un pluriel brisé devrait couper le mot. L'alif devient donc yâ' et l'on ajoute ât : hubârayât."
+    },
+    {
+     "prompt": "Quelles sont les deux manières des mots qui ont l'alif en quatrième place ?",
+     "answer": "Ou bien l'alif est supprimé et le reste est mis au pluriel sur fi'âl, comme inâth et 'itâsh ; ou bien le pluriel se termine en â, comme sahârâ et harâmâ."
+    }
+   ],
+   "diagram": {
+    "caption": "L'alif du féminin au pluriel (p. 6–7)",
+    "labels": {
+     "Kind": "Sorte",
+     "Singular": "Singulier",
+     "Plural": "Pluriel",
+     "noun": "nom",
+     "adjective": "adjectif",
+     "elative": "élatif",
+     "fifth letter": "cinquième lettre"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel de unthâ est…",
+     "options": [
+      "inâth",
+      "unthûn",
+      "awânith",
+      "inthân"
+     ],
+     "explanation": "L'alif est supprimé."
+    },
+    {
+     "prompt": "Sahârâ est le pluriel de…",
+     "options": [
+      "sahra",
+      "sahrâ'",
+      "suhâr",
+      "sâhira"
+     ],
+     "explanation": "Un désert, avec l'alif long."
+    },
+    {
+     "prompt": "Le pluriel de 'atshâ est…",
+     "options": [
+      "'atshawât",
+      "'utash",
+      "'itâsh",
+      "a'tâsh"
+     ],
+     "explanation": "Fi'âl, l'alif étant supprimé."
+    },
+    {
+     "prompt": "Al-sughar est le pluriel de…",
+     "options": [
+      "al-sughrâ",
+      "al-saghîr",
+      "al-asghar",
+      "al-sighar"
+     ],
+     "explanation": "Le féminin de l'élatif."
+    },
+    {
+     "prompt": "Les 'ishâr sont…",
+     "options": [
+      "des dizaines",
+      "des compagnons",
+      "des dîmes",
+      "des chamelles pleines de dix mois"
+     ],
+     "explanation": "Le pluriel de 'usharâ'."
+    },
+    {
+     "prompt": "Quand l'alif du féminin est la cinquième lettre, le pluriel est…",
+     "options": [
+      "fi'âl",
+      "fa'âlâ",
+      "le pluriel sain en ât",
+      "fu'al"
+     ],
+     "explanation": "Hubârayât."
+    },
+    {
+     "prompt": "Dans hubârayât, l'alif est devenu…",
+     "options": [
+      "wâw",
+      "yâ'",
+      "hamza",
+      "tâ'"
+     ],
+     "explanation": "Avant l'alif de la finale."
+    }
+   ]
+  },
+  "96": {
+   "title": "Af'al : nom, couleur et élatif",
+   "body": [
+    "Les mots du schème af'al se rangent en trois sortes, et chacune a son propre pluriel. La première est le nom, « de quelque façon qu'il soit voyellé », que la hamza et le 'ayn aient une fatha, une kasra ou une damma : ajdal (un faucon), ajâdil ; isba' (un doigt), asâbi'. On le traite comme un mot de quatre lettres, et la hamza compte comme l'une d'elles. Un nom propre est un nom ; un homme appelé al-Ahwas, « celui qui a les yeux étroits », donne donc ahâwis.",
+    "Pourtant, des fils d'al-Ahwas, les poètes disent aussi al-hûs, qui est le pluriel de l'adjectif. Le livre l'explique par les mêmes termes que pour rab'a, retournés : ils ont eu « un regard vers la qualité d'adjectif qu'il avait ». Le nom propre était un adjectif avant d'être un nom propre.",
+    "La deuxième sorte est l'adjectif de couleur ou de trait corporel, dont le féminin est fa'lâ' : ahmar (rouge), humr et humrân. Il n'a pas de pluriel sain, « afin qu'on le distingue du af'al de l'élatif » ; et puisque le masculin n'a pas ahmarûn, le féminin n'a pas hamrâwât, « car il en est la branche ». Al-khadrâwât est venu malgré tout : il signifie les légumes, et n'est plus un adjectif de couleur, mais le nom d'une chose.",
+    "La troisième est l'élatif : al-afdal (le plus excellent), al-afâdil et al-afdalûn. On demande donc de chaque af'al : est-ce le nom d'une chose, une couleur ou une comparaison ? La réponse donne le pluriel."
+   ],
+   "terms": [
+    "af'al comme nom : afâ'il",
+    "af'al comme adjectif de couleur ou de trait : fu'l",
+    "l'élatif : afâ'il ou ûn",
+    "un regard vers le fait qu'un nom a été un adjectif",
+    "le fait qu'un adjectif devienne par l'usage le nom d'une chose"
+   ],
+   "examples": [
+    "le nom, avec n'importe quelles voyelles",
+    "un nom propre ; et son pluriel comme adjectif",
+    "la couleur",
+    "les légumes : un adjectif devenu nom",
+    "l'élatif"
+   ],
+   "text": [
+    "Af'al du nom, de quelque façon qu'il soit voyellé, ce qui est comme ajdal, isba' et ahwas, a ajâdil, asâbi' et ahâwis ; s'ils disent hûs, c'est par un regard vers la qualité d'adjectif qu'il avait.",
+    "Af'al de l'adjectif, ce qui est comme ahmar, a humrân et humr ; on ne dit pas ahmarûn, afin qu'on le distingue du af'al de l'élatif, ni hamrâwât, car il en est la branche ; al-khadrâwât est venu, parce qu'il a prévalu comme nom. Ce qui est comme al-afdal a al-afâdil et al-afdalûn."
+   ],
+   "tasks": [
+    {
+     "prompt": "Donnez les pluriels de arnab (un lièvre), a'mâ (aveugle) et al-akbar, et nommez la sorte de chacun. Répondez en transcription.",
+     "answer": "Arânib : un nom. 'Umy (et 'umyân) : un trait corporel, avec le féminin 'amyâ'. Al-akâbir et al-akbarûn : un élatif."
+    },
+    {
+     "prompt": "Pourquoi ne dit-on pas ahmarûn, et qu'en découle-t-il pour hamrâ' ?",
+     "answer": "Pour tenir le af'al de couleur à part de l'élatif, qui a ûn. Comme le masculin n'a pas de pluriel sain, le féminin n'en a pas non plus : non hamrâwât, mais humr."
+    },
+    {
+     "prompt": "Expliquez al-khadrâwât.",
+     "answer": "Ce serait le pluriel sain de khadrâ', verte, que la règle interdit. Mais il en est venu à être le nom des légumes, et comme nom il peut avoir le pluriel en ât."
+    }
+   ],
+   "diagram": {
+    "caption": "Trois sortes de af'al (p. 7)",
+    "labels": {
+     "afʿal": "af'al",
+     "noun": "nom",
+     "colour or mark": "couleur ou trait",
+     "elative": "élatif"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel de af'al comme nom est…",
+     "options": [
+      "fu'l",
+      "afâ'il",
+      "fu'lân",
+      "af'ila"
+     ],
+     "explanation": "Ajdal, ajâdil."
+    },
+    {
+     "prompt": "Le pluriel de ahmar est…",
+     "options": [
+      "ahâmir seulement",
+      "ahmarûn",
+      "humr",
+      "hamrâwât"
+     ],
+     "explanation": "Et humrân : le af'al de couleur."
+    },
+    {
+     "prompt": "Quel af'al peut avoir ûn ?",
+     "options": [
+      "l'élatif",
+      "la couleur",
+      "le nom",
+      "aucun"
+     ],
+     "explanation": "Al-afdalûn."
+    },
+    {
+     "prompt": "Al-hûs, dit des fils d'al-Ahwas, renvoie…",
+     "options": [
+      "au nombre des fils",
+      "au féminin",
+      "à un verbe",
+      "au fait que le nom était un adjectif"
+     ],
+     "explanation": "« Un regard vers la qualité d'adjectif qu'il avait. »"
+    },
+    {
+     "prompt": "Al-khadrâwât est permis parce qu'il…",
+     "options": [
+      "est un élatif",
+      "est masculin",
+      "est devenu un nom",
+      "est un diminutif"
+     ],
+     "explanation": "« Parce qu'il a prévalu comme nom. »"
+    },
+    {
+     "prompt": "« De quelque façon qu'il soit voyellé », dit de af'al comme nom, veut dire que sa règle vaut aussi pour…",
+     "options": [
+      "ahmar",
+      "isba'",
+      "kawkab",
+      "misbâh"
+     ],
+     "explanation": "Avec une kasra sur sa hamza."
+    },
+    {
+     "prompt": "Al-afâdil est le pluriel de…",
+     "options": [
+      "al-fâdil",
+      "al-fadîla",
+      "al-fadl",
+      "al-afdal"
+     ],
+     "explanation": "Le plus excellent."
+    }
+   ]
+  },
+  "97": {
+   "title": "Fa'lân et fay'il ; les adjectifs qui se contentent du pluriel sain",
+   "body": [
+    "Un nom qui se termine par un alif et un nûn ajoutés est mis au pluriel comme un mot de quatre lettres à voyelle longue avant la dernière : sirhân (un loup), sarâhîn ; sultân (un souverain), salâtîn. Le livre range parmi eux shaytân (un diable), shayâtîn, que son nûn soit ajouté ou, comme beaucoup le tiennent, une lettre radicale ; le pluriel est le même. Sirâh est venu aussi, de sirhân, la finale étant supprimée.",
+    "Comme adjectif, fa'lân va avec son féminin fa'lâ : ghadbân (en colère), ghidâb, comme 'atshâ, 'itâsh ; et sakrân (ivre), sakârâ, comme harmâ, harâmâ. « Quatre ont reçu une damma » : kusâlâ de kaslân (paresseux), sukârâ de sakrân, 'ujâlâ de 'ajlân (pressé) et ghuyârâ de ghayrân (jaloux). Deux d'entre eux sont dans le Coran (al-Nisâ' 4:43 et 4:142).",
+    "Fay'il n'a pas de pluriel brisé fixé. Le livre en nomme trois que l'on a entendus : amwât de mayyit (mort), jiyâd de jayyid (bon) et abyinâ' de bayyin (à la parole claire). Le pluriel sain est toujours ouvert : mayyitûn, jayyidûn.",
+    "Vient ensuite une liste d'adjectifs qui « se contentent du pluriel sain » : les schèmes intensifs, sharrâb (un grand buveur), hussân (très beau) et fissîq (un pécheur endurci) ; le participe passif madrûb (frappé) ; et mukrim et mukram, les participes du verbe augmenté. Tous ont ûn, et la plupart des étudiants n'ont pas besoin d'un autre pluriel pour eux.",
+    "Une poignée d'entre eux ont rompu avec cette habitude, et le livre les énumère parce que le lecteur les rencontrera : 'awâwîr de 'uwwâr (un lâche) ; malâ'în de mal'ûn (maudit), mayâmîn de maymûn (béni) et mashâ'îm de mash'ûm (de mauvais augure) ; mayâsîr de mûsir (fortuné), mafâtîr de muftir (qui ne jeûne pas) et manâkîr de munkar (réprouvé) ; et matâfil et mashâdin, de mutfil (une biche avec son petit) et mushdin (une biche dont le faon a pris des forces). Dans les deux derniers, le mot ne se dit que de femelles et n'a pas de tâ', si bien qu'il ne pouvait pas avoir ûn."
+   ],
+   "terms": [
+    "l'adjectif dont le féminin est fa'lâ",
+    "le schème de mayyit et sayyid",
+    "les schèmes intensifs, comme sharrâb et fissîq",
+    "qui se contente du pluriel sain"
+   ],
+   "examples": [
+    "des noms en alif et nûn",
+    "l'adjectif fa'lân",
+    "les quatre avec damma",
+    "fay'il",
+    "ils se contentent du pluriel sain",
+    "brisés malgré tout"
+   ],
+   "text": [
+    "Ce qui est comme shaytân, sirhân et sultân a shayâtîn, sarâhîn et salâtîn, et sirâh est venu. L'adjectif, ce qui est comme ghadbân, a ghidâb et sakârâ ; quatre ont reçu une damma, comme kusâlâ, sukârâ, 'ujâlâ et ghuyârâ.",
+    "Fay'il, ce qui est comme mayyit, a amwât, jiyâd et abyinâ'.",
+    "Ce qui est comme sharrâbûn, hussânûn, fissîqûn, madrûbûn, mukrimûn et mukramûn se contente du pluriel sain ; sont venus 'awâwîr, malâ'în, mayâmîn, mashâ'îm, mayâsîr, mafâtîr, manâkîr, matâfil et mashâdin."
+   ],
+   "tasks": [
+    {
+     "prompt": "Formez les pluriels de bustân (un jardin, un nom) et jaw'ân (affamé, féminin jaw'â). Répondez en transcription.",
+     "answer": "Basâtîn, comme sultân donne salâtîn. Jiyâ', comme ghadbân donne ghidâb ; le wâw devient yâ' après la kasra."
+    },
+    {
+     "prompt": "Quel pluriel donneriez-vous à kadhdhâb (un grand menteur) et à mursal (envoyé), et pourquoi ?",
+     "answer": "Kadhdhâbûn et mursalûn. Le premier est un schème intensif, le second un participe d'un verbe augmenté, et tous deux se contentent du pluriel sain."
+    },
+    {
+     "prompt": "Pourquoi mutfil ne pouvait-il prendre ni ûn ni tâ' ?",
+     "answer": "Il ne se dit que de femelles ; il ne prend donc pas de tâ' pour marquer le féminin, et le pluriel en ûn est pour les êtres masculins doués de raison. D'où matâfil."
+    }
+   ],
+   "diagram": {
+    "caption": "Fa'lân, fay'il et ceux qui n'ont que le pluriel sain (p. 7)",
+    "labels": {
+     "Kind": "Sorte",
+     "Singular": "Singulier",
+     "Plural": "Pluriel",
+     "noun in alif and nūn": "nom en alif et nûn",
+     "adjective faʿlān": "adjectif fa'lân",
+     "adjective faʿlān, with ḍamma": "adjectif fa'lân, avec damma",
+     "fayʿil": "fay'il",
+     "intensity": "intensité",
+     "passive participle": "participe passif"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel de sultân est…",
+     "options": [
+      "sultânât seulement",
+      "silât",
+      "salâtîn",
+      "aslât"
+     ],
+     "explanation": "Un nom en alif et nûn."
+    },
+    {
+     "prompt": "Le pluriel de ghadbân est…",
+     "options": [
+      "ghidâb",
+      "ghadâbîn",
+      "aghdâb",
+      "ghudub"
+     ],
+     "explanation": "Comme 'atshâ, 'itâsh."
+    },
+    {
+     "prompt": "Pour combien d'adjectifs comme kaslân (paresseux) le livre donne-t-il un pluriel avec damma, comme kusâlâ ?",
+     "options": [
+      "deux",
+      "trois",
+      "dix",
+      "quatre"
+     ],
+     "explanation": "Kusâlâ, sukârâ, 'ujâlâ, ghuyârâ."
+    },
+    {
+     "prompt": "Amwât est un pluriel de…",
+     "options": [
+      "mawt",
+      "mawta",
+      "mayyit",
+      "mumît"
+     ],
+     "explanation": "Fay'il n'a pas de pluriel brisé fixé."
+    },
+    {
+     "prompt": "Le pluriel à employer pour mukrim est…",
+     "options": [
+      "makârim",
+      "mukrimûn",
+      "mukrimâ'",
+      "kirâm"
+     ],
+     "explanation": "« Se contente du pluriel sain. »"
+    },
+    {
+     "prompt": "Malâ'în est le pluriel de…",
+     "options": [
+      "la'în",
+      "la'na",
+      "mulâ'in",
+      "mal'ûn"
+     ],
+     "explanation": "L'une des exceptions parmi les participes passifs."
+    },
+    {
+     "prompt": "Une mushdin est…",
+     "options": [
+      "une biche dont le faon a pris des forces",
+      "un homme fortuné",
+      "un chanteur",
+      "un lâche"
+     ],
+     "explanation": "Ne se dit que de femelles ; son pluriel est mashâdin."
+    }
+   ]
+  },
+  "98": {
+   "title": "Les noms de quatre lettres et davantage",
+   "body": [
+    "Après le nom trilitère et ses nombreux pluriels, celui de quatre lettres est un soulagement. Il en a un seul, « par règle » : ja'far (un ruisseau ; un nom), ja'âfir [جَعَافِرُ]. Quelles que soient ses voyelles, dirham, burthun ou zibrij, les deux premières lettres prennent une fatha, un alif vient après elles, et la lettre suivante prend une kasra. Si une voyelle longue se tient avant la dernière lettre, elle devient yâ' : qirtâs (le papier), qarâtîs [قَرَاطِيسُ]. C'est la forme du diminutif, avec des fathas et un alif à la place de la damma et du yâ', et elle contient autant de lettres.",
+    "« Et ce qui est sur sa mesure suit son cours. » Un mot peut avoir trois lettres radicales et avoir pourtant la figure d'un mot de quatre lettres, et c'est alors la figure qui décide. La lettre ajoutée peut avoir été mise là pour l'ilhâq, afin d'en faire l'égal en tout de ja'far : kawkab (une étoile), jadwal (un ruisseau), 'ithyar (la poussière). Ou elle peut ne pas l'avoir été : tandub (une sorte d'arbre), mid'as (une lance). Tous ont le pluriel de ja'far : kawâkib, jadâwil, tanâdib.",
+    "Il en est de même de la figure à voyelle longue. Qirwâh (une plaine nue) et qurtât (une étoffe sous la selle) sont rendus égaux à qirtâs par l'ilhâq, misbâh (une lampe) ne l'est pas, et tous trois le suivent : masâbîh. Ainsi la plupart des noms d'instrument et de lieu, avec leur mîm, reçoivent ici leur pluriel : miftâh, mafâtîh ; maktab, makâtib.",
+    "On peut ajouter un tâ' à ce pluriel dans deux cas, « l'étranger et le relatif ». Jawrab (une chaussette) est venu du persan et donne jawâriba ; ash'athî (un homme de la maison d'al-Ash'ath) donne ashâ'itha, où le tâ' tient lieu du yâ' de relation qui a été supprimé.",
+    "« Le pluriel brisé du nom de cinq lettres est réprouvé, comme son diminutif, par la suppression de sa cinquième. » Safarjal, s'il le faut absolument, donne safârij, comme le diminutif donne sufayrij. Ce que l'on y a appris sur les lettres à supprimer vaut ici sans changement."
+   ],
+   "terms": [
+    "par règle : formé sans avoir été entendu",
+    "le rattaché : un mot auquel on donne une lettre ajoutée pour égaler un mot plus long",
+    "le mot étranger",
+    "réprouvé : permis mais évité"
+   ],
+   "examples": [
+    "le nom de quatre lettres",
+    "avec une voyelle longue avant la dernière",
+    "rattachés à la figure de ja'far et de dirham par l'ilhâq",
+    "avec la même figure, mais sans ilhâq",
+    "avec une voyelle longue, par l'ilhâq et sans lui",
+    "un tâ' dans l'étranger et le relatif"
+   ],
+   "text": [
+    "Le nom quadrilitère, ce qui est comme ja'far et d'autres, a ja'âfir [جَعَافِرُ], par règle, et ce qui est comme qirtâs a qarâtîs [قَرَاطِيسُ]. Ce qui est sur sa mesure, rattaché à lui ou non, avec une voyelle longue ou sans elle, suit son cours, comme kawkab, jadwal, 'ithyar, tandub, mid'as, qirwâh, qurtât et misbâh.",
+    "Ce qui est comme jawâriba et ashâ'itha est pour l'étranger et le relatif. Le pluriel brisé du nom de cinq lettres est réprouvé, comme son diminutif, par la suppression de sa cinquième."
+   ],
+   "tasks": [
+    {
+     "prompt": "Formez les pluriels de 'aqrab (un scorpion), 'usfûr (un petit oiseau) et masjid (une mosquée), et dites ce que chacun suit. Répondez en transcription.",
+     "answer": "'Aqârib et masâjid suivent ja'far ; le second par la figure seulement, puisque son mîm est ajouté. 'Asâfîr suit qirtâs, sa voyelle longue devenant yâ'."
+    },
+    {
+     "prompt": "En quoi ce pluriel et le diminutif s'accordent-ils ?",
+     "answer": "Tous deux ont de la place pour deux lettres avant celle qui est ajoutée et deux après elle, avec une voyelle longue avant la dernière s'il y en a une, et tous deux suppriment les mêmes lettres quand il y en a trop : safârij, sufayrij."
+    },
+    {
+     "prompt": "De quoi le tâ' de ashâ'itha tient-il lieu ?",
+     "answer": "Du yâ' de relation de ash'athî, qui n'est pas là au pluriel."
+    }
+   ],
+   "diagram": {
+    "caption": "Ce qui suit ja'far et qirtâs (p. 7)",
+    "labels": {
+     "Word": "Mot",
+     "Why the shape": "D'où vient la figure",
+     "Follows": "Suit",
+     "ilḥāq: wāw": "ilhâq : wâw",
+     "jaʿfar": "ja'far",
+     "ilḥāq: yāʾ": "ilhâq : yâ'",
+     "added tāʾ, no ilḥāq": "tâ' ajouté, pas d'ilhâq",
+     "added mīm, no ilḥāq": "mîm ajouté, pas d'ilhâq",
+     "ilḥāq, long vowel": "ilhâq, voyelle longue",
+     "qirṭās": "qirtâs",
+     "added mīm, long vowel": "mîm ajouté, voyelle longue"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le pluriel de ja'far est…",
+     "options": [
+      "ja'âfir [جَعَافِرُ]",
+      "ja'âfîr [جَعَافِيرُ]",
+      "aj'âf",
+      "ju'fur"
+     ],
+     "explanation": "« Ja'âfir, par règle. »"
+    },
+    {
+     "prompt": "Le pluriel de qirtâs est…",
+     "options": [
+      "qarâtis [قَرَاطِسُ]",
+      "qirtâsât seulement",
+      "aqrita",
+      "qarâtîs [قَرَاطِيسُ]"
+     ],
+     "explanation": "La voyelle longue devient yâ'."
+    },
+    {
+     "prompt": "Kawkab a le pluriel de ja'far parce qu'il…",
+     "options": [
+      "a une racine de quatre lettres",
+      "est étranger",
+      "en a la figure",
+      "est féminin"
+     ],
+     "explanation": "Son wâw a été ajouté pour l'ilhâq."
+    },
+    {
+     "prompt": "Misbâh suit qirtâs bien qu'il…",
+     "options": [
+      "n'ait pas de voyelle longue",
+      "ne lui soit pas rattaché par l'ilhâq",
+      "soit un nom propre",
+      "ait cinq lettres radicales"
+     ],
+     "explanation": "« Rattaché ou non rattaché. »"
+    },
+    {
+     "prompt": "On ajoute un tâ' au pluriel d'un nom de quatre lettres dans le mot étranger et dans…",
+     "options": [
+      "l'élatif",
+      "le diminutif",
+      "le nom verbal",
+      "l'adjectif de relation"
+     ],
+     "explanation": "Jawâriba et ashâ'itha."
+    },
+    {
+     "prompt": "Le pluriel brisé d'un nom de cinq lettres se fait…",
+     "options": [
+      "en supprimant sa cinquième lettre",
+      "en ajoutant un tâ'",
+      "en redoublant sa dernière lettre",
+      "en supprimant sa première lettre"
+     ],
+     "explanation": "Comme dans son diminutif."
+    },
+    {
+     "prompt": "Le livre dit du pluriel brisé d'un nom de cinq lettres qu'il est…",
+     "options": [
+      "interdit",
+      "réprouvé",
+      "celui qui prévaut",
+      "un pluriel de petit nombre"
+     ],
+     "explanation": "« Réprouvé, comme son diminutif. »"
+    }
+   ]
+  },
+  "99": {
+   "title": "Tamr et rakb : des mots de la multitude qui ne sont pas des pluriels",
+   "body": [
+    "Tamr, ce sont des dattes ; tamra, c'est une datte. Le tâ' ne marque pas ici le féminin, mais l'unité. Il en est de même de hanzal (des coloquintes) et de bittîkh (des melons). Tamr est-il donc le pluriel de tamra ? Les Koufiens l'ont dit. Le livre dit non, « selon l'avis le plus juste » : c'est le nom d'espèce (ism al-jins), qui désigne la chose comme telle, en petite ou en grande quantité, et que la grammaire traite comme un masculin singulier.",
+    "Cette façon de marquer l'unité « prévaut dans ce qui n'est pas fabriqué » de main d'homme : les fruits, les plantes, les animaux. On la trouve aussi dans les choses que font les hommes, comme safîn (des navires) à côté de safîna, labin (des briques) à côté de labina, et qalansin (des bonnets) à côté de qalansuwa, mais « non par règle ». Kam'a et jab'a sont deux sortes de truffe, et leur cas est « l'inverse de tamra et tamr » : la forme avec le tâ' est la multitude, et kam' et jab' sont l'unité.",
+    "Le second groupe n'a pas, pour l'unité, de forme tirée du même mot. Rakb est une troupe de cavaliers et râkib l'un d'eux ; de même halaq (des anneaux), de halqa ; jâmil (un troupeau de chameaux), jamal ; sarât (les nobles), sariyy ; furha (des gens habiles), fârih ; ghaziyy (des hommes partis en razzia), ghâzin ; tu'âm (des jumeaux), taw'am. Ceux-ci « ne sont pas un pluriel, selon l'avis le plus juste », mais des noms collectifs (ism al-jam'). Al-Akhfash tenait ce qui est comme rakb pour un pluriel.",
+    "Les preuves servent au-delà de cette leçon. Leurs schèmes ne sont pas des schèmes du pluriel. On les met au diminutif tels quels, rukayb. On en forme directement un adjectif de relation, rakbî. Et beaucoup d'entre eux peuvent s'employer comme des masculins singuliers. Un vrai pluriel brisé ne fait rien de tout cela, sauf qu'un pluriel de petit nombre est mis au diminutif tel quel."
+   ],
+   "terms": [
+    "le nom d'espèce, dont l'unité a un tâ', comme tamr",
+    "le nom collectif, comme rakb",
+    "le tâ' de l'unité, comme dans tamra",
+    "ce qui est fabriqué de main d'homme"
+   ],
+   "examples": [
+    "une datte ; des dattes, comme espèce",
+    "de même, pour quatre lettres et davantage",
+    "des choses faites de main d'homme : non par règle",
+    "l'inverse : le tâ' pour la multitude",
+    "des noms collectifs"
+   ],
+   "text": [
+    "Ce qui est comme tamr, hanzal et bittîkh, dont l'unité se distingue par un tâ', n'est pas un pluriel, selon l'avis le plus juste ; cela prévaut dans ce qui n'est pas fabriqué de main d'homme, et ce qui est comme safîn, labin et qalansin n'est pas par règle. Kam'a et kam', jab'a et jab' sont l'inverse de tamra et tamr.",
+    "Ce qui est comme rakb, halaq, jâmil, sarât, furha, ghaziyy et tu'âm n'est pas un pluriel, selon l'avis le plus juste."
+   ],
+   "tasks": [
+    {
+     "prompt": "En quoi tamr et rakb diffèrent-ils, bien qu'aucun des deux ne soit un pluriel ?",
+     "answer": "Tamr a son unité dans le même mot avec un tâ', tamra. Rakb ne l'a pas : un cavalier est râkib, un mot d'un autre schème."
+    },
+    {
+     "prompt": "Donnez deux épreuves qui montrent si un mot de la multitude est un vrai pluriel.",
+     "answer": "Son diminutif : un pluriel de grand nombre doit revenir à son singulier, un collectif est mis au diminutif tel quel. Son schème : fa'l, comme dans rakb, ou fa'la, comme dans rajla, n'est pas un schème du pluriel."
+    },
+    {
+     "prompt": "Qu'y a-t-il de particulier dans kam'a ?",
+     "answer": "Le tâ' marque la multitude, alors que dans tamra il marque l'unité : kam' est une truffe, kam'a des truffes."
+    }
+   ],
+   "diagram": {
+    "caption": "Trois façons de dire la multitude (p. 6–7)",
+    "labels": {
+     "Kind": "Sorte",
+     "Many": "Plusieurs",
+     "One": "Un",
+     "broken plural": "pluriel brisé",
+     "noun of a kind": "nom d'espèce",
+     "reversed": "à l'inverse",
+     "collective noun": "nom collectif",
+     "rākib": "râkib"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le tâ' de tamra marque…",
+     "options": [
+      "le féminin d'un adjectif",
+      "le pluriel",
+      "l'intensité",
+      "l'unité"
+     ],
+     "explanation": "Une datte, à côté de tamr."
+    },
+    {
+     "prompt": "Selon l'avis le plus juste, tamr est…",
+     "options": [
+      "un pluriel brisé",
+      "un pluriel sain",
+      "le nom d'espèce",
+      "un pluriel de pluriel"
+     ],
+     "explanation": "« N'est pas un pluriel, selon l'avis le plus juste. »"
+    },
+    {
+     "prompt": "Les mots comme tamr prévalent pour…",
+     "options": [
+      "les outils",
+      "ce qui n'est pas fabriqué de main d'homme",
+      "les bâtiments",
+      "les métiers"
+     ],
+     "explanation": "Les fruits, les plantes, les animaux."
+    },
+    {
+     "prompt": "Quel mot inverse l'emploi que le tâ' a dans tamra ?",
+     "options": [
+      "safîn",
+      "bittîkh",
+      "hanzal",
+      "kam'a"
+     ],
+     "explanation": "C'est la multitude, et kam' l'unité."
+    },
+    {
+     "prompt": "Rakb est…",
+     "options": [
+      "un nom collectif",
+      "le pluriel de rukba",
+      "le nom d'espèce",
+      "un nom verbal"
+     ],
+     "explanation": "Une troupe de cavaliers."
+    },
+    {
+     "prompt": "Jâmil signifie…",
+     "options": [
+      "un bel homme",
+      "un troupeau de chameaux",
+      "un chamelier",
+      "un seul chameau"
+     ],
+     "explanation": "Un collectif à côté de jamal."
+    },
+    {
+     "prompt": "Le diminutif de rakb est rukayb. Cela montre que rakb…",
+     "options": [
+      "est un pluriel de petit nombre",
+      "est féminin",
+      "n'est pas un pluriel de grand nombre",
+      "est faible"
+     ],
+     "explanation": "Un pluriel de grand nombre ne peut pas être mis au diminutif tel quel."
+    }
+   ]
+  },
+  "100": {
+   "title": "Les pluriels faits sur un autre singulier ; le pluriel du pluriel",
+   "body": [
+    "Certains pluriels ne conviennent pas au singulier à côté duquel on les emploie. Hadîth [حَدِيثٌ] (un récit) a ahâdîth, mais fa'îl [فَعِيلٌ] n'a pas de pluriel sur afâ'îl ; ahâdîth conviendrait à un singulier comme uhdûtha. Le livre dit de tels mots qu'ils sont formés « sur autre chose que leur singulier » : le pluriel est celui d'un mot que la langue aurait pu avoir, ou qu'elle a dans un autre emploi.",
+    "Sa liste : arâhit de raht (la parenté d'un homme), comme de arhut ; abâtîl de bâtil (ce qui est faux), comme de ibtîl ; a'ârîd de 'arûd (le dernier pied du premier hémistiche) et aqâtî' de qatî' (un troupeau), comme de i'rîd et iqtî' ; ahâlin de ahl (une maisonnée) et layâlin de layla (une nuit), comme de ahlât et laylât ; hamîr de himâr ; et amkun de makân, déjà rencontré.",
+    "« Et le pluriel est parfois mis au pluriel. » Aklub, des chiens, a la figure d'un nom de quatre lettres comme isba' et peut être brisé de nouveau : akâlib. De même an'âm (du bétail), anâ'îm, et jimâl (des chameaux), jamâ'il. On le dit de plusieurs groupes, ou simplement d'un très grand nombre.",
+    "Ou bien le pluriel prend la finale du pluriel sain : jimâlât, kilâbât (des meutes de chiens), buyûtât, humurât (des troupeaux d'ânes) et juzurât, de juzur, le pluriel de jazûr (un chameau à abattre). Buyûtât s'emploie pour les maisons nobles, et jimâlât est récité par beaucoup des lecteurs dans al-Mursalât 77:33, où d'autres ont jimâla. De telles formes sont entendues et conservées, et la plupart des savants ne permettent pas d'en faire librement de nouvelles.",
+    "Ainsi se termine le chapitre du pluriel. Il est allé de ce qui est régulier, le nom de quatre lettres, à ce qui ne peut qu'être entendu, et l'étudiant qui connaît le pluriel habituel de chaque schème cherchera le reste dans les dictionnaires."
+   ],
+   "terms": [
+    "formé comme d'un autre singulier",
+    "le pluriel d'un pluriel",
+    "ce que l'on connaît par l'écoute et non par la règle"
+   ],
+   "examples": [
+    "comme de arhut, ibtîl, uhdûtha, i'rîd et iqtî'",
+    "de ahl, layla, himâr et makân",
+    "un pluriel brisé de nouveau",
+    "un pluriel avec alif et tâ'"
+   ],
+   "text": [
+    "Ce qui est comme arâhit, abâtîl, ahâdîth, a'ârîd, aqâtî', ahâlin, layâlin, hamîr et amkun est formé sur autre chose que son singulier.",
+    "Le pluriel est parfois mis au pluriel, comme akâlib, anâ'îm, jamâ'il, jimâlât, kilâbât, buyûtât, humurât et juzurât."
+   ],
+   "tasks": [
+    {
+     "prompt": "Que donnerait la règle comme pluriel de bâtil, et qu'entend-on ?",
+     "answer": "Fâ'il [فَاعِلٌ] comme nom a fawâ'il, donc bawâtil. Ce que l'on entend, c'est abâtîl, comme si le singulier était ibtîl."
+    },
+    {
+     "prompt": "Suivez les trois étapes de kalb à akâlib.",
+     "answer": "Kalb est un seul chien. Aklub, sur af'ul, est son pluriel de petit nombre. Aklub a quatre lettres et la figure d'un nom comme isba', et donne donc akâlib."
+    },
+    {
+     "prompt": "Êtes-vous libre de former un pluriel de n'importe quel pluriel ?",
+     "answer": "Non, selon la plupart. De telles formes se connaissent par l'écoute ; on garde ce que les Arabes ont dit, et l'on n'en fait pas de nouvelles sur leur modèle."
+    }
+   ],
+   "diagram": {
+    "caption": "D'un seul à un pluriel de pluriels (p. 7)",
+    "labels": {
+     "One": "Un",
+     "Plural": "Pluriel",
+     "Plural of the plural": "Pluriel du pluriel",
+     "kalb": "kalb",
+     "aklub": "aklub",
+     "kilāb": "kilâb",
+     "naʿam": "na'am",
+     "anʿām": "an'âm",
+     "bayt": "bayt",
+     "buyūt": "buyût",
+     "jazūr": "jazûr",
+     "juzur": "juzur"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Ahâdîth, le pluriel de hadîth, est formé comme de…",
+     "options": [
+      "hadath",
+      "muhdith",
+      "uhdûtha",
+      "hâdith [حَادِثٌ]"
+     ],
+     "explanation": "« Sur autre chose que leur singulier. »"
+    },
+    {
+     "prompt": "Layâlin est le pluriel de…",
+     "options": [
+      "lîla",
+      "layla",
+      "la'la",
+      "layân"
+     ],
+     "explanation": "Comme de laylât."
+    },
+    {
+     "prompt": "Akâlib se fait en brisant une fois de plus le pluriel…",
+     "options": [
+      "kilâb",
+      "kullâb",
+      "kilâbât",
+      "aklub"
+     ],
+     "explanation": "Un pluriel de pluriel."
+    },
+    {
+     "prompt": "Jimâlât est formé de…",
+     "options": [
+      "jimâl",
+      "jamîla",
+      "jumla",
+      "ajmâl"
+     ],
+     "explanation": "Le pluriel avec alif et tâ'."
+    },
+    {
+     "prompt": "Buyûtât s'emploie surtout pour…",
+     "options": [
+      "les tentes",
+      "les maisons nobles",
+      "les petites chambres",
+      "les ruines"
+     ],
+     "explanation": "Le pluriel de buyût."
+    },
+    {
+     "prompt": "Anâ'îm est le pluriel de…",
+     "options": [
+      "na'îm",
+      "ni'ma",
+      "an'âm",
+      "nâ'ima"
+     ],
+     "explanation": "Du bétail, lui-même un pluriel de na'am."
+    },
+    {
+     "prompt": "Le pluriel d'un pluriel se connaît surtout par…",
+     "options": [
+      "l'écoute",
+      "la règle",
+      "l'analogie avec le verbe",
+      "sa finale d'i'râb"
+     ],
+     "explanation": "On n'en fait pas librement de nouveaux."
     }
    ]
   }

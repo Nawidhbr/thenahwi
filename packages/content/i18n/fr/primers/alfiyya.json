@@ -4743,6 +4743,3699 @@
      "explanation": "Les Arabes ne l'ont employé qu'avec certains noms propres."
     }
    ]
+  },
+  "39": {
+   "title": "Le sujet et le prédicat, et l'adjectif avec son agent",
+   "body": [
+    "La phrase nominale commence par un nom sur lequel n'agit aucun régissant entendu dans la phrase, le sujet (mubtada'), et elle est de deux sortes. La première est l'habituelle, complétée par un prédicat (khabar) : Zaydun 'âdhirun mani 'tadhara « Zayd excuse quiconque présente ses excuses ». Zaydun est le sujet, 'âdhirun le prédicat, et man est le complément d'objet de 'âdhir, qui régit comme son verbe.",
+    "Dans la seconde sorte, le sujet est un adjectif, un participe actif ou passif par exemple, et ce qui suit n'est pas son prédicat mais son agent, qui suffit à compléter la phrase : a-sârin dhâni « ces deux-là voyagent-ils de nuit ? ». Sârin est le sujet et dhâni son agent. Le signe est dans le nombre : sârin est au singulier alors que dhâni est deux, tout comme un verbe reste au singulier devant son agent.",
+    "Cet adjectif demande un appui : une question, comme dans l'exemple, ou une négation, mâ qâ'imun al-Zaydâni « les deux Zayd ne sont pas debout ». « Il est parfois permis » sans l'une ni l'autre : fâ'izun ulû l-rashadi « heureux les gens de la droiture ». Les Koufiens et al-Akhfash le permettent librement, les autres Basriens non ; Ibn Mâlik l'admet comme peu fréquent.",
+    "Quand les deux s'accordent dans un nombre autre que le singulier, a-qâ'imâni l-Zaydâni, a-qâ'imûna l-Zaydûna, l'analyse se retourne : un adjectif qui agit comme un verbe serait resté au singulier ; ici, c'est donc le second mot qui est le sujet, et l'adjectif son prédicat, mis en premier. Quand les deux sont au singulier, les deux analyses sont ouvertes, comme dans a-râghibun anta 'an âlihatî « te détournes-tu de mes dieux ? » (Maryam 19:46)."
+   ],
+   "terms": [
+    "le sujet : le nom par lequel commence une phrase nominale, libre de tout régissant exprimé",
+    "le prédicat, qui complète le sens avec le sujet",
+    "l'adjectif : un participe et ses semblables",
+    "l'agent qui dispense d'un prédicat",
+    "l'appui : se tenir après une question ou une négation"
+   ],
+   "examples": [
+    "sujet et prédicat",
+    "un adjectif comme sujet, et son agent",
+    "appuyé sur une négation",
+    "accord au duel : le prédicat mis en premier",
+    "tous deux au singulier : les deux analyses (Maryam 19:46)"
+   ],
+   "text": [
+    "Un sujet est Zayd, et 'âdhir un prédicat, / si tu dis Zaydun 'âdhirun mani 'tadhar « Zayd excuse qui présente ses excuses ».\nLe premier est un sujet, et le second / un agent qui suffit, dans a-sârin dhâni « ces deux-là voyagent-ils de nuit ? ».\nRaisonne d'après cela ; et comme une question est la négation ; et parfois / est permis le semblable de fâ'izun ulû l-rashad « heureux les bien guidés ».\nLe second est un sujet, et cet adjectif un prédicat, / s'ils sont établis en accord dans un nombre autre que le singulier."
+   ],
+   "tasks": [
+    {
+     "prompt": "Analysez de deux façons, là où deux sont possibles : a-qâ'imun Zaydun ; a-qâ'imun al-Zaydâni ; a-qâ'imâni l-Zaydâni.",
+     "answer": "A-qâ'imun Zaydun : qâ'imun le sujet et Zaydun son agent ; ou Zaydun le sujet et qâ'imun son prédicat mis en premier. A-qâ'imun al-Zaydâni : seulement la première. A-qâ'imâni l-Zaydâni : seulement la seconde."
+    },
+    {
+     "prompt": "Pourquoi l'adjectif de la seconde sorte reste-t-il au singulier ?",
+     "answer": "Il fait le travail d'un verbe et met un agent au raf', et un verbe reste au singulier devant l'agent qui le suit, quel que soit le nombre de celui-ci."
+    },
+    {
+     "prompt": "Sur quoi porte le désaccord des grammairiens dans fâ'izun ulû l-rashadi ?",
+     "answer": "Si l'adjectif peut être un sujet avec son agent quand rien ne se tient devant lui pour l'appuyer. Les Koufiens et al-Akhfash le permettent ; la plupart des Basriens prennent fâ'izun pour un prédicat mis en premier et exigent une question ou une négation."
+    }
+   ],
+   "diagram": {
+    "caption": "L'adjectif et le nom qui le suit (v. 114–116)",
+    "labels": {
+     "Number": "Nombre",
+     "Example": "Exemple",
+     "Analysis": "Analyse",
+     "singular, then dual": "singulier, puis duel",
+     "subject and doer": "sujet et agent",
+     "both dual": "tous deux au duel",
+     "predicate put first": "prédicat mis en premier",
+     "both plural": "tous deux au pluriel",
+     "both singular": "tous deux au singulier",
+     "either": "l'une ou l'autre"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Dans Zaydun 'âdhirun mani 'tadhara, le prédicat est…",
+     "options": [
+      "Zaydun",
+      "man",
+      "i'tadhara",
+      "'âdhirun"
+     ],
+     "explanation": "Wa-'âdhirun khabar."
+    },
+    {
+     "prompt": "Dans a-sârin dhâni, dhâni est…",
+     "options": [
+      "le prédicat",
+      "l'agent, qui suffit",
+      "un complément d'objet",
+      "un suivant"
+     ],
+     "explanation": "Fâ'ilun aghnâ."
+    },
+    {
+     "prompt": "Un adjectif qui est un sujet avec son agent, comme dans a-sârin dhâni, s'appuie d'ordinaire sur…",
+     "options": [
+      "une question ou une négation",
+      "un verbe",
+      "al",
+      "le nombre de l'agent"
+     ],
+     "explanation": "Wa-ka-stifhâmin al-nafyu."
+    },
+    {
+     "prompt": "Fâ'izun ulû l-rashadi a…",
+     "options": [
+      "une question devant lui",
+      "un accord en nombre",
+      "ni question ni négation",
+      "aucun agent"
+     ],
+     "explanation": "Wa-qad yajûzu : peu fréquent, pour Ibn Mâlik."
+    },
+    {
+     "prompt": "Dans a-qâ'imâni l-Zaydâni, le sujet est…",
+     "options": [
+      "qâ'imâni",
+      "al-Zaydâni",
+      "la hamza",
+      "caché"
+     ],
+     "explanation": "Ils s'accordent au duel ; l'adjectif est donc le prédicat mis en premier."
+    },
+    {
+     "prompt": "Dans a-qâ'imun al-Zaydâni, qâ'imun est…",
+     "options": [
+      "le sujet",
+      "un prédicat mis en premier",
+      "un hâl",
+      "un complément d'objet"
+     ],
+     "explanation": "Au singulier devant un duel : il agit comme le fait un verbe."
+    },
+    {
+     "prompt": "Quand l'adjectif et le mot qui le suit sont tous deux au singulier, comme dans a-râghibun anta…",
+     "options": [
+      "seule la première analyse vaut",
+      "seule la seconde vaut",
+      "c'est une faute",
+      "les deux analyses sont ouvertes"
+     ],
+     "explanation": "Le nombre ne montre plus laquelle."
+    }
+   ]
+  },
+  "40": {
+   "title": "Ce qui régit le sujet et le prédicat ; le prédicat sous forme de phrase",
+   "body": [
+    "Tout raf' a quelque chose qui le cause. Rien d'entendu ne se tient devant le sujet ; la cause est donc dans le sens : al-ibtidâ', le fait d'être placé en tête pour qu'on dise quelque chose de lui. Le prédicat est mis au raf' par le sujet. C'est l'avis de Sîbawayh. D'autres font de al-ibtidâ' la cause des deux, et pour les Koufiens, les deux se mettent l'un l'autre au raf'. Les phrases restent les mêmes.",
+    "Le prédicat est « la partie qui complète le sens » : Allâhu barrun « Dieu est bienfaisant ». Wa-l-ayâdî shâhidah, « et Ses bienfaits en témoignent », est un second exemple et une preuve du premier.",
+    "C'est une expression simple ou une phrase. Une phrase peut se tenir seule ; il faut donc que quelque chose la lie au sujet : elle doit « contenir le sens de celui pour qui elle a été amenée ». Le plus souvent, c'est un pronom : Zaydun qâma abûhu. Ce peut être aussi un démonstratif, wa-libâsu l-taqwâ dhâlika khayrun « et le vêtement de la piété, voilà le meilleur » (al-A'râf 7:26), ou le sujet redit, al-hâqqatu mâ l-hâqqah « la Réalité ! Qu'est-ce que la Réalité ? » (al-Hâqqa 69:1–2).",
+    "Une seule phrase n'a pas besoin de lien : celle qui est le sujet lui-même par le sens. Nutqî llâhu hasbî wa-kafâ « ce que je dis est : Dieu me suffit, et c'est assez » : ces paroles sont le dire lui-même. De même qul huwa llâhu ahadun « dis : voici : Dieu est Un » (al-Ikhlâs 112:1), si l'on prend huwa pour le pronom de l'affaire."
+   ],
+   "terms": [
+    "le fait d'être placé en tête pour qu'on parle de lui : la cause du raf' du sujet",
+    "un régissant abstrait, non exprimé",
+    "le lien entre une phrase et ce dont elle est dite",
+    "le pronom de l'affaire, expliqué par la phrase qui le suit"
+   ],
+   "examples": [
+    "un prédicat simple",
+    "une phrase, liée par le hâ'",
+    "liée par un démonstratif (al-A'râf 7:26)",
+    "le sujet lui-même par le sens : aucun lien"
+   ],
+   "text": [
+    "Ils ont mis un sujet au raf' par al-ibtidâ', / et de même le raf' d'un prédicat est par le sujet.\nLe prédicat est la partie qui complète le sens, / comme Allâhu barrun « Dieu est bienfaisant », et Ses bienfaits en témoignent.\nIl vient comme mot simple, et il vient comme phrase / contenant le sens de celui pour qui elle a été amenée ;\net si la phrase est celui-ci même par le sens, elle suffit / seule, comme nutqî llâhu hasbî wa-kafâ « mon dire est : Dieu me suffit, et c'est assez »."
+   ],
+   "tasks": [
+    {
+     "prompt": "Trouvez le lien : Zaydun qâma abûhu ; al-hâqqatu mâ l-hâqqatu ; Zaydun abûhu karîmun.",
+     "answer": "Le hâ' de abûhu ; le sujet répété, al-hâqqatu ; le hâ' de abûhu."
+    },
+    {
+     "prompt": "Donnez l'i'râb complet de Zaydun abûhu karîmun.",
+     "answer": "Zaydun : premier sujet, marfû'. Abûhu : second sujet, marfû' par le wâw, le hâ' mudâf ilayhi. Karîmun : le prédicat du second. La phrase abûhu karîmun : le prédicat du premier, en position de raf', liée par le hâ'."
+    },
+    {
+     "prompt": "Pourquoi un prédicat qui est une phrase doit-il avoir un lien, et non un prédicat simple ?",
+     "answer": "Une phrase est complète par elle-même et se tiendrait à l'écart du sujet. Un mot simple n'est pas complet, et il se rapporte au sujet par son propre sens."
+    }
+   ],
+   "diagram": {
+    "caption": "Le prédicat (v. 118–123)",
+    "labels": {
+     "The predicate": "Le prédicat",
+     "a single expression": "une expression simple",
+     "Allāhu barrun": "Allâhu barrun",
+     "a sentence": "une phrase",
+     "with a tie": "avec un lien",
+     "the subject itself": "le sujet lui-même",
+     "the like of a sentence": "ce qui ressemble à une phrase",
+     "adverb, jārr and majrūr": "adverbe, jârr et majrûr"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Selon Ibn Mâlik, le sujet est mis au raf' par…",
+     "options": [
+      "le prédicat",
+      "al-ibtidâ'",
+      "un verbe supprimé",
+      "l'agent"
+     ],
+     "explanation": "Bi-l-ibtidâ : une cause dans le sens."
+    },
+    {
+     "prompt": "Selon Ibn Mâlik, le prédicat est mis au raf' par…",
+     "options": [
+      "une particule",
+      "al-ibtidâ' seul",
+      "le sujet",
+      "rien"
+     ],
+     "explanation": "Kadhâka raf'u khabarin bi-l-mubtadâ."
+    },
+    {
+     "prompt": "Pour les Koufiens, le sujet et le prédicat sont au raf' parce que…",
+     "options": [
+      "les deux se mettent l'un l'autre au raf'",
+      "aucun des deux n'a de régissant",
+      "kâna met les deux au raf'",
+      "le verbe met les deux au raf'"
+     ],
+     "explanation": "Les deux dépendent l'un de l'autre."
+    },
+    {
+     "prompt": "Le prédicat se définit comme…",
+     "options": [
+      "le second mot",
+      "le mot qui a le tanwîn",
+      "ce qui suit le verbe",
+      "la partie qui complète le sens"
+     ],
+     "explanation": "Al-juz'u l-mutimmu l-fâ'idah."
+    },
+    {
+     "prompt": "Dans Zaydun qâma abûhu, le lien est…",
+     "options": [
+      "qâma",
+      "le hâ' de abûhu",
+      "Zaydun",
+      "un démonstratif"
+     ],
+     "explanation": "Le pronom renvoie à Zayd."
+    },
+    {
+     "prompt": "Dans wa-libâsu l-taqwâ dhâlika khayrun, le lien est…",
+     "options": [
+      "un pronom",
+      "la répétition",
+      "dhâlika",
+      "aucun lien"
+     ],
+     "explanation": "Un démonstratif qui renvoie au sujet."
+    },
+    {
+     "prompt": "Nutqî llâhu hasbî n'a pas besoin de lien parce que la phrase…",
+     "options": [
+      "est le sujet lui-même par le sens",
+      "est courte",
+      "est verbale",
+      "contient le nom de Dieu"
+     ],
+     "explanation": "Wa-in takun iyyâhu ma'nan iktafâ bihâ."
+    }
+   ]
+  },
+  "41": {
+   "title": "Le prédicat simple, l'adverbe et le jârr",
+   "body": [
+    "Un prédicat simple est soit un nom non dérivé (jâmid), soit un nom dérivé (mushtaqq), un participe et ses semblables. Le non dérivé est « vide » : dans Zaydun akhûka « Zayd est ton frère », il n'y a pas de pronom. Le dérivé, comme un verbe, contient un pronom caché qui renvoie au sujet : Zaydun qâ'imun, c'est-à-dire qâ'imun huwa.",
+    "Quand un prédicat dérivé vient après un sujet auquel il n'appartient pas, on fait apparaître le pronom : Zaydun Hindun dâribuhâ huwa « Zayd, Hind est celle qu'il frappe ». Dâribuhâ suit Hind, mais celui qui frappe est Zayd. Ibn Mâlik l'exige « dans tous les cas », que l'auditeur puisse se tromper, comme dans Zaydun 'Amrun dâribuhu huwa, ou non. C'est la règle des Basriens ; les Koufiens ne l'exigent que là où il y a doute.",
+    "Un adverbe, ou un jârr avec son majrûr, peut être le prédicat : Zaydun 'indaka « Zayd est chez toi », al-hamdu li-llâhi « la louange est à Dieu » (al-Fâtiha 1:2). Ils se rattachent à un mot que l'on vise et que l'on supprime toujours : kâ'inun « étant », un mot simple, ou istaqarra « s'est établi », un verbe. Si l'on prend le premier, le prédicat compte comme simple ; si l'on prend le second, comme une phrase. Ibn Mâlik laisse les deux ouverts.",
+    "Un adverbe de temps n'est pas le prédicat d'un corps : Zaydun al-yawma « Zayd est aujourd'hui » ne dit rien, car tout corps est dans tout temps. D'un événement, il l'est : al-qitâlu l-yawma « le combat est aujourd'hui ». « Et s'il donne un sens, emploie-le » : al-hilâlu l-laylata « la nouvelle lune est cette nuit », c'est-à-dire que son apparition est cette nuit."
+   ],
+   "terms": [
+    "le nom non dérivé : il ne contient pas de pronom",
+    "le nom dérivé : un participe et ses semblables, qui contient un pronom",
+    "faire apparaître le pronom caché",
+    "ce à quoi se rattache un adverbe ou un jârr : kâ'in ou istaqarra",
+    "un corps : une personne ou une chose, par opposition à un événement"
+   ],
+   "examples": [
+    "vide, et avec un pronom caché",
+    "le pronom rendu apparent",
+    "un jârr et majrûr comme prédicat (al-Fâtiha 1:2)",
+    "un adverbe comme prédicat (al-Anfâl 8:42)",
+    "un temps pour un corps, là où cela donne un sens"
+   ],
+   "text": [
+    "Le simple, non dérivé, est vide ; et s'il / est dérivé, il a un pronom caché en lui ;\net fais apparaître celui-ci, dans tous les cas, quand il suit / un mot auquel son sens ne revient pas.\nIls ont pris pour prédicat un adverbe, ou une particule du jarr, / en visant le sens de kâ'in « étant » ou d'istaqarra « s'est établi ».\nUn nom de temps n'est pas un prédicat / d'un corps ; et s'il donne un sens, emploie-le alors."
+   ],
+   "tasks": [
+    {
+     "prompt": "Le prédicat contient-il un pronom ? Zaydun asadun (d'un animal) ; Zaydun dâribun ; Zaydun akhûka ; Zaydun karîmun.",
+     "answer": "Asadun : non, un nom non dérivé. Dâribun : oui, dérivé. Akhûka : non. Karîmun : oui, dérivé."
+    },
+    {
+     "prompt": "Que signifie Zaydun 'Amrun dâribuhu, et que change l'ajout de huwa ?",
+     "answer": "Sans huwa : Zayd, 'Amr est celui qui le frappe : celui qui frappe est 'Amr, à côté duquel se tient l'adjectif. Avec huwa : Zayd, 'Amr est celui qu'il frappe : celui qui frappe est Zayd."
+    },
+    {
+     "prompt": "Juste ou faux, et pourquoi : al-sawmu l-yawma ; Zaydun al-yawma ; al-hilâlu l-laylata.",
+     "answer": "Le premier est juste : le jeûne est un événement. Le deuxième est faux : le temps ne dit rien d'un corps. Le troisième est juste, parce qu'il donne un sens : c'est l'apparition de la lune qui est visée."
+    }
+   ],
+   "diagram": {
+    "caption": "Le prédicat simple et son pronom (v. 121–122)",
+    "labels": {
+     "Predicate": "Prédicat",
+     "Example": "Exemple",
+     "Pronoun": "Pronom",
+     "plain": "non dérivé",
+     "none": "aucun",
+     "derived, of its subject": "dérivé, de son sujet",
+     "hidden": "caché",
+     "derived, of another": "dérivé, d'un autre",
+     "brought out": "rendu apparent"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Dans Zaydun akhûka, le prédicat…",
+     "options": [
+      "contient un pronom",
+      "est une phrase",
+      "est vide de pronom",
+      "est un adverbe"
+     ],
+     "explanation": "Wa-l-mufradu l-jâmidu fârighun."
+    },
+    {
+     "prompt": "Dans Zaydun qâ'imun, le pronom est…",
+     "options": [
+      "caché dans qâ'imun",
+      "supprimé",
+      "rendu apparent",
+      "dans Zaydun"
+     ],
+     "explanation": "Fa-hwa dhû damîrin mustakinn."
+    },
+    {
+     "prompt": "Dans Zaydun Hindun dâribuhâ huwa, on fait apparaître huwa parce que…",
+     "options": [
+      "Hind est féminin",
+      "dâribuhâ suit un sujet auquel il n'appartient pas",
+      "dâribuhâ n'est pas dérivé",
+      "c'est un complément d'objet"
+     ],
+     "explanation": "Celui qui frappe est Zayd, non Hind."
+    },
+    {
+     "prompt": "Qui n'exige de faire apparaître le pronom d'un prédicat dérivé que là où il y a doute ?",
+     "options": [
+      "les Basriens",
+      "Ibn Mâlik",
+      "Tamîm",
+      "les Koufiens"
+     ],
+     "explanation": "Mutlaqan est la règle des Basriens."
+    },
+    {
+     "prompt": "Zaydun 'indaka se rattache à…",
+     "options": [
+      "kâ'inun ou istaqarra, supprimé",
+      "Zaydun",
+      "un sujet supprimé",
+      "rien"
+     ],
+     "explanation": "Nâwîna ma'nâ kâ'inin awi staqarr."
+    },
+    {
+     "prompt": "Pourquoi ne dit-on pas Zaydun al-yawma ?",
+     "options": [
+      "al-yawma est défini",
+      "Zayd est indéfini",
+      "le temps n'apprend rien de nouveau d'un corps",
+      "l'adverbe doit venir en premier"
+     ],
+     "explanation": "Tout corps est dans tout temps."
+    },
+    {
+     "prompt": "Al-qitâlu l-yawma est juste parce qu'al-qitâl est…",
+     "options": [
+      "un corps",
+      "un événement",
+      "un adjectif",
+      "un nom propre"
+     ],
+     "explanation": "Les événements ont lieu à un moment et non à un autre."
+    }
+   ]
+  },
+  "42": {
+   "title": "Quand le sujet peut être indéfini",
+   "body": [
+    "On parle de ce qui est connu ; le sujet est donc défini. Un nom indéfini ne s'emploie pas comme sujet « à moins qu'il ne donne un sens » : rajulun qâ'imun « un homme est debout » n'apprend rien à l'auditeur. Là où il donne un sens, il est permis, et le poète n'énumère pas de règles mais donne six exemples, un pour chaque justification.",
+    "'Inda Zaydin namiratun « Zayd a un manteau rayé » : le prédicat est un adverbe, ou un jârr et majrûr, et vient en premier : wa-'alâ absârihim ghishâwatun « et sur leurs regards il y a un voile » (al-Baqara 2:7). Hal fatan fîkum « y a-t-il un brave parmi vous ? » : après une question. Mâ khillun lanâ « nous n'avons pas d'ami » : après une négation. Dans ces deux cas, le nom devient général.",
+    "Rajulun mina l-kirâmi 'indanâ « un homme d'entre les nobles est chez nous » : le nom est qualifié : wa-la-'abdun mu'minun khayrun min mushrikin « et un esclave croyant vaut mieux qu'un associateur » (al-Baqara 2:221). Raghbatun fî l-khayri khayrun « le désir du bien est un bien » : il régit quelque chose. 'Amalu birrin yazînu « un acte de bonté embellit » : il est mudâf. Dans ces trois cas, le nom s'est restreint, et s'est donc rapproché du défini.",
+    "« Et que ce qui n'a pas été dit se mesure à cela. » Les grammairiens postérieurs comptent trente justifications et plus, parmi elles l'invocation pour ou contre quelqu'un : waylun li-l-mutaffifîna « malheur à ceux qui fraudent sur la mesure » (al-Mutaffifîn 83:1). Toutes reviennent à une seule chose : que la phrase apprenne quelque chose à l'auditeur."
+   ],
+   "terms": [
+    "la justification : ce qui permet un sujet indéfini",
+    "le sens donné : que l'auditeur apprenne quelque chose",
+    "restreindre l'indéfini, par une qualification, une idâfa ou une rection",
+    "le fait d'être général, après une question ou une négation"
+   ],
+   "examples": [
+    "le prédicat est un jârr et majrûr, mis en premier (al-Baqara 2:7)",
+    "après une question (al-Naml 27:60)",
+    "qualifié (al-Baqara 2:221)",
+    "mudâf : l'exemple du vers",
+    "une invocation contre quelqu'un (al-Mutaffifîn 83:1)"
+   ],
+   "text": [
+    "Il n'est pas permis de commencer par l'indéfini / à moins qu'il ne donne un sens, comme 'inda Zaydin namirah « Zayd a un manteau rayé »,\net « y a-t-il un brave parmi vous ? », « nous n'avons pas d'ami », / et « un homme d'entre les nobles est chez nous »,\net « le désir du bien est un bien », et « un acte / de bonté embellit » ; et que ce qui n'a pas été dit se mesure à cela."
+   ],
+   "tasks": [
+    {
+     "prompt": "Nommez la justification : a-ilâhun ma'a llâhi ; 'amalu birrin yazînu ; 'indî kitâbun ; mâ ahadun fî l-dâri.",
+     "answer": "Une question ; une idâfa ; un adverbe comme prédicat mis en premier ; une négation."
+    },
+    {
+     "prompt": "Corrigez de deux façons la phrase rajulun fî l-dâri.",
+     "answer": "Mettez le prédicat en premier : fî l-dâri rajulun. Ou qualifiez le nom : rajulun karîmun fî l-dâri."
+    },
+    {
+     "prompt": "Que font à un nom indéfini, chacune de son côté, la négation et la qualification ?",
+     "answer": "La négation le rend général : pas un seul ami de tous les amis. La qualification le restreint. Dans les deux cas, la phrase apprend quelque chose de lui."
+    }
+   ],
+   "diagram": {
+    "caption": "Les six exemples du poète (v. 125–127)",
+    "labels": {
+     "Example": "Exemple",
+     "Justification": "Justification",
+     "an adverb as predicate, put first": "un adverbe comme prédicat, mis en premier",
+     "a question": "une question",
+     "a negation": "une négation",
+     "a description": "une qualification",
+     "it governs": "il régit",
+     "an iḍāfa": "une idâfa"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Un sujet indéfini est permis quand…",
+     "options": [
+      "le prédicat est un verbe",
+      "il est masculin",
+      "il donne un sens",
+      "c'est un nom propre"
+     ],
+     "explanation": "Mâ lam tufid."
+    },
+    {
+     "prompt": "'Inda Zaydin namiratun est justifié par…",
+     "options": [
+      "l'adverbe comme prédicat, mis en premier",
+      "une qualification",
+      "une question",
+      "une idâfa"
+     ],
+     "explanation": "Le prédicat vient en premier."
+    },
+    {
+     "prompt": "Dans rajulun mina l-kirâmi 'indanâ, la justification est…",
+     "options": [
+      "la négation",
+      "la qualification",
+      "l'idâfa",
+      "l'ordre"
+     ],
+     "explanation": "Mina l-kirâmi qualifie rajul."
+    },
+    {
+     "prompt": "Raghbatun fî l-khayri khayrun : raghba…",
+     "options": [
+      "est mudâf",
+      "est défini",
+      "suit une question",
+      "régit fî l-khayri"
+     ],
+     "explanation": "Un masdar auquel quelque chose se rattache."
+    },
+    {
+     "prompt": "Mâ khillun lanâ est justifié par…",
+     "options": [
+      "la négation",
+      "l'ordre",
+      "le lâm",
+      "la damma"
+     ],
+     "explanation": "Après une négation, le nom est général."
+    },
+    {
+     "prompt": "« Que ce qui n'a pas été dit se mesure à cela » signifie…",
+     "options": [
+      "qu'il n'existe aucun autre cas",
+      "que six seulement sont permis",
+      "que les exemples sont des modèles pour d'autres",
+      "que tout indéfini peut commencer"
+     ],
+     "explanation": "Wa-l-yuqas mâ lam yuqal."
+    },
+    {
+     "prompt": "Waylun li-l-mutaffifîna est justifié par…",
+     "options": [
+      "une qualification",
+      "une invocation contre quelqu'un",
+      "une question",
+      "une idâfa"
+     ],
+     "explanation": "L'une de celles qu'ajoutent les commentateurs."
+    }
+   ]
+  },
+  "43": {
+   "title": "Quand le prédicat doit rester après le sujet",
+   "body": [
+    "Le prédicat est comme une qualification du sujet, et une qualification vient après. La place du prédicat est donc en dernier ; mais on peut le mettre en premier « là où il n'y a pas de mal » : Tamîmiyyun anâ « de Tamîm je suis » ; salâmun hiya hattâ matla'i l-fajri « elle est paix jusqu'au lever de l'aube » (al-Qadr 97:5).",
+    "Le mal serait que l'auditeur comprenne de travers, ou qu'un mot perde sa juste place. D'abord, quand les deux sont pareils, définis ou indéfinis, et que rien ne montre lequel est lequel : Zaydun akhûka « Zayd est ton frère » diffère de akhûka Zaydun. Là où le sens le montre, l'ordre est libre : Abû Yûsufa Abû Hanîfata, « Abû Yûsuf est un Abû Hanîfa », peut se retourner, puisque c'est l'élève qui est comparé au maître.",
+    "Ensuite, quand le prédicat est un verbe dont l'agent est le pronom caché : retournez Zaydun qâma, et cela devient un verbe avec son agent. Mais avec un agent au-dehors, Zaydun qâma abûhu, cela peut se faire. Troisièmement, quand le prédicat est ce à quoi la phrase est restreinte : wa-mâ Muhammadun illâ rasûlun « Muhammad n'est qu'un messager » (Âl 'Imrân 3:144) : retournée, la restriction tomberait sur l'autre mot.",
+    "Quatrièmement, quand le sujet a le lâm de l'ibtidâ', qui doit se tenir en tête : la-Zaydun qâ'imun. Cinquièmement, quand le sujet lui-même est un mot qui réclame la tête de la phrase, comme les mots interrogatifs : man lî munjidan « qui est là pour me secourir ? ». Man est le sujet, lî le prédicat, munjidan un hâl."
+   ],
+   "terms": [
+    "laisser le prédicat après le sujet",
+    "la confusion : que l'auditeur prenne l'un pour l'autre",
+    "la restriction, avec innamâ ou mâ … illâ",
+    "le lâm de l'ibtidâ', pour l'insistance",
+    "le droit à la tête de la phrase"
+   ],
+   "examples": [
+    "permis : le prédicat en premier (al-Qadr 97:5)",
+    "tous deux définis : le premier est le sujet",
+    "la restriction au prédicat (Âl 'Imrân 3:144)",
+    "le lâm de l'ibtidâ'",
+    "un sujet qui réclame la tête"
+   ],
+   "text": [
+    "La base, pour les prédicats, est d'être mis en dernier ; / et ils ont permis de les mettre en premier là où il n'y a pas de mal.\nExclus-le donc quand les deux parties sont égales, / définies ou indéfinies, sans rien qui les rende claires ;\nde même quand le verbe est le prédicat, / ou que l'on vise à l'employer dans une restriction,\nou qu'il est dit d'un sujet qui a le lâm de l'ibtidâ', / ou d'un sujet lié à la tête, comme man lî munjidâ « qui est là pour me secourir ? »."
+   ],
+   "tasks": [
+    {
+     "prompt": "Le prédicat peut-il venir en premier ? Zaydun 'indaka ; Zaydun qâma ; innamâ Zaydun kâtibun ; Zaydun karîmun.",
+     "answer": "Zaydun 'indaka : oui, 'indaka Zaydun. Zaydun qâma : non, cela deviendrait verbe et agent. Innamâ Zaydun kâtibun : non, la restriction porte sur le prédicat. Zaydun karîmun : oui, karîmun Zaydun."
+    },
+    {
+     "prompt": "Quelle est la différence entre innamâ Zaydun kâtibun et innamâ kâtibun Zaydun ?",
+     "answer": "La première dit que Zayd n'est rien d'autre qu'un écrivain ; la seconde, que nul autre que Zayd n'est écrivain. La restriction tombe sur ce qui vient en dernier."
+    },
+    {
+     "prompt": "Pourquoi Abû Yûsufa Abû Hanîfata n'entre-t-il pas sous la règle ?",
+     "answer": "Tous deux sont définis, mais le sens montre lequel est lequel : l'élève est comparé au maître ; Abû Yûsuf est donc le sujet où qu'il se tienne."
+    }
+   ],
+   "diagram": {
+    "caption": "Le prédicat doit rester en dernier (v. 129–131)",
+    "labels": {
+     "When": "Quand",
+     "Example": "Exemple",
+     "the two alike, nothing to show": "les deux pareils, rien ne le montre",
+     "a verb with a hidden doer": "un verbe à agent caché",
+     "the predicate restricted to": "la restriction au prédicat",
+     "the lām of beginning": "le lâm de l'ibtidâ'",
+     "a subject that claims the head": "un sujet qui réclame la tête"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "La place propre du prédicat est…",
+     "options": [
+      "après le sujet",
+      "avant le sujet",
+      "l'une ou l'autre, toujours",
+      "après le verbe"
+     ],
+     "explanation": "Wa-l-aslu fî l-akhbâri an tu'akhkharâ."
+    },
+    {
+     "prompt": "Dans Zaydun akhûka, l'ordre est imposé parce que…",
+     "options": [
+      "akhûka est un verbe",
+      "Zayd est un nom propre",
+      "les deux sont définis et rien ne montre lequel est lequel",
+      "il y a le kâf"
+     ],
+     "explanation": "'Âdimay bayâni."
+    },
+    {
+     "prompt": "Zaydun qâma ne peut pas se retourner parce que…",
+     "options": [
+      "qâma est au passé",
+      "cela deviendrait verbe et agent",
+      "Zayd est défini",
+      "qâma est faible"
+     ],
+     "explanation": "Idhâ mâ l-fi'lu kâna l-khabarâ."
+    },
+    {
+     "prompt": "Wa-mâ Muhammadun illâ rasûlun garde son ordre à cause…",
+     "options": [
+      "du lâm",
+      "de l'indéfini rasûlun",
+      "d'un pronom",
+      "de la restriction, qui porte sur le prédicat"
+     ],
+     "explanation": "Aw qusida sti'mâluhu munhasirâ."
+    },
+    {
+     "prompt": "La-Zaydun qâ'imun : le sujet vient en premier à cause…",
+     "options": [
+      "du lâm de l'ibtidâ'",
+      "du tanwîn",
+      "de la restriction",
+      "du participe"
+     ],
+     "explanation": "Li-dhî lâmi btidâ."
+    },
+    {
+     "prompt": "Dans man lî munjidan, le sujet est…",
+     "options": [
+      "lî",
+      "munjidan",
+      "man",
+      "un mot supprimé"
+     ],
+     "explanation": "Un mot interrogatif réclame la tête."
+    },
+    {
+     "prompt": "Zaydun qâma abûhu peut se retourner parce que…",
+     "options": [
+      "Zayd est supprimé",
+      "qâma a un agent en dehors de lui",
+      "c'est une question",
+      "abûhu est un complément d'objet"
+     ],
+     "explanation": "Qâma abûhu Zaydun : qâma a déjà son agent."
+    }
+   ]
+  },
+  "44": {
+   "title": "Quand le prédicat doit venir en premier",
+   "body": [
+    "En quatre endroits, le prédicat doit venir en premier. Le premier : le sujet est indéfini et rien ne le justifie que l'ordre, le prédicat étant un adverbe ou un jârr et majrûr : 'indî dirhamun « j'ai un dirham », lî watarun « j'ai un souhait ». Retournée, la phrase ferait prendre 'indî pour une qualification du dirham, et l'auditeur attendrait le prédicat.",
+    "Le deuxième : le sujet contient un pronom qui renvoie à une partie du prédicat : am 'alâ qulûbin aqfâluhâ « ou y a-t-il des cadenas sur les cœurs ? » (Muhammad 47:24). Aqfâluhâ est le sujet, et son hâ renvoie à qulûb. Si le sujet venait en premier, le pronom renverrait à une chose postérieure dans l'énonciation et par le rang, ce qui n'est pas permis. Le vers du poète est serré : « quand renvoie à lui », au prédicat, « un pronom venant de ce dont il est dit, en le rendant clair ».",
+    "Le troisième : le prédicat lui-même est un mot qui réclame la tête : ayna man 'alimtahu nasîran « où est celui que tu savais secourable ? » ; matâ nasru llâhi « quand vient le secours de Dieu ? » (al-Baqara 2:214).",
+    "Le quatrième : le sujet est ce à quoi la phrase est restreinte : mâ lanâ illâ ttibâ'u Ahmada « nous n'avons qu'à suivre Ahmad » ; mâ 'alâ l-rasûli illâ l-balâghu « il n'incombe au Messager que de transmettre » (al-Mâ'ida 5:99). C'est le miroir du cas où le prédicat doit rester en dernier : dans les deux, ce à quoi la phrase est restreinte se tient à la fin."
+   ],
+   "terms": [
+    "mettre le prédicat en premier",
+    "un pronom qui renvoie à une chose venant plus loin",
+    "ce à quoi la phrase est restreinte, après illâ"
+   ],
+   "examples": [
+    "un sujet indéfini",
+    "le sujet contient un pronom du prédicat (Muhammad 47:24)",
+    "le prédicat réclame la tête (al-Baqara 2:214)",
+    "la restriction au sujet (al-Mâ'ida 5:99)"
+   ],
+   "text": [
+    "Dans le semblable de 'indî dirhamun « j'ai un dirham » et de lî watar « j'ai un souhait », / la venue du prédicat en premier est obligatoire ;\nde même quand renvoie à lui un pronom / venant de ce dont il est dit, en le rendant clair ;\nde même quand il réclame la tête, / comme ayna man 'alimtahu nasîrâ « où est celui que tu savais secourable ? » ;\net le prédicat du restreint, mets-le toujours en premier, / comme mâ lanâ illâ ttibâ'u Ahmadâ « nous n'avons qu'à suivre Ahmad »."
+   ],
+   "tasks": [
+    {
+     "prompt": "Pourquoi le prédicat doit-il venir en premier : fî l-dâri sâhibuhâ ; kayfa Zaydun ; mâ fî l-dâri illâ Zaydun ; 'indî kitâbun ?",
+     "answer": "Le sujet contient un pronom du prédicat ; le prédicat est un mot interrogatif ; le sujet est ce à quoi la phrase est restreinte ; le sujet est indéfini sans autre justification."
+    },
+    {
+     "prompt": "Pourquoi sâhibuhâ fî l-dâri n'est-il pas permis ?",
+     "answer": "Le hâ de sâhibuhâ renverrait à al-dâr, qui vient plus loin dans l'énonciation et par le rang. Avec le prédicat en premier, al-dâr a été mentionné."
+    },
+    {
+     "prompt": "Mettre le prédicat en premier est-il également obligatoire dans 'indî dirhamun et dans 'indî l-dirhamu ?",
+     "answer": "Non. Dans la première, c'est obligatoire : le sujet est indéfini. Dans la seconde, c'est permis : al-dirhamu est défini, si bien que al-dirhamu 'indî est juste aussi."
+    }
+   ],
+   "diagram": {
+    "caption": "Le prédicat doit venir en premier (v. 132–135)",
+    "labels": {
+     "When": "Quand",
+     "Example": "Exemple",
+     "the subject indefinite": "le sujet indéfini",
+     "the subject holds its pronoun": "le sujet contient son pronom",
+     "the predicate claims the head": "le prédicat réclame la tête",
+     "the subject restricted to": "la restriction au sujet"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Dans 'indî dirhamun, le prédicat vient en premier parce que…",
+     "options": [
+      "dirham est un mot étranger",
+      "le sujet est indéfini et rien d'autre ne le justifie",
+      "'indî réclame la tête",
+      "il y a une restriction"
+     ],
+     "explanation": "Multazamun fîhi taqaddumu l-khabar."
+    },
+    {
+     "prompt": "Si l'on disait dirhamun 'indî, on pourrait prendre 'indî pour…",
+     "options": [
+      "un verbe",
+      "un sujet",
+      "un complément d'objet",
+      "une qualification"
+     ],
+     "explanation": "L'auditeur attendrait le prédicat."
+    },
+    {
+     "prompt": "Dans am 'alâ qulûbin aqfâluhâ, hâ renvoie à…",
+     "options": [
+      "qulûb",
+      "aqfâl",
+      "l'auditeur",
+      "am"
+     ],
+     "explanation": "Une partie du prédicat."
+    },
+    {
+     "prompt": "Dans ayna man 'alimtahu nasîrâ, le prédicat est…",
+     "options": [
+      "man",
+      "nasîrâ",
+      "ayna",
+      "'alimtahu"
+     ],
+     "explanation": "Un mot interrogatif réclame la tête."
+    },
+    {
+     "prompt": "Dans mâ lanâ illâ ttibâ'u Ahmada, ce à quoi la phrase est restreinte est…",
+     "options": [
+      "le prédicat",
+      "le sujet",
+      "le pronom",
+      "la négation"
+     ],
+     "explanation": "Wa-khabara l-mahsûri qaddim abadâ."
+    },
+    {
+     "prompt": "Dans matâ nasru llâhi, nasru est…",
+     "options": [
+      "le sujet",
+      "le prédicat",
+      "un complément d'objet",
+      "un adverbe"
+     ],
+     "explanation": "Matâ est le prédicat, un adverbe de temps pour un événement."
+    }
+   ]
+  },
+  "45": {
+   "title": "Supprimer le sujet ou le prédicat",
+   "body": [
+    "Ce qui est connu peut être supprimé. À la question « qui est chez vous deux ? », on répond Zaydun : le prédicat a disparu, 'indanâ. À la question « comment va Zayd ? », on répond danifun « malade » : le sujet a disparu, « on s'est donc passé de Zayd, puisqu'il était connu ». Le Coran a les deux : ukuluhâ dâ'imun wa-zilluhâ « ses fruits sont perpétuels, et son ombre » (al-Ra'd 13:35), c'est-à-dire wa-zilluhâ dâ'imun ; et man 'amila sâlihan fa-li-nafsihi « quiconque fait le bien, c'est pour lui-même » (al-Jâthiya 45:15), c'est-à-dire fa-'amaluhu li-nafsihi.",
+    "En quatre endroits, le prédicat doit être supprimé, parce que quelque chose remplit sa place. Le premier est après lawlâ « n'eût été » : fa-lawlâ fadlu llâhi 'alaykum wa-rahmatuhu la-kuntum mina l-khâsirîna « n'eût été la faveur de Dieu sur vous et Sa miséricorde, vous auriez été parmi les perdants » (al-Baqara 2:64). On sous-entend mawjûdun « existant », et la réponse de lawlâ se tient à sa place. « Le plus souvent », dit le vers : quand le prédicat n'est pas la simple existence, mais une chose particulière que rien ne montre, on le dit : le hadîth lawlâ qawmuki hadîthun 'ahduhum bi-kufrin « n'était que ton peuple sort à peine de la mécréance ».",
+    "Le deuxième est là où le sujet est un serment pur : la-'amruka innahum la-fî sakratihim ya'mahûna « par ta vie, ils errent dans leur ivresse » (al-Hijr 15:72), c'est-à-dire la-'amruka qasamî « ta vie est mon serment ». Si le mot n'est pas seulement un serment, comme 'ahdu llâhi, le prédicat peut être dit : 'ahdu llâhi 'alayya.",
+    "Le troisième est après un wâw qui signifie clairement « avec » : kullu sâni'in wa-mâ sana'a « tout artisan et ce qu'il a fait », c'est-à-dire qu'ils vont ensemble, muqtarinâni. Le wâw et ce qui le suit suffisent. Si le wâw n'est que « et », le prédicat est dit. Le quatrième, devant un hâl, a sa propre leçon, qui vient ensuite."
+   ],
+   "terms": [
+    "la suppression permise, de ce qui est connu",
+    "la suppression obligatoire, là où quelque chose remplit la place",
+    "la simple existence : mawjûd, kâ'in",
+    "un serment pur, un mot employé seulement pour jurer",
+    "le wâw qui signifie « avec »"
+   ],
+   "examples": [
+    "le prédicat supprimé (al-Ra'd 13:35)",
+    "le sujet supprimé (al-Jâthiya 45:15)",
+    "après lawlâ (al-Baqara 2:64)",
+    "un serment pur (al-Hijr 15:72)",
+    "après le wâw de « avec »"
+   ],
+   "text": [
+    "La suppression de ce qui est connu est permise, comme / tu dis Zaydun après « qui est chez vous deux ? »,\net en réponse à « comment va Zayd ? », dis danif « malade » : / on s'est donc passé de Zayd, puisqu'il était connu.\nAprès lawlâ, le plus souvent, la suppression du prédicat / est obligatoire ; et dans un serment pur, cela est établi,\net après un wâw qui marque le sens de « avec », / comme kullu sâni'in wa-mâ sana' « tout artisan et ce qu'il a fait »,"
+   ],
+   "tasks": [
+    {
+     "prompt": "Rétablissez ce qui est supprimé : wa-zilluhâ ; fa-li-nafsihi ; lawlâ Zaydun ; la-'amruka.",
+     "answer": "Wa-zilluhâ dâ'imun : le prédicat. Fa-'amaluhu li-nafsihi : le sujet. Lawlâ Zaydun mawjûdun. La-'amruka qasamî. Dans les deux derniers, on ne peut pas le dire."
+    },
+    {
+     "prompt": "Où la suppression est-elle permise et où est-elle obligatoire : Zaydun, en réponse à man 'indaka ; kullu rajulin wa-day'atuhu ; danifun, en réponse à kayfa Zaydun ?",
+     "answer": "Permise dans le premier, le prédicat 'indî, et dans le troisième, le sujet. Obligatoire dans le deuxième : le wâw signifie « avec »."
+    },
+    {
+     "prompt": "Pourquoi le prédicat est-il dit dans lawlâ qawmuki hadîthun 'ahduhum bi-kufrin ?",
+     "answer": "Ce n'est pas la simple existence mais une chose particulière, qu'ils sortaient à peine de la mécréance, et rien d'autre dans la phrase ne la montrerait."
+    }
+   ],
+   "diagram": {
+    "caption": "Le prédicat supprimé obligatoirement (v. 138–141)",
+    "labels": {
+     "Where": "Où",
+     "Example": "Exemple",
+     "Understood": "Sous-entendu",
+     "after lawlā": "après lawlâ",
+     "a plain oath": "un serment pur",
+     "the wāw of “with”": "le wâw de « avec »",
+     "before a ḥāl": "devant un hâl"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "À la question kayfa Zaydun, on répond danifun. Qu'est-ce qui est supprimé ?",
+     "options": [
+      "le prédicat",
+      "le verbe",
+      "le sujet",
+      "rien"
+     ],
+     "explanation": "Fa-Zaydun istughniya 'anhu idh 'urif."
+    },
+    {
+     "prompt": "À la question man 'indakumâ, on répond Zaydun. Qu'est-ce qui est supprimé ?",
+     "options": [
+      "le prédicat",
+      "le sujet",
+      "un complément d'objet",
+      "un hâl"
+     ],
+     "explanation": "Zaydun 'indanâ."
+    },
+    {
+     "prompt": "Après lawlâ, le prédicat est, le plus souvent,…",
+     "options": [
+      "dit",
+      "mis en premier",
+      "au nasb",
+      "supprimé obligatoirement"
+     ],
+     "explanation": "Wa-ba'da lawlâ ghâliban hadhfu l-khabari hatm."
+    },
+    {
+     "prompt": "L'expression « le plus souvent », dans le vers sur lawlâ, laisse place à…",
+     "options": [
+      "un sujet verbal",
+      "un prédicat particulier que rien ne montre",
+      "un lâm supprimé",
+      "un duel"
+     ],
+     "explanation": "Lawlâ qawmuki hadîthun 'ahduhum."
+    },
+    {
+     "prompt": "La-'amruka la-af'alanna : le prédicat est…",
+     "options": [
+      "supprimé : qasamî",
+      "la-af'alanna",
+      "'amruka",
+      "le kâf"
+     ],
+     "explanation": "Un serment pur."
+    },
+    {
+     "prompt": "Dans kullu sâni'in wa-mâ sana'a, le wâw signifie…",
+     "options": [
+      "ou",
+      "puis",
+      "avec",
+      "un serment"
+     ],
+     "explanation": "'Ayyanat mafhûma ma'."
+    },
+    {
+     "prompt": "En certains endroits, le prédicat doit être supprimé. Qu'ont-ils en commun ?",
+     "options": [
+      "le prédicat est inconnu",
+      "quelque chose remplit la place du prédicat",
+      "le sujet est indéfini",
+      "c'est pour le mètre"
+     ],
+     "explanation": "La réponse, la réponse du serment, ou le wâw et ce qui le suit."
+    }
+   ]
+  },
+  "46": {
+   "title": "Un hâl à la place du prédicat, et plusieurs prédicats",
+   "body": [
+    "Le quatrième endroit où le prédicat doit être supprimé est devant un hâl « qui n'est pas un prédicat de celui dont le prédicat a été tu » : darbiya l-'abda musî'an « je bats l'esclave quand il agit mal », littéralement « mon fait de battre l'esclave [a lieu] quand il agit mal ». Darbî est le sujet, un masdar, mudâf à son agent et régissant son complément d'objet ; musî'an est un hâl. Il ne peut pas être le prédicat, car le fait de battre n'est pas un malfaiteur. On sous-entend donc le prédicat, quelque chose comme hâsilun idhâ kâna musî'an « a lieu quand il est en train de mal agir », et le hâl remplit sa place.",
+    "Le sujet est ici un masdar de cette sorte, ou un élatif mudâf à un tel masdar : atammu tabyîniya l-haqqa manûtan bi-l-hikami « ma façon la plus complète d'exposer la vérité est quand elle est liée à de sages paroles ». Le hadîth a aqrabu mâ yakûnu l-'abdu min rabbihi wa-huwa sâjidun « le moment où le serviteur est le plus proche de son Seigneur est quand il est prosterné », où le hâl est une phrase.",
+    "Si le hâl pouvait se dire du sujet, il faudrait qu'il soit le prédicat et se tienne au raf' : darbî Zaydan shadîdun « mon fait de battre Zayd est rude », non shadîdan.",
+    "Le dernier vers du chapitre : un seul sujet peut avoir deux prédicats ou plus, sans wâw : hum sarâtun shu'arâ'u « ils sont nobles, poètes ». Wa-huwa l-ghafûru l-wadûdu dhû l-'arshi l-majîdu « et Il est le Pardonneur, le Bien-Aimant, le Maître du Trône, le Glorieux » (al-Burûj 85:14–15). Deux prédicats peuvent aussi faire à eux deux un seul sens : al-rummânu hulwun hâmidun « la grenade est aigre-douce » ; là, un wâw serait fautif."
+   ],
+   "terms": [
+    "le mot au nasb qui dit la manière d'être de l'agent ou du complément d'objet",
+    "a rempli la place du prédicat",
+    "le masdar qui régit comme le fait son verbe",
+    "plusieurs prédicats pour un seul sujet"
+   ],
+   "examples": [
+    "un masdar comme sujet, un hâl pour le prédicat",
+    "un élatif comme sujet, une phrase comme hâl (hadîth)",
+    "deux prédicats",
+    "quatre prédicats (al-Burûj 85:14–15)"
+   ],
+   "text": [
+    "et devant un hâl qui n'est pas un prédicat / de celui dont le prédicat a été tu,\ncomme « mon fait de battre l'esclave quand il agit mal », et « la plus complète / de mes façons d'exposer la vérité, quand elle est liée à de sages paroles ».\nEt ils ont donné deux prédicats, ou plus, / à un seul, comme hum sarâtun shu'arâ « ils sont nobles, poètes »."
+   ],
+   "tasks": [
+    {
+     "prompt": "Donnez l'i'râb de darbiya l-'abda musî'an.",
+     "answer": "Darbî : sujet, marfû' par une damma sous-entendue, mudâf au yâ', son agent par le sens. Al-'abda : le complément d'objet du masdar. Musî'an : un hâl, mansûb, qui remplit la place du prédicat, supprimé obligatoirement."
+    },
+    {
+     "prompt": "Raf' ou nasb, et pourquoi : darbiya l-'abda qâ'im… ; darbiya l-'abda shadîd…",
+     "answer": "Qâ'iman : un hâl, car le fait de battre n'est pas debout. Shadîdun : le prédicat, car le fait de battre est rude."
+    },
+    {
+     "prompt": "En quoi hum sarâtun shu'arâ'u et al-rummânu hulwun hâmidun diffèrent-ils ?",
+     "answer": "Dans le premier, chaque prédicat est vrai par lui-même, et un wâw pourrait les joindre. Dans le second, seuls les deux ensemble disent ce qui est visé ; ils sont donc un seul prédicat par le sens et ne prennent pas de wâw."
+    }
+   ],
+   "diagram": {
+    "caption": "Hâl ou prédicat ? (v. 140–141)",
+    "labels": {
+     "Sentence": "Phrase",
+     "Can it be said of the subject?": "Peut-il se dire du sujet ?",
+     "So": "Donc",
+     "no": "non",
+     "a ḥāl, in naṣb": "un hâl, au nasb",
+     "yes": "oui",
+     "the predicate, in rafʿ": "le prédicat, au raf'"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Dans darbiya l-'abda musî'an, le sujet est…",
+     "options": [
+      "al-'abda",
+      "darbî",
+      "musî'an",
+      "un mot supprimé"
+     ],
+     "explanation": "Un masdar mudâf au yâ', son agent."
+    },
+    {
+     "prompt": "Dans darbiya l-'abda musî'an, musî'an est…",
+     "options": [
+      "un prédicat",
+      "un complément d'objet",
+      "un tamyîz",
+      "un hâl"
+     ],
+     "explanation": "Il remplit la place du prédicat."
+    },
+    {
+     "prompt": "Pourquoi musî'an ne peut-il pas être le prédicat dans darbiya l-'abda musî'an ?",
+     "options": [
+      "le fait de battre n'est pas un malfaiteur",
+      "il est indéfini",
+      "il est dérivé",
+      "il est masculin"
+     ],
+     "explanation": "Lâ yakûnu khabarâ 'ani lladhî khabaruhu qad udmirâ."
+    },
+    {
+     "prompt": "Darbî Zaydan shadîd… : le dernier mot est…",
+     "options": [
+      "shadîdan, un hâl",
+      "shadîdin",
+      "shadîdun, le prédicat",
+      "shadîda"
+     ],
+     "explanation": "Il peut se dire du fait de battre."
+    },
+    {
+     "prompt": "Dans atammu tabyîniya l-haqqa manûtan bi-l-hikami, le sujet est…",
+     "options": [
+      "al-haqqa",
+      "atammu",
+      "manûtan",
+      "tabyînî"
+     ],
+     "explanation": "Un élatif mudâf à un masdar."
+    },
+    {
+     "prompt": "Hum sarâtun shu'arâ'u a…",
+     "options": [
+      "un prédicat et sa qualification",
+      "un wâw supprimé",
+      "deux prédicats",
+      "deux sujets"
+     ],
+     "explanation": "Wa-akhbarû bi-thnayni aw bi-aktharâ."
+    },
+    {
+     "prompt": "Dans al-rummânu hulwun hâmidun, les deux prédicats…",
+     "options": [
+      "font ensemble un seul sens",
+      "se contredisent",
+      "ont besoin d'un wâw",
+      "sont des hâls"
+     ],
+     "explanation": "Aigre-douce."
+    }
+   ]
+  },
+  "47": {
+   "title": "Kâna et ses sœurs : ce qu'elles font",
+   "body": [
+    "Certains mots entrent sur le sujet et le prédicat et changent leur i'râb ; on les appelle les abrogateurs (nawâsikh). En premier viennent les verbes incomplets. Kâna met le sujet au raf', comme son nom (ism), et le prédicat au nasb : kâna sayyidan 'Umaru « 'Umar était un seigneur » ; wa-kâna llâhu ghafûran rahîman « et Dieu est pardonneur, miséricordieux » (al-Nisâ' 4:96).",
+    "Huit font cela sans condition : kâna, zalla « fut de jour », bâta « fut de nuit », adhâ « fut dans la matinée avancée », asbaha « fut au matin », amsâ « fut au soir », sâra « devint » et laysa « n'est pas ». Plusieurs s'emploient souvent au simple sens de devenir : zalla wajhuhu muswaddan « son visage devient sombre » (al-Nahl 16:58) ; fa-asbahtum bi-ni'matihi ikhwânan « et par Sa faveur vous êtes devenus des frères » (Âl 'Imrân 3:103).",
+    "Quatre ont besoin d'une négation devant eux, « ou de ce qui lui ressemble », une interdiction ou une invocation : zâla, bariha, fati'a et infakka. Par eux-mêmes, ils signifient cesser, et avec la négation, ils signifient continuer : wa-lâ yazâlûna mukhtalifîna « et ils ne cessent de diverger » (Hûd 11:118). Dans ta-llâhi tafta'u tadhkuru Yûsufa « par Dieu, tu ne cesseras pas d'évoquer Joseph » (Yûsuf 12:85), la négation est sous-entendue : lâ tafta'u.",
+    "Un seul, dâma, a besoin de mâ devant lui, le mâ qui fait un masdar de temps, « aussi longtemps que » : a'ti mâ dumta musîban dirhamâ « donne aussi longtemps que tu as un dirham » ; mâ dumtu hayyan « aussi longtemps que je vis » (Maryam 19:31).",
+    "« Et ce qui n'est pas un passé a agi de même », là où le verbe a d'autres formes : le mudâri', l'impératif, le participe, le masdar : kûnû qawwâmîna bi-l-qisti « soyez fermes à établir la justice » (al-Nisâ' 4:135). Laysa et dâma restent au passé seulement ; les quatre de la négation ont un mudâri' et un participe, mais pas d'impératif."
+   ],
+   "terms": [
+    "les mots qui entrent sur le sujet et le prédicat et les changent",
+    "le verbe incomplet : il n'est pas complet sans son prédicat",
+    "le nom de kâna : l'ancien sujet, au raf'",
+    "le prédicat de kâna, au nasb",
+    "le mâ de « aussi longtemps que », devant dâma"
+   ],
+   "examples": [
+    "kâna, avec deux prédicats (al-Nisâ' 4:96)",
+    "asbaha, « devint » (Âl 'Imrân 3:103)",
+    "après une négation (Hûd 11:118)",
+    "dâma après mâ (Maryam 19:31)",
+    "l'impératif fait de même (al-Nisâ' 4:135)"
+   ],
+   "text": [
+    "Kâna met le sujet au raf' comme son nom, et le prédicat, / elle le met au nasb, comme kâna sayyidan 'Umar « 'Umar était un seigneur ».",
+    "Comme kâna sont zalla, bâta, adhâ, asbaha, / amsâ et sâra, laysa, zâla, bariha,\nfati'a et infakka ; et ces quatre derniers, / on les fait suivre ce qui ressemble à une négation, ou une négation.\nComme kâna est dâma, précédé de mâ, / comme a'ti mâ dumta musîban dirhamâ « donne aussi longtemps que tu as un dirham ».\nCe qui n'est pas un passé a agi de même, / si l'on emploie de lui autre chose que le passé."
+   ],
+   "tasks": [
+    {
+     "prompt": "Mettez kâna, puis laysa, devant Zaydun karîmun ; et devant al-Zaydâni karîmâni.",
+     "answer": "Kâna Zaydun karîman ; laysa Zaydun karîman ; kâna l-Zaydâni karîmayni ; laysa l-Zaydâni karîmayni."
+    },
+    {
+     "prompt": "Classez selon la condition : bâta, bariha, dâma, sâra, infakka.",
+     "answer": "Sans condition : bâta, sâra. Après une négation ou ce qui lui ressemble : bariha, infakka. Après le mâ de temps : dâma."
+    },
+    {
+     "prompt": "Où est la négation dans ta-llâhi tafta'u tadhkuru Yûsufa ?",
+     "answer": "Elle est supprimée : lâ tafta'u. Après un serment, la négation lâ devant un mudâri' peut être sous-entendue."
+    }
+   ],
+   "diagram": {
+    "caption": "Les treize verbes (v. 143–146)",
+    "labels": {
+     "Condition": "Condition",
+     "Verbs": "Verbes",
+     "none": "aucune",
+     "a negation or its like before": "une négation ou ce qui lui ressemble devant",
+     "mā of time before": "le mâ de temps devant"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Kâna met son prédicat au…",
+     "options": [
+      "nasb",
+      "raf'",
+      "jarr",
+      "jazm"
+     ],
+     "explanation": "Wa-l-khabar tansibuh."
+    },
+    {
+     "prompt": "Dans kâna sayyidan 'Umaru, le nom de kâna est…",
+     "options": [
+      "sayyidan",
+      "'Umaru",
+      "caché",
+      "kâna"
+     ],
+     "explanation": "Le prédicat se tient au milieu."
+    },
+    {
+     "prompt": "Lequel a besoin d'une négation devant lui ?",
+     "options": [
+      "sâra",
+      "zalla",
+      "zâla",
+      "bâta"
+     ],
+     "explanation": "Zâla, bariha, fati'a, infakka."
+    },
+    {
+     "prompt": "« Ce qui ressemble à une négation » est…",
+     "options": [
+      "une condition",
+      "un serment",
+      "un souhait avec layta",
+      "une interdiction ou une invocation"
+     ],
+     "explanation": "Li-shibhi nafyin aw li-nafyin mutba'ah."
+    },
+    {
+     "prompt": "Lâ yazâlûna mukhtalifîna signifie qu'ils…",
+     "options": [
+      "continuent de diverger",
+      "ont cessé de diverger",
+      "n'ont jamais divergé",
+      "divergeront une fois"
+     ],
+     "explanation": "Cesser, nié : continuer."
+    },
+    {
+     "prompt": "Dâma agit comme kâna quand devant lui se tient…",
+     "options": [
+      "une négation",
+      "mâ, « aussi longtemps que »",
+      "qad",
+      "an"
+     ],
+     "explanation": "Masbûqan bi-mâ."
+    },
+    {
+     "prompt": "Lequel n'a qu'un passé ?",
+     "options": [
+      "kâna",
+      "asbaha",
+      "laysa",
+      "sâra"
+     ],
+     "explanation": "Laysa, et dâma aussi."
+    }
+   ]
+  },
+  "48": {
+   "title": "Kâna : l'ordre des mots ; complet et incomplet",
+   "body": [
+    "Avec tous ces verbes, le prédicat peut se tenir au milieu, entre le verbe et son nom : wa-kâna haqqan 'alaynâ nasru l-mu'minîna « et c'était un devoir pour Nous de secourir les croyants » (al-Rûm 30:47) ; laysa l-birra an tuwallû wujûhakum « la piété n'est pas que vous tourniez vos visages » (al-Baqara 2:177), dans la lecture qui met al-birra au nasb.",
+    "Il peut aussi venir avant le verbe lui-même, qâ'iman kâna Zaydun, mais pas partout. Avant dâma, « tous » l'ont exclu, car dâma appartient au mâ qui se tient devant lui comme une sila à son relatif. Et il ne vient pas avant le mâ de négation, qui réclame la tête : « amène-le suivi, non suivant » : non pas qâ'iman mâ kâna Zaydun. Après lâ, lam ou lan, il le peut : qâ'iman lam yakun Zaydun.",
+    "Avant laysa, les grammairiens divergent, et Ibn Mâlik choisit de l'exclure, puisque laysa ne se conjugue pas et a donc moins de force. Ceux qui le permettent invoquent a-lâ yawma ya'tîhim laysa masrûfan 'anhum « certes, le jour où il viendra à eux, il ne sera pas détourné d'eux » (Hûd 11:8), où un mot régi par le prédicat se tient avant laysa.",
+    "Puis les termes. « Le complet est celui qui se contente d'un raf' » : le verbe signifie un événement entier et a un agent, pas de prédicat : wa-in kâna dhû 'usratin fa-naziratun ilâ maysaratin « et s'il y a quelqu'un dans la gêne, alors un délai jusqu'à l'aisance » (al-Baqara 2:280) ; hîna tumsûna wa-hîna tusbihûna « quand vous entrez dans le soir et quand vous entrez dans le matin » (al-Rûm 30:17). Tout autre est incomplet (nâqis). Trois sont toujours incomplets : fati'a, laysa et zâla, le zâla dont le mudâri' est yazâlu."
+   ],
+   "terms": [
+    "le prédicat qui se tient entre le verbe et son nom",
+    "le verbe complet : un agent lui suffit",
+    "le verbe incomplet : il a besoin de son prédicat",
+    "le mâ de négation, qui réclame la tête"
+   ],
+   "examples": [
+    "le prédicat au milieu (al-Rûm 30:47)",
+    "le prédicat avant kâna : permis",
+    "la preuve de ceux qui le permettent avant laysa (Hûd 11:8)",
+    "kâna complet (al-Baqara 2:280)"
+   ],
+   "text": [
+    "Dans tous, que le prédicat se tienne au milieu, / permets-le ; et tous ont exclu qu'il précède dâma.\nDe même, que le prédicat précède le mâ de négation : / amène donc celui-ci suivi, non suivant.\nExclure que le prédicat précède laysa a été choisi. / Le complet est celui qui se contente d'un raf',\net ce qui est autre que lui est incomplet ; et l'incomplétude, dans / fati'a, laysa, zâla, est toujours ce que l'on suit."
+   ],
+   "tasks": [
+    {
+     "prompt": "Juste ou faux : karîman kâna Zaydun ; karîman mâ kâna Zaydun ; mâ kâna karîman Zaydun ; lâ ashabuka karîman mâ dâma Zaydun.",
+     "answer": "Juste ; faux, avant le mâ de négation ; juste, au milieu ; faux, le prédicat avant mâ dâma."
+    },
+    {
+     "prompt": "Complet ou incomplet : wa-in kâna dhû 'usratin ; wa-kâna llâhu ghafûran ; khâlidîna fîhâ mâ dâmati l-samâwâtu wa-l-ardu (Hûd 11:107) ?",
+     "answer": "Complet : « s'il y a ». Incomplet : ghafûran est son prédicat. Complet : « aussi longtemps que durent les cieux et la terre »."
+    },
+    {
+     "prompt": "Pourquoi laysa donne-t-il moins de droit que kâna à mettre le prédicat en premier ?",
+     "answer": "Laysa ne se conjugue pas : il n'a qu'un passé et il est proche d'une particule. Un régissant de moindre force n'agit pas sur ce qui est mis avant lui aussi librement qu'un verbe entier."
+    }
+   ],
+   "diagram": {
+    "caption": "Où le prédicat peut se tenir (v. 148–150)",
+    "labels": {
+     "Verb": "Verbe",
+     "In the middle": "Au milieu",
+     "Before the verb": "Avant le verbe",
+     "kāna and most": "kâna et la plupart",
+     "yes": "oui",
+     "with mā of negation": "avec le mâ de négation",
+     "not before mā": "pas avant mâ",
+     "laysa": "laysa",
+     "disputed; Ibn Mālik bars it": "disputé ; Ibn Mâlik l'exclut",
+     "mā dāma": "mâ dâma",
+     "no, by all": "non, selon tous"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "De kâna et de ses sœurs, le prédicat peut se tenir au milieu avec…",
+     "options": [
+      "kâna seulement",
+      "toutes",
+      "aucune",
+      "laysa seulement"
+     ],
+     "explanation": "Wa-fî jamî'ihâ."
+    },
+    {
+     "prompt": "Avant dâma, le prédicat…",
+     "options": [
+      "peut se tenir librement",
+      "doit se tenir",
+      "ne se tient qu'en vers",
+      "est exclu, selon tous"
+     ],
+     "explanation": "Wa-kullun sabqahu dâma hazar."
+    },
+    {
+     "prompt": "Qâ'iman mâ kâna Zaydun est faux parce que…",
+     "options": [
+      "le mâ de négation réclame la tête",
+      "kâna est complet",
+      "qâ'iman est indéfini",
+      "Zayd est un nom propre"
+     ],
+     "explanation": "Fa-ji' bihâ matluwwatan lâ tâliyah."
+    },
+    {
+     "prompt": "Sur le prédicat avant laysa, Ibn Mâlik…",
+     "options": [
+      "le permet",
+      "l'exige",
+      "choisit de l'exclure",
+      "se tait"
+     ],
+     "explanation": "Wa-man'u … ustufî."
+    },
+    {
+     "prompt": "Dans wa-in kâna dhû 'usratin, dhû est…",
+     "options": [
+      "le prédicat",
+      "l'agent d'un kâna complet",
+      "un hâl",
+      "un sujet"
+     ],
+     "explanation": "« S'il y a quelqu'un dans la gêne. »"
+    },
+    {
+     "prompt": "Lequel est toujours incomplet ?",
+     "options": [
+      "amsâ",
+      "kâna",
+      "laysa",
+      "asbaha"
+     ],
+     "explanation": "Fati'a, laysa et zâla."
+    },
+    {
+     "prompt": "Dans nasru l-mu'minîna de al-Rûm 30:47, nasru est…",
+     "options": [
+      "le nom de kâna",
+      "le prédicat",
+      "un complément d'objet",
+      "un suivant"
+     ],
+     "explanation": "Haqqan est le prédicat, au milieu."
+    }
+   ]
+  },
+  "49": {
+   "title": "Ce qui ne peut pas venir aussitôt après kâna",
+   "body": [
+    "Le prédicat de kâna peut lui-même régir un mot : dans kâna Zaydun âkilan ta'âmaka « Zayd mangeait ta nourriture », ta'âmaka est le complément d'objet de âkilan. Ce mot ne peut pas se tenir aussitôt après kâna : non pas kâna ta'âmaka Zaydun âkilan. Kâna est un régissant et veut près de lui ses deux mots à lui ; ici, quelque chose qui ne lui appartient pas viendrait s'interposer. C'est la règle des Basriens. Les Koufiens le permettent.",
+    "L'adverbe, et le jârr avec son majrûr, sont exceptés, car les Arabes leur accordent une latitude qu'ils ne donnent à aucun autre mot : kâna 'indaka Zaydun jâlisan « Zayd était assis chez toi », kâna fîka Zaydun râghiban « Zayd avait du désir pour toi ».",
+    "Mais que dire des vers où un tel mot suit bien kâna ? Al-Farazdaq a dit : bi-mâ kâna iyyâhum 'Atiyyatu 'awwadâ « par ce à quoi 'Atiyya les avait habitués ». Iyyâhum est le complément d'objet de 'awwada, et il se tient juste après kâna. « S'il se présente quelque chose qui suggère ce qui s'est montré exclu, vise un pronom de l'affaire comme nom. »",
+    "Le pronom de l'affaire (damîr al-sha'n) ne renvoie à personne ; il tient lieu de « l'affaire est celle-ci », et la phrase qui le suit l'explique. Caché dans kâna, il est le nom de kâna ; 'Atiyyatu est un sujet, 'awwada avec son complément d'objet le prédicat, et la phrase entière le prédicat de kâna. Le mot qui suit kâna ne s'interpose donc plus entre kâna et son propre nom, et la règle tient. Le Coran montre un tel pronom en dehors de kâna : wa-annahu lammâ qâma 'abdu llâhi yad'ûhu « et que, lorsque le serviteur de Dieu se tint debout à L'invoquer » (al-Jinn 72:19)."
+   ],
+   "terms": [
+    "un mot que régit le prédicat",
+    "le pronom de l'affaire, que la phrase suivante explique",
+    "supposer un mot qui n'est pas dit, pour expliquer l'i'râb"
+   ],
+   "examples": [
+    "le complément d'objet après le prédicat : juste",
+    "un adverbe après kâna : permis",
+    "al-Farazdaq : ce qui semble exclu",
+    "le pronom de l'affaire (al-Jinn 72:19)"
+   ],
+   "text": [
+    "Ce que régit le prédicat ne vient pas aussitôt après le régissant, / sauf quand il vient comme adverbe ou comme particule du jarr.\nEt vise un pronom de l'affaire comme son nom, s'il se présente / de quoi suggérer une chose clairement exclue."
+   ],
+   "tasks": [
+    {
+     "prompt": "Donnez l'i'râb de kâna iyyâhum 'Atiyyatu 'awwada comme l'enseigne le vers.",
+     "answer": "Kâna : un verbe incomplet ; son nom, un pronom de l'affaire caché. Iyyâhum : le complément d'objet de 'awwada, mis en premier. 'Atiyyatu : un sujet. 'Awwada : un verbe avec son agent caché, son prédicat. La phrase du sujet et du prédicat : le prédicat de kâna, en position de nasb."
+    },
+    {
+     "prompt": "Juste ou faux, pour les Basriens : kâna fîka Zaydun râghiban ; kâna kitâbaka Zaydun hâfizan ; kâna Zaydun kitâbaka hâfizan ?",
+     "answer": "Juste : un jârr avec son majrûr. Faux : un complément d'objet juste après kâna. Juste : il ne suit plus kâna."
+    },
+    {
+     "prompt": "Pourquoi les adverbes sont-ils traités plus librement que les compléments d'objet ?",
+     "answer": "Tout événement a un temps et un lieu ; un adverbe n'est donc jamais étranger au verbe ; les Arabes lui accordent, à lui et au jârr avec son majrûr, une latitude qu'ils ne donnent pas aux autres mots."
+    }
+   ],
+   "diagram": {
+    "caption": "Ce qui suit kâna (v. 152–153)",
+    "labels": {
+     "After kāna": "Après kâna",
+     "Example": "Exemple",
+     "Verdict": "Verdict",
+     "its noun": "son nom",
+     "right": "juste",
+     "its predicate": "son prédicat",
+     "an adverb": "un adverbe",
+     "an object of the predicate": "un complément d'objet du prédicat",
+     "only with the pronoun of the matter": "seulement avec le pronom de l'affaire"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Lequel est exclu, pour les Basriens ?",
+     "options": [
+      "kâna Zaydun âkilan ta'âmaka",
+      "kâna 'indaka Zaydun jâlisan",
+      "kâna ta'âmaka Zaydun âkilan",
+      "kâna âkilan Zaydun"
+     ],
+     "explanation": "Wa-lâ yalî l-'âmila ma'mûlu l-khabar."
+    },
+    {
+     "prompt": "De la règle sur ce qui ne peut pas suivre kâna sont exceptés…",
+     "options": [
+      "les adverbes, et un jârr avec son majrûr",
+      "les compléments d'objet",
+      "les pronoms",
+      "les noms propres"
+     ],
+     "explanation": "Illâ idhâ zarfan atâ aw harfa jarr."
+    },
+    {
+     "prompt": "Qui permet un complément d'objet du prédicat aussitôt après kâna ?",
+     "options": [
+      "les Basriens",
+      "les Koufiens",
+      "Tamîm",
+      "Tayyi'"
+     ],
+     "explanation": "Ils n'y voient pas de mot étranger."
+    },
+    {
+     "prompt": "Dans le vers d'al-Farazdaq, iyyâhum est le complément d'objet de…",
+     "options": [
+      "kâna",
+      "mâ",
+      "'Atiyya",
+      "'awwada"
+     ],
+     "explanation": "Le verbe du prédicat."
+    },
+    {
+     "prompt": "Dans kâna iyyâhum 'Atiyyatu 'awwadâ, on sauve la règle en prenant pour nom de kâna…",
+     "options": [
+      "'Atiyyatu",
+      "iyyâhum",
+      "un pronom de l'affaire",
+      "mâ"
+     ],
+     "explanation": "Wa-mudmara l-shâni sman inwi."
+    },
+    {
+     "prompt": "Le pronom de l'affaire est expliqué par…",
+     "options": [
+      "la phrase qui le suit",
+      "le mot qui le précède",
+      "son nombre",
+      "l'auditeur"
+     ],
+     "explanation": "« L'affaire est celle-ci : … »"
+    }
+   ]
+  },
+  "50": {
+   "title": "Ce que kâna seul peut faire",
+   "body": [
+    "Kâna a quatre choses que ses sœurs n'ont pas. D'abord, il peut être additionnel (zâ'ida), au passé et « au milieu », entre deux mots qui vont ensemble : mâ kâna asahha 'ilma man taqaddama « que le savoir de ceux d'avant était sûr ! ». Sans kâna, l'étonnement est mâ asahha ; kâna ne régit rien et ne fait que marquer le passé. Cette place, entre mâ et le verbe d'étonnement, est celle où il s'emploie librement.",
+    "Ensuite, il peut être supprimé avec son nom tandis que son prédicat reste. C'est courant après in et law « si » : al-nâsu majziyyûna bi-a'mâlihim, in khayran fa-khayrun « les gens sont rétribués pour leurs actes : si c'est un bien, alors un bien », c'est-à-dire in kâna 'amaluhum khayran. Le hadîth a iltamis wa-law khâtaman min hadîdin « cherche, fût-ce un anneau de fer » : wa-law kâna l-multamasu khâtaman.",
+    "Troisièmement, après an, il est supprimé seul et mâ est mis à sa place : ammâ anta barran fa-qtarib « puisque tu es bienfaisant, approche-toi ». C'était li-an kunta barran : le lâm est parti ; kâna est parti ; le tâ' attaché, laissé sans son verbe, est devenu anta ; mâ est venu pour kâna, et le nûn de an s'est fondu dans son mîm. Anta est le nom du kâna absent, barran son prédicat.",
+    "Quatrièmement, son mudâri' au jazm peut perdre son nûn, yakun devenant yaku : wa-lam aku baghiyyan « et je n'étais pas une femme de mauvaise vie » (Maryam 19:20). C'est « une suppression qu'on n'a pas rendue obligatoire » : permise, par allègement. Il doit être au jazm par le sukûn, sans sukûn après lui, lam yakuni lladhîna kafarû (al-Bayyina 98:1), et sans pronom attaché, in yakunhu. Cela vaut pour le kâna complet aussi bien que pour l'incomplet."
+   ],
+   "terms": [
+    "le kâna additionnel, qui ne régit rien",
+    "le milieu, entre deux mots qui vont ensemble",
+    "mettre mâ à la place du kâna supprimé",
+    "supprimer le nûn de yakun au jazm"
+   ],
+   "examples": [
+    "additionnel, dans la phrase d'étonnement",
+    "kâna et son nom supprimés après in",
+    "supprimé après law (hadîth)",
+    "mâ à la place de kâna",
+    "le nûn supprimé (Maryam 19:20)"
+   ],
+   "text": [
+    "Kâna peut être additionnel au milieu, comme / mâ kâna asahha 'ilma man taqaddamâ « que le savoir de ceux d'avant était sûr ! ».\nIls le suppriment et laissent rester le prédicat, / et après in et law, cela est souvent bien connu.\nAprès an, on pratique la mise de mâ à sa place, / comme ammâ anta barran fa-qtarib « puisque tu es bienfaisant, approche-toi ».\nEt d'un mudâri' de kâna au jazm, / un nûn est supprimé, et c'est une suppression qui n'est pas obligatoire."
+   ],
+   "tasks": [
+    {
+     "prompt": "Rétablissez ce qui est supprimé : in sharran fa-sharrun ; wa-law khâtaman ; ammâ anta karîman.",
+     "answer": "In kâna 'amaluhum sharran. Wa-law kâna l-multamasu khâtaman. Li-an kunta karîman."
+    },
+    {
+     "prompt": "Le nûn peut-il partir ? lam yakun Zaydun karîman ; lam yakuni l-rajulu karîman ; lam yakunhu ; lan yakûna.",
+     "answer": "Dans le premier, oui : lam yaku. Dans le deuxième, non : un sukûn suit. Dans le troisième, non : un pronom est attaché. Dans le quatrième, non : il est au nasb, non au jazm."
+    },
+    {
+     "prompt": "Retracez dans l'ordre comment li-an kunta barran est devenu ammâ anta barran.",
+     "answer": "Le lâm de la cause a été supprimé ; puis kâna ; le tâ', qui n'était plus attaché à rien, est devenu anta ; mâ a été ajouté pour kâna ; le nûn de an a été assimilé au mîm de mâ."
+    }
+   ],
+   "diagram": {
+    "caption": "Quatre choses propres à kâna (v. 154–157)",
+    "labels": {
+     "What": "Quoi",
+     "Where": "Où",
+     "Example": "Exemple",
+     "extra": "additionnel",
+     "between mā and the verb of wonder": "entre mâ et le verbe d'étonnement",
+     "dropped with its noun": "supprimé avec son nom",
+     "after in and law": "après in et law",
+     "dropped, mā in its place": "supprimé, mâ à sa place",
+     "after an": "après an",
+     "its nūn dropped": "son nûn supprimé",
+     "in jazm": "au jazm"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Dans mâ kâna asahha 'ilma man taqaddama, kâna est…",
+     "options": [
+      "complet",
+      "additionnel",
+      "incomplet",
+      "supprimé"
+     ],
+     "explanation": "Wa-qad tuzâdu kâna fî hashwin."
+    },
+    {
+     "prompt": "Dans in khayran fa-khayrun, khayran est…",
+     "options": [
+      "un complément d'objet",
+      "un hâl",
+      "un sujet",
+      "le prédicat d'un kâna supprimé"
+     ],
+     "explanation": "In kâna 'amaluhum khayran."
+    },
+    {
+     "prompt": "Supprimer kâna avec son nom est courant après…",
+     "options": [
+      "in et law",
+      "an et kay",
+      "mâ et lâ",
+      "inna"
+     ],
+     "explanation": "Wa-ba'da in wa-law kathîran dhâ shtahar."
+    },
+    {
+     "prompt": "Dans ammâ anta barran, mâ tient lieu…",
+     "options": [
+      "du lâm",
+      "de anta",
+      "de kâna",
+      "du prédicat"
+     ],
+     "explanation": "Ta'wîdu mâ 'anhâ rtukib."
+    },
+    {
+     "prompt": "Anta, dans ammâ anta barran, est…",
+     "options": [
+      "le nom du kâna supprimé",
+      "un sujet avec barran comme hâl",
+      "un complément d'objet",
+      "une corroboration"
+     ],
+     "explanation": "C'était le tâ' de kunta."
+    },
+    {
+     "prompt": "Lam aku est…",
+     "options": [
+      "la seule forme",
+      "une suppression permise du nûn",
+      "une faute",
+      "un passé"
+     ],
+     "explanation": "Wa-hwa hadhfun mâ ltuzim."
+    },
+    {
+     "prompt": "Dans lam yakuni lladhîna, le nûn reste parce que…",
+     "options": [
+      "le verbe est complet",
+      "kâna est additionnel",
+      "un sukûn le suit",
+      "c'est un pluriel"
+     ],
+     "explanation": "Il prend une kasra pour se joindre à ce qui suit."
+    }
+   ]
+  },
+  "51": {
+   "title": "Le mâ qui agit comme laysa",
+   "body": [
+    "La particule mâ nie aussi bien les verbes que les noms, et en droit elle ne devrait donc régir ni les uns ni les autres ; c'est ainsi que l'emploient les Tamîm : mâ Zaydun qâ'imun. Les gens du Hijâz l'ont trouvée semblable à laysa, car toutes deux nient le présent, et l'ont laissée agir comme agit laysa ; le Coran a leur parler : mâ hâdhâ basharan « celui-ci n'est pas un être humain » (Yûsuf 12:31), mâ hunna ummahâtihim « elles ne sont pas leurs mères » (al-Mujâdila 58:2).",
+    "Une particule qui agit par ressemblance a peu de force, et des conditions la retiennent. Aucun in ne peut la suivre : mâ in antum dhahabun « vous n'êtes pas de l'or ». La négation doit rester : avec illâ, elle est rompue, et le prédicat est au raf' : wa-mâ amrunâ illâ wâhidatun « et Notre ordre n'est qu'une seule parole » (al-Qamar 54:50). Et « un ordre connu » doit être gardé, le nom d'abord, puis le prédicat : mâ qâ'imun Zaydun a deux raf'. Un mot régi par le prédicat ne peut pas non plus venir en premier, à moins que ce ne soit un adverbe ou un jârr avec son majrûr : mâ bî anta ma'niyyan « tu ne te soucies pas de moi ».",
+    "Si un mot est coordonné par lâkin ou bal au prédicat au nasb, il doit être au raf' : mâ Zaydun qâ'iman bal qâ'idun « Zayd n'est pas debout, mais assis ». Après ces deux particules, le sens est affirmé, et mâ n'agit que tant qu'elle nie ; qâ'idun est donc le prédicat d'un sujet supprimé, huwa. Avec le wâw, la négation continue, et le nasb est meilleur : mâ Zaydun qâ'iman wa-lâ qâ'idan.",
+    "Un bâ' additionnel met souvent le prédicat au jarr, pour renforcer la négation, après laysa et mâ : a-laysa llâhu bi-kâfin 'abdahu « Dieu ne suffit-Il pas à Son serviteur ? » (al-Zumar 39:36) ; wa-mâ rabbuka bi-ghâfilin « et ton Seigneur n'est pas inattentif » (Hûd 11:123). Après lâ, et après un kâna nié, c'est rare : lam akun bi-a'jalihim « je n'étais pas le plus pressé d'entre eux », dans la Lâmiyya d'al-Shanfarâ."
+   ],
+   "terms": [
+    "le mâ qui agit comme laysa, dans le parler du Hijâz",
+    "le mâ qui ne régit rien, dans le parler de Tamîm",
+    "la rupture de la négation, par illâ",
+    "le bâ' additionnel devant un prédicat nié"
+   ],
+   "examples": [
+    "le prédicat au nasb (Yûsuf 12:31)",
+    "la négation rompue : raf' (al-Qamar 54:50)",
+    "un jârr et majrûr en premier : elle agit encore",
+    "après bal : raf'",
+    "le bâ' additionnel (al-Zumar 39:36)"
+   ],
+   "text": [
+    "De l'action de laysa, on a fait agir mâ, sans in, / la négation demeurant, et avec un ordre qui est connu.\nQu'une particule du jarr ou un adverbe vienne avant, comme / mâ bî anta ma'niyyan « tu ne te soucies pas de moi », les savants l'ont permis.\nLe raf' de ce qui est coordonné par lâkin ou par bal / après un mot au nasb par mâ, tiens-t'y, où qu'il se présente.\nAprès mâ et laysa, le bâ' met le prédicat au jarr, / et après lâ et la négation de kâna, il est parfois mis au jarr."
+   ],
+   "tasks": [
+    {
+     "prompt": "Mettez le prédicat au nasb là où mâ peut agir : mâ Zaydun karîm… ; mâ in Zaydun karîm… ; mâ Zaydun illâ karîm… ; mâ karîm… Zaydun.",
+     "answer": "Mâ Zaydun karîman. Dans les autres, mâ n'agit pas : mâ in Zaydun karîmun ; mâ Zaydun illâ karîmun ; mâ karîmun Zaydun."
+    },
+    {
+     "prompt": "Donnez l'i'râb de bi-kâfin dans a-laysa llâhu bi-kâfin 'abdahu.",
+     "answer": "Le bâ' est additionnel ; kâfin est le prédicat de laysa, majrûr dans la forme par le bâ', par une kasra sous-entendue, son yâ' tombé devant le tanwîn, et en position de nasb."
+    },
+    {
+     "prompt": "Pourquoi qâ'idun est-il au raf' après bal, alors que le nasb est meilleur après le wâw ?",
+     "answer": "Bal se détourne de la négation vers une affirmation, et mâ ne régit que ce qu'elle nie ; qâ'idun a donc un sujet à lui, huwa. Le wâw prolonge la négation ; le mot coordonné suit donc le nasb."
+    }
+   ],
+   "diagram": {
+    "caption": "Quand mâ agit comme laysa (v. 158–159)",
+    "labels": {
+     "Condition": "Condition",
+     "Broken by": "Rompue par",
+     "Example": "Exemple",
+     "no in after it": "pas de in après elle",
+     "in": "in",
+     "the negation stays": "la négation reste",
+     "illā": "illâ",
+     "noun, then predicate": "le nom, puis le prédicat",
+     "the predicate first": "le prédicat en premier"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Mâ avec son prédicat au nasb est le parler de…",
+     "options": [
+      "Tamîm",
+      "Tayyi'",
+      "Hijâz",
+      "Hudhayl"
+     ],
+     "explanation": "I'mâla laysa u'milat mâ."
+    },
+    {
+     "prompt": "Dans wa-mâ amrunâ illâ wâhidatun, mâ n'agit pas parce que…",
+     "options": [
+      "la négation est rompue par illâ",
+      "le prédicat est féminin",
+      "in la suit",
+      "l'ordre est changé"
+     ],
+     "explanation": "Ma'a baqâ l-nafyi."
+    },
+    {
+     "prompt": "Mâ qâ'imun Zaydun a qâ'imun au raf' à cause…",
+     "options": [
+      "d'un in",
+      "de l'ordre, qui n'est pas gardé",
+      "du bâ'",
+      "du nom, qui est défini"
+     ],
+     "explanation": "Wa-tartîbin zukin."
+    },
+    {
+     "prompt": "Mâ bî anta ma'niyyan est juste parce que ce qui vient en premier est…",
+     "options": [
+      "un complément d'objet",
+      "le prédicat",
+      "le nom",
+      "un jârr avec son majrûr"
+     ],
+     "explanation": "Ajâza l-'ulamâ."
+    },
+    {
+     "prompt": "Mâ Zaydun qâ'iman bal qâ'id… : le dernier mot est…",
+     "options": [
+      "qâ'idan",
+      "qâ'idun",
+      "qâ'idin",
+      "qâ'ida"
+     ],
+     "explanation": "Après bal, le sens est affirmé."
+    },
+    {
+     "prompt": "Le bâ' de wa-mâ rabbuka bi-ghâfilin est…",
+     "options": [
+      "additionnel",
+      "du serment",
+      "du moyen",
+      "une partie du nom"
+     ],
+     "explanation": "Il renforce la négation."
+    },
+    {
+     "prompt": "Le bâ' additionnel est rare après…",
+     "options": [
+      "laysa",
+      "mâ",
+      "lâ et un kâna nié",
+      "aucun d'eux"
+     ],
+     "explanation": "Wa-ba'da lâ wa-nafyi kâna qad yujarr."
+    }
+   ]
+  },
+  "52": {
+   "title": "Lâ, lâta et in",
+   "body": [
+    "Trois autres particules de négation agissent parfois comme laysa. Lâ ne le fait qu'avec des noms indéfinis, son nom comme son prédicat : ta'azza fa-lâ shay'un 'alâ l-ardi bâqiyan « console-toi : nulle chose sur terre ne demeure ». Les autres conditions sont celles de mâ : la négation reste et l'ordre est gardé. C'est le parler du Hijâz, et il est plus rare que le lâ qui nie l'espèce entière, lequel a son propre chapitre.",
+    "In « ne … pas » agit comme laysa pour les Koufiens et certains Basriens, avec les noms définis aussi bien qu'indéfinis : in huwa mustawliyan 'alâ ahadin « il n'a de pouvoir sur personne », dit un vers. La plupart des Basriens ne l'acceptent pas.",
+    "Lâta est lâ avec un tâ'. Il n'agit que sur les mots de temps, sur hîn « le temps » et les mots semblables, et ses deux parties ne sont jamais dites ensemble : l'une est toujours supprimée, et le plus souvent c'est le nom : wa-lâta hîna manâsin « et ce n'était pas le temps d'échapper » (Sâd 38:3), c'est-à-dire wa-lâta l-hînu hîna manâsin. « Et l'inverse est rare » : le nom gardé au raf' et le prédicat supprimé, wa-lâta hînu manâsin, une lecture en dehors des lectures bien connues.",
+    "Les quatre diffèrent donc par ce qu'il leur faut. Mâ prend n'importe quel nom, lâ des noms indéfinis, in n'importe quel nom, mais avec désaccord, lâta des mots de temps avec une partie absente. Ce qu'elles ont en commun, c'est qu'elles agissent parce qu'elles ressemblent à laysa."
+   ],
+   "terms": [
+    "le lâ qui agit comme laysa, sur des noms indéfinis",
+    "lâ avec un tâ' : « ce n'est pas le temps »",
+    "le in de négation : « ne … pas »",
+    "les particules semblables à laysa : mâ, lâ, lâta, in"
+   ],
+   "examples": [
+    "lâ avec deux noms indéfinis, en vers",
+    "in, en vers",
+    "lâta : son nom supprimé (Sâd 38:3)"
+   ],
+   "text": [
+    "Avec les noms indéfinis, on a fait agir lâ comme laysa ; / et cette action revient parfois à lâta et à in.\nLâta n'a pas de rection sur autre chose que le temps, / et la suppression de celui qui est au raf' est répandue, et l'inverse est rare."
+   ],
+   "tasks": [
+    {
+     "prompt": "Donnez l'i'râb de wa-lâta hîna manâsin.",
+     "answer": "Lâta : une particule de négation qui agit comme laysa ; son nom est supprimé, al-hînu. Hîna : son prédicat, mansûb, et mudâf. Manâsin : mudâf ilayhi."
+    },
+    {
+     "prompt": "Laquelle de ces phrases lâ, agissant comme laysa, ne peut-il pas dire, et pourquoi : lâ rajulun qâ'iman ; lâ Zaydun qâ'iman ?",
+     "answer": "Lâ Zaydun qâ'iman : Zayd est défini, et ce lâ n'agit que sur des noms indéfinis."
+    },
+    {
+     "prompt": "Mettez mâ, lâ et lâta côte à côte selon ce que chacun peut prendre.",
+     "answer": "Mâ : n'importe quel nom, avec le prédicat, sous ses trois conditions. Lâ : un nom et un prédicat indéfinis. Lâta : un mot de temps, avec l'une des deux parties supprimée."
+    }
+   ],
+   "diagram": {
+    "caption": "Quatre particules semblables à laysa (v. 158–163)",
+    "labels": {
+     "Particle": "Particule",
+     "Works on": "Agit sur",
+     "Example": "Exemple",
+     "any noun": "n'importe quel nom",
+     "indefinite nouns": "des noms indéfinis",
+     "words of time, one part dropped": "des mots de temps, une partie supprimée",
+     "any noun; disputed": "n'importe quel nom ; disputé"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Lâ agissant comme laysa prend…",
+     "options": [
+      "des noms définis",
+      "des noms indéfinis",
+      "des noms propres seulement",
+      "des mots de temps"
+     ],
+     "explanation": "Fî l-nakirâti u'milat ka-laysa lâ."
+    },
+    {
+     "prompt": "Lâta n'agit que sur…",
+     "options": [
+      "les personnes",
+      "les lieux",
+      "les noms indéfinis de toute sorte",
+      "les mots de temps"
+     ],
+     "explanation": "Wa-mâ li-lâta fî siwâ hînin 'amal."
+    },
+    {
+     "prompt": "Dans wa-lâta hîna manâsin, ce qui est supprimé est…",
+     "options": [
+      "le nom",
+      "le prédicat",
+      "rien",
+      "la négation"
+     ],
+     "explanation": "Wa-hadhfu dhî l-raf'i fashâ."
+    },
+    {
+     "prompt": "Avec lâta, dire les deux parties est…",
+     "options": [
+      "courant",
+      "rare",
+      "sans exemple",
+      "obligatoire"
+     ],
+     "explanation": "L'une d'elles est toujours supprimée."
+    },
+    {
+     "prompt": "Lâta avec le nom gardé et le prédicat supprimé est…",
+     "options": [
+      "la règle",
+      "rare",
+      "interdit",
+      "la seule forme du Coran"
+     ],
+     "explanation": "Wa-l-'aksu qall."
+    },
+    {
+     "prompt": "Que in agisse comme laysa est accepté par…",
+     "options": [
+      "tous",
+      "personne",
+      "les Koufiens et certains Basriens",
+      "les Tamîm seulement"
+     ],
+     "explanation": "La plupart des Basriens ne l'acceptent pas."
+    }
+   ]
+  },
+  "53": {
+   "title": "Les verbes d'approche, et an dans leur prédicat",
+   "body": [
+    "Kâda et 'asâ font le travail de kâna : un nom au raf', un prédicat en position de nasb. On les appelle les verbes d'approche d'après une partie d'entre eux, car ils sont de trois sortes. Certains disent que la chose est proche : kâda, karaba, awshaka. Certains l'espèrent : 'asâ, harâ, ikhlawlaqa. Certains disent qu'elle a commencé : ansha'a, tafiqa, ja'ala, akhadha, 'aliqa, et d'autres.",
+    "Ce qui les distingue de kâna, c'est leur prédicat : c'est une phrase dont le verbe est un mudâri'. « Autre chose qu'un mudâri' est rare », un mot simple surtout : fa-ubtu ilâ Fahmin wa-mâ kidtu â'iban « je revins donc à Fahm, et j'avais failli ne pas en être un qui revient », dit Ta'abbata sharran.",
+    "Puis, si le mudâri' a an ou non. An tourne le verbe vers le futur ; il convient donc à l'espoir et ne convient pas à ce qui a commencé. Après 'asâ, il est là le plus souvent : 'asâ rabbukum an yarhamakum « il se peut que votre Seigneur vous fasse miséricorde » (al-Isrâ' 17:8) ; sans lui, c'est rare. Kâda est l'inverse : fa-dhabahûhâ wa-mâ kâdû yaf'alûna « ils l'immolèrent donc, et c'est à peine s'ils le firent » (al-Baqara 2:71). Karaba est comme kâda, « selon l'avis le plus juste ».",
+    "Harâ est comme 'asâ, mais avec lui an est obligatoire, et de même avec ikhlawlaqa : harâ Zaydun an yaktuba, ikhlawlaqati l-samâ'u an tamtura « le ciel semblait près de pleuvoir ». Après awshaka, supprimer an est rare. Avec les verbes de commencement, il faut le laisser de côté : wa-tafiqâ yakhsifâni 'alayhimâ « et ils se mirent tous deux à coudre sur eux » (al-A'râf 7:22), car ce qui a commencé est présent, et an est pour ce qui est à venir. L'exemple du vers est ansha'a l-sâ'iqu yahdû « le chamelier se mit à chanter pour ses chameaux »."
+   ],
+   "terms": [
+    "les verbes d'approche, un nom pour les trois sortes",
+    "les verbes d'espoir : 'asâ, harâ, ikhlawlaqa",
+    "les verbes de commencement : ansha'a, tafiqa, ja'ala, akhadha, 'aliqa",
+    "rare, peu fréquent"
+   ],
+   "examples": [
+    "un mot simple comme prédicat : rare",
+    "'asâ : avec an (al-Isrâ' 17:8)",
+    "kâda : sans an (al-Baqara 2:71)",
+    "un verbe de commencement : jamais an (al-A'râf 7:22)"
+   ],
+   "text": [
+    "Comme kâna sont kâda et 'asâ, mais rare est / autre chose qu'un mudâri' comme prédicat de ces deux-là ;\net qu'il soit sans an après 'asâ / est peu fréquent, et avec kâda la chose est inversée.",
+    "Et comme 'asâ est harâ, mais on a fait / son prédicat, obligatoirement, joint à an ;\net ils ont imposé an à ikhlawlaqa, comme à harâ, / et après awshaka, l'absence de an est peu fréquente.\nComme kâda, selon l'avis le plus juste, est karaba ; / et laisser an avec ceux du commencement est obligatoire,\ncomme ansha'a l-sâ'iqu yahdû « le chamelier se mit à chanter pour ses chameaux », et tafiqa, / et de même ja'altu et akhadhtu et 'aliqa."
+   ],
+   "tasks": [
+    {
+     "prompt": "Mettez yaktubu avec an ou sans, et dites à quel point c'est obligatoire : kâda Zaydun ; 'asâ Zaydun ; ja'ala Zaydun ; harâ Zaydun.",
+     "answer": "Kâda Zaydun yaktubu : le plus souvent sans. 'Asâ Zaydun an yaktuba : le plus souvent avec. Ja'ala Zaydun yaktubu : jamais avec. Harâ Zaydun an yaktuba : toujours avec."
+    },
+    {
+     "prompt": "Donnez l'i'râb de kâdû yaf'alûna.",
+     "answer": "Kâdû : un verbe incomplet ; le wâw est son nom. Yaf'alûna : un mudâri' au raf' par le nûn, le wâw est son agent ; la phrase est le prédicat de kâda, en position de nasb."
+    },
+    {
+     "prompt": "En quoi ja'ala « se mit à » et ja'ala « fit » diffèrent-ils ?",
+     "answer": "Ja'ala « se mit à » est une sœur de kâda, avec un mudâri' comme prédicat : ja'ala Zaydun yaktubu. Ja'ala « fit » est un verbe entier avec des compléments d'objet."
+    }
+   ],
+   "diagram": {
+    "caption": "An dans le prédicat (v. 165–169)",
+    "labels": {
+     "An": "An",
+     "Verbs": "Verbes",
+     "required": "obligatoire",
+     "mostly there": "le plus souvent là",
+     "mostly not": "le plus souvent absent",
+     "never": "jamais"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le prédicat des verbes d'approche est une phrase dont le verbe est…",
+     "options": [
+      "un passé",
+      "un impératif",
+      "un mudâri'",
+      "l'un quelconque des trois"
+     ],
+     "explanation": "Nadar ghayru mudâri'in li-hâdhayni khabar."
+    },
+    {
+     "prompt": "Après 'asâ, an est…",
+     "options": [
+      "là le plus souvent",
+      "laissé de côté le plus souvent",
+      "obligatoire",
+      "exclu"
+     ],
+     "explanation": "Wa-kawnuhu bi-dûni an ba'da 'asâ nazr."
+    },
+    {
+     "prompt": "Après kâda, an est…",
+     "options": [
+      "obligatoire",
+      "là le plus souvent",
+      "exclu",
+      "rare"
+     ],
+     "explanation": "Wa-kâda l-amru fîhi 'ukisâ."
+    },
+    {
+     "prompt": "An est obligatoire après…",
+     "options": [
+      "kâda et karaba",
+      "harâ et ikhlawlaqa",
+      "tafiqa et ja'ala",
+      "'asâ et awshaka"
+     ],
+     "explanation": "Hatman bi-an muttasilâ."
+    },
+    {
+     "prompt": "Après les verbes de commencement, an est…",
+     "options": [
+      "laissé de côté obligatoirement",
+      "obligatoire",
+      "rare",
+      "libre"
+     ],
+     "explanation": "Wa-tarku an ma' dhî l-shurû'i wajabâ."
+    },
+    {
+     "prompt": "An convient aux verbes d'espoir parce qu'il…",
+     "options": [
+      "est un nom",
+      "appartient aux vers",
+      "est tourné vers le futur",
+      "met le verbe au jazm"
+     ],
+     "explanation": "L'espoir regarde en avant ; ce qui a commencé est présent."
+    },
+    {
+     "prompt": "Lequel est un verbe d'espoir ?",
+     "options": [
+      "karaba",
+      "ansha'a",
+      "'aliqa",
+      "ikhlawlaqa"
+     ],
+     "explanation": "Avec 'asâ et harâ."
+    }
+   ]
+  },
+  "54": {
+   "title": "Les formes de ces verbes, et 'asâ tout seul",
+   "body": [
+    "Ces verbes s'en tiennent au passé. Deux ont un mudâri' d'usage courant : kâda et awshaka : yakâdu zaytuhâ yudî'u « son huile éclaire presque » (al-Nûr 24:35). Pour awshaka, le mudâri' est plus employé que le passé, et il y a aussi un participe actif, mûshik. « Et aucun autre », dit le vers ; les commentateurs rapportent quelques autres formes d'après des transmetteurs isolés.",
+    "'Asâ, ikhlawlaqa et awshaka peuvent se passer d'une seconde partie. An avec son verbe est alors leur agent, et le verbe est complet : wa-'asâ an takrahû shay'an wa-huwa khayrun lakum « il se peut que vous détestiez une chose alors qu'elle est un bien pour vous » (al-Baqara 2:216). An takrahû tient lieu d'un masdar, « le fait que vous détestiez », au raf'.",
+    "Quand un nom se tient avant 'asâ, il y a deux façons. L'une dépouille 'asâ, de sorte qu'il ne prend pas de pronom : al-Zaydâni 'asâ an yaktubâ, et an yaktubâ est son agent. C'est le parler du Hijâz et du Coran : 'asâ an yakûnû khayran minhum « il se peut qu'ils soient meilleurs qu'eux » (al-Hujurât 49:11), bien qu'un groupe ait été nommé auparavant. L'autre met dans 'asâ un pronom comme son nom, al-Zaydâni 'asayâ an yaktubâ, et c'est le parler de Tamîm. Avec un nom masculin singulier, les deux ont la même apparence.",
+    "Enfin, la voyelle de son sîn. Quand 'asâ prend les pronoms voyellés du raf', le tâ', nâ et le nûn des femmes, le sîn peut avoir une kasra aussi bien qu'une fatha : 'asaytu, 'asîtu. « Le choix de la fatha est connu » : elle est la meilleure. Nâfi' a lu avec une kasra dans fa-hal 'asîtum in tawallaytum « se pourrait-il, si vous tourniez le dos … » (Muhammad 47:22), les autres avec une fatha."
+   ],
+   "terms": [
+    "le fait d'avoir d'autres formes que le passé",
+    "le 'asâ complet : an avec son verbe est son agent",
+    "le dépouillement : laisser 'asâ sans pronom",
+    "les pronoms voyellés du raf' : le tâ', nâ, le nûn des femmes"
+   ],
+   "examples": [
+    "le mudâri' de kâda (al-Nûr 24:35)",
+    "complet : an avec son verbe comme agent (al-Baqara 2:216)",
+    "dépouillé, après un nom (al-Hujurât 49:11)",
+    "fatha ou kasra sur le sîn (Muhammad 47:22)"
+   ],
+   "text": [
+    "Ils ont employé un mudâri' pour awshaka / et kâda, pour aucun autre, et ils ont ajouté mûshik.\nAprès 'asâ, ikhlawlaqa et awshaka, il peut se présenter / que an yaf'ala suffise, à défaut d'un second.\nDépouille 'asâ, ou mets un pronom au raf' / par lui, quand un nom a été mentionné avant lui.\nLa fatha et la kasra, permets-les dans le sîn / du semblable de 'asaytu ; et le choix de la fatha est connu."
+   ],
+   "tasks": [
+    {
+     "prompt": "Dites des deux façons : les deux Zayd, il se peut qu'ils écrivent ; les Zayd, il se peut qu'ils écrivent.",
+     "answer": "Al-Zaydâni 'asâ an yaktubâ, et al-Zaydâni 'asayâ an yaktubâ. Al-Zaydûna 'asâ an yaktubû, et al-Zaydûna 'asaw an yaktubû."
+    },
+    {
+     "prompt": "Complet ou incomplet : 'asâ rabbukum an yarhamakum ; wa-'asâ an takrahû shay'an ?",
+     "answer": "Le premier est incomplet : rabbukum est son nom, an yarhamakum son prédicat. Le second est complet : an takrahû est son agent, et il n'a pas de seconde partie."
+    },
+    {
+     "prompt": "Quand le sîn de 'asâ peut-il avoir une kasra ?",
+     "answer": "Seulement quand il porte un pronom voyellé du raf' : le tâ', nâ ou le nûn des femmes. Dans 'asâ Zaydun, on ne dit que la fatha."
+    }
+   ],
+   "diagram": {
+    "caption": "'Asâ après un nom (v. 172)",
+    "labels": {
+     "Before it": "Avant lui",
+     "Stripped (Ḥijāz)": "Dépouillé (Hijâz)",
+     "With a pronoun (Tamīm)": "Avec un pronom (Tamîm)",
+     "ʿasayā an yaktubā": "'asayâ an yaktubâ",
+     "ʿasaw an yaktubū": "'asaw an yaktubû",
+     "ʿasat an taktuba": "'asat an taktuba"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Parmi les verbes d'approche, le mudâri' est en usage pour…",
+     "options": [
+      "tous",
+      "kâda et awshaka",
+      "'asâ",
+      "les verbes de commencement"
+     ],
+     "explanation": "Wa-sta'malû mudâri'an li-awshakâ wa-kâda lâ ghayr."
+    },
+    {
+     "prompt": "Mûshik est…",
+     "options": [
+      "le participe actif de awshaka",
+      "un masdar",
+      "un impératif",
+      "un participe passif"
+     ],
+     "explanation": "Wa-zâdû mûshikâ."
+    },
+    {
+     "prompt": "Dans wa-'asâ an takrahû shay'an, 'asâ est…",
+     "options": [
+      "incomplet",
+      "additionnel",
+      "complet",
+      "une particule"
+     ],
+     "explanation": "Ghinan bi-an yaf'ala 'an thânin fuqid."
+    },
+    {
+     "prompt": "L'agent de 'asâ dans wa-'asâ an takrahû shay'an est…",
+     "options": [
+      "shay'an",
+      "un pronom caché",
+      "le wâw",
+      "an avec son verbe"
+     ],
+     "explanation": "« Le fait que vous détestiez. »"
+    },
+    {
+     "prompt": "Al-Zaydâni 'asâ an yaktubâ : 'asâ est…",
+     "options": [
+      "avec un pronom",
+      "dépouillé",
+      "au mudâri'",
+      "une faute"
+     ],
+     "explanation": "Le parler du Hijâz."
+    },
+    {
+     "prompt": "Al-Zaydâni 'asayâ an yaktubâ est le parler…",
+     "options": [
+      "du Hijâz",
+      "du Coran",
+      "de Tamîm",
+      "de personne"
+     ],
+     "explanation": "Awi rfa' mudmarâ."
+    },
+    {
+     "prompt": "De 'asaytu et 'asîtu, la meilleure forme est…",
+     "options": [
+      "'asaytu",
+      "'asîtu",
+      "ni l'une ni l'autre",
+      "les deux également"
+     ],
+     "explanation": "Wa-ntiqâ l-fathi zukin."
+    }
+   ]
+  },
+  "55": {
+   "title": "Inna et ses sœurs",
+   "body": [
+    "Six particules font « l'inverse de l'action de kâna » : inna, anna, layta, lâkinna, la'alla et ka'anna. Elles mettent le sujet au nasb, comme leur nom, et le prédicat au raf' : inna llâha ghafûrun rahîmun « Dieu est pardonneur, miséricordieux » (al-Baqara 2:173). Elles ressemblent aux verbes : elles sont faites de trois lettres ou plus, finissent par une fatha et ont le sens de verbes ; mais ce qui est semblable au verbe est au-dessous du verbe ; on leur a donc donné l'ordre d'un verbe dont le complément d'objet est mis en premier.",
+    "Inna et anna affirment ; layta souhaite, pour ce qui ne peut être ou qui est difficile à atteindre ; la'alla espère, ou craint ; lâkinna rectifie ce que l'on pourrait comprendre de ce qui précède ; ka'anna compare : ka'annahum bunyânun marsûsun « comme s'ils étaient un édifice scellé » (al-Saff 61:4). L'exemple du poète en enfile trois : inna Zaydan 'âlimun bi-annî kuf'un wa-lâkinna bnahu dhû dighni « Zayd sait que je suis son égal, mais son fils a de la rancune ».",
+    "« Garde cet ordre » : le nom, puis le prédicat. Ces particules ont peu de force et n'agissent pas par-dessus un échange des places ; on ne dit donc pas inna qâ'imun Zaydan.",
+    "Un seul cas est excepté : celui où le prédicat est un adverbe ou un jârr avec son majrûr : layta fîhâ, ou layta hunâ, ghayra l-badhî « si seulement il y avait en elle, ou ici, quelqu'un qui ne soit pas grossier ». De même inna ilaynâ iyâbahum « c'est vers Nous qu'est leur retour » (al-Ghâshiya 88:25) et inna ladaynâ ankâlan « Nous avons des entraves » (al-Muzzammil 73:12). C'est même parfois obligatoire, quand le nom a un pronom qui renvoie au prédicat : layta fî l-dâri sâhibahâ. Mais le prédicat ne vient jamais avant la particule elle-même."
+   ],
+   "terms": [
+    "le nom de inna : l'ancien sujet, au nasb",
+    "l'insistance : inna, anna",
+    "le souhait : layta",
+    "l'espoir : la'alla",
+    "la rectification de ce qui a été dit auparavant : lâkinna"
+   ],
+   "examples": [
+    "le nom au nasb, le prédicat au raf' (al-Baqara 2:173)",
+    "la comparaison (al-Saff 61:4)",
+    "trois d'entre elles dans un seul vers",
+    "le prédicat est un jârr et majrûr, mis en premier (al-Ghâshiya 88:25)"
+   ],
+   "text": [
+    "À inna, anna, layta, lâkinna, la'alla / et ka'anna revient l'inverse de l'action de kâna,\ncomme inna Zaydan 'âlimun bi-annî / kuf'un wa-lâkinna bnahu dhû dighni « Zayd sait que je suis son égal, mais son fils a de la rancune ».\nGarde cet ordre, sauf dans le semblable / de « si seulement il y avait en elle », ou « ici, quelqu'un qui ne soit pas grossier »."
+   ],
+   "tasks": [
+    {
+     "prompt": "Mettez inna, layta et ka'anna devant : Zaydun karîmun ; al-Zaydâni karîmâni ; fî l-dâri rajulun.",
+     "answer": "Inna Zaydan karîmun ; layta l-Zaydayni karîmâni ; ka'anna fî l-dâri rajulan : le nom, ici en dernier, est au nasb."
+    },
+    {
+     "prompt": "Comparez kâna Zaydun karîman et inna Zaydan karîmun.",
+     "answer": "Les deux ont le même sujet et le même prédicat. Kâna laisse le sujet au raf' et met le prédicat au nasb ; inna fait l'inverse."
+    },
+    {
+     "prompt": "Pourquoi le prédicat doit-il venir en premier dans layta fî l-dâri sâhibahâ ?",
+     "answer": "Le hâ de sâhibahâ renvoie à al-dâr. Si le nom venait en premier, le pronom renverrait à un mot qui vient plus loin par la place et par le rang."
+    }
+   ],
+   "diagram": {
+    "caption": "Les six particules (v. 174)",
+    "labels": {
+     "Particle": "Particule",
+     "Meaning": "Sens",
+     "confirming": "l'insistance",
+     "setting right what came before": "la rectification de ce qui précède",
+     "likening": "la comparaison",
+     "wishing": "le souhait",
+     "hoping, or fearing": "l'espoir, ou la crainte"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Inna met au nasb…",
+     "options": [
+      "son nom",
+      "son prédicat",
+      "les deux",
+      "ni l'un ni l'autre"
+     ],
+     "explanation": "'Aksu mâ li-kâna min 'amal."
+    },
+    {
+     "prompt": "Layta exprime…",
+     "options": [
+      "une comparaison",
+      "une insistance",
+      "un souhait",
+      "une rectification"
+     ],
+     "explanation": "Pour ce qui ne peut être ou qui est difficile à atteindre."
+    },
+    {
+     "prompt": "Ka'annahum bunyânun marsûsun : ka'anna…",
+     "options": [
+      "espère",
+      "compare",
+      "nie",
+      "interroge"
+     ],
+     "explanation": "« Comme s'ils étaient un édifice. »"
+    },
+    {
+     "prompt": "Pourquoi ne dit-on pas inna qâ'imun Zaydan ?",
+     "options": [
+      "Zayd est défini",
+      "qâ'imun est dérivé",
+      "inna est supprimé",
+      "l'ordre doit être gardé"
+     ],
+     "explanation": "Wa-râ'i dhâ l-tartîba."
+    },
+    {
+     "prompt": "Le prédicat de inna peut se tenir avant son nom quand il est…",
+     "options": [
+      "un verbe",
+      "indéfini",
+      "un adverbe ou un jârr avec son majrûr",
+      "un nom propre"
+     ],
+     "explanation": "Ka-layta fîhâ aw hunâ."
+    },
+    {
+     "prompt": "Dans inna ladaynâ ankâlan, ankâlan est…",
+     "options": [
+      "le nom de inna",
+      "le prédicat",
+      "un hâl",
+      "un complément d'objet"
+     ],
+     "explanation": "Ladaynâ est le prédicat, mis en premier."
+    },
+    {
+     "prompt": "Inna et ses sœurs agissent parce qu'elles…",
+     "options": [
+      "sont des verbes",
+      "ressemblent aux verbes",
+      "sont des noms",
+      "suivent kâna"
+     ],
+     "explanation": "Par la forme, par leur fatha et par le sens."
+    }
+   ]
+  },
+  "56": {
+   "title": "Inna ou anna : la hamza",
+   "body": [
+    "Une seule épreuve décide entre anna et inna : « ouvre la hamza parce qu'un masdar peut remplir la place » de la particule avec son nom et son prédicat, « et ailleurs, donne-lui une kasra ». Un masdar est un mot simple, et il est voulu là où la phrase a besoin d'un agent, d'un complément d'objet, d'un sujet ou d'un majrûr.",
+    "Avec une fatha, donc : a-wa-lam yakfihim annâ anzalnâ « ne leur suffit-il pas que Nous ayons fait descendre … » (al-'Ankabût 29:51), comme agent, « le fait que Nous ayons fait descendre » ; dhâlika bi-anna llâha huwa l-haqqu « cela, parce que Dieu est la Vérité » (al-Hajj 22:6), après une particule du jarr. Avec une kasra là où est voulue une phrase entière, et les vers énumèrent ces places.",
+    "Au début : innâ anzalnâhu fî laylati l-qadri (al-Qadr 97:1). En tête d'une sila : mâ inna mafâtihahu la-tanû'u bi-l-'usbati « ce dont les clefs mêmes auraient pesé à une troupe d'hommes » (al-Qasas 28:76) ; la sila est une phrase. Comme complément d'un serment : wa-l-'asri inna l-insâna la-fî khusrin (al-'Asr 103:1–2). Rapporté après un verbe de dire : qâla innî 'abdu llâhi « il dit : je suis le serviteur de Dieu » (Maryam 19:30).",
+    "À la place d'un hâl : zurtuhu wa-innî dhû amalin « je lui ai rendu visite, plein d'espoir » ; avec le wâw du hâl, une phrase. Et après un verbe du cœur que le lâm suspend : i'lam innahu la-dhû tuqan « sache-le : c'est un homme qui craint Dieu » ; wa-llâhu ya'lamu innaka la-rasûluhu « et Dieu sait que tu es bien Son messager » (al-Munâfiqûn 63:1). Sans le lâm, c'est le complément d'objet, et la hamza est ouverte : i'lam annahu dhû tuqan."
+   ],
+   "terms": [
+    "anna : là où un masdar peut prendre la place",
+    "inna : là où une phrase est voulue",
+    "le masdar que l'on comprend de anna et de ce qui la suit",
+    "la suspension : le lâm empêche le verbe du cœur d'agir sur les mots"
+   ],
+   "examples": [
+    "fatha : à la place d'un agent (al-'Ankabût 29:51)",
+    "fatha : après une particule du jarr (al-Hajj 22:6)",
+    "kasra : rapporté après le fait de dire (Maryam 19:30)",
+    "kasra : après un verbe suspendu par le lâm (al-Munâfiqûn 63:1)"
+   ],
+   "text": [
+    "La hamza de inna, ouvre-la quand un masdar remplit / sa place ; et ailleurs que là, donne-lui une kasra :\ndonne-lui une kasra au début, et à l'ouverture d'une sila, / et là où inna complète un serment,\nou est rapportée par un verbe de dire, ou se tient à la place / d'un hâl, comme zurtuhu wa-innî dhû amal « je lui ai rendu visite, plein d'espoir ».\nIls lui ont donné une kasra après un verbe suspendu / par le lâm, comme i'lam innahu la-dhû tuqâ « sache-le : il craint bien Dieu »."
+   ],
+   "tasks": [
+    {
+     "prompt": "Inna ou anna ? …llâha ghafûrun (au début) ; nafa'anî …-ka karîmun « il m'a été utile que tu sois noble » ; qâla …-hâ baqaratun ; 'alimtu …-ka karîmun ; 'alimtu …-ka la-karîmun.",
+     "answer": "Inna : le début. Annaka : l'agent, « ta noblesse ». Innahâ : rapporté. Annaka : le complément d'objet. Innaka : suspendu par le lâm."
+    },
+    {
+     "prompt": "Changez en masdar : nafa'anî annaka karîmun ; dhâlika bi-anna llâha huwa l-haqqu.",
+     "answer": "Nafa'anî karamuka, « ta noblesse m'a été utile ». Dhâlika bi-kawni llâhi huwa l-haqqa, « du fait que Dieu est la Vérité ». Que cela puisse se faire est la raison de la fatha."
+    },
+    {
+     "prompt": "Pourquoi le lâm amène-t-il la kasra ?",
+     "answer": "Le lâm de l'ibtidâ' réclame la tête de sa phrase et empêche le verbe d'agir sur ce qui suit ; c'est donc une phrase entière qui se tient là, non un mot simple, et une phrase veut inna."
+    }
+   ],
+   "diagram": {
+    "caption": "Inna ou anna (v. 177–180)",
+    "labels": {
+     "The hamza": "La hamza",
+     "fatḥa: a maṣdar fits": "fatha : un masdar convient",
+     "doer or object": "agent ou complément d'objet",
+     "after a jārr": "après un jârr",
+     "kasra: a sentence": "kasra : une phrase",
+     "beginning, ṣila": "début, sila",
+     "oath, saying, ḥāl": "serment, dire, hâl",
+     "held off by the lām": "suspendu par le lâm"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "On ouvre la hamza (anna, non inna) quand ce qui peut prendre la place de la particule et de sa phrase est…",
+     "options": [
+      "une phrase",
+      "un verbe",
+      "un masdar",
+      "un adjectif"
+     ],
+     "explanation": "Li-saddi masdarin masaddahâ."
+    },
+    {
+     "prompt": "Dhâlika bi-anna llâha huwa l-haqqu a une fatha parce que c'est…",
+     "options": [
+      "après une particule du jarr",
+      "au début",
+      "un serment",
+      "rapporté"
+     ],
+     "explanation": "Un majrûr est un mot simple."
+    },
+    {
+     "prompt": "Après qâla, ce qui est rapporté commence par…",
+     "options": [
+      "anna",
+      "an",
+      "l'un ou l'autre",
+      "inna"
+     ],
+     "explanation": "Aw hukiyat bi-l-qawl."
+    },
+    {
+     "prompt": "La sila commence par inna parce qu'elle est…",
+     "options": [
+      "définie",
+      "une phrase",
+      "un complément d'objet",
+      "un masdar"
+     ],
+     "explanation": "Wa-fî bad'i silah."
+    },
+    {
+     "prompt": "Dans i'lam innahu la-dhû tuqan, la kasra vient…",
+     "options": [
+      "du lâm",
+      "de l'impératif",
+      "du pronom",
+      "de tuqan"
+     ],
+     "explanation": "'Ulliqâ bi-l-lâm."
+    },
+    {
+     "prompt": "Si l'on supprime le lâm de i'lam innahu la-dhû tuqan, on dit…",
+     "options": [
+      "i'lam innahu",
+      "les deux",
+      "i'lam annahu",
+      "ni l'un ni l'autre"
+     ],
+     "explanation": "C'est le complément d'objet de i'lam."
+    },
+    {
+     "prompt": "Dans zurtuhu wa-innî dhû amalin, la phrase est…",
+     "options": [
+      "un serment",
+      "une sila",
+      "un complément d'objet",
+      "un hâl"
+     ],
+     "explanation": "Aw hallat mahalla hâlin."
+    }
+   ]
+  },
+  "57": {
+   "title": "Là où inna et anna sont justes tous deux",
+   "body": [
+    "En quatre endroits, la hamza a été transmise avec les deux voyelles, parce que celui qui parle peut viser une phrase ou un mot simple. Le premier est après le idhâ de surprise, « et voilà ! » : kharajtu fa-idhâ inna Zaydan jâlisun, ou anna Zaydan « je suis sorti, et voilà Zayd assis ». Avec une kasra, c'est une phrase. Avec une fatha, c'est un masdar comme sujet, « et voilà le fait que Zayd est assis », son prédicat étant idhâ ou un mot supprimé.",
+    "Le deuxième est après un serment fait avec un verbe, quand aucun lâm ne suit : halaftu inna Zaydan karîmun, ou anna, « j'ai juré que Zayd est noble ». La kasra en fait la réponse du serment ; la fatha en fait un mot avec un 'alâ supprimé, « je l'ai juré ». Avec le lâm dans ce qui suit, seulement la kasra : halaftu inna Zaydan la-karîmun.",
+    "Le troisième est après le fâ' de la rétribution : annahu man 'amila minkum sû'an bi-jahâlatin thumma tâba min ba'dihi wa-aslaha fa-annahu ghafûrun rahîmun « quiconque d'entre vous fait le mal par ignorance, puis se repent ensuite et s'amende, Il est pardonneur, miséricordieux » (al-An'âm 6:54) : on lit fa-annahu et fa-innahu. Kasra : « alors Il est pardonneur ». Fatha : « alors Son pardon est à lui », un masdar dont l'autre moitié est supprimée.",
+    "Le quatrième « se suit régulièrement » dans le semblable de khayru l-qawli innî ahmadu « la meilleure parole est : je loue ». Le sujet est un mot de dire, et ce qui suit est lui-même une parole du même locuteur. Avec une kasra, les paroles sont rapportées telles qu'elles sont dites ; avec une fatha, elles signifient l'acte : « la meilleure parole est que je loue »."
+   ],
+   "terms": [
+    "le idhâ de surprise : « et voilà ! »",
+    "la réponse du serment : ce que l'on jure",
+    "le fâ' devant la réponse d'une condition",
+    "les deux façons : les deux formes sont justes"
+   ],
+   "examples": [
+    "après idhâ : kasra, ou anna avec une fatha",
+    "un serment sans le lâm : fatha, ou kasra",
+    "après le fâ' de la rétribution : les deux se lisent (al-An'âm 6:54)",
+    "l'exemple du vers"
+   ],
+   "text": [
+    "Après le idhâ de surprise, ou un serment / sans lâm après lui, elle a été transmise de deux façons,\navec ce qui suit le fâ' de la rétribution ; et cela se suit régulièrement / dans le semblable de khayru l-qawli innî ahmadu « la meilleure parole est : je loue »."
+   ],
+   "tasks": [
+    {
+     "prompt": "Donnez les deux façons, et le sens de chacune : khayru qawlî … ahmadu llâha.",
+     "answer": "Innî ahmadu llâha : les paroles mêmes, « le meilleur de ce que je dis est : je loue Dieu ». Annî ahmadu llâha : l'acte, « le meilleur de ce que je dis est que je loue Dieu »."
+    },
+    {
+     "prompt": "Une façon ou les deux : wa-l-'asri inna l-insâna la-fî khusrin ; halaftu … Zaydan karîmun ; fa-idhâ … l-rajula jâlisun ?",
+     "answer": "Seulement la kasra dans le premier : le lâm suit. Les deux dans le deuxième et dans le troisième."
+    },
+    {
+     "prompt": "Quelle est la raison unique derrière ces quatre endroits ?",
+     "answer": "La place peut être remplie par une phrase ou par un mot simple. Prise comme phrase, elle a inna ; comme masdar, anna."
+    }
+   ],
+   "diagram": {
+    "caption": "Les deux façons (v. 181–182)",
+    "labels": {
+     "Place": "Place",
+     "With kasra": "Avec kasra",
+     "With fatḥa": "Avec fatha",
+     "after idhā": "après idhâ",
+     "a sentence": "une phrase",
+     "a maṣdar as subject": "un masdar comme sujet",
+     "an oath without the lām": "un serment sans le lâm",
+     "the answer of the oath": "la réponse du serment",
+     "“to it”, with ʿalā dropped": "« sur cela », 'alâ étant supprimé",
+     "after the fāʾ of requital": "après le fâ' de la rétribution",
+     "a full answer": "une réponse entière",
+     "a maṣdar, half left out": "un masdar, une moitié supprimée",
+     "after a word of saying": "après un mot de dire",
+     "the words told": "les paroles rapportées",
+     "the act meant": "l'acte visé"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Après le idhâ de surprise, la hamza a…",
+     "options": [
+      "la kasra seulement",
+      "les deux façons",
+      "la fatha seulement",
+      "le sukûn"
+     ],
+     "explanation": "Bi-wajhayni numî."
+    },
+    {
+     "prompt": "Après un serment, les deux façons sont justes quand…",
+     "options": [
+      "il n'y a pas de lâm après lui",
+      "le lâm suit",
+      "le verbe est supprimé",
+      "le nom est défini"
+     ],
+     "explanation": "Lâ lâma ba'dahu."
+    },
+    {
+     "prompt": "Dans fa-annahu ghafûrun, avec une fatha, ce qui se tient là est…",
+     "options": [
+      "une phrase",
+      "un serment",
+      "un hâl",
+      "un masdar, dont l'autre moitié est supprimée"
+     ],
+     "explanation": "« Alors Son pardon est à lui. »"
+    },
+    {
+     "prompt": "Fa-innahu ghafûrun se prend comme…",
+     "options": [
+      "un mot simple",
+      "une phrase entière",
+      "une sila",
+      "un complément d'objet"
+     ],
+     "explanation": "La réponse de la condition, complète."
+    },
+    {
+     "prompt": "Dans khayru l-qawli innî ahmadu, la kasra signifie que…",
+     "options": [
+      "les paroles sont rapportées telles qu'elles sont dites",
+      "l'acte est visé",
+      "le lâm est supprimé",
+      "c'est une question"
+     ],
+     "explanation": "La phrase elle-même est le prédicat."
+    },
+    {
+     "prompt": "Halaftu … Zaydan la-karîmun prend…",
+     "options": [
+      "anna",
+      "les deux",
+      "inna",
+      "ni l'un ni l'autre"
+     ],
+     "explanation": "Avec le lâm, seulement la kasra."
+    }
+   ]
+  },
+  "58": {
+   "title": "Le lâm de l'ibtidâ' après inna",
+   "body": [
+    "Après inna, avec sa kasra, un lâm à fatha peut se tenir devant le prédicat, pour l'affirmer une fois de plus : innî la-wazarun « je suis bien un refuge » ; inna rabbî la-samî'u l-du'â'i « mon Seigneur est bien Celui qui entend l'invocation » (Ibrâhîm 14:39). C'est le lâm de l'ibtidâ'. En droit, il se tient en tête de la phrase, mais inna y est déjà, et deux mots d'insistance ne se tiennent pas côte à côte ; on a donc fait descendre le lâm jusqu'au prédicat. Il ne suit pas anna, ni, pour les Basriens, les autres sœurs.",
+    "Devant quoi peut-il se tenir ? Un nom, un mudâri', wa-inna rabbaka la-ya'lamu « et ton Seigneur sait » (al-Naml 27:74), un adverbe ou un jârr. « Ce lâm n'est pas suivi de ce qui est nié », car il affirme : non pas inna Zaydan la-mâ yaktubu. Ni de « ceux des verbes qui sont comme radiya », le passé pleinement conjugué : non pas inna Zaydan la-radiya. Avec qad, le passé se rapproche du présent, et alors il le peut : inna dhâ la-qad samâ 'alâ l-'idâ mustahwidhan « celui-ci s'est élevé au-dessus des ennemis, en les dominant ».",
+    "Il peut se tenir devant trois autres choses. Un mot régi par le prédicat, quand il est au milieu, entre le nom et le prédicat : inna Zaydan la-ta'âmaka âkilun « Zayd mange ta nourriture ». Le pronom de séparation : inna hâdhâ la-huwa l-qasasu l-haqqu « c'est bien là le récit véridique » (Âl 'Imrân 3:62). Et le nom de inna lui-même, quand le prédicat est venu avant lui : inna fî dhâlika la-'ibratan « il y a bien en cela une leçon » (al-Nâzi'ât 79:26) ; wa-inna laka la-ajran « et tu as bien une récompense » (al-Qalam 68:3). Ici aussi, le lâm est tenu à l'écart de inna."
+   ],
+   "terms": [
+    "le lâm de l'ibtidâ', pour l'insistance",
+    "« le lâm repoussé » : un nom qu'on lui donne après inna",
+    "le pronom de séparation, entre le sujet et le prédicat",
+    "ce qui se tient au milieu, entre le nom et le prédicat"
+   ],
+   "examples": [
+    "devant le prédicat, un nom (Ibrâhîm 14:39)",
+    "devant un mudâri' (al-Naml 27:74)",
+    "devant un passé avec qad",
+    "devant le pronom de séparation (Âl 'Imrân 3:62)",
+    "devant le nom, mis en dernier (al-Qalam 68:3)"
+   ],
+   "text": [
+    "Après celle qui a une kasra, avec le prédicat va / un lâm d'ibtidâ', comme innî la-wazar « je suis bien un refuge ».\nCe lâm n'est pas suivi de ce qui a été nié, / ni, parmi les verbes, du semblable de radiya ;\nmais il peut être suivi de celui-ci avec qad, comme inna dhâ / la-qad samâ 'alâ l-'idâ mustahwidhâ « celui-ci s'est élevé au-dessus des ennemis, en les dominant ».\nIl va avec ce que régit le prédicat, quand il est au milieu, / et avec la séparation, et avec un nom avant lequel se tient le prédicat."
+   ],
+   "tasks": [
+    {
+     "prompt": "Ajoutez le lâm là où il peut se tenir : inna Zaydan karîmun ; inna fî l-dâri rajulan ; inna Zaydan yaktubu ; inna Zaydan lâ yaktubu ; inna Zaydan kataba.",
+     "answer": "Inna Zaydan la-karîmun ; inna fî l-dâri la-rajulan ; inna Zaydan la-yaktubu. Pas dans le quatrième, nié, ni dans le cinquième, un passé sans qad."
+    },
+    {
+     "prompt": "Qu'est-ce qui amène le lâm dans inna Zaydan … kataba ?",
+     "answer": "Qad : inna Zaydan la-qad kataba."
+    },
+    {
+     "prompt": "Donnez l'i'râb de inna laka la-ajran.",
+     "answer": "Inna : une particule qui affirme et met son nom au nasb. Laka : un jârr avec son majrûr, le prédicat, mis en premier. Le lâm : celui de l'ibtidâ'. Ajran : le nom de inna, mis en dernier, mansûb."
+    }
+   ],
+   "diagram": {
+    "caption": "Où se tient le lâm (v. 183–186)",
+    "labels": {
+     "Before": "Devant",
+     "Example": "Exemple",
+     "a predicate that is a noun": "un prédicat qui est un nom",
+     "a muḍāriʿ": "un mudâri'",
+     "a past with qad": "un passé avec qad",
+     "a governed word in the middle": "un mot régi au milieu",
+     "the pronoun of separation": "le pronom de séparation",
+     "the noun, put last": "le nom, mis en dernier"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le lâm de l'ibtidâ' suit…",
+     "options": [
+      "anna",
+      "inna",
+      "layta",
+      "les six"
+     ],
+     "explanation": "Wa-ba'da dhâti l-kasri."
+    },
+    {
+     "prompt": "Pourquoi le lâm ne se tient-il pas juste à côté de inna ?",
+     "options": [
+      "deux mots d'insistance ne se tiennent pas ensemble",
+      "inna finit par une fatha",
+      "le nom est au nasb",
+      "il appartient aux verbes"
+     ],
+     "explanation": "On l'a donc fait descendre jusqu'au prédicat."
+    },
+    {
+     "prompt": "Devant lequel le lâm de l'ibtidâ' ne peut-il pas se tenir ?",
+     "options": [
+      "un mudâri'",
+      "un nom",
+      "un prédicat nié",
+      "un adverbe"
+     ],
+     "explanation": "Wa-lâ yalî dhî l-lâma mâ qad nufiyâ."
+    },
+    {
+     "prompt": "Inna Zaydan la-radiya est…",
+     "options": [
+      "juste",
+      "juste en vers seulement",
+      "obligatoire",
+      "non permis"
+     ],
+     "explanation": "Un passé conjugué sans qad."
+    },
+    {
+     "prompt": "Inna dhâ la-qad samâ est permis à cause…",
+     "options": [
+      "du pronom",
+      "de qad",
+      "du démonstratif",
+      "du verbe faible"
+     ],
+     "explanation": "Qad rapproche le passé du présent."
+    },
+    {
+     "prompt": "Dans inna hâdhâ la-huwa l-qasasu l-haqqu, le lâm est sur…",
+     "options": [
+      "le prédicat",
+      "le nom",
+      "le pronom de séparation",
+      "un complément d'objet"
+     ],
+     "explanation": "Wa-l-fasla."
+    },
+    {
+     "prompt": "Le lâm se tient sur le nom de inna quand…",
+     "options": [
+      "le prédicat vient avant lui",
+      "il est défini",
+      "c'est un pronom",
+      "le prédicat est un verbe"
+     ],
+     "explanation": "Wa-sman halla qablahu l-khabar."
+    }
+   ]
+  },
+  "59": {
+   "title": "Mâ après inna, et coordonner un mot à son nom",
+   "body": [
+    "Quand mâ se joint à ces particules, elle « annule leur rection » : innamâ llâhu ilâhun wâhidun « Dieu n'est qu'un Dieu unique » (al-Nisâ' 4:171). Un tel mâ s'appelle celui qui empêche (al-kâffa). Il ouvre aussi à la particule les verbes, devant lesquels elle ne pouvait se tenir : innamâ ya'muru masâjida llâhi « seul peuple les mosquées de Dieu … » (al-Tawba 9:18).",
+    "« Et la rection peut demeurer » : avec layta, c'est bien connu, car même avec mâ elle s'en tient aux noms. Le vers d'al-Nâbigha, qâlat alâ laytamâ hâdhâ l-hamâmu lanâ « elle dit : si seulement ces colombes étaient à nous », est rapporté avec al-hamâma et al-hamâmu. Le vers parle de toutes ; Sîbawayh réserve cela à layta. Un mâ qui est un relatif est autre chose, et s'écrit à part : inna mâ 'indaka hasanun « ce qui est chez toi est bon ».",
+    "Puis un mot coordonné au nom de inna. Une fois que inna a eu son prédicat, il peut être au nasb, suivant le nom, ou au raf' : inna Zaydan karîmun wa-'Amran, ou wa-'Amrun. Le mieux est de prendre le raf' comme un sujet dont le prédicat est supprimé, « et 'Amr aussi ». Avant le prédicat, seulement le nasb : inna Zaydan wa-'Amran karîmâni ; les Koufiens y permettent le raf'.",
+    "Anna et lâkinna sont mises avec inna en cela : anna llâha barî'un mina l-mushrikîna wa-rasûluhu « que Dieu est quitte des associateurs, et Son Messager aussi » (al-Tawba 9:3). Layta, la'alla et ka'anna ne le sont pas : avec un souhait, un espoir ou une comparaison, la phrase n'est plus une simple affirmation, et l'on ne peut y rattacher une affirmation nouvelle. Là, on ne dit que le nasb."
+   ],
+   "terms": [
+    "le mâ qui empêche ces particules de régir",
+    "coordonner un mot à un autre par une particule comme le wâw",
+    "l'achèvement : inna a eu son prédicat",
+    "mettre un mot avec un autre sous sa règle"
+   ],
+   "examples": [
+    "mâ a annulé la rection (al-Nisâ' 4:171)",
+    "layta régit encore : nasb ; rapporté aussi avec le raf'",
+    "après le prédicat : les deux",
+    "raf' après anna (al-Tawba 9:3)"
+   ],
+   "text": [
+    "Joindre mâ à ces particules annule / leur rection, et la rection peut demeurer.\nIl t'est permis de mettre au raf' ce qui est coordonné à / celui que inna a mis au nasb, après qu'elle a eu tout son dû ;",
+    "et à inna ont été rattachées lâkinna et anna, / non layta ni la'alla ni ka'anna."
+   ],
+   "tasks": [
+    {
+     "prompt": "Nasb, raf' ou les deux : inna Zaydan karîmun wa-'Amr… ; layta Zaydan karîmun wa-'Amr… ; innamâ Zayd… karîmun ?",
+     "answer": "Les deux : 'Amran et 'Amrun. Le nasb seulement : 'Amran, puisque layta ne va pas ici avec inna. Le raf' : Zaydun, car mâ a annulé la rection."
+    },
+    {
+     "prompt": "Donnez l'i'râb de wa-rasûluhu dans al-Tawba 9:3.",
+     "answer": "Le wâw coordonne. Rasûluhu : un sujet, marfû', son prédicat supprimé, barî'un, montré par ce qui précède ; le hâ' est mudâf ilayhi."
+    },
+    {
+     "prompt": "Distinguez les deux mâ : innamâ Zaydun karîmun ; inna mâ 'indaka hasanun.",
+     "answer": "Dans le premier, mâ empêche inna de régir, et Zaydun est un sujet. Dans le second, mâ est un relatif, le nom de inna en position de nasb, 'indaka sa sila et hasanun le prédicat."
+    }
+   ],
+   "diagram": {
+    "caption": "Un mot coordonné au nom (v. 188–189)",
+    "labels": {
+     "After": "Après",
+     "Before the predicate": "Avant le prédicat",
+     "After the predicate": "Après le prédicat",
+     "naṣb": "nasb",
+     "naṣb or rafʿ": "nasb ou raf'"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Dans innamâ llâhu ilâhun wâhidun, llâhu est…",
+     "options": [
+      "le nom de inna",
+      "un complément d'objet",
+      "un sujet",
+      "un agent"
+     ],
+     "explanation": "Mâ a annulé la rection de inna."
+    },
+    {
+     "prompt": "Le mâ qui empêche (al-kâffa) laisse aussi la particule se tenir devant…",
+     "options": [
+      "des verbes",
+      "des noms",
+      "an",
+      "rien"
+     ],
+     "explanation": "Innamâ ya'muru."
+    },
+    {
+     "prompt": "Avec quelle particule est-il bien connu que la rection demeure après mâ ?",
+     "options": [
+      "inna",
+      "ka'anna",
+      "la'alla",
+      "layta"
+     ],
+     "explanation": "Laytamâ s'en tient aux noms."
+    },
+    {
+     "prompt": "Inna Zaydan karîmun wa-'Amr… : sont justes…",
+     "options": [
+      "le nasb seulement",
+      "le nasb et le raf'",
+      "le raf' seulement",
+      "le jarr"
+     ],
+     "explanation": "Wa-jâ'izun raf'uka ma'tûfan."
+    },
+    {
+     "prompt": "Inna Zaydan wa-'Amr… karîmâni : pour les Basriens,…",
+     "options": [
+      "le nasb seulement",
+      "le raf' seulement",
+      "les deux",
+      "ni l'un ni l'autre"
+     ],
+     "explanation": "Inna n'a pas encore eu son prédicat."
+    },
+    {
+     "prompt": "Après inna, un mot coordonné à son nom peut être au raf'. Quelle particule va avec inna en cela ?",
+     "options": [
+      "layta",
+      "la'alla",
+      "lâkinna",
+      "ka'anna"
+     ],
+     "explanation": "Wa-ulhiqat bi-inna lâkinna wa-ann."
+    },
+    {
+     "prompt": "Après layta, un mot coordonné à son nom ne peut pas être au raf', parce que layta…",
+     "options": [
+      "est un verbe",
+      "n'a pas de prédicat",
+      "finit par une fatha",
+      "change l'affirmation en souhait"
+     ],
+     "explanation": "On ne peut coordonner une affirmation nouvelle à un souhait."
+    }
+   ]
+  },
+  "60": {
+   "title": "Inna allégée",
+   "body": [
+    "Le nûn de inna, de anna et de ka'anna peut être allégé, un seul nûn avec un sukûn à la place du nûn redoublé. Quand inna devient in, elle a perdu beaucoup de sa ressemblance avec un verbe, et sa rection devient rare : wa-in kullan lamâ la-yuwaffiyannahum « et certes, à chacun d'eux Il paiera pleinement son dû » (Hûd 11:111) est la lecture de Nâfi' et d'Ibn Kathîr, avec kullan au nasb.",
+    "Le plus souvent, on la laisse sans rection, et ce qui suit se tient au raf'. Un danger surgit alors : ce in ressemble au in de négation. In Zaydun karîmun pourrait signifier « Zayd est bien noble » ou « Zayd n'est pas noble ». On exige donc un lâm devant le prédicat, le lâm qui distingue (al-lâm al-fâriqa) : in Zaydun la-karîmun.",
+    "« Parfois on peut s'en passer, si ce que visait celui qui parle est clair » : al-Tirimmâh se vante de sa tribu : wa-in Mâlikun kânat kirâma l-ma'âdini « et Mâlik fut bien de noble souche ». Nul ne le nierait en faisant l'éloge des siens.",
+    "Le in allégé peut se tenir devant un verbe, et c'est presque toujours l'un des abrogateurs, kâna et ses sœurs ou zanna et ses sœurs : wa-in kânat la-kabîratan « et c'était certes une grande chose » (al-Baqara 2:143) ; wa-in wajadnâ aktharahum la-fâsiqîna « et Nous avons bien trouvé la plupart d'entre eux pervers » (al-A'râf 7:102). Le in se tient donc encore devant ce qui était auparavant sujet et prédicat. Un autre verbe est rare : in qatalta la-musliman « tu as bien tué un musulman », dans un vers."
+   ],
+   "terms": [
+    "l'allègement : supprimer l'un des deux nûn",
+    "laisser une particule sans rection",
+    "le lâm qui distingue ce in du in de négation",
+    "l'abrogateur : kâna, zanna et leurs sœurs"
+   ],
+   "examples": [
+    "sans rection : le lâm est obligatoire",
+    "al-Tirimmâh : le sens est clair, pas de lâm",
+    "devant kâna (al-Baqara 2:143)",
+    "devant une sœur de zanna (al-A'râf 7:102)"
+   ],
+   "text": [
+    "Inna a été allégée, et sa rection est devenue rare ; / et le lâm est obligatoire quand on la laisse sans rection.\nParfois on peut s'en passer, si est clair / ce que visait celui qui parle en s'y appuyant.\nEt le verbe, s'il n'est pas un abrogateur, tu ne le / trouveras pas, le plus souvent, joint à ce in."
+   ],
+   "tasks": [
+    {
+     "prompt": "Allégez et complétez : inna Zaydan karîmun, sous la forme courante et sous la forme rare.",
+     "answer": "Courante : in Zaydun la-karîmun, sans rection, avec le lâm. Rare : in Zaydan karîmun, la rection étant gardée ; le lâm n'est pas alors obligatoire."
+    },
+    {
+     "prompt": "Que signifie in dans chacun : in Zaydun la-karîmun ; in huwa illâ rasûlun ?",
+     "answer": "Dans le premier, c'est inna allégée : « Zayd est bien noble » ; le lâm le montre. Dans le second, c'est la négation : « il n'est qu'un messager » ; illâ le montre."
+    },
+    {
+     "prompt": "Donnez l'i'râb de wa-in wajadnâ aktharahum la-fâsiqîna.",
+     "answer": "In : allégé de inna, sans rection. Wajadnâ : verbe et agent. Aktharahum : premier complément d'objet. Le lâm : celui qui distingue. Fâsiqîna : second complément d'objet, mansûb par le yâ'."
+    }
+   ],
+   "diagram": {
+    "caption": "Trois mots qui s'écrivent in (v. 190–192)",
+    "labels": {
+     "Which": "Lequel",
+     "Shown by": "Montré par",
+     "Example": "Exemple",
+     "made light from inna": "allégé de inna",
+     "the lām": "le lâm",
+     "negation": "négation",
+     "often illā": "souvent illâ",
+     "condition": "condition",
+     "two verbs in jazm": "deux verbes au jazm"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Quand inna est allégée, sa rection est…",
+     "options": [
+      "obligatoire",
+      "interdite",
+      "inchangée",
+      "rare"
+     ],
+     "explanation": "Fa-qalla l-'amal."
+    },
+    {
+     "prompt": "Le lâm est obligatoire quand le in allégé…",
+     "options": [
+      "est sans rection",
+      "régit",
+      "se tient devant un pronom",
+      "est en vers"
+     ],
+     "explanation": "Wa-talzamu l-lâmu idhâ mâ tuhmalu."
+    },
+    {
+     "prompt": "Le lâm distingue le in allégé…",
+     "options": [
+      "du in de condition",
+      "de anna",
+      "du in de négation",
+      "de an"
+     ],
+     "explanation": "« Zayd n'est pas noble. »"
+    },
+    {
+     "prompt": "Al-Tirimmâh a pu laisser de côté le lâm parce que…",
+     "options": [
+      "son vers est une vantardise, et le sens est clair",
+      "Mâlik est une tribu",
+      "in y régit",
+      "kânat est un passé"
+     ],
+     "explanation": "In badâ mâ nâtiqun arâdahu."
+    },
+    {
+     "prompt": "Un verbe après le in allégé est le plus souvent…",
+     "options": [
+      "un impératif",
+      "un abrogateur",
+      "un passé quelconque",
+      "un passif"
+     ],
+     "explanation": "In lam yaku nâsikhan fa-lâ tulfîhi."
+    },
+    {
+     "prompt": "Dans wa-in kânat la-kabîratan, kabîratan est…",
+     "options": [
+      "un hâl",
+      "un complément d'objet",
+      "le prédicat de kâna",
+      "le nom de in"
+     ],
+     "explanation": "Kâna régit encore."
+    },
+    {
+     "prompt": "In Zaydan la-karîmun, avec le nasb, est…",
+     "options": [
+      "une faute",
+      "permis mais rare",
+      "la règle",
+      "une négation"
+     ],
+     "explanation": "La rection de inna, gardée."
+    }
+   ]
+  },
+  "61": {
+   "title": "Anna et ka'anna allégées",
+   "body": [
+    "Anna allégée, an, garde sa rection, mais son nom est caché : un pronom de l'affaire, et son prédicat doit être une phrase : wa-âkhiru da'wâhum ani l-hamdu li-llâhi « et la fin de leur invocation est : la louange est à Dieu » (Yûnus 10:10), c'est-à-dire annahu. Le poète dit « son nom est caché » ; le an allégé reste par là proche de anna, tandis que le in allégé perd le plus souvent sa rection.",
+    "Si la phrase commence par un verbe, et que ce verbe n'est ni une invocation ni sans conjugaison, mieux vaut que quelque chose se tienne entre an et le verbe, pour que ce an ne soit pas pris pour le an qui fait un masdar et met le mudâri' au nasb. Quatre choses le font : qad, wa-na'lama an qad sadaqtanâ « et que nous sachions que tu nous as dit vrai » (al-Mâ'ida 5:113) ; une négation, a-yahsabu an lam yarahu ahadun « pense-t-il que personne ne l'a vu ? » (al-Balad 90:7) ; les particules du futur, 'alima an sa-yakûnu minkum mardâ « Il sait qu'il y aura parmi vous des malades » (al-Muzzammil 73:20) ; et law, wa-an lawi staqâmû (al-Jinn 72:16). « Peu mentionnent law » : peu de grammairiens, bien qu'on le trouve.",
+    "Un verbe d'invocation et un verbe sans conjugaison n'ont besoin de rien : wa-an laysa li-l-insâni illâ mâ sa'â « et que l'homme n'a que ce à quoi il s'efforce » (al-Najm 53:39) ; an ghadiba llâhu 'alayhâ « que la colère de Dieu soit sur elle » (al-Nûr 24:9), comme le lit Nâfi'. Une phrase nominale non plus, comme dans le premier exemple.",
+    "Ka'anna allégée, ka'an, a elle aussi son nom « visé » : ka-an lam taghna bi-l-amsi « comme si elle n'avait pas été florissante la veille » (Yûnus 10:24). Mais « il a été transmis présent » aussi, prononcé, comme dans ka-an zabyatan ta'tû ilâ wâriqi l-salam « comme si une gazelle se dressait vers le salam feuillu », avec zabyatan au nasb comme son nom ; le vers est rapporté aussi avec le raf' et avec le jarr."
+   ],
+   "terms": [
+    "anna allégée, son nom caché",
+    "la séparation : un mot entre an et son verbe",
+    "les deux particules du futur : sa- et sawfa",
+    "ici : un verbe sans conjugaison, comme laysa et 'asâ"
+   ],
+   "examples": [
+    "une phrase nominale : pas de séparation (Yûnus 10:10)",
+    "séparé par qad (al-Mâ'ida 5:113)",
+    "séparé par la particule du futur (al-Muzzammil 73:20)",
+    "un verbe sans conjugaison : rien n'est nécessaire (al-Najm 53:39)",
+    "ka'an avec son nom prononcé"
+   ],
+   "text": [
+    "Si anna est allégée, son nom est caché, / et fais du prédicat une phrase, après an.\nSi c'est un verbe, et que ce ne soit pas une invocation, / et que sa conjugaison ne soit pas exclue,\nle mieux est alors la séparation par qad, ou une négation, ou / le futur, ou law ; et peu mentionnent law.\nKa'anna aussi a été allégée, et son nom a été visé ; / et présent, il a été transmis aussi."
+   ],
+   "tasks": [
+    {
+     "prompt": "Nommez ce qui sépare : an lam yarahu ahadun ; an sa-yakûnu ; an qad sadaqtanâ ; an lawi staqâmû.",
+     "answer": "Une négation, lam ; la particule du futur, sa- ; qad ; law."
+    },
+    {
+     "prompt": "Pourquoi yakûnu est-il au raf' après an dans 'alima an sa-yakûnu ?",
+     "answer": "Ce an est anna allégée, après un verbe de savoir : son nom est un pronom caché, et la phrase est son prédicat. Ce n'est pas le an qui met le mudâri' au nasb."
+    },
+    {
+     "prompt": "Comparez inna, anna et ka'anna allégées, en une ligne chacune.",
+     "answer": "In : le plus souvent sans rection, et alors avec un lâm. An : elle régit, son nom est caché, son prédicat est une phrase. Ka'an : elle régit, son nom est le plus souvent visé, parfois prononcé."
+    }
+   ],
+   "diagram": {
+    "caption": "Ce qui se tient après le an allégé (v. 193–195)",
+    "labels": {
+     "The sentence": "La phrase",
+     "Separation": "Séparation",
+     "Example": "Exemple",
+     "nominal": "nominale",
+     "none": "aucune",
+     "a verb without conjugation, or of prayer": "un verbe sans conjugaison, ou d'invocation",
+     "any other verb": "tout autre verbe",
+     "qad": "qad",
+     "a negation": "une négation",
+     "the future": "le futur",
+     "law": "law"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le nom de an allégé est…",
+     "options": [
+      "au raf' après lui",
+      "caché",
+      "supprimé avec le prédicat",
+      "toujours un nom propre"
+     ],
+     "explanation": "Fa-smuhâ stakann."
+    },
+    {
+     "prompt": "Le prédicat de an allégé doit être…",
+     "options": [
+      "un mot simple",
+      "un adverbe",
+      "un masdar",
+      "une phrase"
+     ],
+     "explanation": "Wa-l-khabara j'al jumlatan."
+    },
+    {
+     "prompt": "Dans an qad sadaqtanâ, qad…",
+     "options": [
+      "sépare an du verbe",
+      "met le verbe au nasb",
+      "est additionnel",
+      "est le nom"
+     ],
+     "explanation": "Fa-l-ahsanu l-faslu bi-qad."
+    },
+    {
+     "prompt": "Quel verbe n'a pas besoin d'être séparé du an allégé ?",
+     "options": [
+      "yaktubu",
+      "sadaqa",
+      "laysa",
+      "yakûnu"
+     ],
+     "explanation": "Sans conjugaison."
+    },
+    {
+     "prompt": "On sépare le an allégé de son verbe pour qu'il ne soit pas pris pour…",
+     "options": [
+      "le in de négation",
+      "le an qui met le verbe au nasb",
+      "anna",
+      "layta"
+     ],
+     "explanation": "Tous deux s'écrivent de la même façon."
+    },
+    {
+     "prompt": "Des mots qui séparent, « peu mentionnent… »",
+     "options": [
+      "qad",
+      "la négation",
+      "le futur",
+      "law"
+     ],
+     "explanation": "Wa-qalîlun dhikru law."
+    },
+    {
+     "prompt": "Le nom de ka'an allégé est…",
+     "options": [
+      "le plus souvent visé, parfois prononcé",
+      "toujours prononcé",
+      "jamais trouvé",
+      "au raf' seulement"
+     ],
+     "explanation": "Wa-thâbitan aydan ruwî."
+    }
+   ]
+  },
+  "62": {
+   "title": "Le lâ de négation générique",
+   "body": [
+    "Quand on vise par lâ à nier une espèce entière, sans rien en laisser, on lui donne la rection de inna, son contraire : un nom au nasb et un prédicat au raf'. Il n'agit que sur un nom indéfini, qu'il vienne une seule fois ou soit répété, et le nom doit se tenir juste après lui.",
+    "Le nom a trois formes. Mudâf : lâ ghulâma rajulin hâdirun « aucun serviteur d'un homme n'est présent ». Semblable au mudâf (mudâri' lahu), c'est-à-dire lié à ce qui le complète : lâ tâli'an jabalan zâhirun « aucun homme gravissant une montagne n'est en vue ». Dans les deux, le nom est décliné, au nasb, et après lui on mentionne le prédicat au raf'.",
+    "Le nom simple (mufrad), ici celui qui n'est ni l'un ni l'autre, fût-il duel ou pluriel, est une autre affaire : on le compose avec lâ, comme le sont les parties de khamsata 'ashara, et on le fixe sur ce qu'il a au nasb : lâ ikrâha fî l-dîni « nulle contrainte en religion » (al-Baqara 2:256) ; lâ rajulayni, lâ muslimîna. Il est en position de nasb.",
+    "Quand lâ est répété avec un wâw, comme dans lâ hawla wa-lâ quwwata illâ bi-llâhi « il n'y a de puissance ni de force que par Dieu », cinq formes sont justes. Le premier étant fixé sur la fatha, le second peut être fixe aussi, ou être au nasb, coordonné à la position du premier, ou au raf', lâ agissant comme laysa ou n'ayant pas de rection. Le premier étant au raf', le second peut être au raf' ou fixé sur la fatha, « mais ne le mets pas au nasb », car rien avant lui n'est au nasb. Dans al-Baqara 2:254, on lit des deux façons : lâ bay'un fîhi wa-lâ khullatun, et lâ bay'a fîhi wa-lâ khullata."
+   ],
+   "terms": [
+    "le lâ qui nie une espèce entière",
+    "semblable au mudâf : lié à un mot qui le complète",
+    "ici : ni mudâf ni semblable à lui, même au duel ou au pluriel",
+    "composer lâ et son nom en un seul, comme khamsata 'ashara"
+   ],
+   "examples": [
+    "mudâf : nasb",
+    "semblable au mudâf : nasb, avec tanwîn",
+    "simple : fixé sur la fatha (al-Baqara 2:256)",
+    "répété : cinq formes",
+    "raf' partout, l'une des lectures (al-Baqara 2:254)"
+   ],
+   "text": [
+    "La rection de inna, donne-la à lâ avec un nom indéfini, / qu'il te vienne seul ou répété.\nMets par lui au nasb un mudâf, ou ce qui lui ressemble ; / et après cela, mentionne le prédicat, en le mettant au raf'.\nLe nom simple, compose-le avec lui, en lui donnant une fatha, comme lâ / hawla wa-lâ quwwata « ni puissance ni force » ; et le second, fais-le\nmarfû' ou mansûb ou composé avec lui ; / et si tu mets un premier au raf', ne le mets pas au nasb."
+   ],
+   "tasks": [
+    {
+     "prompt": "Donnez au nom sa forme après lâ, et dites pourquoi : kitâb ; kitâb rajulin ; tâli' jabalan ; rajulâni.",
+     "answer": "Lâ kitâba : simple, fixé sur la fatha. Lâ kitâba rajulin : mudâf, au nasb. Lâ tâli'an jabalan : semblable au mudâf, au nasb avec tanwîn. Lâ rajulayni : simple, fixé sur le yâ'."
+    },
+    {
+     "prompt": "Écrivez les cinq formes de lâ hawla wa-lâ quwwata.",
+     "answer": "Lâ hawla wa-lâ quwwata ; lâ hawla wa-lâ quwwatan ; lâ hawla wa-lâ quwwatun ; lâ hawlun wa-lâ quwwatun ; lâ hawlun wa-lâ quwwata."
+    },
+    {
+     "prompt": "En quoi lâ rajula fî l-dâri diffère-t-il par le sens de lâ rajulun fî l-dâri ?",
+     "answer": "Le premier nie l'espèce entière : aucun homme du tout. Le second, avec le lâ semblable à laysa, peut n'en nier qu'un seul, de sorte que l'on pourrait poursuivre : mais deux hommes."
+    }
+   ],
+   "diagram": {
+    "caption": "Les cinq formes de lâ hawla wa-lâ quwwata (v. 199–200)",
+    "labels": {
+     "The first": "Le premier",
+     "The second": "Le second",
+     "Form": "Forme",
+     "fixed": "fixe",
+     "naṣb": "nasb",
+     "rafʿ": "raf'"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Le lâ de négation générique exerce la rection de…",
+     "options": [
+      "laysa",
+      "inna",
+      "kâna",
+      "zanna"
+     ],
+     "explanation": "'Amala inna j'al li-lâ."
+    },
+    {
+     "prompt": "Le lâ de négation générique agit sur…",
+     "options": [
+      "des noms indéfinis seulement",
+      "des noms définis seulement",
+      "les deux",
+      "des pronoms"
+     ],
+     "explanation": "Fî nakirah."
+    },
+    {
+     "prompt": "Dans lâ ghulâma rajulin hâdirun, ghulâma est…",
+     "options": [
+      "fixé sur la fatha",
+      "au jarr",
+      "au nasb, décliné",
+      "au raf'"
+     ],
+     "explanation": "Fa-nsib bihâ mudâfan."
+    },
+    {
+     "prompt": "Dans lâ ikrâha fî l-dîni, ikrâha est…",
+     "options": [
+      "décliné au nasb",
+      "un complément d'objet",
+      "mudâf",
+      "fixé sur la fatha"
+     ],
+     "explanation": "Wa-rakkibi l-mufrada fâtihan."
+    },
+    {
+     "prompt": "« Simple », dans ce chapitre, comprend…",
+     "options": [
+      "le singulier seulement",
+      "le duel et le pluriel aussi",
+      "le mudâf",
+      "ce qui est semblable au mudâf"
+     ],
+     "explanation": "Lâ rajulayni, lâ muslimîna."
+    },
+    {
+     "prompt": "Lâ hawla étant fixe, quwwa peut être…",
+     "options": [
+      "fixe seulement",
+      "au nasb seulement",
+      "fixe, au nasb ou au raf'",
+      "au jarr"
+     ],
+     "explanation": "Marfû'an aw mansûban aw murakkabâ."
+    },
+    {
+     "prompt": "Lâ hawlun étant au raf', quwwa ne peut pas être…",
+     "options": [
+      "au nasb",
+      "au raf'",
+      "fixé sur la fatha",
+      "indéfini"
+     ],
+     "explanation": "Wa-in rafa'ta awwalan lâ tansibâ."
+    }
+   ]
+  },
+  "63": {
+   "title": "Lâ : la qualification, le mot coordonné, l'interrogation et le prédicat",
+   "body": [
+    "Un nom fixe après lâ peut avoir une épithète. Si elle est un mot simple et se tient juste à côté de lui, trois voyelles sont ouvertes : lâ rajula karîma fîhâ, karîman ou karîmun « il n'y a en elle aucun homme noble ». Karîma est composé avec le nom en un seul mot ; karîman va selon la position du nom, le nasb ; karîmun va selon la position de lâ avec son nom, pris ensemble, qui est celle d'un sujet.",
+    "Si l'épithète ne suit pas aussitôt, ou si elle n'est pas simple, on ne peut pas la composer avec le nom ; deux mots séparés par un intervalle ne peuvent en devenir un seul. Il ne reste que le nasb et le raf' : lâ rajula fîhâ karîman ou karîmun ; lâ rajula tâli'an jabalan ou tâli'un jabalan.",
+    "Un mot coordonné par le wâw, sans un second lâ, « se juge comme l'épithète avec un intervalle » : nasb ou raf', sans composition, puisque le wâw se tient entre les deux : lâ rajula wa-mra'atan ou wa-mra'atun. Un vers a fa-lâ aba wa-bnan mithlu Marwâna wa-bnihi « il n'y a pas de père et de fils tels que Marwân et son fils ».",
+    "Avec la hamza de l'interrogation, lâ garde ce qu'il a : a-lâ rajula hâdirun « n'y a-t-il aucun homme présent ? » ; a-lâ r'iwâ'a li-man wallat shabîbatuhu « n'y a-t-il pas de retour sur soi pour celui dont la jeunesse s'en est allée ? », dit un vers. Quand a-lâ exprime un souhait, les grammairiens divergent sur le point de savoir s'il garde tout.",
+    "« Très répandue dans ce chapitre est la suppression du prédicat, quand ce qui est visé est clair sans lui » : qâlû lâ dayra « ils dirent : aucun mal » (al-Shu'arâ' 26:50), c'est-à-dire 'alaynâ « pour nous ». Dans lâ ilâha illâ llâhu « il n'y a de dieu que Dieu », le prédicat est supprimé aussi. Quand rien ne le montre, il doit être dit."
+   ],
+   "terms": [
+    "l'épithète, qui suit le nom",
+    "aller selon la position, non selon la forme",
+    "coordonner un mot par une particule comme le wâw",
+    "supprimer le prédicat"
+   ],
+   "examples": [
+    "à côté du nom et simple : trois voyelles",
+    "un intervalle entre les deux : nasb ou raf'",
+    "coordonné sans un second lâ : nasb",
+    "avec la hamza de l'interrogation",
+    "le prédicat supprimé (al-Shu'arâ' 26:50)"
+   ],
+   "text": [
+    "Une épithète simple qui suit un nom fixe, / donne-lui une fatha, ou mets-la au nasb, ou au raf', et tu fais juste.\nCelle qui ne suit pas aussitôt, ou n'est pas simple, / ne la compose pas ; mets-la au nasb, ou vise le raf'.\nLe mot coordonné, si lâ n'est pas répété, juge-le / selon ce qui appartient à l'épithète avec un intervalle.\nDonne à lâ, avec la hamza d'une interrogation, / ce qu'il mérite sans l'interrogation.\nTrès répandue dans ce chapitre est la suppression du prédicat, / quand ce qui est visé est clair malgré sa suppression."
+   ],
+   "tasks": [
+    {
+     "prompt": "Donnez toutes les voyelles justes pour karîm : lâ rajula karîm… hâdirun ; lâ rajula hâdirun karîm… ; lâ ghulâma rajulin karîm… hâdirun.",
+     "answer": "Dans le premier : karîma, karîman, karîmun. Dans le deuxième : karîman, karîmun, car il y a un intervalle. Dans le troisième : karîman, karîmun ; le nom est mudâf, non fixe, et rien ne peut donc être composé avec lui."
+    },
+    {
+     "prompt": "Pourquoi un mot coordonné ne peut-il pas être fixé sur la fatha sans un second lâ ?",
+     "answer": "Le wâw se tient entre lui et le nom, et des mots entre lesquels se tient quelque chose ne se composent pas en un seul. Avec un second lâ, il est composé avec ce lâ : wa-lâ mra'ata."
+    },
+    {
+     "prompt": "Qu'est-ce qui est sous-entendu dans lâ ilâha illâ llâhu ?",
+     "answer": "Le prédicat, comme haqqun « vrai » ou mawjûdun « existant ». Allâhu, après illâ, est au raf', disent la plupart, comme permutatif de la position de lâ avec son nom."
+    }
+   ],
+   "diagram": {
+    "caption": "Ce qui suit le nom fixe de lâ (v. 201–203)",
+    "labels": {
+     "What": "Quoi",
+     "Fixed": "Fixe",
+     "Naṣb": "Nasb",
+     "Rafʿ": "Raf'",
+     "single description, next to it": "épithète simple, à côté de lui",
+     "yes": "oui",
+     "description after a gap": "épithète après un intervalle",
+     "no": "non",
+     "description not single": "épithète non simple",
+     "joined, lā not repeated": "coordonné, lâ non répété"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Une épithète simple à côté du nom fixe peut prendre…",
+     "options": [
+      "la fatha seulement",
+      "deux voyelles",
+      "le jarr",
+      "trois : la fatha, le nasb ou le raf'"
+     ],
+     "explanation": "Fa-ftah awi nsiban awi rfa'."
+    },
+    {
+     "prompt": "Dans lâ rajula fîhâ karîm…, est fautif…",
+     "options": [
+      "karîma",
+      "karîman",
+      "karîmun",
+      "aucun"
+     ],
+     "explanation": "Ghayra mâ yalî … lâ tabni."
+    },
+    {
+     "prompt": "Karîmun, dans lâ rajula karîmun, va selon…",
+     "options": [
+      "la forme de rajula",
+      "la position de lâ avec son nom",
+      "un kâna supprimé",
+      "le prédicat"
+     ],
+     "explanation": "La position d'un sujet."
+    },
+    {
+     "prompt": "Dans lâ rajula wa-mra'a…, le mot coordonné peut être…",
+     "options": [
+      "fixe",
+      "au jarr",
+      "au nasb ou au raf'",
+      "au nasb seulement"
+     ],
+     "explanation": "Bi-mâ li-l-na'ti dhî l-fasli ntamâ."
+    },
+    {
+     "prompt": "Avec la hamza de l'interrogation, lâ…",
+     "options": [
+      "perd sa rection",
+      "garde ce qu'il a",
+      "agit comme laysa seulement",
+      "a besoin d'un second lâ"
+     ],
+     "explanation": "Mâ tastahiqqu dûna l-istifhâmi."
+    },
+    {
+     "prompt": "Dans qâlû lâ dayra, ce qui est supprimé est…",
+     "options": [
+      "le nom",
+      "lâ",
+      "le verbe",
+      "le prédicat"
+     ],
+     "explanation": "Lâ dayra 'alaynâ."
+    },
+    {
+     "prompt": "Le prédicat de lâ peut être supprimé quand…",
+     "options": [
+      "ce qui est visé est clair",
+      "le nom est mudâf",
+      "lâ est répété",
+      "il y a une épithète"
+     ],
+     "explanation": "Idhâ l-murâdu ma' suqûtihi zahar."
+    }
+   ]
+  },
+  "64": {
+   "title": "Zanna et ses sœurs",
+   "body": [
+    "Le troisième groupe d'abrogateurs est fait de verbes entiers : ils ont un agent, et après lui, ils mettent au nasb et le sujet et le prédicat, comme deux compléments d'objet : zanantu Zaydan karîman « j'ai pensé que Zayd était noble ». Ils sont de deux sortes.",
+    "Les verbes du cœur (af'âl al-qulûb) disent à quel point on est sûr que le prédicat appartient au sujet. Certains sont pour la certitude : ra'â, 'alima, wajada, darâ et l'impératif ta'allam « sache ! » : fa-in 'alimtumûhunna mu'minâtin « et si vous les savez croyantes » (al-Mumtahana 60:10). Certains sont pour ce qui est plus probable : khâla, zanna, hasiba, za'ama, 'adda, hajâ, ja'ala et l'impératif hab « suppose ! » : lâ tahsabûhu sharran lakum « ne pensez pas que ce soit un mal pour vous » (al-Nûr 24:11).",
+    "La frontière n'est pas nette : ra'â et zanna servent pour les deux. Dans un même verset, innahum yarawnahu ba'îdan wa-narâhu qarîban « ils le voient lointain, et Nous le voyons proche » (al-Ma'ârij 70:6–7), le premier est leur opinion et le second un savoir.",
+    "La plupart d'entre eux ont aussi un autre sens, et alors d'autres compléments d'objet ; le poète marque donc ja'ala : « celui qui est comme i'taqada », croire : wa-ja'alû l-malâ'ikata lladhîna hum 'ibâdu l-rahmâni inâthan « et ils tinrent les anges, qui sont les serviteurs du Miséricordieux, pour des femelles » (al-Zukhruf 43:19).",
+    "La seconde sorte, ce sont les verbes de transformation (af'âl al-tasyîr), « ceux qui sont comme sayyara », faire d'une chose une autre : sayyara, ja'ala en ce sens, ittakhadha, taraka, radda : wa-ttakhadha llâhu Ibrâhîma khalîlan « et Dieu prit Ibrâhîm pour ami » (al-Nisâ' 4:125)."
+   ],
+   "terms": [
+    "les verbes du cœur : savoir et penser",
+    "les verbes de certitude",
+    "les verbes de ce qui est plus probable",
+    "les verbes qui font d'une chose une autre",
+    "les deux parties d'une phrase nominale : le sujet et le prédicat"
+   ],
+   "examples": [
+    "la certitude (al-Mumtahana 60:10)",
+    "ce qui est plus probable (al-Nûr 24:11)",
+    "ra'â dans les deux sens (al-Ma'ârij 70:6–7)",
+    "la transformation (al-Nisâ' 4:125)"
+   ],
+   "text": [
+    "Mets au nasb, par un verbe du cœur, les deux parties d'un début : / je veux dire ra'â, khâla, 'alimtu, wajada,\nzanna, hasibtu et za'amtu, avec 'adda, / hajâ, darâ, et le ja'ala qui est comme i'taqada « croire »,\net hab et ta'allam ; et par ceux qui sont comme sayyara, / mets aussi au nasb un sujet et un prédicat."
+   ],
+   "tasks": [
+    {
+     "prompt": "Mettez hasibtu, puis 'alimtu, devant : Zaydun karîmun ; al-Zaydâni karîmâni ; abûka karîmun.",
+     "answer": "Hasibtu Zaydan karîman ; hasibtu l-Zaydayni karîmayni ; hasibtu abâka karîman ; et de même avec 'alimtu."
+    },
+    {
+     "prompt": "Mettez côte à côte ce que kâna, inna et zanna font de Zaydun karîmun.",
+     "answer": "Kâna Zaydun karîman ; inna Zaydan karîmun ; zanantu Zaydan karîman. Kâna change le second, inna le premier, zanna les deux."
+    },
+    {
+     "prompt": "Quels sont le premier et le second complément d'objet de ittakhadha dans al-Nisâ' 4:125, et quelle phrase étaient-ils ?",
+     "answer": "Ibrâhîma et khalîlan ; la phrase est Ibrâhîmu khalîlun. Le verbe dit que de l'un on a fait l'autre."
+    }
+   ],
+   "diagram": {
+    "caption": "Les verbes à deux compléments d'objet (v. 206–208)",
+    "labels": {
+     "Ẓanna and its sisters": "Zanna et ses sœurs",
+     "of the heart": "du cœur",
+     "certainty": "la certitude",
+     "what is likelier": "ce qui est plus probable",
+     "command only": "impératif seulement",
+     "of turning": "de transformation",
+     "ṣayyara, jaʿala": "sayyara, ja'ala",
+     "ittakhadha": "ittakhadha"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Zanna met au nasb…",
+     "options": [
+      "le sujet seulement",
+      "le prédicat seulement",
+      "le sujet et le prédicat",
+      "son agent"
+     ],
+     "explanation": "Juz'ayi btidâ : les deux parties."
+    },
+    {
+     "prompt": "Lequel est un verbe de certitude ?",
+     "options": [
+      "'alima",
+      "za'ama",
+      "hajâ",
+      "khâla"
+     ],
+     "explanation": "Avec ra'â, wajada, darâ et ta'allam."
+    },
+    {
+     "prompt": "Lequel n'est qu'un impératif ?",
+     "options": [
+      "hasiba",
+      "hab",
+      "ra'â",
+      "'adda"
+     ],
+     "explanation": "Hab « suppose ! », et ta'allam « sache ! »."
+    },
+    {
+     "prompt": "Ja'ala « comme i'taqada » signifie…",
+     "options": [
+      "commencer",
+      "créer",
+      "transformer en",
+      "croire"
+     ],
+     "explanation": "Al-ladh ka-'taqad."
+    },
+    {
+     "prompt": "Ittakhadha llâhu Ibrâhîma khalîlan montre un verbe…",
+     "options": [
+      "du cœur",
+      "de transformation",
+      "d'approche",
+      "de certitude"
+     ],
+     "explanation": "Wa-llatî ka-sayyarâ."
+    },
+    {
+     "prompt": "Dans lâ tahsabûhu sharran, sharran est…",
+     "options": [
+      "le second complément d'objet",
+      "un hâl",
+      "le premier complément d'objet",
+      "un tamyîz"
+     ],
+     "explanation": "C'était le prédicat : huwa sharrun."
+    },
+    {
+     "prompt": "En quoi zanna et ses sœurs diffèrent-elles de kâna ?",
+     "options": [
+      "elles ne viennent qu'au passé",
+      "elles ne mettent rien au nasb",
+      "ce sont des particules",
+      "elles ont un agent, et les deux mots au nasb"
+     ],
+     "explanation": "Kâna laisse le sujet au raf'."
+    }
+   ]
+  },
+  "65": {
+   "title": "L'annulation et la suspension",
+   "body": [
+    "Deux choses peuvent arriver aux verbes du cœur : leur rection peut être annulée, ou suspendue. Le poète réserve les deux à « ce qui vient avant hab » dans la liste, de ra'â à ja'ala ; la suspension se trouve aussi avec quelques autres verbes, comme ceux de regarder et de demander. Hab et ta'allam restent en dehors, puisqu'ils n'ont que l'impératif ; les verbes de transformation aussi. Ce qui se dit du passé vaut pour les autres formes : azunnu, zunna, zânn.",
+    "L'annulation (ilghâ') consiste à ôter la rection du verbe dans la forme et dans la position, parce qu'il occupe une place sans force : au milieu ou à la fin. Zaydun zanantu karîmun, Zaydun karîmun zanantu « Zayd est noble, je pense » : le sujet et le prédicat restent au raf', et le verbe est une remarque. Elle est permise, non obligatoire ; au milieu, régir et annuler sont à peu près égaux ; à la fin, annuler est meilleur.",
+    "« Pas au début » : quand le verbe se tient en premier, il doit régir. Si un vers semble annuler un verbe en tête, comme annî wajadtu milâku l-shîmati l-adabu « que j'ai trouvé que le fondement du caractère est la bonne éducation », on vise un pronom de l'affaire comme premier complément d'objet, wajadtuhu, ou un lâm de l'ibtidâ' devant le sujet, qui suspend le verbe. C'est l'avis des Basriens ; les Koufiens permettent qu'il y soit annulé.",
+    "La suspension (ta'lîq) consiste à ôter la rection dans la forme seulement, parce que quelque chose se tient après le verbe qui réclame la tête de sa phrase. Elle est obligatoire, et la phrase est en position de nasb. Ce qui suspend le verbe : le mâ de négation, la-qad 'alimta mâ hâ'ulâ'i yantiqûna « tu sais bien que ceux-ci ne parlent pas » (al-Anbiyâ' 21:65) ; in et lâ de négation, wa-tazunnûna in labithtum illâ qalîlan « et vous penserez n'être restés que peu » (al-Isrâ' 17:52) ; le lâm de l'ibtidâ', wa-la-qad 'alimû la-mani shtarâhu mâ lahu fî l-âkhirati min khalâqin « et ils savaient bien que celui qui l'achète n'a aucune part dans l'au-delà » (al-Baqara 2:102), et le lâm d'un serment.",
+    "Et l'interrogation, par une particule, par un nom ou par une idâfa à un tel nom : li-na'lama ayyu l-hizbayni ahsâ « afin que Nous sachions lequel des deux partis avait le mieux compté » (al-Kahf 18:12) : ayyu est au raf', un sujet, bien que na'lama se tienne devant lui. Que la position soit celle du nasb se montre quand on lui coordonne un mot : on peut dire 'alimtu la-Zaydun karîmun wa-'Amran karîman."
+   ],
+   "terms": [
+    "l'annulation : aucune rection, ni dans la forme ni dans la position, quand le verbe n'est pas en premier",
+    "la suspension : aucune rection dans la forme, mais dans la position, devant un mot qui réclame la tête",
+    "la position : l'i'râb qu'aurait une phrase si elle était un mot",
+    "le droit à la tête de la phrase"
+   ],
+   "examples": [
+    "annulé, au milieu",
+    "semble annulé en tête : on vise un pronom ou un lâm",
+    "suspendu par mâ (al-Anbiyâ' 21:65)",
+    "suspendu par le lâm (al-Baqara 2:102)",
+    "suspendu par une interrogation (al-Kahf 18:12)"
+   ],
+   "text": [
+    "Réserve à la suspension et à l'annulation ce / qui vient avant hab ; et hab est lié à l'impératif,\net de même ta'allam ; et à ce qui n'est pas le passé, parmi / les autres qu'eux deux, donne tout ce qui est connu de lui.",
+    "Permets l'annulation, pas au début, / et vise un pronom de l'affaire, ou un lâm d'ibtidâ',\ndans ce qui suggère l'annulation d'un verbe qui vient en premier ; / et la suspension est obligatoire devant la négation de mâ,\net in et lâ ; un lâm d'ibtidâ' ou de serment / est de même ; et l'interrogation : cela lui est imposé."
+   ],
+   "tasks": [
+    {
+     "prompt": "En action, annulé ou suspendu ? zanantu Zaydan karîman ; Zaydun karîmun zanantu ; 'alimtu la-Zaydun karîmun ; 'alimtu a-Zaydun 'indaka am 'Amrun.",
+     "answer": "En action ; annulé, à la fin ; suspendu, par le lâm de l'ibtidâ' ; suspendu, par l'interrogation."
+    },
+    {
+     "prompt": "Comment analyse-t-on la phrase qui suit un verbe suspendu ?",
+     "answer": "Ses mots ont leur propre i'râb, comme sujet et prédicat ; la phrase entière est en position de nasb, remplissant la place des deux compléments d'objet."
+    },
+    {
+     "prompt": "Que font les Basriens de wajadtu milâku l-shîmati l-adabu ?",
+     "answer": "Ils ne laissent pas annuler un verbe en tête. Ou bien un pronom de l'affaire est le premier complément d'objet, wajadtuhu, et la phrase le second ; ou bien on vise un lâm de l'ibtidâ', la-milâku, qui suspend le verbe."
+    }
+   ],
+   "diagram": {
+    "caption": "L'annulation et la suspension (v. 209–213)",
+    "labels": {
+     "Point": "Point",
+     "Cancelling": "Annulation",
+     "Holding off": "Suspension",
+     "why": "pourquoi",
+     "the verb is not first": "le verbe n'est pas en premier",
+     "a word that claims the head": "un mot qui réclame la tête",
+     "the form": "la forme",
+     "no work": "aucune rection",
+     "the place": "la position",
+     "naṣb": "nasb",
+     "how binding": "degré d'obligation",
+     "allowed": "permise",
+     "required": "obligatoire",
+     "example": "exemple"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "L'annulation ôte la rection…",
+     "options": [
+      "dans la forme seulement",
+      "dans la position seulement",
+      "dans la forme et dans la position",
+      "de l'agent"
+     ],
+     "explanation": "La suspension n'ôte que la forme."
+    },
+    {
+     "prompt": "Zaydun karîmun zanantu : le verbe est…",
+     "options": [
+      "annulé",
+      "suspendu",
+      "en action",
+      "additionnel"
+     ],
+     "explanation": "Il se tient à la fin."
+    },
+    {
+     "prompt": "Un verbe du cœur en tête de la phrase…",
+     "options": [
+      "doit être annulé",
+      "régit",
+      "est toujours suspendu",
+      "prend un seul complément d'objet"
+     ],
+     "explanation": "Lâ fî l-ibtidâ."
+    },
+    {
+     "prompt": "Lequel ne peut être ni annulé ni suspendu ?",
+     "options": [
+      "hasiba",
+      "khâla",
+      "ra'â",
+      "hab"
+     ],
+     "explanation": "Mâ min qabli hab."
+    },
+    {
+     "prompt": "Dans la-qad 'alimta mâ hâ'ulâ'i yantiqûna, le verbe est suspendu par…",
+     "options": [
+      "le lâm",
+      "mâ",
+      "hâ'ulâ'i",
+      "qad"
+     ],
+     "explanation": "Qabla nafyi mâ."
+    },
+    {
+     "prompt": "Pourquoi ayyu est-il au raf' dans li-na'lama ayyu l-hizbayni ahsâ ?",
+     "options": [
+      "c'est un agent",
+      "il est fixe",
+      "un mot interrogatif réclame la tête",
+      "c'est un relatif"
+     ],
+     "explanation": "Wa-l-istifhâmu dhâ lahu nhatam."
+    },
+    {
+     "prompt": "La suspension est…",
+     "options": [
+      "obligatoire",
+      "libre",
+      "rare",
+      "en vers seulement"
+     ],
+     "explanation": "Wa-ltuzima l-ta'lîqu."
+    }
+   ]
+  },
+  "66": {
+   "title": "Quand ils prennent un seul complément d'objet, et la suppression des compléments",
+   "body": [
+    "La rection dépend du sens. 'Alima prend deux compléments d'objet quand ce que l'on sait est un jugement, qu'une chose est ainsi. Quand il signifie 'arafa « connaître, avoir connaissance de », il en prend un : wa-llâhu akhrajakum min butûni ummahâtikum lâ ta'lamûna shay'an « Dieu vous a fait sortir du ventre de vos mères, alors que vous ne saviez rien » (al-Nahl 16:78). Zanna en prend un quand il signifie ittahama « soupçonner » : de là vient zanîn « soupçonné », dans la lecture wa-mâ huwa 'alâ l-ghaybi bi-zanînin « et il n'est pas soupçonné à propos de l'invisible » (al-Takwîr 81:24).",
+    "Le ra'â de l'œil prend lui aussi un seul complément d'objet : ra'aytu Zaydan. Mais à ra'â « du rêve », on donne ce qui appartient à 'alima « qui demande deux compléments, mentionné auparavant » : innî arânî a'siru khamran « je me vois pressant du vin » (Yûsuf 12:36) : le yâ' est le premier complément d'objet, la phrase a'siru khamran le second.",
+    "Peut-on supprimer des compléments d'objet ? Avec un indice, oui, les deux ou un seul. Les deux : ayna shurakâ'iya lladhîna kuntum taz'umûna « où sont Mes associés que vous prétendiez ? » (al-Qasas 28:62), c'est-à-dire taz'umûnahum shurakâ'î. Un seul : 'Antara dit fa-lâ tazunnî ghayrahu « ne pense donc pas autre chose que cela », avec le second complément d'objet, « être ainsi », sous-entendu.",
+    "« Mais ne permets pas ici, sans indice, la suppression de deux compléments ni d'un seul. » Un seul complément d'objet est la moitié d'une phrase, un sujet sans prédicat. Les deux ensemble, « j'ai pensé », n'apprennent rien à l'auditeur, car nul n'est sans pensées. Les commentateurs rapportent d'autres avis sur la suppression des deux."
+   ],
+   "terms": [
+    "la connaissance : connaître une chose, non qu'elle est ainsi",
+    "le soupçon",
+    "le ra'â du rêve",
+    "supprimer là où quelque chose montre ce qui est visé"
+   ],
+   "examples": [
+    "'alima au sens de 'arafa : un seul complément d'objet (al-Nahl 16:78)",
+    "le ra'â du rêve : deux (Yûsuf 12:36)",
+    "les deux supprimés, avec un indice (al-Qasas 28:62)",
+    "'Antara : le second supprimé"
+   ],
+   "text": [
+    "Au 'ilm « savoir » de la connaissance, et au zann « pensée » du soupçon, / revient d'atteindre un seul complément, obligatoirement.\nAu ra'â du rêve, attribue ce qui appartient à 'alima, / qui demande deux compléments, d'auparavant.\nNe permets pas ici, sans indice, / la suppression de deux compléments, ni d'un complément."
+   ],
+   "tasks": [
+    {
+     "prompt": "Un complément d'objet ou deux : 'alimtu l-mas'alata ; 'alimtu l-mas'alata sa'batan ; ra'aytu l-hilâla ; ra'aytu fî l-manâmi Zaydan dâhikan ?",
+     "answer": "Un : 'alimtu au sens de 'araftu, « je connais la question ». Deux : « je sais qu'elle est difficile ». Un : voir de ses yeux. Deux : la vision d'un rêve."
+    },
+    {
+     "prompt": "À la question « pensais-tu que quelqu'un était noble ? », quelqu'un répond zanantu Zaydan. Est-ce juste ?",
+     "answer": "Oui : la question montre le second complément d'objet, karîman ; il peut donc être supprimé. Sans une telle question, ce ne serait pas permis."
+    },
+    {
+     "prompt": "Rétablissez ce qui est supprimé dans le fa-lâ tazunnî ghayrahu de 'Antara.",
+     "answer": "Le second complément d'objet : fa-lâ tazunnî ghayrahu wâqi'an, « ne pense pas qu'autre chose ait lieu »."
+    }
+   ],
+   "diagram": {
+    "caption": "Un complément d'objet ou deux (v. 214–215)",
+    "labels": {
+     "Verb": "Verbe",
+     "Meaning": "Sens",
+     "Objects": "Compléments",
+     "know that a thing is so": "savoir qu'une chose est ainsi",
+     "two": "deux",
+     "be acquainted with": "connaître",
+     "one": "un",
+     "think": "penser",
+     "suspect": "soupçonner",
+     "judge, or see in a dream": "juger, ou voir en rêve",
+     "see with the eye": "voir de ses yeux"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "'Alima prend un seul complément d'objet quand il signifie…",
+     "options": [
+      "penser",
+      "connaître",
+      "rêver",
+      "transformer en"
+     ],
+     "explanation": "Li-'ilmi 'irfânin."
+    },
+    {
+     "prompt": "Zanna avec un seul complément d'objet signifie…",
+     "options": [
+      "être certain",
+      "espérer",
+      "oublier",
+      "soupçonner"
+     ],
+     "explanation": "Wa-zanni tuhamah."
+    },
+    {
+     "prompt": "Le ra'â du rêve prend…",
+     "options": [
+      "deux compléments d'objet",
+      "un seul complément d'objet",
+      "aucun complément d'objet",
+      "trois compléments d'objet"
+     ],
+     "explanation": "Mâ li-'alimâ tâliba maf'ûlayni."
+    },
+    {
+     "prompt": "Dans innî arânî a'siru khamran, le second complément d'objet est…",
+     "options": [
+      "khamran",
+      "le yâ'",
+      "la phrase a'siru khamran",
+      "un mot supprimé"
+     ],
+     "explanation": "Le premier est le yâ'."
+    },
+    {
+     "prompt": "Dans alladhîna kuntum taz'umûna, sont supprimés…",
+     "options": [
+      "l'agent",
+      "les deux compléments d'objet",
+      "le premier complément d'objet seulement",
+      "rien"
+     ],
+     "explanation": "Taz'umûnahum shurakâ'î."
+    },
+    {
+     "prompt": "L'un des deux compléments d'objet de zanna peut être supprimé…",
+     "options": [
+      "toujours",
+      "jamais",
+      "en vers seulement",
+      "quand il y a un indice"
+     ],
+     "explanation": "Wa-lâ tujiz hunâ bilâ dalîli."
+    },
+    {
+     "prompt": "Pourquoi l'un des deux compléments d'objet de zanna ne peut-il pas être supprimé sans indice ?",
+     "options": [
+      "les deux sont sujet et prédicat",
+      "le verbe est faible",
+      "c'est un pronom",
+      "l'agent est caché"
+     ],
+     "explanation": "Un seul est la moitié d'une phrase."
+    }
+   ]
+  },
+  "67": {
+   "title": "Le verbe « dire » au sens de penser",
+   "body": [
+    "Après un verbe de dire, une phrase est rapportée telle qu'elle a été dite, et ses mots gardent leur i'râb : qultu Zaydun karîmun « j'ai dit : Zayd est noble ». La phrase dans son ensemble est en position de nasb. Mais dire peut aussi signifier penser, et alors il peut agir comme le fait zanna, avec deux mots au nasb.",
+    "Pour la plupart des Arabes, cela demande quatre choses. Deux sont dans le mot que donne le vers, « comme tazunnu, traite taqûlu » : c'est un mudâri', et il est à la deuxième personne. Les deux autres sont dites explicitement : il suit une interrogation, et il n'est pas séparé de l'interrogation : a-taqûlu Zaydan karîman « dis-tu Zayd noble ? », c'est-à-dire : le penses-tu tel ? Un vers de rajaz a matâ taqûlu l-qulusa l-rawâsimâ yahmilna Umma Qâsimin wa-Qâsimâ « quand penses-tu que les jeunes chamelles au trot porteront Umm Qâsim et Qâsim ? ».",
+    "Il peut être séparé de l'interrogation par un adverbe, par « ce qui est comme un adverbe », un jârr avec son majrûr, ou par « une chose régie » par le verbe : a-'indaka taqûlu Zaydan jâlisan « penses-tu que Zayd est assis chez toi ? » ; a-juhhâlan taqûlu Banî Lu'ayyin « penses-tu que les fils de Lu'ayy sont ignorants ? », d'al-Kumayt, où le second complément d'objet se tient entre les deux. Si autre chose s'interpose, les mots sont rapportés au raf' : a-anta taqûlu Zaydun karîmun.",
+    "Même quand les quatre sont réunies, la rection est permise, non obligatoire : on peut encore rapporter les mots au raf'. La tribu de Sulaym n'a pas de conditions : chez elle, dire est comme penser « sans condition » : qul dhâ mushfiqan « dis celui-ci bienveillant »."
+   ],
+   "terms": [
+    "rapporter : répéter les paroles telles qu'elles ont été dites",
+    "le mudâri' de la deuxième personne : taqûlu",
+    "le mot par lequel on interroge",
+    "la tribu qui laisse dire agir comme penser sous toutes ses formes"
+   ],
+   "examples": [
+    "les quatre conditions : nasb",
+    "un vers de rajaz : al-qulusa au nasb",
+    "séparé par un adverbe : permis",
+    "séparé par le second complément d'objet : permis",
+    "Sulaym : un impératif aussi"
+   ],
+   "text": [
+    "Comme tazunnu, traite taqûlu, s'il vient aussitôt après / un mot par lequel on interroge, et n'en est pas séparé\npar autre chose qu'un adverbe, ou ce qui est comme un adverbe, ou une chose régie ; / et si tu les sépares par l'un de ceux-ci, on le supporte.\nDire a été traité comme penser, sans condition, / chez Sulaym, comme qul dhâ mushfiqâ « dis celui-ci bienveillant »."
+   ],
+   "tasks": [
+    {
+     "prompt": "Nasb, raf' ou les deux, pour la plupart des Arabes : a-taqûlu Zayd… karîm… ; qultu Zayd… karîm… ; a-fî l-dâri taqûlu Zayd… jâlis… ; a-huwa yaqûlu Zayd… karîm… ?",
+     "answer": "Les deux dans le premier et le troisième. Le raf' seulement dans le deuxième, un passé, et dans le quatrième, qui n'est pas de la deuxième personne."
+    },
+    {
+     "prompt": "Donnez l'i'râb de a-taqûlu Zaydan karîman et de qultu Zaydun karîmun.",
+     "answer": "Dans le premier, Zaydan est le premier complément d'objet et karîman le second. Dans le second, Zaydun est un sujet et karîmun son prédicat, et la phrase rapportée est en position de nasb, le complément d'objet de qultu."
+    },
+    {
+     "prompt": "De qui qul dhâ mushfiqan est-il le parler, et que diraient les autres ?",
+     "answer": "De Sulaym. Les autres rapportent les paroles : qul dhâ mushfiqun."
+    }
+   ],
+   "diagram": {
+    "caption": "Quand dire agit comme penser (v. 217–219)",
+    "labels": {
+     "Condition": "Condition",
+     "Met": "Remplie",
+     "Not met": "Non remplie",
+     "muḍāriʿ": "mudâri'",
+     "second person": "deuxième personne",
+     "yaqūlu": "yaqûlu",
+     "after a question": "après une interrogation",
+     "parted by nothing but an adverb, its like or a governed word": "séparé par rien d'autre qu'un adverbe, son semblable ou un mot régi"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Après un verbe de dire, une phrase est, par règle…",
+     "options": [
+      "rapportée telle qu'elle a été dite",
+      "au nasb, dans ses deux parties",
+      "au jarr",
+      "supprimée"
+     ],
+     "explanation": "Al-hikâya."
+    },
+    {
+     "prompt": "Quelle forme peut agir comme zanna, pour la plupart des Arabes ?",
+     "options": [
+      "qâla",
+      "yaqûlu",
+      "taqûlu",
+      "qul"
+     ],
+     "explanation": "Le mudâri' de la deuxième personne."
+    },
+    {
+     "prompt": "Devant taqûlu, pour qu'il agisse comme zanna, il doit y avoir…",
+     "options": [
+      "une négation",
+      "une interrogation",
+      "un serment",
+      "qad"
+     ],
+     "explanation": "In waliya mustafhaman bihi."
+    },
+    {
+     "prompt": "Qu'est-ce qui peut se tenir entre l'interrogation et taqûlu ?",
+     "options": [
+      "le pronom anta",
+      "un mot supprimé seulement",
+      "rien du tout",
+      "un adverbe"
+     ],
+     "explanation": "Bi-ghayri zarfin aw ka-zarfin aw 'amal."
+    },
+    {
+     "prompt": "A-anta taqûlu Zaydun karîmun a le raf' parce que…",
+     "options": [
+      "anta sépare le verbe de l'interrogation",
+      "Zayd est défini",
+      "le verbe est au passé",
+      "c'est le parler de Sulaym"
+     ],
+     "explanation": "Anta n'est ni un adverbe ni régi par le verbe."
+    },
+    {
+     "prompt": "Quand toutes ses conditions sont réunies, le nasb après taqûlu est…",
+     "options": [
+      "obligatoire",
+      "permis",
+      "interdit",
+      "rare chez Sulaym"
+     ],
+     "explanation": "On peut encore rapporter les paroles."
+    },
+    {
+     "prompt": "Qui traite dire comme penser, sans condition ?",
+     "options": [
+      "Tamîm",
+      "Hudhayl",
+      "Tayyi'",
+      "Sulaym"
+     ],
+     "explanation": "'Inda Sulaymin."
+    }
+   ]
+  },
+  "68": {
+   "title": "A'lama et arâ : les verbes à trois compléments d'objet",
+   "body": [
+    "La hamza placée devant un verbe ajoute un complément d'objet : celui qui était l'agent devient celui sur qui l'action porte. Ra'â et 'alima ont deux compléments d'objet ; quand ils deviennent arâ « fit voir » et a'lama « fit savoir », ils en ont donc trois : a'lamtu Zaydan 'Amran karîman « j'ai fait savoir à Zayd que 'Amr est noble » : ka-dhâlika yurîhimu llâhu a'mâlahum hasarâtin 'alayhim « ainsi Dieu leur fera voir leurs actes comme des regrets pesant sur eux » (al-Baqara 2:167), hum, a'mâlahum et hasarâtin.",
+    "Le deuxième et le troisième sont les anciens sujet et prédicat. Donc « ce qui appartient aux deux compléments de 'alimtu est établi aussi pour le deuxième et le troisième » : ils peuvent être supprimés avec un indice, et le verbe peut être annulé ou suspendu devant eux. Le premier n'a jamais fait partie de cette phrase ; il était l'agent de 'alima.",
+    "Si ra'â et 'alima n'atteignent qu'un seul complément d'objet, le ra'â de l'œil et le 'alima de la connaissance, alors, avec la hamza, ils en atteignent deux : arâ Zaydan al-hilâla « il montra à Zayd la nouvelle lune » ; min ba'di mâ arâkum mâ tuhibbûna « après qu'Il vous eut montré ce que vous aimez » (Âl 'Imrân 3:152).",
+    "Le second de ces deux est « comme le second des deux de kasâ », vêtir : kasâ Zaydan jubbatan. Ils n'ont jamais été sujet et prédicat, car Zayd n'est pas un manteau ; et de même pour Zayd et la nouvelle lune. On peut donc supprimer l'un ou l'autre ou les deux sans indice, et il n'y a pas d'annulation. « Il le prend pour modèle dans toute règle. » Les commentateurs exceptent la suspension, qui se rencontre : arinî kayfa tuhyî l-mawtâ « montre-moi comment Tu donnes la vie aux morts » (al-Baqara 2:260).",
+    "Cinq autres verbes vont comme le premier arâ, avec trois compléments d'objet : nabba'a, akhbara, haddatha, anba'a et khabbara, tous « informer ». Al-Nâbigha dit nubbi'tu Zur'ata wa-l-safâhatu ka-smihâ yuhdî ilayya gharâ'iba l-ash'âri « on m'informe que Zur'a, et la sottise est comme son nom, m'envoie des vers étranges ». Le tâ', au raf' comme substitut de l'agent, était le premier complément d'objet ; Zur'ata est le deuxième, la phrase yuhdî le troisième. L'agent et son substitut sont les chapitres suivants du poème."
+   ],
+   "terms": [
+    "la hamza qui fait de l'agent un complément d'objet, et en ajoute donc un",
+    "le verbe qui atteint trois compléments d'objet",
+    "la catégorie de kasâ : deux compléments d'objet qui n'étaient pas sujet et prédicat",
+    "prendre pour modèle"
+   ],
+   "examples": [
+    "trois compléments d'objet",
+    "trois compléments d'objet (al-Baqara 2:167)",
+    "deux compléments d'objet : le ra'â de l'œil (Âl 'Imrân 3:152)",
+    "suspendu par une interrogation (al-Baqara 2:260)",
+    "al-Nâbigha : nabba'a, au passif"
+   ],
+   "text": [
+    "À trois compléments, ra'â et 'alima, / ils les ont fait passer, quand ils deviennent arâ et a'lama ;\net ce qui appartient aux deux compléments de 'alimtu, dans tous les cas, / est établi aussi pour le deuxième et le troisième.\nS'ils atteignent un seul complément, sans / hamza, alors, par elle, ils arrivent à deux ;\net le second de ces deux est comme le second des deux de kasâ « vêtir », / et il le prend pour modèle dans toute règle.\nComme le premier arâ sont nabba'a, akhbara, / haddatha, anba'a, et de même khabbara."
+   ],
+   "tasks": [
+    {
+     "prompt": "Ajoutez la hamza et un complément d'objet de plus : 'alima Zaydun 'Amran karîman ; ra'â Zaydun al-hilâla.",
+     "answer": "A'lamtu Zaydan 'Amran karîman : trois. Araytu Zaydan al-hilâla : deux."
+    },
+    {
+     "prompt": "Nommez les trois compléments d'objet dans ka-dhâlika yurîhimu llâhu a'mâlahum hasarâtin 'alayhim, et la phrase qui est derrière les deux derniers.",
+     "answer": "Hum, a'mâlahum, hasarâtin. La phrase est a'mâluhum hasarâtun 'alayhim « leurs actes sont des regrets pesant sur eux »."
+    },
+    {
+     "prompt": "Pourquoi peut-on dire a'lamtu Zaydan et s'arrêter là, quand a'lama vient du 'alima de la connaissance ?",
+     "answer": "Parce que ses deux compléments d'objet sont comme ceux de kasâ : ils n'ont jamais été sujet et prédicat ; en supprimer un ne laisse donc pas la moitié d'une phrase."
+    }
+   ],
+   "diagram": {
+    "caption": "La hamza et le nombre des compléments d'objet (v. 220–223)",
+    "labels": {
+     "Without the hamza": "Sans la hamza",
+     "Objects": "Compléments",
+     "With it": "Avec elle",
+     "عَلِمَ, that it is so": "عَلِمَ, savoir que c'est ainsi",
+     "two": "deux",
+     "three": "trois",
+     "رَأَى, judge": "رَأَى, juger",
+     "عَلِمَ, be acquainted": "عَلِمَ, connaître",
+     "one": "un",
+     "رَأَى, with the eye": "رَأَى, de ses yeux"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "La hamza de a'lama…",
+     "options": [
+      "ôte un complément d'objet",
+      "pose une question",
+      "ajoute un complément d'objet",
+      "fait du verbe un passé"
+     ],
+     "explanation": "'Alima à deux devient a'lama à trois."
+    },
+    {
+     "prompt": "Dans a'lamtu Zaydan 'Amran karîman, Zayd est…",
+     "options": [
+      "celui que l'on informe",
+      "celui qui est noble",
+      "l'agent",
+      "un hâl"
+     ],
+     "explanation": "Il était l'agent de 'alima."
+    },
+    {
+     "prompt": "Les règles des deux compléments d'objet de 'alima valent pour…",
+     "options": [
+      "le premier et le deuxième",
+      "le deuxième et le troisième",
+      "le premier seulement",
+      "les trois"
+     ],
+     "explanation": "Li-l-thâni wa-l-thâlithi aydan huqqiqâ."
+    },
+    {
+     "prompt": "Arâ, tiré du ra'â de l'œil, prend…",
+     "options": [
+      "un seul complément d'objet",
+      "trois compléments d'objet",
+      "aucun complément d'objet",
+      "deux compléments d'objet"
+     ],
+     "explanation": "Fa-li-thnayni bihi tawassalâ."
+    },
+    {
+     "prompt": "Le second complément d'objet de kasâ…",
+     "options": [
+      "était un prédicat",
+      "n'était pas un prédicat",
+      "est un hâl",
+      "ne peut jamais être supprimé"
+     ],
+     "explanation": "Zayd n'est pas un manteau."
+    },
+    {
+     "prompt": "Quel verbe va avec le arâ qui prend trois compléments d'objet ?",
+     "options": [
+      "khabbara",
+      "kasâ",
+      "zanna",
+      "kâda"
+     ],
+     "explanation": "Avec nabba'a, akhbara, haddatha et anba'a."
+    },
+    {
+     "prompt": "Dans nubbi'tu Zur'ata … yuhdî, le troisième complément d'objet est…",
+     "options": [
+      "Zur'ata",
+      "le tâ'",
+      "la phrase yuhdî",
+      "gharâ'iba"
+     ],
+     "explanation": "Le tâ' était le premier, Zur'ata le deuxième."
+    }
+   ]
   }
  }
 }
