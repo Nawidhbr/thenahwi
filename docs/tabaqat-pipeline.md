@@ -113,7 +113,7 @@ The rules of the first book hold, with these differences:
 - **Order and pages:** `order: "generation"` (the book's own order, teacher to pupil; the overview says "By
   generation"); the book's page lists the entries by century of death, as the Nuzha's. The entry pages are built as the
   Bughya's (`entryLanguages: "en"`): in English, in Arabic (the print alone) and in each language an entry is translated
-  into; until then the other languages link to the English entry. On the site the books stand in the order of their
+  into, which is every language since 27 December 2026. On the site the books stand in the order of their
   authors' dates (`BOOK_ORDER` in `lib/tabaqat.ts`): al-Sīrāfī, the Nuzha, the Bughya.
 - **Who did it:** a lead (format, pages, merge, docs) and four chunk workers by print page (13–36, 37–60, 61–84,
   85–109), each following its last entry onto the next pages, in `packages/content/staging/akhbar/` (gitignored, as
@@ -126,6 +126,10 @@ The rules of the first book hold, with these differences:
   "77" }`): the reader sees a short note where it falls (`kb.tabaqat.gap`, `TabaqatParagraphs`), and the entry's notes
   say what is lost.
 
+- **Second reading and translations:** two readers then compared the whole Arabic and English with the scan again (120
+  corrections, 64 of them in the Arabic), and the translations into nl, ur, fa, tr, id, ru and fr
+  (`i18n/<code>/tabaqat/akhbar.json`) were brought in line with them before anything went live.
+
 **Open (27 December 2026):**
 
 - **P. 77 of the print** (in al-Māzinī's entry: the end of his audience with the caliph al-Wāthiq and the opening of
@@ -133,8 +137,6 @@ The rules of the first book hold, with these differences:
   `AAlexandrina-110562` alike). It must be transcribed from another copy of Krenkow's print (Columbia's in Arabic
   Collections Online, https://hdl.handle.net/2333.1/1ns1rrt0, whose viewer was down for maintenance on 27 December),
   then the `gaps` line removed from `mazini` and its notes corrected.
-- The translations into nl, ur, fa, tr, id, ru and fr (entries, preface, closing and our introduction), delivered in
-  `staging/akhbar/i18n/<code>.json` and merged into `i18n/<code>/tabaqat/akhbar.json` by the coordinator.
 - A scholar page for Abū Dhakwān (al-Qāsim ibn Ismāʿīl) and for Mabramān, should the owner want them.
 
 # Translating the ṭabaqāt (from 6 December 2026)

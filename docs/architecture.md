@@ -46,7 +46,7 @@ The site never reads the content JSON files directly: `npm run validate -w @nahw
   about 2,200 pages) are built in English, in Arabic (the print alone) and in each language an entry is translated
   into, which since 13 December 2026 is every language (`pageIn` in `i18n/index.ts`; the language menu leads elsewhere
   through `englishOnlyFallback` where a page is missing). Al-Sīrāfī's Akhbār (`/<locale>/tabaqat/akhbar/<id>/`, 27
-  entries) follows the same rule (`entryLanguages: "en"`) until its entries are translated.
+  entries) follows the same rule (`entryLanguages: "en"`), and is in every language since 27 December 2026.
   Moved pages keep their old addresses as permanent redirects in `vercel.json` (the Nuzha's entries moved from
   `/tabaqat/<id>/` to `/tabaqat/nuzhat/<id>/` on 27 November 2026; the rule's lookahead leaves out each book's own
   address, `nuzhat/`, `bughya/` and `akhbar/`).
