@@ -19,9 +19,9 @@ by itself. A primer's `subject` must match its lane (checked by the validation).
 
 | Path | 0 · introduction (all paths) | 1 · beginner | 2 · intermediate | 3 · advanced |
 | --- | --- | --- | --- | --- |
-| Indian | `mabadi` | ṣarf: Mīzān al-ṣarf (`mizan`) · naḥw: Naḥw-i Mīr (`nahwmir`), al-ʿAwāmil al-miʾa (`awamilmia`) | naḥw: Hidāyat al-naḥw (`hidaya`) | ṣarf: al-Shāfiya (`shafiya`, in stages) · naḥw: al-Kāfiya (`kafiya`), Sharḥ Jāmī (`jami`, in stages) |
+| Indian | `mabadi` | ṣarf: Mīzān al-ṣarf (`mizan`) · naḥw: Naḥw-i Mīr (`nahwmir`), al-ʿAwāmil al-miʾa (`awamilmia`) | naḥw: Hidāyat al-naḥw (`hidaya`) | ṣarf: al-Shāfiya (`shafiya`) · naḥw: al-Kāfiya (`kafiya`), Sharḥ Jāmī (`jami`, in stages) |
 | Ottoman | `mabadi` | ṣarf: al-Amthila (`amthila`), Bināʾ al-afʿāl (`bina`), al-Maqṣūd (`maqsud`) | ṣarf: al-ʿIzzī (`izzi`), Marāḥ al-arwāḥ (`marah`) · naḥw: Birgivī's al-ʿAwāmil (`awamil`), Iẓhār al-asrār (`izhar`) | naḥw: al-Kāfiya (`kafiya`), Sharḥ Jāmī (`jami`, in stages) |
-| North-African | `mabadi` | naḥw: al-Ājurrūmiyya (`ajurrumiyya`) | ṣarf: al-ʿIzzī, Lāmiyyat al-afʿāl (`lamiyya`) · naḥw: Qaṭr al-nadā (`qatr`) | naḥw: the Alfiyya (`alfiyya`, in stages) |
+| North-African | `mabadi` | naḥw: al-Ājurrūmiyya (`ajurrumiyya`) | ṣarf: al-ʿIzzī, Lāmiyyat al-afʿāl (`lamiyya`) · naḥw: Qaṭr al-nadā (`qatr`) | naḥw: the Alfiyya (`alfiyya`) |
 
 The Ottoman path reads ṣarf first, as its madrasas did (the five books of the *ṣarf cümlesi* before naḥw: its naḥw
 lane begins on level 2); the North-African path begins with naḥw (al-Ājurrūmiyya). A book may stand on several paths
@@ -64,8 +64,8 @@ exercises (`tasks`) and a test. Each book's print, and how its text was checked,
 | `izhar` | Iẓhār al-asrār | nahw, intermediate | Constantinople 1302/1885 (Arabic; [scan](https://archive.org/details/20260623_20260623_1051)) | 172 | 52 |
 | `hidaya` | Hidāyat al-naḥw | nahw, intermediate | Kanpur 1300/1883 (Arabic; [scan](https://archive.org/details/AAlexandrina-092498)) | 287 | 72 |
 | `kafiya` | al-Kāfiya | nahw, advanced | Constantinople 1302/1885 (Arabic; [scan](https://archive.org/details/20260623_20260623_1051)) | 305 (the whole book, pp. 2–45) | 236 |
-| `alfiyya` | al-Alfiyya | nahw, advanced | Cairo 1896 (Arabic, verse; [scan](https://archive.org/details/hdhkitbmajmminmu00jazauoft)) | 36, vv. 1–71 (pp. 130–133) | 26 so far |
-| `shafiya` | al-Shāfiya | sarf, advanced | Cairo 1312/1894 (Arabic; [scan](https://archive.org/details/ldpd_14439762_000)) | 19 of the book's opening (pp. 2–3) | 17 so far |
+| `alfiyya` | al-Alfiyya | nahw, advanced | Cairo 1896 (Arabic, verse; [scan](https://archive.org/details/hdhkitbmajmminmu00jazauoft)) | 398, the whole poem, 1,002 verses (pp. 130–175) | 267 |
+| `shafiya` | al-Shāfiya | sarf, advanced | Cairo 1312/1894 (Arabic; [scan](https://archive.org/details/ldpd_14439762_000)) | 358 (the whole book, pp. 2–16) | 211 |
 | `jami` | Sharḥ Jāmī (al-Fawāʾid al-Ḍiyāʾiyya) | nahw, advanced | Ottoman print, no place named, 1303/1885–86 (Arabic; [scan](https://archive.org/details/molla-cami-kafiye-serhi)) | 64 quoted from pp. 2–19 (a selection) | 19 so far |
 
 How each text was transcribed and checked, and every doubtful reading for the teacher, is in
