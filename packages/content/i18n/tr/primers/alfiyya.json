@@ -3270,6 +3270,1479 @@
       "text": [
         "geri kalanında; zaruretle hafifletti / minni ve anni'yi geçmişlerden bazısı.\nLedünni'de ledüni azdır; / kadni ve katni'de hazf da bazen yeterli olur."
       ]
+    },
+    "27": {
+      "title": "Alem: isim, künye ve lakab",
+      "body": [
+        "Ma'rife isimlerin ikincisi alemdir (özel isim): adlandırdığını “kayıtsız olarak” belirleyen isim. Her ma'rife isim bir şeyi belirler, ama ötekilerin yardıma ihtiyacı vardır: zamire konuşan, konuşulan ya da daha önce anılmış biri, ism-i işarete bir işaret, ism-i mevsule sılası, el almış isme harf-i ta'rif gerekir. Alemin ise kendisi dışında hiçbir şeye ihtiyacı yoktur: Ca'fer deyin, kastedilen odur.",
+        "Beyitlerdeki sekiz örnek, adların ne kadar geniş bir alana ulaştığını göstermek için seçilmiştir. Ca'fer bir erkektir, Hırnik ise bir kadın, bir şair, Tarafe'nin ana bir kız kardeşi; Karen bir kabile, Aden bir şehirdir; Lahik bir at, Şezkam bir deve, Heyle bir koyun, Vaşik bir köpekti. İnsanlar birlikte yaşadıkları kişilere, yerlere ve hayvanlara ad verir ve bu adların hepsi ma'rifedir.",
+        "Bir kişinin adı üç çeşittir. Künye eb ya da ümm ile başlar: Ebu Bekr, Ümmü Külsum. Lakab över ya da yerer: Zeynü'l-abidin “ibadet edenlerin süsü”, Enfü'n-naka “dişi devenin burnu”. İkisinden biri olmayan her ad isimdir, yani adın kendisidir: Zeyd, Said. Lakab isimle birlikte gelince sona konur: Zeydün Zeynü'l-abidine. Beyit “başkasıyla” der, ama şarihler kaideyi yalnız isme uygular; lakab ile künye arasında sıra serbesttir.",
+        "Sonra i'rab. İsim ve lakab ikisi de tek kelime olunca birincisi ikincisine “mutlaka” muzaf yapılır: Sa'idü Kürzin “Heybe Said”. Bu, Basralıların kaidesidir, burada İbn Malik'in de; Kufeliler lakabın isme uymasını da caiz görür: Sa'idün Kürzün. İkisinden biri ya da ikisi kendileri izafet olunca üstüne ikinci bir izafet konamaz; bu yüzden lakab i'rabında isme uyar: Abdullahi Kürzün, Sa'idün Enfü'n-nakati."
+      ],
+      "terms": [
+        "alem (özel isim): adlandırdığını kayıtsız olarak belirler",
+        "adın kendisi, ne künye ne lakab olan",
+        "künye: eb ya da ümm ile başlayan ad",
+        "lakab: öven ya da yeren ad",
+        "itba': bir kelimeyi i'rabında kendisinden öncekine uydurmak"
+      ],
+      "examples": [
+        "bir erkek, bir kadın, bir şehir, bir at",
+        "künye",
+        "isimden sonra lakab",
+        "ikisi de tek kelime: izafet",
+        "biri mürekkeb: lakab uyar"
+      ],
+      "text": [
+        "Adlandırdığını kayıtsız olarak belirleyen isim / onun alemidir, Ca'fer ve Hırnik gibi,\nKaren, Aden ve Lahik gibi, / Şezkam, Heyle ve Vaşik gibi.",
+        "İsim olarak gelir, künye olarak ve lakab olarak; / bu sonuncuyu, başkasıyla birlikte gelirse, sona koy.\nİkisi tek kelime ise onları izafet yap, / mutlaka; değilse arkadan geleni öncekine uydur."
+      ],
+      "tasks": [
+        {
+          "prompt": "İsim, künye ve lakab diye ayırın: Ümmü Külsum; Said; Enfü'n-naka; Hırnik; Ebu Bekr.",
+          "answer": "İsim: Said, Hırnik. Künye: Ümmü Külsum, Ebu Bekr (ümm ve eb ile başlarlar). Lakab: Enfü'n-naka (yerer)."
+        },
+        {
+          "prompt": "Said ismini ref' durumunda önce Kürz lakabıyla, sonra Enfü'n-naka ile bir araya getirin.",
+          "answer": "Sa'idü Kürzin: ikisi de tek kelimedir, öyleyse izafet. Sa'idün Enfü'n-nakati: lakabın kendisi bir izafettir, bu yüzden ref'de isme uyar."
+        },
+        {
+          "prompt": "Beyit niçin “kayıtsız olarak” der?",
+          "answer": "Alemi öbür ma'rife isimlerden ayırmak için; onlar adlandırdıklarını ancak bir yardımla belirler: zamir konuşma, hitab ya da daha önce anılma ile, ism-i işaret bir işaretle, ism-i mevsul sılasıyla, el almış isim harf-i ta'rif ile."
+        }
+      ],
+      "diagram": {
+        "caption": "İsim ve lakab bir arada (74–75. beyitler)",
+        "labels": {
+          "The name": "İsim",
+          "The laqab": "Lakab",
+          "Together": "Bir arada",
+          "Rule": "Kaide",
+          "single": "tek kelime",
+          "iḍāfa, required": "izafet, gerekli",
+          "an iḍāfa": "bir izafet",
+          "the laqab follows": "lakab uyar"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Alem, adlandırdığını … belirler.",
+          "options": [
+            "el'in yardımıyla",
+            "kayıtsız olarak",
+            "ancak bir işaretten sonra",
+            "sılasıyla"
+          ],
+          "explanation": "Yu'ayyinü'l-müsemma mutlaka."
+        },
+        {
+          "prompt": "Beyitte Aden … adıdır.",
+          "options": [
+            "bir atın",
+            "bir kabilenin",
+            "bir şehrin",
+            "bir kadının"
+          ],
+          "explanation": "Aden: yerlerin de alemleri vardır."
+        },
+        {
+          "prompt": "Künye … ile başlar.",
+          "options": [
+            "eb ya da ümm",
+            "el",
+            "zu",
+            "yalnız ibn"
+          ],
+          "explanation": "Ebu Bekr, Ümmü Külsum."
+        },
+        {
+          "prompt": "Zeynü'l-abidin …",
+          "options": [
+            "bir isimdir",
+            "bir künyedir",
+            "bir kabile adıdır",
+            "bir lakabdır"
+          ],
+          "explanation": "Över."
+        },
+        {
+          "prompt": "Lakab isimle birlikte gelince nereye konur?",
+          "options": [
+            "başa",
+            "sona",
+            "ikisi de olur",
+            "yalnız künyeden önceye"
+          ],
+          "explanation": "Ve ahhıran za."
+        },
+        {
+          "prompt": "İsim ve lakab ikisi de tek kelime: İbn Malik … gerekli görür.",
+          "options": [
+            "lakabın uymasını",
+            "ikisinin de nasbını",
+            "izafeti",
+            "lakabın el almasını"
+          ],
+          "explanation": "Fe-adıf hatmen: Sa'idü Kürzin."
+        },
+        {
+          "prompt": "Abdullahi Kürzün'de lakab …",
+          "options": [
+            "isme uyandır",
+            "muzafun ileyhtir",
+            "haberdir",
+            "mebnidir"
+          ],
+          "explanation": "İsim zaten bir izafettir: ve illa etbi'."
+        }
+      ]
+    },
+    "28": {
+      "title": "Adların kaynağı ve mürekkeb adlar",
+      "body": [
+        "Aslına göre bir ad ya menkuldür (aktarılmış) ya da mürtecel (ilk kez ad olarak konmuş). Menkul, ad olmadan önce başka bir şey için kullanılmıştır: Fadl bir masdardı, “lütuf”, Esed ise aslanın ismiydi. Şarihler sıfattan alınan adları ekler, Haris “toprağı süren” gibi, ve fiilden alınanları, Yezid gibi. Mürtecel ise ilk kullanılışından beri addır: Suad, bir kadın, ve Uded, bir erkek.",
+        "Menkul adların bazısı bütün bir cümledir: Te'ebbata şerran “koltuğunun altında kötülük taşıdı”, bir şairin lakabı. Böyle bir ad olduğu gibi söylenir (mahki): kelimeleri cümledeki harekelerini korur, i'rab ise yalnız takdiridir. Ca'e Te'ebbata şerran denir, ra'eytü'den sonra ve bi-'den sonra da aynen böyle.",
+        "Başkaları, birbirine kaynaştırılmış iki kelimedir (mürekkeb-i mezci): Ba'lebek, Hadramevt, Ma'dikerib, Sibeveyh. “Bu, veyh'ten başkasıyla biterse mu'rebdir”: ikinci kelimenin sonunda, gayr-i munsarif olarak: hazihi Ba'lebekkü, ra'eytü Ba'lebekke, merartü bi-Ba'lebekke. Veyh ile biterse kesre üzere mebnidir: ca'e Sibeveyhi, ra'eytü Sibeveyhi.",
+        "En yaygın mürekkeb adlar izafettir: Abdü Şems, Ebu Kuhafe. Onlarda birinci kelime amilinin verdiği i'rabı alır, abd'de harekelerle, ebu'da harflerle; ikincisi ise her zaman mecrurdur: ca'e Abdü şemsin, ra'eytü Eba Kuhafete. İki örnek meselenin iki ucunu gösterir: harekelerle i'rab alan bir birinci kelime ve harflerle i'rab alan bir başkası; tenvin alan bir ikinci kelime ve gayr-i munsarif olan bir başkası."
+      ],
+      "terms": [
+        "menkul: başka bir kullanımdan aktarılmış ad",
+        "mürtecel: ilk kullanılışından beri ad olan",
+        "mürekkeb-i isnadi: cümle olan, olduğu gibi söylenen ad",
+        "mürekkeb-i mezci: tek ada kaynaştırılmış iki kelime",
+        "mürekkeb-i izafi: izafet olan ad"
+      ],
+      "examples": [
+        "menkul: bir masdardan ve bir hayvanın isminden",
+        "mürtecel",
+        "ad olarak bir cümle: olduğu gibi söylenir",
+        "kaynaştırılmış: gayr-i munsarif",
+        "veyh ile biten: kesre üzere mebni",
+        "izafet: i'rabı birinci kelime alır"
+      ],
+      "text": [
+        "Onun bir kısmı menkuldür, Fadl ve Esed gibi, / bir kısmı mürtecel, Suad ve Uded gibi,\nbir kısmı cümle, bir kısmı da mezc ile terkib edilen; / bu, veyh'ten başkasıyla biterse mu'reb olur.\nAdlar arasında yaygın olan izafetli olandır, / Abdü Şems ve Ebu Kuhafe gibi."
+      ],
+      "tasks": [
+        {
+          "prompt": "Her adın menkul mü mürtecel mi olduğunu ve nereden alındığını söyleyin: Esed; Uded; Haris; Suad.",
+          "answer": "Esed: menkul, aslanın isminden. Uded: mürtecel. Haris: menkul, bir sıfattan (ism-i failden). Suad: mürtecel."
+        },
+        {
+          "prompt": "Bi-'den sonra cer durumuna koyun: Hadramevt; Sibeveyh; Abdü Şems.",
+          "answer": "Bi-Hadramevte: fetha ile cer, gayr-i munsarif. Bi-Sibeveyhi: kesre üzere mebni. Bi-Abdi şemsin: birinci kelime mecrur, ikincisi izafetle mecrur."
+        },
+        {
+          "prompt": "Te'ebbata şerran gibi bir ad niçin i'rab almaz?",
+          "answer": "Çünkü bir cümledir ve bir cümlenin kelimeleri, kendisinden önce durandan i'rab almaz; ad cümle nasılsa öyle söylenir, i'rabı da takdiridir."
+        }
+      ],
+      "diagram": {
+        "caption": "Mürekkeb ad (77–78. beyitler)",
+        "labels": {
+          "Compound names": "Mürekkeb adlar",
+          "a sentence": "cümle",
+          "told as it was": "olduğu gibi söylenir",
+          "blended": "kaynaştırılmış",
+          "a diptote": "gayr-i munsarif",
+          "in wayh: fixed": "veyh'li: mebni",
+          "an iḍāfa": "izafet",
+          "the first word declined": "i'rab birinci kelimede"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Ad olarak Fadl … aktarılmıştır.",
+          "options": [
+            "bir fiilden",
+            "bir cümleden",
+            "bir masdardan",
+            "bir harften"
+          ],
+          "explanation": "Fadl “lütuf”."
+        },
+        {
+          "prompt": "Suad ve Uded … örneğidir.",
+          "options": [
+            "mürtecel adların",
+            "menkul adların",
+            "kaynaştırılmış adların",
+            "künyelerin"
+          ],
+          "explanation": "Ve zü'rticalin."
+        },
+        {
+          "prompt": "Cümle olan bir ad …",
+          "options": [
+            "birinci kelimesinde i'rab alır",
+            "gayr-i munsariftir",
+            "nasb edilir",
+            "olduğu gibi söylenir"
+          ],
+          "explanation": "Her durumda Te'ebbata şerran."
+        },
+        {
+          "prompt": "Ba'lebek nasıl i'rab alır?",
+          "options": [
+            "munsarif gibi",
+            "gayr-i munsarif gibi",
+            "i'rab almaz",
+            "harflerle"
+          ],
+          "explanation": "Kaynaştırılmıştır ve veyh ile bitmez."
+        },
+        {
+          "prompt": "Sibeveyh …",
+          "options": [
+            "kesre üzere mebnidir",
+            "fetha üzere mebnidir",
+            "gayr-i munsariftir",
+            "tenvinle i'rab alır"
+          ],
+          "explanation": "Za in bi-ğayri veyhi temme u'riba: veyh ile değildir."
+        },
+        {
+          "prompt": "Ra'eytü Eba Kuhafete'de cümlenin i'rabı nerede görünür?",
+          "options": [
+            "Kuhafe'de",
+            "iki kelimede de",
+            "hiçbirinde",
+            "Eba'da"
+          ],
+          "explanation": "İzafetin birinci kelimesi: elifle mansub."
+        },
+        {
+          "prompt": "“Adlar arasında yaygın olan” mürekkeb ad …",
+          "options": [
+            "cümledir",
+            "izafettir",
+            "mürtecel addır",
+            "fiildir"
+          ],
+          "explanation": "Ve şa'a fi'l-a'lami zü'l-idafeh."
+        }
+      ]
+    },
+    "29": {
+      "title": "Alem-i cins",
+      "body": [
+        "Şimdiye kadarki adlar kişilerin adlarıydı (alem-i şahs): her biri tek bir ferde işaret eder. Araplar bazı bütün cinsler için de ad koymuştur, en çok da kimsenin tek tek ad vermediği yabani hayvanlar ve haşereler için. Ümmü İryat akreptir, Sü'ale tilki, Üsame aslandır: herhangi bir akrep, herhangi bir tilki, herhangi bir aslan. Bu, alem-i cinstir (cins adı).",
+        "“Lafızda kişilerin alemi gibi”: gramer ona özel isim gibi davranır. Hiçbir gerekçe olmadan cümlenin başında durabilir: Üsametü ecra'ü min Sü'alete “aslan tilkiden daha cesurdur”. Ma'rife isimden sonra olduğu gibi ondan sonra da hal gelebilir: haza Üsametü mukbilen “işte aslan, üstümüze geliyor”. Ne el alır ne muzaf olur. Alem olmasının yanında ikinci bir sebep de bulununca gayr-i munsariftir: Üsame ve Sü'ale'de te'nis te'si vardır.",
+        "“Ve o umumidir”: ma'nada tek bir hayvana bağlı değildir, esed “aslan” ism-i cinsi gibi, cinsinin her biri için söylenir. Böylece ikisinin arasında durur: grameri Zeyd'inki, kapsamı esed'inki. Kıyasla yapılmaz, Arapların kendi kullanımından öğrenilir: onlar bunu yalnız bazı cinsler için yapmıştır.",
+        "Son beyit hayvanlardan soyut şeylere geçer. Berra, el-meberra “iyilik, itaat”in adıdır, fecari ise el-fecra “fücur, kötülük”ün; ikisi de şarihlerin naklettiği Nabiga beytinde anılır: “ben berra'yı yüklendim, sen ise fecari'yi yüklendin”. Fecari fe'ali veznindedir ve kesre üzere mebnidir; berra ise gayr-i munsariftir."
+      ],
+      "terms": [
+        "alem-i şahs: bir kişinin ya da tek bir şeyin adı",
+        "alem-i cins: lafızda özel isim, ma'nada umumi",
+        "ism-i cins: esed “aslan”",
+        "kesre üzere mebni bir vezin, fecari gibi"
+      ],
+      "examples": [
+        "akrep, tilki, aslan",
+        "ondan sonra hal, ma'rife isimden sonra olduğu gibi",
+        "alem-i cins ve onun ism-i cinsi",
+        "iyiliğin ve kötülüğün adları"
+      ],
+      "text": [
+        "Bazı cinsler için bir alem koydular, / lafızda kişilerin alemi gibi, o ise umumidir:\nbunlardandır akrep için Ümmü İryat, / tilki için de Sü'ale;\nonun gibidir iyilik için berra, / kötülüğün alemi olan fecari de öyle."
+      ],
+      "tasks": [
+        {
+          "prompt": "Üsame ile esed'i gramerin üç noktasında karşılaştırın.",
+          "answer": "Üsame gerekçesiz cümle başında durur, ne el ne izafet alır ve ondan sonra hal gelir; esed'in cümle başında durması için bir gerekçe gerekir, el ve izafet alır, ondan sonra sıfat gelir. Ma'nada ikisi de herhangi bir aslan için söylenir."
+        },
+        {
+          "prompt": "Beyit ona tenvin verdiği halde Sü'ale ad olarak niçin gayr-i munsariftir?",
+          "answer": "Te'nis te'si olan bir özel isimdir: iki sebep. Beyitte vezin için tenvin alır; şairler bunu her gayr-i munsarife verebilir."
+        },
+        {
+          "prompt": "Haza Üsametü mukbilen'in i'rabını söyleyin.",
+          "answer": "Haza mübtedadır, ref' mahallinde; Üsametü haberdir, gayr-i munsarif olduğu için tek zamme ile merfu; mukbilen haldir, mansub."
+        }
+      ],
+      "diagram": {
+        "caption": "Aslan ya da adam için üç isim (72. ve 79. beyitler)",
+        "labels": {
+          "Noun": "İsim",
+          "In form": "Lafızda",
+          "In meaning": "Ma'nada",
+          "With al or iḍāfa": "El ya da izafet ile",
+          "a proper name": "özel isim",
+          "one individual": "tek bir fert",
+          "no": "almaz",
+          "any of the kind": "cinsin herhangi biri",
+          "a common noun": "ism-i cins",
+          "yes": "alır"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Alem-i cins hangi yönden bir kişinin adı gibidir?",
+          "options": [
+            "ma'nasında",
+            "lafzında",
+            "hiçbir yönden",
+            "yalnız aslında"
+          ],
+          "explanation": "Ke-alemi'l-eşhası lafzan."
+        },
+        {
+          "prompt": "Alem-i cins ma'nada …",
+          "options": [
+            "umumidir",
+            "tek bir hayvana bağlıdır",
+            "bir fiildir",
+            "bir işarettir"
+          ],
+          "explanation": "Ve hve amm."
+        },
+        {
+          "prompt": "Sü'ale … adıdır.",
+          "options": [
+            "akrebin",
+            "aslanın",
+            "koyunun",
+            "tilkinin"
+          ],
+          "explanation": "Ve hakeza Sü'aletün li's-se'lebi."
+        },
+        {
+          "prompt": "Haza Üsametü mukbilen'de mukbilen hal olabilir, çünkü Üsame …",
+          "options": [
+            "nekredir",
+            "bir hayvandır",
+            "ma'rife sayılır",
+            "te'nis te'si taşır"
+          ],
+          "explanation": "Özel ismin grameri."
+        },
+        {
+          "prompt": "Üsame, esed'den şununla ayrılır: …",
+          "options": [
+            "el alır",
+            "gerekçesiz cümle başında durabilir",
+            "tek bir aslanı adlandırır",
+            "tenvin alır"
+          ],
+          "explanation": "Esed ism-i cinstir; Üsame bir alemdir."
+        },
+        {
+          "prompt": "Fecari …",
+          "options": [
+            "gayr-i munsariftir",
+            "harflerle i'rab alır",
+            "kesre üzere mebnidir",
+            "fetha üzere mebnidir"
+          ],
+          "explanation": "Fe'ali vezni."
+        },
+        {
+          "prompt": "Berra … adıdır.",
+          "options": [
+            "iyiliğin",
+            "akrebin",
+            "kötülüğün",
+            "bir kabilenin"
+          ],
+          "explanation": "Berratü li'l-meberrah."
+        }
+      ]
+    },
+    "30": {
+      "title": "İsm-i işaret",
+      "body": [
+        "İsm-i işaret, işaret edilen bir şey için konmuştur. Şekli işaret edilene uyar: tek müzekker için za; tek müennes için zi, zih, ti ve ta, şarihlerin saydığı başka şekillerin yanında. Tesniye için ref'de zani ve tani, öbür durumlarda zeyni ve teyni vardır. Alışılmış kullanımda bunlardan önce tenbih ha'sı gelir: haza, hazihi, hazani, hatani.",
+        "Cem' için iki cinse de tek bir şekil vardır, “ayırım yapmadan” (mutlak): med ile ula'i ve medsiz ula. Med “daha iyidir”: Hicaz'ın dili ve Kur'an'ın şeklidir, ha'ula'i benati “işte bunlar kızlarımdır” (Hud 11/78); kısa şekil ise Temim'indir. Yazılışındaki vav söylenmez.",
+        "Uzak için bir kef eklenir, ya tek başına, zake, ya da bir lam ile, zalike. Bu kef muhatab zamirine benzer, ama o değildir: “harf olarak”. Orada zamir izafet yapardı, ism-i işaret ise hiçbir zaman muzaf olmaz. Kef yalnız kiminle konuşulduğunu gösterir ve o kişiye göre değişir: bir erkeğe zalike, bir kadına zaliki, birden çok kişiye zaliküm: zalikümullahü rabbüküm “işte o, Rabbiniz Allah'tır” (En'am 6/102).",
+        "“Ha'yı öne koyarsan lam mümtenidir”: haza ve hazake denir, ama hiçbir zaman hazalike denmez. Şarihler lamın tesniyede ve medli cem'de de kullanılmadığını ekler: zanike, ula'ike. İbn Malik yalnız iki uzaklık tanır: kefsiz yakın, kefle uzak. Nahivcilerin çoğu üç sayar: za yakın, zake ikisinin arası, zalike uzak."
+      ],
+      "terms": [
+        "ism-i işaret: işaret edilen şey için konmuş",
+        "tenbih ha'sı, ism-i işaretten önce",
+        "hitab kefi: harftir, zamir değil",
+        "uzaklık lamı, keften önce",
+        "uzun şekil ula'i ve kısa şekil ula (med ve kasr)"
+      ],
+      "examples": [
+        "cer durumunda müennes tesniye (Kasas 28/27)",
+        "med ile cem' (Hud 11/78)",
+        "kef, hitab edilenlere göre değişir (En'am 6/102)",
+        "uzak için cem' (Bakara 2/5)"
+      ],
+      "text": [
+        "Za ile tek müzekkere işaret et; / zi ve zih, ti ve ta'yı müennese ayır.\nZani ve tani merfu tesniye içindir; / başkasında zeyni ve teyni'yi an, itaat etmiş olursun.\nUla ile her çeşit cem'e işaret et; / med daha iyidir; uzak olunca da söyle\nkef'i, harf olarak, lamsız ya da lam ile; / lam ise, ha'yı öne koyarsan, mümtenidir."
+      ],
+      "tasks": [
+        {
+          "prompt": "Her birine önce yakın, sonra uzak olarak işaret edin: bir kitap; bir bahçe (cennet); iki adam, ref'de; kadınlar.",
+          "answer": "Haza, zalike; hazihi, tilke; hazani, zanike; ha'ula'i, ula'ike."
+        },
+        {
+          "prompt": "Zalike'nin kefi niçin zamir olamaz?",
+          "answer": "Bir isme bitişen zamir muzafun ileyh olurdu; ism-i işaret ise kendiliğinden ma'rifedir ve hiçbir zaman muzaf olmaz. Öyleyse kef, kime hitab edildiğini gösteren bir harftir."
+        },
+        {
+          "prompt": "Hazalike'nin yanlışı nedir ve onun yerine ne denir?",
+          "answer": "Tenbih ha'sı ile uzaklık lamı bir araya gelmez. Hazake ya da zalike deyin."
+        }
+      ],
+      "diagram": {
+        "caption": "İsm-i işaretler (82–85. beyitler)",
+        "labels": {
+          "Pointed at": "İşaret edilen",
+          "Near": "Yakın",
+          "Far": "Uzak",
+          "one, masculine": "tek, müzekker",
+          "one, feminine": "tek, müennes",
+          "two, masculine": "iki, müzekker",
+          "two, feminine": "iki, müennes",
+          "several": "çok"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Beyit tek müennese işaret için … verir.",
+          "options": [
+            "yalnız za'yı",
+            "zi, zih, ti, ta'yı",
+            "zani'yi",
+            "ula'yı"
+          ],
+          "explanation": "Bi-zi ve zih ti ta."
+        },
+        {
+          "prompt": "İsm-i işaretin müzekker tesniyesi nasb ve cerde …",
+          "options": [
+            "zani'dir",
+            "za'dır",
+            "ula'i'dir",
+            "zeyni'dir"
+          ],
+          "explanation": "Ve fi sivahü zeyni teyni."
+        },
+        {
+          "prompt": "Ula ve ula'i'den daha iyi olan hangisidir?",
+          "options": [
+            "med ile ula'i",
+            "medsiz ula",
+            "hiçbiri",
+            "müennes için ula"
+          ],
+          "explanation": "Ve'l-meddü evla: Kur'an'ın şekli."
+        },
+        {
+          "prompt": "Zalike'nin kefi …",
+          "options": [
+            "cer durumunda bir zamirdir",
+            "nasb durumunda bir zamirdir",
+            "hitab harfidir",
+            "kökün parçasıdır"
+          ],
+          "explanation": "Bi'l-kafi harfen."
+        },
+        {
+          "prompt": "Hangisi mümtenidir?",
+          "options": [
+            "hazake",
+            "hazalike",
+            "zalike",
+            "zake"
+          ],
+          "explanation": "Önünde ha bulununca lam mümtenidir."
+        },
+        {
+          "prompt": "Birden çok erkeğe uzaktaki tek bir şeyden söz ederken … denir.",
+          "options": [
+            "zalike",
+            "zaliki",
+            "zaliküm",
+            "ula'ike"
+          ],
+          "explanation": "Kef hitab edilenlere uyar."
+        },
+        {
+          "prompt": "İbn Malik burada kaç uzaklık sayar?",
+          "options": [
+            "iki",
+            "bir",
+            "üç",
+            "dört"
+          ],
+          "explanation": "Kefsiz yakın, kefle uzak; çoğunluk üç sayar."
+        }
+      ]
+    },
+    "31": {
+      "title": "Burada ve orada: yere işaret",
+      "body": [
+        "Bir takım ism-i işaret yalnız yere işaret eder. Yakın yer için hüna vardır, ya da tenbih ha'sıyla hahüna: inna hahüna ka'idune “biz burada oturuyoruz” (Maide 5/24).",
+        "Uzak yer için ona kef bitiştirilir, hünake, ya da lamla birlikte, hünalike. Uzaklık için ayrı kelimeler de vardır: semme “orada”, bir de henna ve hinna, ikisi de şeddeli nunla. Yaygın olan semme'dir: ve ezlefna semme'l-aharine “ötekileri de oraya yaklaştırdık” (Şuara 26/64). Kef ve lam hakkında söylenen burada da geçerlidir: hahünake denir, hahünalike denmez.",
+        "Bu kelimelerin hepsi zarf-ı mekandır (zuruf) ve öyle kalır: nasb mahallindedirler ya da min veya ila ile mecrurdurlar: min hüna “buradan”, ila hüna “buraya”. Za'nın aksine, cümlenin mübtedası ya da mef'ulü yapılmazlar. Ve iza ra'eyte semme ra'eyte ne'imen “oraya baktığında bir nimet görürsün” (İnsan 76/20) ayetinde semme bakışın yeridir, görülen şey değildir.",
+        "Şarihler hünalike ve benzerlerinin bir zaman için de kullanılabildiğini ekler: hünalike de'a Zekeriyya rabbehü “işte o anda Zekeriyya Rabbine dua etti” (Al-i İmran 3/38)."
+      ],
+      "terms": [
+        "burada: yakın yer için",
+        "orada: uzak yer için, hiçbir zaman kef almaz",
+        "orada: lam ve kef ile hüna",
+        "zarf-ı mekan: yer zarfı"
+      ],
+      "examples": [
+        "yakın yer (Maide 5/24)",
+        "uzak yer (Şuara 26/64)",
+        "zarf olarak semme (İnsan 76/20)",
+        "bir zaman için hünalike (Al-i İmran 3/38)"
+      ],
+      "text": [
+        "Hüna ya da hahüna ile işaret et / yakın yere; kef'i de ona bitiştir\nuzaklık için; ya da semme de, ya da henna, / ya da hünalike söyle, ya da hinna."
+      ],
+      "tasks": [
+        {
+          "prompt": "Söyleyin: burada oturduk; orada oturduk (üç şekilde).",
+          "answer": "Celesna hüna. Celesna hünake, ya da hünalike, ya da semme."
+        },
+        {
+          "prompt": "Semme ile sümme arasındaki fark nedir?",
+          "answer": "Se'si fethalı semme bir ism-i işarettir, zarf-ı mekandır: “orada”. Zammeli sümme ise atf harfidir: “sonra, ardından”."
+        },
+        {
+          "prompt": "Ra'eyte semme'de semme'nin i'rabını söyleyin.",
+          "answer": "İsm-i işaret, fetha üzere mebni, zarf-ı mekan olarak nasb mahallinde; görme orada olur. Mef'ul değildir."
+        }
+      ],
+      "diagram": {
+        "caption": "Yere işaret (86–87. beyitler)",
+        "labels": {
+          "Place": "Yer",
+          "Words": "Kelimeler",
+          "near": "yakın",
+          "far, from hunā": "uzak, hüna'dan",
+          "far, words of its own": "uzak, ayrı kelimeler"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Hüna … işaret eder.",
+          "options": [
+            "uzak bir yere",
+            "bir kişiye",
+            "yalnız bir zamana",
+            "yakın bir yere"
+          ],
+          "explanation": "İla dani'l-mekan."
+        },
+        {
+          "prompt": "Hüna ile uzak bir yere işaret etmek için ona … eklenir.",
+          "options": [
+            "kef",
+            "el",
+            "tenvin",
+            "vikaye nunu"
+          ],
+          "explanation": "Ve bihi'l-kafe sıla fi'l-bü'd."
+        },
+        {
+          "prompt": "Semme ne demektir?",
+          "options": [
+            "burada",
+            "orada",
+            "sonra, ardından",
+            "nerede?"
+          ],
+          "explanation": "Fetha ile: yer. Zamme ile sümme atf harfidir."
+        },
+        {
+          "prompt": "Hangisi söylenmez?",
+          "options": [
+            "hünake",
+            "hünalike",
+            "hahünalike",
+            "hahünake"
+          ],
+          "explanation": "Ha, zalike'deki gibi, lama engel olur."
+        },
+        {
+          "prompt": "Cümlede hüna …",
+          "options": [
+            "zarf-ı mekandır",
+            "mübtedadır",
+            "mef'uldür",
+            "fiildir"
+          ],
+          "explanation": "Bu yerden yalnız min ya da ila'dan sonra ayrılır."
+        },
+        {
+          "prompt": "Henna ve hinna … içindir.",
+          "options": [
+            "yakın yer",
+            "kişiler",
+            "tesniye",
+            "uzak yer"
+          ],
+          "explanation": "İkisi de uzaklık için, şeddeli nunla."
+        }
+      ]
+    },
+    "32": {
+      "title": "İsm-i mevsul: ellezi ve elleti",
+      "body": [
+        "Mevsul, ancak kendisinden sonra gelen bir şeyle, sılasıyla, tamamlanan kelimedir. Beyit “isimlerin mevsulü” der, çünkü mevsul harfler de vardır: en, enne, key, ma ve lev; bunlar sılalarıyla birlikte bir masdar olur. İsm-i mevsuller, her sayı ve cins için ayrı şekli olanlarla başlar: tek müzekker için ellezi, tek müennes için elleti.",
+        "Tesniyede ya tutulmaz. Başka isimler onu tutar (el-kadıyani, “iki kadı”), burada ise tesniye alameti doğrudan ya'dan önceki harfe, zel'e ya da te'ye, gelir: ref'de ellezani ve elletani, nasb ve cerde ellezeyni ve elleteyni: erina'llezeyni adallana “bizi saptıran ikisini bize göster” (Fussilet 41/29). Nun şeddelenebilir, “ve kınama yoktur”: ellezanni. Zani ve tani'de de böyle: fe-zannike bürhanani, Kasas 28/32'nin kıraatlerinden biridir. Şedde, düşen harfin yerini doldurmak içindir: ellezi'nin ya'sının, za'nın elifinin.",
+        "Ellezi'nin cem'i el-ula ya da ellezine'dir. Ellezine ya'sını “kayıtsız olarak”, üç durumda da tutar, çünkü mebnidir. Hüzeyl'den ya da Ukayl'den bazı Araplar ref'de ellezune der, şu mısradaki gibi: nahnü'llezune sabbahu's-sabaha “sabahleyin onların üstüne gelenler biziz”.",
+        "Elleti'nin cem'i ellati ve ella'i'dir [yasız]; her birinin sonunda bir ya da bulunabilir: ve'llati ye'tine'l-fahişete “kadınlarınızdan fuhuş yapanlar” (Nisa 4/15). Ella'i'ye zaman zaman erkekler için, ellezine ma'nasında da rastlanır, ama bu nadirdir."
+      ],
+      "terms": [
+        "ism-i mevsul (mevsul-i ismi): ellezi ve benzerleri",
+        "mevsul harf (mevsul-i harfi): ardından gelenle masdar olan",
+        "sıla: mevsulden sonra gelip onu tamamlayan",
+        "ta'viz: düşen bir harfin yerini doldurmak"
+      ],
+      "examples": [
+        "nasb durumunda tesniye (Fussilet 41/29)",
+        "ref' durumunda ellezine, yine ya ile (Mü'minun 23/1–2)",
+        "ref' durumunda ellezune: yalnız bazı Araplar",
+        "müennes cem' (Nisa 4/15)"
+      ],
+      "text": [
+        "İsimlerin mevsulü ellezi'dir, müennesi elleti; / tesniye yapılınca ya'yı tutma:\nonun ardından geldiği harfe alameti ver; / nun şeddelenirse de kınama yoktur.\nZeyni ve teyni'nin nunu da şeddelenmiştir, / bununla bir ta'viz kastedilmiştir.\nEllezi'nin cem'i el-ula'dır, ellezine'dir, kayıtsız olarak; / bazısı onu ref'de vav ile söylemiştir.\nEllati ve ella'i ile elleti cem' yapılmıştır; / ella'i ellezine gibi de, nadiren, gelmiştir."
+      ],
+      "tasks": [
+        {
+          "prompt": "Ellezi ya da elleti'nin doğru şeklini koyun: iki kadın ki; adamlar ki; kadınlar ki; iki adam ki (bi-'den sonra).",
+          "answer": "Elletani; ellezine (ya da el-ula); ellati ya da ella'i; bi'llezeyni."
+        },
+        {
+          "prompt": "Ellezi'nin tesniyesi el-kadi'nin tesniyesinden nesiyle ayrılır?",
+          "answer": "El-kadi ya'sını tutar: el-kadıyani. Ellezi onu düşürür ve tesniye alameti zel'e gelir: ellezani. Sonra ellezani'nin nunu, ya'nın yerini doldurmak için şeddelenebilir."
+        },
+        {
+          "prompt": "Ellezine'de ref'de niçin ya vardır?",
+          "answer": "Çünkü mebnidir: sonu amile göre değişmez ve ya'sı cem'-i salimin ya'sı değildir. Ellezune diyenler ona cem'-i salim gibi davranır."
+        }
+      ],
+      "diagram": {
+        "caption": "Ellezi ve elleti (88–92. beyitler)",
+        "labels": {
+          "For": "Kimin için",
+          "Rafʿ": "Ref'",
+          "Naṣb and jarr": "Nasb ve cer",
+          "one, masculine": "tek, müzekker",
+          "one, feminine": "tek, müennes",
+          "two, masculine": "iki, müzekker",
+          "two, feminine": "iki, müennes",
+          "several, masculine": "çok, müzekker",
+          "several, feminine": "çok, müennes"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Ellezi'nin tesniyesinde ya …",
+          "options": [
+            "tutulur",
+            "düşer",
+            "şeddelenir",
+            "vava çevrilir"
+          ],
+          "explanation": "Ve'l-ya iza ma sünniya la tüsbiti."
+        },
+        {
+          "prompt": "Elleti'nin tesniyesi nasbda …",
+          "options": [
+            "elletani'dir",
+            "ellati'dir",
+            "elleteyni'dir",
+            "elleti'dir"
+          ],
+          "explanation": "Te'nin üzerine konan tesniye ya'sı."
+        },
+        {
+          "prompt": "Ellezanni'nin şeddeli nunu … yerini doldurur.",
+          "options": [
+            "düşen ya'nın",
+            "harf-i ta'rifin",
+            "sılanın",
+            "tenvinin"
+          ],
+          "explanation": "Ve ta'vidun bi-zake kusıda."
+        },
+        {
+          "prompt": "Ellezine, Arapların çoğuna göre ref'de …",
+          "options": [
+            "ellezune'dir",
+            "yalnız el-ula'dır",
+            "ellezani'dir",
+            "ellezine'dir"
+          ],
+          "explanation": "Mutlaka: her durumda aynı."
+        },
+        {
+          "prompt": "El-ula … cem'idir.",
+          "options": [
+            "za'nın",
+            "ellezi'nin",
+            "yalnız elleti'nin",
+            "men'in"
+          ],
+          "explanation": "Cem'u'llezi'l-ula'llezine."
+        },
+        {
+          "prompt": "Ellezine ma'nasında ella'i …",
+          "options": [
+            "kaidedir",
+            "yasaktır",
+            "nadirdir",
+            "yalnız tesniyededir"
+          ],
+          "explanation": "Nezran vaka'a."
+        },
+        {
+          "prompt": "Niçin “isimlerin mevsulü”?",
+          "options": [
+            "çünkü mevsul harfler de vardır",
+            "çünkü fiiller de mevsuldür",
+            "yalnız kafiye için",
+            "çünkü sıla bir isimdir"
+          ],
+          "explanation": "En, enne, key, ma ve lev."
+        }
+      ]
+    },
+    "33": {
+      "title": "Müşterek mevsuller: men, ma, el, zu ve za",
+      "body": [
+        "Başka ism-i mevsullerin her sayı ve cins için tek bir şekli vardır: men, ma ve el “anılanlara eşittir”. Men akıl sahipleri için, ma çoğunlukla geri kalanlar içindir: ma indeküm yenfedü ve ma indellahi bakın “sizin yanınızdaki tükenir, Allah'ın katındaki ise kalıcıdır” (Nahl 16/96). Şekil sayıyı göstermediği için, ardından gelen lafza da ma'naya da uyabilir: men yestemi'u ileyke (En'am 6/25) ve men yestemi'une ileyke (Yunus 10/42), ikisi de “seni dinleyenler”.",
+        "El, bir ism-i failin ya da ism-i mef'ulün başında durunca ism-i mevsuldür: ed-daribü “döven kimse”, el-madrubü “dövülen kimse”. O zaman, aynı görünse de, harf-i ta'rif değildir.",
+        "Zu, Tayy kabilesinin dilinde ism-i mevsuldür: ca'eni zu kame “ayakta duran bana geldi”. Daha çok bilinen kullanımda hepsi için tek şekli vardır ve vavı üzere mebnidir: ve bi'ri zu hafertü ve zu taveytü “kazdığım ve ördüğüm kuyum”; oysa kuyu müennestir. Onların bazısı elleti yerine zatü, ellati yerine zevatü de der, zamme üzere mebni olarak.",
+        "Za, istifham ma'sından ya da men'inden sonra ism-i mevsul olur: ma za sane'te “yaptığın şey nedir?”; ma mübteda, za da sılasıyla birlikte haberdir. Şartı, za'nın “ilga edilmiş” olmamasıdır, yani ma ile kaynaşıp tek bir istifham kelimesi, maza “ne?”, olmamasıdır; o zaman sane'te'nin mef'ulü olurdu. Ma za't-tevani “bu gevşeklik nedir?”deki gibi ism-i işaret de olmamalıdır. Hangisinin kastedildiğini cevap gösterir: ve yes'eluneke ma za yunfikune kuli'l-afve “sana ne harcayacaklarını soruyorlar; de ki: ihtiyaçtan artanı” (Bakara 2/219). Nasb ile okununca el-afve bir mef'ule cevap verir; ref' ile, el-afvu, Ebu Amr'ın kıraati, bir habere cevap verir ve za ism-i mevsuldür."
+      ],
+      "terms": [
+        "muhtas mevsul: her sayı ve cins için ayrı şekli olan",
+        "müşterek mevsul: hepsi için tek şekli olan",
+        "Tayy dilindeki zu: ism-i mevsul",
+        "za'nın ilgası: ma za'yı tek bir istifham kelimesi yapmak"
+      ],
+      "examples": [
+        "şeyler için ma (Nahl 16/96)",
+        "men, ma'nasına uyularak (Yunus 10/42)",
+        "Tayy'ın zu'su, bir müennes için",
+        "tek kelime olarak maza: cevap nasb durumunda (Bakara 2/219)"
+      ],
+      "text": [
+        "Men, ma ve el anılanlara eşittir; / Tayy yanında zu da böyle meşhurdur.\nOnlarda elleti gibi zatü de vardır, / ellati'nin yerinde de zevatü gelir.\nİstifham ma'sından sonra za, ma gibidir, / ya da men'den sonra, kelamda ilga edilmemişse."
+      ],
+      "tasks": [
+        {
+          "prompt": "Men ve ma ile söyleyin: duyduğun kimseyi duydum; duyduğun şeyi duydum.",
+          "answer": "Semi'tü men semi'te. Semi'tü ma semi'te. Men akıl sahibi için, ma söylenen şey için."
+        },
+        {
+          "prompt": "Ma za sane'te'nin iki tahlilini ve her birinin beklediği cevabı verin.",
+          "answer": "Ma mübtedadır, za ism-i mevsul ve onun haberidir, sane'te sılasıdır (zamiri hazfedilmiş): cevap ref'dedir, hayrun. Ya da maza tek kelimedir, sane'te'nin öne alınmış mef'ulüdür: cevap nasbdadır, hayran."
+        },
+        {
+          "prompt": "Müşterek mevsuller hangileridir ve müşterek ne demektir?",
+          "answer": "Men, ma, el, zu (Tayy dilinde), istifham ma'sından ya da men'inden sonra za ve sonra gelecek olan eyyun. Müşterek: tek bir şekil müfred, tesniye ve cem' için, müzekker ve müennes için kullanılır."
+        }
+      ],
+      "diagram": {
+        "caption": "Müşterek mevsuller (93–95. beyitler)",
+        "labels": {
+          "Relative": "Mevsul",
+          "Used": "Kullanılışı",
+          "Example": "Örnek",
+          "for beings with reason": "akıl sahipleri için",
+          "mostly for the rest": "çoğunlukla geri kalanlar için",
+          "on a participle": "ism-i fail ya da mef'ul başında",
+          "in the speech of Ṭayyiʾ": "Tayy dilinde",
+          "after mā or man asking": "soran ma ya da men'den sonra"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Men, ma ve el'in … vardır.",
+          "options": [
+            "her sayı için bir şekli",
+            "yalnız cem'i",
+            "hepsi için tek şekli",
+            "sılasız kullanımı"
+          ],
+          "explanation": "Tüsavi ma zükir: ellezi ve elleti'nin bütün şekillerine eşittirler."
+        },
+        {
+          "prompt": "Ma çoğunlukla … içindir.",
+          "options": [
+            "aklı olmayan şeyler",
+            "kişiler",
+            "yerler",
+            "tesniye"
+          ],
+          "explanation": "Men akıl sahipleri içindir."
+        },
+        {
+          "prompt": "Ed-daribü “döven kimse”de el …",
+          "options": [
+            "harf-i ta'riftir",
+            "ism-i mevsuldür",
+            "zaiddir",
+            "kasem harfidir"
+          ],
+          "explanation": "İsm-i failin başında ism-i mevsuldür."
+        },
+        {
+          "prompt": "Ellezi ma'nasındaki zu … diline aittir.",
+          "options": [
+            "Temim",
+            "Hicaz",
+            "Hüzeyl",
+            "Tayy"
+          ],
+          "explanation": "İnde Tayyi'in şühir."
+        },
+        {
+          "prompt": "Tayy'ın bazısında zatü … ma'nasındadır.",
+          "options": [
+            "elleti",
+            "ellezi",
+            "ellati",
+            "men"
+          ],
+          "explanation": "Ve ke'lleti eydan ledeyhim zatü."
+        },
+        {
+          "prompt": "Za yalnız … sonra ism-i mevsuldür.",
+          "options": [
+            "bir fiilden",
+            "istifham ma'sından ya da men'inden",
+            "el'den",
+            "bir nefyden"
+          ],
+          "explanation": "Be'de ma'stifhamin ev men."
+        },
+        {
+          "prompt": "Maza sane'te'de maza tek bir istifham kelimesi ise …",
+          "options": [
+            "mübtedadır",
+            "bir sıladır",
+            "haberdir",
+            "fiilin mef'ulüdür"
+          ],
+          "explanation": "O zaman za ilga edilmiştir."
+        }
+      ]
+    },
+    "34": {
+      "title": "Sıla ve zamiri",
+      "body": [
+        "Her ism-i mevsulün ardında bir sıla bulunmalıdır; sılada da mevsule dönen bir zamir, aid, olmalıdır; bu zamir sayıda ve cinste ona “uygun” (layık) olur: ellezi kame ebuhü, ellezani kame ebuhüma, elleti kame ebuha. Men ve ma'dan sonra zamir lafza da ma'naya da uyabilir. O olmasaydı sılanın mevsulle hiçbir ilgisi olmazdı.",
+        "Sıla bir cümledir “ya da onun benzeri”. Cümle haberiyye olmalıdır, muhtevasını dinleyenin zaten bilebileceği bir söz: ism-i mevsul onunla ma'rife olur; bu yüzden ca'e'llezi'dribhü “ona vur dediğim kimse geldi” denmez. Benzeri ise, ma'nası tam olduğunda, zarf ya da cer harfi ile mecrurudur: ellezi indeke “yanındaki”, ellezi fi'd-dari “evdeki”. Bunlar her zaman hazfedilen bir fiile bağlanır: istakarra “bulundu, yerleşti”.",
+        "Örnekte iki çeşit de vardır: men indi'llezi'bnühü küfil “yanımdaki, oğlu himaye altına alınan kimsedir”. İndi men'in sılasıdır, ibnühü küfile ellezi'nin sılasıdır; ibnühü'nün he'si de ona döner.",
+        "Mevsul el'in kendine mahsus bir sılası vardır: “sarih bir sıfat”, yani ism-i fail ya da ism-i mef'ul: ed-daribü, el-madrubü. Sarih sözü, isimleşmiş olan sıfatı dışarıda bırakır; es-sahib “arkadaş” gibi, orada el harf-i ta'riftir. İ'rab da sıfatın kendisinde görünür. Bu sıfat fiil ma'nası taşıdığı için ona bir fiil atfedilebilir: inne'l-mussaddikine ve'l-mussaddikati ve akradullahe “sadaka veren erkekler ve kadınlar, ve Allah'a borç vermiş olanlar” (Hadid 57/18).",
+        "El'in ardından bir muzari, “fiillerin mu'rebi”, gelmesi azdır: ma ente bi'l-hakemi't-turda hukumetühü “sen hükmü kabul edilen hakem değilsin”, Ferezdak'a nisbet edilen bir mısra. Nahivcilerin çoğu bunu şiire bırakır; İbn Malik ise ona yalnız az der."
+      ],
+      "terms": [
+        "aid: sılada ism-i mevsule dönen zamir",
+        "şibh-i cümle (cümle benzeri): zarf, ya da cer harfi ile mecruru",
+        "sarih sıfat: fiilinin ma'nasını taşıyan ism-i fail ya da ism-i mef'ul",
+        "haberiyye cümle: doğru da yanlış da olabilen söz"
+      ],
+      "examples": [
+        "sıla olarak cümle; he aiddir",
+        "zarf; cer harfi ile mecruru",
+        "beytin örneği: iki çeşit birden",
+        "el'in sılasına atfedilmiş fiil (Hadid 57/18)",
+        "muzari ile el: nadir"
+      ],
+      "text": [
+        "Hepsinin ardında bir sıla gerekir, / uygun bir zamiri içine alan;\ncümle ya da onun benzeridir kendisine bağlanan, / men indi'llezi'bnühü küfil “yanımdaki, oğlu himaye altına alınandır” gibi.",
+        "Sarih bir sıfat el'in sılasıdır; / onun fiillerin mu'rebiyle olması azdır."
+      ],
+      "tasks": [
+        {
+          "prompt": "Sılayı ve aidi bulun: ca'e'llezi kame ebuhü; ra'eytü'llezine fi'd-dari.",
+          "answer": "Birincisinde kame ebuhü, ve ebuhü'nün he'si. İkincisinde fi'd-dari; hazfedilmiş bir fiile, istakarru'ya bağlanır ve zamir o fiildedir."
+        },
+        {
+          "prompt": "Ed-daribü'deki el niçin ism-i mevsuldür de es-sahibü'deki harf-i ta'riftir?",
+          "answer": "Ed-darib fiilinin ma'nasını korumaktadır, “döven”: sarih sıfattır, öyleyse el ism-i mevsul, sıfat da onun sılasıdır. Es-sahib isimleşmiştir, “arkadaş”; el onu yalnız ma'rife yapar."
+        },
+        {
+          "prompt": "Men ile sılası zarf olan bir cümle, bir de sılası cümle olan bir cümle kurun.",
+          "answer": "Men indeke kerimün “yanındaki kimse kerimdir”. Men ketebe kerimün “yazan kimse kerimdir”; zamir fiilde müstetirdir."
+        }
+      ],
+      "diagram": {
+        "caption": "Sıla ne olabilir (97–98. beyitler)",
+        "labels": {
+          "The ṣila": "Sıla",
+          "a sentence": "cümle",
+          "verbal": "fi'liyye",
+          "nominal": "ismiyye",
+          "the like of a sentence": "cümle benzeri",
+          "an adverb": "zarf",
+          "jārr and majrūr": "cer harfi ve mecruru",
+          "a plain adjective, for al": "sarih sıfat, el için",
+          "a participle": "ism-i fail ya da ism-i mef'ul"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Sılada ism-i mevsule dönen zamir …",
+          "options": [
+            "sıladır",
+            "aiddir",
+            "bedeldir",
+            "haberdir"
+          ],
+          "explanation": "Ala damirin laikın müştemileh."
+        },
+        {
+          "prompt": "Elleti … zamir alır.",
+          "options": [
+            "müzekker",
+            "cem'",
+            "her zaman hazfedilmiş",
+            "müfred müennes"
+          ],
+          "explanation": "Layık: mevsule uygun olan."
+        },
+        {
+          "prompt": "“Cümlenin benzeri” …",
+          "options": [
+            "bir emrdir",
+            "zarf ya da cer harfi ile mecrurudur",
+            "ism-i faildir",
+            "bir sorudur"
+          ],
+          "explanation": "İndi, fi'd-dari."
+        },
+        {
+          "prompt": "Ca'e'llezi'dribhü niçin denmez?",
+          "options": [
+            "sıla haberiyye olmalıdır",
+            "zamir eksiktir",
+            "sıla ismiyye olmalıdır",
+            "fiilin faili yoktur"
+          ],
+          "explanation": "Emr, dinleyene ism-i mevsul hakkında bir şey bildirmez."
+        },
+        {
+          "prompt": "El'in sılası …",
+          "options": [
+            "bir cümledir",
+            "bir zarftır",
+            "ism-i fail ya da ism-i mef'uldür",
+            "bir masdardır"
+          ],
+          "explanation": "Ve sıfatün sarihatün sıletü el."
+        },
+        {
+          "prompt": "Men indi'llezi'bnühü küfil'de men'in sılası …",
+          "options": [
+            "ibnühü'dür",
+            "küfile'dir",
+            "ellezi'dir",
+            "indi'dir"
+          ],
+          "explanation": "Bir zarf: cümle benzeri."
+        },
+        {
+          "prompt": "Et-turda … ile el'in örneğidir.",
+          "options": [
+            "isim",
+            "nadir olan muzari",
+            "fiil-i mazi",
+            "zarf"
+          ],
+          "explanation": "Ve kevnüha bi-mu'rabi'l-ef'ali kall."
+        }
+      ]
+    },
+    "35": {
+      "title": "Mevsul eyyun",
+      "body": [
+        "Eyyun “hangisi ise”, ma gibi bir ism-i mevsuldür: her sayı ve cins için tek şekil. Ama bu müşterek mevsuller içinde mu'reb olan yalnız odur; çünkü lafızda ya da ma'nada her zaman muzaftır, izafet ise isimlere mahsustur.",
+        "Bir durum dışında hep i'rab alır. O durum, iki şeyin bir araya gelmesidir: eyyun muzaftır ve sılasının başı hazfedilmiş bir zamirdir. O zaman zamme üzere mebnidir: sümme le-nenzi'anne min külli şi'atin eyyuhüm eşeddü ale'r-rahmani itiyyen “sonra her topluluktan, Rahman'a karşı en inatçı olanı çekip çıkaracağız” (Meryem 19/69). Eyyuhüm mef'uldür, yine de zammelidir; sıla hüve eşeddü'dür, hüve hazfedilmiştir. Beyit bunu öbür taraftan söyler: “muzaf olup da sılasının başı hazfedilmiş bir zamir olmadıkça” i'rab alır.",
+        "Demek ki dört durum vardır ve üçünde i'rab alır. Ekrim eyyehüm hüve efdalü “onlardan hangisi daha faziletli ise ona ikram et”: muzaf, ama zamir yerinde. Ekrim eyyen efdalü: zamir hazfedilmiş, ama eyyun muzaf değil. Ekrim eyyen hüve efdalü: ikisi de yok. Ekrim eyyuhüm efdalü: ikisi de var, öyleyse mebni.",
+        "“Bazıları ona kayıtsız olarak i'rab verdi”, dördüncü durumda da: nasb ile eyyehüm eşeddü, meşhur kıraatlerin dışında bir okuyuştur. Beyti bitiren sözler, “ve bu hazıfta eyyun'dan başkaları eyyun'a uyar”, sonraki kaideyi başlatır: sılanın başı öbür mevsullerden sonra da, bir şartla, hazfedilebilir."
+      ],
+      "terms": [
+        "ism-i mevsul olarak eyyun: hangisi ise",
+        "sılanın başı: cümlesinin başladığı mübteda",
+        "zamme üzere mebni olmak",
+        "kayıtsız olarak (mutlaka), her durumda"
+      ],
+      "examples": [
+        "zamme üzere mebni, nasb mahallinde (Meryem 19/69)",
+        "zamir yerinde: mu'reb",
+        "muzaf ve zamir hazfedilmiş: mebni"
+      ],
+      "text": [
+        "Eyyun ma gibidir; muzaf olmadıkça i'rab alır, / sılasının başı hazfedilmiş bir zamir iken.\nBazıları ona kayıtsız olarak i'rab verdi; / bu hazıfta eyyun'dan başkaları eyyun'a uyar"
+      ],
+      "tasks": [
+        {
+          "prompt": "“Onlardan hangisi daha faziletli ise ona ikram et” sözünü eyyun'un mebni olduğu şekilde ve mu'reb olduğu bir şekilde söyleyin.",
+          "answer": "Ekrim eyyuhüm efdalü: zamme üzere mebni, muzaf ve hüve'si hazfedilmiş. Ekrim eyyehüm hüve efdalü: mansub, çünkü hüve yerindedir."
+        },
+        {
+          "prompt": "Meryem 19/69'daki eyyuhüm eşeddü'nün i'rabını söyleyin.",
+          "answer": "Eyyu: ism-i mevsul, zamme üzere mebni, mef'ul olarak nasb mahallinde; hüm: muzafun ileyh. Eşeddü: hazfedilmiş bir mübtedanın, hüve'nin haberi; cümle sıladır."
+        },
+        {
+          "prompt": "İsm-i mevsuller mebni iken eyyun niçin i'rab alır?",
+          "answer": "Lafızda ya da ma'nada her zaman muzaftır, izafet ise isimlerin alametidir. Bu, onun harfe benzemesine karşı koyar."
+        }
+      ],
+      "diagram": {
+        "caption": "Dört durumuyla eyyun (99–100. beyitler)",
+        "labels": {
+          "Muḍāf?": "Muzaf mı?",
+          "Pronoun": "Zamir",
+          "Example": "Örnek",
+          "Ayy is": "Eyyun",
+          "yes": "evet",
+          "there": "yerinde",
+          "declined": "mu'reb",
+          "no": "hayır",
+          "dropped": "hazfedilmiş",
+          "fixed on ḍamma": "zamme üzere mebni"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Öbür ism-i mevsullerin aksine eyyun …",
+          "options": [
+            "sılasızdır",
+            "mu'rebdir",
+            "harftir",
+            "yalnız müennestir"
+          ],
+          "explanation": "Ve u'ribet."
+        },
+        {
+          "prompt": "Eyyun, muzaf olup da … zamme üzere mebnidir.",
+          "options": [
+            "sılası fi'liyye olunca",
+            "cümlenin başında bulununca",
+            "sılasının başı hazfedilince",
+            "mef'ul olunca"
+          ],
+          "explanation": "Ve sadru vasliha damirun inhazef."
+        },
+        {
+          "prompt": "Ekrim eyyehüm hüve efdalü'de eyyun …",
+          "options": [
+            "mansubdur",
+            "zamme üzere mebnidir",
+            "mecrurdur",
+            "merfudur"
+          ],
+          "explanation": "Hüve zamiri yerindedir, bu yüzden i'rab alır: mef'ul."
+        },
+        {
+          "prompt": "Meryem 19/69'da eyyuhüm … mahallindedir.",
+          "options": [
+            "ref'",
+            "cer",
+            "cezm",
+            "nasb"
+          ],
+          "explanation": "Le-nenzi'anne'nin mef'ulü."
+        },
+        {
+          "prompt": "Eyyun dört durumun kaçında i'rab alır?",
+          "options": [
+            "birinde",
+            "üçünde",
+            "dördünde",
+            "ikisinde"
+          ],
+          "explanation": "İki şartın bir araya geldiği durum dışında hepsinde."
+        },
+        {
+          "prompt": "Eyyun hakkında “bazıları ona kayıtsız olarak i'rab verdi” sözü, onların … dediği ma'nasına gelir.",
+          "options": [
+            "her zaman eyyuhüm",
+            "eyyun'dan sonra sıla yok",
+            "eyyehüm eşeddü de",
+            "müennes için eyyetün"
+          ],
+          "explanation": "Dördüncü durumda da nasb."
+        }
+      ]
+    },
+    "36": {
+      "title": "Sıla zamirinin hazfı",
+      "body": [
+        "İsm-i mevsule dönen zamir, yeri açık olunca hazfedilebilir. Beyitler onu i'rabına göre ele alır. Önce merfu: ancak mübteda olduğunda ve haberi ne cümle ne de cümle benzeri olmadığında hazfedilir. Eyyun'dan sonra bu serbesttir. Öbür mevsullerden sonra eyyun'a “sıla uzatılırsa” uyar: ve hüve'llezi fi's-sema'i ilahün “gökte ilah olan O'dur” (Zuhruf 43/84), yani hüve ilahün; sıla fi's-sema'i ile uzatılmıştır. Uzatılmamışsa hazf nadirdir: ellezi hüve ahsenü yerine ellezi ahsenü (En'am 6/154), meşhur kıraatlerin dışında bir okuyuş.",
+        "Bir engel hepsi için geçerlidir: “kalan, tam bir sıla olmaya elverişliyse” zamir kesilmez. Ca'e'llezi hüve indeke ya da ca'e'llezi hüve ebuhü muntalikun'da hüve'yi kaldırın; indeke ya da ebuhü muntalikun yine de bir sıladır ve dinleyen bir şeyin eksildiğini bilemez.",
+        "Mansub zamir çokça ve açıkça hazfedilir; şartı, amiline bitişik olması ve amilinin tam bir fiil ya da bir sıfat olmasıdır: men nercu yeheb “kendisinden umduğumuz kimse verir”, yani nercuhü; zerni ve men halaktü vahiden “tek başına yarattığım kimseyi bana bırak” (Müddessir 74/11), halaktühü. Sıfatla daha az yaygındır. Munfasıl zamir hazfedilmez (ellezi iyyahü ekramtü), bir harfin amel ettiği zamir de (ellezi innehü muntalikun).",
+        "Mecrurun iki durumu vardır. İzafetle, muzaf şimdiki ya da gelecek zaman ma'nasında bir sıfat olduğunda: “kada'dan bir emrden sonra ente kadın [hükmeden] gibi”, yani fe'kdı ma ente kadın “vereceğin hükmü ver” (Taha 20/72), kadihi yerine. Harfle, ism-i mevsulün kendisi aynı harfle, aynı ma'nada ve aynı amille mecrur olduğunda: mürra bi'llezi merarte “uğradığın kimseye uğra”, merarte bihi yerine; ve yeşrabü mimma teşrabune “sizin içtiğinizden o da içer” (Mü'minun 23/33), teşrabune minhü yerine."
+      ],
+      "terms": [
+        "sılanın uzatılması (istitale): ona bağlı kelimelerle",
+        "kesmek (ihtizal): zamiri hazfetmek",
+        "sıfat (vasf): fiili gibi amel eden ism-i fail ya da ism-i mef'ul",
+        "mecrur aid: izafetle ya da bir harfle cer durumundaki dönen zamir"
+      ],
+      "examples": [
+        "merfu, sıla uzatılmış (Zuhruf 43/84)",
+        "bir fiille mansub (Müddessir 74/11)",
+        "bir sıfatla mecrur (Taha 20/72)",
+        "önce tutulmuş, sonra hazfedilmiş (Mü'minun 23/33)"
+      ],
+      "text": [
+        "sıla uzatılırsa; uzatılmazsa / hazf nadirdir; kesilmesini kabul etmediler\nkalan tam bir sıla olmaya elverişliyse. / Hazf onlarda çok ve açıktır\nmuttasıl bir aidde, mansub olunca / bir fiille ya da bir sıfatla, men nercu yeheb “kendisinden umduğumuz verir” gibi.\nBir sıfatın cer ettiğinin hazfı da böyledir, / kada'dan bir emrden sonra ente kadın “sen hükmedensin” gibi;\nmevsulü cer edenle cer edilen de böyledir, / mürra bi'llezi merarte “uğradığına uğra, çünkü o iyidir” gibi."
+      ],
+      "tasks": [
+        {
+          "prompt": "Hazfedilen zamiri yerine koyun: men halaktü; ma ente kadın; mimma teşrabune; ellezi fi's-sema'i ilahün.",
+          "answer": "Men halaktühü; ma ente kadihi; mimma teşrabune minhü; ellezi hüve fi's-sema'i ilahün."
+        },
+        {
+          "prompt": "Zamir hazfedilebilir mi? Ellezi ekramtühü; ellezi iyyahü ekramtü; ellezi innehü kerimün.",
+          "answer": "Birincisinde evet: muttasıldır ve onda bir fiil amel eder, ellezi ekramtü. İkincisinde hayır: munfasıldır. Üçüncüsünde hayır: onda bir harf, inne amel eder."
+        },
+        {
+          "prompt": "Mürra bi'llezi merarte denebilirken, ğadıbte aleyhi yerine mürra bi'llezi ğadıbte niçin denemez?",
+          "answer": "Birincisinde ism-i mevsul ile zamir aynı fiille birlikte aynı harfle mecrurdur, bu yüzden bihi anlaşılır. İkincisinde hazfedilen harf ala olurdu ve onu gösteren hiçbir şey yoktur."
+        }
+      ],
+      "diagram": {
+        "caption": "Zamir ne zaman hazfedilebilir (101–105. beyitler)",
+        "labels": {
+          "The pronoun": "Zamir",
+          "Condition": "Şart",
+          "Example": "Örnek",
+          "marfūʿ": "merfu",
+          "a subject; the ṣila drawn out": "mübteda; sıla uzatılmış",
+          "manṣūb": "mansub",
+          "attached; by a verb or adjective": "muttasıl; fiille ya da sıfatla",
+          "majrūr by iḍāfa": "izafetle mecrur",
+          "the muḍāf an adjective": "muzaf bir sıfat",
+          "majrūr by a particle": "harfle mecrur",
+          "the relative has the same one": "mevsulde de aynı harf var"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Eyyun'dan başka mevsullerden sonra merfu zamir kaide olarak … hazfedilir.",
+          "options": [
+            "sıla uzatılınca",
+            "mevsul müennes olunca",
+            "sıla bir fiil olunca",
+            "fail olunca"
+          ],
+          "explanation": "İn yustatal vaslün."
+        },
+        {
+          "prompt": "Ellezi fi's-sema'i ilahün'de ne hazfedilmiştir?",
+          "options": [
+            "fi",
+            "ilahün",
+            "hüve",
+            "ellezi"
+          ],
+          "explanation": "Hüve ilahün: mübteda."
+        },
+        {
+          "prompt": "Ca'e'llezi hüve indeke'de hüve hazfedilemez, çünkü …",
+          "options": [
+            "munfasıldır",
+            "kalanı bir sıla olabilir",
+            "indeke kısadır",
+            "mef'uldür"
+          ],
+          "explanation": "İn saluha'l-baki li-vaslin mükmili."
+        },
+        {
+          "prompt": "Men nercu yeheb … yerindedir.",
+          "options": [
+            "men nercu ente",
+            "men hüve nercu",
+            "men nercu bihi",
+            "men nercuhü"
+          ],
+          "explanation": "Mef'ul; muttasıldır ve onda bir fiil amel eder."
+        },
+        {
+          "prompt": "Hangi zamir hazfedilebilir?",
+          "options": [
+            "ellezi ekramtühü",
+            "ellezi iyyahü ekramtü",
+            "ellezi innehü kerimün",
+            "hiçbiri"
+          ],
+          "explanation": "Muttasıl ve bir fiille mansub."
+        },
+        {
+          "prompt": "Ma ente kadın'da hazfedilen zamir …",
+          "options": [
+            "merfudur",
+            "bir sıfatla mecrurdur",
+            "kane ile mansubdur",
+            "bir harfle mecrurdur"
+          ],
+          "explanation": "Kadihi: sıfat ona muzaftır."
+        },
+        {
+          "prompt": "Mürra bi'llezi merarte caizdir, çünkü …",
+          "options": [
+            "fiil emrdir",
+            "bihi haberdir",
+            "mevsul aynı be ile mecrurdur",
+            "sıla uzundur"
+          ],
+          "explanation": "Bi-ma'l-mevsule cerr."
+        }
+      ]
+    },
+    "37": {
+      "title": "Harf-i ta'rif ve zaid el",
+      "body": [
+        "Harf-i ta'rif nekre bir ismi ma'rife yapar: nemat, “bir yaygı”, onu tanıttığınızda en-nemat olur. “El bir ta'rif harfidir, ya da yalnız lam”: iki eski görüş. Halil'e göre harf-i ta'rif el'dir, iki harfi birden; Sibeveyh'e göre, şarihlerin ondan naklettiği gibi, yalnız lamdır ve hemze yalnız söze başlanabilsin diye getirilmiştir.",
+        "Şarihler, şairin bir yana bıraktığı bu el'in ma'nalarını sıralar. Bilinen bir şeye işaret edebilir (el-ahd): erselna ila Fir'avne rasulen fe-asa Fir'avnü'r-rasule “Firavun'a bir elçi gönderdik, Firavun da o elçiye karşı geldi” (Müzzemmil 73/15–16). Bütün cinsi içine alabilir (el-istiğrak): inne'l-insane le-fi husrin “insan gerçekten ziyandadır” (Asr 103/2). Ya da şeyin mahiyetini kastedebilir (el-hakika): ve ce'alna mine'l-ma'i külle şey'in hayyin “her canlı şeyi sudan yaptık” (Enbiya 21/30).",
+        "Ama el zaid de olabilir ve hiçbir şeyi ma'rife yapmaz. Bazı kelimelerde zaiddir, yine de hiç ayrılmaz: el-Lat, bir putun adı, özel isim olarak ma'rife; el-ane “şimdi”; ellezine ve ellati, sılalarıyla ma'rife.",
+        "Başka yerlerde şairin zaruretiyle zaiddir. Benatü evber değersiz bir mantar çeşidinin adıdır; bir şair ise benatü'l-evber demiştir. Tıbte'n-nefse ya Kaysü “gönlün razı oldu, ey Kays”da en-nefse temyizdir; temyiz ise Basralılara göre nekredir: tıbte nefsen. Kufeliler ma'rife temyizi caiz görür ve burada zarurete ihtiyaç duymaz. Es-seri “asil” sözünü İbn Malik mısraını doldurmak için eklemiştir."
+      ],
+      "terms": [
+        "ta'rif edatı: harf-i ta'rif",
+        "zaten bilinen bir şey için el (ahd)",
+        "bütün cinsi içine alan el (istiğrak)",
+        "zaid el: hiçbir şeyi ma'rife yapmaz"
+      ],
+      "examples": [
+        "daha önce anılan elçi (Müzzemmil 73/15–16)",
+        "bütün cins (Asr 103/2)",
+        "zaid ve hiç düşmez",
+        "zaruretle zaid: el'li bir temyiz"
+      ],
+      "text": [
+        "El bir ta'rif harfidir, ya da yalnız lam; / bir nemat'ı “yaygı” tanıtınca ona en-nemat de.\nAyrılmaz olarak ziyade edildiği de olur, el-Lat'ta, / el-ane'de, ellezine'de, sonra ellati'de olduğu gibi;\nve zaruretle, benatü'l-evber gibi; / “ve gönlün razı oldu, ey Kays” da böyledir, asil olan."
+      ],
+      "tasks": [
+        {
+          "prompt": "Her birinde el ne ma'naya gelir: fe-asa Fir'avnü'r-rasule; inne'l-insane le-fi husrin; el-Latü?",
+          "answer": "Birincisi zaten bilinene, az önce anılan elçiye işaret eder; ikincisi bütün cinsi içine alır; üçüncüsü zaiddir, çünkü el-Lat özel isim olarak ma'rifedir."
+        },
+        {
+          "prompt": "Ellezine'nin el'i ile er-racul'ün el'i niçin aynı değildir?",
+          "answer": "Er-racul el'i ile ma'rife olur: o olmadan racul nekredir. Ellezine sılasıyla ma'rifedir, bu yüzden el'i ona ta'rif katmaz: zaiddir, ama hiç düşmez."
+        },
+        {
+          "prompt": "Basralılar ile Kufeliler tıbte'n-nefse hakkında nasıl ayrılır?",
+          "answer": "Basralılara göre temyizin nekre olması gerekir, bu yüzden el zaruretle zaiddir. Kufeliler ma'rife temyizi caiz görür."
+        }
+      ],
+      "diagram": {
+        "caption": "El'in çeşitleri (93. ve 106–108. beyitler)",
+        "labels": {
+          "al": "el",
+          "defining": "ta'rif eden",
+          "something known": "bilinen bir şey",
+          "the whole kind": "bütün cins",
+          "the nature": "mahiyet",
+          "extra": "zaid",
+          "always there": "her zaman var",
+          "by constraint": "zaruretle",
+          "relative": "mevsul",
+          "on a participle": "ism-i fail ya da mef'ulde"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "Harf-i ta'rifin yalnız lam olduğu görüşü … nakledilir.",
+          "options": [
+            "Halil'den",
+            "Sibeveyh'ten",
+            "Kisai'den",
+            "İbn Akil'den"
+          ],
+          "explanation": "Halil: el, iki harfi birden."
+        },
+        {
+          "prompt": "Fe-asa Fir'avnü'r-rasule'de el … işaret eder.",
+          "options": [
+            "bütün cinse",
+            "şeyin mahiyetine",
+            "hiçbir şeye değil, zaid olarak",
+            "zaten bilinen birine"
+          ],
+          "explanation": "Hemen önce anılan elçi."
+        },
+        {
+          "prompt": "El-Lat'ta el …",
+          "options": [
+            "zaiddir ve hiç ayrılmaz",
+            "ism-i mevsuldür",
+            "cins için harf-i ta'riftir",
+            "yalnız şiirde zaiddir"
+          ],
+          "explanation": "Lazimen ke'l-Lati: özel isim olarak ma'rifedir."
+        },
+        {
+          "prompt": "Ellezine … ma'rifedir.",
+          "options": [
+            "el'iyle",
+            "ya'sıyla",
+            "sılasıyla",
+            "bir işaretle"
+          ],
+          "explanation": "Bu yüzden el'i zaiddir."
+        },
+        {
+          "prompt": "Benatü evber yerine benatü'l-evber …",
+          "options": [
+            "alışılmış şekildir",
+            "şair zaruretidir",
+            "bir Kufe kaidesidir",
+            "bir cem'dir"
+          ],
+          "explanation": "Ve li'dtırarin."
+        },
+        {
+          "prompt": "Tıbte'n-nefse'de Basralılar el'i zaid sayar, çünkü …",
+          "options": [
+            "temyiz nekredir",
+            "nefs müennestir",
+            "nefs özel isimdir",
+            "fiil mazidir"
+          ],
+          "explanation": "Onu tıbte nefsen diye anlarlar."
+        },
+        {
+          "prompt": "İnne'l-insane le-fi husrin'de el …",
+          "options": [
+            "zaiddir",
+            "Firavun'a işaret eder",
+            "ism-i mevsuldür",
+            "bütün cinsi içine alır"
+          ],
+          "explanation": "Sonra istisna edilenler dışında her insan."
+        }
+      ]
+    },
+    "38": {
+      "title": "Özel isimlerde el ve galebe ile alem olanlar",
+      "body": [
+        "Alemin harf-i ta'rife ihtiyacı yoktur. Yine de bazı adlarda, “alındığı şeye göz atmak için” (li-lemhi'l-asl), el bulunur: el-Fadl, bir masdardan, “lütuf”; el-Haris, bir sıfattan, “toprağı süren”; en-Nu'man, bir isimden, kan için kullanılan bir sözden. El ile konuşan, eski ma'nanın adın içinden görünmesine izin verir; onsuz ad yalnız addır.",
+        "“Onu anmak ile hazfetmek birdir”: ma'rifelik bakımından birdir, çünkü ad her iki durumda da ma'rifedir. Şarihler iki sınır ekler. Ma'na aynı değildir, çünkü el ile asla göz atılır. Bir de semai olarak öğrenilir: el-Hasen ve el-Abbas denir, el-Muhammed ise denmez.",
+        "Sonra alem olmanın başka bir yolu: galebe. Birçok kişi için söylenebilecek bir söz, bir tanesi için o kadar çok kullanılır ki onun alemi olur. Bu bir izafet olabilir: İbn Ömer, İbn Abbas ve İbn Mes'ud, babalarının başka oğulları da olduğu halde, Abdullah adlı üç kişiyi kasteder. Ya da el'li bir isim olabilir: el-Akabe, “sarp yol”, böyle tek bir yol için; el-Medine, Resulullah'ın şehri için; en-Necm “yıldız”, Ülker için.",
+        "Bu sonuncuların el'i iki yerde hazfedilmelidir: ad nida edilince, şair el-A'şa için ya A'şa, ve muzaf yapılınca, hazihi medinetü rasulillahi “bu, Allah Resulü'nün şehridir”. Başka yerde ancak nadiren düşer: haza ayyukun tali'an “işte Ayyuk (Capella yıldızı), doğuyor”."
+      ],
+      "terms": [
+        "adın alındığı şeye göz atmak (lemh-i asl)",
+        "galebe ile alem: en çok bir kişi için kullanıla kullanıla ad olmuş söz",
+        "sema': kıyasla değil, Arapların kullanımından bilinen"
+      ],
+      "examples": [
+        "bir masdardan, bir sıfattan, bir isimden",
+        "galebe ile alemler: izafet",
+        "galebe ile alemler: el ile",
+        "el hazfedilmiş: nida edilince ve muzaf olunca"
+      ],
+      "text": [
+        "Bazı alemlerin başına o gelmiştir, / nakledildikleri şeye göz atmak için,\nel-Fadl, el-Haris ve en-Nu'man gibi; / onu anmak ile hazfetmek birdir.\nGalebe ile alem olduğu da olur / bir muzafın ya da el'li olanın, el-Akabe gibi;\nbunun el'ini, nida eder ya da muzaf yaparsan, hazfetmeyi / vacip bil; başka yerde ise bazen düşer."
+      ],
+      "tasks": [
+        {
+          "prompt": "El'i hazfedin ya da tutun ve sebebini söyleyin: ey A'şa; Allah Resulü'nün şehri (el-Medine); el-Haris geldi.",
+          "answer": "Ya A'şa: nidada hazfedilmiş. Medinetü rasulillahi: muzaf olduğu için hazfedilmiş. Ca'e'l-Harisü ya da ca'e Harisün: serbest, çünkü bu el yalnız asla göz atar."
+        },
+        {
+          "prompt": "Menkul ad ile galebe ile alem olan arasındaki fark nedir?",
+          "answer": "Menkul ad konmuştur: biri oğluna Fadl adını verir. Galebe ile alemi kimse koymaz; birçok kişiye uygun bir söz bir kişi için o kadar sık kullanılır ki, İbn Ömer gibi, yalnız onu kasteder olur."
+        },
+        {
+          "prompt": "El-Fadl ile Fadl büsbütün aynı mıdır?",
+          "answer": "Ma'rifelikte evet: ikisi de özel isim olarak ma'rifedir. Ma'nada tam değil: el ile konuşan, adın alındığı lütuf ma'nasına göz atar."
+        }
+      ],
+      "diagram": {
+        "caption": "Özel isimler ve el (107–112. beyitler)",
+        "labels": {
+          "Name": "Ad",
+          "Its al": "El'i",
+          "May it go?": "Düşebilir mi?",
+          "extra, part of the name": "zaid, adın parçası",
+          "never": "hiçbir zaman",
+          "a glance at the origin": "asla göz atma",
+          "freely": "serbestçe",
+          "of a name by prevalence": "galebe ile olan alemin",
+          "when called or muḍāf": "nida edilince ya da muzaf olunca"
+        }
+      },
+      "quiz": [
+        {
+          "prompt": "El, el-Fadl gibi adların başına … gelir.",
+          "options": [
+            "onları ma'rife yapmak için",
+            "cem' için",
+            "asıllarına göz atmak için",
+            "zaruretle"
+          ],
+          "explanation": "Li-lemhi ma kad kane anhü nukıla."
+        },
+        {
+          "prompt": "Ma'rifelik bakımından el-Fadl'ın el'ini tutmak ya da hazfetmek …",
+          "options": [
+            "birdir",
+            "yasaktır",
+            "gereklidir",
+            "yanlıştır"
+          ],
+          "explanation": "Fe-zikru za ve hazfühü siyyan."
+        },
+        {
+          "prompt": "El-Haris … aktarılmıştır.",
+          "options": [
+            "bir masdardan",
+            "bir fiilden",
+            "bir cümleden",
+            "bir sıfattan"
+          ],
+          "explanation": "Bir ism-i fail: “toprağı süren”."
+        },
+        {
+          "prompt": "İbn Ömer … tek bir kişiyi kasteder.",
+          "options": [
+            "künyesi olarak",
+            "galebe ile",
+            "kıyasla",
+            "bir işaretle"
+          ],
+          "explanation": "Bi'l-ğalebeh: alem olmuş bir izafet."
+        },
+        {
+          "prompt": "Nidada galebe ile alem olanın el'i …",
+          "options": [
+            "tutulur",
+            "şeddelenir",
+            "vacip olarak hazfedilir",
+            "yerine tenvin gelir"
+          ],
+          "explanation": "İn tünadi … evcib: ya A'şa."
+        },
+        {
+          "prompt": "El-Akabe, galebe ile alemlerin … çeşidindendir.",
+          "options": [
+            "el'li olan",
+            "izafet olan",
+            "mürtecel olan",
+            "cümle olan"
+          ],
+          "explanation": "Mashubü el ke'l-akabeh."
+        },
+        {
+          "prompt": "El-Muhammed denmez, çünkü …",
+          "options": [
+            "Muhammed bir fiildir",
+            "muzaftır",
+            "bir künyedir",
+            "bu el semai olarak öğrenilir"
+          ],
+          "explanation": "Araplar onu yalnız bazı adlarla kullanmıştır."
+        }
+      ]
     }
   }
 }
