@@ -88,6 +88,54 @@ Everything is a draft until reviewed. Points to check first:
     la-yusjananna, Yūsuf 12:32; the weak verbs of lesson 18: al-Kahf 18:14, al-Tawba 9:18). The sentences of the
     usual grammar examples (qāma Zaydun) are written as in the other primers.
 
+## Second reading of lessons 1–26 (27 December 2026)
+
+By a reader who did not write them. The Cairo print pp. 130–133 at 400 dpi, letter by letter (doubtful places at 900 dpi),
+beside de Sacy pp. 2–11 at 250 dpi. All 71 verses stand once, in order, on the page the lesson names; nothing is missing. Every
+hemistich scans as rajaz (script, two by hand: v. 42, where the wāw of أُولَاتُ is only written, and v. 61, أَنَا with a short second
+syllable). Every quotation of the Qurʾān compared with the text (letters, vowels, sura and verse). **No change to the Arabic of
+the verses.**
+
+### Slips of the print not noted before
+
+The text has the right reading already, de Sacy's in each case; each would break the metre, the grammar or the sense:
+
+- v. 6 «جائز» (a dot under the first letter) for «حَائِزٌ»; v. 9 «والقوم عم» for «وَالْقَوْلُ»; v. 11 «وأنت» for «وَأَتَتْ»; v. 27
+  «الاسماء» for «الْأَسْمَا» (the hamza breaks the metre); v. 45 «كلم تكون» for «تَكُونِي» (the yāʾ is dropped); v. 49 «أو واوا» for
+  «أَوْ وَاوٌ»; v. 64 «الخف لا انتمى» (the lām set after the word) for «الْخُلْفُ انْتَمَى».
+- Spelling only: v. 37 «أولوا» for أُولُو; v. 40 «فانتبة» and v. 45 «مظلمة», with dots, for the hāʾ of the rhyme.
+- De Sacy's vowels where ours differ on purpose: v. 2 الشُّرَفَا (ours الشَّرَفَا; both are read, "the noble" or "honour"); v. 11
+  فَعَلْتُ; v. 18 سُلِمَا and وَسَمَا; v. 21 يُسْكَنَا and v. 27 وَانْصِبَنْ (neither scans); v. 40 وَالْمُلْحَقُ; v. 50 وَالْأَلِفُ. In v. 7
+  he reads بِدَرَجَاتِ, in v. 53 وَابْنِ.
+
+### Corrected in the lessons (English, and in all eight translations unless named)
+
+- 1: task 4, the end of the word is cut off (not "a long final syllable is shortened"; ar kept); quiz 6, the verse has wa-hwa, not
+  wa-huwa (Latin and Cyrillic only).
+- 2: qawl is any utterance that has a meaning, complete or not (it had "meaningful", the word used for kalām; body, term, task 3;
+  English only: the translations kept the two apart).
+- 3: task 1, it is anā that takes none of the other signs, not every pronoun (some stand in the place of jarr, as task 2 says).
+- 5, 7, 11, 16, 19, 21: references to a lesson by number are now to the verses.
+- 7: the past is fixed on sukūn with a *vowelled* pronoun of the doer (ḍarabā and ḍarabū have one too).
+- 10: task 1, sallamtu (was salamtu; en, nl, fr, ru).
+- 11: task 2 asked how the two are told apart without vowels and answered "by the vowel": question and answer reworded.
+- 12: ʿishrūna has no singular because ʿishr is not said; it is ʿashara that would give "thirty at least" (body, task 2). In
+  Urdu also "lack one of the conditions" (it read as "no condition is found in them").
+- 15: the verse says radif, a verb, of the word after al (it does not call it radīf; ar had it right); quiz 5 asked for the
+  meaning of "al-ṣarf" with "conjugation" among the wrong answers: now ṣarf in lā yanṣarif (fa had it right).
+- 16: v. 45, the dropping is the mark for jazm and naṣb (was "its mark"; en, fr, id).
+- 21: a pronoun is in naṣb after inna and its sisters too, not only after a verb.
+- 23: quiz 1 had a second right answer ("after inna", where the detached is not used either): now "after innamā"; quiz 6 called
+  khiltanīhi, a whole sentence, an object: it now asks about the hāʾ, with two other options and the explanation to match.
+
+### For the teacher
+
+- The list above ("For the teacher", points 1–15) stands. Kept from common knowledge, not in the print: the ḥadīth «إن يكنه فلن
+  تسلط عليه» (23), and the half-lines in 10 (inna abāhā), 13 (two), 20 (illāki), 24 (ḍaminat iyyāhum, in the verse of the other
+  copies) and 26 (qadniya), without poets' names.
+- v. 2: الشَّرَفَا or الشُّرَفَا; v. 11: the tāʾ of فَعَلْتَ or فَعَلْتُ.
+- 23: Sībawayh as the «غيري» of v. 65, for kāna and for ẓanna alike.
+
 ## Part `alam`, lessons 27–38 (27 December 2026)
 
 Lesson numbers in this section count within the part: lesson 1 here is lesson 27 of the book.

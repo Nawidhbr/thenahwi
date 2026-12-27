@@ -19,8 +19,8 @@ by itself. A primer's `subject` must match its lane (checked by the validation).
 
 | Path | 0 · introduction (all paths) | 1 · beginner | 2 · intermediate | 3 · advanced |
 | --- | --- | --- | --- | --- |
-| Indian | `mabadi` | ṣarf: Mīzān al-ṣarf (`mizan`) · naḥw: Naḥw-i Mīr (`nahwmir`), al-ʿAwāmil al-miʾa (`awamilmia`) | naḥw: Hidāyat al-naḥw (`hidaya`) | ṣarf: al-Shāfiya (`shafiya`) · naḥw: al-Kāfiya (`kafiya`), Sharḥ Jāmī (`jami`, in stages) |
-| Ottoman | `mabadi` | ṣarf: al-Amthila (`amthila`), Bināʾ al-afʿāl (`bina`), al-Maqṣūd (`maqsud`) | ṣarf: al-ʿIzzī (`izzi`), Marāḥ al-arwāḥ (`marah`) · naḥw: Birgivī's al-ʿAwāmil (`awamil`), Iẓhār al-asrār (`izhar`) | naḥw: al-Kāfiya (`kafiya`), Sharḥ Jāmī (`jami`, in stages) |
+| Indian | `mabadi` | ṣarf: Mīzān al-ṣarf (`mizan`) · naḥw: Naḥw-i Mīr (`nahwmir`), al-ʿAwāmil al-miʾa (`awamilmia`) | naḥw: Hidāyat al-naḥw (`hidaya`) | ṣarf: al-Shāfiya (`shafiya`) · naḥw: al-Kāfiya (`kafiya`), Sharḥ Jāmī (`jami`) |
+| Ottoman | `mabadi` | ṣarf: al-Amthila (`amthila`), Bināʾ al-afʿāl (`bina`), al-Maqṣūd (`maqsud`) | ṣarf: al-ʿIzzī (`izzi`), Marāḥ al-arwāḥ (`marah`) · naḥw: Birgivī's al-ʿAwāmil (`awamil`), Iẓhār al-asrār (`izhar`) | naḥw: al-Kāfiya (`kafiya`), Sharḥ Jāmī (`jami`) |
 | North-African | `mabadi` | naḥw: al-Ājurrūmiyya (`ajurrumiyya`) | ṣarf: al-ʿIzzī, Lāmiyyat al-afʿāl (`lamiyya`) · naḥw: Qaṭr al-nadā (`qatr`) | naḥw: the Alfiyya (`alfiyya`) |
 
 The Ottoman path reads ṣarf first, as its madrasas did (the five books of the *ṣarf cümlesi* before naḥw: its naḥw
@@ -66,7 +66,7 @@ exercises (`tasks`) and a test. Each book's print, and how its text was checked,
 | `kafiya` | al-Kāfiya | nahw, advanced | Constantinople 1302/1885 (Arabic; [scan](https://archive.org/details/20260623_20260623_1051)) | 305 (the whole book, pp. 2–45) | 236 |
 | `alfiyya` | al-Alfiyya | nahw, advanced | Cairo 1896 (Arabic, verse; [scan](https://archive.org/details/hdhkitbmajmminmu00jazauoft)) | 398, the whole poem, 1,002 verses (pp. 130–175) | 267 |
 | `shafiya` | al-Shāfiya | sarf, advanced | Cairo 1312/1894 (Arabic; [scan](https://archive.org/details/ldpd_14439762_000)) | 358 (the whole book, pp. 2–16) | 211 |
-| `jami` | Sharḥ Jāmī (al-Fawāʾid al-Ḍiyāʾiyya) | nahw, advanced | Ottoman print, no place named, 1303/1885–86 (Arabic; [scan](https://archive.org/details/molla-cami-kafiye-serhi)) | 64 quoted from pp. 2–19 (a selection) | 19 so far |
+| `jami` | Sharḥ Jāmī (al-Fawāʾid al-Ḍiyāʾiyya) | nahw, advanced | Ottoman print, no place named, 1303/1885–86 (Arabic; [scan](https://archive.org/details/molla-cami-kafiye-serhi)) | 796 quoted from pp. 2–284 (a selection) | 214 |
 
 How each text was transcribed and checked, and every doubtful reading for the teacher, is in
 `packages/content/primers/notes/<id>.md`.
@@ -105,7 +105,7 @@ exists, the lessons follow its order and the page names it, but its text is not 
   true is our lessons with quotations: `text` holds only the passages quoted. Sharḥ Jāmī is one (since 20 December
   2026): a long mixed commentary, it is quoted, not given whole; each quotation is a stretch of the print without
   cuts, the words of al-Kāfiya inside it between «…», and it has no text page of its own.
-  A book put on the site in stages (al-Kāfiya, from 19 December 2026 until it was whole on 27 December; the Alfiyya, al-Shāfiya and Sharḥ Jāmī, since 20 December 2026) lists its parts not yet done in `soon` (id, title,
+  A book put on the site in stages (as al-Kāfiya, the Alfiyya, al-Shāfiya and Sharḥ Jāmī were from 19 or 20 to 27 December 2026; none is now) lists its parts not yet done in `soon` (id, title,
   Arabic, transliteration, in the book's order after `parts`): its page shows them as quiet cards "in preparation", its
   text page names them, its last lesson so far says that more are coming instead of "the last lesson", and it has no
   exam or certificate until `soon` is empty (`primerUnfinished` in `lib/course.ts`; the certificate page and the

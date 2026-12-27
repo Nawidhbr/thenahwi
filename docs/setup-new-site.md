@@ -155,11 +155,8 @@ themselves once a part is on.
 13. **Social accounts.** The Mantiqi's (`SITE.social`); The Nahwi has none of its own.
 14. **News.** Gathered by The Mantiqi (`docs/news.md`); nothing to set up here.
 15. **Uptime.** On since 6 December 2026 (`.github/workflows/uptime.yml`, every three hours); since the shared Supabase project's address is in the code (18 December 2026), its auth health is checked too, as The Mantiqi's check does.
-16. **More content.** The books still in preparation on the paths, level 3 above all: al-Kāfiya is whole (27 December 2026,
-    236 lessons); the Alfiyya (267 lessons) and al-Shāfiya
-    (211 lessons) are whole too; begun is Sharḥ Jāmī (20 December 2026: its opening up to the diptote, quoted from pp. 2–19 of an Ottoman print of
-    1303/1885–86, in 19 lessons; the rest, from the diptote to the particle, is listed in `soon` of `primers/jami.json`;
-    notes in `primers/notes/jami.md`). A public-domain print first for every book (`docs/content.md`, "The paths and
+16. **More content.** Every book on the paths is on the site: level 3 is whole since 27 December 2026
+    (al-Kāfiya 236 lessons, the Alfiyya 267, al-Shāfiya 211, Sharḥ Jāmī 214; notes in `primers/notes/<id>.md`). A public-domain print first for every book (`docs/content.md`, "The paths and
     their books").
     Translations follow in their own pass (`docs/i18n.md`), each language from its `GLOSSARY.md`.
 
