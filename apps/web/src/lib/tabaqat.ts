@@ -3,21 +3,24 @@ import { fmt, LIVE_LOCALES, RTL, t } from "../i18n";
 import { diedHijri, hijriCentury, honestDied, kbPath, lastPlace } from "./kb";
 
 /**
- * The ṭabaqāt works on the site whole (packages/content/tabaqat/<id>.json; docs/tabaqat-pipeline.md): Ibn al-Anbārī's
- * Nuzhat al-alibbāʾ and al-Suyūṭī's Bughyat al-wuʿāt. The overview at /<locale>/tabaqat/, each book at
- * /<locale>/tabaqat/<book>/, each entry at /<locale>/tabaqat/<book>/<id>/ (the Bughya's only in English, in Arabic and
- * in the languages it is translated into: `entryLanguages`, `entryLocale`), and the links from the scholars to their
+ * The ṭabaqāt works on the site whole (packages/content/tabaqat/<id>.json; docs/tabaqat-pipeline.md): al-Sīrāfī's
+ * Akhbār al-naḥwiyyīn al-Baṣriyyīn, Ibn al-Anbārī's Nuzhat al-alibbāʾ and al-Suyūṭī's Bughyat al-wuʿāt. The overview at /<locale>/tabaqat/, each book at
+ * /<locale>/tabaqat/<book>/, each entry at /<locale>/tabaqat/<book>/<id>/ (al-Sīrāfī's and the Bughya's only in English,
+ * in Arabic and in the languages they are translated into: `entryLanguages`, `entryLocale`), and the links from the scholars to their
  * entries. A book in a language is the English with that language's translation laid over it (`tabaqatIn`,
  * i18n/<code>/tabaqat/<book>.json); in Arabic, the print's own language, the pages show the Arabic alone (`arabicAlone`).
  */
+export const AKHBAR_ID = "akhbar";
 export const NUZHAT_ID = "nuzhat";
 export const BUGHYA_ID = "bughya";
+/** The books in the order the site shows them: by their authors' dates (al-Sīrāfī, Ibn al-Anbārī, al-Suyūṭī). */
+export const BOOK_ORDER = [AKHBAR_ID, NUZHAT_ID, BUGHYA_ID];
 /**
- * The books in the order the site shows them (the story of the first centuries, then the full reference), in a language:
- * what is translated into it laid over the English (`tabaqatIn`), the rest in English.
+ * The books in the order the site shows them, in a language: what is translated into it laid over the English
+ * (`tabaqatIn`), the rest in English.
  */
 export const tabaqatBooks = (locale = "en"): TabaqatBookIn[] =>
-  [NUZHAT_ID, BUGHYA_ID].map((id) => getTabaqat().find((b) => b.id === id)).filter((b): b is TabaqatBook => !!b).map((b) => tabaqatIn(b, locale));
+  BOOK_ORDER.map((id) => getTabaqat().find((b) => b.id === id)).filter((b): b is TabaqatBook => !!b).map((b) => tabaqatIn(b, locale));
 export const tabaqatBook = (id: string, locale = "en"): TabaqatBookIn | undefined => {
   const b = getTabaqat().find((x) => x.id === id);
   return b && tabaqatIn(b, locale);
@@ -27,19 +30,22 @@ export const nuzhat = (): TabaqatBookIn | undefined => tabaqatBook(NUZHAT_ID);
 export const arabicAlone = (locale: string) => locale === TABAQAT_ORIGINAL;
 
 /** The photo of a book's pages (each book its own, from config/photos.ts). */
-export const BOOK_PHOTO: Record<string, string> = { [NUZHAT_ID]: "zellij-glazed-inscription", [BUGHYA_ID]: "stucco-script-interlace" };
+export const BOOK_PHOTO: Record<string, string> = { [AKHBAR_ID]: "carved-stucco-stars", [NUZHAT_ID]: "zellij-glazed-inscription", [BUGHYA_ID]: "stucco-script-interlace" };
 /** About how many entries a book has in all, while it is being merged (the Bughya: the 2,209 of the lists). */
-export const BOOK_SIZE: Record<string, number> = { [NUZHAT_ID]: 181, [BUGHYA_ID]: 2200 };
+export const BOOK_SIZE: Record<string, number> = { [AKHBAR_ID]: 27, [NUZHAT_ID]: 181, [BUGHYA_ID]: 2200 };
 
-/** The book's own texts of the interface: the Nuzha's at the top of kb.tabaqat (the first book), the Bughya's under `bughya`. */
-export function bookText(locale: string, b: TabaqatBook) {
+/**
+ * The book's own texts of the interface: the Nuzha's at the top of kb.tabaqat (the first book on the site), the Bughya's
+ * under `bughya`, al-Sīrāfī's under `akhbar`.
+ */
+export function bookText(locale: string, b: Pick<TabaqatBook, "id">) {
   const T = t(locale).kb.tabaqat;
-  const B = b.id === NUZHAT_ID ? T : T.bughya;
+  const B = b.id === AKHBAR_ID ? T.akhbar : b.id === BUGHYA_ID ? T.bughya : T;
   return {
     title: B.title,
     description: B.description,
     lead: B.lead,
-    summary: b.id === NUZHAT_ID ? T.overview.nuzhatSummary : T.bughya.summary,
+    summary: b.id === AKHBAR_ID ? T.akhbar.summary : b.id === BUGHYA_ID ? T.bughya.summary : T.overview.nuzhatSummary,
     introTitle: B.introTitle,
     entriesTitle: B.entriesTitle,
     entriesLead: B.entriesLead,
@@ -86,6 +92,10 @@ export function tabaqatEntriesFor(slug: string, locale: string): { book: Tabaqat
     const hit = hits.find((x) => x.book.id === book.id);
     return hit ? [{ book, entry: hit.entry, href: entryHref(book, hit.entry, locale) }] : [];
   });
+}
+/** A scholar's entry in al-Sīrāfī's Akhbār, with its path (in English until the entries are translated). */
+export function akhbarEntryOf(slug: string, locale: string): { entry: TabaqatEntry; href: string } | undefined {
+  return tabaqatEntriesFor(slug, locale).find((x) => x.book.id === AKHBAR_ID);
 }
 /** A scholar's entry in the Nuzhat, with its path. */
 export function nuzhatEntryOf(slug: string, locale: string): { entry: TabaqatEntry; href: string } | undefined {

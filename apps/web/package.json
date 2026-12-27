@@ -7,9 +7,9 @@
     "predev": "npm run validate -w @nahwi/content",
     "dev": "astro dev",
     "prebuild": "npm run validate -w @nahwi/content",
-    "build": "astro build",
+    "build": "node --max-old-space-size=4096 ../../node_modules/astro/bin/astro.mjs build",
     "preview": "astro preview",
-    "test": "vitest run"
+    "test": "vitest run --maxWorkers=1 --no-isolate"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.0",

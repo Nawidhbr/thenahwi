@@ -26,6 +26,9 @@ The site never reads the content JSON files directly: `npm run validate -w @nahw
 
 - `npm run build` validates the content, builds `apps/web` and copies `apps/web/dist` to `dist/`, which Vercel serves
   (`vercel.json`: install and build commands, output directory, redirects, headers).
+- The site has some 40,000 pages. The build gets 4 GB of heap in `apps/web/package.json` (an 8 GB machine, Vercel's too,
+  gives Node only 2 GB by itself, which is no longer enough; measured 2026-12-27: 5 GB in all at its peak), and the unit
+  tests run in one process that reads the content once (`--maxWorkers=1 --no-isolate`: 40 seconds instead of five minutes).
 - `npm run check` runs everything a change must pass: the engine tests, the web unit tests (vitest), the content
   validation, the build, `scripts/check-site.mjs` (broken links, a missing title, description, canonical or
   og:image, a page without exactly one `<h1>`, bad JSON-LD, two English pages with one title) and the Playwright
@@ -45,9 +48,11 @@ The site never reads the content JSON files directly: `npm run validate -w @nahw
   tables) and the moderation page are English only. The entries of Bughyat al-wuʿāt (`/<locale>/tabaqat/bughya/<id>/`,
   about 2,200 pages) are built in English, in Arabic (the print alone) and in each language an entry is translated
   into, which since 13 December 2026 is every language (`pageIn` in `i18n/index.ts`; the language menu leads elsewhere
-  through `englishOnlyFallback` where a page is missing).
+  through `englishOnlyFallback` where a page is missing). Al-Sīrāfī's Akhbār (`/<locale>/tabaqat/akhbar/<id>/`, 27
+  entries) follows the same rule (`entryLanguages: "en"`), and is in every language since 27 December 2026.
   Moved pages keep their old addresses as permanent redirects in `vercel.json` (the Nuzha's entries moved from
-  `/tabaqat/<id>/` to `/tabaqat/nuzhat/<id>/` on 27 November 2026).
+  `/tabaqat/<id>/` to `/tabaqat/nuzhat/<id>/` on 27 November 2026; the rule's lookahead leaves out each book's own
+  address, `nuzhat/`, `bughya/` and `akhbar/`).
 - A list too long for one page gets pages of its own, and a small JSON file for the search over all of it, read by the
   script only when the reader searches: the Bughya's 2,205 entries stand on the pages of its 30 sections
   (`/<locale>/tabaqat/bughya/section/<n>/`), and its page searches them through `/<locale>/tabaqat/bughya/entries.json`

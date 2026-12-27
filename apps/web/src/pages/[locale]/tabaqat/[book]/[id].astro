@@ -99,7 +99,7 @@ const section = sectionOf(book, e);
         </>
       )}
 
-      <TabaqatParagraphs book={book} paragraphs={e.paragraphs} locale={locale} />
+      <TabaqatParagraphs book={book} paragraphs={e.paragraphs} locale={locale} gaps={e.gaps} />
       {e.notes && (
         <details class="tb-notes">
           <summary>{T.notes}</summary>

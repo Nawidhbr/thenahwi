@@ -6,7 +6,7 @@ import { dirOf, fmt, localePaths, t } from "../../../i18n";
 import { diedHijri, diedYear, hijriCentury, KB_BOOKS, KB_SECTIONS, kbPath, lastPlace, shortName, TABAQA_ARABIC } from "../../../lib/kb";
 import { ord } from "../../../lib/ord";
 import { breadcrumbs } from "../../../lib/structured-data";
-import { bughyaEntryOf, nuzhatEntryOf, rangeVars } from "../../../lib/tabaqat";
+import { AKHBAR_ID, BUGHYA_ID, rangeVars, tabaqatEntriesFor } from "../../../lib/tabaqat";
 
 /**
  * The generations of the grammarians (/<locale>/scholars/generations/; Atlas): the backbone of the scholars made visible,
@@ -51,9 +51,10 @@ const later = [...SCHOOLS, "none" as const]
 const centuries = [...new Set(people.map(hijriCentury))].filter((c): c is number => c !== null).sort((a, b) => a - b).map((c) => ({ c, people: people.filter((p) => hijriCentury(p) === c) }));
 const undated = people.filter((p) => hijriCentury(p) === null);
 const workPages = ["akhbar-al-nahwiyyin", "maratib-al-nahwiyyin", "tabaqat-al-zubaydi", "nuzhat-al-alibba", "inbah-al-ruwat", "bughyat-al-wuat"].map((id) => library.find((b) => b.id === id)).filter((b) => b !== undefined);
-// Beside each name, his entries in Nuzhat al-alibbāʾ and Bughyat al-wuʿāt (the books on the site whole, /tabaqat/<book>/), where he has them.
-const nz = (p: BackgroundPerson) => nuzhatEntryOf(p.slug, locale);
-const bg = (p: BackgroundPerson) => bughyaEntryOf(p.slug, locale);
+// Beside each name, his entries in al-Sīrāfī's Akhbār, Nuzhat al-alibbāʾ and Bughyat al-wuʿāt (the books on the site
+// whole, /tabaqat/<book>/, in that order), where he has them: a short label ("Nuzhat 12") and a title in full.
+const tbLabel = (id: string) => (id === AKHBAR_ID ? [G.akhbarShort, G.akhbarLabel] : id === BUGHYA_ID ? [G.bughyaShort, G.bughyaLabel] : [G.nuzhatShort, G.nuzhatLabel]);
+const tb = (p: BackgroundPerson) => tabaqatEntriesFor(p.slug, locale).map((x) => ({ href: x.href, short: fmt(tbLabel(x.book.id)[0], { n: x.entry.n }), title: fmt(tbLabel(x.book.id)[1], { n: x.entry.n }) }));
 const path = kbPath.generations(locale);
 const rtl = dirOf(locale) === "rtl";
 ---
@@ -107,10 +108,9 @@ const rtl = dirOf(locale) === "rtl";
                         {p.arabic && <span class="kufi gen-ar" lang="ar">{p.arabic}</span>}
                         <span class="gen-line">
                           <span class="gen-meta">{[yearOf(p) && `${G.died} ${yearOf(p)}`, lastPlace(p), p.tabaqa?.entry && fmt(G.entry, { n: p.tabaqa.entry })].filter(Boolean).join(" · ")}</span>
-                          {(nz(p) || bg(p)) && (
+                          {tb(p).length > 0 && (
                             <span class="gen-tb">
-                              {nz(p) && <a href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}
-                              {bg(p) && <a href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
+                              {tb(p).map((x) => <a href={x.href} title={x.title}>{x.short}</a>)}
                             </span>
                           )}
                           {booksOf(p).length > 0 && <span class="gen-books">{booksOf(p).map((b) => <a href={kbPath.book(locale, b.id)}>{b.title}</a>)}</span>}
@@ -143,10 +143,9 @@ const rtl = dirOf(locale) === "rtl";
                   <a class="gen-name" href={kbPath.scholar(locale, p.slug)}>{shortName(p)}</a>
                   <span class="gen-line">
                     <span class="gen-meta">{[yearOf(p) ? `${G.died} ${yearOf(p)}` : "", lastPlace(p)].filter(Boolean).join(" · ")}</span>
-                    {(nz(p) || bg(p)) && (
+                    {tb(p).length > 0 && (
                       <span class="gen-tb">
-                        {nz(p) && <a href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}
-                        {bg(p) && <a href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
+                        {tb(p).map((x) => <a href={x.href} title={x.title}>{x.short}</a>)}
                       </span>
                     )}
                     {booksOf(p).length > 0 && <span class="gen-books">{booksOf(p).map((b) => <a href={kbPath.book(locale, b.id)}>{b.title}</a>)}</span>}
@@ -179,10 +178,9 @@ const rtl = dirOf(locale) === "rtl";
                   <a class="gen-name" href={kbPath.scholar(locale, p.slug)}>{shortName(p)}</a>
                   <span class="gen-line">
                     <span class="gen-meta">{[yearOf(p) && `${G.died} ${yearOf(p)}`, schoolName[p.school ?? "none"], lastPlace(p)].filter(Boolean).join(" · ")}</span>
-                    {(nz(p) || bg(p)) && (
+                    {tb(p).length > 0 && (
                       <span class="gen-tb">
-                        {nz(p) && <a href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}
-                        {bg(p) && <a href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
+                        {tb(p).map((x) => <a href={x.href} title={x.title}>{x.short}</a>)}
                       </span>
                     )}
                   </span>
@@ -200,10 +198,9 @@ const rtl = dirOf(locale) === "rtl";
                   <a class="gen-name" href={kbPath.scholar(locale, p.slug)}>{shortName(p)}</a>
                   <span class="gen-line">
                     {p.died && <span class="gen-meta">{p.died}</span>}
-                    {(nz(p) || bg(p)) && (
+                    {tb(p).length > 0 && (
                       <span class="gen-tb">
-                        {nz(p) && <a href={nz(p)!.href} title={fmt(G.nuzhatLabel, { n: nz(p)!.entry.n })}>{fmt(G.nuzhatShort, { n: nz(p)!.entry.n })}</a>}
-                        {bg(p) && <a href={bg(p)!.href} title={fmt(G.bughyaLabel, { n: bg(p)!.entry.n })}>{fmt(G.bughyaShort, { n: bg(p)!.entry.n })}</a>}
+                        {tb(p).map((x) => <a href={x.href} title={x.title}>{x.short}</a>)}
                       </span>
                     )}
                   </span>

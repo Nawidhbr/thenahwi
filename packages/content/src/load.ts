@@ -741,7 +741,9 @@ export function loadTabaqat(peopleSlugs: Set<string>, libraryIds: Set<string>): 
       else if ((p.ar.match(MARKS) ?? []).length / letters < 0.35) notes.push(`${label} ${where}: the Arabic looks unvocalised`);
       if (/[\u0600-\u06FF]/.test(p.en)) notes.push(`${label} ${where}: the English has Arabic script in it`);
     };
-    b.preface.forEach((p, i) => checkParagraph(`preface ${i + 1}`, p, 1, 9));
+    // The preface stands before the first entry (on the print's first pages, or on the first entry's own page).
+    const firstEntry = b.entries.length ? range(b.entries[0].pages)[0] : 999;
+    b.preface.forEach((p, i) => checkParagraph(`preface ${i + 1}`, p, 1, firstEntry));
     const ids = new Set<string>();
     let lastPage = 0;
     b.entries.forEach((e, i) => {
@@ -756,6 +758,10 @@ export function loadTabaqat(peopleSlugs: Set<string>, libraryIds: Set<string>): 
       if (lo < lastPage) errors.push(`${label} ${where}: begins on page ${lo}, before the entry before it (${lastPage})`);
       lastPage = lo;
       e.paragraphs.forEach((p, k) => checkParagraph(`${where} paragraph ${k + 1}`, p, lo, hi));
+      for (const g of e.gaps ?? []) {
+        if (g.after > e.paragraphs.length) errors.push(`${label} ${where}: a gap after paragraph ${g.after}, but the entry has ${e.paragraphs.length}`);
+        if (Number(g.page) < lo || Number(g.page) > hi) errors.push(`${label} ${where}: the missing page ${g.page} is outside ${lo}–${hi}`);
+      }
     });
     if (b.order === "alphabetical") b.entries.filter((e) => !e.section).forEach((e) => errors.push(`${label} entry ${e.n} (${e.id}): no section (an alphabetical book gives each entry its section)`));
     const parts = new Set<string>();

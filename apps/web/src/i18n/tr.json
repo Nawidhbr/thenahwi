@@ -960,8 +960,8 @@
       "pathsLead": "{lessons} derste {books} kitap: giriş olan Mebadi (0. seviye), ardından üç medrese geleneğinin yollarında seviye seviye.",
       "pathMeta": "{levels} seviye · {books} kitap",
       "tabaqatTitle": "Nahivcilerin tabakatı",
-      "tabaqatLead": "Nahivcilerin iki klasik tarihi, her biri sitede eksiksiz, madde madde, ilk baskısının Arapçasıyla ve bizim İngilizce çevirimizle.",
-      "tabaqatAll": "İki kitap"
+      "tabaqatLead": "Nahivcilerin üç klasik tarihi, her biri sitede eksiksiz, madde madde, ilk baskısının Arapçasıyla ve bizim İngilizce çevirimizle.",
+      "tabaqatAll": "Üç kitap"
     },
     "curricula": {
       "title": "Müfredatlar",
@@ -1055,8 +1055,11 @@
       },
       "generationsLink": "Nahivcilerin tabakaları",
       "generationsLead": "Aynı alimler, eski tabakat kitaplarının düzenlediği gibi ekol ve tabakaya göre, bir de yüzyıllara göre.",
+      "akhbarLink": "Ahbarü'n-nahviyyini'l-Basriyyin, kitabın tamamı",
+      "akhbarLead": "Sirafi'nin Basra nahivcileri tarihi, madde madde, Arapça ve İngilizce; her madde kendi aliminin sayfasına bağlı.",
       "tabaqatLink": "Nüzhetü'l-elibba, kitabın tamamı",
       "tabaqatLead": "İbnü'l-Enbari'nin nahivciler tarihi, madde madde, Arapça ve İngilizce; her madde kendi aliminin sayfasına bağlı.",
+      "inAkhbar": "Ahbarü'n-nahviyyin, madde {n}",
       "inNuzhat": "Nüzhetü'l-elibba, madde {n}",
       "inBughya": "Buğyetü'l-vuat, madde {n}",
       "bughyaLink": "Buğyetü'l-vuat, kitabın tamamı",
@@ -1240,6 +1243,8 @@
       "died": "ö.",
       "undated": "Vefat yılı bilinmiyor",
       "grammarianOne": "1 nahivci",
+      "akhbarShort": "Ahbar {n}",
+      "akhbarLabel": "Sirafi'nin Ahbarü'n-nahviyyin'indeki maddesi (madde {n})",
       "nuzhatShort": "Nüzhe {n}",
       "nuzhatLabel": "Nüzhetü'l-elibba'daki maddesi (madde {n})",
       "bughyaShort": "Buğye {n}",
@@ -1286,6 +1291,7 @@
       "scholarLead": "Hayatı, eserleri, ekolü ve kaynakları",
       "noScholar": "Ansiklopedide henüz sayfası yok.",
       "notes": "Okuma üzerine notlar",
+      "gap": "Bu sayfanın metni burada eksiktir: sayfa, baskının taramasında okunamıyor.",
       "prev": "Önceki madde",
       "next": "Sonraki madde",
       "all": "Bütün maddeler",
@@ -1321,15 +1327,16 @@
       "entryDescriptionArabic": "{book} eserinde {name}{died} (madde {n}): {year} {place} baskısının harekeli Arapçası.",
       "overview": {
         "title": "Nahivcilerin tabakatı, madde madde",
-        "description": "Nahivcilerin iki klasik tarihi, eksiksiz: İbnü'l-Enbari'nin Nüzhetü'l-elibba'sı ve Süyuti'nin Buğyetü'l-vuat'ı, harekeli Arapçasıyla ve bizim İngilizce çevirimizle.",
-        "kicker": "İki kitap, madde madde",
-        "lead": "Klasik tabakat eserlerinin anlattığı gibi nahivcilerin hayatları: iki kitap, her biri sitede eksiksiz, ilk baskısının Arapçasıyla ve bizim İngilizce çevirimizle; her madde kendi aliminin sayfasına bağlı.",
+        "description": "Nahivcilerin üç klasik tarihi, eksiksiz: Sirafi'nin Ahbar'ı, İbnü'l-Enbari'nin Nüzhe'si ve Süyuti'nin Buğye'si, harekeli Arapçasıyla ve bizim İngilizce çevirimizle.",
+        "kicker": "Üç kitap, madde madde",
+        "lead": "Klasik tabakat eserlerinin anlattığı gibi nahivcilerin hayatları: üç kitap, her biri sitede eksiksiz, ilk baskısının Arapçasıyla ve bizim İngilizce çevirimizle; her madde kendi aliminin sayfasına bağlı.",
         "booksKicker": "Kitaplar",
-        "booksTitle": "İki tabakat eseri",
+        "booksTitle": "Üç tabakat eseri",
         "open": "Kitabı açın",
         "progress": "Şimdiye kadar yaklaşık {m} maddeden {n}",
         "order": {
           "death": "Vefat sırasına göre",
+          "generation": "Nesil sırasına göre",
           "alphabetical": "Ad sırasına göre"
         },
         "nuzhatSummary": "İbnü'l-Enbari (ö. 577/1181): Ebu'l-Esved ed-Düeli'den kendi hocalarına kadar nahivcilerin hikayesi, vefat sırasına göre, 181 kısa maddede.",
@@ -1340,10 +1347,23 @@
           "print": "Baskı",
           "entries": "Maddeler"
         },
-        "togetherKicker": "İki kitap, bir ansiklopedi",
-        "togetherTitle": "Hikaye ve başvuru eseri",
-        "together": "Nüzhe ilk altı yüzyılın hikayesidir, baştan sona okunacak kadar kısadır; Buğye ise Süyuti'nin zamanına kadar bütün geleneğin başvuru eseridir, bir nahivciyi aramak içindir. Her alimin sayfası onun iki kitaptaki maddelerine bağlanır; tabakalar sayfası da alimleri Zübeydi'nin listelerine yerleştirir.",
+        "togetherKicker": "Üç kitap, bir ansiklopedi",
+        "togetherTitle": "En eski tanık, hikaye ve başvuru eseri",
+        "together": "Sirafi'nin Ahbar'ı üçünün en eskisidir; dördüncü yüzyılda Bağdat'ta bir Basralı tarafından yazılmıştır: Ebu'l-Esved'den kendi hocalarına kadar Basra ekolü, hocadan talebeye anlatılır. Nüzhe ilk altı yüzyılın hikayesidir, baştan sona okunacak kadar kısadır; Buğye ise Süyuti'nin zamanına kadar bütün geleneğin başvuru eseridir, bir nahivciyi aramak içindir. Her alimin sayfası onun üç kitaptaki maddelerine bağlanır; tabakalar sayfası da alimleri Zübeydi'nin listelerine yerleştirir.",
         "generations": "Nahivcilerin tabakaları"
+      },
+      "akhbar": {
+        "title": "Ahbarü'n-nahviyyini'l-Basriyyin: Sirafi'nin Basralıları",
+        "description": "Sirafi'nin Basra nahivcileri hakkındaki rivayetleri, kitabın tamamı: her madde Krenkow'un 1936 baskısının harekeli Arapçasıyla ve bizim İngilizce çevirimizle.",
+        "lead": "Sirafi'nin Basra nahivcileri tarihi, Ebu'l-Esved ed-Düeli'den gençliğinin hocalarına kadar: kitabın tamamı, madde madde, ilk baskısının Arapçasıyla ve bizim İngilizce çevirimizle.",
+        "summary": "Sirafi (ö. 368/979): Ebu'l-Esved ed-Düeli'den kendi hocalarına kadar Basra nahivcileri, hocadan talebeye; üçünün en eskisi.",
+        "introTitle": "Sirafi'nin Basra nahivcileri tarihi",
+        "entriesTitle": "Yüzyıllara göre nahivciler",
+        "entriesLead": "Her madde, sahibinin vefat ettiği hicri yüzyılın altında, kitaptaki numarası, vefat yılı ve şehriyle; kitabın kendisi hocadan talebeye, nesilden nesile gider.",
+        "entryTitle": "Ahbarü'n-nahviyyin'de {name}",
+        "entryDescription": "Sirafi'nin Ahbarü'n-nahviyyini'l-Basriyyin'inde {name}{died} (madde {n}): Krenkow'un 1936 Beyrut baskısının harekeli Arapçası, bizim İngilizce çevirimizle.",
+        "closing": "Yazarın hatimesi ve ferağ kaydı",
+        "readBookLead": "Sirafi'nin Ahbar'ının her maddesi Arapça ve İngilizce, alimlerin sayfalarına bağlı."
       },
       "bughya": {
         "title": "Buğyetü'l-vuat: Süyuti'nin nahivciler tabakatı",
@@ -1962,6 +1982,7 @@
     "balagha": "belagat (söz sanatı ilmi)"
   },
   "places": {
+    "beirut": "Beyrut",
     "cairo": "Kahire",
     "calcutta": "Kalküta",
     "cambridge": "Cambridge",

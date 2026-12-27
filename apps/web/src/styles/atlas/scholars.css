@@ -282,6 +282,8 @@
 /* The paragraphs (components/TabaqatParagraphs.astro): under an ink rule, between hairlines, the page above each. */
 .tb-pars { margin-top: 28px; border-top: 1px solid var(--ink); }
 .tb-par { padding: 22px 0; border-bottom: 1px solid var(--hairline); }
+.tb-gap { margin: 0; padding: 16px 0; border-bottom: 1px solid var(--hairline); color: var(--muted); font-style: italic; }
+.tb-gap .tb-page { font-style: normal; margin-inline-end: 8px; }
 .tb-par-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 8px; }
 .tb-page { font-size: 0.8125rem; color: var(--muted); text-decoration: none; }
 .tb-page:hover { color: var(--blue); text-decoration: underline; }
