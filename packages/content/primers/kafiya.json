@@ -15291,6 +15291,35 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 2,
+            "grid": {
+              "caption": "The ḥāl and its owner: which is definite, which comes first (p. 13)",
+              "head": [
+                "Case",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "the rule: definite owner, indefinite ḥāl",
+                  "خَرَجَ زَيْدٌ ضَاحِكًا"
+                ],
+                [
+                  "ḥāl definite in form: interpreted",
+                  "أَرْسَلَهَا الْعِرَاكَ"
+                ],
+                [
+                  "ḥāl muḍāf to a pronoun: interpreted",
+                  "مَرَرْتُ بِهِ وَحْدَهُ"
+                ],
+                [
+                  "indefinite owner: the ḥāl first",
+                  "جَاءَنِي رَاكِبًا رَجُلٌ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Is it a ḥāl or an adjective? ḍarabtu rajulan ḍāḥikan; ḍarabtu ḍāḥikan rajulan; ḍarabtu Zaydan ḍāḥikan.",
@@ -15882,6 +15911,31 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 2,
+            "grid": {
+              "caption": "The governor of the ḥāl: said or left out (p. 14)",
+              "head": [
+                "The governor",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "said",
+                  "وَلَّى مُدْبِرًا"
+                ],
+                [
+                  "may be left out: the situation tells it",
+                  "رَاشِدًا مَهْدِيًّا"
+                ],
+                [
+                  "must be left out: emphasis after a nominal sentence",
+                  "زَيْدٌ أَبُوكَ عَطُوفًا"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Is the governor left out by choice or by necessity? Rāshidan (to a traveller); huwa Zaydun maʿrūfan “he is Zayd, well known”; rākiban (in answer to “how did you go out?”).",
@@ -16287,6 +16341,45 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 2,
+            "grid": {
+              "caption": "The tamyīz of a measure: number and iḍāfa (p. 14)",
+              "head": [
+                "The noun",
+                "With tamyīz",
+                "With iḍāfa"
+              ],
+              "rows": [
+                [
+                  "a genus: singular",
+                  "رِطْلٌ زَيْتًا",
+                  "رِطْلُ زَيْتٍ"
+                ],
+                [
+                  "nūn of the dual",
+                  "مَنَوَانِ سَمْنًا",
+                  "مَنَوَا سَمْنٍ"
+                ],
+                [
+                  "not a genus: plural",
+                  "عِدْلٌ أَثْوَابًا",
+                  "عِدْلُ أَثْوَابٍ"
+                ],
+                [
+                  "nūn like the plural's",
+                  "عِشْرُونَ دِرْهَمًا",
+                  "not allowed"
+                ],
+                [
+                  "no measure (the iḍāfa is more common)",
+                  "خَاتَمٌ حَدِيدًا",
+                  "خَاتَمُ حَدِيدٍ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Turn into an iḍāfa where it is allowed: raṭlun ʿasalan; qafīzāni burran; ʿishrūna dirhaman; mithluhu ʿasalan.",
@@ -17485,6 +17578,31 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 2,
+            "grid": {
+              "caption": "After illā, the first noun mentioned, speech not affirmative (p. 15)",
+              "head": [
+                "Way",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "badal, preferred",
+                  "مَا فَعَلُوهُ إِلَّا قَلِيلٌ"
+                ],
+                [
+                  "naṣb, allowed",
+                  "مَا فَعَلُوهُ إِلَّا قَلِيلًا"
+                ],
+                [
+                  "badal of a majrūr",
+                  "مَا مَرَرْتُ بِأَحَدٍ إِلَّا زَيْدٍ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Give both ways and say which is preferred: mā ḥaḍara al-ṭullābu illā … (Khālid); mā marartu bi-l-ṭullābi illā … (Khālid); ḥaḍara al-ṭullābu illā … (Khālid).",
@@ -17655,6 +17773,39 @@
               "after": 2
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 0,
+            "grid": {
+              "caption": "The first noun not mentioned: iʿrāb by the governor (p. 15)",
+              "head": [
+                "What the governor lacks",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "a fāʿil: rafʿ",
+                  "مَا ضَرَبَنِي إِلَّا زَيْدٌ"
+                ],
+                [
+                  "an object: naṣb",
+                  "مَا ضَرَبْتُ إِلَّا زَيْدًا"
+                ],
+                [
+                  "a majrūr: jarr",
+                  "مَا مَرَرْتُ إِلَّا بِزَيْدٍ"
+                ],
+                [
+                  "affirmative, but the meaning holds",
+                  "قَرَأْتُ إِلَّا يَوْمَ كَذَا"
+                ],
+                [
+                  "the meaning fails: not allowed",
+                  "مَا زَالَ زَيْدٌ إِلَّا عَالِمًا"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Give the iʿrāb of the word after illā: mā kharaja illā Khālidun; mā ḍaraba Zaydun illā ʿAmran; mā jalastu illā fī al-masjidi; mā Zaydun illā rākibun.",
@@ -18237,6 +18388,35 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 1,
+            "grid": {
+              "caption": "Ghayr and illā lend each other their work (p. 16)",
+              "head": [
+                "Word",
+                "Its work",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "ghayr, at home",
+                  "adjective",
+                  "رَجُلٌ غَيْرُ زَيْدٍ"
+                ],
+                [
+                  "illā, borrowed",
+                  "adjective",
+                  "آلِهَةٌ إِلَّا اللَّهُ"
+                ],
+                [
+                  "siwā",
+                  "adverb, naṣb",
+                  "سِوَى زَيْدٍ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Exception or adjective? kharaja al-qawmu illā Zaydan; law kāna fīhimā ālihatun illā Allāhu; jāʾanī rajulun ghayru Zaydin; mā kharaja aḥadun ghayru Zaydin.",
@@ -18410,6 +18590,35 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 3,
+            "grid": {
+              "caption": "The khabar of kāna beside the khabar of the mubtadaʾ (p. 16)",
+              "head": [
+                "The khabar",
+                "After kāna"
+              ],
+              "rows": [
+                [
+                  "a single word",
+                  "كَانَ زَيْدٌ قَائِمًا"
+                ],
+                [
+                  "a sentence",
+                  "كَانَ زَيْدٌ أَبُوهُ قَائِمٌ"
+                ],
+                [
+                  "a ẓarf",
+                  "كَانَ زَيْدٌ فِي الدَّارِ"
+                ],
+                [
+                  "definite, and put first",
+                  "كَانَ الْقَائِمَ زَيْدٌ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Name the ism and the khabar: wa-kāna ḥaqqan ʿalaynā naṣru al-muʾminīna; kāna al-kātiba Khālidun; kāna fī al-dāri rajulun.",
@@ -19006,6 +19215,40 @@
               "after": 2
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 1,
+            "grid": {
+              "caption": "When lā loses its hold (p. 16)",
+              "head": [
+                "The noun after lā",
+                "What follows",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "indefinite, next to lā",
+                  "fixed on the fatḥa",
+                  "لَا رَجُلَ فِي الدَّارِ"
+                ],
+                [
+                  "definite",
+                  "rafʿ, and lā repeated",
+                  "لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو"
+                ],
+                [
+                  "separated",
+                  "rafʿ, and lā repeated",
+                  "لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ"
+                ],
+                [
+                  "definite in form: interpreted",
+                  "naṣb",
+                  "وَلَا أَبَا حَسَنٍ لَهَا"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Correct what is wrong: lā Zayda fī al-dāri; lā fī al-dāri rajula; lā al-ṭālibu ḥāḍirun.",
@@ -19400,6 +19643,39 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 2,
+            "grid": {
+              "caption": "The follower of the fixed noun after lā (p. 17)",
+              "head": [
+                "Follower",
+                "Fixed",
+                "Naṣb",
+                "Rafʿ"
+              ],
+              "rows": [
+                [
+                  "first adjective, single, next to it",
+                  "لَا رَجُلَ ظَرِيفَ",
+                  "لَا رَجُلَ ظَرِيفًا",
+                  "لَا رَجُلَ ظَرِيفٌ"
+                ],
+                [
+                  "separated adjective",
+                  "—",
+                  "لَا رَجُلَ فِيهَا ظَرِيفًا",
+                  "لَا رَجُلَ فِيهَا ظَرِيفٌ"
+                ],
+                [
+                  "joined by the wāw",
+                  "—",
+                  "لَا أَبَ وَابْنًا",
+                  "لَا أَبَ وَابْنٌ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Which forms may the adjective have? lā ṭāliba … fī al-dāri (karīm); lā ṭāliba fī al-dāri … (karīm); lā ṭāliba ʿilmin … (karīm).",
@@ -19588,6 +19864,31 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 1,
+            "grid": {
+              "caption": "Two ways to say it (p. 17)",
+              "head": [
+                "By the plain rule",
+                "In the form of a muḍāf"
+              ],
+              "rows": [
+                [
+                  "لَا أَبَ لَهُ",
+                  "لَا أَبَا لَهُ"
+                ],
+                [
+                  "لَا غُلَامَيْنِ لَهُ",
+                  "لَا غُلَامَيْ لَهُ"
+                ],
+                [
+                  "لَا أَبَ فِيهَا",
+                  "not allowed: fī is not the lām"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Allowed or not? Say why: lā akhā li-Zaydin; lā akhā fī al-dāri; lā akha fī al-dāri; lā kitābay laka.",
@@ -20404,6 +20705,40 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 0,
+            "grid": {
+              "caption": "What the iḍāfa of meaning gives (pp. 17–18)",
+              "head": [
+                "The muḍāf ilayhi",
+                "The muḍāf becomes",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "definite",
+                  "definite",
+                  "غُلَامُ زَيْدٍ"
+                ],
+                [
+                  "indefinite",
+                  "particular",
+                  "غُلَامُ رَجُلٍ"
+                ],
+                [
+                  "after ghayr and mithl",
+                  "stays indefinite",
+                  "غَيْرُ زَيْدٍ"
+                ],
+                [
+                  "a counted noun with the article",
+                  "definite, the article once",
+                  "ثَلَاثَةُ الْأَثْوَابِ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Definite, more particular, or wrong? kitābu al-ṭālibi; kitābu ṭālibin; al-kitābu al-ṭālibi; mithlu Khālidin; al-arbaʿatu al-kutubi.",
@@ -21198,6 +21533,40 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 2,
+            "grid": {
+              "caption": "Is there a gain in the iḍāfa? (p. 18)",
+              "head": [
+                "The two words",
+                "Gain",
+                "Iḍāfa"
+              ],
+              "rows": [
+                [
+                  "لَيْثٌ — أَسَدٌ",
+                  "none: the same reach",
+                  "not allowed"
+                ],
+                [
+                  "حَبْسٌ — مَنْعٌ",
+                  "none: the same reach",
+                  "not allowed"
+                ],
+                [
+                  "كُلٌّ — الدَّرَاهِمُ",
+                  "the first becomes particular",
+                  "كُلُّ الدَّرَاهِمِ"
+                ],
+                [
+                  "سَعِيدٌ — كُرْزٌ",
+                  "the man and his byname: interpreted",
+                  "سَعِيدُ كُرْزٍ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Is the iḍāfa sound? nafsu al-rajuli; asadu laythin; kullu al-ṭullābi; juhdu ṭāqatin (both “ability”).",
@@ -21603,6 +21972,45 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 3,
+            "grid": {
+              "caption": "The six nouns with the yāʾ of the speaker (pp. 18–19)",
+              "head": [
+                "Noun",
+                "With the yāʾ",
+                "Less common"
+              ],
+              "rows": [
+                [
+                  "أَخٌ",
+                  "أَخِي",
+                  "أَخِيَّ"
+                ],
+                [
+                  "أَبٌ",
+                  "أَبِي",
+                  "أَبِيَّ"
+                ],
+                [
+                  "حَمٌ",
+                  "حَمِي",
+                  "—"
+                ],
+                [
+                  "هَنٌ",
+                  "هَنِي",
+                  "—"
+                ],
+                [
+                  "فَمٌ",
+                  "فِيَّ",
+                  "فَمِي"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Say with the yāʾ of the speaker, in all three states: abūka; fūka; akhūka.",
@@ -41123,6 +41531,35 @@
               "after": 4
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 3,
+            "grid": {
+              "caption": "The answer to a request: jazm, rafʿ or naṣb (p. 35)",
+              "head": [
+                "What is meant",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "the outcome of a command: jazm",
+                  "أَسْلِمْ تَدْخُلِ الْجَنَّةَ"
+                ],
+                [
+                  "the outcome of a prohibition: jazm",
+                  "لَا تَكْفُرْ تَدْخُلِ الْجَنَّةَ"
+                ],
+                [
+                  "no outcome, a description: rafʿ",
+                  "اُطْلُبْ رَجُلًا يَنْصُرُكَ"
+                ],
+                [
+                  "what would follow the forbidden act: fāʾ and naṣb",
+                  "لَا تَكْفُرْ فَتَدْخُلَ النَّارَ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Why is the second verb in jazm or in rafʿ, and what is supplied? Udrus tanjaḥ; uṭlub ṣāḥiban yaṣduqu; lā takdhib tanjaḥ.",
@@ -41950,6 +42387,35 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 3,
+            "grid": {
+              "caption": "Where the verb of the heart stands (p. 36)",
+              "head": [
+                "Place of the verb",
+                "At work",
+                "Cancelled"
+              ],
+              "rows": [
+                [
+                  "in front",
+                  "عَلِمْتُ زَيْدًا قَائِمًا",
+                  "not by the common view"
+                ],
+                [
+                  "in the middle",
+                  "زَيْدًا عَلِمْتُ قَائِمًا",
+                  "زَيْدٌ عَلِمْتُ قَائِمٌ"
+                ],
+                [
+                  "at the end (cancelling is better)",
+                  "زَيْدًا قَائِمًا عَلِمْتُ",
+                  "زَيْدٌ قَائِمٌ عَلِمْتُ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "May the verb be cancelled? Say both forms where there are two: ḥasibtu Zaydan ṣādiqan; Zayd, ḥasibtu, ṣādiq; Zayd, aʿṭaytu, dirham.",
@@ -42335,6 +42801,43 @@
               "after": 2
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 1,
+            "grid": {
+              "caption": "The incomplete verbs by sense (p. 36)",
+              "head": [
+                "Sense",
+                "Verbs"
+              ],
+              "rows": [
+                [
+                  "was",
+                  "كَانَ"
+                ],
+                [
+                  "became",
+                  "صَارَ — آضَ — عَادَ — غَدَا — رَاحَ"
+                ],
+                [
+                  "at a time of day or night",
+                  "أَصْبَحَ — أَمْسَى — أَضْحَى — ظَلَّ — بَاتَ"
+                ],
+                [
+                  "did not cease",
+                  "مَا زَالَ — مَا انْفَكَّ — مَا فَتِئَ — مَا بَرِحَ"
+                ],
+                [
+                  "as long as",
+                  "مَا دَامَ"
+                ],
+                [
+                  "is not",
+                  "لَيْسَ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Put the verb before the sentence and give the vowels: kāna + al-waladu ṣaghīrun; ṣāra + al-ṭīnu ḥajarun; laysa + al-jāhilu nāfiʿun.",
@@ -43142,6 +43645,40 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 4,
+            "grid": {
+              "caption": "ʿAsā and kāda (p. 37)",
+              "head": [
+                "Point",
+                "ʿasā",
+                "kāda"
+              ],
+              "rows": [
+                [
+                  "sense",
+                  "hope",
+                  "on the point of happening"
+                ],
+                [
+                  "mostly",
+                  "عَسَى زَيْدٌ أَنْ يَخْرُجَ",
+                  "كَادَ زَيْدٌ يَجِيءُ"
+                ],
+                [
+                  "rarely",
+                  "عَسَى زَيْدٌ يَخْرُجُ",
+                  "كَادَ زَيْدٌ أَنْ يَجِيءَ"
+                ],
+                [
+                  "muḍāriʿ",
+                  "none",
+                  "يَكَادُ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Give the iʿrāb: ʿasā al-ghāʾibu an yarjiʿa; ʿasā an yarjiʿa al-ghāʾibu.",
@@ -43540,6 +44077,35 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 2,
+            "grid": {
+              "caption": "The two forms of wonder (p. 38)",
+              "head": [
+                "The verb",
+                "mā afʿalahu",
+                "afʿil bihi"
+              ],
+              "rows": [
+                [
+                  "from a verb that allows it",
+                  "مَا أَحْسَنَ زَيْدًا",
+                  "أَحْسِنْ بِزَيْدٍ"
+                ],
+                [
+                  "from a verb that is barred",
+                  "مَا أَشَدَّ اسْتِخْرَاجَهُ",
+                  "أَشْدِدْ بِاسْتِخْرَاجِهِ"
+                ],
+                [
+                  "iʿrāb of what is wondered at",
+                  "naṣb",
+                  "jarr by the bāʾ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Say your wonder in both forms: at Zayd's nobility (karuma); at the greatness of the matter (ʿaẓuma).",
@@ -44145,6 +44711,30 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 1,
+            "grid": {
+              "caption": "The iʿrāb of niʿma al-rajulu Zaydun: two readings (p. 38)",
+              "head": [
+                "Reading",
+                "نِعْمَ الرَّجُلُ",
+                "زَيْدٌ"
+              ],
+              "rows": [
+                [
+                  "one sentence",
+                  "khabar, put first",
+                  "mubtadaʾ"
+                ],
+                [
+                  "two sentences",
+                  "a sentence by itself",
+                  "khabar of a huwa left out"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Name the doer and the makhṣūṣ: biʾsa al-khuluqu al-kadhibu; niʿma al-ṭālibāni al-Zaydāni; sāʾa ṣāḥiban al-jāhilu.",
@@ -44322,6 +44912,39 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 3,
+            "grid": {
+              "caption": "Ḥabbadhā does not change (pp. 38–39)",
+              "head": [
+                "The one praised",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "one man",
+                  "حَبَّذَا زَيْدٌ"
+                ],
+                [
+                  "two",
+                  "حَبَّذَا الزَّيْدَانِ"
+                ],
+                [
+                  "a woman",
+                  "حَبَّذَا هِنْدٌ"
+                ],
+                [
+                  "with a tamyīz",
+                  "حَبَّذَا رَجُلًا زَيْدٌ"
+                ],
+                [
+                  "with a ḥāl",
+                  "حَبَّذَا زَيْدٌ رَاكِبًا"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Give the iʿrāb of ḥabbadhā ṣāḥiban al-kitābu.",
@@ -45186,6 +45809,35 @@
               "after": 4
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 4,
+            "grid": {
+              "caption": "What rubba enters upon (p. 39)",
+              "head": [
+                "After it",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "an indefinite noun with an adjective",
+                  "رُبَّ رَجُلٍ كَرِيمٍ نَصَرْتُهُ"
+                ],
+                [
+                  "a pronoun, explained by a tamyīz",
+                  "رُبَّهُ رَجُلًا"
+                ],
+                [
+                  "a sentence, after mā the restrainer",
+                  "رُبَّمَا حَضَرَ زَيْدٌ"
+                ],
+                [
+                  "the wāw in its place",
+                  "وَبَلْدَةٍ لَيْسَ بِهَا أَنِيسُ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Right or wrong, and why? Rubba al-kitābi nāfiʿun; rubba kitābin nāfiʿin darastuhu; rubbahu kitābayni.",
@@ -45800,6 +46452,50 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 2,
+            "grid": {
+              "caption": "The six, alone and with mā (p. 40)",
+              "head": [
+                "Particle",
+                "Head of speech",
+                "With mā"
+              ],
+              "rows": [
+                [
+                  "إِنَّ",
+                  "yes",
+                  "إِنَّمَا"
+                ],
+                [
+                  "أَنَّ",
+                  "no: inside a sentence",
+                  "أَنَّمَا"
+                ],
+                [
+                  "كَأَنَّ",
+                  "yes",
+                  "كَأَنَّمَا"
+                ],
+                [
+                  "لَكِنَّ",
+                  "yes",
+                  "لَكِنَّمَا"
+                ],
+                [
+                  "لَيْتَ",
+                  "yes",
+                  "لَيْتَمَا"
+                ],
+                [
+                  "لَعَلَّ",
+                  "yes",
+                  "لَعَلَّمَا"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Add mā and change what must change: inna al-ʿilma nūrun; kaʾanna al-ḥayāta ḥulmun.",
@@ -46212,6 +46908,35 @@
               "after": 1
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 2,
+            "grid": {
+              "caption": "Coupling onto the ism of inna (pp. 40–41)",
+              "head": [
+                "Sentence",
+                "Rafʿ of ʿAmr"
+              ],
+              "rows": [
+                [
+                  "إِنَّ زَيْدًا قَائِمٌ وَعَمْرٌو",
+                  "allowed: the khabar has gone by"
+                ],
+                [
+                  "إِنَّ زَيْدًا وَعَمْرٌو قَائِمٌ",
+                  "allowed: a khabar is supplied"
+                ],
+                [
+                  "إِنَّ زَيْدًا وَعَمْرٌو ذَاهِبَانِ",
+                  "barred: two governors on one khabar"
+                ],
+                [
+                  "إِنَّ زَيْدًا قَائِمٌ وَعَمْرًا",
+                  "naṣb: by the wording"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Is rafʿ allowed for the coupled noun, by the view of the book? Inna Zaydan nājiḥun wa-Khālid; innaka wa-Khālid nājiḥāni; layta Zaydan ḥāḍirun wa-Khālid; lākinna Zaydan ṣādiqun wa-Khālid.",
@@ -46800,6 +47525,40 @@
               "after": 4
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 4,
+            "grid": {
+              "caption": "Four particles: sense and lightening (p. 41)",
+              "head": [
+                "Particle",
+                "Sense",
+                "Lightened"
+              ],
+              "rows": [
+                [
+                  "كَأَنَّ",
+                  "likening",
+                  "كَأَنْ زَيْدٌ أَسَدٌ"
+                ],
+                [
+                  "لَكِنَّ",
+                  "setting right",
+                  "لَكِنِ اللَّهُ يَشْهَدُ"
+                ],
+                [
+                  "لَيْتَ",
+                  "wishing, even the impossible",
+                  "—"
+                ],
+                [
+                  "لَعَلَّ",
+                  "hoping or fearing, what may be",
+                  "—"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Layta or laʿalla? … al-mayyita rājiʿun; … al-ghāʾiba rājiʿun (from a journey).",
@@ -47178,6 +47937,40 @@
               "after": 2
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 3,
+            "grid": {
+              "caption": "Aw and the connected am in a question (pp. 41–42)",
+              "head": [
+                "Point",
+                "aw",
+                "am"
+              ],
+              "rows": [
+                [
+                  "question",
+                  "أَزَيْدٌ عِنْدَكَ أَوْ عَمْرٌو",
+                  "أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو"
+                ],
+                [
+                  "the asker knows",
+                  "nothing yet",
+                  "one of them is there"
+                ],
+                [
+                  "he asks",
+                  "whether",
+                  "which"
+                ],
+                [
+                  "answer",
+                  "yes or no",
+                  "زَيْدٌ"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Answer as the Arabs do: a-Zaydun ḥaḍara am Khālidun? — a-ḥaḍara Zaydun aw Khālidun?",
@@ -47995,6 +48788,45 @@
               "after": 3
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 3,
+            "grid": {
+              "caption": "Four groups of particles (pp. 42–43)",
+              "head": [
+                "Group",
+                "Particles",
+                "Goes with"
+              ],
+              "rows": [
+                [
+                  "explaining",
+                  "أَيْ — أَنْ",
+                  "an: only what means saying"
+                ],
+                [
+                  "maṣdar",
+                  "مَا — أَنْ",
+                  "a verbal sentence"
+                ],
+                [
+                  "maṣdar",
+                  "أَنَّ",
+                  "a nominal sentence"
+                ],
+                [
+                  "urging",
+                  "هَلَّا — أَلَّا — لَوْلَا — لَوْمَا",
+                  "a verb, said or supplied"
+                ],
+                [
+                  "expecting",
+                  "قَدْ",
+                  "a past; a muḍāriʿ: seldom"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Put a maṣdar in the place: aʿjabanī mā ṣanaʿta; urīdu an adrusa; samiʿtu annaka nājiḥun.",
@@ -48827,6 +49659,31 @@
               "after": 4
             }
           ],
+          "diagram": {
+            "type": "grid",
+            "after": 3,
+            "grid": {
+              "caption": "What stands between ammā and its fāʾ: three views (pp. 43–44)",
+              "head": [
+                "View",
+                "It belongs to"
+              ],
+              "rows": [
+                [
+                  "Sībawayh",
+                  "the answer, always"
+                ],
+                [
+                  "al-Mubarrad",
+                  "the verb left out, always"
+                ],
+                [
+                  "al-Māzinī",
+                  "the answer if it could be put first, else the verb left out"
+                ]
+              ]
+            }
+          },
           "tasks": [
             {
               "prompt": "Put ammā before each and move what must be moved: al-ʿilmu nāfiʿun; lā taẓlimi al-faqīra; Zaydun jālisun fī al-dāri (begin with the place).",
