@@ -27,10 +27,18 @@ const titles = new Map();
 /** Per page: whether it is noindex, and its canonical, to hold the sitemap against. */
 const indexing = new Map();
 const exists = (path) => {
+  if (!seen.has(path)) seen.set(own(path), look(path));
+  return seen.get(path);
+};
+const look = (path) => {
   const fp = join(dist, decodeURIComponent(path));
   return existsSync(fp) && (statSync(fp).isFile() || existsSync(join(fp, "index.html")));
 };
 const attr = (tag, name) => tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1];
+/** A copy of its own: a piece cut from a page would keep the whole page in memory, and there are tens of thousands. */
+const own = (s) => s && Buffer.from(s).toString();
+/** What was looked up once is remembered: every page has the same menu. */
+const seen = new Map();
 const unescape = (s) => s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 
 for (const file of pages) {
@@ -42,11 +50,11 @@ for (const file of pages) {
   const err = (msg) => errors.push(`${url}: ${msg}`);
 
   if (!redirect) {
-    const title = unescape(head.match(/<title>([^<]*)<\/title>/)?.[1] ?? "").trim();
+    const title = own(unescape(head.match(/<title>([^<]*)<\/title>/)?.[1] ?? "").trim());
     const meta = Object.fromEntries([...head.matchAll(/<meta\s[^>]*>/g)].map(([t]) => [attr(t, "name") ?? attr(t, "property"), unescape(attr(t, "content") ?? "")]));
     if (!title) err("no <title>");
     if (!meta.description) err("no meta description");
-    indexing.set(url, { noindex: /noindex/.test(meta.robots ?? ""), canonical: attr(head.match(/<link rel="canonical"[^>]*>/)?.[0] ?? "", "href") });
+    indexing.set(url, { noindex: /noindex/.test(meta.robots ?? ""), canonical: own(attr(head.match(/<link rel="canonical"[^>]*>/)?.[0] ?? "", "href")) });
     if (!is404 && !/<link rel="canonical"/.test(head)) err("no canonical");
     if (!is404 && !meta["og:image"]) err("no og:image");
     const h1 = (html.match(/<h1[\s>]/g) ?? []).length;

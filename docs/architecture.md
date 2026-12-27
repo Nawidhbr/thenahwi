@@ -26,6 +26,9 @@ The site never reads the content JSON files directly: `npm run validate -w @nahw
 
 - `npm run build` validates the content, builds `apps/web` and copies `apps/web/dist` to `dist/`, which Vercel serves
   (`vercel.json`: install and build commands, output directory, redirects, headers).
+- The site has some 40,000 pages. The build gets 4 GB of heap in `apps/web/package.json` (an 8 GB machine, Vercel's too,
+  gives Node only 2 GB by itself, which is no longer enough; measured 2026-12-27: 5 GB in all at its peak), and the unit
+  tests run in one process that reads the content once (`--maxWorkers=1 --no-isolate`: 40 seconds instead of five minutes).
 - `npm run check` runs everything a change must pass: the engine tests, the web unit tests (vitest), the content
   validation, the build, `scripts/check-site.mjs` (broken links, a missing title, description, canonical or
   og:image, a page without exactly one `<h1>`, bad JSON-LD, two English pages with one title) and the Playwright
