@@ -522,6 +522,10 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 .option:disabled { cursor: default; }
 .option-key { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border: 1px solid var(--line); font-size: 0.8rem; font-weight: 600; color: var(--muted); }
 .option-key > span { line-height: 1; }
+/* The answer's Arabic beside it (a question's optionsArabic), on the next line where there is no room. */
+.option-text { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; min-width: 0; }
+.option-text > span { min-width: 0; }
+.option-ar { font-size: 1.35rem; line-height: 1.6; }
 .option[data-state="right"] { border-color: var(--good); background: var(--good-soft); }
 .option[data-state="right"] .option-key { background: var(--good); border-color: var(--good); color: var(--surface); }
 .option[data-state="wrong"] { border-color: var(--bad); background: var(--bad-soft); }

@@ -196,7 +196,13 @@
         b.type = "button"; b.className = "option";
         const key = document.createElement("span"); key.className = "option-key"; key.setAttribute("aria-hidden", "true");
         const ks = document.createElement("span"); ks.textContent = ds.letters[i]; key.append(ks);
-        const txt = document.createElement("span"); txt.textContent = q.o[orig];
+        let txt = document.createElement("span"); txt.textContent = q.o[orig];
+        // The answer in Arabic script beside it, where two answers read the same in plain letters (lib/option-arabic.ts).
+        if (q.oa?.[orig]) {
+          const ar = document.createElement("span"); ar.className = "ar option-ar"; ar.lang = "ar"; ar.dir = "rtl"; ar.textContent = q.oa[orig];
+          const both = document.createElement("span"); both.className = "option-text"; both.append(txt, " ", ar);
+          txt = both;
+        }
         b.append(key, txt);
         b.addEventListener("click", () => {
           const ok = orig === q.k;

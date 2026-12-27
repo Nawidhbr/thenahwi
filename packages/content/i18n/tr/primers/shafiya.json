@@ -1,0 +1,2095 @@
+{
+  "title": "Şafiye",
+  "summary": "Şafiye, “şifa veren”, İbnü'l-Hacib'in (ö. 646/1249) kısa tasrif kitabıdır; Kafiye'si ile birlikte okunmak üzere yazılmıştır ve sarf sırasının en üstünde, Radiyyüddin el-Esterabadi'nin şerhiyle ya da Çarperdi'nin ve Nizam'ın daha sade şerhleriyle okunur. Tasrifi tarif eder, mizanı ve ismin ve fiilin vezinlerini ortaya koyar, sonra bir yapının her durumunu sırayla ele alır: fiilin sigaları, müştak isimler, ism-i tasgir, ism-i mensub ve cem', vakf, imale, hemze, ibdal, illet harfleri, idğam ve hazf; sonunda da Arapçanın yazılışı. Dersler 1312/1894 Kahire baskısını takip eder ve siteye kısım kısım gelir: ilk on yedisi girişi, mizanı, ismin vezinlerini, yapıların durumlarını ve mazinin vezinlerini (s. 2–3) kapsar; kitabın geri kalanı hazırlanıyor.",
+  "parts": {
+    "introduction": "Mukaddime ve tarif",
+    "mizan": "Mizan",
+    "noun-patterns": "Sahih ve mu'tel; ismin vezinleri",
+    "ahwal": "Yapıların durumları",
+    "madi": "Mazi: vezinleri",
+    "verb-meanings": "Mazi, devamı: vezinlerin ma'naları ve rubai fiil",
+    "mudari-amr": "Muzari ve emr",
+    "derived": "Sıfat-ı müşebbehe",
+    "masdar": "Masdar, ism-i zaman, ism-i mekan ve ism-i alet",
+    "tasghir": "İsm-i tasgir",
+    "nasab": "İsm-i mensub",
+    "jam": "Cem'",
+    "sakinayn": "İki sakinin karşılaşması, ibtida ve vakf",
+    "maqsur": "Maksur ve memdud isim, zaid harfler",
+    "imala": "İmale",
+    "hamza": "Hemzenin tahfifi",
+    "ibdal-ilal": "İ'lal ve ibdal",
+    "idgham-hadhf": "İdğam ve hazf",
+    "khatt": "Yazı"
+  },
+  "lessons": {
+    "1": {
+      "title": "Mukaddime: Kafiye'nin yanında bir tasrif kitabı",
+      "body": [
+        "Şafiye, “şifa veren”, Kafiye'nin yazarı İbnü'l-Hacib'in (ö. 646/1249) kısa tasrif kitabıdır. Mukaddimesi niçin yazıldığını tek cümlede söyler: “geri çeviremeyeceğim ve kendisine karşı gelmenin bana yakışmayacağı” biri ondan, “i'rab hakkındaki mukaddimeme”, “aynı tarzda” bir tasrif mukaddimesi ile bir yazı (el-hatt) mukaddimesi eklemesini istemiştir. İ'rab mukaddimesi Kafiye'dir. İki yeni mukaddime de bu kitabı oluşturur: önce tasrif, sonunda da Arapçanın nasıl yazıldığına dair kısa bir kısım.",
+        "“Aynı tarzda” (ala nahviha) sözü kitabın nasıl okunacağını bildirir. Kafiye gibi tarif eder, taksim eder ve kaideyi en az sözle söyler; sebepleri ve örneklerin çoğunu hocaya ve şerhlere bırakır: her şeyden önce Radiyyüddin el-Esterabadi'nin büyük şerhine, medreselerde ise Çarperdi'nin ve Nizamüddin en-Nisaburi'nin daha sade şerhlerine. Tek bir söz çoğu zaman bütün bir bahsin yerini tutar; bu dersler böyle sözleri teker teker açar.",
+        "Kitap, sahih fiilin tasrifini talim ettiren kitaplardan sonra, sarf sırasının en üstünde gelir. O kitaplar sigaları öğretir; Şafiye sigaların niçin böyle olduğunu sorar: hangi harf asli sayılır, bir kelime nasıl tartılır, hangi vezinler vardır ve hangileri yoktur; sonra da, bab bab, bir veznin uğrayabileceği her değişikliği ele alır. Dersler 1312/1894 Kahire baskısını takip eder; bu baskı harekesizdir: metindeki harekeler bizimdir.",
+        "Mukaddimeyi, Allah'ın bu iki mukaddimeyi “kız kardeşlerini faydalı kıldığı gibi” faydalı kılması için bir dua ile bitirir: kız kardeşleri, daha müellifin hayatında çok okunan Kafiye'dir. Baskımızda “ikisinin kız kardeşi” (bi-uhtihima) yazar, yani iki yeni mukaddimenin birlikte; birçok nüshada “onun kız kardeşi” yazar. İkisinde de maksat birdir: Şafiye, Kafiye ile birlikte, onun öbür yarısı olarak okunmak içindir."
+      ],
+      "terms": [
+        "tasrif, sarf: kelimelerin sigalarının ilmi",
+        "i'rab: bir kelimenin sonunda, onda amel edenin getirdiği değişme",
+        "yazı (hat): Arapça kelimelerin nasıl yazıldığı",
+        "mukaddime: bir ilmin kısa el kitabı"
+      ],
+      "examples": [
+        "“i'rab hakkındaki mukaddimem”: Kafiye",
+        "“aynı tarzda bir tasrif mukaddimesi”: bu kitap"
+      ],
+      "tasks": [
+        {
+          "prompt": "Mukaddime hangi üç mukaddimeyi anar ve her biri nerede bulunur?",
+          "answer": "İ'rab mukaddimesi Kafiye'dir. Tasrif mukaddimesi ile yazı (el-hatt) mukaddimesi birlikte istenmiştir ve Şafiye'yi oluşturur: önce tasrif, sonunda yazı."
+        },
+        {
+          "prompt": "“Aynı tarzda” (ala nahviha) sözü kitabın nasıl yazıldığı hakkında ne vaat eder?",
+          "answer": "Kafiye gibi yazıldığını: kısa; tarif, taksim ve kaide ile; az örnek ve az sebeple; öyle ki bir hocayla ya da bir şerhle okunur."
+        },
+        {
+          "prompt": "İbareyi tercüme edin.",
+          "answer": "“Allah'ın ikisini faydalı kılmasını yalvararak dileyip isteğini kabul ettim.”"
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "İbnü'l-Hacib'in “i'rab mukaddimesi” …dir.",
+          "options": [
+            "Şafiye",
+            "Kafiye",
+            "Elfiyye",
+            "İzzi"
+          ],
+          "explanation": "Mukaddime Kafiye'ye “i'rab hakkındaki mukaddimem” der; Şafiye onunla birlikte okunsun diye yazılmıştır."
+        },
+        {
+          "prompt": "Mukaddime tasriften başka hangi mukaddimeyi vaat eder?",
+          "options": [
+            "i'rab",
+            "belagat",
+            "yazı (el-hatt)",
+            "aruz"
+          ],
+          "explanation": "Ondan bir tasrif, bir de yazı mukaddimesi istenmiştir; yazı kısmı kitabın sonundadır."
+        },
+        {
+          "prompt": "“Aynı tarzda” (ala nahviha) demek, Şafiye'nin … yazılmış olması demektir.",
+          "options": [
+            "Kafiye gibi: kısa tarifler ve kaidelerle",
+            "manzum olarak",
+            "çok örnekle",
+            "Kafiye'nin şerhi olarak"
+          ],
+          "explanation": "Kafiye'nin yolunu izler: kısa, tarif ve taksimle."
+        },
+        {
+          "prompt": "Şafiye'nin hangi şerhi klasik sarfın en geniş işlenişidir?",
+          "options": [
+            "Molla Cami'ninki",
+            "Radiyyüddin el-Esterabadi'ninki",
+            "İbn Akil'inki",
+            "Birgivi'ninki"
+          ],
+          "explanation": "Büyük şerh Radiyyüddin'inkidir; Çarperdi'nin ve Nizam'ın şerhleri daha sadedir."
+        },
+        {
+          "prompt": "Şafiye'nin elimizdeki baskısı …",
+          "options": [
+            "tam harekelidir",
+            "harekesizdir: gösterilen harekeler bizimdir",
+            "modern bir neşirdir",
+            "bir yazmadır"
+          ],
+          "explanation": "1312/1894 Kahire baskısı harekesizdir; derslerdeki harekeler bizimdir."
+        },
+        {
+          "prompt": "Duadaki “ikisinin kız kardeşi” (uhtihima) neyi anlatır?",
+          "options": [
+            "Kafiye'yi",
+            "Kur'an'ı",
+            "Elfiyye'yi",
+            "yazı kısmını"
+          ],
+          "explanation": "Allah'ın Kafiye'yi faydalı kıldığı gibi yeni mukaddimeleri de faydalı kılmasını diler."
+        },
+        {
+          "prompt": "Şafiye, başlangıç tasrif kitaplarına ne ekler?",
+          "options": [
+            "sahih fiilin daha çok tasrif tablosunu",
+            "sigaların arkasındaki sebepleri ve bir veznin uğradığı her değişikliği",
+            "i'rab kaidelerini",
+            "harflerin ma'nalarını"
+          ],
+          "explanation": "O kitaplar sigaları talim ettirir; Şafiye asli harfleri, tartmayı, vezinleri ve değişikliklerini açıklar."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Introduction": "Mukaddime",
+          "Arabic": "Arapçası",
+          "Book": "Kitap",
+          "iʿrāb": "i'rab",
+          "taṣrīf": "tasrif",
+          "writing": "yazı"
+        },
+        "caption": "Mukaddimede adı geçen üç mukaddime (s. 2)"
+      },
+      "text": [
+        "Hamd alemlerin Rabbi Allah'adır; Allah, efendimiz, peygamberlerin sonuncusu Muhammed'e ve bütün ailesi ile ashabına salat eylesin. Bundan sonra: geri çeviremeyeceğim ve kendisine karşı gelmenin bana yakışmayacağı biri benden, i'rab hakkındaki mukaddimeme aynı tarzda bir tasrif mukaddimesi ve bir yazı mukaddimesi eklememi istedi. Ben de Allah'ın, kız kardeşlerini faydalı kıldığı gibi bu ikisini de faydalı kılmasını yalvararak dileyip isteğini kabul ettim; muvaffak kılan Allah'tır."
+      ]
+    },
+    "2": {
+      "title": "Tasrif nedir",
+      "body": [
+        "Kitabın ilk kaidesi tarifidir: “Tasrif, kelimelerin yapılarının i'rab olmayan durumlarının kendileriyle bilindiği kaidelerin ilmidir.” Her ibare seçilmiştir. Kaidelerin ilmi (ilmün bi-usul): tasrif şu ya da bu sigayı ezbere bilmek değil, her siganın kendilerinden bilinebileceği genel kaideleri bilmektir. Usul sözü kökler demektir, burada ise kaideler: sigaların kendilerinden çıktığı esaslar.",
+        "Yapılar (ebniye) kelimelerin şekilleridir: sayısı ve sırasıyla harfleri, harekeleri ve sükunlarıyla birlikte, hangi harflerin asli, hangilerinin zaid olduğu. Darabe ile yadribü bir kökün iki yapısıdır; darib ile madrub da öyle. Yapıların durumları (ahval) bu şekillerin başına gelen her şeydir: mazi ya da muzari, müfred ya da cem', ism-i tasgir olmak, yahut bir illet harfinin değişmesi, bir harfin idğam ya da hazfedilmesi. Kitap bu durumları bir sayfa sonra sıralar (13. ders) ve bunlar onun babları olur.",
+        "“İ'rab olmayan” sözü nahivle sınırı çizer. Yadribü, yadribe, yadrib'in sonundaki değişme de bir kelimenin bir durumudur, ama onu amil getirir ve Kafiye'nin konusu olan i'raba aittir. Tasrif, bir kelimenin şekli hakkında bunun dışındaki her şeydir.",
+        "Uygulamada konusu, i'rab alan isim ile değişen fiildir: harflerin ve mebni kelimelerin bu çeşitten öğrenilecek durumları yoktur. Bu yüzden bir sonraki cümle doğrudan ismin ve fiilin vezinlerine geçer."
+      ],
+      "terms": [
+        "ilim, bilme",
+        "kökler; burada genel kaideler",
+        "yapı, yapılar: bir kelimenin şekli",
+        "durumlar: bir kelimenin şeklinin başına gelenler",
+        "kelimeler"
+      ],
+      "examples": [
+        "bir kök dört yapıda: tasrifin işi",
+        "bir yapı, sonu amillerle değişmiş: i'rab, tasrifin dışında"
+      ],
+      "tasks": [
+        {
+          "prompt": "Tarifin her parçasını açıklayın: “kaidelerin ilmi”, “yapıların durumları”, “i'rab olmayan”.",
+          "answer": "Kaidelerin ilmi: teker teker öğrenilen sigalar değil, sigaların kendilerinden bilindiği genel esaslar. Yapıların durumları: bir kelimenin şeklinin başına gelenler (mazi, muzari, cem', ism-i tasgir, illet harflerinin değişmesi ve benzerleri). İ'rab olmayan: bir amilin kelimenin sonunda yaptığı değişme nahve bırakılır."
+        },
+        {
+          "prompt": "Bunların hangisi tasrife, hangisi i'raba aittir: darabe ile darib arasındaki fark; yadribü ile yadrib arasındaki fark?",
+          "answer": "Darabe ile darib bir kökün iki yapısıdır: tasrif. Yadribü ile yadrib, sonu bir amille değişen tek bir yapıdır (lem'den sonra yadrib, “vurmadı”): i'rab."
+        },
+        {
+          "prompt": "Kitap niçin hemen isme ve fiile geçer?",
+          "answer": "Çünkü incelenecek yapı durumları yalnız i'rab alan isimde ve değişen fiildedir; harflerde ve mebni kelimelerde yoktur."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Kitabın tarifinde tasrif …",
+          "options": [
+            "Kur'an'ın sigalarının ilmidir",
+            "kelimelerin yapılarının durumlarının kendileriyle bilindiği kaidelerin ilmidir",
+            "amillerin ilmidir",
+            "kelimelerin ma'nalarının ilmidir"
+          ],
+          "explanation": "“Kelimelerin yapılarının i'rab olmayan durumlarının kendileriyle bilindiği kaidelerin ilmi.”"
+        },
+        {
+          "prompt": "Bir kelimenin yapısı (ebniye'nin müfredi) …",
+          "options": [
+            "kelimenin ma'nasıdır",
+            "kelimenin şeklidir: harfleri, harekeleri ve sükunları",
+            "kelimenin son harfidir",
+            "bir amildir"
+          ],
+          "explanation": "Yapı kelimenin şeklidir: asli ve zaid harfleri, harekeleriyle birlikte."
+        },
+        {
+          "prompt": "Tarifin hangi ibaresi nahvi dışarıda bırakır?",
+          "options": [
+            "kaidelerin ilmi",
+            "durumlar",
+            "kelimelerin",
+            "i'rab olmayan"
+          ],
+          "explanation": "Amillerin bir kelimenin sonunda yaptığı değişmeler i'rabdır, nahvin işidir."
+        },
+        {
+          "prompt": "Yadribü ile yadrib arasındaki fark … aittir.",
+          "options": [
+            "tasrife",
+            "i'raba",
+            "yazıya",
+            "mizana"
+          ],
+          "explanation": "Aynı yapı, sonu bir amille değişmiş: i'rab."
+        },
+        {
+          "prompt": "Darabe ile madrub arasındaki fark … aittir.",
+          "options": [
+            "tasrife",
+            "i'raba",
+            "belagata",
+            "hiçbir ilme"
+          ],
+          "explanation": "Bir kökün iki yapısı: tasrif."
+        },
+        {
+          "prompt": "Tarifteki usul ne demektir?",
+          "options": [
+            "yalnız asli harfler",
+            "genel kaideler",
+            "medrese kitapları",
+            "Basra alimleri"
+          ],
+          "explanation": "Sigaların kendilerinden bilindiği kaideler."
+        },
+        {
+          "prompt": "Kitap yapıların “durumlarını” nerede sıralar?",
+          "options": [
+            "sonunda",
+            "bir sayfa sonra, bablarının planı olarak",
+            "Kafiye'de",
+            "hiçbir yerde"
+          ],
+          "explanation": "Onları s. 3'te sıralar ve bunlar babları olur (13. ders)."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "its pattern: taṣrīf": "yapısı: tasrif",
+          "A change in a word": "Bir kelimedeki değişme",
+          "its end, by a governor": "sonu, bir amille"
+        },
+        "caption": "Bir kelimede ne değişir ve onu hangi ilim inceler (s. 2)"
+      },
+      "text": [
+        "Tasrif, kelimelerin yapılarının i'rab olmayan durumlarının kendileriyle bilindiği kaidelerin ilmidir."
+      ]
+    },
+    "3": {
+      "title": "Asli harfler ve fe-'a-le mizanı",
+      "body": [
+        "Bir vezin asli harfleriyle (usul), yani kelimenin bütün sigalarında kalan harflerle sayılır. “İsmin asli harflerden olan vezinleri üç, dört ve beş harflidir; fiilin vezinleri üç ve dört harflidir.” Bir ismin beş asli harfi olabilir, sefercel (ayva) gibi; bir fiilin asli harfi ise hiçbir zaman dörtten fazla değildir, dahrace (yuvarlamak) gibi.",
+        "“Onlar fa, ayn ve lam ile ifade edilir”: bu mizandır (el-mizan). Her asli harfe fe'ale'nin bir harfi karşılık gelir: birincisine kelimenin fa'sı, ikincisine ayn'ı, üçüncüsüne lam'ı denir; mizan kelimesi tarttığı kelimenin harekelerini ve sükunlarını alır. Fels fe'l, feras fe'al, darabe fe'ale veznindedir.",
+        "“Bunlardan fazlası ise ikinci ve üçüncü bir lam ile”: dördüncü asli harf ikinci bir lam, beşincisi üçüncü bir lamdır. Ca'fer fe'lel, dahrace fe'lele, sefercel fe'allel veznindedir. Bu yüzden dört harfli bir kökte birinci lamdan ve ikinci lamdan söz edilir.",
+        "Şarihler f-'-l'nin seçilmesine sebepler gösterir: fe'ale, “yaptı”, bütün fiillerde ortak olan ma'nadır ve üç harfi konuşmanın üç bölgesinden, dudaklardan, boğazdan ve dilden gelir. Kitap sebebi söylemez; mizanı buradan sonuna kadar kullanır ve içindeki her yapı vezniyle (vezin ya da zine) adlandırılır."
+      ],
+      "terms": [
+        "mizan: kelimelerin tartıldığı f-'-l",
+        "kelimenin fa'sı: birinci asli harfi",
+        "kelimenin ayn'ı: ikinci asli harfi",
+        "kelimenin lam'ı: üçüncü asli harfi (dördüncüsü ve beşincisi de)",
+        "vezin (zine): kelimenin f-'-l ile yazılan şekli"
+      ],
+      "examples": [
+        "üç asli harf",
+        "dört: dördüncüsü ikinci bir lamdır",
+        "beş: ikinci ve üçüncü bir lam"
+      ],
+      "tasks": [
+        {
+          "prompt": "Her kelimenin veznini söyleyin: feras, ca'fer, dahrace.",
+          "answer": "Feras: fe'al. Ca'fer: fe'lel. Dahrace: fe'lele."
+        },
+        {
+          "prompt": "Fiil niçin fe'allel ile tartılamaz?",
+          "answer": "Çünkü fiilin en çok dört asli harfi vardır; fe'allel ise beşini tartar (ikinci ve üçüncü bir lam), bu da yalnız isimde bulunur."
+        },
+        {
+          "prompt": "Dahrace'nin her harfini mizanın adlandırdığı gibi adlandırın.",
+          "answer": "Dal fa'dır, ha ayn'dır, ra birinci lam, cim ikinci lamdır."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "İsmin asli harflerinin sayısı …",
+          "options": [
+            "üç ya da dörttür",
+            "üç, dört ya da beştir",
+            "yalnız üçtür",
+            "ikiden beşe kadardır"
+          ],
+          "explanation": "“İsmin … vezinleri üç, dört ve beş harflidir.”"
+        },
+        {
+          "prompt": "Fiilin asli harflerinin sayısı …",
+          "options": [
+            "üç ya da dörttür",
+            "üç, dört ya da beştir",
+            "yalnız üçtür",
+            "dört ya da beştir"
+          ],
+          "explanation": "“Fiilin vezinleri üç ve dört harflidir.”"
+        },
+        {
+          "prompt": "Bir kelimenin ikinci asli harfine … denir.",
+          "options": [
+            "fa'sı",
+            "ayn'ı",
+            "lam'ı",
+            "zaidi"
+          ],
+          "explanation": "Fa, ayn, lam: ikincisi ayn'dır."
+        },
+        {
+          "prompt": "Ca'fer'in vezni …",
+          "options": [
+            "fe'lel",
+            "fe'allel",
+            "fi'lil",
+            "fe'lal [elifle]"
+          ],
+          "explanation": "Dört asli harf: dördüncüsü ikinci bir lamdır."
+        },
+        {
+          "prompt": "Sefercel'in vezni …",
+          "options": [
+            "fe'lelel",
+            "fe'allel",
+            "fu'allil",
+            "fe'lelil [ya ile]"
+          ],
+          "explanation": "Beş asli harf, kelimenin harekeleriyle: fe'allel."
+        },
+        {
+          "prompt": "Beşinci asli harf mizanda … olarak yazılır.",
+          "options": [
+            "ikinci bir ayn",
+            "üçüncü bir lam",
+            "ikinci bir fa",
+            "kendisi"
+          ],
+          "explanation": "“İkinci ve üçüncü bir lam ile.”"
+        },
+        {
+          "prompt": "Mizan kelimesi tartılan kelimeden … alır.",
+          "options": [
+            "ma'nasını",
+            "harekelerini ve sükunlarını",
+            "yalnız i'rabını",
+            "hiçbir şey"
+          ],
+          "explanation": "Feras fe'al, fels fe'l veznindedir: harekeler ve sükunlar kelimeye uyar."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Word": "Kelime",
+          "Root letters": "Asli harf",
+          "Measure": "Vezin"
+        },
+        "caption": "Kelimeler ve vezinleri (s. 2)"
+      },
+      "text": [
+        "İsmin asli harflerden olan vezinleri üç, dört ve beş harflidir; fiilin vezinleri üç ve dört harflidir. Onlar fa, ayn ve lam ile, bunlardan fazlası ise ikinci ve üçüncü bir lam ile ifade edilir."
+      ]
+    },
+    "4": {
+      "title": "Mizanda zaid harfler",
+      "body": [
+        "Kelimelerin çoğunda asli harflerin yanında başka harfler vardır. “Zaid harf kendi lafzıyla ifade edilir”: mizan onu olduğu gibi tutar. Ekrame ef'ale, istahrace istef'ale, madrub mef'ul veznindedir. Böylece vezin hangi harflerin asli (f, ', l), hangilerinin zaid olduğunu bir bakışta gösterir.",
+        "Birinci istisna: “ifti'al te'sinin yerine konan harf; o te ile ifade edilir”. İdtarabe'de veznin te'si dad'dan sonra tı olmuştur; izdecera'da ze'den sonra dal olmuştur. Mizan bu değişikliğe uymaz: ikisi de ifte'ale'dir, ifta'ale [tı ile] ya da ifde'ale değildir. Mizan vezni gösterir, tek bir kelimede aldığı sesi değil.",
+        "İkinci istisna: “ilhak için ya da başka bir maksatla tekrarlanan harf, kendisinden önceki harfle ifade edilir”. Bir asli harfi tekrarlayan harf o asli harf gibi tartılır. Şemlele, dahrace'nin şeklini almak için lam'ını tekrarlar (ilhak, 15. ders): vezni fe'lele'dir. Katta'a ayn'ını başka bir maksatla şeddeler: fe''ale. İğdevdene ayn'ını tekrarlar: if'av'ale.",
+        "“Zaid harflerden biri olsa bile”: eklenebilen harfler ondur ve el-yevme tensahü ibaresinde toplanmıştır. Tekrarlanan bir harf, bunlardan biri olduğunda bile tekrar olarak tartılır: ik'ansese'de ikinci sin lam'ı tekrarlar, bu yüzden vezni if'anlele'dir, if'anlese değildir. “Meğerki bir delil bulunsun”: böyle bir harf ancak bir şey bunu ispat edince kendi başına zaid sayılır."
+      ],
+      "terms": [
+        "zaid harf, asli olmayan",
+        "ifte'ale vezninin te'si",
+        "tekrarlanan harf, tekrarladığı harf gibi tartılır",
+        "ilhak: bir kelime daha uzun bir kelimenin şeklini alsın diye harf eklemek",
+        "eklenebilen on harf (zaid harfler): el-yevme tensahü"
+      ],
+      "examples": [
+        "zaid hemze kendisi olarak kalır",
+        "üç zaid harf kendileri olarak kalır",
+        "ifti'al te'sinin yerindeki tı, te olarak tartılır",
+        "dal da öyle",
+        "şeddeli ayn, ayn olarak tartılır"
+      ],
+      "tasks": [
+        {
+          "prompt": "Her kelimeyi tartın: ekrame, idtarabe, katta'a.",
+          "answer": "Ekrame: ef'ale (zaid hemze kalır). İdtarabe: ifte'ale (tı, veznin te'sinin yerindedir). Katta'a: fe''ale (tekrarlanan ayn, ayn olarak tartılır)."
+        },
+        {
+          "prompt": "Sin zaid harflerden biri olmasına rağmen ik'ansese niçin if'anlese değil de if'anlele'dir?",
+          "answer": "Çünkü ikinci sin lam'ı (birinci sini) tekrarlar ve tekrarlanan harf, zaid harflerden biri olsa bile, tekrarladığı harf gibi tartılır; meğerki aksine delil bulunsun."
+        },
+        {
+          "prompt": "Mizan zaid bir harfi kendisi olarak tutmakla neyi gösterir?",
+          "answer": "Kelimenin hangi harflerinin asli (f, ', l ile yazılan), hangilerinin zaid (kendileri olarak yazılan) olduğunu; böylece vezin bir bakışta okunur."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Zaid bir harf mizanda …",
+          "options": [
+            "fa olarak yazılır",
+            "kendisi olarak yazılır",
+            "lam olarak yazılır",
+            "yazılmaz"
+          ],
+          "explanation": "“Zaid harf kendi lafzıyla ifade edilir.”"
+        },
+        {
+          "prompt": "Ekrame'nin vezni …",
+          "options": [
+            "fe'lele",
+            "ef'ale",
+            "if'ale",
+            "fa'ale"
+          ],
+          "explanation": "Hemze zaiddir, bu yüzden kendisi olarak kalır."
+        },
+        {
+          "prompt": "İdtarabe'nin vezni …",
+          "options": [
+            "ifta'ale [tı ile]",
+            "ifte'ale",
+            "infe'ale",
+            "if'alle"
+          ],
+          "explanation": "Tı, ifti'al te'sinin yerindedir ve te olarak tartılır."
+        },
+        {
+          "prompt": "Tekrarlanan bir harf … tartılır.",
+          "options": [
+            "kendisi olarak",
+            "tekrarladığı harf gibi",
+            "her zaman lam olarak",
+            "zaid bir harf olarak"
+          ],
+          "explanation": "“Kendisinden önceki harfle ifade edilir.”"
+        },
+        {
+          "prompt": "Katta'a'nın vezni …",
+          "options": [
+            "fe'tale",
+            "fe''ale",
+            "fa'ale",
+            "tefe''ale"
+          ],
+          "explanation": "Şeddeli ayn, ayn olarak tartılır."
+        },
+        {
+          "prompt": "İk'ansese'nin vezni …",
+          "options": [
+            "if'anlese",
+            "if'anlele",
+            "if'alelle",
+            "ifte'ale"
+          ],
+          "explanation": "İkinci sin lam'ı tekrarlar."
+        },
+        {
+          "prompt": "Zaid harfler … ibaresinde toplanmıştır.",
+          "options": [
+            "el-yevme tensahü",
+            "se'ele",
+            "darabe",
+            "ala nahviha"
+          ],
+          "explanation": "El-yevme tensahü: eklenebilen on harf."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Word": "Kelime",
+          "Measure": "Vezin",
+          "Why": "Sebep",
+          "added letter: itself": "zaid harf: kendisi",
+          "for tāʾ of iftiʿāl: tāʾ": "ifti'al te'si yerine: te",
+          "repeat: as the ʿayn": "tekrar: ayn gibi",
+          "repeat for ilḥāq: as the lām": "ilhak için tekrar: lam gibi",
+          "repeat, though sīn is a letter of augmentation": "tekrar, gerçi sin zaid harflerdendir"
+        },
+        "caption": "Zaid ve tekrarlanan harfler nasıl tartılır (s. 2)"
+      },
+      "text": [
+        "Zaid harf kendi lafzıyla ifade edilir; ifti'al te'sinin yerine konan harf müstesna, o te ile ifade edilir; ilhak için ya da başka bir maksatla tekrarlanan harf de müstesna, o, zaid harflerden biri olsa bile, kendisinden önceki harfle ifade edilir; meğerki bir delil bulunsun."
+      ]
+    },
+    "5": {
+      "title": "Şüpheli harfler: tekrar ve var olan vezinler",
+      "body": [
+        "Kitap, tekrarlanan harfin kaidesinden ilk meselelerini çıkarır. Hiltit (şeytantersi) üçüncü harfini tekrarlayan bir te ile biter; bu yüzden fi'lil'dir [ya ile], zaid te'li fi'lit değildir. Suhnun ile usnun (sakal tutamı) fu'lul'dür [vav ile], fu'lun değildir, “bundan dolayı ve bulunmadığından dolayı”: son nun lam'ı tekrarlar, üstelik Arapçada fu'lun vezni yoktur. Burada ikinci bir delil çeşidi ortaya çıkar: var olmayan bir vezin bir kelimenin vezni olamaz.",
+        "Fethalı sahnun ise, “fetha doğruysa”, ters yöne gider. Fe'lul olamaz, çünkü fe'lul nadirdir: bu vezinden kesin olan tek kelime Sa'fuk'tur; fethalı harnub (keçiboynuzu) zayıf bir sigadır. Öyleyse sahnun fe'lun'dur, nunu zaiddir, Hamdun adı gibi; bu vezin de yalnız özel isimlerde bulunur.",
+        "İki kelime daha elif ve nun ile biter. Semnan fe'lan'dır, nunu zaiddir, çünkü muzaaf olmayan bir kökten fe'lal nadirdir: tek örneği haz'al'dir. Butnan fu'lan'dır: öbür ihtimal olan fu'lal yalnız zammeli kurtas'a, kırtas'ın zayıf bir sigasına dayanırdı; üstelik butnan, batn ile zahr'dan, karın ile sırttan, zuhran'ın karşılığıdır. Zuhran ile çift yapılmış bir kelime ikisinin de nununun zaid olduğunu gösterir.",
+        "Böylece kitap şüpheli bir harfi üç delille tartar: tekrar (bir asli harfi tekrarlayan harf tekrardır), var olan vezinler (bir kelimeye Arapçada bulunmayan ya da neredeyse bulunmayan bir vezin verilmez) ve iştikak (akraba bir kelime kökü gösterir). Bunlar bütün kitap boyunca sürer."
+      ],
+      "terms": [
+        "nadir: bir iki kelimesi olan vezin",
+        "zayıf: iyi sabit olmamış siga",
+        "alem, özel isim",
+        "karşılık, zıt",
+        "yokluk: bulunmayan vezin"
+      ],
+      "examples": [
+        "son te lam'ı tekrarlar",
+        "son nun lam'ı tekrarlar ve fu'lun yoktur",
+        "fe'lul nadirdir, bu yüzden nun zaiddir",
+        "batn ile zahr'dan bir çift: nun zaiddir"
+      ],
+      "tasks": [
+        {
+          "prompt": "Usnun niçin fu'lul [vav ile] diye tartılır? Kitabın iki sebebini de verin.",
+          "answer": "Çünkü son nunu lam'ı tekrarlar ve tekrarlanan harf tekrarladığı harf gibi tartılır; bir de Arapçada fu'lun vezni yoktur."
+        },
+        {
+          "prompt": "Fethalı sahnun: nunu niçin zaid sayılır?",
+          "answer": "Çünkü öbür vezin olan fe'lul nadirdir (yalnız Sa'fuk kesindir); bu yüzden kelime, Hamdun adı gibi, özel isimlerin bir vezni olan fe'lun'dur."
+        },
+        {
+          "prompt": "Zuhran, butnan hakkında neyi ispat eder?",
+          "answer": "İkisi batn ile zahr'dan yapılmış bir çifttir; zuhran açıkça zahr'dan, zaid elif ve nunla geldiğine göre, butnan da fu'lan'dır, nunu zaiddir."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Hiltit'in vezni …",
+          "options": [
+            "fi'lit",
+            "fi'lil [ya ile]",
+            "fu'lul [vav ile]",
+            "fe'lil [ya ile]"
+          ],
+          "explanation": "Son te lam'ı tekrarlar."
+        },
+        {
+          "prompt": "Suhnun fu'lun değildir, çünkü …",
+          "options": [
+            "nunu lam'ı tekrarlar ve fu'lun yoktur",
+            "bir özel isimdir",
+            "fethalıdır",
+            "zayıftır"
+          ],
+          "explanation": "“Bundan dolayı ve bulunmadığından dolayı.”"
+        },
+        {
+          "prompt": "Fethalı sahnun … veznindedir.",
+          "options": [
+            "fe'lul",
+            "fe'lun",
+            "fu'lul",
+            "fe'lan"
+          ],
+          "explanation": "Fe'lul nadirdir, bu yüzden nun zaiddir."
+        },
+        {
+          "prompt": "Kitaba göre fe'lun vezni … mahsustur.",
+          "options": [
+            "cem'lere",
+            "fiillere",
+            "özel isimlere",
+            "sıfatlara"
+          ],
+          "explanation": "“Bu da aleme mahsustur”, Hamdun gibi."
+        },
+        {
+          "prompt": "Muzaaf olmayan bir kökten nadir fe'lal'in örneği …dir.",
+          "options": [
+            "kurtas",
+            "haz'al",
+            "hiltit",
+            "sahnun"
+          ],
+          "explanation": "“Haz'al nadirdir.”"
+        },
+        {
+          "prompt": "Butnan … kelimesinin karşılığıdır.",
+          "options": [
+            "zuhran",
+            "kurtas",
+            "semnan",
+            "usnun"
+          ],
+          "explanation": "Batn ile zahr'dan: çift, zaid nunu gösterir."
+        },
+        {
+          "prompt": "Bu sayfalarda kullanılan delillerden biri OLMAYAN hangisidir?",
+          "options": [
+            "tekrar",
+            "var olan vezinler",
+            "iştikak",
+            "beytin ma'nası"
+          ],
+          "explanation": "Şüpheli bir harfe tekrar, var olan vezinler ve iştikak karar verir."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Word": "Kelime",
+          "Measure": "Vezin",
+          "Proof": "Delil",
+          "repetition": "tekrar",
+          "repetition; no fuʿlūn": "tekrar; fu'lun yoktur",
+          "faʿlūl is rare": "fe'lul nadirdir",
+          "faʿlāl is rare": "fe'lal nadirdir",
+          "fuʿlāl is weak; ẓuhrān": "fu'lal zayıftır; zuhran"
+        },
+        "caption": "Şüpheli harfler ve nasıl tartıldıkları (s. 2)"
+      },
+      "text": [
+        "Bundan dolayı hiltit fi'lil'dir [ya ile], fi'lit değildir; suhnun ve usnun fu'lul'dür [vav ile], fu'lun değildir, bundan dolayı ve bulunmadığından dolayı. Sahnun, fetha doğruysa, fe'lun'dur, fe'lul değildir, Hamdun gibi; bu da aleme mahsustur, çünkü fe'lul nadirdir: o Sa'fuk'tur; harnub ise zayıftır.",
+        "Semnan fe'lan'dır, haz'al ise nadirdir; butnan fu'lan'dır, kurtas ise zayıftır; bununla birlikte o, zuhran'ın karşılığıdır."
+      ]
+    },
+    "6": {
+      "title": "Kalb ve alametleri",
+      "body": [
+        "Kalb, bir kelimenin iki harfinin yer değiştirmesidir. “Tartılan kelimede kalb varsa vezin de onun gibi çevrilir”: mizan her asli harfin adını tutar ve onu yeni yerine kadar izler. Dar'ın (ev) bir cem'i olan adür, ef'ul veznindeki edvur'dan gelir; ayn'ı olan vav, fa'sı olan dal'dan önceye alınmış, sonra uzun a'ya çevrilmiştir. Bu yüzden adür a'fül diye tartılır: ayn fa'dan önce.",
+        "Kalb nasıl bilinir? Birincisi, “kelimenin aslıyla”: na'e (uzaklaştı), ne'y (uzaklık) ve yaygın fiil ne'a'nın yanında durur; asıl olan ne'y'in sırasıdır, bu yüzden na'e fele'a'dır. İkincisi, “iştikakındaki örneklerle”: el-cah (itibar), el-vech'ten (yüz, mevki) gelir, bu yüzden afl'dir; el-hadi, hadi aşer'deki (on birinci) “bir”, vahid'den gelir, bu yüzden alif'tir; kavs'in (yay) bir cem'i olan el-kısiyy, kuvus'tan gelir, bu yüzden fili'dir.",
+        "Üçüncüsü, “sahih kalmasıyla”: eyise (ümidini kesti), iki harfi yer değiştirmiş ye'ise'dir. Eyise'de harekeli bir ya harfi fethadan sonra gelir; böyle bir yerde illet harfi, ba'a'da olduğu gibi, normalde elife çevrilir; burada ise sahih kalır ve bu, kelimenin bu sırayla kurulmadığını gösterir: çevrilmiş ye'ise'dir. Bu yüzden eyise afile'dir. Dördüncüsü, “az kullanılmasıyla”: daha yaygın er'am'ın yanında aram (beyaz ceylanlar) ve daha yaygın edvur'un yanında adür. İki sigadan az kullanılanı çevrilmiş olandır.",
+        "Bunlar alamettir, değiştirme kaidesi değil: her biri iki sigadan hangisinin asıl olduğunu bildirir, vezin de asli harfleri şimdi durdukları yere kadar izler. Sonraki ders iki alamet daha ve hazf için aynı kaideyi verir."
+      ],
+      "terms": [
+        "kalb: bir kelimenin iki harfinin yer değiştirmesi",
+        "tartılan kelime (mevzun)",
+        "vezin (zine)",
+        "iştikak: bir kökten yapılan kelimeler"
+      ],
+      "examples": [
+        "edvur'dan: ayn fa'dan önceye alınmış",
+        "en-ne'y'in yanında: aslıyla bilinir",
+        "el-vech'ten: iştikakla bilinir",
+        "ya'sı sahih kalır: sahih kalmasıyla bilinir"
+      ],
+      "tasks": [
+        {
+          "prompt": "Adür'ü tartın ve veznini açıklayın.",
+          "answer": "A'fül: adür edvur'dandır (ef'ul); ayn olan vav, fa olan dal'dan önceye alınmıştır; mizan harfleri izler, bu yüzden ayn fa'dan önce gelir."
+        },
+        {
+          "prompt": "El-cah'ın kalbedildiği hangi alametle bilinir ve vezni nedir?",
+          "answer": "İştikakla: vav'ı fa olan el-vech'tendir; el-cah'ta vav (a olarak) cim'den sonra durur, bu yüzden vezni el-afl'dir."
+        },
+        {
+          "prompt": "Eyise'nin sahih kalan ya'sı niçin kalbi gösterir?",
+          "answer": "Fethadan sonra harekeli bir ya normalde elife çevrilir; eyise'nin ya'sı çevrilmemiştir; bu, onun kendi yerinde olmadığını gösterir: kelime çevrilmiş ye'ise'dir, vezni afile."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Bir kelimede kalb olunca vezni …",
+          "options": [
+            "fe'ale kalır",
+            "onun gibi çevrilir",
+            "verilmez",
+            "asıl harflerinin sırasını alır"
+          ],
+          "explanation": "“Vezin de onun gibi çevrilir.”"
+        },
+        {
+          "prompt": "Adür'ün vezni …",
+          "options": [
+            "ef'ul",
+            "a'fül",
+            "fa'ul",
+            "ef'al"
+          ],
+          "explanation": "Ayn fa'dan önceye gelmiştir."
+        },
+        {
+          "prompt": "Na'e'nin kalbedildiği … bilinir.",
+          "options": [
+            "aslıyla, en-ne'y ile",
+            "nadirliğiyle",
+            "iki hemzeyle",
+            "sahih kalmasıyla"
+          ],
+          "explanation": "“Kelimenin aslıyla, en-ne'y ile birlikte na'e gibi.”"
+        },
+        {
+          "prompt": "El-cah … gelir.",
+          "options": [
+            "el-vech'ten",
+            "el-cevh'ten",
+            "el-hac'dan",
+            "el-hica'dan"
+          ],
+          "explanation": "Vech'ten türemiştir, bu yüzden afl'dir."
+        },
+        {
+          "prompt": "El-kısiyy … bir cem'idir.",
+          "options": [
+            "kavs'in",
+            "kasa'nın",
+            "kasiyy'in",
+            "kıss'ın"
+          ],
+          "explanation": "Kavs'ten, yay: vezni fili'."
+        },
+        {
+          "prompt": "Eyise'nin kalbedildiği … bilinir.",
+          "options": [
+            "sahih kalmasıyla: ya'sı değişmemiştir",
+            "aslıyla",
+            "iki hemzeyle",
+            "gayr-i munsarifle"
+          ],
+          "explanation": "Ya, kaidenin değiştireceği yerde sahih kalır."
+        },
+        {
+          "prompt": "Aram ile er'am'dan kalbedilmiş olan …",
+          "options": [
+            "er'am'dır, daha yaygın olan",
+            "aram'dır, daha nadir olan",
+            "hiçbiri değildir",
+            "ikisidir"
+          ],
+          "explanation": "“Az kullanılmasıyla”: çevrilmiş olan daha nadir sigadır."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Word": "Kelime",
+          "Sign": "Alamet",
+          "Measure": "Vezin",
+          "its origin, al-naʾy": "aslı, en-ne'y",
+          "derivation, al-wajh": "iştikak, el-vech",
+          "derivation, wāḥid": "iştikak, vahid",
+          "derivation, qaws": "iştikak, kavs",
+          "soundness": "sahih kalması",
+          "rarity of use": "az kullanılması"
+        },
+        "caption": "Bu dersteki dört kalb alameti (s. 2)"
+      },
+      "text": [
+        "Sonra, tartılan kelimede kalb varsa vezin de onun gibi çevrilir; adür hakkında a'fül demeleri gibi. Kalb, kelimenin aslıyla bilinir, en-ne'y ile birlikte na'e gibi; iştikakındaki örneklerle, el-cah, el-hadi ve el-kısiyy gibi; sahih kalmasıyla, eyise gibi; az kullanılmasıyla, aram ve adür gibi;"
+      ]
+    },
+    "7": {
+      "title": "İki hemze, sebepsiz gayr-i munsarif ve hazf",
+      "body": [
+        "Kalbin iki alameti daha. “Halil'e göre, terk edilmesinin iki hemzeye götürmesiyle, ca'in gibi”: ca'e'nin (gelmek) ism-i faili cayi' olurdu; fa'il'in elifinden sonraki ya da (ka'il'de olduğu gibi) hemzeye çevrilir ve lam olan hemzenin yanına düşer. Halil'e göre iki hemzeden kaçınmak için lam ayn'dan önceye alınmış ve kelime kadın “yargılayan” gibi ca'in olmuştur: vezni fali'dir. Başkaları ca'in'e kalbsiz, ikinci hemzeyi değiştirerek ulaşır; kitabın “Halil'e göre” demesi bundandır.",
+        "“Ya da, daha doğru görüşe göre, sebepsiz bir gayr-i munsarife, eşya gibi”: eşya (şeyler) gayr-i munsariftir, Kur'an'daki an eşya'e (Maide 5/101) gibi. Şey'in cem'i olarak ef'al sayılsaydı onu tenvinden alıkoyacak bir şey olmazdı; ebna'ün ve esma'ün'ü alıkoyan bir şey olmadığı gibi. Bu yüzden daha doğru görüşe göre aslı şey'a' olup fe'la' vezninde, “şeyler” anlamında bir kelimedir; lam olan hemzesi fa'dan önceye alınmıştır: eşya'nın vezni lef'a' olur ve te'nis elifi sebebiyle gayr-i munsariftir.",
+        "Kitap öbür görüşleri de anar. Kisai ef'al demiştir: gerçek bir sebebi olmadan, sanki gayr-i munsarif olan fe'la'ya benzetilerek gayr-i munsarif kılınmış bir cem'. Ferra ef'a' demiştir: ef'ila' vezninde bir cem' olan eşyi'a', bir hemzesi hazfedilerek hafifletilmiştir. İkisine göre de kelimede kalb yoktur.",
+        "“Hazf de böyledir”: mizan da kelimenin düşürdüğünü düşürür. Kadın (yargılayan) lam'ı olan ya'yı kaybetmiştir, bu yüzden vezni fa'in'dir, fa'il değildir. “Meğerki ikisinde de açıklansın”: kalbde de hazfde de aslı göstermek istenirse, aslın vezni verilip bu söylenebilir: kadın, aslında fa'il."
+      ],
+      "terms": [
+        "yan yana iki hemze; dil bundan kaçınır",
+        "gayr-i munsariflik: ismin tenvin ve kesreden alıkonması",
+        "bir harfin hazfı",
+        "iki görüşün daha doğru olanı"
+      ],
+      "examples": [
+        "Halil: iki hemzeden kaçınmak için lam ayn'dan önceye alınmış",
+        "eşya gayr-i munsariftir (Maide 5/101)",
+        "daha doğru görüş: kalbedilmiş şey'a'",
+        "mizan hazfedilen lam'ı düşürür"
+      ],
+      "tasks": [
+        {
+          "prompt": "Halil'in ca'in için verdiği vezni açıklayın.",
+          "answer": "Fali': ism-i fail cayi' olurdu; fa'il'in elifinden sonraki ya, lam olan hemzenin yanında hemzeye çevrilir; iki hemzeden kaçınmak için lam ayn'dan önceye alınmış ve kadın gibi ca'in olmuştur."
+        },
+        {
+          "prompt": "Kitap eşya için niçin lef'a' veznini tercih eder?",
+          "answer": "Çünkü eşya gayr-i munsariftir; ef'al olsaydı bunun için bir sebebi olmazdı (ebna'ün munsariftir), şey'a'dan gelen lef'a' olarak ise te'nis elifi onu tenvinden alıkoyar."
+        },
+        {
+          "prompt": "Kadın'ı (yargılayan) tartın ve açıklayın.",
+          "answer": "Fa'in: kelime lam'ı olan ya'yı kaybetmiştir ve mizan kelimenin düşürdüğünü düşürür."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Ca'in, kalbin hangi alameti için örnek verilir?",
+          "options": [
+            "iki hemzeden kaçınma",
+            "nadirliği",
+            "sahih kalması",
+            "iştikak"
+          ],
+          "explanation": "“Terk edilmesinin, Halil'e göre, iki hemzeye götürmesi.”"
+        },
+        {
+          "prompt": "Halil'in görüşüne göre ca'in'in vezni …",
+          "options": [
+            "fa'il",
+            "fali'",
+            "fa'in",
+            "fe'al"
+          ],
+          "explanation": "Lam ayn'dan önceye alınmıştır."
+        },
+        {
+          "prompt": "Eşya …",
+          "options": [
+            "munsariftir",
+            "gayr-i munsariftir",
+            "bir fiildir",
+            "bir tesniyedir"
+          ],
+          "explanation": "Tenvin almaz: an eşya'e."
+        },
+        {
+          "prompt": "Daha doğru görüşe göre eşya'nın vezni …",
+          "options": [
+            "ef'al",
+            "lef'a'",
+            "ef'a'",
+            "değişmemiş fe'la'"
+          ],
+          "explanation": "Lam'ı fa'dan önceye alınmış şey'a'."
+        },
+        {
+          "prompt": "Eşya'nın vezninin ef'al olduğu … görüşüdür.",
+          "options": [
+            "Ferra'nın",
+            "Kisai'nin",
+            "Halil'in",
+            "Sibeveyh'in"
+          ],
+          "explanation": "“Kisai ef'al dedi.”"
+        },
+        {
+          "prompt": "Ferra eşya'yı … saydı.",
+          "options": [
+            "ef'ila'dan gelen ef'a'",
+            "lef'a'",
+            "ef'al",
+            "fali'"
+          ],
+          "explanation": "“Ferra ef'a' dedi; aslı ef'ila'dır.”"
+        },
+        {
+          "prompt": "Kadın'ın (yargılayan) vezni …",
+          "options": [
+            "fa'il",
+            "fa'in",
+            "fe'il [ya ile]",
+            "fali'"
+          ],
+          "explanation": "Mizan hazfedilen lam'ı düşürür."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Scholar": "Alim",
+          "Measure": "Vezin",
+          "Origin": "Asıl",
+          "al-Khalīl and Sībawayh": "Halil ve Sibeveyh",
+          "shayʾāʾ, turned about": "şey'a', kalbedilmiş",
+          "al-Kisāʾī": "Kisai",
+          "plural of shayʾ": "şey'in cem'i",
+          "al-Farrāʾ": "Ferra",
+          "ashyiʾāʾ, afʿilāʾ": "eşyi'a', ef'ila'"
+        },
+        "caption": "Eşya hakkında üç görüş (s. 2)"
+      },
+      "text": [
+        "ve Halil'e göre terk edilmesinin iki hemzeye götürmesiyle, ca'in gibi; ya da daha doğru görüşe göre sebepsiz bir gayr-i munsarife götürmesiyle, eşya gibi: çünkü onun vezni lef'a'dır. Kisai ef'al dedi; Ferra ef'a' dedi, aslı ef'ila'dır. Hazf de böyledir: kadın “yargılayan” hakkında fa'in dersin; meğerki ikisinde de açıklansın."
+      ]
+    },
+    "8": {
+      "title": "Sahih ve mu'tel",
+      "body": [
+        "“Onlar sahih ve mu'tel diye ikiye ayrılır”: isimlerin de fiillerin de vezinleri, asli harflerine göre. “Mu'tel, içinde bir illet harfi bulunandır; sahih bunun aksidir.” İllet harfleri (huruf-ı illet) vav, ya ve eliftir. Bu tarife göre hemzeli bir kök ya da muzaaf bir kök yine sahihtir: yedi kısım (sahih, mehmuz, muzaaf ve mu'telin dört kısmı) sayan başlangıç kitapları başka türlü ayırır.",
+        "Mu'tel, illet harfinin yerine göre adlandırılır. Fa'da olunca misaldir (“benzer”), va'd (söz verme) gibi. Ayn'da olunca ecveftir, “içi boş”, kavl (söz) gibi; ona “üç sahibi” (zü's-selase) de denir, çünkü mazisinin mütekellimi üç harflidir: kultü. Lam'da olunca menkustur, “eksik”, ramy (atma) gibi; ona “dört sahibi” (zü'l-erba'a) de denir, çünkü mazisinin mütekellimi dört harflidir: ğazevtü, rameytü.",
+        "İki illet harfi olan kök lefiftir, “sarılmış”. İkisi bir arada, fa ile ayn'da ya da ayn ile lam'da bulunursa lefif-i makrundur, bitişik, yevm (gün) ve tayy (katlama) gibi. Aralarında sahih bir ayn'la fa ve lam iseler lefif-i mefruktur, ayrık, vahy (vahiy) gibi.",
+        "Menkusun nahivde başka bir anlama geldiğine dikkat edin: orada el-kadi gibi -i ile biten isimdir. Burada lam'ı illetli olan her kelimedir. Kitabın ibdal ve illet harflerinin değişmesi (i'lal) hakkındaki babları bu adların hepsine ihtiyaç duyacaktır."
+      ],
+      "terms": [
+        "illet harfi: vav, ya ya da elif",
+        "misal: fa'sı illetli",
+        "ecvef, içi boş: ayn'ı illetli",
+        "menkus: sarfta, lam'ı illetli",
+        "lefif: iki asli harfi illetli; makrun (bitişik) ya da mefruk (ayrık)"
+      ],
+      "examples": [
+        "misal: fa'da vav",
+        "ecvef: ayn'da vav",
+        "menkus: lam'da ya",
+        "lefif-i makrun: fa ve ayn; ayn ve lam",
+        "lefif-i mefruk: fa ve lam"
+      ],
+      "tasks": [
+        {
+          "prompt": "Her birinin çeşidini söyleyin: va'd, kavl, ramy, tayy, vahy.",
+          "answer": "Va'd: misal. Kavl: ecvef. Ramy: menkus. Tayy: lefif-i makrun (ayn ve lam). Vahy: lefif-i mefruk (fa ve lam)."
+        },
+        {
+          "prompt": "Ecvefe niçin “üç sahibi” denir?",
+          "answer": "Çünkü mazisinin mütekellimi üç harflidir, kultü gibi."
+        },
+        {
+          "prompt": "Bu kitapta hemzeli bir kök sahih midir, mu'tel mi? Niçin?",
+          "answer": "Sahihtir: kitap mu'teli içinde illet harfi (vav, ya, elif) bulunan diye tarif eder, hemze de bunlardan biri değildir."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Mu'tel …",
+          "options": [
+            "asli harflerinde bir illet harfi bulunandır",
+            "hemzesi olandır",
+            "şeddeli harfi olandır",
+            "mebni olandır"
+          ],
+          "explanation": "“İçinde bir illet harfi bulunandır.”"
+        },
+        {
+          "prompt": "Fa'sı illetli bir köke … denir.",
+          "options": [
+            "ecvef",
+            "misal",
+            "menkus",
+            "lefif"
+          ],
+          "explanation": "Fa'sı illetli: misal."
+        },
+        {
+          "prompt": "Ecvefe … de denir.",
+          "options": [
+            "dört sahibi",
+            "üç sahibi",
+            "bitişik",
+            "ayrık"
+          ],
+          "explanation": "Mazisinin mütekellimi üç harflidir: kultü."
+        },
+        {
+          "prompt": "Ramy …",
+          "options": [
+            "misaldir",
+            "ecveftir",
+            "menkustur",
+            "lefif-i mefruktur"
+          ],
+          "explanation": "Lam'da ya: menkus."
+        },
+        {
+          "prompt": "Vahy …",
+          "options": [
+            "lefif-i makrundur",
+            "lefif-i mefruktur",
+            "ecveftir",
+            "sahihtir"
+          ],
+          "explanation": "Fa'sı ve lam'ı illetli, aralarında ha var."
+        },
+        {
+          "prompt": "Yevm …",
+          "options": [
+            "lefif-i makrundur",
+            "lefif-i mefruktur",
+            "yalnız misaldir",
+            "sahihtir"
+          ],
+          "explanation": "Fa'sı ve ayn'ı illetli, yan yana."
+        },
+        {
+          "prompt": "Bu kitapta hemzeli bir kök …",
+          "options": [
+            "mu'teldir",
+            "sahihtir",
+            "lefiftir",
+            "menkustur"
+          ],
+          "explanation": "Bir kökü yalnız vav, ya ve elif mu'tel yapar."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Weak in": "İlletin yeri",
+          "Name": "Adı",
+          "Example": "Örnek",
+          "fāʾ": "fa",
+          "ʿayn": "ayn",
+          "lām": "lam",
+          "fāʾ and ʿayn": "fa ve ayn",
+          "ʿayn and lām": "ayn ve lam",
+          "fāʾ and lām": "fa ve lam"
+        },
+        "caption": "Mu'tel, illet harfinin yerine göre (s. 2)"
+      },
+      "text": [
+        "Onlar sahih ve mu'tel diye ikiye ayrılır. Mu'tel, içinde bir illet harfi bulunandır; sahih bunun aksidir. Fa'sı mu'tel olan misaldir; ayn'ı mu'tel olan ecvef ve “üç sahibi”dir; lam'ı mu'tel olan menkus ve “dört sahibi”dir; fa ile ayn'ı ya da ayn ile lam'ı mu'tel olan lefif-i makrundur; fa ile lam'ı mu'tel olan ise lefif-i mefruktur."
+      ]
+    },
+    "9": {
+      "title": "Üç harfli ismin on vezni",
+      "body": [
+        "Şimdi vezinlerin kendileri. “Sülasi mücerred ismin on vezni vardır; taksim ise on ikiyi gerektirir.” Taksim basittir: fa fetha, kesre ya da zamme alabilir, ayn da fetha, kesre, zamme ya da sükun; üç kere dört on ikidir. Lam sayılmaz, çünkü onun harekesi i'rab harekesidir. Mücerred, zaid harfi olmayan demektir.",
+        "On ikiden ikisi “ağır görüldüğü için düştü”: fi'ul, kesreden sonra zamme, ve fu'il, zammeden sonra kesre. Arapça bir kelimenin ilk iki harfinde bu harekelerin birinden doğrudan öbürüne geçmez. Kitap iki itiraza hemen cevap verir. Ed-dü'il (küçük bir hayvan ve bir kabile adı) fu'il gibi görünür, ama “nakledilmiş sayıldı”, meçhul fiil dü'ile'den yapılmış bir isim. Zariyat 51/7'de bazılarının okuduğu el-hibük ise fi'ul gibi görünür, ama “sabit ise” iki lehçenin karışmasından gelir: birinci harfte hibik'in kesresi, ikincisinde hubük'ün zammesi.",
+        "Kalan on vezin birer kelimeyle adlandırılır: fels (bakır para), feras (at), ketif (omuz), adud (pazı); hibr (mürekkep), ineb (üzüm), ibil (develer); kufl (kilit), surad (örümcekkuşu), unuk (boyun). Sıra fa'ya göredir: fethalı dört, kesreli üç, zammeli üç.",
+        "Bu örnek kelimeler medresenin kullandığı adlardır: “ketif vezni” fe'il demektir, “unuk vezni” fu'ul. Onları kitabın sırasıyla öğrenin, çünkü sonraki ders bazılarını başkalarına çevirir."
+      ],
+      "terms": [
+        "mücerred: yalnız asli harfli",
+        "taksim: burada harekelerin on iki birleşimi",
+        "ağır bulunma",
+        "nakledilmiş: bir çeşitten başka bir çeşide geçirilmiş kelime, isim yapılan bir fiil gibi",
+        "iki lehçenin tek kelimede karışması"
+      ],
+      "examples": [
+        "fethalı fa",
+        "kesreli fa",
+        "zammeli fa"
+      ],
+      "tasks": [
+        {
+          "prompt": "Taksim niçin on iki verir ve hangi ikisi düşer?",
+          "answer": "Fa'nın üç harekesi, ayn'ın dört durumu (üç hareke ve sükun) olabilir: on iki. Fi'ul ile fu'il ağır oldukları için düşer, çünkü kesreden zammeye ya da zammeden kesreye geçerler."
+        },
+        {
+          "prompt": "Her birinin veznini verin: ineb, surad, ketif, kufl.",
+          "answer": "İneb: fi'al. Surad: fu'al. Ketif: fe'il. Kufl: fu'l."
+        },
+        {
+          "prompt": "Kitap ed-dü'il'den gelen itiraza nasıl cevap verir?",
+          "answer": "Fu'il gibi görünür, ama nakledilmiş sayılır: meçhul fiilden yapılmış bir isimdir, bu yüzden ismin fu'il vezni olduğunu ispat etmez."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Sülasi mücerred ismin …",
+          "options": [
+            "on iki vezni vardır",
+            "on vezni vardır",
+            "altı vezni vardır",
+            "beş vezni vardır"
+          ],
+          "explanation": "“On vezni vardır; taksim ise on ikiyi gerektirir.”"
+        },
+        {
+          "prompt": "Hangi iki vezin ağır görüldüğü için düştü?",
+          "options": [
+            "fi'ul ve fu'il",
+            "fe'il ve fe'ul",
+            "fi'il ve fu'ul",
+            "fe'l ve fi'l"
+          ],
+          "explanation": "Kesreden zammeye ya da zammeden kesreye geçmek ağırdır."
+        },
+        {
+          "prompt": "Unuk'un vezni …",
+          "options": [
+            "fu'l",
+            "fu'ul",
+            "fu'al",
+            "fe'ul"
+          ],
+          "explanation": "Unuk: zamme, zamme."
+        },
+        {
+          "prompt": "Surad'ın vezni …",
+          "options": [
+            "fu'al",
+            "fi'al",
+            "fe'al",
+            "fu'ul"
+          ],
+          "explanation": "Zamme, sonra fetha."
+        },
+        {
+          "prompt": "Ed-dü'il … diye açıklanır.",
+          "options": [
+            "lehçe karışması",
+            "meçhul fiilden nakledilmiş",
+            "yabancı bir kelime",
+            "bir hata"
+          ],
+          "explanation": "“Ed-dü'il nakledilmiş sayıldı.”"
+        },
+        {
+          "prompt": "El-hibük, sabit ise, … diye açıklanır.",
+          "options": [
+            "bir fiilden nakledilmiş",
+            "kelimenin iki harfinde karışan iki lehçe",
+            "bir cem'",
+            "bir ism-i tasgir"
+          ],
+          "explanation": "Hibik'in kesresi ve hubük'ün zammesi."
+        },
+        {
+          "prompt": "Lam taksimde niçin sayılmaz?",
+          "options": [
+            "harekesi i'rab harekesidir",
+            "her zaman sakindir",
+            "zaiddir",
+            "illetlidir"
+          ],
+          "explanation": "Son harfin harekesi amille değişir."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Fāʾ": "Fa",
+          "ʿayn: sukūn": "ayn: sükun",
+          "fatḥa": "fetha",
+          "kasra": "kesre",
+          "ḍamma": "zamme"
+        },
+        "caption": "Sülasi mücerred ismin on vezni (s. 2)"
+      },
+      "text": [
+        "Sülasi mücerred ismin on vezni vardır; taksim ise on ikiyi gerektirir: bunlardan fi'ul ile fu'il ağır görüldüğü için düştü; ed-dü'il nakledilmiş sayıldı, el-hibük ise, sabit ise, kelimenin iki harfinde iki lehçenin karışmasındandır. Bunlar: fels, feras, ketif, adud, hibr, ineb, ibil, kufl, surad ve unuk."
+      ]
+    },
+    "10": {
+      "title": "Birbirine çevrilen vezinler",
+      "body": [
+        "“Bazıları bazen başkalarına çevrilir”: bir vezindeki kelime, başka bir kelime olmadan, başka bir vezinle söylenebilir. Kitap caiz olan durumları verir, her birini örnek kelimesiyle.",
+        "İkinci harfi boğaz harfi (harf-i halk: hemze, he, ayn, ha, ğayn, hı) olan fe'il dört şekilde söylenebilir: fahız (uyluk) ayrıca fahz, fihz ve fihız olur. Boğaz harfinin harekesi düşürülebilir ya da birinci harfe geçirilebilir, yahut birinci harf ona uyabilir. “Fiil de öyledir, şehide gibi”: aynı şekildeki bir fiilin de aynı üç başka söylenişi vardır. Boğaz harfi olmayınca ketif gibisi kitf ve ketf söylenebilir, ama iki kesreyle kitif söylenemez.",
+        "Art arda iki harekenin ikincisi düşebilir: adud gibisi add, unuk gibisi unk söylenebilir. İbil gibisi ibl söylenebilir, biliz için de böyledir; “ikisinin üçüncüsü yoktur”: ibil ile biliz, kesreli üçüncü vezin olan fi'il vezninde tek isimlerdir.",
+        "Bir durum ters yöne gider: “kufl gibisi, bir görüşe göre, kufül söylenebilir; çünkü usür ve yüsür gelmiştir”. Bazıları sükunun fa'nın harekesini almasına izin verir ve usür ile yüsür diye de okunan usr ile yüsr'ü (zorluk ve kolaylık) gösterir. “Bir görüşe göre”: bunun işitilmiş birkaç kelime değil de bir kaide olduğunu herkes kabul etmez."
+      ],
+      "terms": [
+        "boğaz harfi: hemze, he, ayn, ha, ğayn, hı",
+        "tahfif: bir harekeyi düşürme",
+        "itba': bir harekeyi öbürüne uydurma, fihız gibi",
+        "“ikisinin üçüncüsü yoktur”: bu vezinden yalnız iki kelime"
+      ],
+      "examples": [
+        "boğaz harfli fe'il: dört şekil",
+        "boğaz harfi olmayan fe'il: üç şekil",
+        "ikinci hareke düşmüş",
+        "fi'il: yalnız ibil ve biliz",
+        "bir görüşe göre, usr ve usür gibi"
+      ],
+      "tasks": [
+        {
+          "prompt": "Fahız kaç şekilde söylenebilir ve niçin ketif'ten fazladır?",
+          "answer": "Dört: fahız, fahz, fihz, fihız. İkinci harfi bir boğaz harfidir; bu, dördüncü şekle, birinci harfin ikincinin kesresine uymasına izin verir; ketif'te boğaz harfi yoktur, onun üç şekli vardır."
+        },
+        {
+          "prompt": "“İkisinin üçüncüsü yoktur” sözü fi'il vezni hakkında ne söyler?",
+          "answer": "Bu vezinde yalnız iki isim olduğunu: ibil ve biliz."
+        },
+        {
+          "prompt": "Kitap kufül'e niçin “bir görüşe göre” kaydını ekler?",
+          "answer": "Çünkü fu'l'ün sükununa hareke vermeye yalnız bazı nahivciler izin verir, usr ile usür'ün, yüsr ile yüsür'ün deliliyle; başkaları bunları kaide değil, işitilmiş birkaç kelime sayar."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Fahız ayrıca … söylenebilir.",
+          "options": [
+            "fahz, fihz ve fihız",
+            "yalnız fahz",
+            "fuhuz",
+            "fihaz"
+          ],
+          "explanation": "İkinci harfi boğaz harfi olunca fe'il'in dört şekli vardır."
+        },
+        {
+          "prompt": "Hangisi boğaz harfidir?",
+          "options": [
+            "ayn",
+            "be",
+            "lam",
+            "mim"
+          ],
+          "explanation": "Hemze, he, ayn, ha, ğayn ve hı boğaz harfleridir."
+        },
+        {
+          "prompt": "Ketif ayrıca … söylenebilir.",
+          "options": [
+            "kitf ve ketf",
+            "kitif",
+            "kütf",
+            "ketüf"
+          ],
+          "explanation": "Boğaz harfi olmayınca: kitf ve ketf."
+        },
+        {
+          "prompt": "Adud ayrıca … söylenebilir.",
+          "options": [
+            "add",
+            "idd",
+            "udud",
+            "adad"
+          ],
+          "explanation": "İkinci hareke düşer."
+        },
+        {
+          "prompt": "Fi'il vezninde olan isimler …",
+          "options": [
+            "çoktur",
+            "yalnız ibil ve biliz'dir",
+            "yalnız ibil'dir",
+            "yoktur"
+          ],
+          "explanation": "“İkisinin üçüncüsü yoktur.”"
+        },
+        {
+          "prompt": "Kufl için kufül demek caiz midir?",
+          "options": [
+            "herkese göre caizdir",
+            "bir görüşe göre caizdir, çünkü usür ve yüsür gelmiştir",
+            "hiçbir zaman caiz değildir",
+            "yalnız şiirde caizdir"
+          ],
+          "explanation": "“Bir görüşe göre; çünkü usür ve yüsür gelmiştir.”"
+        },
+        {
+          "prompt": "“Fiil de öyledir, şehide gibi” ne demektir?",
+          "options": [
+            "şehide'nin söylenişleri fahız'ınki gibidir",
+            "şehide bir isimdir",
+            "fiillerin başka söylenişi yoktur",
+            "şehide fi'il veznindedir"
+          ],
+          "explanation": "Boğaz harfli fe'il şeklindeki bir fiilin de aynı üç başka söylenişi vardır."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Pattern": "Vezin",
+          "Word": "Kelime",
+          "May be said": "Söylenebilir",
+          "faʿil, throat letter": "fe'il, boğaz harfli",
+          "faʿil": "fe'il",
+          "faʿul": "fe'ul",
+          "fuʿul": "fu'ul",
+          "fiʿil": "fi'il",
+          "fuʿl": "fu'l",
+          "قُفُلٌ (on one view)": "قُفُلٌ (bir görüşe göre)"
+        },
+        "caption": "Birbirine çevrilen vezinler (s. 2)"
+      },
+      "text": [
+        "Bazıları bazen başkalarına çevrilir. İkinci harfi boğaz harfi olan fe'il'de, fahız gibi, fahz, fihz ve fihız caizdir; fiil de öyledir, şehide gibi. Ketif gibisinde kitf ve ketf; adud gibisinde add; unuk gibisinde unk; ibil ve biliz gibisinde ibl ve bilz caizdir ve bu ikisinin üçüncüsü yoktur. Kufl gibisinde ise bir görüşe göre kufül caizdir, çünkü usür ve yüsür gelmiştir."
+      ]
+    },
+    "11": {
+      "title": "Dört harfli isim",
+      "body": [
+        "“Rubai mücerred ismin beş vezni vardır”: ca'fer (dere ve bir özel isim), fe'lel; zibric (süs), fi'lil; bürsün (pençe), fu'lül; dirhem (gümüş para), fi'lel; ve kımatr (kitap mahfazası), fi'all. Bunların dördünde ikinci harf sakindir; kımatr'da ise iki harekeli harften sonra üçüncü harf sakindir ve vezni fi'all iki lam'ı tek bir şeddeli harf olarak yazar.",
+        "“Ahfeş de cuhdeb gibisini ekledi”: fu'lel, zamme, sonra fetha. Sibeveyh onu saymamıştır; Ahfeş, cuhdeb (iri bir çekirge) gibi kelimeleri altıncı bir vezne delil saymıştır. Kitap bir seçim yapmadan onun görüşünü verir.",
+        "Sonra bir itiraz. Cenedil (taşlar) ve ulebit gibi kelimeler iki vezin daha gibi görünür: fe'alil ve fu'alil. Ama “harekelerin art arda gelmesi onları cenadil ve ulabit babına hamletti”. Mücerred bir kelimede art arda dört harekeli harf bulunmaz: i'rab harekesiyle birlikte cenedil'de dört olurdu. Bu yüzden o, elifli daha uzun bir vezin olan cenadil'den, ulebit de ulabit'ten kısaltılmış sayılır; ikisi de mücerred ismin vezinlerinden değildir.",
+        "Kitabın yolu burada küçük bir örnekte görünür: bir sayım, ona ekleyen bir görüş ve genel bir kaideyle giderilen görünüşte bir istisna. Buradaki kaide, Arapçanın bir kelimede dört harekeli harfin bir araya gelmesinden kaçınmasıdır; bununla fiilde yine karşılaşacaksınız."
+      ],
+      "terms": [
+        "rubai: dört asli harfli",
+        "harekelerin art arda gelmesi: dört harekeli harfin peş peşe gelmesi; kelime bundan kaçınır",
+        "Ahfeş el-Evsat, Sibeveyh'ten sonraki bir Basra nahivcisi"
+      ],
+      "examples": [
+        "beş vezin",
+        "Ahfeş'in eklediği altıncısı, fu'lel",
+        "cenedil, cenadil'den kısaltılmış sayılır"
+      ],
+      "tasks": [
+        {
+          "prompt": "Zibric, dirhem ve kımatr'ın vezinlerini verin.",
+          "answer": "Zibric: fi'lil. Dirhem: fi'lel. Kımatr: fi'all."
+        },
+        {
+          "prompt": "Cenedil ile ulebit niçin mücerred ismin vezinleri sayılmaz?",
+          "answer": "Çünkü onlarda dört harekeli harf art arda gelirdi; mücerred bir kelimede bu olmaz; bu yüzden cenadil ve ulabit'ten kısaltılmış sayılırlar."
+        },
+        {
+          "prompt": "Ahfeş neyi ekledi ve vezni nedir?",
+          "answer": "Cuhdeb'in veznini, fu'lel."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Rubai mücerred ismin …",
+          "options": [
+            "beş vezni vardır",
+            "dört vezni vardır",
+            "on vezni vardır",
+            "herkese göre altı vezni vardır"
+          ],
+          "explanation": "“Rubai mücerred ismin beş vezni vardır.”"
+        },
+        {
+          "prompt": "Bürsün'ün vezni …",
+          "options": [
+            "fu'lül",
+            "fe'lel",
+            "fi'lil",
+            "fu'lel"
+          ],
+          "explanation": "Fa'da ve birinci lam'da zamme."
+        },
+        {
+          "prompt": "Kımatr'ın vezni …",
+          "options": [
+            "fi'lel",
+            "fi'all",
+            "fe'lel",
+            "fi'lil"
+          ],
+          "explanation": "Kesre, fetha, sonra birinci lam'da sükun."
+        },
+        {
+          "prompt": "Cuhdeb'in veznini kim ekledi?",
+          "options": [
+            "Sibeveyh",
+            "Ahfeş",
+            "Ferra",
+            "Kisai"
+          ],
+          "explanation": "“Ahfeş de cuhdeb gibisini ekledi.”"
+        },
+        {
+          "prompt": "Cuhdeb'in vezni …",
+          "options": [
+            "fu'lül",
+            "fu'lel",
+            "fe'lel",
+            "fi'lel"
+          ],
+          "explanation": "Zamme, sonra birinci lam'da fetha."
+        },
+        {
+          "prompt": "Cenedil … babından sayılır.",
+          "options": [
+            "cenadil",
+            "cendel",
+            "cündül",
+            "cedavil"
+          ],
+          "explanation": "Harekelerin art arda gelmesi, onu cenadil'den kısaltılmış saymaya götürdü."
+        },
+        {
+          "prompt": "Cenedil niçin mücerred bir vezin değildir?",
+          "options": [
+            "dört harekeli harf art arda gelirdi",
+            "yabancıdır",
+            "bir fiildir",
+            "bir cem'dir"
+          ],
+          "explanation": "Mücerred bir kelime art arda dört harekeli harften kaçınır."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Word": "Kelime",
+          "Measure": "Vezin",
+          "Meaning": "Ma'na",
+          "a stream; a name": "dere; bir özel isim",
+          "finery": "süs",
+          "a claw": "pençe",
+          "a silver coin": "gümüş para",
+          "a case for books": "kitap mahfazası",
+          "al-Akhfash's addition": "Ahfeş'in eklediği"
+        },
+        "caption": "Rubai mücerred isim (s. 2–3)"
+      },
+      "text": [
+        "Rubai mücerred ismin beş vezni vardır: ca'fer, zibric, bürsün, dirhem ve kımatr; Ahfeş de cuhdeb gibisini ekledi. Cenedil ve ulebit gibisine gelince, harekelerin art arda gelmesi onları cenadil ve ulabit babına hamletti."
+      ]
+    },
+    "12": {
+      "title": "Beş harfli isim ve mezidün fih isim",
+      "body": [
+        "“Humasi mücerred ismin dört vezni vardır”: sefercel (ayva), fe'allel; kırta'b (kırıntı; “bir kırıntısı bile yok” sözündeki gibi), fi'lell; cahmariş (yaşlı kadın), fe'lelil; ve kuze'mil, fu'allil. Her biri, mizanın ilk dersinin gösterdiği gibi, ikinci ve üçüncü bir lam ile tartılır.",
+        "Sonra mezidün fih isim: “mezidün fih olanın çok vezinleri vardır”. Kitap onları sıralamaz. Zaid harfler üç ve dört harfli isimlerin asli harflerinden önce, aralarında ve sonra bulunabilir ve vezinler yüzleri bulur; kitabın babları onları ait oldukları yerde öğretir: masdar, cem', ism-i tasgir ve ötekiler.",
+        "Yalnız beş harfli isim sıralanacak kadar kısadır: “humaside ancak adrafut, haze'bil, kırtabus, kabe'sera ve handeris gelmiştir”; her birinde bir zaid harf vardır. Adrafut (erkek kertenkele) fe'lelul, haze'bil (boş söz) fe'allil [ya ile], kırtabus fi'lelul, kabe'sera (iri deve) fe'allela, handeris (yıllanmış şarap) fe'lelil [ya ile] veznindedir. Zaid harf her zaman bir med harfidir, son harften önce ya da sonra.",
+        "“Çoğunluğa göre”: bazıları bir iki kelime daha ekler. Kitabın bunları sıralamakla anlattığı şudur: beş harfli bir kök zaten nadiren zaid harf alır; o, bir ismin olabilecek en uzun köküdür."
+      ],
+      "terms": [
+        "humasi: beş asli harfli",
+        "mezidün fih: bir ya da daha çok zaid harfli",
+        "(nahivcilerin) çoğunluğuna göre"
+      ],
+      "examples": [
+        "dört mücerred vezin",
+        "beş mezid vezin"
+      ],
+      "tasks": [
+        {
+          "prompt": "Cahmariş ile handeris'i tartın.",
+          "answer": "Cahmariş: fe'lelil. Handeris: fe'lelil [ya ile], son harften önce zaid bir ya ile."
+        },
+        {
+          "prompt": "Kitap mezidün fih ismin vezinlerini genel olarak niçin sıralamaz?",
+          "answer": "Çünkü çok fazladırlar; ait oldukları bablarda öğretilirler (masdar, cem', ism-i tasgir ve benzerleri). Yalnız mezidün fih humasi isim sıralanacak kadar azdır."
+        },
+        {
+          "prompt": "Beş harfli mezidün fih kelimelerin her birinde zaid harf nedir?",
+          "answer": "Bir med harfi: adrafut ile kırtabus'un vavı, haze'bil ile handeris'in ya'sı, kabe'sera'nın sondaki elifi."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Humasi mücerred ismin …",
+          "options": [
+            "dört vezni vardır",
+            "beş vezni vardır",
+            "on vezni vardır",
+            "çok vezni vardır"
+          ],
+          "explanation": "“Humasi mücerred ismin dört vezni vardır.”"
+        },
+        {
+          "prompt": "Sefercel'in vezni …",
+          "options": [
+            "fe'allel",
+            "fe'lelel",
+            "fi'lell",
+            "fu'allil"
+          ],
+          "explanation": "Beş asli harf: ikinci ve üçüncü bir lam."
+        },
+        {
+          "prompt": "Kuze'mil'in vezni …",
+          "options": [
+            "fu'allil",
+            "fe'allel",
+            "fi'lell",
+            "fe'lelil"
+          ],
+          "explanation": "Zamme, fetha, sükun, kesre."
+        },
+        {
+          "prompt": "Mezidün fih ismin genel olarak …",
+          "options": [
+            "dört vezni vardır",
+            "çok vezni vardır",
+            "hiç vezni yoktur",
+            "beş vezni vardır"
+          ],
+          "explanation": "“Mezidün fih olanın çok vezinleri vardır.”"
+        },
+        {
+          "prompt": "Hangisi mezidün fih humasi bir isimdir?",
+          "options": [
+            "sefercel",
+            "handeris",
+            "cahmariş",
+            "kırta'b"
+          ],
+          "explanation": "Handeris'te zaid bir ya vardır: fe'lelil [ya ile]."
+        },
+        {
+          "prompt": "Kabe'sera'nın vezni …",
+          "options": [
+            "fe'allela",
+            "fe'lela",
+            "fu'allela",
+            "fe'lelil [ya ile]"
+          ],
+          "explanation": "Beş asli harf ve sonda zaid bir elif."
+        },
+        {
+          "prompt": "“Çoğunluğa göre” demek … demektir.",
+          "options": [
+            "bazıları listeye başka kelimeler ekler",
+            "herkes listede birleşir",
+            "liste yanlıştır",
+            "kelimeler fiildir"
+          ],
+          "explanation": "Çoğu bu beşi sayar; bazıları daha fazlasını ekler."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Word": "Kelime",
+          "Measure": "Vezin",
+          "Kind": "Çeşit",
+          "bare": "mücerred",
+          "augmented": "mezidün fih"
+        },
+        "caption": "Beş harfli isim (s. 3)"
+      },
+      "text": [
+        "Humasi mücerred ismin dört vezni vardır: sefercel, kırta'b, cahmariş ve kuze'mil. Mezidün fih olanın çok vezinleri vardır; humaside ise, çoğunluğa göre, ancak adrafut, haze'bil, kırtabus, kabe'sera ve handeris gelmiştir."
+      ]
+    },
+    "13": {
+      "title": "Yapıların durumları: kitabın planı",
+      "body": [
+        "Tarif “yapıların durumları”ndan söz etmişti; şimdi kitap onları adlandırır ve bu liste gelecek her şeyin planıdır. Onları niçin ortaya çıktıklarına göre ayırır. Bazıları “ihtiyaç için”dir: kendine ait bir siga isteyen bir ma'na ya da bir durum. Zaman ve emir için mazi, muzari ve emr gerekir; işi yapan, işe uğrayan, özellik, karşılaştırma ve işin kendisi için ism-i fail, ism-i mef'ul, sıfat-ı müşebbehe, ism-i tafdil (ef'al) ve masdar; ism-i zaman, ism-i mekan ve ism-i alet; ism-i tasgir, ism-i mensub ve cem'.",
+        "İhtiyaçların üçü bizzat konuşmaya aittir: iki sakinin karşılaşması (iltikaü's-sakineyn), dil bunu söyleyemez ve çözmek zorundadır; ibtida (başlama), çünkü sakin bir harfle başlanamaz; ve vakf (durma), bir kelimenin sözün sonunda aldığı şekil.",
+        "Başkaları “sözü genişletmek için”dir (tevessu'): bir şeyi söylemenin daha çok yolu, maksur ve memdud isim ve zaid harfli kelime (zü'z-ziyade) gibi. Biri “benzeşme için”dir (mücanese): imale, yanındaki bir sese uysun diye a sesini i'ye doğru eğmek. Sonuncular “ağırlık için”dir (istiskal), kelimeyi hafifleten değişmeler: hemzenin tahfifi, ibdal, illet harflerinin değişmesi (i'lal), idğam ve hazf.",
+        "Kitap sonra her durumu bu sırayla ele alır ve hemen birincisiyle, maziyle başlar. Sonuncusu olan hazftan sonra mukaddimenin vaat ettiği kısa yazı mukaddimesi gelir. Bu sitede henüz hazırlanmakta olan kısımlar aynı adlarla sıralanmıştır."
+      ],
+      "terms": [
+        "ihtiyaç: kendine ait bir siga isteyen ma'na",
+        "tevessu': söze daha çok yol vermek",
+        "mücanese: sesleri birbirine uydurmak",
+        "istiskal, ağırlık: kelimeyi hafifletmek için yapılan değişme",
+        "iki sakinin karşılaşması"
+      ],
+      "examples": [
+        "ihtiyacın ilk durumları: fiilin sigaları",
+        "sözü genişletmek için",
+        "benzeşme için",
+        "ağırlık için"
+      ],
+      "tasks": [
+        {
+          "prompt": "Yapıların durumlarının ortaya çıktığı dört sebebi, her birine bir örnekle söyleyin.",
+          "answer": "İhtiyaç için (mazi); sözü genişletmek için (maksur isim); benzeşme için (imale); ağırlık için (idğam)."
+        },
+        {
+          "prompt": "İbtida ile vakf niçin “ihtiyaç için” olan durumlardan sayılır?",
+          "answer": "Çünkü onları bizzat konuşma gerektirir: harekeli bir harfle başlamak gerekir ve üzerinde durulunca kelimenin bir şekil alması gerekir."
+        },
+        {
+          "prompt": "Her biri hangi çeşide girer: ism-i tasgir, imale, hemzenin tahfifi, memdud isim?",
+          "answer": "İsm-i tasgir: ihtiyaç. İmale: benzeşme. Hemzenin tahfifi: ağırlık. Memdud isim: genişletme."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Durumların listesi …",
+          "options": [
+            "kitabın bablarının planıdır",
+            "hataların listesidir",
+            "kitabın kaynaklarıdır",
+            "fiillerin listesidir"
+          ],
+          "explanation": "Kitap her durumu bu listenin sırasıyla ele alır."
+        },
+        {
+          "prompt": "İsm-i tasgir … bir durumdur.",
+          "options": [
+            "ihtiyaç için",
+            "genişletme için",
+            "benzeşme için",
+            "ağırlık için"
+          ],
+          "explanation": "Birinci gruptadır, cem' ve ism-i mensub ile birlikte."
+        },
+        {
+          "prompt": "İmale … bir durumdur.",
+          "options": [
+            "ihtiyaç için",
+            "genişletme için",
+            "benzeşme için",
+            "ağırlık için"
+          ],
+          "explanation": "“Benzeşme için de olur, imale gibi.”"
+        },
+        {
+          "prompt": "İdğam … bir durumdur.",
+          "options": [
+            "ihtiyaç için",
+            "genişletme için",
+            "benzeşme için",
+            "ağırlık için"
+          ],
+          "explanation": "Hemze, ibdal, i'lal ve hazf ile birlikte: ağırlık için."
+        },
+        {
+          "prompt": "Maksur ve memdud isim …",
+          "options": [
+            "sözü genişletmek içindir",
+            "ağırlık içindir",
+            "ihtiyaç içindir",
+            "benzeşme içindir"
+          ],
+          "explanation": "“Sözü genişletmek için: maksur, memdud …”"
+        },
+        {
+          "prompt": "Önce hangi durum ele alınır?",
+          "options": [
+            "mazi",
+            "hazf",
+            "yazı",
+            "imale"
+          ],
+          "explanation": "Kitap hemen maziye geçer."
+        },
+        {
+          "prompt": "Son durum olan hazftan sonra ne gelir?",
+          "options": [
+            "yazı mukaddimesi",
+            "Kafiye",
+            "fiilin ma'naları",
+            "hiçbir şey"
+          ],
+          "explanation": "Mukaddimede vaat edilen yazı kısmı kitabı bitirir."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "for a need: past … pause": "ihtiyaç için: mazi … vakf",
+          "The states of the patterns": "Yapıların durumları",
+          "for widening: maqṣūr, mamdūd": "genişletme için: maksur, memdud",
+          "for likeness: imāla": "benzeşme için: imale",
+          "for heaviness: hamza …": "ağırlık için: hemze …"
+        },
+        "caption": "Yapılar niçin değişir: dört çeşit durum (s. 3)"
+      },
+      "text": [
+        "Yapıların durumları bazen ihtiyaç için olur: mazi, muzari, emr, ism-i fail, ism-i mef'ul, sıfat-ı müşebbehe, ism-i tafdil (ef'al), masdar, ism-i zaman ve ism-i mekan, ism-i alet, ism-i tasgir, ism-i mensub, cem', iki sakinin karşılaşması, ibtida ve vakf gibi. Bazen sözü genişletmek için olur: maksur, memdud ve zaid harfli olan gibi. Bazen benzeşme için olur, imale gibi. Bazen de ağırlık için olur: hemzenin tahfifi, ibdal, i'lal, idğam ve hazf gibi."
+      ]
+    },
+    "14": {
+      "title": "Mazi: mücerred fiilin üç vezni",
+      "body": [
+        "Birinci durum mazidir ve kitap onun vezinleriyle başlar. “Sülasi mücerredin üç vezni vardır: fe'ale, fe'ile ve fe'ule.” Yalnız ayn değişir: fa her zaman fethalıdır, lam da mazinin sonunu alır. Bu yüzden üçü ayn'ın harekesiyle adlandırılır: fetha, kesre, zamme.",
+        "Örnekler rastgele değildir; grup grup gelir. Fe'ale dört kez verilir: mef'ullü darabehü ve katelehü, mef'ulsüz celese ve ka'ade. Fe'ile de dört kez verilir: mef'ullü şeribehü ve vemikahü (onu sevdi), mef'ulsüz feriha ve vesika (güvendi). Fe'ule bir kez verilir, kerume (cömert, soylu oldu), o da mef'ulsüz: böylece örneklerin kendisi, fe'ale ile fe'ile'nin hem müteaddi hem lazım, fe'ule'nin ise yalnız lazım olduğunu öğretir.",
+        "Kitabın sonraki babında ele aldığı muzari harekelerini kapsamak için seçilmiş gibi de görünürler. Darabe ile celese'nin muzarisi kesrelidir (yadribü, yeclisü), katele ile ka'ade'ninki zammeli (yaktülü, yak'udü); şeribe ile feriha'nınki fethalıdır (yeşrabü, yefrahu); fa'sı illetli bir vav olan vemika ile vesika ise fe'ile'nin muzarisi kesreli olan az sayıdaki fiilindendir. Kerume'ninki zammelidir (yekrumü).",
+        "Kitabın mazi vezinlerini yalnız ayn'ın harekesiyle adlandırdığına, başlangıç kitaplarının altı babıyla (nasara, darabe, feteha, semi'a, kerume, hasibe) adlandırmadığına dikkat edin. O bablar maziyi muzariye bağlar; Şafiye ikisini ayrı tutar ve muzariye kendi babını verir."
+      ],
+      "terms": [
+        "mazi: olmuş bir iş için fiil",
+        "müteaddi: mef'ul alan fiil",
+        "lazım: mef'ul almayan fiil",
+        "mücerred mazinin, ayn'ın harekesine göre, üç vezni"
+      ],
+      "examples": [
+        "fe'ale: ikisi mef'ullü, ikisi mef'ulsüz",
+        "fe'ile: mef'ullü ve mef'ulsüz",
+        "fe'ule: hiçbir zaman mef'ullü değil",
+        "dördünün muzarileri"
+      ],
+      "tasks": [
+        {
+          "prompt": "Her fiilin veznini verin ve mef'ul alıp almadığını söyleyin: ka'ade, şeribehü, kerume.",
+          "answer": "Ka'ade: fe'ale, mef'ulsüz. Şeribehü: fe'ile, mef'ullü (-hü). Kerume: fe'ule, mef'ulsüz; fe'ule her zaman böyledir."
+        },
+        {
+          "prompt": "Kitabın örnekleri fe'ule hakkında, metnin sözle söylemediği neyi öğretir?",
+          "answer": "Yalnız lazım olduğunu: bir kez ve mef'ulsüz verilir; fe'ale ile fe'ile'nin her biri ise hem mef'ullü hem mef'ulsüz verilir."
+        },
+        {
+          "prompt": "Kitap burada niçin altı babı kullanmaz?",
+          "answer": "Çünkü bablar maziyi muzari ile eşleştirir; bu bab yalnız mazi hakkındadır, muzarinin ise kendi babı vardır."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Sülasi mücerred fiilin mazide …",
+          "options": [
+            "üç vezni vardır",
+            "altı vezni vardır",
+            "iki vezni vardır",
+            "dört vezni vardır"
+          ],
+          "explanation": "“Fe'ale, fe'ile ve fe'ule.”"
+        },
+        {
+          "prompt": "Mücerred mazi fiilin üç vezni … harekesinde ayrılır.",
+          "options": [
+            "fa'nın",
+            "ayn'ın",
+            "lam'ın",
+            "zaid harfin"
+          ],
+          "explanation": "Fa üçünde de fethalıdır; değişen ayn'dır."
+        },
+        {
+          "prompt": "Hangi vezin hiçbir zaman müteaddi değildir?",
+          "options": [
+            "fe'ale",
+            "fe'ile",
+            "fe'ule",
+            "hepsi müteaddidir"
+          ],
+          "explanation": "Fe'ule bir kez, mef'ulsüz verilir: kerume."
+        },
+        {
+          "prompt": "Celese …",
+          "options": [
+            "mef'ulsüz fe'ale'dir",
+            "mef'ullü fe'ale'dir",
+            "fe'ile'dir",
+            "fe'ule'dir"
+          ],
+          "explanation": "Ka'ade'nin yanında, mef'ulsüz fe'ale olarak verilir."
+        },
+        {
+          "prompt": "Şeribehü …",
+          "options": [
+            "fe'ale'dir",
+            "mef'ullü fe'ile'dir",
+            "mef'ulsüz fe'ile'dir",
+            "fe'ule'dir"
+          ],
+          "explanation": "Şeribe, -hü mef'ulüyle."
+        },
+        {
+          "prompt": "Katele'nin muzarisi, tasrif aracına göre, …",
+          "options": [
+            "yaktilü",
+            "yaktülü",
+            "yaktelü",
+            "yuktilü"
+          ],
+          "explanation": "Katele'nin muzarisi zammelidir."
+        },
+        {
+          "prompt": "Vemika ile vesika …",
+          "options": [
+            "fe'ale'dir",
+            "fa'sı illetli fe'ile'dir",
+            "fe'ule'dir",
+            "mezidün fihtir"
+          ],
+          "explanation": "İkisi de fe'ile'dir; fa'ları vavdır."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Pattern": "Vezin",
+          "With an object": "Mef'ullü",
+          "Without": "Mef'ulsüz",
+          "Present": "Muzari",
+          "kasra (weak fāʾ)": "kesre (fa'sı illetli)"
+        },
+        "caption": "Kitabın mücerred mazi örnekleri (s. 3)"
+      },
+      "text": [
+        "Mazi. Sülasi mücerredin üç vezni vardır: fe'ale, fe'ile ve fe'ule; darabehü ve katelehü, celese ve ka'ade; şeribehü ve vemikahü, feriha ve vesika; ve kerume gibi."
+      ]
+    },
+    "15": {
+      "title": "İlhak: dahrace'ye mülhak fiiller",
+      "body": [
+        "“Mezidün fih olanın yirmi beş vezni vardır”: zaid harfli sülasi fiilin yirmi beş vezni. Kitap onları tek bir soruyla ayırır: zaid harf ilhak için mi eklenmiştir, değil mi? İlhak, “katma”, üç harfli bir kelimeye, dört harfli bir kelimenin tam şeklini, harekelerini ve sükunlarını alsın ve onun gibi tasrif edilsin diye bir harf eklemektir. Zaid harf kendine ait bir ma'na getirmez; kelimeye daha uzun bir kelimenin yerini verir.",
+        "Birinci grup, rubai mücerred fiil olan “dahrace'ye mülhak” olanlardır (fe'lele): şemlele (hızlandı), havkale (yaşlanıp zayıfladı), beytara (hayvanları tedavi etti), cehvera (yüksek sesle konuştu), kalnese ve kalsa (başlık, kalensüve, giydi). Her birinde, sonundan önce, dahrace'nin fetha, sükun, fethasıyla dört harf vardır.",
+        "Eklenen harf kelimeden kelimeye değişir. Şemlele lam'ını tekrarlar: fe'lele, bizzat dahrace gibi tartılır, çünkü tekrarlanan harf tekrarladığı harf gibi tartılır (4. ders). Havkale fa'dan sonra bir vav ekler, fev'ale; beytara fa'dan sonra bir ya, fey'ale; cehvera ayn'dan sonra bir vav, fe'vele; kalnese ayn'dan sonra bir nun, fe'nele; kalsa sonda, elif olarak yazılan bir ya, fe'la.",
+        "Gerçekten mülhak oldukları tasriflerinde görünür: sıradan bir mezidün fih fiilin değil, dahrace'nin muzarisini ve masdarını alırlar. Mesela havkale'nin masdarı havkale'dir, dahrace'nin masdarının dahrace olduğu gibi; kaideleri muzari ve masdar babları verir."
+      ],
+      "terms": [
+        "ilhak, katma: bir kelimeye daha uzun bir kelimenin şeklini veren zaid harf",
+        "mülhak: katılan kelime",
+        "mülhakun bih: kendisine katıldığı kelime, dahrace gibi",
+        "mezidün fih fiil"
+      ],
+      "examples": [
+        "örnek: rubai mücerred fiil",
+        "lam tekrarlanmış",
+        "fa'dan sonra bir vav",
+        "fa'dan sonra bir ya",
+        "sonda bir ya"
+      ],
+      "tasks": [
+        {
+          "prompt": "İlhak nedir?",
+          "answer": "Bir kelimeye, daha uzun bir kelimenin tam şeklini, harekelerini ve sükunlarını alsın ve onun gibi tasrif edilsin diye bir harf eklemektir; zaid harfin kendine ait bir ma'nası yoktur."
+        },
+        {
+          "prompt": "Havkale, cehvera ve kalnese'yi tartın.",
+          "answer": "Havkale: fev'ale. Cehvera: fe'vele. Kalnese: fe'nele."
+        },
+        {
+          "prompt": "Şemlele niçin fe'lele diye tartılır?",
+          "answer": "İkinci lam'ı zaiddir ve kökün son harfini tekrarlar; tekrarlanan harf ise tekrarladığı harf gibi, yani lam olarak tartılır. Celbebe “cilbab giydirdi” bunu daha da iyi gösterir: fe'lele, fe'lebe değil."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Kitap sülasi fiilin kaç mezidün fih veznini sayar?",
+          "options": [
+            "on iki",
+            "yirmi beş",
+            "on",
+            "altı"
+          ],
+          "explanation": "“Mezidün fih olanın yirmi beş vezni vardır.”"
+        },
+        {
+          "prompt": "İlhakın zaid harfi …",
+          "options": [
+            "kendine ait bir ma'na getirir",
+            "kelimeye daha uzun bir kelimenin şeklini verir",
+            "her zaman hemzedir",
+            "her zaman sondadır"
+          ],
+          "explanation": "İlhak bir ma'na için değil, şekil ve tasrif içindir."
+        },
+        {
+          "prompt": "Dahrace … diye tartılır.",
+          "options": [
+            "fe'lele",
+            "fev'ale",
+            "tefe'lele",
+            "if'anlele"
+          ],
+          "explanation": "Rubai mücerred fiil."
+        },
+        {
+          "prompt": "Beytara'nın vezni …",
+          "options": [
+            "fey'ale",
+            "fe'yele",
+            "fev'ale",
+            "fe'lele"
+          ],
+          "explanation": "Fa'dan sonra eklenmiş bir ya."
+        },
+        {
+          "prompt": "Cehvera'nın vezni …",
+          "options": [
+            "fev'ale",
+            "fe'vele",
+            "fe'lele",
+            "fe'nele"
+          ],
+          "explanation": "Ayn'dan sonra eklenmiş bir vav."
+        },
+        {
+          "prompt": "Kalsa'da zaid harf …",
+          "options": [
+            "sonda bir ya'dır",
+            "bir nundur",
+            "bir vavdır",
+            "bir hemzedir"
+          ],
+          "explanation": "Fe'la: zaid ya elif olarak yazılır."
+        },
+        {
+          "prompt": "Mülhak bir fiil … muzarisini ve masdarını alır.",
+          "options": [
+            "mülhak olduğu kelimenin",
+            "ef'ale'nin",
+            "sülasi mücerred fiilin",
+            "belirli olmayan bir veznin"
+          ],
+          "explanation": "Dahrace gibi tasrif edilir."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Verb": "Fiil",
+          "Measure": "Vezin",
+          "Added": "Eklenen",
+          "the lām repeated": "lam tekrarlanmış",
+          "wāw after the fāʾ": "fa'dan sonra vav",
+          "yāʾ after the fāʾ": "fa'dan sonra ya",
+          "wāw after the ʿayn": "ayn'dan sonra vav",
+          "nūn after the ʿayn": "ayn'dan sonra nun",
+          "yāʾ at the end": "sonda ya"
+        },
+        "caption": "Dahrace'ye mülhak fiiller (s. 3)"
+      },
+      "text": [
+        "Mezidün fih olanın yirmi beş vezni vardır: dahrace'ye mülhak olanlar, şemlele, havkale, beytara, cehvera, kalnese ve kalsa gibi;"
+      ]
+    },
+    "16": {
+      "title": "Tedahrace'ye ve ihranceme'ye ilhak",
+      "body": [
+        "Dahrace'nin kendi mezidün fih sigaları vardır ve kelimeler onlara da katılır. İkinci grup “tedahrace'ye mülhak” olanlardır, tefe'lele: tecelbebe (cilbab giydi), tecevrabe (çorap, cevrab, giydi), teşeytane (şeytanca davrandı), terahveke (salınarak yürüdü), temeskene (fakirleşip boyun eğdi). Her biri te- ve ardından dahrace şeklinde bir kelimedir.",
+        "Vezinleri eklenen harfleri izler: tecelbebe, lam tekrarlanmış, tefe'lele; tecevrabe, tefev'ale; teşeytane, tefey'ale; terahveke, tefe'vele. Temeskene alışılmışın dışındadır: miskin'den, yani yoksul kimseden yapılmış ve o kelimenin zaid mimini korumuştur; bu yüzden vezni temef'ale'dir, fa'dan önce bir mim.",
+        "Aynı listede arkadan tağafele (görmezlikten geldi) ve tekelleme (konuştu) gelir. Onlarda da tedahrace'nin şekli vardır: te-, sonra aynı yerlerde fetha ve sükunla dört harf. Ama zaid harfleri, tağafele'nin elifi ve tekelleme'nin şeddeli ikinci kök harfi, kendi ma'naları olan sıradan tefa'ale ve tefe''ale vezinlerinin harfleridir; ilhak ise, geçen dersin söylediği gibi, bir ma'na eklemez. Bu yüzden burada şekilleriyle dururlar ve mülhak olmayan vezinler arasında yeniden sayılırlar (sonraki ders).",
+        "Üçüncü grup “ihranceme'ye mülhak” olanlardır, if'anlele, rubai fiilin mezidün fih bir sigası (kalabalık olarak toplanmak demektir): ik'ansese (geri çekildi), lam'ı tekrarlanmış, if'anlele; islenka (sırtüstü yattı), sonda zaid ya'sı ile, if'anla. Bunlarla listenin mülhak fiilleri tamam olur."
+      ],
+      "terms": [
+        "tefe'lele: zaid te'li dahrace",
+        "if'anlele: zaid elif ve nunlu rubai bir fiil",
+        "miskin'den gelen temeskene'nin vezni"
+      ],
+      "examples": [
+        "tedahrace'ye mülhak, lam tekrarlanmış",
+        "fa'dan sonra bir ya",
+        "miskin'in mimi korunmuş",
+        "tedahrace'nin şekli, ama ma'nası olan harfler",
+        "ihranceme'ye mülhak"
+      ],
+      "tasks": [
+        {
+          "prompt": "Tecevrabe ile terahveke'yi tartın.",
+          "answer": "Tecevrabe: tefev'ale. Terahveke: tefe'vele."
+        },
+        {
+          "prompt": "Temeskene'nin vezni niçin temef'ale'dir?",
+          "answer": "Çünkü mimi zaid olan miskin'den yapılmıştır ve fiil o mimi fa'dan önce korur."
+        },
+        {
+          "prompt": "Tağafele ile tekelleme bu listede durmalarına rağmen niçin tam anlamıyla ilhak değildir?",
+          "answer": "Zaid harfleri, kendi ma'nalarını taşıyan tefa'ale ve tefe''ale vezinlerinin harfleridir; ilhakın harfi ise ma'na eklemez. Tedahrace ile yalnız şekilde ortaktırlar."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "Tedahrace … diye tartılır.",
+          "options": [
+            "tefe'lele",
+            "if'anlele",
+            "tefa'ale",
+            "fe'lele"
+          ],
+          "explanation": "Zaid te'li dahrace."
+        },
+        {
+          "prompt": "Tecelbebe'nin vezni …",
+          "options": [
+            "tefe'lele",
+            "tefev'ale",
+            "tefe''ale",
+            "tefe'lebe"
+          ],
+          "explanation": "Tekrarlanan lam, lam olarak tartılır."
+        },
+        {
+          "prompt": "Teşeytane'nin vezni …",
+          "options": [
+            "tefey'ale",
+            "tefe'yele",
+            "tefe'lele",
+            "tefa'ale"
+          ],
+          "explanation": "Fa'dan sonra eklenmiş bir ya."
+        },
+        {
+          "prompt": "Temeskene … gelen zaid bir mimi korur.",
+          "options": [
+            "miskin'den",
+            "mescid'den",
+            "mesken'den",
+            "mesakin'den"
+          ],
+          "explanation": "Vezni temef'ale'dir."
+        },
+        {
+          "prompt": "İk'ansese'nin vezni …",
+          "options": [
+            "if'anlele",
+            "if'anlese",
+            "if'alelle",
+            "istef'ale"
+          ],
+          "explanation": "İhranceme'ye mülhak, lam tekrarlanmış."
+        },
+        {
+          "prompt": "İslenka … mülhaktır.",
+          "options": [
+            "dahrace'ye",
+            "tedahrace'ye",
+            "ihranceme'ye",
+            "istahrace'ye"
+          ],
+          "explanation": "İf'anla, sonda zaid bir ya ile."
+        },
+        {
+          "prompt": "Tağafele ile tekelleme tam anlamıyla ilhak değildir, çünkü …",
+          "options": [
+            "zaid harfleri bir ma'na taşır",
+            "dört asli harfleri vardır",
+            "isimdirler",
+            "zaid harfleri yoktur"
+          ],
+          "explanation": "Onlar, ma'naları olan tefa'ale ve tefe''ale vezinleridir."
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Verb": "Fiil",
+          "Measure": "Vezin",
+          "Joined to": "Mülhak olduğu",
+          "tadaḥraja": "tedahrace",
+          "iḥranjama": "ihranceme"
+        },
+        "caption": "Tedahrace'ye ve ihranceme'ye mülhak fiiller (s. 3)"
+      },
+      "text": [
+        "tedahrace'ye mülhak olanlar, tecelbebe, tecevrabe, teşeytane, terahveke, temeskene, tağafele ve tekelleme gibi; ihranceme'ye mülhak olanlar, ik'ansese ve islenka gibi;"
+      ]
+    },
+    "17": {
+      "title": "Mülhak olmayan mezidün fih fiil; istekane",
+      "body": [
+        "Listenin son grubu “mülhak olmayan”dır: zaid harfleri bir ma'na getiren vezinler (birine yaptırmak, biriyle birlikte yapmak, istemek ve benzerleri; kitap bunları bundan sonra ele alır). Burada on tanesi, her biri bir fiille, anılır: ahrace, cerrabe, katele [elifle], intalaka, iktedera, istahrace, işhabbe, işhebbe, iğdevdene ve i'levvata. Geçen listenin tağafele ve tekelleme'siyle birlikte bunlar genellikle öğretilen on iki vezni oluşturur: üçü bir, beşi iki, dördü üç zaid harfli.",
+        "Bir zaid harfliler: ef'ale (ahrace, çıkardı), fe''ale (cerrabe, denedi) ve fa'ale (katele [elifle], savaştı). İki zaid harfliler: infe'ale (intalaka, yola çıktı), ifte'ale (iktedera, gücü yetti), if'alle (işhebbe, kırlaştı), tefe''ale (tekelleme) ve tefa'ale (tağafele). Üç zaid harfliler: istef'ale (istahrace, çekip çıkardı), if'alle [elifle] (işhabbe, aynı ma'na, uzun a ile), if'av'ale (iğdevdene, saç hakkında: uzayıp gürleşti) ve if'avvele (i'levvata, devenin boynuna sarıldı).",
+        "On ikinin sekizi, bu sitenin tasrif aracının bir kökten kurduğu numaralı vezinlerdir ve aracın sigaları kitabınkilerle aynıdır: ahrace (IV. vezin), cerrabe (II), katele [elifle] (III), intalaka (VII), iktedera (VIII), istahrace (X), tekelleme (V) ve tağafele (VI). Daha nadir olan dördü, renkler için olan ikisi (if'alle, if'alle [elifle]) ve vavlı ikisi, burada baskıdan bilinir.",
+        "Sonra şüpheli bir kelime: istekane (boyun eğdi). “Denildi ki: es-sükun'dan ifte'ale'dir, bu yüzden meddi şazdır”: fethası kaideye aykırı olarak uzatılmış istekene. “Yine denildi ki: kane'den istef'ale'dir, bu yüzden meddi kıyasidir”: o zaman elif, ecvef bir kökün öbür istef'ale fiillerinde olduğu gibi, illetli ayn'dır. Kitap ikisini de verir ve her birinin neye mal olduğunu söyler; mizanın şüpheli harflerinde yaptığı gibi."
+      ],
+      "terms": [
+        "mülhak olmayan: zaid harfleri bir ma'na getiren mezidün fih vezin",
+        "şaz: kaideye aykırı",
+        "kıyasi: kaideye uygun",
+        "med: uzun hareke"
+      ],
+      "examples": [
+        "bir zaid harf (tasrif aracı: IV, II, III)",
+        "iki zaid harf (tasrif aracı: VII, VIII, V, VI)",
+        "üç zaid harf (tasrif aracı: X)",
+        "s-k-n'nin ifte'ale'si (tasrif aracı) ve kitaptaki kelime"
+      ],
+      "tasks": [
+        {
+          "prompt": "Her birinin veznini verin: katele [elifle], iktedera, işhabbe, iğdevdene.",
+          "answer": "Katele [elifle]: fa'ale. İktedera: ifte'ale. İşhabbe: if'alle [elifle]. İğdevdene: if'av'ale."
+        },
+        {
+          "prompt": "Bir, iki ve üç zaid harfli diye ayırın: istahrace, cerrabe, intalaka, i'levvata, ahrace, tekelleme.",
+          "answer": "Bir: cerrabe, ahrace. İki: intalaka, tekelleme. Üç: istahrace, i'levvata."
+        },
+        {
+          "prompt": "İstekane hakkındaki iki görüşü ve her birinin neye mal olduğunu açıklayın.",
+          "answer": "Sükun'dan (kök s-k-n) ifte'ale olarak, uzun a şazdır, uzatılmış bir fethadır. Kane'den (kök k-v-n) istef'ale olarak, elif illetli ayn'dır ve istef'ale'nin öbür ecvef fiillerindeki gibi kıyasidir."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": "“Mülhak olmayan” vezinler, zaid harfleri … olanlardır.",
+          "options": [
+            "bir ma'na getiren",
+            "yalnız bir şekil veren",
+            "her zaman sonda",
+            "tekrarlanan asli harf"
+          ],
+          "explanation": "İlhakın aksine, zaid harfleri ma'na taşır."
+        },
+        {
+          "prompt": "Cerrabe'nin vezni …",
+          "options": [
+            "fe''ale",
+            "fa'ale",
+            "ef'ale",
+            "tefe''ale"
+          ],
+          "explanation": "Ayn şeddelenmiştir."
+        },
+        {
+          "prompt": "Hangisinin iki zaid harfi vardır?",
+          "options": [
+            "ahrace",
+            "intalaka",
+            "istahrace",
+            "katele [elifle]"
+          ],
+          "explanation": "İnfe'ale: elif ve nun."
+        },
+        {
+          "prompt": "İşhebbe'nin vezni …",
+          "options": [
+            "if'alle",
+            "if'alle [elifle]",
+            "if'av'ale",
+            "ifte'ale"
+          ],
+          "explanation": "Lam şeddelenmiş, başta zaid bir elif."
+        },
+        {
+          "prompt": "İ'levvata'nın vezni …",
+          "options": [
+            "if'av'ale",
+            "if'avvele",
+            "if'alle [elifle]",
+            "istef'ale"
+          ],
+          "explanation": "Ayn'dan sonra şeddeli bir vav."
+        },
+        {
+          "prompt": "İstekane, es-sükun'dan ifte'ale ise, meddi …",
+          "options": [
+            "kıyasidir",
+            "şazdır",
+            "asli bir harftir",
+            "bir hemzedir"
+          ],
+          "explanation": "“Bu yüzden meddi şazdır.”"
+        },
+        {
+          "prompt": "İstekane, kane'den istef'ale ise, elifi …",
+          "options": [
+            "kaideye göre illetli ayn'dır",
+            "ilhak için eklenmiştir",
+            "şazdır",
+            "te'dir"
+          ],
+          "explanation": "“Bu yüzden meddi kıyasidir.”"
+        }
+      ],
+      "diagram": {
+        "labels": {
+          "Measure": "Vezin",
+          "Verb": "Fiil",
+          "Added": "Zaid harf"
+        },
+        "caption": "Mülhak olmayan mezidün fih sülasi fiil (s. 3)"
+      },
+      "text": [
+        "ve mülhak olmayanlar, ahrace, cerrabe, katele [elifle], intalaka, iktedera, istahrace, işhabbe, işhebbe, iğdevdene ve i'levvata gibi.",
+        "İstekane: denildi ki: es-sükun'dan ifte'ale'dir, bu yüzden meddi şazdır; yine denildi ki: kane'den istef'ale'dir, bu yüzden meddi kıyasidir."
+      ]
+    }
+  }
+}

@@ -183,6 +183,7 @@ const subject = MADRASAS.flatMap((m) => m.levels.flatMap((lv) => levelCourses(lv
                   <details class="task-answer">
                     <summary>{P.showAnswer}</summary>
                     <p dir="auto">{x.answer}</p>
+                    {x.answerArabic && <p class="ar task-ar" lang="ar">{x.answerArabic}</p>}
                   </details>
                 </li>
               ))}

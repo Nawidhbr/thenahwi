@@ -1,0 +1,2095 @@
+{
+ "title": "al-Shâfiya",
+ "summary": "Al-Shâfiya, « celle qui guérit », est le court livre de tasrîf d'Ibn al-Hâjib (m. 646/1249), écrit pour accompagner son al-Kâfiya et lu au sommet de la filière de sarf, avec le commentaire de Radî al-Dîn al-Astarâbâdhî ou ceux, plus simples, d'al-Jârabardî et d'al-Nizâm. Il définit le tasrîf, expose la balance et les schèmes du nom et du verbe, puis prend tour à tour chaque situation d'un schème : les formes du verbe, les noms dérivés, le diminutif, l'adjectif de relation et le pluriel, la pause, l'imâla, la hamza, la substitution, les lettres faibles, l'assimilation et la suppression, et à la fin l'écriture de l'arabe. Les leçons suivent l'édition du Caire de 1312/1894 et arrivent sur le site par étapes : les dix-sept premières couvrent l'ouverture, la balance, les schèmes du nom, les situations des schèmes et les schèmes du passé (p. 2–3), et le reste du livre est en préparation.",
+ "parts": {
+  "introduction": "La préface et la définition",
+  "mizan": "La balance",
+  "noun-patterns": "Sain et faible ; les schèmes du nom",
+  "ahwal": "Les situations des schèmes",
+  "madi": "Le passé : ses schèmes",
+  "verb-meanings": "Le passé, suite : les sens des schèmes, et le verbe quadrilitère",
+  "mudari-amr": "Le présent et l'impératif",
+  "derived": "L'adjectif assimilé",
+  "masdar": "Le nom verbal, les noms de temps et de lieu, et le nom d'instrument",
+  "tasghir": "Le diminutif",
+  "nasab": "L'adjectif de relation",
+  "jam": "Le pluriel",
+  "sakinayn": "Deux lettres quiescentes, le début et la pause",
+  "maqsur": "Le nom à alif bref et le nom à alif long, et les lettres ajoutées",
+  "imala": "L'imâla",
+  "hamza": "L'allègement de la hamza",
+  "ibdal-ilal": "La modification des lettres faibles et la substitution",
+  "idgham-hadhf": "L'assimilation et la suppression",
+  "khatt": "L'écriture"
+ },
+ "lessons": {
+  "1": {
+   "title": "La préface : un livre de tasrîf à côté d'al-Kâfiya",
+   "body": [
+    "Al-Shâfiya, « celle qui guérit », est le court livre de tasrîf d'Ibn al-Hâjib (m. 646/1249), l'auteur d'al-Kâfiya. Sa préface dit en une phrase pourquoi il a été écrit : quelqu'un « que je ne puis faire attendre, et à qui il ne me convient pas de refuser » lui demanda de joindre à « mon introduction à l'i'râb » une introduction au tasrîf « à la même manière », et une introduction à l'écriture (al-khatt). L'introduction à l'i'râb est al-Kâfiya. Les deux nouvelles introductions forment ce livre : d'abord le tasrîf, et à la fin une courte partie sur la façon dont l'arabe s'écrit.",
+    "« À la même manière » ('alâ nahwihâ) vous dit comment le lire. Comme al-Kâfiya, il définit, divise et énonce la règle en aussi peu de termes que possible, et laisse les raisons et la plupart des exemples au maître et aux commentaires : avant tout le grand commentaire de Radî al-Dîn al-Astarâbâdhî, et dans les madrasas ceux, plus simples, d'al-Jârabardî et de Nizâm al-Dîn al-Nîsâbûrî. Un seul terme tient souvent lieu de toute une discussion ; ces leçons déplient ces termes un à un.",
+    "Le livre vient en haut de la filière de sarf, après les livres qui exercent la conjugaison du verbe sain. Ces livres enseignent les formes ; al-Shâfiya demande pourquoi les formes sont ce qu'elles sont : ce qui compte comme lettre radicale, comment on pèse un mot, quels schèmes existent et lesquels n'existent pas, puis, chapitre après chapitre, chaque changement que peut subir un schème. Les leçons suivent l'édition du Caire de 1312/1894, qui n'a pas de voyelles : les voyelles du texte sont les nôtres.",
+    "Il termine par une prière : que Dieu rende les deux introductions utiles « comme Il a rendu utile leur sœur », al-Kâfiya, déjà très lue de son vivant. Notre édition porte « leur sœur » (bi-ukhtihimâ), celle des deux nouvelles introductions ensemble ; beaucoup de copies portent « sa sœur ». Dans les deux cas l'idée est la même : al-Shâfiya est faite pour être lue avec al-Kâfiya, comme son autre moitié."
+   ],
+   "terms": [
+    "le tasrîf, la morphologie : la science des formes des mots",
+    "l'i'râb : le changement à la fin d'un mot, amené par ce qui le régit",
+    "l'écriture : comment les mots arabes s'écrivent",
+    "une introduction : un court manuel d'une science"
+   ],
+   "examples": [
+    "« mon introduction à l'i'râb » : al-Kâfiya",
+    "« une introduction au tasrîf à la même manière » : ce livre"
+   ],
+   "diagram": {
+    "caption": "Les trois introductions nommées dans la préface (p. 2)",
+    "labels": {
+     "Introduction": "Introduction",
+     "Arabic": "Arabe",
+     "Book": "Livre",
+     "iʿrāb": "i'râb",
+     "taṣrīf": "tasrîf",
+     "writing": "écriture"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Quelles sont les trois introductions que nomme la préface, et où se trouve chacune ?",
+     "answer": "L'introduction à l'i'râb est al-Kâfiya. L'introduction au tasrîf et l'introduction à l'écriture (al-khatt) ont été demandées ensemble et forment al-Shâfiya : d'abord le tasrîf, l'écriture à la fin."
+    },
+    {
+     "prompt": "Que promet « à la même manière » ('alâ nahwihâ) sur la façon dont le livre est écrit ?",
+     "answer": "Qu'il est écrit comme al-Kâfiya : court, par définition, division et règle, avec peu d'exemples et peu de raisons, de sorte qu'on le lit avec un maître ou un commentaire."
+    },
+    {
+     "prompt": "Traduisez cette phrase.",
+     "answer": "« J'ai accédé à sa demande, priant humblement qu'Il rende les deux utiles. »"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "L'« introduction à l'i'râb » d'Ibn al-Hâjib est…",
+     "options": [
+      "al-Shâfiya",
+      "al-Kâfiya",
+      "l'Alfiyya",
+      "al-'Izzî"
+     ],
+     "explanation": "La préface appelle al-Kâfiya « mon introduction à l'i'râb » ; al-Shâfiya a été écrite pour l'accompagner."
+    },
+    {
+     "prompt": "Outre le tasrîf, la préface promet une introduction à…",
+     "options": [
+      "l'i'râb",
+      "la balâgha",
+      "l'écriture (al-khatt)",
+      "la métrique"
+     ],
+     "explanation": "On lui a demandé une introduction au tasrîf et une à l'écriture ; la partie sur l'écriture termine le livre."
+    },
+    {
+     "prompt": "« À la même manière » ('alâ nahwihâ) signifie qu'al-Shâfiya est écrite…",
+     "options": [
+      "comme al-Kâfiya : définitions courtes et règles",
+      "en vers",
+      "avec beaucoup d'exemples",
+      "comme un commentaire d'al-Kâfiya"
+     ],
+     "explanation": "Elle suit la manière d'al-Kâfiya : brève, par définition et division."
+    },
+    {
+     "prompt": "Quel commentaire d'al-Shâfiya est le traitement classique le plus complet du sarf ?",
+     "options": [
+      "celui de Jâmî",
+      "celui de Radî al-Dîn al-Astarâbâdhî",
+      "celui d'Ibn 'Aqîl",
+      "celui d'al-Birgivî"
+     ],
+     "explanation": "Le commentaire de Radî al-Dîn est le grand ; ceux d'al-Jârabardî et d'al-Nizâm sont plus simples."
+    },
+    {
+     "prompt": "Notre édition d'al-Shâfiya…",
+     "options": [
+      "est entièrement vocalisée",
+      "n'a pas de voyelles : celles qui sont montrées sont les nôtres",
+      "est une édition moderne",
+      "est un manuscrit"
+     ],
+     "explanation": "L'édition du Caire de 1312/1894 n'est pas vocalisée ; la vocalisation des leçons est la nôtre."
+    },
+    {
+     "prompt": "« Leur sœur » (ukhtihimâ), dans la prière, désigne…",
+     "options": [
+      "al-Kâfiya",
+      "le Coran",
+      "l'Alfiyya",
+      "la partie sur l'écriture"
+     ],
+     "explanation": "Il prie Dieu de rendre utiles les nouvelles introductions comme Il a rendu utile al-Kâfiya."
+    },
+    {
+     "prompt": "Qu'ajoute al-Shâfiya aux livres de conjugaison des débutants ?",
+     "options": [
+      "d'autres tableaux du verbe sain",
+      "les raisons des formes et chaque changement que subit un schème",
+      "les règles de l'i'râb",
+      "les sens des particules"
+     ],
+     "explanation": "Ces livres exercent les formes ; al-Shâfiya explique les radicales, les mesures, les schèmes et leurs changements."
+    }
+   ],
+   "text": [
+    "Louange à Dieu, Seigneur des mondes ; que Dieu prie sur notre maître Muhammad, le sceau des prophètes, et sur toute sa famille et ses compagnons. Ensuite : quelqu'un que je ne puis faire attendre, et à qui il ne me convient pas de refuser, m'a demandé de joindre à mon introduction à l'i'râb une introduction au tasrîf à la même manière, et une introduction à l'écriture. J'ai accédé à sa demande, priant humblement que Dieu rende les deux utiles comme Il a rendu utile leur sœur ; et c'est Dieu qui accorde le succès."
+   ]
+  },
+  "2": {
+   "title": "Ce qu'est le tasrîf",
+   "body": [
+    "La première règle du livre est sa définition : « Le tasrîf est la connaissance de règles par lesquelles on connaît les situations des schèmes des mots qui ne sont pas de l'i'râb. » Chaque expression est choisie. La connaissance de règles ('ilm bi-usûl) : le tasrîf n'est pas de savoir par cœur telle ou telle forme, mais de connaître les règles générales à partir desquelles on peut connaître n'importe quelle forme. Le terme usûl veut dire racines, et ici règles : les principes d'où poussent les formes.",
+    "Les schèmes (abniya, au singulier binâ') sont les figures des mots : leurs lettres, en nombre et en ordre, avec leurs voyelles et leurs sukûn, et lesquelles sont radicales, lesquelles ajoutées. Daraba et yadribu sont deux schèmes d'une même racine ; de même dârib et madrûb. Les situations (ahwâl) des schèmes sont tout ce qui arrive à ces figures : être au passé ou au présent, au singulier ou au pluriel, au diminutif, ou avoir une lettre faible modifiée, une lettre assimilée ou supprimée. Le livre énumère ces situations une page plus loin (leçon 13), et elles en deviennent les chapitres.",
+    "« Qui ne sont pas de l'i'râb » trace la frontière avec le nahw. Le changement à la fin de yadribu, yadriba, yadrib est aussi une situation du mot, mais il est amené par le régissant et relève de l'i'râb, l'objet d'al-Kâfiya. Le tasrîf est tout ce qui touche à la forme d'un mot, sauf cela.",
+    "En pratique, son objet est le nom qui se décline et le verbe qui change : les particules et les mots fixes n'ont pas de situations de ce genre à apprendre. C'est pourquoi la phrase suivante passe tout droit aux schèmes du nom et du verbe."
+   ],
+   "terms": [
+    "connaissance ; ici, une science",
+    "racines ; ici, les règles générales",
+    "schème, schèmes : la figure d'un mot",
+    "situations : ce qui arrive à la figure d'un mot",
+    "les mots"
+   ],
+   "examples": [
+    "une seule racine dans quatre schèmes : l'affaire du tasrîf",
+    "un seul schème dont la fin est changée par des régissants : l'i'râb, hors du tasrîf"
+   ],
+   "diagram": {
+    "caption": "Ce qui change dans un mot, et quelle science l'étudie (p. 2)",
+    "labels": {
+     "A change in a word": "Un changement dans un mot",
+     "its pattern: taṣrīf": "son schème : tasrîf",
+     "its end, by a governor": "sa fin, par un régissant"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Expliquez chaque partie de la définition : « la connaissance de règles », « les situations des schèmes », « qui ne sont pas de l'i'râb ».",
+     "answer": "La connaissance de règles : des principes généraux d'où l'on connaît les formes, non des formes apprises une à une. Les situations des schèmes : ce qui arrive à la figure d'un mot (passé, présent, pluriel, diminutif, changements des lettres faibles et ainsi de suite). Qui ne sont pas de l'i'râb : le changement à la fin d'un mot dû à un régissant est laissé au nahw."
+    },
+    {
+     "prompt": "Qu'est-ce qui relève du tasrîf, et qu'est-ce qui relève de l'i'râb : la différence entre daraba et dârib ; entre yadribu et yadrib ?",
+     "answer": "Daraba et dârib sont deux schèmes d'une même racine : tasrîf. Yadribu et yadrib sont un seul schème dont la fin est changée par un régissant (yadrib après lam, « n'a pas ») : i'râb."
+    },
+    {
+     "prompt": "Pourquoi le livre passe-t-il aussitôt au nom et au verbe ?",
+     "answer": "Parce que seuls le nom qui se décline et le verbe qui change ont des situations de schème à étudier ; les particules et les mots fixes n'en ont pas."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Le tasrîf, dans la définition du livre, est…",
+     "options": [
+      "la connaissance des formes du Coran",
+      "la connaissance de règles par lesquelles on connaît les situations des schèmes des mots",
+      "la connaissance des régissants",
+      "la connaissance des sens des mots"
+     ],
+     "explanation": "« La connaissance de règles par lesquelles on connaît les situations des schèmes des mots qui ne sont pas de l'i'râb. »"
+    },
+    {
+     "prompt": "Un binâ' (schème) est…",
+     "options": [
+      "le sens d'un mot",
+      "la figure d'un mot : ses lettres, ses voyelles et ses sukûn",
+      "la dernière lettre d'un mot",
+      "un régissant"
+     ],
+     "explanation": "Le schème est la figure du mot, ses lettres radicales et ajoutées avec leurs voyelles."
+    },
+    {
+     "prompt": "Quelle expression de la définition écarte le nahw ?",
+     "options": [
+      "la connaissance de règles",
+      "les situations",
+      "des mots",
+      "qui ne sont pas de l'i'râb"
+     ],
+     "explanation": "Les changements à la fin d'un mot dus aux régissants sont l'i'râb, l'affaire du nahw."
+    },
+    {
+     "prompt": "La différence entre yadribu et yadrib relève…",
+     "options": [
+      "du tasrîf",
+      "de l'i'râb",
+      "de l'écriture",
+      "de la balance"
+     ],
+     "explanation": "Même schème, fin changée par un régissant : i'râb."
+    },
+    {
+     "prompt": "La différence entre daraba et madrûb relève…",
+     "options": [
+      "du tasrîf",
+      "de l'i'râb",
+      "de la balâgha",
+      "d'aucune science"
+     ],
+     "explanation": "Deux schèmes d'une même racine : tasrîf."
+    },
+    {
+     "prompt": "Usûl, dans la définition, signifie…",
+     "options": [
+      "les lettres radicales seulement",
+      "des règles générales",
+      "les livres de la madrasa",
+      "les savants de Bassora"
+     ],
+     "explanation": "Les règles d'où l'on connaît les formes."
+    },
+    {
+     "prompt": "Où le livre énumère-t-il les « situations » des schèmes ?",
+     "options": [
+      "à la fin",
+      "une page plus loin, comme plan de ses chapitres",
+      "dans al-Kâfiya",
+      "nulle part"
+     ],
+     "explanation": "Il les énumère à la p. 3, et elles deviennent ses chapitres (leçon 13)."
+    }
+   ],
+   "text": [
+    "Le tasrîf est la connaissance de règles par lesquelles on connaît les situations des schèmes des mots qui ne sont pas de l'i'râb."
+   ]
+  },
+  "3": {
+   "title": "Les lettres radicales et la balance fa-'a-la",
+   "body": [
+    "Un schème se compte d'après ses lettres radicales (usûl), les lettres qui restent à travers les formes d'un mot. « Les schèmes du nom, ceux de lettres radicales, sont de trois, de quatre et de cinq lettres, et les schèmes du verbe, de trois et de quatre. » Un nom peut avoir cinq lettres radicales, comme safarjal (le coing) ; un verbe n'en a jamais plus de quatre, comme dahraja (rouler).",
+    "« On les exprime par le fâ', le 'ayn et le lâm » : c'est la balance (al-mîzân). À chaque lettre radicale répond une lettre de fa'ala : la première s'appelle le fâ' du mot, la deuxième son 'ayn, la troisième son lâm ; et le mot de la balance prend les voyelles et les sukûn du mot qu'il pèse. Fals est fa'l, faras est fa'al, daraba est fa'ala.",
+    "« Et ce qui dépasse celles-ci par un deuxième et un troisième lâm » : une quatrième lettre radicale est un deuxième lâm, une cinquième un troisième. Ja'far est fa'lal, dahraja est fa'lala, safarjal est fa'allal. Dans une racine de quatre lettres, on parle donc du premier lâm et du deuxième lâm.",
+    "Les commentateurs donnent des raisons au choix de f-'-l : fa'ala, « il a fait », est le sens commun à tous les verbes, et ses trois lettres viennent des trois régions de la parole, les lèvres, la gorge et la langue. Le livre ne donne pas la raison ; il emploie la balance d'ici jusqu'à sa fin, et chaque schème y est nommé par sa mesure (wazn, ou zina)."
+   ],
+   "terms": [
+    "la balance : f-'-l, sur quoi l'on pèse les mots",
+    "le fâ' du mot : sa première lettre radicale",
+    "le 'ayn du mot : sa deuxième lettre radicale",
+    "le lâm du mot : sa troisième lettre radicale (et sa quatrième et sa cinquième)",
+    "la mesure : la figure du mot écrite en f-'-l"
+   ],
+   "examples": [
+    "trois lettres radicales",
+    "quatre : la quatrième est un deuxième lâm",
+    "cinq : un deuxième et un troisième lâm"
+   ],
+   "diagram": {
+    "caption": "Des mots et leurs mesures (p. 2)",
+    "labels": {
+     "Word": "Mot",
+     "Root letters": "Lettres radicales",
+     "Measure": "Mesure"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Donnez la mesure de chaque mot : faras, ja'far, dahraja.",
+     "answer": "Faras : fa'al. Ja'far : fa'lal. Dahraja : fa'lala."
+    },
+    {
+     "prompt": "Pourquoi le verbe ne peut-il pas être pesé fa'allal ?",
+     "answer": "Parce que le verbe a au plus quatre lettres radicales ; fa'allal en pèse cinq (un deuxième et un troisième lâm), que seul le nom peut avoir."
+    },
+    {
+     "prompt": "Dans dahraja, nommez chaque lettre comme la nomme la balance.",
+     "answer": "Le d est le fâ', le h [ح] le 'ayn, le r le premier lâm et le j le deuxième lâm."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Les lettres radicales du nom sont au nombre de…",
+     "options": [
+      "trois ou quatre",
+      "trois, quatre ou cinq",
+      "trois seulement",
+      "deux à cinq"
+     ],
+     "explanation": "« Les schèmes du nom … sont de trois, de quatre et de cinq lettres. »"
+    },
+    {
+     "prompt": "Les lettres radicales du verbe sont au nombre de…",
+     "options": [
+      "trois ou quatre",
+      "trois, quatre ou cinq",
+      "trois seulement",
+      "quatre ou cinq"
+     ],
+     "explanation": "« Les schèmes du verbe, de trois et de quatre. »"
+    },
+    {
+     "prompt": "La deuxième lettre radicale d'un mot s'appelle son…",
+     "options": [
+      "fâ'",
+      "'ayn",
+      "lâm",
+      "zâ'id"
+     ],
+     "explanation": "Fâ', 'ayn, lâm : la deuxième est le 'ayn."
+    },
+    {
+     "prompt": "La mesure de ja'far est…",
+     "options": [
+      "fa'lal",
+      "fa'allal",
+      "fi'lil",
+      "fa'lâl"
+     ],
+     "explanation": "Quatre lettres radicales : la quatrième est un deuxième lâm."
+    },
+    {
+     "prompt": "La mesure de safarjal est…",
+     "options": [
+      "fa'lalal",
+      "fa'allal",
+      "fu'allil",
+      "fa'lalîl"
+     ],
+     "explanation": "Cinq lettres radicales, avec les voyelles du mot : fa'allal."
+    },
+    {
+     "prompt": "Dans la balance, une cinquième lettre radicale s'écrit comme…",
+     "options": [
+      "un deuxième 'ayn",
+      "un troisième lâm",
+      "un deuxième fâ'",
+      "elle-même"
+     ],
+     "explanation": "« Par un deuxième et un troisième lâm. »"
+    },
+    {
+     "prompt": "Le mot de la balance prend au mot pesé…",
+     "options": [
+      "son sens",
+      "ses voyelles et ses sukûn",
+      "son i'râb seulement",
+      "rien"
+     ],
+     "explanation": "Faras est fa'al, fals est fa'l : les voyelles et les sukûn suivent le mot."
+    }
+   ],
+   "text": [
+    "Les schèmes du nom, ceux de lettres radicales, sont de trois, de quatre et de cinq lettres, et les schèmes du verbe, de trois et de quatre. On les exprime par le fâ', le 'ayn et le lâm, et ce qui dépasse celles-ci par un deuxième et un troisième lâm."
+   ]
+  },
+  "4": {
+   "title": "Les lettres ajoutées dans la balance",
+   "body": [
+    "La plupart des mots ont des lettres en plus de la racine. « La lettre ajoutée s'exprime par elle-même » : la balance la garde telle quelle. Akrama est af'ala ; istakhraja est istaf'ala ; madrûb est maf'ûl. La mesure montre ainsi d'un coup d'œil quelles lettres sont radicales (f, ', l) et lesquelles sont ajoutées.",
+    "Première exception : « la lettre mise à la place du tâ' [ت] de l'ifti'âl, qui s'exprime par un tâ' [ت] ». Dans idtaraba, le tâ' [ت] du schème est devenu tâ' [ط] après le dâd ; dans izdajara, il est devenu dâl après le zây. La balance ne suit pas ce changement : les deux sont ifta'ala avec le tâ' [ت], non avec un tâ' [ط], ni ifda'ala. La balance montre le schème, non le son qu'il a pris dans un mot donné.",
+    "Deuxième exception : « la lettre répétée, pour le rattachement (ilhâq) ou pour un autre but, s'exprime par la lettre qui la précède ». Une lettre qui répète une lettre radicale se pèse comme cette radicale. Shamlala répète son lâm pour prendre la figure de dahraja (ilhâq, leçon 15) : sa mesure est fa'lala. Qatta'a redouble son 'ayn pour un autre but : fa''ala. Ighdawdana répète son 'ayn : if'aw'ala.",
+    "« Même si c'est l'une des lettres d'augmentation » : les lettres qui peuvent s'ajouter sont dix, réunies dans la phrase al-yawma tansâhu. Une lettre répétée se pèse comme une répétition même quand elle est l'une d'elles : dans iq'ansasa, le second sîn répète le lâm, et la mesure est donc if'anlala, non if'anlasa. « À moins d'une preuve » : une telle lettre n'est tenue pour ajoutée à part entière que lorsque quelque chose le prouve."
+   ],
+   "terms": [
+    "la lettre ajoutée, qui n'est pas radicale",
+    "le tâ' [ت] du schème ifta'ala",
+    "la lettre répétée, pesée comme la lettre qu'elle répète",
+    "le rattachement : ajouter une lettre pour qu'un mot prenne la figure d'un mot plus long",
+    "les dix lettres qui peuvent s'ajouter : al-yawma tansâhu"
+   ],
+   "examples": [
+    "la hamza ajoutée, gardée telle quelle",
+    "trois lettres ajoutées, gardées telles quelles",
+    "le tâ' [ط] à la place du tâ' [ت] de l'ifti'âl se pèse comme tâ' [ت]",
+    "le dâl de même",
+    "le 'ayn redoublé, pesé comme 'ayn"
+   ],
+   "diagram": {
+    "caption": "Comment se pèsent les lettres ajoutées et répétées (p. 2)",
+    "labels": {
+     "Word": "Mot",
+     "Measure": "Mesure",
+     "Why": "Pourquoi",
+     "added letter: itself": "lettre ajoutée : elle-même",
+     "for tāʾ of iftiʿāl: tāʾ": "pour le tâ' de l'ifti'âl : tâ' [ت]",
+     "repeat: as the ʿayn": "répétition : comme le 'ayn",
+     "repeat for ilḥāq: as the lām": "répétition pour l'ilhâq : comme le lâm",
+     "repeat, though sīn is a letter of augmentation": "répétition, bien que le sîn soit une lettre d'augmentation"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Pesez chaque mot : akrama, idtaraba, qatta'a.",
+     "answer": "Akrama : af'ala (la hamza ajoutée est gardée). Idtaraba : ifta'ala (le tâ' [ط] tient la place du tâ' [ت] du schème). Qatta'a : fa''ala (le 'ayn répété se pèse comme 'ayn)."
+    },
+    {
+     "prompt": "Pourquoi iq'ansasa est-il if'anlala et non if'anlasa, bien que le sîn soit l'une des lettres d'augmentation ?",
+     "answer": "Parce que le second sîn répète le lâm (le premier sîn), et qu'une lettre répétée se pèse comme la lettre qu'elle répète, même si c'est une lettre d'augmentation, à moins d'une preuve du contraire."
+    },
+    {
+     "prompt": "Que montre la balance en gardant une lettre ajoutée telle quelle ?",
+     "answer": "Quelles lettres du mot sont radicales (écrites f, ', l) et lesquelles sont ajoutées (écrites telles quelles), de sorte que le schème se lit d'un coup d'œil."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Dans la balance, une lettre ajoutée s'écrit…",
+     "options": [
+      "comme fâ'",
+      "telle quelle",
+      "comme lâm",
+      "elle est omise"
+     ],
+     "explanation": "« La lettre ajoutée s'exprime par elle-même. »"
+    },
+    {
+     "prompt": "La mesure de akrama est…",
+     "options": [
+      "fa'lala",
+      "af'ala",
+      "if'ala",
+      "fâ'ala"
+     ],
+     "explanation": "La hamza est ajoutée, elle est donc gardée telle quelle."
+    },
+    {
+     "prompt": "La mesure de idtaraba est…",
+     "options": [
+      "ifta'ala",
+      "ifta'ala",
+      "infa'ala",
+      "if'alla"
+     ],
+     "explanation": "Le tâ' [ط] tient la place du tâ' [ت] de l'ifti'âl et se pèse comme tâ' [ت]."
+    },
+    {
+     "prompt": "Une lettre répétée se pèse…",
+     "options": [
+      "telle quelle",
+      "comme la lettre qu'elle répète",
+      "toujours comme lâm",
+      "comme une lettre ajoutée"
+     ],
+     "explanation": "« S'exprime par la lettre qui la précède. »"
+    },
+    {
+     "prompt": "La mesure de qatta'a est…",
+     "options": [
+      "fa'tala",
+      "fa''ala",
+      "fâ'ala",
+      "tafa''ala"
+     ],
+     "explanation": "Le 'ayn redoublé se pèse comme 'ayn."
+    },
+    {
+     "prompt": "La mesure de iq'ansasa est…",
+     "options": [
+      "if'anlasa",
+      "if'anlala",
+      "if'alalla",
+      "ifta'ala"
+     ],
+     "explanation": "Le second sîn répète le lâm."
+    },
+    {
+     "prompt": "Les lettres d'augmentation sont réunies dans la phrase…",
+     "options": [
+      "al-yawma tansâhu",
+      "sa'ala",
+      "daraba",
+      "'alâ nahwihâ"
+     ],
+     "explanation": "Al-yawma tansâhu : les dix lettres qui peuvent s'ajouter."
+    }
+   ],
+   "text": [
+    "La lettre ajoutée s'exprime par elle-même, sauf la lettre mise à la place du tâ' de l'ifti'âl, qui s'exprime par un tâ', et sauf la lettre répétée, pour l'ilhâq ou pour un autre but, qui s'exprime par la lettre qui la précède, même si c'est l'une des lettres d'augmentation, à moins d'une preuve."
+   ]
+  },
+  "5": {
+   "title": "Les lettres douteuses : la répétition et les schèmes qui existent",
+   "body": [
+    "De la règle de la lettre répétée, le livre tire ses premiers cas. Hiltît (l'ase fétide) se termine par un tâ' qui répète sa troisième lettre : il est donc fi'lîl, non fi'lît avec un tâ' ajouté. Suhnûn et 'uthnûn (une touffe de barbe) sont fu'lûl, non fu'lûn, « pour cette raison et à cause de son absence » : le dernier nûn répète le lâm, et de plus l'arabe n'a pas de schème fu'lûn. Ici apparaît une deuxième sorte de preuve : un schème qui n'existe pas ne peut pas être la mesure d'un mot.",
+    "Sahnûn avec fatha, « si la fatha est exacte », va dans l'autre sens. Il ne peut pas être fa'lûl, parce que fa'lûl est rare : le seul mot sûr de ce schème est Sa'fûq, et kharnûb avec fatha (pour la caroube) est une forme peu solide. Sahnûn est donc fa'lûn, son nûn étant ajouté, comme le nom Hamdûn ; et ce schème ne se trouve que dans les noms propres.",
+    "Deux autres mots se terminent par alif et nûn. Samnân est fa'lân, son nûn étant ajouté, parce que fa'lâl d'une racine qui n'est pas géminée est rare : khaz'âl en est l'unique exemple. Butnân est fu'lân : l'autre choix, fu'lâl, ne reposerait que sur qurtâs avec damma, une forme peu solide de qirtâs ; et de plus, butnân est le pendant de zuhrân, de batn et zahr, le ventre et le dos. Un mot formé en paire avec zuhrân montre que le nûn des deux est ajouté.",
+    "Le livre pèse donc une lettre douteuse par trois preuves : la répétition (une lettre qui répète une radicale est une répétition), les schèmes qui existent (on ne donne pas à un mot une mesure que l'arabe n'a pas, ou à peine), et la dérivation (un mot apparenté montre la racine). Elles traversent tout le livre."
+   ],
+   "terms": [
+    "rare : un schème qui n'a qu'un mot ou deux",
+    "peu solide : une forme mal attestée",
+    "le nom propre",
+    "le pendant, l'opposé",
+    "l'absence : un schème qui ne se rencontre pas"
+   ],
+   "examples": [
+    "le dernier tâ' répète le lâm",
+    "le dernier nûn répète le lâm, et fu'lûn n'existe pas",
+    "fa'lûl est rare, le nûn est donc ajouté",
+    "une paire formée de batn et zahr : le nûn est ajouté"
+   ],
+   "diagram": {
+    "caption": "Les lettres douteuses et comment on les pèse (p. 2)",
+    "labels": {
+     "Word": "Mot",
+     "Measure": "Mesure",
+     "Proof": "Preuve",
+     "repetition": "répétition",
+     "repetition; no fuʿlūn": "répétition ; pas de fu'lûn",
+     "faʿlūl is rare": "fa'lûl est rare",
+     "faʿlāl is rare": "fa'lâl est rare",
+     "fuʿlāl is weak; ẓuhrān": "fu'lâl est peu solide ; zuhrân"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Pourquoi 'uthnûn se pèse-t-il fu'lûl ? Donnez les deux raisons du livre.",
+     "answer": "Parce que son dernier nûn répète le lâm, et qu'une lettre répétée se pèse comme la lettre qu'elle répète ; et parce que le schème fu'lûn n'existe pas en arabe."
+    },
+    {
+     "prompt": "Sahnûn avec fatha : pourquoi tient-on son nûn pour ajouté ?",
+     "answer": "Parce que l'autre mesure, fa'lûl, est rare (seul Sa'fûq est sûr) ; le mot est donc fa'lûn, comme le nom Hamdûn, un schème de noms propres."
+    },
+    {
+     "prompt": "Que prouve zuhrân à propos de butnân ?",
+     "answer": "Les deux forment une paire tirée de batn et zahr ; puisque zuhrân vient clairement de zahr avec un alif et un nûn ajoutés, butnân est fu'lân, son nûn étant ajouté."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "La mesure de hiltît est…",
+     "options": [
+      "fi'lît",
+      "fi'lîl",
+      "fu'lûl",
+      "fa'lîl"
+     ],
+     "explanation": "Le dernier tâ' répète le lâm."
+    },
+    {
+     "prompt": "Suhnûn n'est pas fu'lûn parce que…",
+     "options": [
+      "son nûn répète le lâm, et fu'lûn n'existe pas",
+      "c'est un nom propre",
+      "il a une fatha",
+      "il est peu solide"
+     ],
+     "explanation": "« Pour cette raison et à cause de son absence. »"
+    },
+    {
+     "prompt": "Sahnûn avec fatha est…",
+     "options": [
+      "fa'lûl",
+      "fa'lûn",
+      "fu'lûl",
+      "fa'lân"
+     ],
+     "explanation": "Fa'lûl est rare, le nûn est donc ajouté."
+    },
+    {
+     "prompt": "Le schème fa'lûn est, selon le livre, propre aux…",
+     "options": [
+      "pluriels",
+      "verbes",
+      "noms propres",
+      "adjectifs"
+     ],
+     "explanation": "« Et cela est propre aux noms propres », comme Hamdûn."
+    },
+    {
+     "prompt": "Le rare fa'lâl d'une racine qui n'est pas géminée a pour exemple…",
+     "options": [
+      "qurtâs",
+      "khaz'âl",
+      "hiltît",
+      "sahnûn"
+     ],
+     "explanation": "« Et khaz'âl est rare. »"
+    },
+    {
+     "prompt": "Butnân est le pendant de…",
+     "options": [
+      "zuhrân",
+      "qurtâs",
+      "samnân",
+      "'uthnûn"
+     ],
+     "explanation": "De batn et zahr : la paire montre le nûn ajouté."
+    },
+    {
+     "prompt": "Laquelle n'est PAS l'une des preuves employées dans ces pages ?",
+     "options": [
+      "la répétition",
+      "les schèmes qui existent",
+      "la dérivation",
+      "le sens du vers"
+     ],
+     "explanation": "La répétition, les schèmes existants et la dérivation tranchent pour une lettre douteuse."
+    }
+   ],
+   "text": [
+    "De là vient que hiltît est fi'lîl, non fi'lît, et que suhnûn et 'uthnûn sont fu'lûl, non fu'lûn, pour cette raison et à cause de son absence. Sahnûn, si la fatha est exacte, est fa'lûn, non fa'lûl, comme Hamdûn, et cela est propre aux noms propres, parce que fa'lûl est rare : c'est Sa'fûq, et kharnûb est peu solide.",
+    "Samnân est fa'lân, et khaz'âl est rare ; butnân est fu'lân, et qurtâs est peu solide ; de plus, il est le pendant de zuhrân."
+   ]
+  },
+  "6": {
+   "title": "L'inversion (qalb) et ses signes",
+   "body": [
+    "Il y a inversion (qalb), ou métathèse, quand deux lettres d'un mot échangent leurs places. « S'il y a inversion dans le mot pesé, la mesure est inversée comme lui » : la balance garde le nom de chaque lettre radicale et la suit à sa nouvelle place. Âdur, un pluriel de dâr (maison), vient de adwur, af'ul ; son wâw, le 'ayn, a été mis avant le dâl, le fâ', puis changé en â long. Âdur se pèse donc a'ful : le 'ayn avant le fâ'.",
+    "Comment reconnaît-on l'inversion ? D'abord « par l'origine du mot » : nâ'a (il s'est éloigné) se tient à côté de na'y (l'éloignement) et du verbe courant na'â ; l'ordre de na'y est l'originel, nâ'a est donc fala'a. Ensuite « par les formes qui en sont dérivées » : al-jâh (le rang) vient de al-wajh (le visage, la considération), il est donc 'afl ; al-hâdî, « un » dans hâdî 'ashar (onzième), vient de wâhid, il est donc 'âlif ; al-qisiyy, un pluriel de qaws (arc), vient de quwûs, il est donc filî'.",
+    "Troisièmement, « par sa conservation » (sihha) : ayisa (il a désespéré) est ya'isa avec deux lettres échangées. Dans ayisa, un yâ' portant une voyelle suit une fatha, là où une lettre faible est normalement changée en alif, comme dans bâ'a ; il reste intact, et cela montre que le mot n'est pas bâti dans cet ordre : c'est ya'isa inversé. Ayisa est donc 'afila. Quatrièmement, « par la rareté de son emploi » : ârâm (des gazelles blanches) à côté de ar'âm, plus courant, et âdur à côté de adwur, plus courant. De deux formes, la plus rare est celle qui est inversée.",
+    "Ce sont des signes, non des règles de changement : chacun dit laquelle de deux formes est l'originelle, et la mesure suit alors les lettres radicales là où elles se tiennent désormais. La leçon suivante donne deux autres signes, et la même règle pour la suppression."
+   ],
+   "terms": [
+    "l'inversion, la métathèse : deux lettres d'un mot qui échangent leurs places",
+    "le mot pesé",
+    "la mesure",
+    "la dérivation : les mots formés d'une même racine"
+   ],
+   "examples": [
+    "de adwur : le 'ayn mis avant le fâ'",
+    "à côté de al-na'y : reconnu par son origine",
+    "de al-wajh : reconnu par la dérivation",
+    "son yâ' reste intact : reconnu par sa conservation"
+   ],
+   "diagram": {
+    "caption": "Les quatre signes de l'inversion dans cette leçon (p. 2)",
+    "labels": {
+     "Word": "Mot",
+     "Sign": "Signe",
+     "Measure": "Mesure",
+     "its origin, al-naʾy": "son origine, al-na'y",
+     "derivation, al-wajh": "dérivation, al-wajh",
+     "derivation, wāḥid": "dérivation, wâhid",
+     "derivation, qaws": "dérivation, qaws",
+     "soundness": "conservation",
+     "rarity of use": "rareté de l'emploi"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Pesez âdur et expliquez la mesure.",
+     "answer": "A'ful : âdur vient de adwur (af'ul), le wâw, c'est-à-dire le 'ayn, étant mis avant le dâl, le fâ' ; la balance suit les lettres, le 'ayn vient donc avant le fâ'."
+    },
+    {
+     "prompt": "Par quel signe reconnaît-on que al-jâh est inversé, et quelle est sa mesure ?",
+     "answer": "Par la dérivation : il vient de al-wajh, dont le wâw est le fâ' ; dans al-jâh, le wâw (sous la forme de â) se tient après le jîm, la mesure est donc al-'afl."
+    },
+    {
+     "prompt": "Pourquoi le yâ' intact de ayisa montre-t-il l'inversion ?",
+     "answer": "Un yâ' portant une voyelle après une fatha est normalement changé en alif ; le yâ' de ayisa ne l'est pas, ce qui montre qu'il n'est pas à sa propre place : le mot est ya'isa inversé, 'afila."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Quand un mot est inversé, sa mesure…",
+     "options": [
+      "reste fa'ala",
+      "est inversée comme lui",
+      "n'est pas donnée",
+      "reprend l'ordre originel de ses lettres"
+     ],
+     "explanation": "« La mesure est inversée comme lui. »"
+    },
+    {
+     "prompt": "La mesure de âdur est…",
+     "options": [
+      "af'ul",
+      "a'ful",
+      "fâ'ul",
+      "af'âl"
+     ],
+     "explanation": "Le 'ayn est passé avant le fâ'."
+    },
+    {
+     "prompt": "On reconnaît que nâ'a est inversé par…",
+     "options": [
+      "son origine, al-na'y",
+      "sa rareté",
+      "deux hamzas",
+      "sa conservation"
+     ],
+     "explanation": "« Par l'origine du mot, comme nâ'a à côté de al-na'y. »"
+    },
+    {
+     "prompt": "Al-jâh vient de…",
+     "options": [
+      "al-wajh",
+      "al-jawh",
+      "al-hâj",
+      "al-hijâ"
+     ],
+     "explanation": "Dérivé de wajh, il est donc 'afl."
+    },
+    {
+     "prompt": "Al-qisiyy est un pluriel de…",
+     "options": [
+      "qaws",
+      "qasâ",
+      "qasiyy",
+      "qiss"
+     ],
+     "explanation": "De qaws, arc : sa mesure est filî'."
+    },
+    {
+     "prompt": "On reconnaît que ayisa est inversé par…",
+     "options": [
+      "sa conservation : son yâ' n'a pas été changé",
+      "son origine",
+      "deux hamzas",
+      "le diptote"
+     ],
+     "explanation": "Le yâ' reste intact là où la règle l'aurait changé."
+    },
+    {
+     "prompt": "De ârâm et ar'âm, celui qui est inversé est…",
+     "options": [
+      "ar'âm, le plus courant",
+      "ârâm, le plus rare",
+      "aucun des deux",
+      "les deux"
+     ],
+     "explanation": "« Par la rareté de son emploi » : la forme la plus rare est celle qui est inversée."
+    }
+   ],
+   "text": [
+    "Ensuite, s'il y a inversion dans le mot pesé, la mesure est inversée comme lui, comme on dit de âdur : a'ful. L'inversion se reconnaît par l'origine du mot, comme nâ'a à côté de al-na'y ; par les formes qui en sont dérivées, comme al-jâh, al-hâdî et al-qisiyy ; par sa conservation, comme ayisa ; par la rareté de son emploi, comme ârâm et âdur ;"
+   ]
+  },
+  "7": {
+   "title": "Deux hamzas, un diptote sans cause, et la suppression",
+   "body": [
+    "Deux autres signes de l'inversion. « Par le fait que son abandon mènerait à deux hamzas, selon al-Khalîl, comme dans jâ'in » : le participe actif de jâ'a (venir) serait jâyi', et le yâ' après l'alif de fâ'il se change en hamza (comme dans qâ'il), à côté de la hamza qui est le lâm. Pour échapper à deux hamzas, soutient al-Khalîl, le lâm a été mis avant le 'ayn, et le mot est devenu jâ'in, comme qâdin : sa mesure est fâli'. D'autres arrivent à jâ'in sans inversion, en changeant plutôt la seconde hamza ; c'est pourquoi le livre dit « selon al-Khalîl ».",
+    "« Ou à un diptote sans cause, selon l'avis le plus juste, comme dans ashyâ' » : ashyâ' (des choses) est un diptote, comme dans le Coran 'an ashyâ'a (5:101). Pris comme af'âl, un pluriel de shay', rien ne le priverait du tanwîn, comme rien n'en prive abnâ'un ni asmâ'un. Selon l'avis le plus juste, c'est donc shay'â', un mot pour les choses sur le schème fa'lâ', dont la hamza, le lâm, a été mise avant le fâ' : ashyâ' est laf'â', un diptote à cause de son alif du féminin.",
+    "Le livre nomme les autres avis. Al-Kisâ'î a dit af'âl, un pluriel traité en diptote, comme par ressemblance avec fa'lâ', c'est-à-dire un diptote sans vraie cause. Al-Farrâ' a dit af'â' : le pluriel ashyi'â', af'ilâ', allégé par la chute d'une hamza. Pour l'un et l'autre, le mot n'a pas d'inversion.",
+    "« Il en est de même de la suppression » : la balance supprime aussi ce que supprime le mot. Qâdin (jugeant) a perdu le yâ' de son lâm, sa mesure est donc fâ'in, non fâ'il. « À moins qu'on ne le précise dans les deux » : si l'on veut montrer la forme originelle, dans l'inversion comme dans la suppression, on peut donner la mesure de l'origine et le dire : qâdin, à l'origine fâ'il."
+   ],
+   "terms": [
+    "deux hamzas côte à côte, que la langue évite",
+    "le diptote : un nom privé du tanwîn et de la kasra",
+    "la suppression d'une lettre",
+    "le plus juste de deux avis"
+   ],
+   "examples": [
+    "al-Khalîl : le lâm mis avant le 'ayn pour échapper à deux hamzas",
+    "ashyâ' est un diptote (al-Mâ'ida 5:101)",
+    "l'avis le plus juste : shay'â' inversé",
+    "la balance supprime le lâm supprimé"
+   ],
+   "diagram": {
+    "caption": "Trois avis sur ashyâ' (p. 2)",
+    "labels": {
+     "Scholar": "Savant",
+     "Measure": "Mesure",
+     "Origin": "Origine",
+     "al-Khalīl and Sībawayh": "al-Khalîl et Sîbawayh",
+     "al-Kisāʾī": "al-Kisâ'î",
+     "al-Farrāʾ": "al-Farrâ'",
+     "shayʾāʾ, turned about": "shay'â', inversé",
+     "plural of shayʾ": "pluriel de shay'",
+     "ashyiʾāʾ, afʿilāʾ": "ashyi'â', af'ilâ'"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Expliquez la mesure d'al-Khalîl pour jâ'in.",
+     "answer": "Fâli' : le participe serait jâyi', et le yâ' après l'alif de fâ'il se change en hamza à côté de la hamza du lâm ; pour échapper à deux hamzas, le lâm a été mis avant le 'ayn, ce qui donne jâ'in, comme qâdin."
+    },
+    {
+     "prompt": "Pourquoi le livre préfère-t-il laf'â' pour ashyâ' ?",
+     "answer": "Parce que ashyâ' est un diptote ; comme af'âl, il n'aurait aucune cause de l'être (abnâ'un se décline), mais comme laf'â', de shay'â', c'est son alif du féminin qui le prive du tanwîn."
+    },
+    {
+     "prompt": "Pesez qâdin et expliquez.",
+     "answer": "Fâ'in : le mot a perdu le yâ' de son lâm, et la balance supprime ce que supprime le mot."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Pour quel signe de l'inversion donne-t-on jâ'in ?",
+     "options": [
+      "éviter deux hamzas",
+      "sa rareté",
+      "sa conservation",
+      "la dérivation"
+     ],
+     "explanation": "« Son abandon mènerait à deux hamzas, selon al-Khalîl. »"
+    },
+    {
+     "prompt": "Selon l'avis d'al-Khalîl, la mesure de jâ'in est…",
+     "options": [
+      "fâ'il",
+      "fâli'",
+      "fâ'in",
+      "fa'al"
+     ],
+     "explanation": "Le lâm est mis avant le 'ayn."
+    },
+    {
+     "prompt": "Ashyâ' est…",
+     "options": [
+      "pleinement décliné",
+      "un diptote",
+      "un verbe",
+      "un duel"
+     ],
+     "explanation": "Il ne prend pas le tanwîn : 'an ashyâ'a."
+    },
+    {
+     "prompt": "Selon l'avis le plus juste, ashyâ' est…",
+     "options": [
+      "af'âl",
+      "laf'â'",
+      "af'â'",
+      "fa'lâ' inchangé"
+     ],
+     "explanation": "Shay'â', le lâm étant mis avant le fâ'."
+    },
+    {
+     "prompt": "Qu'ashyâ' soit af'âl est l'avis…",
+     "options": [
+      "d'al-Farrâ'",
+      "d'al-Kisâ'î",
+      "d'al-Khalîl",
+      "de Sîbawayh"
+     ],
+     "explanation": "« Al-Kisâ'î a dit af'âl. »"
+    },
+    {
+     "prompt": "Al-Farrâ' tenait ashyâ' pour…",
+     "options": [
+      "af'â', de af'ilâ'",
+      "laf'â'",
+      "af'âl",
+      "fâli'"
+     ],
+     "explanation": "« Al-Farrâ' a dit af'â', son origine étant af'ilâ'. »"
+    },
+    {
+     "prompt": "La mesure de qâdin est…",
+     "options": [
+      "fâ'il",
+      "fâ'in",
+      "fa'îl",
+      "fâli'"
+     ],
+     "explanation": "La balance supprime le lâm supprimé."
+    }
+   ],
+   "text": [
+    "et par le fait que son abandon mènerait à deux hamzas, selon al-Khalîl, comme dans jâ'in, ou à un diptote sans cause, selon l'avis le plus juste, comme dans ashyâ' : car c'est laf'â'. Al-Kisâ'î a dit af'âl ; al-Farrâ' a dit af'â', son origine étant af'ilâ'. Il en est de même de la suppression : tu dis de qâdin, fâ'in ; à moins qu'on ne le précise dans les deux."
+   ]
+  },
+  "8": {
+   "title": "Le sain et le faible",
+   "body": [
+    "« Ils se divisent en sain et faible » : les schèmes, ceux des noms comme ceux des verbes, d'après leurs lettres radicales. « Le faible est ce qui contient une lettre de faiblesse, et le sain est le contraire. » Les lettres de faiblesse (hurûf al-'illa) sont le wâw, le yâ' et l'alif. Selon cette définition, une racine avec hamza, ou une racine géminée, est donc encore saine : les livres de débutants qui comptent sept sortes (sain, hamzé, géminé et quatre du faible) divisent autrement.",
+    "Le faible est nommé d'après la place de sa lettre faible. Au fâ', c'est le mithâl (« semblable »), comme wa'd (une promesse). Au 'ayn, c'est l'ajwaf, « creux », comme qawl (une parole), appelé aussi « celui de trois » (dhû al-thalâtha), parce que la première personne de son passé a trois lettres : qultu. Au lâm, c'est le manqûs, « diminué », comme ramy (le fait de lancer), appelé aussi « celui de quatre » (dhû al-arba'a), parce que la première personne de son passé en a quatre : ghazawtu, ramaytu.",
+    "Une racine à deux lettres faibles est le lafîf, « enroulé ». Si elles se touchent, au fâ' et au 'ayn ou au 'ayn et au lâm, c'est le lafîf maqrûn, joint, comme yawm (jour) et tayy (le pliage). Si elles sont le fâ' et le lâm, avec un 'ayn sain entre les deux, c'est le lafîf mafrûq, séparé, comme wahy (la révélation).",
+    "Notez que manqûs a un autre sens en nahw : là, c'est un nom terminé en -î, comme al-qâdî. Ici, c'est tout mot dont le lâm est faible. Les chapitres du livre sur la substitution et la modification des lettres faibles (l'i'lâl) auront besoin de tous ces noms."
+   ],
+   "terms": [
+    "une lettre de faiblesse : wâw, yâ' ou alif",
+    "faible au fâ'",
+    "le concave, « creux » : faible au 'ayn",
+    "en sarf : faible au lâm",
+    "à deux lettres radicales faibles : maqrûn (joint) ou mafrûq (séparé)"
+   ],
+   "examples": [
+    "mithâl : wâw au fâ'",
+    "ajwaf : wâw au 'ayn",
+    "manqûs : yâ' au lâm",
+    "lafîf maqrûn : fâ' et 'ayn ; 'ayn et lâm",
+    "lafîf mafrûq : fâ' et lâm"
+   ],
+   "diagram": {
+    "caption": "Le faible, d'après la place de la lettre faible (p. 2)",
+    "labels": {
+     "Weak in": "Faible au",
+     "Name": "Nom",
+     "Example": "Exemple",
+     "fāʾ": "fâ'",
+     "ʿayn": "'ayn",
+     "lām": "lâm",
+     "fāʾ and ʿayn": "fâ' et 'ayn",
+     "ʿayn and lām": "'ayn et lâm",
+     "fāʾ and lām": "fâ' et lâm"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Nommez chaque sorte : wa'd, qawl, ramy, tayy, wahy.",
+     "answer": "Wa'd : mithâl. Qawl : ajwaf. Ramy : manqûs. Tayy : lafîf maqrûn ('ayn et lâm). Wahy : lafîf mafrûq (fâ' et lâm)."
+    },
+    {
+     "prompt": "Pourquoi l'ajwaf est-il appelé « celui de trois » ?",
+     "answer": "Parce que la première personne de son passé a trois lettres, comme qultu."
+    },
+    {
+     "prompt": "Une racine avec hamza est-elle saine ou faible dans ce livre ? Pourquoi ?",
+     "answer": "Saine : le livre définit le faible comme ce qui contient une lettre de faiblesse (wâw, yâ', alif), et la hamza n'en est pas une."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Le faible (mu'tall) est…",
+     "options": [
+      "ce dont la racine contient une lettre de faiblesse",
+      "ce qui contient une hamza",
+      "ce qui contient une lettre redoublée",
+      "ce qui est fixe"
+     ],
+     "explanation": "« Ce qui contient une lettre de faiblesse. »"
+    },
+    {
+     "prompt": "Une racine faible au fâ' s'appelle…",
+     "options": [
+      "ajwaf",
+      "mithâl",
+      "manqûs",
+      "lafîf"
+     ],
+     "explanation": "Faible au fâ' : mithâl."
+    },
+    {
+     "prompt": "L'ajwaf s'appelle aussi…",
+     "options": [
+      "celui de quatre",
+      "celui de trois",
+      "le joint",
+      "le séparé"
+     ],
+     "explanation": "Son passé à la première personne a trois lettres : qultu."
+    },
+    {
+     "prompt": "Ramy est…",
+     "options": [
+      "mithâl",
+      "ajwaf",
+      "manqûs",
+      "lafîf mafrûq"
+     ],
+     "explanation": "Yâ' au lâm : manqûs."
+    },
+    {
+     "prompt": "Wahy est…",
+     "options": [
+      "lafîf maqrûn",
+      "lafîf mafrûq",
+      "ajwaf",
+      "sain"
+     ],
+     "explanation": "Faible au fâ' et au lâm, séparés par le hâ' [ح]."
+    },
+    {
+     "prompt": "Yawm est…",
+     "options": [
+      "lafîf maqrûn",
+      "lafîf mafrûq",
+      "mithâl seulement",
+      "sain"
+     ],
+     "explanation": "Faible au fâ' et au 'ayn, côte à côte."
+    },
+    {
+     "prompt": "Dans ce livre, une racine avec hamza est…",
+     "options": [
+      "faible",
+      "saine",
+      "lafîf",
+      "manqûs"
+     ],
+     "explanation": "Seuls le wâw, le yâ' et l'alif rendent une racine faible."
+    }
+   ],
+   "text": [
+    "Ils se divisent en sain et faible. Le faible est ce qui contient une lettre de faiblesse, et le sain est le contraire. Le faible au fâ' est mithâl ; au 'ayn, ajwaf et « celui de trois » ; au lâm, manqûs et « celui de quatre » ; au fâ' et au 'ayn, ou au 'ayn et au lâm, lafîf maqrûn ; et au fâ' et au lâm, lafîf mafrûq."
+   ]
+  },
+  "9": {
+   "title": "Les dix schèmes du nom trilitère",
+   "body": [
+    "Voici maintenant les schèmes eux-mêmes. « Le nom trilitère nu a dix schèmes, bien que la division en demande douze. » La division est simple : le fâ' peut avoir fatha, kasra ou damma, et le 'ayn fatha, kasra, damma ou sukûn ; trois fois quatre font douze. Le lâm n'est pas compté, puisque sa voyelle est la voyelle de l'i'râb. Nu (mujarrad) veut dire sans lettre ajoutée.",
+    "Deux des douze « sont tombés comme lourds » : fi'ul, une kasra suivie d'une damma, et fu'il, une damma suivie d'une kasra. L'arabe ne passe pas directement de l'une de ces voyelles à l'autre dans les deux premières lettres d'un mot. Le livre répond d'un coup à deux objections. Al-du'il (un petit animal, et le nom d'une tribu) ressemble à fu'il, mais il « a été tenu pour transféré », un nom fait du verbe passif du'ila. Al-hibuk, lu par certains dans al-Dhâriyât 51:7, ressemble à fi'ul, mais « s'il est établi », il vient de deux dialectes mêlés : la kasra de hibik sur la première lettre et la damma de hubuk sur la deuxième.",
+    "Les dix qui restent sont nommés chacun par un mot : fals (une pièce de cuivre), faras (un cheval), katif (une épaule), 'adud (le haut du bras) ; hibr (l'encre), 'inab (le raisin), ibil (des chameaux) ; qufl (un cadenas), surad (la pie-grièche), 'unuq (un cou). L'ordre suit le fâ' : quatre avec fatha, trois avec kasra, trois avec damma.",
+    "Ces mots-exemples sont les noms qu'emploie la madrasa : « le schème de katif » veut dire fa'il ; « le schème de 'unuq » veut dire fu'ul. Apprenez-les dans l'ordre du livre, car la leçon suivante change certains d'entre eux en d'autres."
+   ],
+   "terms": [
+    "nu : avec les seules lettres radicales",
+    "la division : ici, les douze combinaisons de voyelles",
+    "le fait d'être trouvé lourd",
+    "transféré : un mot passé d'une sorte à une autre, comme un verbe devenu nom",
+    "le mélange de deux dialectes dans un même mot"
+   ],
+   "examples": [
+    "le fâ' avec fatha",
+    "le fâ' avec kasra",
+    "le fâ' avec damma"
+   ],
+   "diagram": {
+    "caption": "Les dix schèmes du nom trilitère nu (p. 2)",
+    "labels": {
+     "Fāʾ": "Fâ'",
+     "ʿayn: sukūn": "'ayn : sukûn",
+     "fatḥa": "fatha",
+     "kasra": "kasra",
+     "ḍamma": "damma"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Pourquoi la division donne-t-elle douze, et quels sont les deux qui tombent ?",
+     "answer": "Le fâ' a trois voyelles possibles et le 'ayn quatre possibilités (trois voyelles et le sukûn) : douze. Fi'ul et fu'il tombent comme lourds, puisqu'ils passent de la kasra à la damma ou de la damma à la kasra."
+    },
+    {
+     "prompt": "Donnez la mesure de chacun : 'inab, surad, katif, qufl.",
+     "answer": "'Inab : fi'al. Surad : fu'al. Katif : fa'il. Qufl : fu'l."
+    },
+    {
+     "prompt": "Comment le livre répond-il à l'objection tirée de al-du'il ?",
+     "answer": "Il ressemble à fu'il, mais on le tient pour transféré : un nom fait du verbe passif ; il ne prouve donc pas que le nom ait le schème fu'il."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Le nom trilitère nu a…",
+     "options": [
+      "douze schèmes",
+      "dix schèmes",
+      "six schèmes",
+      "cinq schèmes"
+     ],
+     "explanation": "« Dix schèmes, bien que la division en demande douze. »"
+    },
+    {
+     "prompt": "Quels sont les deux schèmes tombés comme lourds ?",
+     "options": [
+      "fi'ul et fu'il",
+      "fa'il et fa'ul",
+      "fi'il et fu'ul",
+      "fa'l et fi'l"
+     ],
+     "explanation": "Passer de la kasra à la damma, ou de la damma à la kasra, est lourd."
+    },
+    {
+     "prompt": "Le schème de 'unuq est…",
+     "options": [
+      "fu'l",
+      "fu'ul",
+      "fu'al",
+      "fa'ul"
+     ],
+     "explanation": "'Unuq : damma, damma."
+    },
+    {
+     "prompt": "Le schème de surad est…",
+     "options": [
+      "fu'al",
+      "fi'al",
+      "fa'al",
+      "fu'ul"
+     ],
+     "explanation": "Damma puis fatha."
+    },
+    {
+     "prompt": "Al-du'il s'explique comme…",
+     "options": [
+      "un mélange de dialectes",
+      "transféré du verbe passif",
+      "un mot étranger",
+      "une faute"
+     ],
+     "explanation": "« Al-du'il a été tenu pour transféré. »"
+    },
+    {
+     "prompt": "Al-hibuk, s'il est établi, s'explique comme…",
+     "options": [
+      "transféré d'un verbe",
+      "deux dialectes mêlés dans les deux lettres du mot",
+      "un pluriel",
+      "un diminutif"
+     ],
+     "explanation": "La kasra de hibik et la damma de hubuk."
+    },
+    {
+     "prompt": "Pourquoi le lâm n'est-il pas compté dans la division ?",
+     "options": [
+      "sa voyelle est la voyelle de l'i'râb",
+      "il a toujours un sukûn",
+      "il est ajouté",
+      "il est faible"
+     ],
+     "explanation": "La voyelle de la dernière lettre change avec le régissant."
+    }
+   ],
+   "text": [
+    "Le nom trilitère nu a dix schèmes, bien que la division en demande douze : fi'ul et fu'il en sont tombés comme lourds ; al-du'il a été tenu pour transféré, et al-hibuk, s'il est établi, vient de deux dialectes mêlés dans les deux lettres du mot. Ce sont : fals, faras, katif, 'adud, hibr, 'inab, ibil, qufl, surad et 'unuq."
+   ]
+  },
+  "10": {
+   "title": "Des schèmes changés en d'autres",
+   "body": [
+    "« Certains sont parfois changés en d'autres » : un mot d'un schème peut se dire sur un autre, sans devenir un autre mot. Le livre donne les cas permis, chacun par son mot-exemple.",
+    "Fa'il dont la deuxième lettre est une lettre gutturale (harf halq : hamza, hâ' [ه], 'ayn, hâ' [ح], ghayn, khâ') peut se dire de quatre façons : fakhidh (la cuisse) est aussi fakhdh, fikhdh et fikhidh. La voyelle de la lettre gutturale peut tomber, ou passer à la première lettre, ou la première lettre peut la suivre. « Et le verbe aussi, comme shahida » : un verbe de même figure a les trois mêmes variantes. Sans lettre gutturale, un mot comme katif peut se dire kitf et katf, mais non kitif, avec deux kasras.",
+    "De deux voyelles à la suite, la seconde peut tomber : un mot comme 'adud peut se dire 'add, et un mot comme 'unuq, 'unq. Un mot comme ibil peut se dire ibl, et il en est de même de biliz ; « ils n'ont pas de troisième » : ibil et biliz sont les seuls noms sur le schème fi'il, le troisième schème avec kasra.",
+    "Un cas va dans l'autre sens : « un mot comme qufl peut se dire quful, selon un avis, parce que 'usur et yusur se rencontrent ». Certains permettent que le sukûn prenne la voyelle du fâ', et invoquent 'usr et yusr (la difficulté et l'aisance), qu'on lit aussi 'usur et yusur. « Selon un avis » : tous n'acceptent pas que ce soit une règle, plutôt que quelques mots entendus."
+   ],
+   "terms": [
+    "une lettre gutturale : hamza, hâ' [ه], 'ayn, hâ' [ح], ghayn, khâ'",
+    "l'allègement : la chute d'une voyelle",
+    "faire suivre une voyelle par une autre semblable, comme fikhidh",
+    "« ils n'ont pas de troisième » : seulement deux mots de ce schème"
+   ],
+   "examples": [
+    "fa'il avec une lettre gutturale : quatre façons",
+    "fa'il sans lettre gutturale : trois façons",
+    "la seconde voyelle tombe",
+    "fi'il : seulement ibil et biliz",
+    "selon un avis, comme 'usr et 'usur"
+   ],
+   "diagram": {
+    "caption": "Des schèmes changés en d'autres (p. 2)",
+    "labels": {
+     "Pattern": "Schème",
+     "Word": "Mot",
+     "May be said": "Peut se dire",
+     "faʿil, throat letter": "fa'il, lettre gutturale",
+     "faʿil": "fa'il",
+     "faʿul": "fa'ul",
+     "fuʿul": "fu'ul",
+     "fiʿil": "fi'il",
+     "fuʿl": "fu'l",
+     "قُفُلٌ (on one view)": "قُفُلٌ (selon un avis)"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "De combien de façons peut-on dire fakhidh, et pourquoi plus que katif ?",
+     "answer": "De quatre : fakhidh, fakhdh, fikhdh, fikhidh. Sa deuxième lettre est une lettre gutturale, ce qui permet la quatrième façon, la première lettre suivant la kasra de la deuxième ; katif, qui n'en a pas, en a trois."
+    },
+    {
+     "prompt": "Que dit « ils n'ont pas de troisième » du schème fi'il ?",
+     "answer": "Que seuls deux noms l'ont : ibil et biliz."
+    },
+    {
+     "prompt": "Pourquoi le livre ajoute-t-il « selon un avis » à quful ?",
+     "answer": "Parce que seuls certains grammairiens permettent de donner une voyelle au sukûn de fu'l, en s'appuyant sur 'usr et 'usur, yusr et yusur ; d'autres y voient quelques mots entendus, non une règle."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Fakhidh peut aussi se dire…",
+     "options": [
+      "fakhdh, fikhdh et fikhidh",
+      "seulement fakhdh",
+      "fukhudh",
+      "fikhadh"
+     ],
+     "explanation": "Avec une gutturale en deuxième lettre, fa'il a quatre façons."
+    },
+    {
+     "prompt": "Laquelle est une lettre gutturale ?",
+     "options": [
+      "'ayn",
+      "bâ'",
+      "lâm",
+      "mîm"
+     ],
+     "explanation": "Hamza, hâ' [ه], 'ayn, hâ' [ح], ghayn et khâ' sont les lettres gutturales."
+    },
+    {
+     "prompt": "Katif peut aussi se dire…",
+     "options": [
+      "kitf et katf",
+      "kitif",
+      "kutf",
+      "katuf"
+     ],
+     "explanation": "Sans lettre gutturale : kitf et katf."
+    },
+    {
+     "prompt": "'Adud peut aussi se dire…",
+     "options": [
+      "'add",
+      "'idd",
+      "'udud",
+      "'adad"
+     ],
+     "explanation": "La seconde voyelle tombe."
+    },
+    {
+     "prompt": "Les noms sur le schème fi'il sont…",
+     "options": [
+      "nombreux",
+      "seulement ibil et biliz",
+      "seulement ibil",
+      "inexistants"
+     ],
+     "explanation": "« Ils n'ont pas de troisième. »"
+    },
+    {
+     "prompt": "Quful pour qufl est permis…",
+     "options": [
+      "par tous",
+      "selon un avis, parce que 'usur et yusur se rencontrent",
+      "jamais",
+      "seulement en vers"
+     ],
+     "explanation": "« Selon un avis ; parce que 'usur et yusur se rencontrent. »"
+    },
+    {
+     "prompt": "« Et le verbe aussi, comme shahida » veut dire que…",
+     "options": [
+      "shahida a les mêmes variantes que fakhidh",
+      "shahida est un nom",
+      "les verbes n'ont pas de variantes",
+      "shahida est fi'il"
+     ],
+     "explanation": "Un verbe de figure fa'il avec une lettre gutturale a les trois mêmes variantes."
+    }
+   ],
+   "text": [
+    "Certains sont parfois changés en d'autres. Fa'il dont la deuxième lettre est une lettre gutturale, comme fakhidh, peut se dire fakhdh, fikhdh et fikhidh, et le verbe aussi, comme shahida. Un mot comme katif peut se dire kitf et katf ; un mot comme 'adud, 'add ; un mot comme 'unuq, 'unq ; des mots comme ibil et biliz, ibl et bilz, et ils n'ont pas de troisième ; et un mot comme qufl peut se dire quful, selon un avis, parce que 'usur et yusur se rencontrent."
+   ]
+  },
+  "11": {
+   "title": "Le nom quadrilitère",
+   "body": [
+    "« Le nom quadrilitère nu en a cinq » : ja'far (un ruisseau, et un nom), fa'lal ; zibrij (la parure), fi'lil ; burthun (une griffe), fu'lul ; dirham (une pièce d'argent), fi'lal ; et qimatr (un étui à livres), fi'all. Quatre d'entre eux ont un sukûn sur la deuxième lettre ; qimatr l'a sur la troisième, après deux lettres voyellées, et sa mesure fi'all écrit les deux lâm comme une seule lettre redoublée.",
+    "« Et al-Akhfash a ajouté les mots comme jukhdab » : fu'lal, avec damma puis fatha. Sîbawayh ne l'a pas compté ; al-Akhfash a pris des mots comme jukhdab (une grande sauterelle) pour preuve d'un sixième schème. Le livre donne son avis sans trancher.",
+    "Puis une objection. Des mots comme janadil (des pierres) et 'ulabit ressemblent à deux schèmes de plus, fa'alil et fu'alil. Mais « la suite des voyelles les a fait tenir pour du genre de janâdil et 'ulâbit ». Un mot nu n'a pas quatre lettres voyellées à la suite : avec sa finale d'i'râb, janadil en aurait quatre. On le tient donc pour abrégé de janâdil [جَنَادِلُ], un schème plus long avec un alif, et 'ulabit pour abrégé de 'ulâbit, et ce ne sont pas des schèmes du nom nu.",
+    "C'est la manière du livre en miniature : un compte, un avis qui y ajoute, et une exception apparente expliquée par une règle générale. Ici la règle est que l'arabe évite quatre lettres voyellées ensemble dans un même mot ; vous la retrouverez dans le verbe."
+   ],
+   "terms": [
+    "de quatre lettres radicales",
+    "une suite de voyelles : quatre lettres voyellées à la suite, qu'un mot évite",
+    "al-Akhfash al-Awsat, un grammairien de Bassora après Sîbawayh"
+   ],
+   "examples": [
+    "les cinq schèmes",
+    "un sixième, fu'lal, ajouté par al-Akhfash",
+    "janadil [جَنَدِلٌ], tenu pour abrégé de janâdil [جَنَادِلُ]"
+   ],
+   "diagram": {
+    "caption": "Le nom quadrilitère nu (p. 2–3)",
+    "labels": {
+     "Word": "Mot",
+     "Measure": "Mesure",
+     "Meaning": "Sens",
+     "a stream; a name": "un ruisseau ; un nom",
+     "finery": "la parure",
+     "a claw": "une griffe",
+     "a silver coin": "une pièce d'argent",
+     "a case for books": "un étui à livres",
+     "al-Akhfash's addition": "l'ajout d'al-Akhfash"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Donnez les mesures de zibrij, dirham et qimatr.",
+     "answer": "Zibrij : fi'lil. Dirham : fi'lal. Qimatr : fi'all."
+    },
+    {
+     "prompt": "Pourquoi janadil et 'ulabit ne sont-ils pas comptés comme des schèmes du nom nu ?",
+     "answer": "Parce qu'avec eux quatre lettres voyellées se suivraient, ce qu'un mot nu n'a pas ; on les tient donc pour abrégés de janâdil et 'ulâbit."
+    },
+    {
+     "prompt": "Qu'a ajouté al-Akhfash, et quelle en est la mesure ?",
+     "answer": "Le schème de jukhdab, fu'lal."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Le nom quadrilitère nu a…",
+     "options": [
+      "cinq schèmes",
+      "quatre schèmes",
+      "dix schèmes",
+      "six schèmes selon tous"
+     ],
+     "explanation": "« Le nom quadrilitère nu en a cinq. »"
+    },
+    {
+     "prompt": "La mesure de burthun est…",
+     "options": [
+      "fu'lul",
+      "fa'lal",
+      "fi'lil",
+      "fu'lal"
+     ],
+     "explanation": "Damma sur le fâ' et sur le premier lâm."
+    },
+    {
+     "prompt": "La mesure de qimatr est…",
+     "options": [
+      "fi'lal",
+      "fi'all",
+      "fa'lal",
+      "fi'lil"
+     ],
+     "explanation": "Kasra, fatha, puis sukûn sur le premier lâm."
+    },
+    {
+     "prompt": "Qui a ajouté le schème de jukhdab ?",
+     "options": [
+      "Sîbawayh",
+      "al-Akhfash",
+      "al-Farrâ'",
+      "al-Kisâ'î"
+     ],
+     "explanation": "« Et al-Akhfash a ajouté les mots comme jukhdab. »"
+    },
+    {
+     "prompt": "La mesure de jukhdab est…",
+     "options": [
+      "fu'lul",
+      "fu'lal",
+      "fa'lal",
+      "fi'lal"
+     ],
+     "explanation": "Damma, puis fatha sur le premier lâm."
+    },
+    {
+     "prompt": "Janadil [جَنَدِلٌ] est tenu pour du genre de…",
+     "options": [
+      "janâdil [جَنَادِلُ]",
+      "jandal [جَنْدَلٌ]",
+      "jundul [جُنْدُلٌ]",
+      "jadâwil [جَدَاوِلُ]"
+     ],
+     "explanation": "La suite des voyelles l'a fait tenir pour abrégé de janâdil."
+    },
+    {
+     "prompt": "Pourquoi janadil n'est-il pas un schème nu ?",
+     "options": [
+      "quatre lettres voyellées se suivraient",
+      "il est étranger",
+      "c'est un verbe",
+      "c'est un pluriel"
+     ],
+     "explanation": "Un mot nu évite quatre lettres voyellées à la suite."
+    }
+   ],
+   "text": [
+    "Le nom quadrilitère nu en a cinq : ja'far, zibrij, burthun, dirham et qimatr ; et al-Akhfash a ajouté les mots comme jukhdab. Quant aux mots comme janadil et 'ulabit, la suite des voyelles les a fait tenir pour du genre de janâdil et 'ulâbit."
+   ]
+  },
+  "12": {
+   "title": "Le nom quinquilitère et le nom augmenté",
+   "body": [
+    "« Le nom quinquilitère nu en a quatre » : safarjal (un coing), fa'allal ; qirta'b (un bout de rien, comme dans « il n'en a pas un bout »), fi'lall ; jahmarish (une vieille femme), fa'lalil ; et qudha'mil, fu'allil. Chacun se pèse avec un deuxième et un troisième lâm, comme l'a montré la première leçon sur la balance.",
+    "Puis le nom augmenté : « l'augmenté a de nombreux schèmes ». Le livre ne les énumère pas. Les lettres ajoutées peuvent se tenir avant, entre et après les lettres radicales des noms trilitères et quadrilitères, et les schèmes se comptent par centaines ; les chapitres du livre les enseignent là où est leur place : le nom verbal, le pluriel, le diminutif et les autres.",
+    "Seul le nom quinquilitère est assez court pour être énuméré : « dans le quinquilitère ne sont venus que 'adrafût, khaza'bîl, qirtabûs, qaba'tharâ et khandarîs », chacun avec une seule lettre ajoutée. 'Adrafût (un lézard mâle) est fa'lalûl ; khaza'bîl (des paroles vaines) est fa'allîl ; qirtabûs est fi'lalûl ; qaba'tharâ (un grand chameau) est fa'allalâ ; khandarîs (un vin vieux) est fa'lalîl. La lettre ajoutée est toujours une voyelle longue, avant la dernière lettre ou après elle.",
+    "« Selon la plupart » : certains ajoutent un mot ou deux. Ce que le livre veut montrer en les énumérant, c'est qu'une racine de cinq lettres prend rarement une lettre ajoutée : elle est déjà la plus longue racine qu'un nom puisse avoir."
+   ],
+   "terms": [
+    "de cinq lettres radicales",
+    "l'augmenté : avec une ou plusieurs lettres ajoutées",
+    "selon la plupart (des grammairiens)"
+   ],
+   "examples": [
+    "les quatre schèmes nus",
+    "les cinq schèmes augmentés"
+   ],
+   "diagram": {
+    "caption": "Le nom quinquilitère (p. 3)",
+    "labels": {
+     "Word": "Mot",
+     "Measure": "Mesure",
+     "Kind": "Sorte",
+     "bare": "nu",
+     "augmented": "augmenté"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Pesez jahmarish et khandarîs.",
+     "answer": "Jahmarish : fa'lalil. Khandarîs : fa'lalîl, avec un yâ' ajouté avant la dernière lettre."
+    },
+    {
+     "prompt": "Pourquoi le livre n'énumère-t-il pas les schèmes du nom augmenté en général ?",
+     "answer": "Parce qu'ils sont très nombreux ; ils sont enseignés dans les chapitres où est leur place (le nom verbal, le pluriel, le diminutif et ainsi de suite). Seuls ceux du nom quinquilitère augmenté sont assez peu nombreux pour être énumérés."
+    },
+    {
+     "prompt": "Quelle est la lettre ajoutée dans chacun des mots quinquilitères augmentés ?",
+     "answer": "Une voyelle longue : le wâw de 'adrafût et qirtabûs, le yâ' de khaza'bîl et khandarîs, l'alif final de qaba'tharâ."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Le nom quinquilitère nu a…",
+     "options": [
+      "quatre schèmes",
+      "cinq schèmes",
+      "dix schèmes",
+      "de nombreux schèmes"
+     ],
+     "explanation": "« Le nom quinquilitère nu en a quatre. »"
+    },
+    {
+     "prompt": "La mesure de safarjal est…",
+     "options": [
+      "fa'allal",
+      "fa'lalal",
+      "fi'lall",
+      "fu'allil"
+     ],
+     "explanation": "Cinq lettres radicales : un deuxième et un troisième lâm."
+    },
+    {
+     "prompt": "La mesure de qudha'mil est…",
+     "options": [
+      "fu'allil",
+      "fa'allal",
+      "fi'lall",
+      "fa'lalil"
+     ],
+     "explanation": "Damma, fatha, sukûn, kasra."
+    },
+    {
+     "prompt": "Le nom augmenté, en général, a…",
+     "options": [
+      "quatre schèmes",
+      "de nombreux schèmes",
+      "aucun schème",
+      "cinq schèmes"
+     ],
+     "explanation": "« L'augmenté a de nombreux schèmes. »"
+    },
+    {
+     "prompt": "Lequel est un nom quinquilitère augmenté ?",
+     "options": [
+      "safarjal",
+      "khandarîs",
+      "jahmarish",
+      "qirta'b"
+     ],
+     "explanation": "Khandarîs a un yâ' ajouté : fa'lalîl."
+    },
+    {
+     "prompt": "La mesure de qaba'tharâ est…",
+     "options": [
+      "fa'allalâ",
+      "fa'lalâ",
+      "fu'allalâ",
+      "fa'lalîl"
+     ],
+     "explanation": "Cinq lettres radicales et un alif final ajouté."
+    },
+    {
+     "prompt": "« Selon la plupart » veut dire que…",
+     "options": [
+      "certains ajoutent d'autres mots à la liste",
+      "tous s'accordent sur la liste",
+      "la liste est fausse",
+      "ces mots sont des verbes"
+     ],
+     "explanation": "La plupart en comptent cinq ; certains en ajoutent."
+    }
+   ],
+   "text": [
+    "Le nom quinquilitère nu en a quatre : safarjal, qirta'b, jahmarish et qudha'mil. Le nom augmenté a de nombreux schèmes, et dans le quinquilitère ne sont venus que 'adrafût, khaza'bîl, qirtabûs, qaba'tharâ et khandarîs, selon la plupart."
+   ]
+  },
+  "13": {
+   "title": "Les situations des schèmes : le plan du livre",
+   "body": [
+    "La définition parlait des « situations des schèmes » ; le livre les nomme maintenant, et la liste est le plan de tout ce qui suit. Il les range d'après la raison pour laquelle elles arrivent. Certaines sont « pour un besoin » : un sens ou une circonstance qui demande sa propre forme. Le passé, le présent et l'impératif sont nécessaires pour le temps et l'ordre ; les participes actif et passif, l'adjectif assimilé (al-sifa al-mushabbaha), l'élatif af'al et le nom verbal, pour l'agent, celui qui subit l'acte, la qualité, la comparaison et l'acte lui-même ; puis viennent les noms de temps et de lieu et le nom d'instrument ; le diminutif, l'adjectif de relation et le pluriel.",
+    "Trois de ces besoins tiennent à la parole elle-même : la rencontre de deux lettres quiescentes (iltiqâ' al-sâkinayn), que la parole ne peut pas prononcer et doit défaire ; le début (al-ibtidâ'), puisqu'on ne peut pas commencer par une lettre quiescente ; et la pause (al-waqf), la figure que prend un mot à la fin d'un énoncé.",
+    "D'autres sont « pour élargir la parole » (al-tawassu') : plus de façons de dire les choses, comme le nom à alif bref et le nom à alif long (al-maqsûr wa-l-mamdûd) et le mot à lettres ajoutées (dhû al-ziyâda). Une seule est « pour la ressemblance » (al-mujânasa) : l'imâla, qui penche le son du â vers le î pour l'accorder à un son voisin. Les dernières sont « pour la lourdeur » (al-istithqâl), des changements qui rendent un mot plus léger : l'allègement de la hamza, la substitution (al-ibdâl), la modification des lettres faibles (al-i'lâl), l'assimilation (al-idghâm) et la suppression (al-hadhf).",
+    "Le livre traite ensuite chaque situation dans cet ordre, en commençant aussitôt par la première, le passé. Après la dernière, la suppression, vient la courte introduction à l'écriture que promettait la préface. Sur ce site, les parties encore en préparation sont énumérées sous les mêmes noms."
+   ],
+   "terms": [
+    "le besoin : un sens qui demande sa propre forme",
+    "l'élargissement : donner plus de façons à la parole",
+    "la ressemblance : accorder les sons entre eux",
+    "la lourdeur : un changement fait pour alléger un mot",
+    "la rencontre de deux lettres quiescentes"
+   ],
+   "examples": [
+    "les premières situations de besoin : les formes du verbe",
+    "pour élargir la parole",
+    "pour la ressemblance",
+    "pour la lourdeur"
+   ],
+   "diagram": {
+    "caption": "Pourquoi les schèmes changent : les quatre sortes de situations (p. 3)",
+    "labels": {
+     "The states of the patterns": "Les situations des schèmes",
+     "for a need: past … pause": "pour un besoin : passé … pause",
+     "for widening: maqṣūr, mamdūd": "pour élargir : maqsûr, mamdûd",
+     "for likeness: imāla": "pour la ressemblance : imâla",
+     "for heaviness: hamza …": "pour la lourdeur : hamza …"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Nommez les quatre raisons pour lesquelles arrivent les situations des schèmes, avec un exemple pour chacune.",
+     "answer": "Pour un besoin (le passé) ; pour élargir la parole (le nom à alif bref) ; pour la ressemblance (l'imâla) ; pour la lourdeur (l'assimilation)."
+    },
+    {
+     "prompt": "Pourquoi le début et la pause sont-ils comptés parmi les situations « pour un besoin » ?",
+     "answer": "Parce que la parole elle-même les demande : on doit commencer par une lettre voyellée, et un mot doit prendre une certaine figure quand on s'arrête sur lui."
+    },
+    {
+     "prompt": "Dans quelle sorte se range chacun : le diminutif, l'imâla, l'allègement de la hamza, le nom à alif long ?",
+     "answer": "Le diminutif : le besoin. L'imâla : la ressemblance. L'allègement de la hamza : la lourdeur. Le nom à alif long : l'élargissement."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "La liste des situations est…",
+     "options": [
+      "le plan des chapitres du livre",
+      "une liste de fautes",
+      "les sources du livre",
+      "une liste de verbes"
+     ],
+     "explanation": "Le livre traite chaque situation dans l'ordre de cette liste."
+    },
+    {
+     "prompt": "Le diminutif est une situation…",
+     "options": [
+      "pour un besoin",
+      "pour l'élargissement",
+      "pour la ressemblance",
+      "pour la lourdeur"
+     ],
+     "explanation": "Il est dans le premier groupe, avec le pluriel et l'adjectif de relation."
+    },
+    {
+     "prompt": "L'imâla est une situation…",
+     "options": [
+      "pour un besoin",
+      "pour l'élargissement",
+      "pour la ressemblance",
+      "pour la lourdeur"
+     ],
+     "explanation": "« Elles peuvent être pour la ressemblance : l'imâla. »"
+    },
+    {
+     "prompt": "L'assimilation (al-idghâm) est une situation…",
+     "options": [
+      "pour un besoin",
+      "pour l'élargissement",
+      "pour la ressemblance",
+      "pour la lourdeur"
+     ],
+     "explanation": "Avec la hamza, la substitution, l'i'lâl et la suppression : pour la lourdeur."
+    },
+    {
+     "prompt": "Le nom à alif bref et le nom à alif long sont…",
+     "options": [
+      "pour élargir la parole",
+      "pour la lourdeur",
+      "pour un besoin",
+      "pour la ressemblance"
+     ],
+     "explanation": "« Pour élargir la parole : le nom à alif bref, le nom à alif long … »"
+    },
+    {
+     "prompt": "Quelle situation est traitée en premier ?",
+     "options": [
+      "le passé",
+      "la suppression",
+      "l'écriture",
+      "l'imâla"
+     ],
+     "explanation": "Le livre passe aussitôt au passé (al-mâdî)."
+    },
+    {
+     "prompt": "Que vient-il après la dernière situation, la suppression ?",
+     "options": [
+      "l'introduction à l'écriture",
+      "al-Kâfiya",
+      "les sens du verbe",
+      "rien"
+     ],
+     "explanation": "La partie sur l'écriture, promise dans la préface, termine le livre."
+    }
+   ],
+   "text": [
+    "Les situations des schèmes peuvent être pour un besoin : le passé, le présent, l'impératif, le participe actif, le participe passif, l'adjectif assimilé, l'élatif af'al, le nom verbal, les noms de temps et de lieu, l'instrument, le diminutif, l'adjectif de relation, le pluriel, la rencontre de deux lettres quiescentes, le début et la pause. Elles peuvent être pour élargir la parole : le nom à alif bref, le nom à alif long et le mot à lettres ajoutées. Elles peuvent être pour la ressemblance : l'imâla. Et elles peuvent être pour la lourdeur : l'allègement de la hamza, la substitution, la modification des lettres faibles, l'assimilation et la suppression."
+   ]
+  },
+  "14": {
+   "title": "Le passé : les trois schèmes du verbe nu",
+   "body": [
+    "La première situation est le passé (al-mâdî), et le livre commence par ses schèmes. « Le verbe trilitère nu a trois schèmes, fa'ala, fa'ila et fa'ula. » Seul le 'ayn varie : le fâ' a toujours une fatha, et le lâm prend la finale du passé. Les trois sont donc nommés par la voyelle du 'ayn : fatha, kasra, damma.",
+    "Les exemples ne sont pas pris au hasard ; ils viennent par groupes. Fa'ala est donné quatre fois : darabahu et qatalahu, avec un complément d'objet, et jalasa et qa'ada, sans complément. Fa'ila est donné quatre fois aussi : sharibahu et wamiqahu (il l'a aimé), avec un complément, et fariha et wathiqa (il a eu confiance), sans complément. Fa'ula est donné une seule fois, karuma (il a été noble), et sans complément : les exemples enseignent donc par eux-mêmes que fa'ala et fa'ila sont tous deux transitifs et intransitifs, tandis que fa'ula n'est qu'intransitif.",
+    "Ils semblent aussi choisis pour couvrir les voyelles du présent, que le livre traite dans son chapitre suivant. Daraba et jalasa ont la kasra au présent (yadribu, yajlisu), qatala et qa'ada la damma (yaqtulu, yaq'udu) ; shariba et fariha ont la fatha (yashrabu, yafrahu), tandis que wamiqa et wathiqa, dont le fâ' est un wâw faible, appartiennent aux quelques verbes de fa'ila à kasra au présent. Karuma a la damma (yakrumu).",
+    "Notez que le livre ne nomme les schèmes du passé que par la voyelle du 'ayn, non par les six classes (bâb) des livres de débutants (nasara, daraba, fataha, sami'a, karuma, hasiba). Celles-ci joignent le passé au présent ; al-Shâfiya les sépare, et donne au présent son propre chapitre."
+   ],
+   "terms": [
+    "le passé : le verbe d'un acte qui a eu lieu",
+    "le verbe transitif, qui prend un complément d'objet",
+    "le verbe intransitif, qui ne prend pas de complément d'objet",
+    "les trois schèmes du passé nu, d'après la voyelle du 'ayn"
+   ],
+   "examples": [
+    "fa'ala : deux avec un complément, deux sans",
+    "fa'ila : avec un complément, et sans",
+    "fa'ula : jamais avec un complément",
+    "les présents de quatre d'entre eux"
+   ],
+   "diagram": {
+    "caption": "Les exemples du livre pour le passé nu (p. 3)",
+    "labels": {
+     "Pattern": "Schème",
+     "With an object": "Avec un complément",
+     "Without": "Sans",
+     "Present": "Présent",
+     "kasra (weak fāʾ)": "kasra (fâ' faible)"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Donnez le schème de chaque verbe et dites s'il prend un complément d'objet : qa'ada, sharibahu, karuma.",
+     "answer": "Qa'ada : fa'ala, sans complément. Sharibahu : fa'ila, avec un complément (le -hu). Karuma : fa'ula, sans complément, comme l'est toujours fa'ula."
+    },
+    {
+     "prompt": "Qu'enseignent les exemples du livre à propos de fa'ula que le texte ne dit pas en toutes lettres ?",
+     "answer": "Qu'il n'est qu'intransitif : il est donné une seule fois, sans complément, tandis que fa'ala et fa'ila sont donnés chacun avec et sans complément."
+    },
+    {
+     "prompt": "Pourquoi le livre n'emploie-t-il pas ici les six classes ?",
+     "answer": "Parce que les classes associent le passé au présent ; ce chapitre ne porte que sur le passé, et le présent a son propre chapitre."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Le verbe trilitère nu a, au passé…",
+     "options": [
+      "trois schèmes",
+      "six schèmes",
+      "deux schèmes",
+      "quatre schèmes"
+     ],
+     "explanation": "« Fa'ala, fa'ila et fa'ula. »"
+    },
+    {
+     "prompt": "Les trois schèmes du verbe nu au passé diffèrent par la voyelle…",
+     "options": [
+      "du fâ'",
+      "du 'ayn",
+      "du lâm",
+      "de la lettre ajoutée"
+     ],
+     "explanation": "Le fâ' a une fatha dans les trois ; le 'ayn varie."
+    },
+    {
+     "prompt": "Quel schème n'est jamais transitif ?",
+     "options": [
+      "fa'ala",
+      "fa'ila",
+      "fa'ula",
+      "tous le sont"
+     ],
+     "explanation": "Fa'ula est donné une seule fois, sans complément : karuma."
+    },
+    {
+     "prompt": "Jalasa est…",
+     "options": [
+      "fa'ala sans complément",
+      "fa'ala avec un complément",
+      "fa'ila",
+      "fa'ula"
+     ],
+     "explanation": "Donné à côté de qa'ada comme fa'ala sans complément."
+    },
+    {
+     "prompt": "Sharibahu est…",
+     "options": [
+      "fa'ala",
+      "fa'ila avec un complément",
+      "fa'ila sans complément",
+      "fa'ula"
+     ],
+     "explanation": "Shariba, avec le complément -hu."
+    },
+    {
+     "prompt": "Le présent de qatala, d'après le moteur, est…",
+     "options": [
+      "yaqtilu",
+      "yaqtulu",
+      "yaqtalu",
+      "yuqtilu"
+     ],
+     "explanation": "Qatala a la damma au présent."
+    },
+    {
+     "prompt": "Wamiqa et wathiqa sont…",
+     "options": [
+      "fa'ala",
+      "fa'ila à fâ' faible",
+      "fa'ula",
+      "augmentés"
+     ],
+     "explanation": "Les deux sont fa'ila ; leur fâ' est un wâw."
+    }
+   ],
+   "text": [
+    "Le passé. Le verbe trilitère nu a trois schèmes, fa'ala, fa'ila et fa'ula, comme dans darabahu et qatalahu, jalasa et qa'ada ; sharibahu et wamiqahu, fariha et wathiqa ; et karuma."
+   ]
+  },
+  "15": {
+   "title": "L'ilhâq : les verbes rattachés à dahraja",
+   "body": [
+    "« L'augmenté en a vingt-cinq » : vingt-cinq schèmes du verbe trilitère à lettres ajoutées. Le livre les range par une seule question : la lettre ajoutée est-elle là pour l'ilhâq ou non ? L'ilhâq, le « rattachement », consiste à ajouter une lettre à un mot trilitère pour qu'il prenne la figure exacte d'un mot quadrilitère, ses voyelles et ses sukûn, et se conjugue comme lui. La lettre ajoutée n'apporte aucun sens à elle ; elle donne au mot la place d'un mot plus long.",
+    "Le premier groupe est « rattaché à dahraja », le verbe quadrilitère nu fa'lala : shamlala (il s'est hâté), hawqala (il est devenu vieux et faible), baytara (il a soigné des bêtes), jahwara (il a parlé à voix haute), qalnasa et qalsâ (il a mis un bonnet, qalansuwa). Chacun a quatre lettres avant sa finale, avec la fatha, le sukûn et la fatha de dahraja.",
+    "Ce qui est ajouté diffère d'un mot à l'autre. Shamlala répète son lâm : fa'lala, pesé comme dahraja lui-même, puisqu'une lettre répétée se pèse comme la lettre qu'elle répète (leçon 4). Hawqala ajoute un wâw après le fâ', faw'ala ; baytara un yâ' après le fâ', fay'ala ; jahwara un wâw après le 'ayn, fa'wala ; qalnasa un nûn après le 'ayn, fa'nala ; qalsâ un yâ' à la fin, écrit comme un alif, fa'lâ.",
+    "Leur conjugaison montre qu'ils sont vraiment rattachés : ils prennent le présent et le nom verbal de dahraja, non ceux d'un verbe augmenté ordinaire. Hawqala, par exemple, a le nom verbal hawqala, comme dahraja a dahraja ; les chapitres sur le présent et sur le nom verbal donnent les règles."
+   ],
+   "terms": [
+    "le rattachement : une lettre ajoutée qui donne à un mot la figure d'un mot plus long",
+    "le mot rattaché",
+    "le mot auquel on le rattache, comme dahraja",
+    "le verbe augmenté"
+   ],
+   "examples": [
+    "le modèle : le verbe quadrilitère nu",
+    "le lâm répété",
+    "un wâw après le fâ'",
+    "un yâ' après le fâ'",
+    "un yâ' à la fin"
+   ],
+   "diagram": {
+    "caption": "Les verbes rattachés à dahraja (p. 3)",
+    "labels": {
+     "Verb": "Verbe",
+     "Measure": "Mesure",
+     "Added": "Ajout",
+     "the lām repeated": "le lâm répété",
+     "wāw after the fāʾ": "wâw après le fâ'",
+     "yāʾ after the fāʾ": "yâ' après le fâ'",
+     "wāw after the ʿayn": "wâw après le 'ayn",
+     "nūn after the ʿayn": "nûn après le 'ayn",
+     "yāʾ at the end": "yâ' à la fin"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Qu'est-ce que l'ilhâq ?",
+     "answer": "Ajouter une lettre à un mot pour qu'il prenne la figure exacte d'un mot plus long, ses voyelles et ses sukûn, et se conjugue comme lui ; la lettre ajoutée n'a pas de sens à elle."
+    },
+    {
+     "prompt": "Pesez hawqala, jahwara et qalnasa.",
+     "answer": "Hawqala : faw'ala. Jahwara : fa'wala. Qalnasa : fa'nala."
+    },
+    {
+     "prompt": "Pourquoi shamlala se pèse-t-il fa'lala ?",
+     "answer": "Son second lâm est ajouté et répète la dernière lettre radicale, et une lettre répétée se pèse comme la lettre qu'elle répète : comme le lâm. Jalbaba « il a revêtu quelqu'un d'un jilbâb » le montre mieux encore : fa'lala, et non fa'laba."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Combien de schèmes augmentés du verbe trilitère le livre compte-t-il ?",
+     "options": [
+      "douze",
+      "vingt-cinq",
+      "dix",
+      "six"
+     ],
+     "explanation": "« L'augmenté en a vingt-cinq. »"
+    },
+    {
+     "prompt": "La lettre ajoutée de l'ilhâq…",
+     "options": [
+      "apporte un sens à elle",
+      "donne au mot la figure d'un mot plus long",
+      "est toujours une hamza",
+      "est toujours à la fin"
+     ],
+     "explanation": "L'ilhâq est pour la figure et la conjugaison, non pour un sens."
+    },
+    {
+     "prompt": "Dahraja se pèse…",
+     "options": [
+      "fa'lala",
+      "faw'ala",
+      "tafa'lala",
+      "if'anlala"
+     ],
+     "explanation": "Le verbe quadrilitère nu."
+    },
+    {
+     "prompt": "La mesure de baytara est…",
+     "options": [
+      "fay'ala",
+      "fa'yala",
+      "faw'ala",
+      "fa'lala"
+     ],
+     "explanation": "Un yâ' ajouté après le fâ'."
+    },
+    {
+     "prompt": "La mesure de jahwara est…",
+     "options": [
+      "faw'ala",
+      "fa'wala",
+      "fa'lala",
+      "fa'nala"
+     ],
+     "explanation": "Un wâw ajouté après le 'ayn."
+    },
+    {
+     "prompt": "Dans qalsâ, la lettre ajoutée est…",
+     "options": [
+      "un yâ' à la fin",
+      "un nûn",
+      "un wâw",
+      "une hamza"
+     ],
+     "explanation": "Fa'lâ : le yâ' ajouté s'écrit comme un alif."
+    },
+    {
+     "prompt": "Un verbe rattaché prend le présent et le nom verbal…",
+     "options": [
+      "du mot auquel il est rattaché",
+      "de af'ala",
+      "du verbe trilitère nu",
+      "d'aucun schème fixe"
+     ],
+     "explanation": "Il se conjugue comme dahraja."
+    }
+   ],
+   "text": [
+    "L'augmenté en a vingt-cinq : rattachés à dahraja, comme shamlala, hawqala, baytara, jahwara, qalnasa et qalsâ ;"
+   ]
+  },
+  "16": {
+   "title": "L'ilhâq à tadahraja et à ihranjama",
+   "body": [
+    "Dahraja a ses propres formes augmentées, et des mots leur sont rattachés aussi. Le deuxième groupe est « rattaché à tadahraja », tafa'lala : tajalbaba (il a revêtu un jilbâb), tajawraba (il a mis des chaussettes, jawrab), tashaytana (il a agi comme un diable), tarahwaka (il a marché en se balançant), tamaskana (il est devenu pauvre et humble). Chacun est ta- suivi d'un mot de la figure de dahraja.",
+    "Leurs mesures suivent les lettres ajoutées : tajalbaba, le lâm répété, tafa'lala ; tajawraba, tafaw'ala ; tashaytana, tafay'ala ; tarahwaka, tafa'wala. Tamaskana est inhabituel : il est formé de miskîn, un pauvre, et garde le mîm ajouté de ce mot ; sa mesure est donc tamaf'ala, un mîm avant le fâ'.",
+    "Taghâfala (il a feint de ne pas remarquer) et takallama (il a parlé) suivent dans la même liste. Ils ont eux aussi la figure de tadahraja, ta- puis quatre lettres avec fatha et sukûn aux mêmes places. Mais leurs lettres ajoutées, l'alif de taghâfala et la deuxième lettre radicale redoublée de takallama, sont celles des schèmes ordinaires tafâ'ala et tafa''ala, qui ont des sens à eux ; et l'ilhâq, comme l'a dit la leçon précédente, n'ajoute aucun sens. Ils se tiennent donc ici par leur figure, et sont comptés de nouveau parmi les schèmes non rattachés (leçon suivante).",
+    "Le troisième groupe est « rattaché à ihranjama », if'anlala, une forme augmentée du verbe quadrilitère (il signifie se rassembler en foule) : iq'ansasa (il a reculé), son lâm répété, if'anlala ; et islanqâ (il s'est couché sur le dos), son yâ' ajouté à la fin, if'anlâ. Avec ceux-ci, les verbes rattachés de la liste sont au complet."
+   ],
+   "terms": [
+    "tafa'lala : dahraja avec un tâ' [ت] ajouté",
+    "if'anlala : un verbe quadrilitère avec un alif et un nûn ajoutés",
+    "la mesure de tamaskana, de miskîn"
+   ],
+   "examples": [
+    "rattaché à tadahraja, le lâm répété",
+    "un yâ' après le fâ'",
+    "le mîm de miskîn gardé",
+    "la figure de tadahraja, mais des lettres qui ont un sens",
+    "rattaché à ihranjama"
+   ],
+   "diagram": {
+    "caption": "Les verbes rattachés à tadahraja et à ihranjama (p. 3)",
+    "labels": {
+     "Verb": "Verbe",
+     "Measure": "Mesure",
+     "Joined to": "Rattaché à",
+     "tadaḥraja": "tadahraja",
+     "iḥranjama": "ihranjama"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Pesez tajawraba et tarahwaka.",
+     "answer": "Tajawraba : tafaw'ala. Tarahwaka : tafa'wala."
+    },
+    {
+     "prompt": "Pourquoi la mesure de tamaskana est-elle tamaf'ala ?",
+     "answer": "Parce qu'il est formé de miskîn, dont le mîm est ajouté, et que le verbe garde ce mîm avant le fâ'."
+    },
+    {
+     "prompt": "Pourquoi taghâfala et takallama ne sont-ils pas de l'ilhâq au sens strict, bien qu'ils soient dans cette liste ?",
+     "answer": "Leurs lettres ajoutées sont celles des schèmes tafâ'ala et tafa''ala, qui portent des sens à eux ; la lettre de l'ilhâq n'en ajoute aucun. Ils ne partagent que la figure de tadahraja."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tadahraja se pèse…",
+     "options": [
+      "tafa'lala",
+      "if'anlala",
+      "tafâ'ala",
+      "fa'lala"
+     ],
+     "explanation": "Dahraja avec un tâ' [ت] ajouté."
+    },
+    {
+     "prompt": "La mesure de tajalbaba est…",
+     "options": [
+      "tafa'lala",
+      "tafaw'ala",
+      "tafa''ala",
+      "tafa'laba"
+     ],
+     "explanation": "Le lâm répété se pèse comme lâm."
+    },
+    {
+     "prompt": "La mesure de tashaytana est…",
+     "options": [
+      "tafay'ala",
+      "tafa'yala",
+      "tafa'lala",
+      "tafâ'ala"
+     ],
+     "explanation": "Un yâ' ajouté après le fâ'."
+    },
+    {
+     "prompt": "Tamaskana garde un mîm ajouté venu de…",
+     "options": [
+      "miskîn",
+      "masjid",
+      "maskan",
+      "masâkin"
+     ],
+     "explanation": "Sa mesure est tamaf'ala."
+    },
+    {
+     "prompt": "La mesure de iq'ansasa est…",
+     "options": [
+      "if'anlala",
+      "if'anlasa",
+      "if'alalla",
+      "istaf'ala"
+     ],
+     "explanation": "Rattaché à ihranjama, le lâm répété."
+    },
+    {
+     "prompt": "Islanqâ est rattaché à…",
+     "options": [
+      "dahraja",
+      "tadahraja",
+      "ihranjama",
+      "istakhraja"
+     ],
+     "explanation": "If'anlâ, avec un yâ' ajouté à la fin."
+    },
+    {
+     "prompt": "Taghâfala et takallama ne sont pas de l'ilhâq au sens strict parce que…",
+     "options": [
+      "leurs lettres ajoutées portent un sens",
+      "ils ont quatre lettres radicales",
+      "ce sont des noms",
+      "ils n'ont pas de lettre ajoutée"
+     ],
+     "explanation": "Ce sont les schèmes tafâ'ala et tafa''ala, qui ont des sens."
+    }
+   ],
+   "text": [
+    "rattachés à tadahraja, comme tajalbaba, tajawraba, tashaytana, tarahwaka, tamaskana, taghâfala et takallama ; rattachés à ihranjama, comme iq'ansasa et islanqâ ;"
+   ]
+  },
+  "17": {
+   "title": "Le verbe augmenté non rattaché ; istakâna",
+   "body": [
+    "Le dernier groupe de la liste est « non rattaché » : les schèmes dont les lettres ajoutées apportent un sens (faire faire, faire avec un autre, demander et ainsi de suite, que le livre aborde ensuite). Dix sont nommés ici, chacun par un verbe : akhraja, jarraba, qâtala, intalaqa, iqtadara, istakhraja, ishhâbba [اشْهَابَّ], ishhabba [اشْهَبَّ], ighdawdana et i'lawwata. Avec taghâfala et takallama de la liste précédente, ils font les douze schèmes que l'on enseigne d'ordinaire : trois à une lettre ajoutée, cinq à deux, quatre à trois.",
+    "À une lettre ajoutée : af'ala (akhraja, il a fait sortir), fa''ala (jarraba, il a essayé) et fâ'ala (qâtala, il a combattu). À deux : infa'ala (intalaqa, il est parti), ifta'ala (iqtadara, il a eu le pouvoir), if'alla (ishhabba, il est devenu gris), tafa''ala (takallama) et tafâ'ala (taghâfala). À trois : istaf'ala (istakhraja, il a extrait), if'âlla (ishhâbba, le même, avec un â long), if'aw'ala (ighdawdana, des cheveux : ils ont poussé longs et épais) et if'awwala (i'lawwata, il s'est accroché au cou d'un chameau).",
+    "Huit des douze sont les schèmes numérotés que le moteur de conjugaison de ce site construit à partir d'une racine, et ses formes sont celles du livre : akhraja (forme IV), jarraba (II), qâtala (III), intalaqa (VII), iqtadara (VIII), istakhraja (X), takallama (V) et taghâfala (VI). Les quatre plus rares, les deux des couleurs (if'alla, if'âlla) et les deux à wâw, sont connus ici par l'édition.",
+    "Puis un mot douteux : istakâna (il s'est humilié). « Certains disent que c'est ifta'ala, de al-sukûn, sa voyelle longue est donc irrégulière » : istakana dont la fatha est allongée, contre la règle. « D'autres, istaf'ala, de kâna, sa voyelle longue est donc régulière » : l'alif est alors le 'ayn faible, comme dans les autres verbes istaf'ala d'une racine concave. Le livre donne les deux et dit ce que coûte chacun, comme il l'a fait pour les lettres douteuses de la balance."
+   ],
+   "terms": [
+    "non rattaché : un schème augmenté dont les lettres ajoutées apportent un sens",
+    "irrégulier : contre la règle",
+    "régulier : selon la règle",
+    "la voyelle longue"
+   ],
+   "examples": [
+    "une lettre ajoutée (le moteur : IV, II, III)",
+    "deux lettres ajoutées (le moteur : VII, VIII, V, VI)",
+    "trois lettres ajoutées (le moteur : X)",
+    "ifta'ala de s-k-n (le moteur), et le mot du livre"
+   ],
+   "diagram": {
+    "caption": "Le verbe trilitère augmenté non rattaché (p. 3)",
+    "labels": {
+     "Measure": "Mesure",
+     "Verb": "Verbe",
+     "Added": "Ajout"
+    }
+   },
+   "tasks": [
+    {
+     "prompt": "Donnez la mesure de chacun : qâtala, iqtadara, ishhâbba [اشْهَابَّ], ighdawdana.",
+     "answer": "Qâtala : fâ'ala. Iqtadara : ifta'ala. Ishhâbba : if'âlla [افْعَالَّ]. Ighdawdana : if'aw'ala."
+    },
+    {
+     "prompt": "Rangez selon une, deux et trois lettres ajoutées : istakhraja, jarraba, intalaqa, i'lawwata, akhraja, takallama.",
+     "answer": "Une : jarraba, akhraja. Deux : intalaqa, takallama. Trois : istakhraja, i'lawwata."
+    },
+    {
+     "prompt": "Expliquez les deux avis sur istakâna et ce que coûte chacun.",
+     "answer": "Comme ifta'ala de sukûn (racine s-k-n), le â long est irrégulier, une fatha allongée. Comme istaf'ala de kâna (racine k-w-n), l'alif est le 'ayn faible et il est régulier, comme dans les autres verbes concaves de istaf'ala."
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Les schèmes « non rattachés » sont ceux dont les lettres ajoutées…",
+     "options": [
+      "apportent un sens",
+      "ne donnent qu'une figure",
+      "sont toujours à la fin",
+      "sont des lettres radicales répétées"
+     ],
+     "explanation": "À la différence de l'ilhâq, leurs lettres ajoutées portent des sens."
+    },
+    {
+     "prompt": "La mesure de jarraba est…",
+     "options": [
+      "fa''ala",
+      "fâ'ala",
+      "af'ala",
+      "tafa''ala"
+     ],
+     "explanation": "Le 'ayn redoublé."
+    },
+    {
+     "prompt": "Lequel a deux lettres ajoutées ?",
+     "options": [
+      "akhraja",
+      "intalaqa",
+      "istakhraja",
+      "qâtala"
+     ],
+     "explanation": "Infa'ala : l'alif et le nûn."
+    },
+    {
+     "prompt": "La mesure de ishhabba [اشْهَبَّ] est…",
+     "options": [
+      "if'alla",
+      "if'âlla",
+      "if'aw'ala",
+      "ifta'ala"
+     ],
+     "explanation": "Le lâm redoublé, avec un alif ajouté au début."
+    },
+    {
+     "prompt": "La mesure de i'lawwata est…",
+     "options": [
+      "if'aw'ala",
+      "if'awwala",
+      "if'âlla",
+      "istaf'ala"
+     ],
+     "explanation": "Un wâw redoublé après le 'ayn."
+    },
+    {
+     "prompt": "Si istakâna est ifta'ala de al-sukûn, sa voyelle longue est…",
+     "options": [
+      "régulière",
+      "irrégulière",
+      "une lettre radicale",
+      "une hamza"
+     ],
+     "explanation": "« Sa voyelle longue est donc irrégulière. »"
+    },
+    {
+     "prompt": "Si istakâna est istaf'ala de kâna, son alif est…",
+     "options": [
+      "le 'ayn faible, selon la règle",
+      "ajouté pour l'ilhâq",
+      "irrégulier",
+      "le tâ'"
+     ],
+     "explanation": "« Sa voyelle longue est donc régulière. »"
+    }
+   ],
+   "text": [
+    "et non rattachés, comme akhraja, jarraba, qâtala, intalaqa, iqtadara, istakhraja, ishhâbba, ishhabba, ighdawdana et i'lawwata.",
+    "Istakâna : certains disent que c'est ifta'ala, de al-sukûn, sa voyelle longue est donc irrégulière ; d'autres, istaf'ala, de kâna, sa voyelle longue est donc régulière."
+   ]
+  }
+ }
+}
