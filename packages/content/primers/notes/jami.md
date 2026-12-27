@@ -1026,3 +1026,4 @@ Said in the lessons and not in Jāmī's own text:
 - Jāmī's death some months after the date (18 Muḥarram 898 / 9 November 1492): the usual date, not in the print.
 - p. 280: should the reading be سُكُوتًا مَا ("some silence")? The print has تاما.
 - p. 277: وُسِّطَ or وُسِطَ? See above.
+- p. 163 «بأن يكون ضمير الشأن خبرًا عنه»: so the print, clearly; the sense asks for مُخْبَرًا عنه (what is told about), as in «وتأخير المخبر عنه» after it. Kept as printed (seen again on the scan, 27 December 2026).
