@@ -2,6 +2,7 @@
 import type { Quiz } from "@nahwi/content";
 import { fmt, t } from "../i18n";
 import { gloss } from "../lib/gloss";
+import { optionArabic } from "../lib/option-arabic";
 import { askOf, HEARTS_MAX } from "../lib/progress.js";
 import { CHECKOUT, PADDLE } from "../config/pricing";
 import { ACCOUNTS } from "../config/site";
@@ -101,12 +102,15 @@ const texts = {
           <p class="q-prompt">{item.prompt}</p>
           {item.arabic && <p class="ar q-ar" lang="ar">{item.arabic}</p>}
           <div class="options">
-            {item.options.map((option, i) => (
-              <button type="button" class="option" data-index={i}>
-                <span class="option-key" aria-hidden="true"><span>{letters[i]}</span></span>
-                <span>{option}</span>
-              </button>
-            ))}
+            {item.options.map((option, i) => {
+              const arabic = optionArabic(item, i, locale);
+              return (
+                <button type="button" class="option" data-index={i}>
+                  <span class="option-key" aria-hidden="true"><span>{letters[i]}</span></span>
+                  {arabic ? <span class="option-text"><span>{option}</span> <span class="ar option-ar" lang="ar" dir="rtl">{arabic}</span></span> : <span>{option}</span>}
+                </button>
+              );
+            })}
           </div>
           <div class="feedback" hidden aria-live="polite">
             <p class="verdict" />

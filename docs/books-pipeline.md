@@ -149,7 +149,8 @@ and `sughra.json` (read one lesson of each). Write in English, for an adult begi
   - `tasks`: 3–5 exercises to do in writing, each `{ prompt, arabic?, answer }` with a full model answer (parse a
     sentence, give the iʿrāb, conjugate a verb from the engine's list, find the ʿāmil, sort words into kinds…);
   - `quiz`: **7 questions** and `"ask": 5`, ids `<id>-<n>-1` … `<id>-<n>-7`, 4 options each (3 if only three make
-    sense), the right answer spread over the positions, a one- or two-sentence `explanation`, `terms: []`.
+    sense), the right answer spread over the positions, a one- or two-sentence `explanation`, `terms: []`. Options that
+    differ only in marks (fāʿil, faʿīl) also need `optionsArabic` (`docs/content.md`).
 - Check the file with `check-primer.ts` until it says OK, then write `staging/<id>/READY-lessons`.
 - Also write `staging/<id>/KB.md`: 5–10 lines for the knowledge base — the book's place in each tradition, its
   famous commentaries, anything the encyclopedia page should say — only what you know for certain.

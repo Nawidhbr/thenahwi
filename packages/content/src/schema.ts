@@ -53,8 +53,11 @@ export const LessonDiagram = z
   .refine((d) => (d.type === "tree") === Boolean(d.tree) && (d.type === "grid") === Boolean(d.grid), { message: "a tree diagram needs `tree`, a grid needs `grid`, and only they" });
 export type LessonDiagram = z.infer<typeof LessonDiagram>;
 
-/** An exercise to do in writing (a lesson's `tasks`): the task, any Arabic it is about, and a model answer shown on request. */
-export const LessonTask = z.object({ prompt: z.string().min(5), arabic: z.string().optional(), answer: z.string().min(1) });
+/**
+ * An exercise to do in writing (a lesson's `tasks`): the task, any Arabic it is about (`arabic`, shown with the question, so
+ * never the answer), and a model answer shown on request, with its Arabic (`answerArabic`).
+ */
+export const LessonTask = z.object({ prompt: z.string().min(5), arabic: z.string().optional(), answer: z.string().min(1), answerArabic: z.string().optional() });
 export type LessonTask = z.infer<typeof LessonTask>;
 
 const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "lowercase words joined by hyphens");
@@ -200,11 +203,17 @@ export const Exercise = z.object({
   /** Arabic shown with the prompt, if any. */
   arabic: z.string().optional(),
   options: z.array(z.string().min(1)).min(2).max(7),
+  /**
+   * The options in vocalised Arabic script, in the same order, "" for one that is a plain phrase: for options that read
+   * the same once the site has taken the marks off the Latin letters (fāʿil and faʿīl). Shown after the option on every
+   * page that is not Arabic (apps/web/src/lib/option-arabic.ts); only in the English file, every translation uses it.
+   */
+  optionsArabic: z.array(z.string().regex(/^[^A-Za-zÀ-ɏḀ-ỿ]*$/, "Arabic script only")).optional(),
   /** Index of the correct option. */
   answer: z.number().int().min(0),
   explanation: z.string().min(10),
   terms: z.array(slug).default([]),
-});
+}).refine((q) => !q.optionsArabic || q.optionsArabic.length === q.options.length, { message: "as many entries as `options`", path: ["optionsArabic"] });
 
 export const ExerciseSet = z.object({
   chapter: Chapter,

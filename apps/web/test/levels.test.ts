@@ -97,7 +97,7 @@ describe("the books in preparation", () => {
   });
 });
 
-// A book put on the site in stages (a primer's `soon`, al-Kāfiya since 19 December 2026, the Alfiyya since 20 December):
+// A book put on the site in stages (a primer's `soon`, al-Kāfiya from 19 to 27 December 2026, the Alfiyya since 20 December):
 // its parts still in preparation come after its parts, under ids of their own, and while there are any it offers no exam and no certificate.
 describe("a book in stages", () => {
   it("names its parts in preparation apart from its parts", () => {
@@ -108,7 +108,7 @@ describe("a book in stages", () => {
   });
   it("is unfinished while it has parts in preparation, and only then", () => {
     for (const p of primers()) expect(primerUnfinished(p.id)).toBe(p.soon.length > 0);
-    expect(primerUnfinished("kafiya")).toBe(true);
+    expect(primerUnfinished("kafiya")).toBe(false);
     expect(primerUnfinished("alfiyya")).toBe(true);
     expect(primerUnfinished("shafiya")).toBe(true);
     expect(primerUnfinished("jami")).toBe(true);
