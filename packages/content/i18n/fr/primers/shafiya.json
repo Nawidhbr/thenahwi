@@ -12616,6 +12616,1717 @@
      "explanation": "On n'en fait pas librement de nouveaux."
     }
    ]
+  },
+  "101": {
+   "title": "Deux lettres quiescentes : là où la rencontre est permise",
+   "body": [
+    "L'arabe n'aime pas que deux lettres sans voyelle se suivent. Quand elles se rencontrent, ou bien il supprime la première, ou bien il donne une voyelle à l'une d'elles. Le chapitre commence par les exceptions : les endroits où la rencontre est « excusée » (yughtafar), et où il n'y a rien à faire.",
+    "La première est la pause, « sans condition » : un mot qui se termine par deux consonnes, comme bakr ou qufl, les garde simplement toutes deux sans voyelle quand la voix s'arrête sur lui. La deuxième est une lettre redoublée précédée, dans le même mot, d'une lettre souple (lîn : un wâw ou un yâ' sans voyelle, ou un alif) : khuwayssa, le diminutif de khâssa ; al-dâllîn ; et tumûdda al-thawb, « on tira l'étoffe entre eux », le passif d'un verbe de la racine m-d-d. La langue ne se lève qu'une fois pour les deux moitiés d'une lettre redoublée ; elles comptent donc presque comme une seule lettre voyellée, et la longueur de la lettre souple tient lieu de la voyelle qui manque.",
+    "La troisième, ce sont les mots laissés sans finale parce qu'ils ne se tiennent dans aucune phrase, comme les noms des lettres énoncés un à un : mîm, qâf, 'ayn. Ils n'ont pas d'i'râb, car rien ne les régit ; leur dernière lettre est donc sans voyelle par nature, à la pause comme en liaison. La quatrième est la hamza d'interrogation devant l'article ou devant aymun : âl-hasanu 'indaka ? (al-Hasan est-il chez toi ?). Supprimer la seconde hamza ferait entendre la question comme une affirmation ; on la change donc en alif, et cet alif se tient devant un lâm sans voyelle.",
+    "Deux remarques closent le passage. Dans les serments, lâ hâ llâhi et î llâhi (« oui, par Dieu »), la rencontre est permise, mais non exigée : on peut aussi supprimer la voyelle longue. Et halqatâ al-bitân, « les deux anneaux de la sangle », dit en gardant son alif devant le lâm de l'article, est irrégulier : il vient d'un proverbe pour une affaire devenue grave, « les deux anneaux de la sangle se sont rejoints » ; la règle supprimerait l'alif dans la prononciation."
+   ],
+   "terms": [
+    "la rencontre de deux lettres sans voyelle",
+    "elle est excusée : permise, bien que contraire à la règle générale",
+    "la souplesse : un wâw ou un yâ' sans voyelle, ou un alif",
+    "une lettre fondue dans la suivante, la première moitié d'une lettre redoublée",
+    "la confusion entre deux sens"
+   ],
+   "examples": [
+    "une lettre souple avant une lettre redoublée, dans un même mot",
+    "un wâw avant un dâl redoublé",
+    "des noms de lettres, dans aucune phrase",
+    "la hamza d'interrogation devant l'article",
+    "l'alif gardé : irrégulier"
+   ],
+   "text": [
+    "La rencontre de deux lettres quiescentes : elle est excusée à la pause sans condition ; dans une lettre fondue précédée d'une lettre souple dans un même mot, comme khuwayssa, al-dâllîn et tumûdda al-thawb ; dans des mots comme mîm, qâf et 'ayn, qui sont fixes parce qu'ils ne se tiennent dans aucune construction, à la pause et en liaison ; et dans des cas comme « al-Hasan est-il chez toi ? » et « le serment de Dieu est-il ton serment ? », à cause de la confusion. Dans des cas comme lâ hâ llâhi et î llâhi, elle est possible, et halqatâ al-bitân est irrégulier."
+   ],
+   "tasks": [
+    {
+     "prompt": "Pourquoi l'alif et le premier lâm de al-dâllîn peuvent-ils se tenir ensemble ?",
+     "answer": "L'alif est une lettre souple, et le lâm qui le suit est fondu dans un second lâm au sein du même mot. La langue ne se lève qu'une fois pour la lettre redoublée, et la longueur de l'alif prend la place d'une voyelle."
+    },
+    {
+     "prompt": "Pourquoi, dans la question âl-hasanu 'indaka ?, la hamza de l'article n'est-elle pas simplement supprimée ?",
+     "answer": "Parce que la question s'entendrait alors comme l'affirmation « al-Hasan est chez toi ». La hamza est changée en alif pour distinguer les deux."
+    },
+    {
+     "prompt": "Nommez les quatre endroits où la rencontre est excusée.",
+     "answer": "La pause ; une lettre redoublée après une lettre souple dans un même mot ; les mots qui ne se tiennent dans aucune phrase, comme les noms des lettres ; et la hamza d'interrogation devant l'article ou devant aymun."
+    }
+   ],
+   "diagram": {
+    "caption": "Où deux lettres quiescentes peuvent se rencontrer (p. 7)",
+    "labels": {
+     "Place": "Endroit",
+     "Example": "Exemple",
+     "Judgement": "Jugement",
+     "in the pause": "à la pause",
+     "any word ending in two consonants": "tout mot terminé par deux consonnes",
+     "allowed": "permis",
+     "soft letter + doubled letter, one word": "lettre souple + lettre redoublée, un même mot",
+     "words in no sentence": "mots dans aucune phrase",
+     "question hamza + article": "hamza d'interrogation + article",
+     "oaths": "serments",
+     "possible": "possible",
+     "the proverb of the girth": "le proverbe de la sangle",
+     "irregular": "irrégulier"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "À la pause, deux lettres quiescentes à la fin d'un mot sont…",
+     "options": [
+      "jamais permises",
+      "permises seulement après un alif",
+      "permises seulement en vers",
+      "toujours permises"
+     ],
+     "explanation": "« Elle est excusée à la pause sans condition. »"
+    },
+    {
+     "prompt": "Dans khuwayssa, la rencontre est excusée parce que…",
+     "options": [
+      "le mot est un diminutif",
+      "une lettre souple précède une lettre redoublée dans un même mot",
+      "le mot est à la pause",
+      "le sâd est une lettre élevée"
+     ],
+     "explanation": "Le yâ' est souple, et le sâd redoublé le suit dans le même mot."
+    },
+    {
+     "prompt": "Les noms de lettres mîm et qâf se terminent sans voyelle parce qu'ils…",
+     "options": [
+      "ne se tiennent dans aucune phrase, si bien que rien ne les régit",
+      "sont des verbes",
+      "sont toujours à la pause",
+      "sont des mots étrangers"
+     ],
+     "explanation": "« Fixes, faute de construction », à la pause comme en liaison."
+    },
+    {
+     "prompt": "Dans âl-hasanu 'indaka ?, la seconde hamza devient un alif pour que…",
+     "options": [
+      "le mot soit plus facile à écrire",
+      "le lâm reçoive une voyelle",
+      "le mot devienne un diptote",
+      "la question ne soit pas prise pour une affirmation"
+     ],
+     "explanation": "« À cause de la confusion. »"
+    },
+    {
+     "prompt": "Dans le serment î llâhi, la rencontre des deux quiescentes est…",
+     "options": [
+      "exigée",
+      "irrégulière",
+      "possible, non exigée",
+      "fautive"
+     ],
+     "explanation": "Le livre dit « possible » (jâ'iz)."
+    },
+    {
+     "prompt": "Laquelle de ces rencontres de deux quiescentes le livre dit-il irrégulière ?",
+     "options": [
+      "halqatâ al-bitân avec son alif",
+      "al-dâllîn",
+      "khuwayssa",
+      "tumûdda al-thawb"
+     ],
+     "explanation": "L'alif s'y tient devant une lettre d'un autre mot, ce qui n'est pas excusé."
+    },
+    {
+     "prompt": "Une « lettre souple » (lîn) est…",
+     "options": [
+      "une hamza",
+      "toute lettre qui porte une kasra",
+      "un wâw ou un yâ' sans voyelle, ou un alif",
+      "une lettre gutturale"
+     ],
+     "explanation": "Sa longueur peut tenir lieu de voyelle."
+    }
+   ]
+  },
+  "102": {
+   "title": "Une voyelle longue en premier : elle est supprimée",
+   "body": [
+    "Hors des endroits excusés, quelque chose doit céder. Si la première des deux est une voyelle longue (madda : un alif, ou un wâw ou un yâ' précédé de la voyelle qui lui répond), elle est supprimée. Cette seule règle explique bien des formes que les débutants apprennent par cœur. Khaf (crains !), qul (dis !) et bi' (vends !) ont perdu l'alif, le wâw et le yâ' de leurs racines concaves, parce que la dernière lettre de l'impératif n'a pas de voyelle.",
+    "Il en va de même à la fin d'un verbe faible. Dans takhshayna, dit à une femme (« tu crains »), l'alif du lâm est tombé devant le yâ' de celle à qui l'on parle ; dans ughzû et irmî, la lettre faible de la racine est tombée devant le pronom ; et dans ughzunna et irminna, c'est le pronom lui-même, wâw ou yâ', qui est tombé devant le nûn d'insistance redoublé, laissant pour trace sa damma ou sa kasra.",
+    "Cela arrive aussi entre deux mots : yakhshâ al-qawmu, yaghzû al-jayshu, yarmî al-gharada. La voyelle longue s'écrit, mais ne s'entend pas, parce que le lâm de l'article qui la suit n'a pas de voyelle.",
+    "Vient alors une question. Dans khafi llâha, le fâ' a reçu une voyelle ; pourquoi donc l'alif de khâfa ne revient-il pas ? Parce que cette voyelle « ne compte pas » : elle n'est là que pour le mot qui se trouve suivre. Il en est de même dans ikhshawu llâha, ainsi que dans ikhshawunna et ikhshayinna, où le wâw et le yâ' n'ont une voyelle qu'à cause du nûn. Dans khâfâ (dit à deux) et khâfanna (avec le nûn d'insistance sur un singulier), la voyelle du fâ' appartient à une lettre devenue partie du verbe ; elle est réelle, et l'alif reste."
+   ],
+   "terms": [
+    "une voyelle longue : un alif, ou un wâw ou un yâ' après sa propre voyelle",
+    "la voyelle d'une lettre",
+    "qui ne compte pas : passagère, sans effet sur la forme",
+    "la suppression d'une lettre"
+   ],
+   "examples": [
+    "le 'ayn faible supprimé devant un lâm quiescent",
+    "le lâm faible supprimé devant le pronom",
+    "le pronom supprimé devant le nûn redoublé",
+    "supprimée dans la prononciation entre deux mots",
+    "une voyelle passagère, et une vraie"
+   ],
+   "text": [
+    "S'il s'agit d'autre chose et que la première des deux est une voyelle longue, elle est supprimée, comme dans khaf, qul, bi', takhshayna, ughzû, irmî, ughzunna, irminna, yakhshâ al-qawmu, yaghzû al-jayshu et yarmî al-gharada. La voyelle, dans des cas comme khafi llâha, ikhshawu llâha, ikhshawunna et ikhshayinna, ne compte pas, à la différence de celle de khâfâ et de khâfanna."
+   ],
+   "tasks": [
+    {
+     "prompt": "Expliquez la perte dans khaf, qul et bi'.",
+     "answer": "Dans chacun, la dernière lettre radicale n'a pas de voyelle, et la lettre qui la précède est une voyelle longue. Deux quiescentes se rencontrent, la première est une voyelle longue, et elle est supprimée."
+    },
+    {
+     "prompt": "Pourquoi l'alif revient-il dans khâfâ, mais non dans khafi llâha ?",
+     "answer": "Dans khâfâ, la voyelle du fâ' appartient au pronom, qui est comme une partie du verbe ; elle compte donc. Dans khafi llâha, la voyelle ne vient que du mot suivant, et elle ne compte pas."
+    },
+    {
+     "prompt": "Qu'est-ce qui a été supprimé dans yaghzû al-jayshu, et où peut-on le voir ?",
+     "answer": "Le wâw est supprimé dans la prononciation devant le lâm sans voyelle de l'article. Il s'écrit toujours."
+    }
+   ],
+   "diagram": {
+    "caption": "Quelle voyelle ramène la voyelle longue ? (p. 7)",
+    "labels": {
+     "Form": "Forme",
+     "The vowel": "La voyelle",
+     "The long vowel": "La voyelle longue",
+     "for the next word": "pour le mot suivant",
+     "stays away": "ne revient pas",
+     "for the nūn of emphasis": "pour le nûn d'insistance",
+     "for the alif of two": "pour l'alif du duel",
+     "is there": "est là",
+     "the verb built on the nūn": "le verbe bâti sur le nûn"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Si la première de deux quiescentes est une voyelle longue, elle est…",
+     "options": [
+      "dotée d'une kasra",
+      "redoublée",
+      "changée en hamza",
+      "supprimée"
+     ],
+     "explanation": "« Et que la première est une voyelle longue, elle est supprimée. »"
+    },
+    {
+     "prompt": "Quelle lettre est tombée de qul ?",
+     "options": [
+      "le lâm de la racine",
+      "une hamza",
+      "le wâw de la racine",
+      "un yâ' ajouté"
+     ],
+     "explanation": "La racine est q-w-l ; le wâw se tenait devant un lâm sans voyelle."
+    },
+    {
+     "prompt": "Dans yarmî al-gharada, le yâ'…",
+     "options": [
+      "s'écrit, mais ne s'entend pas",
+      "s'entend, mais ne s'écrit pas",
+      "reçoit une fatha",
+      "est changé en alif"
+     ],
+     "explanation": "Il est supprimé dans la prononciation devant le lâm de l'article."
+    },
+    {
+     "prompt": "Dans khafi llâha, l'alif ne revient pas, parce que la voyelle du fâ' est…",
+     "options": [
+      "originelle",
+      "une damma",
+      "passagère",
+      "le signe du nasb"
+     ],
+     "explanation": "« La voyelle … ne compte pas. »"
+    },
+    {
+     "prompt": "Dans khâfâ, l'alif de la racine est gardé parce que…",
+     "options": [
+      "le verbe est au passé",
+      "la voyelle du fâ' appartient à la forme elle-même",
+      "le verbe est sain",
+      "le mot suivant commence par une voyelle"
+     ],
+     "explanation": "Le pronom est comme une partie du verbe, sa voyelle compte donc."
+    },
+    {
+     "prompt": "Qu'a perdu ughzunna devant le nûn redoublé ?",
+     "options": [
+      "la hamza",
+      "le zây",
+      "rien",
+      "le wâw du pronom"
+     ],
+     "explanation": "Le wâw du pluriel est supprimé, et sa damma demeure."
+    }
+   ]
+  },
+  "103": {
+   "title": "Pas de voyelle longue : l'une des deux reçoit une voyelle",
+   "body": [
+    "Si la première des deux n'est pas une voyelle longue, on ne peut la supprimer sans perte ; on lui donne donc une voyelle. Idhhabi dhhab : le premier impératif se termine sans voyelle, le second commence par un dhâl sans voyelle, et le bâ' prend une kasra. Il en va de même de ikhshawu llâha et de ikhshayi llâha : un wâw ou un yâ' après une fatha est une lettre souple, mais non une voyelle longue, et il reçoit une voyelle, il n'est pas supprimé.",
+    "Deux des exemples demandent une explication. Lam ubalih (« je ne m'en suis pas soucié ») vient de lam ubâli. Le lâm a perdu sa voyelle, comme s'il était la dernière lettre du mot, et l'alif a été supprimé devant lui ; puis on a ajouté le hâ' [ه] de silence, lui-même sans voyelle, et le lâm a pris une kasra pour aller à sa rencontre. Alif lâm mîm allâhu, l'ouverture de Âl 'Imrân (3:1-2), est le nom d'une lettre lié au mot suivant : le mîm prend une voyelle. Et parce que la voyelle de ikhshawunna et de ikhshayinna est de cette sorte, « il est comme séparé » : le nûn d'insistance y est traité comme un nouveau mot.",
+    "Dans quelques formes, c'est la seconde lettre qui reçoit la voyelle. La tribu de Tamîm allège intaliq (mets-toi en route !) en intalqa : le lâm abandonne sa kasra, le lâm et le qâf sont alors tous deux sans voyelle, et le qâf prend une fatha. De même lam yaldahu, de lam yalid (« il ne l'a pas engendré »). Et dans rudda et lam yarudda, comme les disent les Tamîm, le premier dâl a cédé sa voyelle pour pouvoir être fondu, le second en prend donc une. Si l'on avait donné la voyelle au premier, la légèreté recherchée aurait été perdue de nouveau.",
+    "Pour finir, un point sur une lecture. Hafs lit wa-yattaqhi (24:52) avec un qâf sans voyelle et une kasra sur le hâ' [ه]. Certains y ont vu le cas qui vient d'être décrit : un hâ' de silence qui aurait reçu une voyelle parce que le qâf qui le précède n'en a pas. « Ce n'est pas de cette sorte, selon l'avis le plus juste » : le hâ' est le pronom, sa kasra est à lui, et seul le qâf a été allégé."
+   ],
+   "terms": [
+    "donner une voyelle à une lettre qui n'en a pas",
+    "comme une chose séparée : traité comme un autre mot",
+    "l'allègement : rendre une forme plus facile à dire",
+    "le hâ' [ه] de silence, ajouté à la pause",
+    "une tribu arabe dont l'usage est souvent mis en regard de celui du Hijâz"
+   ],
+   "examples": [
+    "la première lettre reçoit une kasra",
+    "un wâw et un yâ' souples : ils reçoivent une voyelle, ils ne sont pas supprimés",
+    "le lâm reçoit une voyelle devant le hâ' de silence",
+    "la seconde lettre reçoit la voyelle, dans le parler des Tamîm",
+    "la lecture de Hafs dans al-Nûr 24:52"
+   ],
+   "text": [
+    "Si ce n'est pas une voyelle longue, elle reçoit une voyelle, comme dans idhhabi dhhab, lam ubalih, alif lâm mîma llâhu, ikhshawu llâha et ikhshayi llâha. C'est pourquoi l'on dit ikhshawunna et ikhshayinna, car il est comme séparé ; sauf dans des cas comme intalqa et lam yaldahu, et dans des cas comme rudda et lam yarudda chez les Tamîm, où l'on a fui de lui donner une voyelle par souci de légèreté, si bien que c'est la seconde qui en a reçu une. La lecture de Hafs wa-yattaqhi n'est pas de cette sorte, selon l'avis le plus juste."
+   ],
+   "tasks": [
+    {
+     "prompt": "Pourquoi le wâw de ikhshawu llâha reçoit-il une voyelle, alors que celui de yaghzû al-jayshu est supprimé ?",
+     "answer": "Le wâw de yaghzû vient après une damma et est une voyelle longue ; celui de ikhshaw vient après une fatha et n'en est pas une. Seule une voyelle longue est supprimée."
+    },
+    {
+     "prompt": "Suivez les étapes de intaliq à intalqa.",
+     "answer": "Les Tamîm ôtent la kasra du lâm pour alléger le mot ; le lâm et le qâf sont maintenant tous deux quiescents ; la première ne peut pas recevoir de nouveau une voyelle, puisqu'on l'a rendue quiescente à dessein ; le qâf prend donc une fatha."
+    }
+   ],
+   "diagram": {
+    "caption": "Laquelle des deux reçoit la voyelle ? (p. 7)",
+    "labels": {
+     "Form": "Forme",
+     "Moved": "Voyelle donnée à",
+     "Why": "Pourquoi",
+     "the first": "la première",
+     "the general rule": "la règle générale",
+     "the second": "la seconde",
+     "the first was quieted for lightness": "la première est devenue quiescente par allègement",
+     "the first was quieted to be merged": "la première est devenue quiescente pour être fondue"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Si la première de deux quiescentes n'est pas une voyelle longue, en règle générale, elle…",
+     "options": [
+      "est supprimée",
+      "est fondue",
+      "reçoit une voyelle",
+      "est changée en alif"
+     ],
+     "explanation": "« Si ce n'est pas une voyelle longue, elle reçoit une voyelle. »"
+    },
+    {
+     "prompt": "Dans idhhabi dhhab, le bâ' a une kasra parce que…",
+     "options": [
+      "le verbe est au jarr",
+      "le mot suivant commence par une lettre sans voyelle",
+      "le verbe est au féminin",
+      "la kasra est le signe de l'impératif"
+     ],
+     "explanation": "Deux quiescentes se sont rencontrées, et la première n'est pas une voyelle longue."
+    },
+    {
+     "prompt": "Dans intalqa, la lettre qui reçoit la voyelle est…",
+     "options": [
+      "la première quiescente, le lâm",
+      "le tâ' [ط]",
+      "le nûn",
+      "la seconde quiescente, le qâf"
+     ],
+     "explanation": "Le lâm est devenu quiescent par allègement, on ne lui rend donc pas de voyelle."
+    },
+    {
+     "prompt": "Donner la voyelle à la seconde lettre dans rudda, à l'impératif, est l'usage…",
+     "options": [
+      "du Hijâz",
+      "des Tamîm",
+      "de Himyar",
+      "des grammairiens de Koufa"
+     ],
+     "explanation": "Le livre ajoute « chez les Tamîm »."
+    },
+    {
+     "prompt": "Selon l'avis le plus juste, le hâ' de wa-yattaqhi dans la lecture de Hafs est…",
+     "options": [
+      "le pronom, avec sa propre kasra",
+      "le hâ' de silence",
+      "le hâ' du féminin",
+      "une lettre radicale"
+     ],
+     "explanation": "La forme n'est donc pas un cas de rencontre de deux quiescentes."
+    },
+    {
+     "prompt": "Pourquoi le yâ' souple de ikhshayi llâha n'est-il pas supprimé ?",
+     "options": [
+      "c'est une lettre radicale",
+      "il s'écrit",
+      "il est redoublé",
+      "une fatha le précède, ce n'est donc pas une voyelle longue"
+     ],
+     "explanation": "Seule une voyelle longue est supprimée ; les autres lettres reçoivent une voyelle."
+    }
+   ]
+  },
+  "104": {
+   "title": "La kasra est la base, et ce qui l'emporte sur elle",
+   "body": [
+    "Quelle voyelle ? « La base est la kasra ; si l'on s'en écarte, c'est pour une raison. » La kasra est le choix naturel parce qu'on ne peut pas la prendre pour un signe d'i'râb : dans un verbe il n'y a pas de jarr, et dans un nom la kasra du jarr va avec le tanwîn, l'article ou une annexion. Le passage énumère ensuite les écarts selon leur force : ce qui est exigé, ce qui est préféré, ce qui n'est que possible.",
+    "La damma est exigée dans le mîm du pluriel, comme dans 'alaykumu l-yawma et humu l-ladhîna, et dans mudh, « depuis » : mudhu l-yawmi. Tous deux avaient une damma dans leur forme complète (humû, mundhu), et elle revient. La fatha est préférée dans alif lâm mîma llâhu : une kasra, s'ajoutant à la kasra et au yâ' du mot mîm, y serait lourde, et la fatha garde le son plein et sombre du lâm dans le nom de Dieu.",
+    "La damma est possible là où la lettre qui suit la seconde quiescente a une damma originelle dans le même mot : qâlatu khruj, ou qâlati khruj. De même qâlatu ghzî, bien que nous voyions une kasra : l'origine est ughzuwî, avec une damma sur le zây. Elle n'est pas possible dans ini mru'un, où la damma du râ' ne fait que suivre la finale d'i'râb ; ni dans qâlati rmû, dont le mîm avait une kasra à l'origine (irmiyû) ; ni dans ini l-hukmu, où la damma se trouve dans un autre mot que le lâm de l'article.",
+    "Entre le wâw du pluriel et les autres wâw, il y a une différence de préférence. Dans ikhshawu l-qawma, la damma est préférée, car ce wâw est le signe de plusieurs hommes et la damma lui appartient. Dans lawi stata'nâ (9:42), c'est l'inverse : le wâw est une lettre ordinaire de la particule law, et la kasra est préférée."
+   ],
+   "terms": [
+    "la base : ce qui vaut tant qu'il n'y a pas de raison de le quitter",
+    "une cause ou un trait passager",
+    "une damma originelle, qui appartient au schème",
+    "le mîm du pronom pluriel, comme dans hum et kum"
+   ],
+   "examples": [
+    "damma possible : le râ' a une damma originelle",
+    "possible aussi : le zây avait une damma à l'origine",
+    "kasra seulement",
+    "damma préférée pour le wâw du pluriel",
+    "kasra préférée (al-Tawba 9:42)"
+   ],
+   "text": [
+    "La base est la kasra ; si l'on s'en écarte, c'est pour une raison : ainsi la damma qui est exigée dans le mîm du pluriel et dans mudh ; la fatha qui est préférée dans alif lâm mîma llâhu ; la damma qui est possible quand la seconde des deux est suivie d'une damma originelle dans son propre mot, comme qâlatu khruj et qâlatu ghzî, à la différence de ini mru'un, qâlati rmû et ini l-hukmu ; et la préférence qu'on lui donne dans ikhshawu l-qawma, à l'inverse de lawi stata'nâ."
+   ],
+   "tasks": [
+    {
+     "prompt": "Pourquoi peut-on dire qâlatu khruj avec une damma, mais non ini mru'un ?",
+     "answer": "Dans ukhruj, la damma du râ' appartient au schème. Dans imru'un, la damma du râ' suit la damma de la finale d'i'râb et change avec elle ; elle n'est donc pas originelle."
+    },
+    {
+     "prompt": "Pourquoi une damma est-elle possible dans qâlatu ghzî, bien que le zây ait une kasra ?",
+     "answer": "Parce que la kasra est passagère : l'origine est ughzuwî, avec une damma sur le zây."
+    },
+    {
+     "prompt": "Pourquoi ini l-hukmu n'admet-il pas de damma sur le nûn ?",
+     "answer": "La damma du hâ' [ح] est originelle, mais elle n'est pas dans le même mot que la seconde quiescente, qui est le lâm de l'article."
+    }
+   ],
+   "diagram": {
+    "caption": "Les écarts par rapport à la kasra (p. 7)",
+    "labels": {
+     "Case": "Cas",
+     "Vowel": "Voyelle",
+     "Strength": "Force",
+     "the mīm of the plural; mudh": "le mîm du pluriel ; mudh",
+     "ḍamma": "damma",
+     "required": "exigée",
+     "fatḥa": "fatha",
+     "preferred": "préférée",
+     "kasra": "kasra",
+     "ḍamma or kasra": "damma ou kasra",
+     "both possible": "les deux possibles",
+     "the basis, nothing else": "la base, rien d'autre"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "La voyelle de base pour mettre fin à la rencontre de deux quiescentes est…",
+     "options": [
+      "la damma",
+      "la kasra",
+      "la fatha",
+      "la plus proche, quelle qu'elle soit"
+     ],
+     "explanation": "« La base est la kasra. »"
+    },
+    {
+     "prompt": "Dans le mîm du pronom pluriel, la voyelle est…",
+     "options": [
+      "une damma, exigée",
+      "une kasra, exigée",
+      "une fatha, préférée",
+      "laissée au choix"
+     ],
+     "explanation": "Sa forme complète avait une damma, et elle revient."
+    },
+    {
+     "prompt": "Dans alif lâm mîm allâhu, la voyelle préférée du mîm est…",
+     "options": [
+      "la damma",
+      "la kasra",
+      "aucune",
+      "la fatha"
+     ],
+     "explanation": "« La fatha qui est préférée » dans ce cas."
+    },
+    {
+     "prompt": "Une damma est possible sur le tâ' de qâlat devant ukhruj, parce que…",
+     "options": [
+      "le tâ' est un féminin",
+      "ukhruj est un pluriel",
+      "le râ' a une damma originelle dans le même mot",
+      "le khâ' est une lettre gutturale"
+     ],
+     "explanation": "La lettre qui suit la seconde quiescente a une damma originelle."
+    },
+    {
+     "prompt": "Dans qâlati rmû, aucune damma n'est permise, parce que…",
+     "options": [
+      "le mîm avait une kasra à l'origine",
+      "le verbe est au pluriel",
+      "le râ' est sans voyelle",
+      "le mot commence par une hamza de liaison"
+     ],
+     "explanation": "Son origine est irmiyû."
+    },
+    {
+     "prompt": "Dans lawi stata'nâ, la voyelle préférée est…",
+     "options": [
+      "la damma",
+      "la fatha",
+      "la kasra",
+      "l'une ou l'autre, également"
+     ],
+     "explanation": "Le wâw de law n'est pas un pronom pluriel, c'est donc l'inverse de ikhshawu l-qawma."
+    },
+    {
+     "prompt": "Dans ikhshawu l-qawma, la damma est préférée parce que le wâw est…",
+     "options": [
+      "une lettre radicale",
+      "le pronom du pluriel",
+      "une particule de coordination",
+      "une voyelle longue"
+     ],
+     "explanation": "La damma appartient au wâw de plusieurs."
+    }
+   ]
+  },
+  "105": {
+   "title": "Rudda, min et 'an ; et l'alif changé en hamza",
+   "body": [
+    "Dans rudda (rends !) et lam yarudda, on trouve les trois voyelles : la kasra comme base, la damma pour suivre le râ', et la fatha parce que c'est la plus légère. Ce qui vient ensuite peut restreindre le choix. Devant une autre lettre quiescente, comme dans ruddi l-qawma, la plupart des Arabes s'en tiennent à la kasra. Devant hâ, dans ruddahâ, la fatha est exigée : le hâ' [ه] est si ténu que le dâl semble toucher l'alif, et un alif veut une fatha.",
+    "Devant le pronom hu, dans rudduhu, la damma est exigée selon l'usage le plus éloquent, là encore parce que le hâ' ténu sépare à peine le dâl du û long qui suit. La kasra est un petit dialecte (lughayya, le diminutif de lugha) ; et Tha'lab, le Koufien, a été repris pour avoir permis la fatha, puisqu'elle est peu solide.",
+    "Les deux prépositions diffèrent. Min prend une fatha devant l'article, mina r-rajuli : on emploie ce mot sans cesse, et son mîm a déjà une kasra, si bien qu'une seconde kasra serait lourde ; la kasra y est peu solide. Devant toute autre hamza de liaison, c'est l'inverse, et mini bnika a la kasra de la base. 'An, dont la première lettre a une fatha, garde partout la base, 'ani r-rajuli ; 'anu r-rajuli est peu solide.",
+    "Enfin, certains Arabes n'ont pas usé de l'excuse là où ils l'avaient. À la pause sur al-naqr, ils ont déplacé en arrière la voyelle de la dernière lettre : al-naqur au raf', mina n-naqir au jarr ; et idribuh pour idribhu. Devant une lettre redoublée, certains ont même changé l'alif en une hamza avec fatha : da'abba, sha'abba. Personne ne l'a fait avec un wâw ou un yâ', comme dans ta'murûnnî (39:64), car ceux-ci ne se changent pas si aisément en hamza."
+   ],
+   "terms": [
+    "le plus éloquent de deux usages",
+    "un petit dialecte (le diminutif de lugha)",
+    "peu solide : cela se dit, mais n'est pas à suivre",
+    "la rencontre excusée de deux quiescentes"
+   ],
+   "examples": [
+    "fatha devant hâ, damma devant hu",
+    "kasra devant une autre quiescente, pour la plupart",
+    "fatha devant l'article, kasra ailleurs",
+    "la voyelle de la finale déplacée en arrière à la pause",
+    "l'alif changé en une hamza voyellée"
+   ],
+   "text": [
+    "Ainsi encore la damma et la fatha qui sont possibles dans des cas comme rudda et lam yarudda, à la différence de ruddi l-qawma, pour la plupart ; la fatha qui est exigée dans des cas comme ruddahâ, et la damma dans des cas comme rudduhu, selon l'usage le plus éloquent : la kasra est un petit dialecte, et Tha'lab a été repris pour avoir permis la fatha, parce qu'elle est peu solide ; et la fatha dans le nûn de min avec le lâm, comme mina r-rajuli, où la kasra est peu solide, à l'inverse de mini bnika. 'An s'en tient à la base, et 'anu r-rajuli avec damma est peu solide.",
+    "Dans la sorte excusée sont venus aussi al-naqur et mina n-naqir, idribuh, da'abba et sha'abba, à la différence de cas comme ta'murûnnî."
+   ],
+   "tasks": [
+    {
+     "prompt": "Pourquoi la fatha est-elle exigée dans ruddahâ, et la damma dans rudduhu ?",
+     "answer": "Le hâ' [ه] est ténu et sépare à peine le dâl de la voyelle longue qui le suit. Dans ruddahâ, c'est un alif, qui veut une fatha ; dans rudduhu, c'est dans la prononciation un wâw, qui veut une damma."
+    },
+    {
+     "prompt": "Pourquoi min prend-il une fatha devant l'article, alors que 'an prend une kasra ?",
+     "answer": "Min a déjà une kasra sur son mîm et s'emploie très souvent, une seconde kasra serait donc lourde. 'An commence par une fatha, et rien ne l'écarte de la kasra de la base."
+    },
+    {
+     "prompt": "Qu'ont évité les Arabes qui disaient da'abba ?",
+     "answer": "La rencontre de l'alif avec le premier bâ', bien qu'elle soit excusée ; ils ont changé l'alif en hamza et lui ont donné une fatha."
+    }
+   ],
+   "diagram": {
+    "caption": "La voyelle de rudda, de min et de 'an (p. 7)",
+    "labels": {
+     "Form": "Forme",
+     "Vowel": "Voyelle",
+     "Judgement": "Jugement",
+     "any of the three": "l'une des trois",
+     "possible": "possible",
+     "fatḥa": "fatha",
+     "required": "exigée",
+     "ḍamma": "damma",
+     "required on the more eloquent view": "exigée selon l'usage le plus éloquent",
+     "kasra": "kasra",
+     "for most": "pour la plupart",
+     "the rule; kasra weak": "la règle ; kasra peu solide",
+     "the rule": "la règle",
+     "the basis; ḍamma weak": "la base ; damma peu solide"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Dans ruddahâ, la voyelle du dâl est…",
+     "options": [
+      "une kasra, exigée",
+      "une damma, possible",
+      "une fatha, exigée",
+      "l'une des trois"
+     ],
+     "explanation": "« La fatha qui est exigée dans des cas comme ruddahâ. »"
+    },
+    {
+     "prompt": "Dans rudduhu, la kasra est…",
+     "options": [
+      "un petit dialecte",
+      "la règle",
+      "fautive dans tous les dialectes",
+      "exigée en vers"
+     ],
+     "explanation": "Le livre l'appelle lughayya."
+    },
+    {
+     "prompt": "Qui a été repris pour avoir permis une fatha dans rudduhu ?",
+     "options": [
+      "Sîbawayh",
+      "al-Khalîl",
+      "Tha'lab",
+      "al-Mubarrad"
+     ],
+     "explanation": "« Tha'lab a été repris pour avoir permis la fatha. »"
+    },
+    {
+     "prompt": "Devant l'article, le nûn de min prend…",
+     "options": [
+      "une damma",
+      "une fatha",
+      "une kasra",
+      "aucune voyelle"
+     ],
+     "explanation": "Mina r-rajuli ; la kasra est peu solide."
+    },
+    {
+     "prompt": "Mini bnika a une kasra parce que…",
+     "options": [
+      "ibn est un nom",
+      "le kâf est un pronom",
+      "min régit le jarr",
+      "le mot qui le suit ne commence pas par l'article"
+     ],
+     "explanation": "La fatha de min n'appartient qu'à l'article."
+    },
+    {
+     "prompt": "Da'abba et sha'abba viennent de mots qui ont…",
+     "options": [
+      "une hamza radicale",
+      "un alif avant une lettre redoublée",
+      "un wâw avant une lettre redoublée",
+      "un yâ' du diminutif"
+     ],
+     "explanation": "Dâbba et shâbba, dont l'alif est changé en hamza."
+    },
+    {
+     "prompt": "Dans ta'murûnnî, la voyelle longue est…",
+     "options": [
+      "laissée telle quelle",
+      "changée en hamza",
+      "supprimée",
+      "dotée d'une kasra"
+     ],
+     "explanation": "« À la différence de cas comme ta'murûnnî » : le wâw n'est pas changé en hamza."
+    }
+   ]
+  },
+  "106": {
+   "title": "Le début : où se tient la hamza de liaison",
+   "body": [
+    "« On ne commence que par une lettre voyellée, comme on ne s'arrête que sur une lettre sans voyelle. » Certains mots ont une première lettre sans voyelle ; quand la parole commence par eux, on met une hamza devant : hamzat al-wasl, la hamza de liaison. On l'ajoute « au début seulement », et elle tombe dès qu'un autre mot précède.",
+    "Le livre en énumère les endroits. D'abord, dix noms qu'il faut apprendre : ibn (fils), ibna (fille), ibnum (fils, avec un mîm ajouté), ism (nom), ist (le siège), ithnâni et ithnatâni (deux), imru' (homme), imra'a (femme) et aymun allâh (un serment par Dieu). Deuxièmement, tout nom verbal dont le passé a quatre lettres ou plus après son alif, comme iqtidâr et istikhrâj ; et avec eux le passé et l'impératif des mêmes verbes. Troisièmement, l'impératif du verbe trilitère nu. Quatrièmement, le lâm de l'article, et le mîm qui prend sa place dans le parler de certaines tribus du Yémen.",
+    "La condition « quatre ou plus après son alif » écarte ikrâm : son passé akrama n'a que trois lettres après la hamza, et cette hamza est une hamza de coupure (qat'), toujours prononcée. Iqtidâr et istikhrâj commencent donc par une hamza qui disparaît en liaison, et ikrâm par une hamza qui ne disparaît pas.",
+    "Sa voyelle est la kasra, avec deux exceptions. C'est une damma là où la lettre qui suit la quiescente a une damma originelle, comme uqtul, ughzû et ughzî, dont le zây avait une damma à l'origine ; mais irmû a une kasra, puisque son mîm en avait une à l'origine (irmiyû). Et c'est une fatha dans l'article et dans aymun : on les emploie si souvent qu'on leur a donné la voyelle la plus légère."
+   ],
+   "terms": [
+    "le début : commencer à parler par un mot",
+    "la hamza mise devant une première lettre quiescente, supprimée en liaison",
+    "la hamza que l'on prononce toujours",
+    "le lâm de l'article"
+   ],
+   "examples": [
+    "trois des dix noms",
+    "des noms verbaux de verbes à quatre lettres ou plus après l'alif",
+    "damma, à cause d'une damma originelle",
+    "kasra : la damma du mîm n'est pas originelle"
+   ],
+   "text": [
+    "Le début : on ne commence que par une lettre voyellée, comme on ne s'arrête que sur une lettre sans voyelle. Si la première lettre est sans voyelle (ce qui est le cas dans dix noms que l'on retient de mémoire : ibn, ibna, ibnum, ism, ist, ithnâni, ithnatâni, imru', imra'a et aymun allâh ; dans tout nom verbal dont le passé a quatre lettres ou plus après son alif, comme iqtidâr et istikhrâj ; dans les verbes de ces noms verbaux, passé et impératif ; dans la forme de l'impératif du verbe trilitère ; et dans le lâm de l'article et son mîm), alors, au début seulement, on lui joint une hamza de liaison, avec kasra ; sauf là où une damma originelle suit la lettre sans voyelle, car elle y a une damma, comme dans uqtul, ughzû et ughzî, à la différence de irmû ; et sauf dans le lâm de l'article et dans aymun, car elle y a une fatha."
+   ],
+   "tasks": [
+    {
+     "prompt": "Pourquoi ikrâm a-t-il une hamza qui reste, et iqtidâr une hamza qui tombe ?",
+     "answer": "Le passé akrama a trois lettres après sa hamza ; il ne remplit donc pas la condition, et sa hamza est une hamza de coupure (qat'). Iqtadara en a quatre ; son nom verbal, son passé et son impératif commencent donc tous par une hamza de liaison."
+    },
+    {
+     "prompt": "Dites quelle voyelle a la hamza quand on commence par uqtul, irmû et ughzî, et pourquoi.",
+     "answer": "Uqtul : damma, car le tâ' [ت] a une damma originelle. Irmû : kasra, car le mîm avait une kasra à l'origine. Ughzî : damma, car le zây avait une damma à l'origine."
+    },
+    {
+     "prompt": "Écrivez les dix noms en arabe.",
+     "answer": "Ibn, ibna, ibnum, ism, ist, ithnâni, ithnatâni, imru', imra'a, aymun allâh."
+    }
+   ],
+   "diagram": {
+    "caption": "La hamza de liaison : ses endroits et sa voyelle (p. 7)",
+    "labels": {
+     "Place": "Endroit",
+     "Example": "Exemple",
+     "Vowel": "Voyelle",
+     "ten nouns": "dix noms",
+     "kasra (aymun: fatḥa)": "kasra (aymun : fatha)",
+     "verbal nouns, four or more after the alif": "noms verbaux, quatre lettres ou plus après l'alif",
+     "kasra": "kasra",
+     "their past": "leur passé",
+     "their imperative": "leur impératif",
+     "imperative of the bare verb": "impératif du verbe nu",
+     "kasra, or ḍamma": "kasra, ou damma",
+     "the article": "l'article",
+     "fatḥa": "fatha"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "La hamza de liaison s'ajoute…",
+     "options": [
+      "dans toutes les positions",
+      "seulement quand la parole commence par le mot",
+      "seulement à la pause",
+      "seulement dans les noms"
+     ],
+     "explanation": "« Au début seulement, on lui joint » cette hamza."
+    },
+    {
+     "prompt": "Combien de noms à hamza de liaison apprend-on simplement par cœur ?",
+     "options": [
+      "sept",
+      "six",
+      "quatorze",
+      "dix"
+     ],
+     "explanation": "« Dans dix noms que l'on retient de mémoire. »"
+    },
+    {
+     "prompt": "Le nom verbal ikrâm n'a pas de hamza de liaison parce que son passé a…",
+     "options": [
+      "quatre lettres après la hamza",
+      "trois lettres après la hamza",
+      "une lettre faible",
+      "aucune lettre ajoutée"
+     ],
+     "explanation": "La condition est quatre lettres ou plus après l'alif."
+    },
+    {
+     "prompt": "La hamza de uqtul a une damma à cause…",
+     "options": [
+      "de la damma originelle du tâ' [ت]",
+      "du qâf quiescent",
+      "du lâm à la fin",
+      "du sens du verbe"
+     ],
+     "explanation": "« Là où une damma originelle suit la lettre sans voyelle. »"
+    },
+    {
+     "prompt": "La hamza de l'article a…",
+     "options": [
+      "une kasra",
+      "une damma",
+      "aucune voyelle",
+      "une fatha"
+     ],
+     "explanation": "« Dans le lâm de l'article et dans aymun, elle a une fatha. »"
+    },
+    {
+     "prompt": "La hamza de irmû a une kasra, bien que le mîm ait une damma, parce que…",
+     "options": [
+      "le verbe est au pluriel",
+      "le râ' est quiescent",
+      "cette damma n'est pas originelle",
+      "le wâw est un pronom"
+     ],
+     "explanation": "L'origine est irmiyû, avec une kasra sur le mîm."
+    },
+    {
+     "prompt": "Quel mot appartient aux dix noms ?",
+     "options": [
+      "imru'",
+      "akh",
+      "ab",
+      "umm"
+     ],
+     "explanation": "Imru', un homme, commence par un mîm quiescent."
+    }
+   ]
+  },
+  "107": {
+   "title": "La hamza de liaison dans la suite de la parole ; wa-hwa et wa-l-yûfû",
+   "body": [
+    "Puisque cette hamza n'existe que pour le début, « la garder en liaison est une faute » (lahn). Un poète peut le faire sous la contrainte du vers, et c'est irrégulier. Là où un autre mot précède, la dernière voyelle de ce mot porte la lettre quiescente, et la hamza n'a plus rien à faire.",
+    "Il y a un endroit où elle ne peut pas simplement disparaître. Dans âl-hasanu 'indaka ? et âymunu llâhi yamînuka ?, la hamza d'interrogation se tient devant une hamza de liaison qui a elle-même une fatha ; si la seconde tombait, la question et l'affirmation s'entendraient de la même façon. Aussi les Arabes « s'en sont-ils tenus à en faire un alif, non une hamza entre-deux, selon l'usage le plus éloquent ». Entre-deux (bayna bayna) se dit d'une hamza à mi-chemin d'une voyelle longue ; on la trouve ici, mais l'alif plein vaut mieux. Devant une hamza de liaison avec kasra ou damma, il n'y a pas de danger : la fatha de la hamza d'interrogation montre ce que l'on veut dire, et l'autre est supprimée.",
+    "Une question voisine : le hâ' [ه] de huwa et de hiya perd souvent sa voyelle après wâw, fâ' ou lâm : wa-hwa, fa-hya, la-hwa. Le mot commence alors par une lettre quiescente ; lui faut-il une hamza ? Non. Le sukûn est passager, bien que ce soit un usage éloquent ; le wâw est devenu comme une partie du mot, si bien que wahwa a la figure de 'adud [عَضُدٌ] allégé en 'add [عَضْدٌ]. Il en est de même du lâm de commandement : wa-l-yûfû (22:29).",
+    "« On lui a assimilé » a-hwa, avec la hamza d'interrogation, et thumma l-yaqdû (22:29), où thumma, un mot de trois lettres, est traité comme si c'était un wâw. An yumilla hwa (2:282), où tout un verbe se tient devant huwa, est rare. Les lecteurs du Coran diffèrent sur chacun de ces cas, et l'ordre du livre va de l'usuel au rare."
+   ],
+   "terms": [
+    "la liaison : joindre un mot à ce qui le précède",
+    "une faute de langue",
+    "la contrainte du vers",
+    "entre-deux : une hamza prononcée à mi-chemin d'une voyelle longue",
+    "le lâm de commandement devant le présent"
+   ],
+   "examples": [
+    "la hamza changée en alif après la hamza d'interrogation",
+    "le hâ' devenu quiescent après un mot d'une seule lettre",
+    "le lâm de commandement (al-Hajj 22:29)",
+    "assimilé au précédent (al-Hajj 22:29)",
+    "rare (al-Baqara 2:282)"
+   ],
+   "text": [
+    "La garder en liaison est une faute, et irrégulier par contrainte. Ils s'en sont tenus à en faire un alif, non une hamza entre-deux, selon l'usage le plus éloquent, dans des cas comme « al-Hasan est-il chez toi ? » et « le serment de Dieu est-il ton serment ? », à cause de la confusion. Quant au sukûn du hâ' dans wa-hwa, wa-hya, fa-hwa, fa-hya, la-hya et la-hwa, il est passager et éloquent ; de même le lâm de commandement, comme wa-l-yûfû. On lui a assimilé a-hwa et a-hya, et thumma l-yaqdû ; et des cas comme an yumilla hwa sont rares."
+   ],
+   "tasks": [
+    {
+     "prompt": "Pourquoi la hamza de l'article devient-elle un alif après la hamza d'interrogation, alors que les autres hamzas de liaison y sont supprimées ?",
+     "answer": "Parce qu'elle a une fatha comme la hamza d'interrogation, et que sans elle la question s'entendrait comme une affirmation. Une hamza de liaison avec kasra ou damma peut tomber, puisque la fatha de la hamza d'interrogation montre alors la question."
+    },
+    {
+     "prompt": "Le hâ' de wa-hwa est quiescent. Pourquoi aucune hamza de liaison ne le précède-t-elle ?",
+     "answer": "Son sukûn est passager : le mot lui-même commence par une lettre voyellée, et elle n'est devenue quiescente que parce que le wâw qui la précède est devenu comme une partie du mot. De plus, le wâw la porte."
+    }
+   ],
+   "diagram": {
+    "caption": "Le sukûn de huwa et du lâm de commandement (p. 7)",
+    "labels": {
+     "After": "Après",
+     "Example": "Exemple",
+     "Judgement": "Jugement",
+     "wāw, fāʾ, lām": "wâw, fâ', lâm",
+     "passing, eloquent": "passager, éloquent",
+     "wāw, fāʾ + lām of command": "wâw, fâ' + lâm de commandement",
+     "the same": "de même",
+     "the question hamza": "la hamza d'interrogation",
+     "likened to it": "assimilé au précédent",
+     "thumma": "thumma",
+     "a whole word": "un mot entier",
+     "rare": "rare"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Prononcer la hamza de liaison en liaison est…",
+     "options": [
+      "une faute, admise seulement sous la contrainte du vers",
+      "la règle",
+      "exigé dans l'article",
+      "un dialecte des Tamîm"
+     ],
+     "explanation": "« La garder en liaison est une faute, et irrégulier par contrainte. »"
+    },
+    {
+     "prompt": "Après la hamza d'interrogation, le mieux est que la hamza de l'article soit…",
+     "options": [
+      "supprimée",
+      "gardée avec sa fatha",
+      "dotée d'une kasra",
+      "changée en alif"
+     ],
+     "explanation": "« En faire un alif, non une hamza entre-deux, selon l'usage le plus éloquent. »"
+    },
+    {
+     "prompt": "Si l'on fait de la hamza de l'article un alif après la hamza d'interrogation, c'est à cause…",
+     "options": [
+      "de la suite de deux voyelles",
+      "du mètre",
+      "de la confusion avec une affirmation",
+      "de la lourdeur de la damma"
+     ],
+     "explanation": "« À cause de la confusion. »"
+    },
+    {
+     "prompt": "Le sukûn du hâ' dans wa-hwa est…",
+     "options": [
+      "passager et éloquent",
+      "originel",
+      "une faute",
+      "seulement en vers"
+     ],
+     "explanation": "« Il est passager et éloquent. »"
+    },
+    {
+     "prompt": "Laquelle de ces formes à première lettre devenue quiescente le livre dit-il rare ?",
+     "options": [
+      "wa-hwa",
+      "wa-l-yûfû",
+      "an yumilla hwa",
+      "fa-hya"
+     ],
+     "explanation": "Un mot entier, et non une seule lettre, s'y tient devant huwa."
+    },
+    {
+     "prompt": "Dans thumma l-yaqdû, thumma est traité comme…",
+     "options": [
+      "un verbe",
+      "le wâw",
+      "l'article",
+      "un pronom"
+     ],
+     "explanation": "On l'a assimilé au wâw et au fâ' devant le lâm de commandement."
+    }
+   ]
+  },
+  "108": {
+   "title": "La pause : la mise au sukûn, le rawm et l'ishmâm",
+   "body": [
+    "« La pause est de couper le mot de ce qui le suit. » Quand la voix s'arrête, la fin du mot change, et les Arabes avaient plusieurs façons de le faire. Elles « diffèrent en beauté et en place » : certaines sont meilleures que d'autres, et chacune n'appartient qu'à certains mots. Le chapitre les prend une à une, onze en tout, et dit de chacune où elle se tient et ce qu'elle vaut.",
+    "La première et la meilleure est la simple mise au sukûn (al-iskân al-mujarrad) : la voyelle est supprimée, quelle qu'elle ait été. Hâdhâ bakr, marartu bi-bakr. C'est la base de la pause, car on s'arrête pour se reposer, et le silence est la fin du mouvement.",
+    "La deuxième est le rawm, « la recherche » : « on donne la voyelle faiblement », un murmure de voyelle que peut entendre celui qui est proche. Il montre quelle voyelle avait le mot. Il est possible avec toute voyelle, mais rare avec une fatha, si légère qu'une partie en devient vite le tout. La troisième est l'ishmâm, « faire sentir » : après avoir rendu la lettre quiescente, on arrondit les lèvres comme pour une damma, sans aucun son. Seul celui qui voit la personne qui parle le remarque. Il n'appartient qu'à la damma, la seule voyelle qui se fait avec les lèvres.",
+    "En trois endroits, la plupart soutiennent qu'il n'y a ni rawm ni ishmâm : le hâ' [ه] du féminin, comme dans rahmah, parce que la voyelle appartenait au tâ' [ت], et non au hâ' qui le remplace ; le mîm du pluriel, comme dans 'alaykum, où l'on s'arrête sur une lettre quiescente ; et une voyelle passagère, comme dans quli llâhumma quand on s'arrête sur qul, puisque la voyelle n'était là que pour le mot suivant."
+   ],
+   "terms": [
+    "la pause : s'arrêter sur un mot",
+    "la simple mise au sukûn : la voyelle supprimée, rien d'autre",
+    "faire entendre faiblement la voyelle à la pause",
+    "arrondir les lèvres pour une damma, sans son",
+    "le hâ' [ه] en lequel se change le tâ' [ت] du féminin à la pause"
+   ],
+   "examples": [
+    "la simple mise au sukûn, pour toute voyelle",
+    "le hâ' du féminin : ni rawm ni ishmâm",
+    "le mîm du pluriel : de même"
+   ],
+   "text": [
+    "La pause : couper le mot de ce qui le suit. Il y en a plusieurs façons, qui diffèrent en beauté et en place. La simple mise au sukûn, dans une lettre voyellée ; le rawm, dans une lettre voyellée, qui est que l'on donne la voyelle faiblement, et il est rare dans une lettre avec fatha ; l'ishmâm, dans une lettre avec damma, qui est que l'on arrondit les lèvres après la mise au sukûn. La plupart soutiennent qu'il n'y a ni rawm ni ishmâm dans le hâ' du féminin, le mîm du pluriel et une voyelle passagère."
+   ],
+   "tasks": [
+    {
+     "prompt": "Quelle est la différence entre le rawm et l'ishmâm ?",
+     "answer": "Le rawm s'entend : une faible part de la voyelle résonne. L'ishmâm se voit seulement : on arrondit les lèvres après avoir rendu la lettre quiescente, sans son. Le rawm vaut pour toute voyelle, bien que rare avec une fatha ; l'ishmâm vaut pour la damma seule."
+    },
+    {
+     "prompt": "Pourquoi n'y a-t-il pas de rawm sur le hâ' [ه] dans la forme de pause de rahma ?",
+     "answer": "La voyelle appartenait au tâ' [ت]. À la pause, le tâ' est remplacé par un hâ' qui n'a jamais eu de voyelle ; il n'y a donc rien à suggérer."
+    }
+   ],
+   "diagram": {
+    "caption": "Trois façons de s'arrêter sur une lettre voyellée (p. 7)",
+    "labels": {
+     "Way": "Façon",
+     "What one does": "Ce que l'on fait",
+     "Where": "Où",
+     "drops the vowel": "on supprime la voyelle",
+     "every vowel": "toute voyelle",
+     "murmurs the vowel": "on murmure la voyelle",
+     "every vowel; rare with fatḥa": "toute voyelle ; rare avec fatha",
+     "rounds the lips, no sound": "on arrondit les lèvres, sans son",
+     "ḍamma only": "damma seulement"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "La pause se définit comme le fait de…",
+     "options": [
+      "couper le mot de ce qui le suit",
+      "supprimer la dernière lettre",
+      "abréger une voyelle longue",
+      "joindre deux mots"
+     ],
+     "explanation": "« Couper le mot de ce qui le suit. »"
+    },
+    {
+     "prompt": "La façon de base de faire la pause est…",
+     "options": [
+      "le rawm",
+      "l'ishmâm",
+      "la simple mise au sukûn",
+      "le redoublement de la dernière lettre"
+     ],
+     "explanation": "La voyelle est supprimée et rien n'est ajouté."
+    },
+    {
+     "prompt": "Dans le rawm, la voyelle est…",
+     "options": [
+      "supprimée sans trace",
+      "prononcée faiblement",
+      "allongée",
+      "déplacée en arrière"
+     ],
+     "explanation": "« On donne la voyelle faiblement. »"
+    },
+    {
+     "prompt": "L'ishmâm se trouve avec…",
+     "options": [
+      "la kasra seulement",
+      "la fatha seulement",
+      "les trois voyelles",
+      "la damma seulement"
+     ],
+     "explanation": "Il se fait avec les lèvres, comme la damma."
+    },
+    {
+     "prompt": "Avec quelle voyelle le rawm est-il rare ?",
+     "options": [
+      "la kasra",
+      "la fatha",
+      "la damma",
+      "aucune d'elles"
+     ],
+     "explanation": "« Il est rare dans une lettre avec fatha. »"
+    },
+    {
+     "prompt": "L'ishmâm est remarqué par…",
+     "options": [
+      "quelqu'un qui voit la personne qui parle",
+      "quelqu'un qui entend la personne qui parle",
+      "personne",
+      "l'aveugle comme celui qui voit"
+     ],
+     "explanation": "C'est un mouvement des lèvres sans son."
+    },
+    {
+     "prompt": "Où la plupart des savants n'admettent-ils ni rawm ni ishmâm ?",
+     "options": [
+      "sur toute damma",
+      "sur un nom propre",
+      "sur un verbe",
+      "sur le mîm du pluriel"
+     ],
+     "explanation": "Ni non plus sur le hâ' du féminin et sur une voyelle passagère."
+    }
+   ]
+  },
+  "109": {
+   "title": "La pause sur le tanwîn et sur un alif",
+   "body": [
+    "La quatrième façon est de mettre un alif à la place d'un nûn. Elle a trois emplois. Sur un nom au nasb avec tanwîn, on fait la pause en â : ra'aytu Zaydâ. De même idhan (« en ce cas ») : idhâ. Et de même le nûn d'insistance léger après une fatha : idriban, « frappe donc ! », devient idribâ, comme dans la-nasfa'an (96:15), sur lequel on fait la pause en disant la-nasfa'â.",
+    "Le raf' et le jarr avec tanwîn ne suivent pas, selon l'usage le plus éloquent : on dit hâdhâ Zayd et marartu bi-Zayd, en rendant le dâl quiescent, et non Zaydû et Zaydî, avec un wâw ou un yâ' à la place du tanwîn. C'était l'usage d'une seule tribu, les Azd de la Sarât. L'alif est léger, et un nasb sans lui perdrait sa marque ; le wâw et le yâ' sont lourds.",
+    "Dans les mots comme 'asâ et rahâ, dont la finale est elle-même un alif, tout le monde s'arrête sur un alif dans les trois états. On s'accorde sur le son, mais non sur ce qu'est cet alif : Sîbawayh compare le mot à un nom sain, si bien que l'alif est celui du tanwîn au nasb et celui de la racine dans les deux autres ; d'autres disent que c'est toujours l'un, ou toujours l'autre.",
+    "Quelques Arabes changeaient pourtant l'alif. Certains en faisaient une hamza, « et de tout autre alif aussi » : c'est peu solide. Et certains changeaient l'alif du féminin, comme dans hublâ (enceinte), en hamza, en wâw ou en yâ' : hubla', hublaw, hublay. C'est peu solide également. L'alif est un son ténu à la fin d'un mot, et ils voulaient s'arrêter sur quelque chose de plus ferme."
+   ],
+   "terms": [
+    "un nom au nasb avec tanwîn",
+    "« en ce cas », sur quoi l'on fait la pause avec un alif",
+    "le nûn d'insistance léger (simple)",
+    "de l'accord de tous"
+   ],
+   "examples": [
+    "le nûn changé en alif à la pause",
+    "le nûn d'insistance léger",
+    "un alif dans les trois états",
+    "l'alif du féminin"
+   ],
+   "text": [
+    "Mettre un alif dans le nom au nasb avec tanwîn, dans idhan et dans des cas comme idriban, à la différence du raf' et du jarr avec le wâw et le yâ', selon l'usage le plus éloquent. On s'arrête sur l'alif dans les mots comme 'asâ et rahâ, d'un commun accord. Le changer, et changer tout alif, en hamza est peu solide ; de même changer l'alif du féminin, dans des cas comme hublâ, en hamza, en wâw ou en yâ'."
+   ],
+   "tasks": [
+    {
+     "prompt": "Nommez les trois mots ou formes dont le nûn se change en alif à la pause.",
+     "answer": "Un nom au nasb avec tanwîn, comme ra'aytu Zaydâ ; idhan ; et le nûn d'insistance léger après une fatha, comme idriban."
+    },
+    {
+     "prompt": "Pourquoi ne fait-on pas la pause sur le raf' avec un wâw, alors qu'on la fait sur le nasb avec un alif ?",
+     "answer": "L'alif est léger, et le wâw et le yâ' sont lourds ; selon l'usage le plus éloquent, au raf' et au jarr on met donc simplement la lettre au sukûn. Seuls les Azd de la Sarât disaient Zaydû et Zaydî."
+    },
+    {
+     "prompt": "Sur quoi tous s'accordent-ils dans 'asâ, et sur quoi diffèrent-ils ?",
+     "answer": "Ils s'accordent à dire que l'on s'arrête sur un alif. Ils diffèrent pour savoir si c'est l'alif de la racine ou l'alif mis à la place du tanwîn."
+    }
+   ],
+   "diagram": {
+    "caption": "S'arrêter sur un nûn ou sur un alif (p. 7-8)",
+    "labels": {
+     "Word": "Mot",
+     "In the pause": "À la pause",
+     "Judgement": "Jugement",
+     "accusative with tanwīn": "nasb avec tanwîn",
+     "alif": "alif",
+     "the rule": "la règle",
+     "nominative, genitive with tanwīn": "raf', jarr avec tanwîn",
+     "quieted; not wāw, yāʾ": "au sukûn ; ni wâw ni yâ'",
+     "on the more eloquent view": "selon l'usage le plus éloquent",
+     "by agreement": "d'un commun accord",
+     "any alif": "tout alif",
+     "hamza": "hamza",
+     "weak": "peu solide",
+     "hamza, wāw, yāʾ": "hamza, wâw, yâ'"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "À la pause, un nom au nasb avec tanwîn se termine par…",
+     "options": [
+      "un nûn",
+      "un hâ'",
+      "un wâw",
+      "un alif"
+     ],
+     "explanation": "« Mettre un alif dans le nom au nasb avec tanwîn. »"
+    },
+    {
+     "prompt": "La forme de pause de idhan est…",
+     "options": [
+      "idhin",
+      "idhâ",
+      "idhah",
+      "idhu"
+     ],
+     "explanation": "Son nûn est traité comme le tanwîn."
+    },
+    {
+     "prompt": "Selon l'usage le plus éloquent, on fait la pause sur un nom au raf' avec tanwîn en…",
+     "options": [
+      "mettant la dernière lettre au sukûn",
+      "ajoutant un wâw",
+      "ajoutant un alif",
+      "ajoutant un hâ'"
+     ],
+     "explanation": "« À la différence du raf' et du jarr avec le wâw et le yâ'. »"
+    },
+    {
+     "prompt": "Dans les mots comme 'asâ, on s'arrête…",
+     "options": [
+      "sur un wâw",
+      "sur un nûn",
+      "sur un hâ'",
+      "sur un alif, d'un commun accord"
+     ],
+     "explanation": "« On s'arrête sur l'alif … d'un commun accord. »"
+    },
+    {
+     "prompt": "Changer un alif final en hamza à la pause est…",
+     "options": [
+      "la règle",
+      "exigé en vers",
+      "peu solide",
+      "admis par tous"
+     ],
+     "explanation": "« Le changer, et changer tout alif, en hamza est peu solide. »"
+    },
+    {
+     "prompt": "Certains changeaient l'alif de hublâ en…",
+     "options": [
+      "hamza, wâw ou yâ'",
+      "tâ' ou hâ'",
+      "nûn ou mîm",
+      "rien du tout"
+     ],
+     "explanation": "Les trois sont peu solides."
+    }
+   ]
+  },
+  "110": {
+   "title": "La pause sur le tâ' du féminin",
+   "body": [
+    "La cinquième façon : « le tâ' du féminin du nom est changé en hâ' [ه], dans des cas comme rahma, pour la plupart ». Les mots « du nom » laissent de côté le tâ' du verbe, comme dans darabat, qui reste un tâ'. Le changement distingue les deux. Les mots « pour la plupart » laissent de côté les Arabes qui s'arrêtaient sur le tâ' du nom aussi, et disaient rahmat.",
+    "Puis les cas douteux. Hayhât (« loin de là ! ») se termine par un tâ', mais c'est un nom employé pour un verbe, et son tâ' n'est pas clairement celui du féminin ; le traiter comme rahma et s'arrêter sur un hâ' est rare. Dans al-dâribât, le pluriel féminin sain, s'arrêter sur un hâ' est peu solide, car son tâ' marque à la fois le pluriel et le féminin.",
+    "'Irqât, « la racine, l'origine », se trouve dans une expression : que Dieu arrache leur 'irqât ! Certains le disaient avec une fatha au nasb, d'autres avec une kasra. La voyelle montre ce qu'est le mot. Si le tâ' prend une fatha, le mot est un singulier comme si'lât, et l'on s'arrête sur un hâ' ; s'il prend une kasra, c'est un pluriel féminin sain, et l'on s'arrête sur un tâ'.",
+    "Enfin, une objection. En comptant, certains disent thalâthaharba'ah, « trois, quatre ». Ici, le hâ' de la pause se tient au milieu de la parole, et avec une voyelle. S'ils lient les mots, pourquoi n'est-ce pas un tâ' ? Voici la réponse : ils comptent mot par mot, en pensant à la pause ; puis, en liant, ils ont déplacé sur le hâ' la voyelle de la hamza de arba'a, une hamza de coupure (qat'). Ce n'est pas comme alif lâm mîma llâhu, bien que cela y ressemble : là, la hamza est une hamza de liaison, elle est tombée en liaison, et le mîm a pris une voyelle parce que deux quiescentes se sont rencontrées."
+   ],
+   "terms": [
+    "le tâ' du féminin du nom, non celui du verbe",
+    "mettre une lettre à la place d'une autre",
+    "« loin de là ! », un nom qui a le sens d'un verbe",
+    "déplacer une voyelle d'une lettre à celle qui la précède"
+   ],
+   "examples": [
+    "tâ' en liaison, hâ' à la pause",
+    "un hâ' est rare",
+    "un hâ' est peu solide",
+    "la voyelle de la hamza déplacée sur le hâ'"
+   ],
+   "text": [
+    "Changer le tâ' du féminin du nom en hâ', dans des cas comme rahma, pour la plupart. Lui assimiler le tâ' de hayhât est rare, et dans al-dâribât c'est peu solide ; et 'irqât, si son tâ' prend une fatha au nasb, est avec un hâ', et sinon avec un tâ'. Quant à thalâthaharba'ah, chez ceux qui donnent une voyelle, c'est parce qu'on a déplacé la voyelle de la hamza de coupure en liant ; à la différence de alif lâm mîma llâhu, car là, quand on a lié, deux quiescentes se sont rencontrées."
+   ],
+   "tasks": [
+    {
+     "prompt": "Comment le nasb de 'irqât dit-il de quelle façon s'arrêter sur lui ?",
+     "answer": "Si son tâ' prend une fatha, c'est un singulier avec le tâ' du féminin, et l'on s'arrête sur un hâ'. S'il prend une kasra, c'est un pluriel féminin sain, et l'on s'arrête sur un tâ'."
+    },
+    {
+     "prompt": "Dans thalâthaharba'ah, d'où vient la fatha du hâ' ?",
+     "answer": "De la hamza de arba'a, une hamza de coupure (qat') : sa voyelle a été déplacée sur le hâ' et la hamza a été supprimée. Le hâ' lui-même est là parce que chaque nombre se dit en pensant à la pause."
+    },
+    {
+     "prompt": "Pourquoi le livre dit-il « le tâ' du féminin du nom » ?",
+     "answer": "Pour laisser de côté le tâ' du féminin du verbe, comme dans darabat, qui reste un tâ' à la pause."
+    }
+   ],
+   "diagram": {
+    "caption": "S'arrêter sur un tâ' (p. 8)",
+    "labels": {
+     "Word": "Mot",
+     "In the pause": "À la pause",
+     "Judgement": "Jugement",
+     "hāʾ": "hâ'",
+     "for most": "pour la plupart",
+     "rare": "rare",
+     "weak": "peu solide",
+     "ʿirqāt, fatḥa in the accusative": "'irqât, fatha au nasb",
+     "a singular": "un singulier",
+     "ʿirqāt, kasra in the accusative": "'irqât, kasra au nasb",
+     "tāʾ": "tâ'",
+     "a plural": "un pluriel"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Pour la plupart des Arabes, le tâ' de rahma devient à la pause…",
+     "options": [
+      "un alif",
+      "un tâ' sans voyelle",
+      "une hamza",
+      "un hâ'"
+     ],
+     "explanation": "« Changer le tâ' du féminin du nom en hâ'. »"
+    },
+    {
+     "prompt": "À la pause, le tâ' de darabat, « elle a frappé »,…",
+     "options": [
+      "devient un hâ'",
+      "est supprimé",
+      "reste un tâ'",
+      "devient un alif"
+     ],
+     "explanation": "Seul le tâ' du nom est changé."
+    },
+    {
+     "prompt": "S'arrêter sur al-dâribât avec un hâ' est…",
+     "options": [
+      "peu solide",
+      "la règle",
+      "exigé",
+      "admis par tous"
+     ],
+     "explanation": "« Et dans al-dâribât c'est peu solide. »"
+    },
+    {
+     "prompt": "'Irqât avec une fatha au nasb est…",
+     "options": [
+      "un pluriel, sur lequel on fait la pause avec un tâ'",
+      "un verbe",
+      "un singulier, sur lequel on fait la pause avec un hâ'",
+      "un diptote"
+     ],
+     "explanation": "La fatha montre que ce n'est pas le pluriel féminin sain."
+    },
+    {
+     "prompt": "Dans thalâthaharba'ah, la voyelle du hâ' est celle…",
+     "options": [
+      "du tâ' du féminin",
+      "de la hamza de arba'a",
+      "de l'i'râb",
+      "de la rencontre de deux quiescentes"
+     ],
+     "explanation": "La voyelle de la hamza de coupure a été déplacée."
+    },
+    {
+     "prompt": "Le mîm de alif lâm mîma llâhu a sa voyelle parce que…",
+     "options": [
+      "une hamza de coupure la lui a donnée",
+      "il est au nasb",
+      "il suit une kasra",
+      "deux quiescentes se sont rencontrées"
+     ],
+     "explanation": "Sa hamza est une hamza de liaison et elle est tombée en liaison."
+    }
+   ]
+  },
+  "111": {
+   "title": "Un alif ajouté, et le hâ' de silence",
+   "body": [
+    "La sixième façon est d'ajouter un alif, dans un seul mot : anâ, « je ». En liaison, c'est ana, avec une voyelle brève, et l'alif appartient à la pause. « C'est pourquoi l'on s'arrête sur lâkinnâ huwa llâhu rabbî (18:38) avec un alif » : son origine est lâkin ana, la hamza supprimée et les deux nûn fondus, si bien que l'alif à la fin de lâkinnâ est celui de anâ. S'arrêter sur anâ avec un hâ' [ه], anah, est rare ; de même mah pour mâ, « quoi ? ».",
+    "La septième est d'ajouter un hâ' quiescent, le hâ' de silence. Son but est de garder une voyelle qui se perdrait autrement. Il est exigé là où un mot s'est réduit à une seule lettre : rah et qih, les impératifs de ra'â (voir) et de waqâ (protéger). On ne peut pas à la fois commencer par une lettre voyellée et s'arrêter sur une lettre sans voyelle quand il n'y a qu'une lettre. Il est exigé aussi dans le mâ d'interrogation après un nom : majî'a mah ji'ta ? (« de quelle venue es-tu venu ? »), mithla mah anta ? (« comme quoi es-tu ? »). Le nom qui le précède est un mot à part entière ; ma, qui a perdu son alif, se tient donc seul. Le hâ' s'entend quand on s'arrête sur lui, majî'a mah ? ; en liaison, on dit majî'a ma ji'ta ?, et le hâ' est seulement écrit, car l'orthographe suit la pause.",
+    "Il est permis, non exigé, là où il reste plus d'une lettre : lam yakhshah, lam yaghzuh, lam yarmih, où la voyelle montre la lettre faible perdue ; ghulâmiyah, après le yâ' de « mon » ; et 'alâmah, hattâmah, ilâmah, où la préposition s'est soudée à mâ.",
+    "La condition : la voyelle ne doit être « ni une voyelle d'i'râb ni semblable à elle ». On n'ajoute donc pas le hâ' au verbe au passé, ni à yâ Zaydu, ni à lâ rajula. Leurs voyelles sont fixes, mais elles se comportent comme des finales d'i'râb. Il est permis aussi après un alif final, pour faire entendre cette lettre ténue : hâhunâh, hâ'ulâh."
+   ],
+   "terms": [
+    "le hâ' [ه] de silence : ajouté à la pause pour garder une voyelle",
+    "exigé",
+    "permis, non exigé",
+    "une voyelle qui est un signe d'i'râb"
+   ],
+   "examples": [
+    "l'alif de anâ (al-Kahf 18:38)",
+    "exigé : il ne reste du verbe qu'une lettre",
+    "exigé : mâ se tient seul après un nom",
+    "permis : la voyelle montre la lettre perdue",
+    "permis : mâ soudé à une préposition"
+   ],
+   "text": [
+    "Ajouter l'alif dans anâ ; c'est pourquoi l'on s'arrête sur « lâkinnâ huwa llâhu rabbî » avec un alif ; mah et anah sont rares. Joindre le hâ' de silence est exigé dans des cas comme rah et qih, et dans mah de majî'a mah ji'ta et de mithla mah anta ; et permis dans des cas comme lam yakhshah, lam yaghzuh, lam yarmih, ghulâmiyah, 'alâmah, hattâmah et ilâmah, dont la voyelle n'est ni une voyelle d'i'râb ni semblable à elle, comme le sont le passé et les mots comme yâ Zaydu et lâ rajula ; et dans des cas comme hâhunâh et hâ'ulâh."
+   ],
+   "tasks": [
+    {
+     "prompt": "Pourquoi le hâ' est-il exigé dans qih, mais seulement permis dans lam yarmih ?",
+     "answer": "De qih, il ne reste qu'une lettre, et l'on ne peut pas, sur une seule lettre, à la fois commencer avec une voyelle et s'arrêter sans voyelle. Dans lam yarmi, il y a d'autres lettres ; on peut donc aussi mettre simplement le mîm au sukûn."
+    },
+    {
+     "prompt": "Pourquoi s'arrête-t-on sur lâkinnâ dans al-Kahf 18:38 avec un alif ?",
+     "answer": "Parce que c'est lâkin avec anâ : la hamza a été supprimée et les nûn ont été fondus. L'alif est celui de anâ à la pause."
+    },
+    {
+     "prompt": "Pourquoi n'ajoute-t-on pas de hâ' à yâ Zaydu ?",
+     "answer": "Sa damma est fixe, mais elle ressemble à un signe d'i'râb : elle vient avec l'appel et s'en va avec lui. On n'ajoute le hâ' qu'à une voyelle qui n'est ni d'i'râb ni semblable à celle de l'i'râb."
+    }
+   ],
+   "diagram": {
+    "caption": "Le hâ' de silence (p. 8)",
+    "labels": {
+     "Word": "Mot",
+     "Hāʾ": "Hâ'",
+     "Why": "Pourquoi",
+     "required": "exigé",
+     "one letter is left": "il reste une lettre",
+     "mā alone after a noun": "mâ seul après un nom",
+     "allowed": "permis",
+     "keeps the vowel": "garde la voyelle",
+     "preposition and mā as one word": "la préposition et mâ comme un seul mot",
+     "makes the alif heard": "fait entendre l'alif",
+     "past verb, yā Zaydu, lā rajula": "verbe au passé, yâ Zaydu, lâ rajula",
+     "not used": "non employé",
+     "vowel like that of iʿrāb": "voyelle semblable à celle de l'i'râb"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "L'alif à la fin de anâ appartient…",
+     "options": [
+      "à la liaison",
+      "à la racine",
+      "à la pause",
+      "au duel"
+     ],
+     "explanation": "En liaison, le mot est ana."
+    },
+    {
+     "prompt": "On ajoute le hâ' de silence pour…",
+     "options": [
+      "marquer le féminin",
+      "garder une voyelle à la pause",
+      "montrer le pronom",
+      "former une question"
+     ],
+     "explanation": "Sans lui, la dernière voyelle se perdrait."
+    },
+    {
+     "prompt": "Dans lequel de ces mots le hâ' de silence est-il exigé ?",
+     "options": [
+      "lam yaghzuh",
+      "ghulâmiyah",
+      "'alâmah",
+      "qih"
+     ],
+     "explanation": "Il ne reste qu'une lettre du verbe."
+    },
+    {
+     "prompt": "Dans majî'a mah ji'ta, le hâ' est exigé parce que…",
+     "options": [
+      "majî' est un nom verbal",
+      "mâ, après un nom, se tient seul, réduit à une lettre",
+      "le verbe est au passé",
+      "le hâ' est un pronom"
+     ],
+     "explanation": "Le nom est un mot à part entière, à la différence d'une préposition."
+    },
+    {
+     "prompt": "Dans 'alâmah et ilâmah, le hâ' de silence est seulement permis, parce que…",
+     "options": [
+      "la préposition et mâ sont comme un seul mot",
+      "mâ garde son alif",
+      "la préposition est un nom",
+      "la voyelle est une voyelle d'i'râb"
+     ],
+     "explanation": "Le mot a donc plus d'une lettre."
+    },
+    {
+     "prompt": "On n'ajoute pas le hâ' de silence à un verbe au passé, parce que sa voyelle…",
+     "options": [
+      "est une kasra",
+      "est passagère",
+      "a été supprimée",
+      "ressemble à une voyelle d'i'râb"
+     ],
+     "explanation": "« Ni une voyelle d'i'râb ni semblable à elle. »"
+    },
+    {
+     "prompt": "Dans hâhunâh, le hâ' final sert à…",
+     "options": [
+      "garder une kasra",
+      "montrer le féminin",
+      "faire entendre l'alif final",
+      "remplacer un tâ'"
+     ],
+     "explanation": "L'alif est un son ténu à la fin d'un mot."
+    }
+   ]
+  },
+  "112": {
+   "title": "Supprimer ou garder un yâ' et un wâw à la fin",
+   "body": [
+    "La huitième façon est de supprimer un yâ' ou un wâw final. Dans al-qâdî, « le juge », et ghulâmî, « mon serviteur », le yâ' peut être supprimé à la pause, qu'il ait eu en liaison une voyelle (ghulâmiya) ou non ; mais le garder est plus courant. Dans qâdin, sans l'article, c'est l'inverse : le yâ' était déjà tombé devant le tanwîn, et à la pause la plupart disent qâd et ne le ramènent pas.",
+    "Dans yâ murî, tous s'accordent à garder le yâ'. Murin est le participe actif de arâ, « montrer » : sa hamza est déjà perdue, si bien qu'il ne reste de la racine que le râ' avant le yâ'. Supprimer aussi le yâ' userait le mot jusqu'au bout.",
+    "À la fin des versets du Coran (fawâsil) et des vers de poésie (qawâfî), les deux sont de bon usage, garder et supprimer, parce que les finales y sont mises en accord. Ainsi al-kabîru l-muta'âl (13:9) et wa-l-layli idhâ yasr (89:4) sont lus sans le yâ' par la plupart des lecteurs. Mais là où le wâw ou le yâ' est lui-même le pronom, comme dans lam yaghzû (ils n'ont pas fait d'expédition), lam tarmî (toi, femme, tu n'as pas lancé) et sana'û (ils ont fabriqué), le supprimer est rare même à la fin d'un verset : on supprimerait l'agent.",
+    "En liaison, on entend un wâw après le pronom de darabahû, et certains Arabes en ajoutent un aussi après le mîm du pluriel : darabahumû. À la pause, il est supprimé : darabah, darabahum. De même, le yâ' de tihî et de hâdhihî (celle-ci) est supprimé : tih, hâdhih. Ces lettres ne sont qu'un allongement de la voyelle, et elles s'en vont quand la voyelle s'en va."
+   ],
+   "terms": [
+    "la fin d'un verset du Coran",
+    "la rime à la fin d'un vers de poésie",
+    "garder une lettre",
+    "éloquent, de bon usage"
+   ],
+   "examples": [
+    "le yâ' peut tomber ; le plus souvent, il reste",
+    "l'inverse : le plus souvent sans yâ'",
+    "le yâ' reste, d'un commun accord",
+    "le wâw est l'agent : le supprimer est rare",
+    "l'allongement après le hâ' s'en va à la pause"
+   ],
+   "text": [
+    "Le yâ' est supprimé dans des cas comme al-qâdî et ghulâmî, qu'on lui ait donné une voyelle ou non, et le garder est plus courant, à l'inverse de qâdin. Le garder dans des cas comme yâ murî fait l'accord de tous. Garder le wâw et le yâ' et les supprimer à la fin des versets et dans les rimes est éloquent ; les y supprimer dans des cas comme lam yaghzû, lam tarmî et sana'û est rare. Et supprimer le wâw de cas comme darabahu et darabahum, chez ceux qui l'ajoutent, et le yâ' dans des cas comme tihi et hâdhihi."
+   ],
+   "tasks": [
+    {
+     "prompt": "Pourquoi al-qâdî et qâdin diffèrent-ils à la pause ?",
+     "answer": "Dans al-qâdî, le yâ' est là en liaison ; on le garde donc le plus souvent. Dans qâdin, le tanwîn l'avait déjà chassé ; la pause le laisse donc d'ordinaire de côté aussi."
+    },
+    {
+     "prompt": "Pourquoi supprimer le wâw de sana'û est-il rare, même à la fin d'un verset ?",
+     "answer": "Parce qu'il est le pronom, l'agent du verbe, et non simplement la dernière lettre d'un mot."
+    }
+   ],
+   "diagram": {
+    "caption": "Un yâ' ou un wâw final à la pause (p. 8)",
+    "labels": {
+     "Word": "Mot",
+     "More usual": "Plus courant",
+     "Note": "Remarque",
+     "kept": "gardé",
+     "dropping is allowed": "le supprimer est permis",
+     "dropped": "supprimé",
+     "keeping is allowed": "le garder est permis",
+     "by agreement": "d'un commun accord",
+     "ends of verses and lines": "fins de versets et de vers",
+     "both": "les deux",
+     "good usage": "de bon usage",
+     "dropping is rare": "le supprimer est rare",
+     "the wāw of junction": "le wâw de la liaison"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "À la pause sur al-qâdî, le yâ' est…",
+     "options": [
+      "toujours supprimé",
+      "le plus souvent gardé",
+      "le plus souvent supprimé",
+      "changé en hâ'"
+     ],
+     "explanation": "« Et le garder est plus courant. »"
+    },
+    {
+     "prompt": "À la pause sur qâdin, le yâ' est…",
+     "options": [
+      "le plus souvent laissé de côté",
+      "le plus souvent ramené",
+      "toujours ramené",
+      "changé en alif"
+     ],
+     "explanation": "C'est « l'inverse » de al-qâdî."
+    },
+    {
+     "prompt": "Tous s'accordent à garder le yâ' dans…",
+     "options": [
+      "al-qâdî",
+      "ghulâmî",
+      "hâdhihî",
+      "yâ murî"
+     ],
+     "explanation": "Le mot a déjà perdu sa hamza."
+    },
+    {
+     "prompt": "À la fin des versets du Coran et des vers de poésie, supprimer le yâ' ou le wâw est…",
+     "options": [
+      "une faute",
+      "peu solide",
+      "de bon usage",
+      "interdit"
+     ],
+     "explanation": "Garder et supprimer y sont tous deux « éloquents »."
+    },
+    {
+     "prompt": "Supprimer le wâw de lam yaghzû, « ils n'ont pas fait d'expédition », est rare parce que c'est…",
+     "options": [
+      "le pronom de l'agent",
+      "une lettre radicale",
+      "un signe du duel",
+      "une lettre ajoutée du schème"
+     ],
+     "explanation": "On ne supprime pas l'agent à la légère."
+    },
+    {
+     "prompt": "Ce qui est darabahû en liaison devient à la pause…",
+     "options": [
+      "darabahû",
+      "daraba",
+      "darabah",
+      "darabahâ"
+     ],
+     "explanation": "Le wâw qui suit le hâ' est supprimé."
+    }
+   ]
+  },
+  "113": {
+   "title": "La pause sur une hamza changée en la lettre de sa voyelle",
+   "body": [
+    "La hamza est un son dur sur lequel s'arrêter. La neuvième façon de faire la pause, « chez certains », est de mettre à sa place la lettre de sa propre voyelle : un wâw pour la damma, un alif pour la fatha, un yâ' pour la kasra. Les quatre exemples ont été choisis pour la lettre qui précède la hamza : al-kala' (l'herbage), avec une fatha avant elle ; et al-khab' (ce qui est caché), al-but' (la lenteur) et al-rid' (un auxiliaire), avec une lettre quiescente avant elle, après une fatha, une damma et une kasra.",
+    "Dans al-kala', le changement est simple : al-kalaw au raf', al-kalâ au nasb, al-kalay au jarr. Dans les trois autres, il y a deux étapes. La voyelle de la hamza passe sur la lettre quiescente qui la précède, et la hamza devient la voyelle longue qui lui répond : al-khabû, al-butû, al-ridû ; al-khabâ, al-butâ, al-ridâ ; al-khabî, al-butî, al-ridî.",
+    "Deux de ces formes ont une figure malaisée : al-ridû va de la kasra à la damma (fi'ul), et al-butî de la damma à la kasra (fu'il). L'arabe n'a pas de tels schèmes du nom. « Certains d'entre eux » prennent donc un autre chemin : ils font que la deuxième lettre suive, dans tous les cas, la voyelle de la première, et disent hâdhâ al-ridî et mina l-butû. L'état d'i'râb ne s'entend plus alors, mais le mot a une figure familière.",
+    "Tout cela concerne la hamza à la fin d'un mot, à la pause. La façon dont la hamza s'allège au milieu de la parole a son propre chapitre plus loin, et les règles y sont différentes."
+   ],
+   "terms": [
+    "mettre une lettre à la place de la hamza",
+    "l'herbage, le pâturage",
+    "une chose cachée",
+    "un auxiliaire, un appui",
+    "faire qu'une voyelle en suive une autre"
+   ],
+   "examples": [
+    "wâw, alif et yâ' pour les trois états",
+    "la voyelle déplacée en arrière, puis la lettre",
+    "la deuxième lettre amenée à suivre la première"
+   ],
+   "text": [
+    "Changer la hamza en une lettre de sa voyelle, chez certains, dans des cas comme hâdhâ al-kalaw, al-khabû, al-butû et al-ridû ; ra'aytu al-kalâ, al-khabâ, al-butâ et al-ridâ ; et marartu bi-l-kalay, al-khabî, al-butî et al-ridî. Certains d'entre eux disent hâdhâ al-ridî et mina l-butû, en faisant que l'une suive l'autre."
+   ],
+   "tasks": [
+    {
+     "prompt": "Expliquez les deux étapes de al-khab'u à al-khabû.",
+     "answer": "D'abord, la damma de la hamza passe sur le bâ', qui n'avait pas de voyelle. Puis la hamza est remplacée par la lettre de cette damma, un wâw."
+    },
+    {
+     "prompt": "Pourquoi certains disent-ils hâdhâ al-ridî au raf' ?",
+     "answer": "Al-ridû irait de la kasra à la damma, une figure qu'aucun nom n'a. Ils font donc que le dâl suive la kasra du râ', et la hamza devient un yâ'."
+    }
+   ],
+   "diagram": {
+    "caption": "La hamza remplacée à la pause (p. 8)",
+    "labels": {
+     "Word": "Mot",
+     "Nominative": "Raf'",
+     "Accusative": "Nasb",
+     "Genitive": "Jarr",
+     "al-kalaʾ": "al-kala'",
+     "al-khabʾ": "al-khab'",
+     "al-buṭʾ": "al-but'",
+     "al-ridʾ": "al-rid'"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Certains Arabes remplacent à la pause une hamza finale par…",
+     "options": [
+      "un hâ'",
+      "un nûn",
+      "la lettre de sa propre voyelle",
+      "la lettre qui la précède"
+     ],
+     "explanation": "« Changer la hamza en une lettre de sa voyelle. »"
+    },
+    {
+     "prompt": "Là où l'on remplace la hamza à la pause, al-kala'u, au raf', devient…",
+     "options": [
+      "al-kalaw",
+      "al-kalâ",
+      "al-kalay",
+      "al-kalah"
+     ],
+     "explanation": "La hamza a une damma, elle devient donc un wâw."
+    },
+    {
+     "prompt": "Dans al-khabâ, « la chose cachée » au nasb, le bâ' a une fatha qui vient…",
+     "options": [
+      "du khâ'",
+      "de l'article",
+      "de la hamza",
+      "de nulle part"
+     ],
+     "explanation": "La voyelle de la hamza est passée sur le bâ' quiescent."
+    },
+    {
+     "prompt": "Certains disent mina l-butû au lieu de mina l-butî pour…",
+     "options": [
+      "marquer le raf'",
+      "éviter d'aller de la damma à la kasra",
+      "garder la hamza",
+      "raccourcir le mot"
+     ],
+     "explanation": "On évite la figure fu'il en suivant la première voyelle."
+    },
+    {
+     "prompt": "Le schème que montrerait hâdhâ al-ridû est…",
+     "options": [
+      "fu'ul",
+      "fa'al",
+      "fi'il",
+      "fi'ul"
+     ],
+     "explanation": "De la kasra à la damma, ce qu'aucun nom n'a."
+    },
+    {
+     "prompt": "Faire la pause en changeant une hamza finale en wâw, en alif ou en yâ' est l'usage…",
+     "options": [
+      "de tous les Arabes",
+      "de certains Arabes",
+      "des poètes seulement",
+      "de personne"
+     ],
+     "explanation": "Le livre dit « chez certains »."
+    }
+   ]
+  },
+  "114": {
+   "title": "Redoubler la dernière lettre, et déplacer sa voyelle en arrière",
+   "body": [
+    "La dixième façon est de redoubler la dernière lettre : hâdhâ Ja'farr. Elle a quatre conditions : la lettre doit avoir une voyelle en liaison, être saine, ne pas être une hamza, et avoir une lettre voyellée avant elle. Le redoublement montre que la lettre avait une voyelle, car deux quiescentes ne peuvent pas se tenir ensemble en liaison. « C'est rare. » Al-qasabbâ, « les roseaux », dans un vers de rajaz, est irrégulier et contraint par le vers : la lettre y est redoublée comme à la pause et a pourtant une voyelle après elle, comme en liaison.",
+    "La onzième est de déplacer la voyelle de la dernière lettre sur celle qui la précède, quand celle-ci est quiescente et saine : hâdhâ bakur, marartu bi-bakir. C'est rare aussi. Cela empêche la voyelle de l'i'râb de se perdre, et cela met fin à la rencontre de deux quiescentes. Une fatha ne se déplace pas : on ne dit pas ra'aytu al-bakar.",
+    "Avec une hamza, la fatha aussi peut se déplacer, ra'aytu al-khaba', tout comme hâdhâ khabu' et marartu bi-khabi'. Une hamza après une lettre quiescente est si difficile à entendre à la pause que toute aide est bienvenue.",
+    "Le déplacement doit aussi laisser une figure qu'un nom peut avoir. On ne dit pas hâdhâ hibur de hibr, car fi'ul n'existe pas, ni min qufil de qufl, car fu'il n'est pas employé. La hamza, là encore, est à part : de al-rid' et de al-but', on dit bien hâdhâ al-ridu' et mina l-buti'. On supporte ici les mêmes figures, parce que la voyelle fait entendre la hamza, et qu'elles ne durent que le temps de la pause. Certains pourtant fuient même celles-ci, par la manière de suivre que nous avons rencontrée avec al-ridî : ils donnent à la deuxième lettre la voyelle de la première, hâdhâ al-ridi' et mina l-butu'."
+   ],
+   "terms": [
+    "redoubler une lettre",
+    "déplacer la voyelle d'une lettre sur celle qui la précède",
+    "une lettre saine, non un wâw, un yâ' ou un alif",
+    "la fuite : quitter une forme lourde pour une plus légère"
+   ],
+   "examples": [
+    "le râ' redoublé à la pause",
+    "la voyelle de l'i'râb déplacée en arrière",
+    "avec une hamza, la fatha se déplace aussi",
+    "cela se dit, pour la hamza, bien que la figure soit inhabituelle"
+   ],
+   "text": [
+    "Redoubler, dans une lettre voyellée, saine, autre que la hamza, avec une lettre voyellée avant elle, comme hâdhâ Ja'farr ; c'est rare, et des cas comme al-qasabbâ sont irréguliers, par contrainte.",
+    "Déplacer la voyelle, là où une lettre saine quiescente la précède, sauf la fatha, si ce n'est dans la hamza ; cela aussi est rare, comme hâdhâ bakur et khabu', marartu bi-bakir et khabi', et ra'aytu al-khaba'. On ne dit pas ra'aytu al-bakar, ni hâdhâ hibur, ni min qufil ; mais on dit hâdhâ al-ridu' et mina l-buti', et certains d'entre eux fuient et font que l'une suive l'autre."
+   ],
+   "tasks": [
+    {
+     "prompt": "Donnez les quatre conditions pour redoubler la dernière lettre à la pause.",
+     "answer": "La lettre a une voyelle en liaison ; elle est saine ; ce n'est pas une hamza ; et la lettre qui la précède a une voyelle."
+    },
+    {
+     "prompt": "Pourquoi dit-on hâdhâ bakur, mais non hâdhâ hibur ?",
+     "answer": "Fa'ul est un schème du nom, comme dans 'adud. Fi'ul, de la kasra à la damma, n'en est pas un."
+    },
+    {
+     "prompt": "Quelles deux choses obtient-on en déplaçant la voyelle ?",
+     "answer": "On garde la voyelle de l'i'râb, et l'on met fin à la rencontre de deux quiescentes à la fin du mot."
+    }
+   ],
+   "diagram": {
+    "caption": "Déplacer la voyelle en arrière (p. 8)",
+    "labels": {
+     "Word": "Mot",
+     "Moved": "Déplacée",
+     "Said?": "Se dit ?",
+     "bakr, nominative": "bakr, raf'",
+     "yes, rarely": "oui, rarement",
+     "bakr, genitive": "bakr, jarr",
+     "bakr, accusative": "bakr, nasb",
+     "al-bakar": "al-bakar",
+     "no: a fatḥa": "non : une fatha",
+     "khabʾ, accusative": "khab', nasb",
+     "yes: a hamza": "oui : une hamza",
+     "ḥibr, nominative": "hibr, raf'",
+     "ḥibur": "hibur",
+     "no: fiʿul": "non : fi'ul",
+     "qufl, genitive": "qufl, jarr",
+     "qufil": "qufil",
+     "no: fuʿil": "non : fu'il",
+     "ridʾ, nominative": "rid', raf'"
+    }
+   },
+   "quiz": [
+    {
+     "prompt": "Dans hâdhâ Ja'farr, la dernière lettre est…",
+     "options": [
+      "supprimée",
+      "redoublée",
+      "changée en hâ'",
+      "dotée d'une kasra"
+     ],
+     "explanation": "L'une des façons les plus rares de faire la pause."
+    },
+    {
+     "prompt": "Pour redoubler la dernière lettre à la pause, il faut que cette lettre soit…",
+     "options": [
+      "faible, après une voyelle longue",
+      "une hamza",
+      "après une lettre quiescente",
+      "saine, autre qu'une hamza, après une lettre voyellée"
+     ],
+     "explanation": "Ce sont les conditions que pose le livre."
+    },
+    {
+     "prompt": "L'irrégulier al-qasabbâ se trouve…",
+     "options": [
+      "dans le Coran",
+      "en vers, par contrainte",
+      "dans la langue de tous les jours",
+      "dans le parler du Hijâz"
+     ],
+     "explanation": "« Irréguliers, par contrainte. »"
+    },
+    {
+     "prompt": "De marartu bi-bakrin, en déplaçant la voyelle en arrière à la pause, on obtient…",
+     "options": [
+      "bi-bakir",
+      "bi-bakur",
+      "bi-bakar",
+      "bi-bikr"
+     ],
+     "explanation": "La kasra de l'i'râb passe sur le kâf."
+    },
+    {
+     "prompt": "À la pause, une fatha n'est déplacée en arrière que lorsque la dernière lettre est…",
+     "options": [
+      "un râ'",
+      "un lâm",
+      "un nûn",
+      "une hamza"
+     ],
+     "explanation": "On dit ra'aytu al-khaba', on ne dit pas ra'aytu al-bakar."
+    },
+    {
+     "prompt": "À la pause sur qufl, pourquoi ne dit-on pas min qufil ?",
+     "options": [
+      "une fatha ne peut pas être déplacée",
+      "le lâm est faible",
+      "la figure fu'il n'est pas de celles des noms",
+      "qufl est un pluriel"
+     ],
+     "explanation": "De la damma à la kasra : une figure que les noms n'emploient pas."
+    },
+    {
+     "prompt": "Pour fuir hâdhâ al-ridu', certains…",
+     "options": [
+      "font que la deuxième voyelle suive la première",
+      "suppriment la hamza",
+      "redoublent le dâl",
+      "ajoutent un hâ'"
+     ],
+     "explanation": "Ils suivent la kasra du râ' : hâdhâ al-ridi'."
+    },
+    {
+     "prompt": "On ne dit pas hâdhâ hibur à la pause, mais on dit hâdhâ al-ridu', parce que al-rid'…",
+     "options": [
+      "est un pluriel",
+      "a une lettre faible à la fin",
+      "se termine par une hamza",
+      "commence par un râ'"
+     ],
+     "explanation": "Pour la hamza, on supporte la figure fi'ul."
+    }
+   ]
   }
  }
 }
