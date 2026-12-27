@@ -364,7 +364,7 @@ de Engelse bronlijst, `packages/content/i18n/GLOSSARY.md`: Stijl, Woorden onder 
   beklaagde"; "the one addressed" = "iemand tot wie gesproken wordt" (de aangesprokene blijft de munada); affirmative
   speech = "bevestigende kalam"; jārr wa-majrūr = "jarr [met lange a] en majrur"; tabi' = "volger", bi-l-asala = "uit
   zichzelf"; 'atf al-nasaq = "de 'atf met partikels", 'atf al-bayan = "de verklarende 'atf"; tawkid lafzi / ma'nawi =
-  "nadruk in de bewoording / in de betekenis"; shadhdh = "afwijkend"; fasl = "de fasl (scheiding)"; harf al-khitab =
+  "nadruk in de bewoording / in de betekenis"; shadhdh = "onregelmatig" (besluit 27 december 2026; in alle boeken); fasl = "de fasl (scheiding)"; harf al-khitab =
   "het partikel van de aanspreking"; hukman = "impliciet"; "in fact / in potential" = "in feite / in aanleg"; jam'
   qilla / kathra = "het meervoud van weinigheid / van veelheid"; huduth / thubut = "het gebeuren / het blijven";
   i'timad = "steunen op"; ism al-tafdil = "de overtreffende vorm" (gevormd, niet "gebouwd"); mumayyiz = "de mumayyiz

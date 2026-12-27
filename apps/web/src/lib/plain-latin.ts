@@ -63,7 +63,7 @@ const FRENCH = new Set(
   dégât dégâts appât appâts fâcher fâché fâchée fâchés fâcheux fâcheuse fâcheuses gâcher gâché gâchée gâchis
   gâte gâtent gâter gâté gâtée gâtés gâtait gâterait grâce grâces disgrâce infâme idolâtrie
   hâte hâtes hâter hâté hâtée hâtés hâtant hâtif hâtive hâtives hâtivement
-  lâche lâches lâcher lâché lâchée lâchent lâcheté lâchement relâche relâcher relâché relâchée relâchement
+  lâche lâches lâcher lâché lâchée lâchent lâcheté lâchement relâche relâcher relâché relâchée relâchés relâchées relâchement
   mâle mâles mâcher mâché mâchée mâchoire mâchoires pâle pâles pâlir pâlit pâleur pâte pâtes pâté pâtés
   pâtisserie pâtre pâture pâtures pâturage pâturages pâturé pâturer pâtir pâtit pâtissent pâques
   tâche tâches tâcher tâché tâchent tâchons tâchez tâchait tâter tâte tâté tâtonner tâtonnement tâtonnements
