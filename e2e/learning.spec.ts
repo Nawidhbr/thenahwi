@@ -357,7 +357,7 @@ test("the glossary is free to read and finds a concept by its Arabic, its transl
   await page.locator('[data-facet="category"]').selectOption("sentence");
   expect(await shown.count()).toBeLessThan(total);
   await page.goto("/en/glossary/masdar/");
-  await expect(page.locator("h1")).toHaveText("The verbal noun");
+  await expect(page.locator("h1")).toHaveText("The verbal noun (masdar)");
   await expect(page.locator(".kb-body")).toBeVisible();
   // A term lesson stays out of search and points to its free entry.
   await page.goto("/en/terms/masdar/");
