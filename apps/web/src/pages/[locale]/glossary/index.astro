@@ -16,22 +16,27 @@ const { locale } = Astro.params as { locale: string };
 const ui = t(locale);
 const G = ui.kb.glossary;
 const cats = G.categories as Record<string, string>;
+const isAr = locale === "ar";
 const plainAr = (s: string) => s.normalize("NFC").replace(/[ً-ْٰـ]/g, "");
-// Sort key: Latin letters without their marks (ʿ, ʾ, ā …); Arabic without vowels and without the article.
-const key = (s: string) => (/[؀-ۿ]/.test(s) ? plainAr(s).replace(/^ال/, "") : s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/^[ʿʾ'‘’"“«]+/, ""));
+// Sort key: Latin letters without their marks (ʿ, ʾ, ā …) and without the article a name opens with ("De hal" stands under H);
+// Arabic without vowels and without al-. Turkish keeps its letters (İ is not I).
+const ARTICLE: Record<string, RegExp> = { en: /^(the|an?)\s+/i, nl: /^(de|het|een)\s+/i, fr: /^(?:(?:les?|la|une?|des)\s+|l['’])/i };
+const LEAD = /^[ʿʾ'‘’"“«\s]+/;
+const key = (s: string) =>
+  /[؀-ۿ]/.test(s) ? plainAr(s).replace(LEAD, "").replace(/^ال/, "") : (locale === "tr" ? s : s.normalize("NFD").replace(/[\u0300-\u036f]/g, "")).replace(LEAD, "").replace(ARTICLE[locale] ?? /^$/, "").replace(LEAD, "");
 const collator = new Intl.Collator(locale);
 const concepts = getBackground(locale)
   .concepts.map((c) => ({ ...c, k: key(c.name) }))
   .sort((a, b) => collator.compare(a.k, b.k));
 const groups: { letter: string; concepts: typeof concepts }[] = [];
 for (const c of concepts) {
-  const letter = c.k.charAt(0).toLocaleUpperCase(locale);
+  // The alif with a hamza stands with the alif, as in an Arabic dictionary.
+  const letter = c.k.charAt(0).replace(isAr ? /[أإآٱ]/ : /[أإٱ]/, "ا").toLocaleUpperCase(locale);
   const g = groups[groups.length - 1];
   if (g && g.letter === letter) g.concepts.push(c);
   else groups.push({ letter, concepts: [c] });
 }
 const categories = CONCEPT_CATEGORIES.filter((x) => concepts.some((c) => c.category === x));
-const isAr = locale === "ar";
 const Col = ui.kb.columns;
 ---
 

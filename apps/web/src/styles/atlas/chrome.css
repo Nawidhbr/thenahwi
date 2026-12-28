@@ -44,6 +44,17 @@
   .site-bar { gap: 12px 18px; }
   .site-nav { gap: 4px 16px; font-size: 0.9rem; }
 }
+/* The languages with longer words in the menu: the name goes sooner, and on the narrowest desktops the menu takes a row
+   of its own under the logo and the tools (Support and Sign in are icons there: see "Support and the account"). */
+@media (min-width: 1121px) and (max-width: 1279px) {
+  :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru)) .brand-latin { display: none; }
+  :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru)) .site-nav { gap: 4px 18px; }
+}
+@media (min-width: 901px) and (max-width: 1060px) {
+  :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru), :lang(fa)) .site-bar { flex-wrap: wrap; row-gap: 0; }
+  :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru), :lang(fa)) .site-nav { order: 1; flex-basis: 100%; }
+  :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru), :lang(fa)) .site-nav a { min-height: 44px; }
+}
 
 /* ----- The second row of a section (About; the study portal: levels, text, practice): its label as a kicker, the
    current page in ink on a blue rule. On phones it stays, as a strip that scrolls sideways. ----- */
@@ -159,7 +170,7 @@
 .nav-support svg { color: var(--blue); }
 .nav-support:hover { color: var(--ink); border-color: var(--ink); }
 /* Below a wide screen, Support and Sign in become square icons, so the menu never runs into them. */
-@media (max-width: 1240px) { .nav-support { width: 40px; padding: 0; justify-content: center; } .nav-support .nav-account-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+@media (max-width: 1279px) { .nav-support { width: 40px; padding: 0; justify-content: center; } .nav-support .nav-account-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
 .nav-account { display: inline-flex; align-items: center; color: var(--ink); text-decoration: none; }
 .nav-account-out { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 0; font-weight: 600; font-size: 0.9rem; white-space: nowrap; }
 .nav-account:hover .nav-account-out { border-color: var(--ink); color: var(--ink); }
@@ -183,12 +194,16 @@
 .account-menu-mod { display: none; }
 :root[data-moderator] .account-menu-mod { display: block; }
 .account-menu-out { width: 100%; }
-@media (max-width: 1240px) {
+@media (max-width: 1279px) {
   .nav-account-out { width: 40px; padding: 0; justify-content: center; }
   .nav-account-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
+/* The page is never wider than 1280 px, so where the menu's words are longer they stay icons on every screen. */
+:root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru)) :is(.nav-support, .nav-account-out) { width: 40px; padding: 0; justify-content: center; }
+:root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru)) :is(.nav-support, .nav-account-out) .nav-account-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 900px) {
-  .nav-support, .nav-account-out, .nav-account-in { width: 44px; height: 44px; }
+  :root .nav-support, :root .nav-account-out, .nav-account-in { width: 44px; height: 44px; }
+  :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru)) :is(.nav-support, .nav-account-out) { width: 44px; height: 44px; }
 }
 /* Small phones (360–400 px): the logo and the tools must fit on one row without sideways scrolling. */
 @media (max-width: 400px) {

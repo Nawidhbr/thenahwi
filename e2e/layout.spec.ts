@@ -21,3 +21,21 @@ for (const path of pages) {
     expect(errors, "script errors").toEqual([]);
   });
 }
+
+// The words of the menu are longer in some languages: on no desktop width does the menu run into the tools beside it.
+test("the menu keeps clear of the tools in every language", async ({ page }, info) => {
+  test.skip(info.project.name !== "desktop", "phones have the menu at the bottom");
+  await page.route("https://themantiqi.com/**", (r) => r.abort());
+  for (const locale of ["en", "nl", "ur", "fa", "tr", "id", "ru", "fr", "ar"]) {
+    await page.goto(`/${locale}/glossary/`);
+    for (const width of [905, 1000, 1065, 1125, 1200, 1245, 1280, 1440]) {
+      await page.setViewportSize({ width, height: 700 });
+      const over = await page.evaluate(() => {
+        const box = (e: Element) => e.getBoundingClientRect();
+        const items = [...document.querySelectorAll(".site-nav a, .header-tools > *, .site-bar > .nav-study, .site-bar > .brand")].filter((e) => box(e).width > 1 && box(e).height > 1);
+        return items.flatMap((a, i) => items.slice(i + 1).filter((b) => Math.min(box(a).right, box(b).right) - Math.max(box(a).left, box(b).left) > 1 && Math.min(box(a).bottom, box(b).bottom) - Math.max(box(a).top, box(b).top) > 1).map((b) => `${a.textContent?.trim()} / ${b.textContent?.trim()}`));
+      });
+      expect(over, `${locale} at ${width}`).toEqual([]);
+    }
+  }
+});

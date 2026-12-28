@@ -142,7 +142,7 @@ pipeline is in `docs/news.md`.
     says whose text is shown (`printNote`, `printNoteTranslated`, `printNoteArabic`).
 - **Glossary** `/glossary/` and `/glossary/<slug>/` (`background/concepts/`, schema `BackgroundConcept`): every concept
   of ṣarf and naḥw, free to read without an account, as the knowledge base's way into search. The A–Z list is a table by
-  letter (the term with its transliteration and definition, its topic, its Arabic; `.gl-…`) with a bar of letters, a search
+  letter (the term with its transliteration and definition, its topic, its Arabic; `.gl-…`; a name stands under the word itself, not under its article: "De hal" under H) with a bar of letters, a search
   field and a topic dropdown (`category`, through `scripts/scholars-filter.js`; a word it does not have as typed is looked
   for by its sound, as in the site search). An entry (since 29 December 2026; `pages/[locale]/glossary/[slug].astro`,
   `lib/concept.ts`) has:
