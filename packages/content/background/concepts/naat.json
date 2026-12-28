@@ -1,43 +1,125 @@
 {
   "slug": "naat",
-  "name": "The description (naʿt)",
+  "name": "The adjective (naʿt)",
   "arabic": "النَّعْتُ",
   "transliteration": "al-naʿt",
-  "alsoKnownAs": [
-    "naat",
-    "naʿt",
-    "ṣifa",
-    "adjective",
-    "attribute"
-  ],
+  "alsoKnownAs": ["naat", "naʿt", "nat", "sifa", "ṣifa", "adjective", "attributive adjective", "attribute", "manʿūt", "mawṣūf", "naʿt ḥaqīqī", "naʿt sababī"],
   "category": "followers",
-  "definition": "A follower that describes the noun before it and agrees with it in rafʿ, naṣb and jarr and in being definite or indefinite.",
+  "definition": "A word that describes the noun before it and agrees with it, as ʿālimun, “learned”, in rajulun ʿālimun, “a learned man”.",
+  "facts": {
+    "english": "Adjective, attribute",
+    "state": "That of the noun it describes",
+    "asks": "Which one? What kind of?",
+    "plural": "نُعُوتٌ (nuʿūt)"
+  },
   "body": [
-    "The naʿt is the first of the four followers (tawābiʿ): words with no iʿrāb of their own, which take the case of the word they follow. Zaydun al-ʿāqilu, the sensible Zayd: al-ʿāqilu follows zaydun in rafʿ and in being definite.",
-    "Al-Ājurrūmiyya's three examples show it following through all three cases of the noun."
+    "In رَجُلٌ عَالِمٌ (rajulun ʿālimun), “a learned man”, the word ʿālimun tells something that is in the man: his learning. It is the naʿt, in many books called ṣifa. The noun it describes, rajulun, is the manʿūt or mawṣūf. In Arabic the noun always comes first and its adjective after it.",
+    "The naʿt is a follower (tābiʿ): it has no case of its own but takes that of its noun. It agrees with it in four things: case, definite or indefinite, number and gender. So رِجَالٌ عَالِمُونَ (rijālun ʿālimūna), “learned men”, and امْرَأَةٌ عَالِمَةٌ (imraʾatun ʿālimatun), “a learned woman”. A proper name is definite without an article, so its adjective does take al-: زَيْدٌ الْعَاقِلُ (Zaydun al-ʿāqilu), “sensible Zayd”.",
+    "A second kind describes the noun through something that belongs to it. In رَجُلٌ عَالِمٌ أَبُوهُ (rajulun ʿālimun abūhu), “a man whose father is learned”, it is the father who is learned. This naʿt follows rajulun in case and definiteness only. For the rest it is like a verb before its doer: singular, and with the gender of the noun after it.",
+    "What is it for? It narrows an indefinite noun: not any man, but a learned one. It makes a definite noun clear: which Zayd is meant. Where nothing has to be told apart it praises, blames or stresses, as in نَفْخَةٌ وَاحِدَةٌ (nafkhatun wāḥidatun), “a single blast” (al-Ḥāqqa 69:13)."
+  ],
+  "recognise": [
+    "Look at the word after a noun. Does it tell what that noun is like?",
+    "Compare the endings: a naʿt has the case of its noun, and both have al- or neither has it. After a name the naʿt has al-.",
+    "If gender or number does not match, look for a noun after it with a pronoun: ʿālimun abūhu. Then that noun has the quality."
+  ],
+  "kinds": [
+    {
+      "name": "The true naʿt",
+      "arabic": "النَّعْتُ الْحَقِيقِيُّ",
+      "text": "Describes the noun itself and agrees with it in all four things.",
+      "example": "جَاءَتْنِي امْرَأَةٌ صَالِحَةٌ"
+    },
+    {
+      "name": "The naʿt by a tie",
+      "arabic": "النَّعْتُ السَّبَبِيُّ",
+      "text": "Describes something bound to the noun by a pronoun: “a man whose mother was standing”.",
+      "example": "مَرَرْتُ بِرَجُلٍ قَائِمَةٍ أُمُّهُ"
+    },
+    {
+      "name": "A sentence",
+      "arabic": "الْجُمْلَةُ الْخَبَرِيَّةُ",
+      "text": "A statement can describe an indefinite noun, if it holds a pronoun of that noun. A command or a question cannot.",
+      "example": "مَرَرْتُ بِرَجُلٍ أَبُوهُ عَالِمٌ"
+    },
+    {
+      "name": "A word that is not derived",
+      "arabic": "النَّعْتُ بِغَيْرِ الْمُشْتَقِّ",
+      "text": "Most adjectives are derived, such as participles. Dhū, “owner of”, serves too, and so does a maṣdar: rajulun ʿadlun, “a just man”. Ibn al-Ḥājib does not ask for a derived word at all.",
+      "example": "رَجُلٌ ذُو مَالٍ"
+    },
+    {
+      "name": "The naʿt cut off",
+      "arabic": "قَطْعُ النَّعْتِ",
+      "text": "If the noun is known without it, the naʿt may leave its case: rafʿ with “he is” understood, or naṣb with “I praise” or “I blame”, as in al-Masad 111:4 in the reading of ʿĀṣim.",
+      "example": "وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ"
+    }
   ],
   "examples": [
     {
       "arabic": "قَامَ زَيْدٌ الْعَاقِلُ",
-      "text": "Sensible Zayd stood."
+      "text": "Sensible Zayd stood.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "قَامَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "الْعَاقِلُ", "role": "naʿt of Zayd, in rafʿ with ḍamma; definite, as a name is" }
+      ]
     },
     {
       "arabic": "رَأَيْتُ زَيْدًا الْعَاقِلَ",
-      "text": "I saw sensible Zayd."
+      "text": "I saw sensible Zayd: both in naṣb.",
+      "source": "al-Ājurrūmiyya"
     },
     {
       "arabic": "مَرَرْتُ بِزَيْدٍ الْعَاقِلِ",
-      "text": "I passed by sensible Zayd (al-Ājurrūmiyya)."
+      "text": "I passed by sensible Zayd: both in jarr.",
+      "source": "al-Ājurrūmiyya"
+    },
+    {
+      "arabic": "مِنْ هَذِهِ الْقَرْيَةِ الظَّالِمِ أَهْلُهَا",
+      "text": "From this town whose people are wrongdoers.",
+      "source": "al-Nisāʾ 4:75",
+      "irab": [
+        { "word": "مِنْ", "role": "particle of jarr" },
+        { "word": "هَذِهِ", "role": "demonstrative, fixed, in the place of jarr" },
+        { "word": "الْقَرْيَةِ", "role": "naʿt of the demonstrative (others: its badal), in jarr with kasra" },
+        { "word": "الظَّالِمِ", "role": "naʿt by a tie of al-qarya, in jarr with kasra; masculine like ahl, not feminine like the town" },
+        { "word": "أَهْلُهَا", "role": "doer of al-ẓālim, in rafʿ with ḍamma, and muḍāf; the hā goes back to the town" }
+      ]
     }
   ],
-  "related": [
-    "atf",
-    "tawkid",
-    "badal"
+  "compare": [
+    {
+      "slug": "khabar",
+      "text": "The naʿt agrees with its noun in definiteness, and the two make a phrase: الرَّجُلُ الْعَاقِلُ (al-rajulu al-ʿāqilu), “the sensible man”. If only the first has al-, the two make a sentence and the second is a predicate (khabar): الرَّجُلُ عَاقِلٌ (al-rajulu ʿāqilun), “the man is sensible”."
+    },
+    {
+      "slug": "hal",
+      "text": "The naʿt tells which one is meant and follows its noun. The ḥāl tells how someone was during the act; it is indefinite and always in naṣb. A sentence after an indefinite noun is a naʿt, after a definite noun a ḥāl."
+    },
+    {
+      "slug": "badal",
+      "text": "The naʿt names a quality, the badal the thing itself again. In جَاءَنِي زَيْدٌ أَخُوكَ (jāʾanī Zaydun akhūka), “Zayd, your brother, came to me”, akhūka is a person, not a quality: a badal."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 20, "text": 0 },
+    { "book": "qatr", "lesson": 41, "text": 0 },
+    { "book": "kafiya", "lesson": 108, "text": 0 },
+    { "book": "alfiyya", "lesson": 142, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 20 },
+    { "book": "nahwmir", "lesson": 34 },
+    { "book": "hidaya", "lesson": 26 },
+    { "book": "qatr", "lesson": 41 },
+    { "book": "kafiya", "lesson": 106 },
+    { "book": "kafiya", "lesson": 108 },
+    { "book": "jami", "lesson": 118 },
+    { "book": "alfiyya", "lesson": 142 }
+  ],
+  "quiz": ["ajurrumiyya-20-1", "ajurrumiyya-20-7", "ajurrumiyya-20-5", "nahwmir-34-7", "kafiya-108-5"],
+  "related": ["hal", "khabar", "badal", "atf-bayan", "sifa-mushabbaha", "marifa-nakira"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

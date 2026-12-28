@@ -3,30 +3,107 @@
   "name": "The diminutive (taṣghīr)",
   "arabic": "التَّصْغِيرُ",
   "transliteration": "al-taṣghīr",
-  "alsoKnownAs": [
-    "tasghir",
-    "taṣghīr",
-    "diminutive",
-    "fuayl",
-    "fuʿayl"
-  ],
+  "alsoKnownAs": ["tasghir", "tasgheer", "taṣghīr", "ism al-taṣghīr", "ism al-tasghir", "al-muṣaghghar", "diminutive", "diminutive noun", "fuʿayl", "fuayl"],
   "category": "derived",
-  "definition": "Changing a noun to the pattern fuʿayl (and its longer forms) to make it small, dear or slight: nuṣayr from naṣr.",
+  "definition": "A change in the shape of a noun that says “little” by itself: rajul, “man”, becomes rujayl, “little man”.",
+  "facts": {
+    "english": "Diminutive",
+    "opposite": "The plain noun, al-mukabbar"
+  },
   "body": [
-    "A three-letter noun becomes fuʿayl (rajul, rujayl), a four-letter one fuʿayʿil, a longer one fuʿayʿīl. The books set out how the weak letters return to their aṣl in the diminutive and which nouns cannot take it; al-Shāfiya and the Alfiyya have a chapter on it, and al-Amthila gives nuṣayr among the forms of naṣara."
+    "رَجُلٌ (rajulun) is a man, رُجَيْلٌ (rujaylun) a little man, with no adjective beside it. What is made less follows from the word: the size of a thing, its worth, its number (“a few dirhams”), or a distance in time or place. The form can also show that something is dear.",
+    "It is made in three steps. The first letter takes ḍamma, the second takes fatḥa, and a yāʾ with sukūn comes third. A noun of three letters is then finished: fuʿayl. In a longer noun the letter after the yāʾ takes kasra: دِرْهَمٌ (dirhamun), دُرَيْهِمٌ (durayhimun). It keeps fatḥa before an ending of the feminine, as in ḥubaylā from ḥublā, “pregnant”.",
+    "The diminutive shows what a word is made of. بَابٌ (bābun), “door”, has an alif that was once a wāw, and the wāw comes back: بُوَيْبٌ (buwaybun). A lost root letter comes back too: dam, “blood”, dumayy. And if a noun of three letters is feminine without showing it, the tāʾ appears: دَارٌ (dārun), “house”, دُوَيْرَةٌ (duwayratun). The grammarians use it as a test for all three.",
+    "Only declinable nouns have a diminutive. Verbs, particles and pronouns have none, and a participle has none while it governs an object. Against the rule the Arabs made it of a few fixed words, such as dhā, “this”: dhayyā."
+  ],
+  "recognise": [
+    "Look for ḍamma on the first letter, fatḥa on the second and a yāʾ with sukūn in third place: u, a, y.",
+    "Take the yāʾ out and see whether a known noun is left: nuṣayr, naṣr.",
+    "If the second letter is a wāw, the plain noun may have an alif there: buwayb, bāb.",
+    "Do not conclude too quickly that something is small. Some words were coined in this shape, as kumayt, “a bay horse”, and many names have it."
+  ],
+  "kinds": [
+    {
+      "name": "Three letters: fuʿayl",
+      "arabic": "فُعَيْلٌ",
+      "text": "For a noun of three letters: a little man.",
+      "example": "رُجَيْلٌ"
+    },
+    {
+      "name": "Four letters: fuʿayʿil",
+      "arabic": "فُعَيْعِلٌ",
+      "text": "With kasra after the yāʾ: a little scorpion, from ʿaqrab.",
+      "example": "عُقَيْرِبٌ"
+    },
+    {
+      "name": "With a long vowel: fuʿayʿīl",
+      "arabic": "فُعَيْعِيلٌ",
+      "text": "For four letters with a long vowel before the last: a little key, from miftāḥ.",
+      "example": "مُفَيْتِيحٌ"
+    },
+    {
+      "name": "The clipped diminutive",
+      "arabic": "تَصْغِيرُ التَّرْخِيمِ",
+      "text": "All added letters are dropped first. Aḥmad, Ḥāmid and Maḥmūd all give Ḥumayd.",
+      "example": "حُمَيْدٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "نُصَيْرٌ",
-      "text": "nuṣayr, the diminutive of naṣr, in al-Amthila."
+      "text": "A little help, from naṣr.",
+      "source": "al-Amthila",
+      "irab": [
+        { "word": "نُصَيْرٌ", "role": "root n-ṣ-r, pattern fuʿayl: ḍamma on the nūn, fatḥa on the ṣād, then the yāʾ of the diminutive" }
+      ]
+    },
+    {
+      "arabic": "جَاءَنِي أُخَيُّكَ",
+      "text": "Your little brother came to me.",
+      "source": "Sharḥ Jāmī",
+      "irab": [
+        { "word": "جَاءَنِي", "role": "past verb, fixed on fatḥa; the nūn protects it, and the yāʾ is its object, in the place of naṣb" },
+        { "word": "أُخَيُّكَ", "role": "its doer (fāʿil), in rafʿ with ḍamma, not with wāw, because it is a diminutive; from akh, whose lost last letter has come back; the kāf is muḍāf ilayhi, in the place of jarr" }
+      ]
+    },
+    {
+      "arabic": "يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ",
+      "text": "My dear son, do not set up partners with God. Luqmān speaks to his son with love.",
+      "source": "Luqmān 31:13",
+      "irab": [
+        { "word": "يَا", "role": "particle of the call" },
+        { "word": "بُنَيَّ", "role": "the one called, in naṣb with a fatḥa assumed, for it is muḍāf to the yāʾ of the speaker; the diminutive of ibn: its first hamza falls and its lost last letter returns" },
+        { "word": "لَا", "role": "lā of prohibition, which puts the verb in jazm" },
+        { "word": "تُشْرِكْ", "role": "muḍāriʿ in jazm with sukūn; its doer is hidden: “you”" },
+        { "word": "بِاللَّهِ", "role": "particle of jarr and its noun, in jarr with kasra; attached to the verb" }
+      ]
     }
   ],
-  "related": [
-    "asl",
-    "ishtiqaq"
+  "compare": [
+    {
+      "slug": "jam-taksir",
+      "text": "Both change the inside of the noun and bring letters back: abwāb and buwayb both show the wāw of bāb. The vowels tell them apart: a diminutive always begins with u, a, and a yāʾ in third place."
+    },
+    {
+      "slug": "tarkhim",
+      "text": "Tarkhīm shortens the name of someone called by cutting its end. The diminutive of tarkhīm shares only the idea of cutting: it drops the added letters, wherever they stand, and then makes the root small."
+    }
   ],
-  "books": [
-    "shafiya",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "shafiya", "lesson": 59, "text": 0 },
+    { "book": "shafiya", "lesson": 59, "text": 1 },
+    { "book": "shafiya", "lesson": 68, "text": 2 },
+    { "book": "alfiyya", "lesson": 228, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "amthila", "lesson": 18 },
+    { "book": "nahwmir", "lesson": 12 },
+    { "book": "shafiya", "lesson": 59 },
+    { "book": "shafiya", "lesson": 61 },
+    { "book": "alfiyya", "lesson": 228 },
+    { "book": "alfiyya", "lesson": 231 }
+  ],
+  "quiz": ["amthila-18-1", "shafiya-59-2", "shafiya-60-1", "shafiya-61-1", "shafiya-68-6"],
+  "related": ["nisba", "jam-taksir", "asl", "mudhakkar-muannath", "asma-khamsa", "ism-ala"],
+  "books": ["shafiya", "alfiyya"]
 }

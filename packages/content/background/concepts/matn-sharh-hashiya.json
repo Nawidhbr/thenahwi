@@ -1,34 +1,82 @@
 {
   "slug": "matn-sharh-hashiya",
-  "name": "Text, commentary and gloss (matn, sharḥ, ḥāshiya)",
-  "arabic": "المَتْنُ وَالشَّرْحُ وَالحَاشِيَةُ",
+  "name": "Text, commentary, gloss (matn, sharḥ, ḥāshiya)",
+  "arabic": "الْمَتْنُ وَالشَّرْحُ وَالْحَاشِيَةُ",
   "transliteration": "al-matn wa-l-sharḥ wa-l-ḥāshiya",
-  "alsoKnownAs": [
-    "matn",
-    "sharh",
-    "sharḥ",
-    "hashiya",
-    "ḥāshiya",
-    "taqrir",
-    "taqrīr",
-    "taliq",
-    "taʿlīq",
-    "commentary",
-    "gloss"
-  ],
+  "alsoKnownAs": ["matn", "mutun", "matan", "sharh", "shuruh", "hashiya", "hashiyah", "hawashi", "taqrīr", "taʿlīq", "commentary", "gloss"],
   "category": "jargon",
-  "definition": "The layers of a madrasa book: the short text learnt by heart (matn), the commentary that explains it (sharḥ), and the gloss written on the commentary (ḥāshiya), sometimes with notes on the gloss (taqrīr).",
+  "definition": "The layers of a madrasa book: the short text learnt by heart (matn), its commentary (sharḥ), and the gloss on the commentary (ḥāshiya).",
+  "facts": {
+    "english": "Base text, commentary, gloss",
+    "plural": "مُتُونٌ، شُرُوحٌ، حَوَاشٍ (mutūn, shurūḥ, ḥawāshin)"
+  },
   "body": [
-    "Most books of grammar the madrasas read come in layers. Ibn al-Ḥājib's al-Kāfiya is the matn; Jāmī's al-Fawāʾid al-Ḍiyāʾiyya is a sharḥ on it; ʿAbd al-Ghafūr al-Lārī's and ʿIṣām al-Dīn's are ḥāshiyas on Jāmī. The Alfiyya has the same shape: Ibn ʿAqīl's and al-Ushmūnī's sharḥs, and al-Khuḍarī's and al-Ṣabbān's ḥāshiyas on them.",
-    "A sharḥ may be mixed (mamzūj), weaving the matn's words into its own sentences, or set out passage by passage ('his words…, I say…'). A taʿlīq is a looser set of notes. Reading a book with its sharḥ and ḥāshiya is how the madrasa teaches the student to argue."
+    "A matn is a short text that says as much as possible in as few words as possible. It is made to be learnt by heart, in prose, as al-Ājurrūmiyya and al-Kāfiya, or in verse, as the Alfiyya. Al-Kāfiya spends one line on a rule that needs a page to explain. The student carries the line in memory; the teacher or a book gives the page.",
+    "That book is the sharḥ. It goes through the matn word by word: what the word means, why it was chosen, what it keeps out, which objections can be raised and how they are answered. On al-Kāfiya the madrasas of India and the Ottoman lands read al-Fawāʾid al-Ḍiyāʾiyya, which Jāmī (d. 898/1492) wrote for his son Ḍiyāʾ al-Dīn Yūsuf. On the Alfiyya one reads Ibn ʿAqīl or al-Ushmūnī.",
+    "A sharḥ has readers who find difficulties in it, and they write on it in turn. That is the ḥāshiya, the “margin”, and there it often stands in the print. ʿAbd al-Ghafūr al-Lārī and ʿIṣām al-Dīn wrote ḥāshiyas on Jāmī, al-Ṣabbān one on al-Ushmūnī. Notes on a ḥāshiya are called taqrīr, and a looser set of notes taʿlīq.",
+    "Nothing in the upper layers need change a rule. They teach how to read exactly and how to argue. That is why a madrasa stays with one matn for so long."
   ],
-  "examples": [],
-  "related": [
-    "fa-in-qila",
-    "fihi-nazar"
+  "recognise": [
+    "Find the words of the matn first. A print marks them with ornaments or brackets; in our lessons they stand between « ».",
+    "Read them alone, and see what they say. Then read them again with the words the commentator has put between them.",
+    "Look for the small words that carry the explanation: ay, “that is”; fa-in qulta, “if you say”, for an objection; qultu, “I say”, for its answer."
   ],
-  "books": [
-    "kafiya",
-    "alfiyya"
-  ]
+  "kinds": [
+    {
+      "name": "Matn in prose",
+      "arabic": "مُخْتَصَرٌ",
+      "text": "A handbook in the fewest words, often called mukhtaṣar, “abridgement”, or muqaddima, “introduction”.",
+      "example": "فَهَذَا مُخْتَصَرٌ مَضْبُوطٌ فِي النَّحْوِ"
+    },
+    {
+      "name": "Matn in verse",
+      "arabic": "نَظْمٌ",
+      "text": "A teaching poem, easy to keep in memory, such as the Alfiyya and the Lāmiyya.",
+      "example": "فَهَاكَ نَظْمًا مُحِيطًا بِالْمُهِمِّ"
+    },
+    {
+      "name": "Mixed commentary",
+      "arabic": "شَرْحٌ مَمْزُوجٌ",
+      "text": "The commentator weaves the matn into his own sentences, so that the two read as one text. So Jāmī."
+    },
+    {
+      "name": "Commentary by passages",
+      "arabic": "قَوْلُهُ",
+      "text": "A piece of the matn is quoted, “his words…”, and then explained, “I say…”."
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "وَيَجُوزُ صَرْفُهُ لِلضَّرُورَةِ أَوْ لِلتَّنَاسُبِ",
+      "text": "“Its full declension is allowed for necessity or for harmony.” The matn: one line on the diptote, to be learnt as it stands.",
+      "source": "al-Kāfiya"
+    },
+    {
+      "arabic": "«وَيَجُوزُ» أَيْ لَا يَمْتَنِعُ",
+      "text": "“‘And it is allowed’, that is, it is not impossible.” The sharḥ on the first word of that line. Jāmī goes on in the same way with every word that follows it.",
+      "source": "al-Fawāʾid al-Ḍiyāʾiyya"
+    },
+    {
+      "arabic": "فَهَذِهِ فَوَائِدُ وَافِيَةٌ بِحَلِّ مُشْكِلَاتِ الْكَافِيَةِ",
+      "text": "“These are benefits sufficient to resolve the difficulties of al-Kāfiya.” A commentator says what his book is for. The benefits, fawāʾid, gave it its name.",
+      "source": "al-Fawāʾid al-Ḍiyāʾiyya"
+    }
+  ],
+  "passages": [
+    { "book": "lamiyya", "lesson": 1, "text": 1 },
+    { "book": "shafiya", "lesson": 1, "text": 0 },
+    { "book": "jami", "lesson": 21, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "hidaya", "lesson": 1 },
+    { "book": "lamiyya", "lesson": 1 },
+    { "book": "shafiya", "lesson": 1 },
+    { "book": "jami", "lesson": 1 },
+    { "book": "jami", "lesson": 2 },
+    { "book": "jami", "lesson": 21 },
+    { "book": "alfiyya", "lesson": 1 }
+  ],
+  "quiz": ["jami-1-1", "jami-1-2", "jami-1-7"],
+  "related": ["fa-in-qila", "fihi-nazar", "hadd", "shahid", "tanbih", "ilm-al-nahw"],
+  "books": ["kafiya", "alfiyya", "ajurrumiyya"]
 }

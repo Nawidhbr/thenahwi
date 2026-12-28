@@ -1,40 +1,192 @@
 {
   "slug": "ibdal",
   "name": "Substitution (ibdāl)",
-  "arabic": "الإِبْدَالُ",
+  "arabic": "الْإِبْدَالُ",
   "transliteration": "al-ibdāl",
   "alsoKnownAs": [
     "ibdal",
-    "ibdāl",
-    "substitution"
+    "ibdaal",
+    "substitution",
+    "consonant substitution",
+    "letters of substitution",
+    "ḥurūf al-ibdāl",
+    "tāʾ of iftaʿala",
+    "iftiʿāl changes"
   ],
   "category": "sound-weak",
-  "definition": "Putting one letter in the place of another in a word, for ease of pronunciation, outside the changes of the weak letters: above all the tāʾ of the pattern iftaʿala after certain letters.",
+  "definition": "Putting one letter in the place of another in a word: iṣṭabara, “he was patient”, for iṣtabara, with a ṭāʾ where the pattern has a tāʾ.",
+  "facts": {
+    "english": "Substitution, consonant change",
+    "asks": "Which letter stood here before?"
+  },
   "body": [
-    "The best-known case is the pattern iftaʿala. After ṣād, ḍād, ṭāʾ and ẓāʾ its tāʾ becomes ṭāʾ (iṣṭabara from ṣ-b-r); after dāl, dhāl and zāy it becomes dāl (izdajara from z-j-r); and a first-letter wāw or yāʾ becomes tāʾ and merges with it (ittaʿada from w-ʿ-d). Ibdāl also names the change of a weak letter to hamza (qāʾil from q-w-l).",
-    "The books separate ibdāl from iʿlāl, though they overlap, and list the letters of substitution; Ibn ʿUṣfūr's al-Mumtiʿ and al-Shāfiya treat them in full, and Abū al-Ṭayyib al-Lughawī wrote a book of substituted words."
+    "Al-Shāfiya defines ibdāl as putting a letter in the place of another. تُرَاثٌ (turāthun), “inheritance”, belongs to the root w-r-th, so its tāʾ stands for a wāw. مَاءٌ (māʾun), “water”, was māh: its plural مِيَاهٌ (miyāhun) still has the hāʾ. The name is wide. It takes in the turning of the weak letters, other changes made by rule, and changes heard in single words or from single tribes.",
+    "The rule one meets most is that of the pattern iftaʿala, whose added tāʾ suits itself to the letter before it. After ṣād, ḍād, ṭāʾ and ẓāʾ it becomes a ṭāʾ: اصْطَبَرَ (iṣṭabara), “he was patient”. After dāl, dhāl and zāy it becomes a dāl: ازْدَجَرَ (izdajara), “he was restrained”. If the first root letter is a wāw or a yāʾ, that letter itself becomes a tāʾ and merges: اتَّعَدَ (ittaʿada), “he accepted a promise”. The change runs through all the forms.",
+    "A hamza often stands for a weak letter. So at the end of a word after an added alif, كِسَاءٌ (kisāʾun), “a garment”, from k-s-w, and in the participle of a hollow verb, قَائِلٌ (qāʾilun), “saying”, from q-w-l.",
+    "The books count the letters of substitution differently. Marāḥ al-arwāḥ has fifteen and al-Shāfiya fourteen. Ibn Mālik gathers nine, those used by rule, in the phrase hadaʾtu mūṭiyā."
+  ],
+  "recognise": [
+    "Compare kindred words. What they share is the root: beside turāth stands وَرِثَ (waritha), “to inherit”, with its wāw.",
+    "On the pattern iftaʿala, take a ṭāʾ after ṣ, ḍ, ṭ, ẓ, or a dāl after d, dh, z, for the added tāʾ. So look up izdajara under z-j-r.",
+    "A doubled tāʾ at the start of that pattern may hide a wāw: ittaqā, “to guard oneself”, is from w-q-y.",
+    "A hamza after a long ā often stands for a wāw or a yāʾ: qāʾil, بَائِعٌ (bāʾiʿun), “selling”."
+  ],
+  "kinds": [
+    {
+      "name": "Required by rule",
+      "arabic": "وُجُوبًا مُطَّرِدًا",
+      "text": "It must be done in every word of that shape: the hamza of qāʾil, the ṭāʾ of iṣṭabara.",
+      "example": "قَائِلٌ"
+    },
+    {
+      "name": "Allowed by rule",
+      "arabic": "جَوَازًا مُطَّرِدًا",
+      "text": "It may be done in every word of that shape: ujūh for wujūh, “faces”, since a ḍamma is heavy on a wāw.",
+      "example": "أُجُوهٌ"
+    },
+    {
+      "name": "Heard only",
+      "text": "Found in some words, not to be copied in others: the hamza of māʾ, for a hāʾ.",
+      "example": "مَاءٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "اصْطَبَرَ",
-      "text": "iṣṭabara, from ṣ-b-r on iftaʿala: the tāʾ becomes ṭāʾ after ṣād."
+      "text": "iṣṭabara, “he was patient”: a ṭāʾ for the tāʾ after ṣād.",
+      "source": "al-Maqṣūd",
+      "irab": [
+        {
+          "word": "اصْطَبَرَ",
+          "role": "past of iftaʿala, root ṣ-b-r: ṣād is the first root letter, and the added tāʾ after it became a ṭāʾ"
+        }
+      ]
     },
     {
       "arabic": "ازْدَجَرَ",
-      "text": "izdajara, from z-j-r: the tāʾ becomes dāl after zāy."
+      "text": "izdajara, “he was restrained”: a dāl for the tāʾ after zāy.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "ازْدَجَرَ",
+          "role": "past of iftaʿala, root z-j-r: the added tāʾ after the zāy became a dāl"
+        }
+      ]
     },
     {
       "arabic": "اتَّعَدَ",
-      "text": "ittaʿada, from w-ʿ-d: the wāw becomes tāʾ and merges with the tāʾ of the pattern."
+      "text": "ittaʿada, “he accepted a promise”: a tāʾ for the wāw of the root.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "اتَّعَدَ",
+          "role": "past of iftaʿala, root w-ʿ-d: the wāw became a tāʾ and merged with the added tāʾ"
+        }
+      ]
+    },
+    {
+      "arabic": "وَادَّكَرَ بَعْدَ أُمَّةٍ",
+      "text": "And he remembered after a time.",
+      "source": "Yūsuf 12:45",
+      "irab": [
+        {
+          "word": "وَادَّكَرَ",
+          "role": "the wāw joins; past of iftaʿala, root dh-k-r: the added tāʾ became a dāl, then the dhāl became one too and they merged; its doer is hidden: “he”"
+        },
+        {
+          "word": "بَعْدَ",
+          "role": "ẓarf of time, in naṣb with fatḥa; it is muḍāf"
+        },
+        {
+          "word": "أُمَّةٍ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "ilal",
+      "text": "The turning of a wāw into an alif in قَالَ (qāla), “he said”, falls under both names. Iʿlāl looks at the weak letters only and also covers moving a vowel and dropping. Ibdāl looks at any letter, but only at one letter for another."
+    },
+    {
+      "slug": "badal",
+      "text": "Badal is a word of naḥw: a noun that follows another and is the one really meant, as akhūka in جَاءَنِي زَيْدٌ أَخُوكَ (jāʾanī Zaydun akhūka), “Zayd, your brother, came to me”. Ibdāl happens inside a word."
+    }
+  ],
+  "passages": [
+    {
+      "book": "maqsud",
+      "lesson": 16,
+      "text": 1
+    },
+    {
+      "book": "izzi",
+      "lesson": 10,
+      "text": 2
+    },
+    {
+      "book": "shafiya",
+      "lesson": 172,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 253,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "maqsud",
+      "lesson": 16
+    },
+    {
+      "book": "izzi",
+      "lesson": 10
+    },
+    {
+      "book": "marah",
+      "lesson": 33
+    },
+    {
+      "book": "marah",
+      "lesson": 58
+    },
+    {
+      "book": "shafiya",
+      "lesson": 172
+    },
+    {
+      "book": "shafiya",
+      "lesson": 177
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 253
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 263
+    }
+  ],
+  "quiz": [
+    "maqsud-16-3",
+    "izzi-10-7",
+    "izzi-10-4",
+    "marah-58-5",
+    "shafiya-172-2"
   ],
   "related": [
     "ilal",
     "idgham",
-    "mazid"
+    "mazid",
+    "huruf-al-ziyada",
+    "mithal"
   ],
   "books": [
     "shafiya",
-    "izzi"
+    "izzi",
+    "alfiyya"
   ]
 }

@@ -1,38 +1,116 @@
 {
   "slug": "maful-bih",
-  "name": "The direct object",
-  "arabic": "المَفْعُولُ بِهِ",
+  "name": "The direct object (mafʿūl bihi)",
+  "arabic": "الْمَفْعُولُ بِهِ",
   "transliteration": "al-mafʿūl bihi",
-  "alsoKnownAs": [
-    "maful bihi",
-    "mafʿūl bih",
-    "object"
-  ],
-  "category": "sentence",
-  "definition": "The manṣūb noun on which the act falls, such as ʿamran in ḍaraba zaydun ʿamran.",
+  "alsoKnownAs": ["maful bihi", "maful bih", "mafʿūl bih", "mafool bihi", "mafoul bihi", "object", "direct object", "accusative object"],
+  "term": "maful-bih",
+  "category": "accusatives",
+  "definition": "The noun in naṣb on which the doer's act falls: ʿAmran in ḍaraba Zaydun ʿAmran, “Zayd struck ʿAmr”.",
+  "facts": {
+    "english": "Direct object",
+    "state": "Naṣb",
+    "asks": "Whom? What?",
+    "opposite": "The doer (fāʿil)"
+  },
   "body": [
-    "In ضَرَبَ زَيْدٌ عَمْرًا (Zayd struck ʿAmr), ʿamran is the mafʿūl bihi: the striking fell on him. Only a transitive verb (mutaʿaddī) takes one; قَامَ (he stood) takes none.",
-    "Al-Ājurrūmiyya defines it as the manṣūb noun on which the act falls. It can also be a pronoun: نَصَرَنِي (he helped me), where the -nī is the object."
+    "In ضَرَبَ زَيْدٌ عَمْرًا (ḍaraba Zaydun ʿAmran), “Zayd struck ʿAmr”, Zayd does the striking and it falls on ʿAmr. ʿAmran is the mafʿūl bihi, “the one to whom it is done”. The naṣb shows it, not the place: ضَرَبَ عَمْرًا زَيْدٌ (ḍaraba ʿAmran Zaydun) still means that Zayd struck ʿAmr.",
+    "Only a transitive verb (mutaʿaddī) has such an object. After an intransitive verb the act reaches a noun through a particle: مَرَرْتُ بِزَيْدٍ (marartu bi-Zaydin), “I passed by Zayd”, with Zayd in jarr. Some verbs have two objects: أَعْطَيْتُ زَيْدًا دِرْهَمًا (aʿṭaytu Zaydan dirhaman), “I gave Zayd a dirham”.",
+    "The object can be a pronoun, as the -nī in ضَرَبَنِي (ḍarabanī), “he struck me”. A pronoun does not change its ending, so one says that it is in the place of naṣb. When the doer is not named, the object takes his place and goes into rafʿ.",
+    "The object is an addition (faḍla): the sentence can do without it. It may come before its verb: زَيْدًا ضَرَبْتُ (Zaydan ḍarabtu), “Zayd I struck”. The verb may be left out when it is known. After yā, in a warning, and in set phrases such as أَهْلًا وَسَهْلًا (ahlan wa-sahlan), “welcome”, it must be left out. The books count five objects; this is the only one that needs a transitive verb."
+  ],
+  "recognise": [
+    "Find the verb and its doer, then ask “whom?” or “what?”: Zayd struck whom? ʿAmr.",
+    "Check the ending: naṣb, wherever the word stands, before the doer or even before the verb.",
+    "At the end of a verb -nī, -ka and -hu are objects, -tu, -ta and -ti doers. For -nā look before it: ضَرَبْنَا (ḍarabnā), with sukūn, is “we struck”; ضَرَبَنَا (ḍarabanā), with fatḥa, “he struck us”.",
+    "Rule out the four other objects: they tell the act itself, when or where, why, or together with what."
+  ],
+  "kinds": [
+    {
+      "name": "An explicit noun",
+      "arabic": "الظَّاهِرُ",
+      "text": "A noun that is said, in naṣb.",
+      "example": "رَكِبْتُ الْفَرَسَ"
+    },
+    {
+      "name": "An attached pronoun",
+      "arabic": "الضَّمِيرُ الْمُتَّصِلُ",
+      "text": "Joined to the end of the verb, in the place of naṣb. The nūn before -ī only protects the vowel of the verb.",
+      "example": "ضَرَبَنِي"
+    },
+    {
+      "name": "A separate pronoun",
+      "arabic": "الضَّمِيرُ الْمُنْفَصِلُ",
+      "text": "The forms with iyyā-, used when the pronoun cannot be attached, above all when it comes first.",
+      "example": "إِيَّاكَ نَعْبُدُ"
+    }
   ],
   "examples": [
     {
       "arabic": "ضَرَبَ زَيْدٌ عَمْرًا",
-      "text": "Zayd struck ʿAmr: ʿamran is the object."
+      "text": "Zayd struck ʿAmr.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "ضَرَبَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "عَمْرًا", "role": "direct object, in naṣb with fatḥa" }
+      ]
     },
     {
       "arabic": "كَتَبَ الطَّالِبُ الدَّرْسَ",
-      "text": "The student wrote the lesson: al-darsa is the object."
+      "text": "The student wrote the lesson.",
+      "irab": [
+        { "word": "كَتَبَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "الطَّالِبُ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "الدَّرْسَ", "role": "direct object, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "إِيَّاكَ نَعْبُدُ",
+      "text": "You alone we worship.",
+      "source": "al-Fātiḥa 1:5",
+      "irab": [
+        { "word": "إِيَّاكَ", "role": "separate pronoun in the place of naṣb, the direct object; put first, it adds “only”" },
+        { "word": "نَعْبُدُ", "role": "muḍāriʿ in rafʿ with ḍamma; its doer is hidden: “we”" }
+      ]
+    },
+    {
+      "arabic": "وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ",
+      "text": "And when his Lord tried Abraham: the object stands before the doer.",
+      "source": "al-Baqara 2:124"
     }
   ],
-  "related": [
-    "fail",
-    "jumla-filiyya"
+  "compare": [
+    {
+      "slug": "maful-mutlaq",
+      "text": "The mafʿūl bihi is the one struck, the absolute object the striking itself. In ضَرَبْتُ زَيْدًا (ḍarabtu Zaydan), “I struck Zayd”, the act falls on Zayd. In ضَرَبْتُ ضَرْبًا (ḍarabtu ḍarban), “I really struck”, nobody called “striking” is struck."
+    },
+    {
+      "slug": "zarf",
+      "text": "A day can be either. In يَخَافُونَ يَوْمًا (yakhāfūna yawman), “they fear a day” (al-Nūr 24:37), the day is what they fear: an object. In صُمْتُ يَوْمَ الْجُمُعَةِ (ṣumtu yawma al-jumuʿati), “I fasted on Friday”, it is when I fasted: a ẓarf."
+    },
+    {
+      "slug": "fail",
+      "text": "The doer is in rafʿ, the object in naṣb. When neither ending can be heard, the first is the doer: ضَرَبَ مُوسَى عِيسَى (ḍaraba Mūsā ʿĪsā), “Mūsā struck ʿĪsā”, two men."
+    }
   ],
-  "term": "maful-bih",
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "kafiya",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 25, "text": 0 },
+    { "book": "izhar", "lesson": 33, "text": 1 },
+    { "book": "kafiya", "lesson": 45, "text": 0 },
+    { "book": "alfiyya", "lesson": 79, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 25 },
+    { "book": "nahwmir", "lesson": 23 },
+    { "book": "hidaya", "lesson": 17 },
+    { "book": "izhar", "lesson": 33 },
+    { "book": "qatr", "lesson": 29 },
+    { "book": "kafiya", "lesson": 45 },
+    { "book": "alfiyya", "lesson": 72 },
+    { "book": "alfiyya", "lesson": 81 }
+  ],
+  "quiz": ["ajurrumiyya-25-1", "ajurrumiyya-25-7", "ajurrumiyya-25-3", "ajurrumiyya-25-4", "ajurrumiyya-25-5"],
+  "related": ["fail", "lazim-mutaaddi", "maful-mutlaq", "naib-al-fail", "ishtighal", "jumla-filiyya"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

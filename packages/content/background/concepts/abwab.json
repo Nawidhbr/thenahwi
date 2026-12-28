@@ -1,53 +1,226 @@
 {
   "slug": "abwab",
-  "name": "The six bābs of the bare verb",
-  "arabic": "الأَبْوَابُ السِّتَّةُ",
+  "name": "The six bābs of the bare verb (abwāb)",
+  "arabic": "الْأَبْوَابُ السِّتَّةُ",
   "transliteration": "al-abwāb al-sitta",
   "alsoKnownAs": [
     "abwab",
     "abwāb",
     "bab",
     "bāb",
+    "six babs",
     "six patterns",
-    "conjugation classes"
+    "conjugation classes",
+    "vowel classes of Form I",
+    "abwab al-thulathi",
+    "bab nasara",
+    "bāb ḍaraba"
   ],
   "category": "verb",
-  "definition": "The six patterns of vowels by which the bare three-letter verb is conjugated, each named after its model verb: naṣara, ḍaraba, fataḥa, samiʿa, karuma, ḥasiba.",
+  "definition": "The six pairs of vowels that a bare verb can have in past and present, each named after a model: naṣara yanṣuru has a and u, ḍaraba yaḍribu a and i.",
+  "facts": {
+    "english": "The vowel classes of Form I",
+    "plural": "أَبْوَابٌ (abwāb), of bāb, “door”"
+  },
   "body": [
-    "A bare triliteral verb has a in its first and third letters in the past; what varies is the vowel of the middle letter in the past and in the present. The six combinations the Arabs use are the six bābs: a–u (naṣara, yanṣuru), a–i (ḍaraba, yaḍribu), a–a (fataḥa, yaftaḥu), i–a (samiʿa, yasmaʿu), u–u (karuma, yakrumu) and i–i (ḥasiba, yaḥsibu). Which bāb a verb belongs to is learnt by hearing, not by rule, though the books give tendencies: fataḥa needs a throat letter in the middle or last place, karuma gives verbs of lasting qualities.",
-    "The Ottoman primers drill them in al-Amthila and Bināʾ al-afʿāl, al-ʿIzzī lists them in its first chapter, and our engine conjugates each verb by its bāb."
+    "In نَصَرَ يَنْصُرُ (naṣara yanṣuru), “he helped, he helps”, the middle letter has a in the past and u in the present. In ضَرَبَ يَضْرِبُ (ḍaraba yaḍribu), “he struck, he strikes”, it has a and i. The other letters do not vary from verb to verb, so these two vowels are what one has to know of a new verb. Each pair is a bāb, “door”, and is named after its model.",
+    "Three bābs have a in the past, two have i, and one has u. From the past alone one cannot always tell the bāb: ḍaraba and قَتَلَ (qatala), “he killed”, sound alike, but the present of the second is يَقْتُلُ (yaqtulu). So the madrasa always recites the two forms together.",
+    "The bāb is learnt by hearing and from the dictionary. The books add some help. The bāb of fataḥa needs a throat letter as its second or third root letter: hamza, hāʾ, ʿayn, ḥāʾ, ghayn or khāʾ. This works one way only. دَخَلَ (dakhala), “he entered”, has a khāʾ, and still its present is يَدْخُلُ (yadkhulu). The bāb of karuma is for lasting qualities and never has an object. The bāb of ḥasiba is rare.",
+    "The models differ a little. Bināʾ al-afʿāl has ʿalima, “he knew”, for samiʿa, “he heard”, and ḥasuna, “he was good”, for karuma. Marāḥ al-arwāḥ calls the bābs of ḍaraba, qatala and ʿalima the pillars, since they are many and their two vowels differ."
+  ],
+  "recognise": [
+    "See that the verb is bare: three letters in the past, in the form “he”.",
+    "Read the middle vowel of the past. A ḍamma settles it: the bāb of karuma. A kasra mostly means the bāb of samiʿa.",
+    "After a fatḥa the present decides: u, i or a. Look it up, and learn the two forms as one.",
+    "If both have a, look for the throat letter. A verb without one is irregular, as أَبَى يَأْبَى (abā yaʾbā), “he refused, he refuses”."
+  ],
+  "kinds": [
+    {
+      "name": "a, u: the bāb of naṣara",
+      "arabic": "فَعَلَ يَفْعُلُ",
+      "text": "Mostly with an object, “he helped”, but also without: kharaja, “he went out”.",
+      "example": "نَصَرَ يَنْصُرُ"
+    },
+    {
+      "name": "a, i: the bāb of ḍaraba",
+      "arabic": "فَعَلَ يَفْعِلُ",
+      "text": "Mostly with an object, “he struck”, but also without: jalasa, “he sat”.",
+      "example": "ضَرَبَ يَضْرِبُ"
+    },
+    {
+      "name": "a, a: the bāb of fataḥa",
+      "arabic": "فَعَلَ يَفْعَلُ",
+      "text": "Only with a throat letter in second or third place: “he opened”.",
+      "example": "فَتَحَ يَفْتَحُ"
+    },
+    {
+      "name": "i, a: the bāb of samiʿa",
+      "arabic": "فَعِلَ يَفْعَلُ",
+      "text": "The rule for a past with i: “he heard”, “he knew”.",
+      "example": "سَمِعَ يَسْمَعُ"
+    },
+    {
+      "name": "u, u: the bāb of karuma",
+      "arabic": "فَعُلَ يَفْعُلُ",
+      "text": "Qualities that belong to someone, never with an object: “he was noble”.",
+      "example": "كَرُمَ يَكْرُمُ"
+    },
+    {
+      "name": "i, i: the bāb of ḥasiba",
+      "arabic": "فَعِلَ يَفْعِلُ",
+      "text": "Rare: “he reckoned”. Waritha, “he inherited”, is another.",
+      "example": "حَسِبَ يَحْسِبُ"
+    }
   ],
   "examples": [
     {
-      "arabic": "نَصَرَ – يَنْصُرُ",
-      "text": "a–u: the bāb of naṣara."
+      "arabic": "نَصَرَ زَيْدٌ عَمْرًا",
+      "text": "Zayd helped ʿAmr.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        {
+          "word": "نَصَرَ",
+          "role": "of the bāb with a and u, naṣara yanṣuru; past verb, fixed on fatḥa"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "its doer, in rafʿ with ḍamma"
+        },
+        {
+          "word": "عَمْرًا",
+          "role": "its object, in naṣb with fatḥa"
+        }
+      ]
     },
     {
-      "arabic": "ضَرَبَ – يَضْرِبُ",
-      "text": "a–i: the bāb of ḍaraba."
+      "arabic": "فَتَحَ زَيْدٌ الْبَابَ",
+      "text": "Zayd opened the door.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        {
+          "word": "فَتَحَ",
+          "role": "of the bāb with a and a, fataḥa yaftaḥu: its last letter, ḥāʾ, is a throat letter; past verb, fixed on fatḥa"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "its doer, in rafʿ with ḍamma"
+        },
+        {
+          "word": "الْبَابَ",
+          "role": "its object, in naṣb with fatḥa"
+        }
+      ]
     },
     {
-      "arabic": "فَتَحَ – يَفْتَحُ",
-      "text": "a–a: the bāb of fataḥa."
+      "arabic": "حَسُنَ زَيْدٌ",
+      "text": "Zayd was good.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "حَسُنَ",
+          "role": "of the bāb with u in both, ḥasuna yaḥsunu; past verb, fixed on fatḥa; it takes no object"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "its doer, in rafʿ with ḍamma"
+        }
+      ]
     },
     {
-      "arabic": "عَلِمَ – يَعْلَمُ",
-      "text": "i–a: the bāb of samiʿa."
-    },
-    {
-      "arabic": "كَرُمَ – يَكْرُمُ",
-      "text": "u–u: the bāb of karuma."
-    },
-    {
-      "arabic": "حَسِبَ – يَحْسِبُ",
-      "text": "i–i: the bāb of ḥasiba."
+      "arabic": "وَاللَّهُ يَعْلَمُ إِنَّكَ لَرَسُولُهُ",
+      "text": "And God knows that you are indeed His messenger.",
+      "source": "al-Munāfiqūn 63:1",
+      "irab": [
+        {
+          "word": "وَاللَّهُ",
+          "role": "the wāw joins; subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "يَعْلَمُ",
+          "role": "of the bāb with i and a, ʿalima yaʿlamu; muḍāriʿ in rafʿ with ḍamma, its doer a hidden “He”; the sentence is the predicate (khabar)"
+        },
+        {
+          "word": "إِنَّكَ",
+          "role": "inna; the kāf is its ism, in the place of naṣb"
+        },
+        {
+          "word": "لَرَسُولُهُ",
+          "role": "the lām of emphasis; predicate (khabar) of inna, in rafʿ with ḍamma; the hāʾ is muḍāf ilayhi"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "mazid",
+      "text": "The augmented patterns are called bābs too: Bināʾ al-afʿāl counts thirty-five in all, and only six are for the bare verb. The six differ by their vowels alone, the others by what has been added, such as the hamza of akrama."
+    }
+  ],
+  "passages": [
+    {
+      "book": "bina",
+      "lesson": 1,
+      "text": 1
+    },
+    {
+      "book": "izzi",
+      "lesson": 2,
+      "text": 0
+    },
+    {
+      "book": "marah",
+      "lesson": 5,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "bina",
+      "lesson": 1
+    },
+    {
+      "book": "bina",
+      "lesson": 3
+    },
+    {
+      "book": "maqsud",
+      "lesson": 1
+    },
+    {
+      "book": "maqsud",
+      "lesson": 2
+    },
+    {
+      "book": "izzi",
+      "lesson": 2
+    },
+    {
+      "book": "marah",
+      "lesson": 5
+    },
+    {
+      "book": "lamiyya",
+      "lesson": 2
+    },
+    {
+      "book": "shafiya",
+      "lesson": 31
+    }
+  ],
+  "quiz": [
+    "bina-1-2",
+    "bina-3-2",
+    "izzi-2-1",
+    "maqsud-2-2",
+    "marah-5-3"
   ],
   "related": [
     "mujarrad",
-    "mizan",
     "madi",
-    "mudari"
+    "mudari",
+    "mizan",
+    "samaa",
+    "lazim-mutaaddi"
   ],
   "books": [
     "izzi",

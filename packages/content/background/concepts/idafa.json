@@ -3,36 +3,117 @@
   "name": "Annexation (iḍāfa)",
   "arabic": "الْإِضَافَةُ",
   "transliteration": "al-iḍāfa",
-  "alsoKnownAs": [
-    "idafa",
-    "iḍāfa",
-    "genitive construct",
-    "muḍāf",
-    "muḍāf ilayh"
-  ],
+  "alsoKnownAs": ["idafa", "idhafa", "idaafa", "iḍāfa", "construct state", "genitive construct", "possessive construction", "mudaf", "muḍāf", "mudaf ilayh", "muḍāf ilayhi", "annexation"],
   "category": "governors",
-  "definition": "Joining a noun to the noun after it, which is put in jarr: ghulāmu zaydin, Zayd's boy.",
+  "definition": "Joining a noun to the noun after it, as in “Zayd's servant”, ghulāmu Zaydin: the first loses its tanwīn, the second is in jarr.",
+  "facts": {
+    "english": "Genitive construct, construct state",
+    "state": "First: any case. Second: jarr, always",
+    "asks": "Whose? Of what?"
+  },
   "body": [
-    "The first noun is the muḍāf: it loses its tanwīn and its article and takes whatever case the sentence gives it. The second, the muḍāf ilayh, is always in jarr.",
-    "Al-Ājurrūmiyya's two kinds: what is understood with li- (ghulāmu zaydin, the boy belonging to Zayd) and what is understood with min (thawbu khazzin, a garment of silk; khātamu ḥadīdin, a ring of iron)."
+    "غُلَامُ زَيْدٍ (ghulāmu Zaydin) is “Zayd's servant”. Two nouns stand side by side, and the second tells whose the first is. Arabic needs no word for “of”. The first noun is the muḍāf, “the joined”, the second the muḍāf ilayhi, “the one it is joined to”.",
+    "The second is always in jarr. The first takes whatever case its place in the sentence asks: ghulāmu as a doer, ghulāma as an object, ghulāmi after a particle of jarr. But it has no tanwīn, and a dual or a sound plural loses its nūn: مُسْلِمُو مِصْرَ (muslimū Miṣra), “the Muslims of Egypt”, from muslimūna. Nor does it take al-: one does not say al-ghulāmu Zaydin.",
+    "What does the first noun gain? Joined to a definite noun it becomes definite itself, without an article: “the servant of Zayd”. Joined to an indefinite noun it only becomes more particular: غُلَامُ رَجُلٍ (ghulāmu rajulin), “a man's servant”. Words such as ghayr, “other than”, and mithl, “like”, stay indefinite all the same.",
+    "One kind gives nothing of this. In ضَارِبُ زَيْدٍ (ḍāribu Zaydin), “hitting Zayd”, a participle or an adjective is joined to the word it governs. It stands for ḍāribun Zaydan and only makes the phrase lighter to say. So it stays indefinite, and in some cases its first word may even have al-: الْحَسَنُ الْوَجْهِ (al-ḥasanu al-wajhi), “the handsome of face”."
+  ],
+  "recognise": [
+    "Two nouns stand next to each other, and the second is in jarr though no particle stands before it.",
+    "The first has no tanwīn and no al-; a dual or a sound plural has lost its nūn.",
+    "Try “of” between them, or “'s”: servant of Zayd, ring of iron.",
+    "Is the first a participle or an adjective that governs the second, as in “hitting Zayd” or “handsome of face”? Then it is an iḍāfa of wording.",
+    "A pronoun at the end of a noun is a second noun too: ghulāmuka, “your servant”."
+  ],
+  "kinds": [
+    {
+      "name": "In the sense of li-: belonging to",
+      "arabic": "بِمَعْنَى اللَّامِ",
+      "text": "The common kind, used wherever the other two do not fit.",
+      "example": "غُلَامُ زَيْدٍ"
+    },
+    {
+      "name": "In the sense of min: made of",
+      "arabic": "بِمَعْنَى مِنْ",
+      "text": "The second is the stuff of the first, and can be said of it: the ring is iron.",
+      "example": "خَاتَمُ حَدِيدٍ"
+    },
+    {
+      "name": "In the sense of fī: in",
+      "arabic": "بِمَعْنَى فِي",
+      "text": "The second is the time or place of the first: “scheming by night and by day” (Sabaʾ 34:33). Many grammarians count it with li-.",
+      "example": "مَكْرُ اللَّيْلِ وَالنَّهَارِ"
+    },
+    {
+      "name": "The iḍāfa of wording",
+      "arabic": "الْإِضَافَةُ اللَّفْظِيَّةُ",
+      "text": "“An offering that reaches the Kaʿba” (al-Māʾida 5:95): bāligha describes an indefinite noun, so it is indefinite itself. The three kinds above are the iḍāfa of meaning (maʿnawiyya).",
+      "example": "هَدْيًا بَالِغَ الْكَعْبَةِ"
+    }
   ],
   "examples": [
     {
       "arabic": "غُلَامُ زَيْدٍ",
-      "text": "Zayd's boy."
+      "text": "Zayd's servant.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "غُلَامُ", "role": "muḍāf, without tanwīn; in rafʿ here, but its case depends on the sentence" },
+        { "word": "زَيْدٍ", "role": "muḍāf ilayhi, in jarr with kasra" }
+      ]
     },
     {
       "arabic": "خَاتَمُ حَدِيدٍ",
-      "text": "a ring of iron (al-Ājurrūmiyya)."
+      "text": "A ring of iron.",
+      "source": "al-Ājurrūmiyya"
+    },
+    {
+      "arabic": "مُحَمَّدٌ رَسُولُ اللَّهِ",
+      "text": "Muḥammad is the Messenger of God.",
+      "source": "al-Fatḥ 48:29",
+      "irab": [
+        { "word": "مُحَمَّدٌ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma" },
+        { "word": "رَسُولُ", "role": "predicate (khabar), in rafʿ with ḍamma; it is muḍāf, so it has no tanwīn, and it is definite" },
+        { "word": "اللَّهِ", "role": "muḍāf ilayhi, in jarr with kasra" }
+      ]
+    },
+    {
+      "arabic": "هَذِهِ مَدِينَةُ رَسُولِ اللَّهِ",
+      "text": "This is the city of the Messenger of God: a chain, in which the middle noun is both second and first.",
+      "source": "al-Alfiyya, commentary",
+      "irab": [
+        { "word": "هَذِهِ", "role": "demonstrative, fixed, in the place of rafʿ: the subject (mubtadaʾ)" },
+        { "word": "مَدِينَةُ", "role": "predicate (khabar), in rafʿ with ḍamma, and muḍāf" },
+        { "word": "رَسُولِ", "role": "muḍāf ilayhi, in jarr with kasra, and itself muḍāf" },
+        { "word": "اللَّهِ", "role": "muḍāf ilayhi, in jarr with kasra" }
+      ]
     }
   ],
-  "related": [
-    "amil",
-    "irab"
+  "compare": [
+    {
+      "slug": "naat",
+      "text": "A noun and its adjective name one thing and share one case: رَجُلٌ عَالِمٌ (rajulun ʿālimun), “a learned man”. An iḍāfa ties two things together: the second is in jarr whatever case the first has, and the first has no tanwīn, as in غُلَامُ رَجُلٍ (ghulāmu rajulin), “a man's servant”. An adjective of the first noun waits until after the second: ghulāmu Zaydin al-ʿāqilu, “Zayd's sensible servant”."
+    },
+    {
+      "slug": "tamyiz",
+      "text": "“A ring of iron” can be said in two ways: خَاتَمُ حَدِيدٍ (khātamu ḥadīdin), an iḍāfa and the more usual, or خَاتَمٌ حَدِيدًا (khātamun ḥadīdan), with tanwīn on the first and a tamyīz in naṣb after it."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 35, "text": 2 },
+    { "book": "kafiya", "lesson": 97, "text": 0 },
+    { "book": "kafiya", "lesson": 98, "text": 0 },
+    { "book": "alfiyya", "lesson": 110, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 35 },
+    { "book": "hidaya", "lesson": 24 },
+    { "book": "izhar", "lesson": 20 },
+    { "book": "qatr", "lesson": 37 },
+    { "book": "kafiya", "lesson": 97 },
+    { "book": "kafiya", "lesson": 98 },
+    { "book": "jami", "lesson": 107 },
+    { "book": "alfiyya", "lesson": 110 }
+  ],
+  "quiz": ["ajurrumiyya-35-2", "ajurrumiyya-35-5", "hidaya-24-4", "kafiya-97-2", "hidaya-24-7"],
+  "related": ["jarr", "huruf-al-jarr", "tanwin", "marifa-nakira", "naat", "asma-khamsa"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

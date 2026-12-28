@@ -3,29 +3,97 @@
   "name": "Derivation (ishtiqāq)",
   "arabic": "الِاشْتِقَاقُ",
   "transliteration": "al-ishtiqāq",
-  "alsoKnownAs": [
-    "ishtiqaq",
-    "ishtiqāq",
-    "derivation"
-  ],
+  "alsoKnownAs": ["ishtiqaq", "ishtiqāq", "ishtiqaaq", "derivation", "etymology", "mushtaqq", "mushtaq", "small derivation", "ishtiqāq ṣaghīr", "ishtiqāq kabīr", "ishtiqāq akbar"],
   "category": "root",
-  "definition": "Taking one word from another with the same root letters and a related meaning: the verb, the participles and the other derived nouns from one root.",
+  "definition": "Taking one word from another that shares its letters and its meaning: from ḍarb, “striking”, come ḍaraba, “he struck”, and maḍrūb, “struck”.",
+  "facts": {
+    "english": "Derivation",
+    "asks": "From what was this word taken?",
+    "opposite": "Jāmid, the word not derived"
+  },
   "body": [
-    "From the root ḍ-r-b come ḍaraba, yaḍribu, ḍārib (striker), maḍrūb (struck) and the other derived forms. Which is the origin of derivation was a famous question between the schools: the Basrans said the maṣdar, since it names the bare event; the Kufans said the past verb, since the maṣdar follows the verb in its soundness and weakness. Ibn Jinnī added a 'greater derivation' (al-ishtiqāq al-akbar), the meaning shared by all the orders of the same three letters."
+    "ضَرَبَ (ḍaraba), “he struck”, يَضْرِبُ (yaḍribu), “he strikes”, ضَارِبٌ (ḍāribun), “one who strikes”, مَضْرُوبٌ (maḍrūbun), “one who is struck”: all have ḍ, r and b in the same order, and striking is in all of them. Marāḥ al-arwāḥ says that this is ishtiqāq: to find that two words correspond in wording and in meaning. A word taken from another is called mushtaqq, “derived”.",
+    "Which word is the source? The Basrans say the verbal noun, maṣdar: الضَّرْبُ (al-ḍarbu), “striking”. It names the act alone. The verb adds a time to it, and what is single comes before what is more. The name maṣdar itself means “source”. The Kufans say the verb. Where a verb changes its weak letter, they argue, its verbal noun changes too, as in قَامَ قِيَامًا (qāma qiyāman), “he stood, a standing”, so the noun follows the verb. Ibn Mālik chooses the Basran view, and Marāḥ al-arwāḥ defends it.",
+    "Derivation is also a tool. It is the first proof that a letter in a word was added. عَنْسَلٌ (ʿansalun), “a fast she-camel”, belongs with ʿasalān, “the running of a wolf”. There is no nūn in that, so the nūn of ʿansal is no root letter. The letters alone prove nothing; the meanings have to agree."
+  ],
+  "recognise": [
+    "Compare the root letters: are they the same, and in the same order?",
+    "Compare the meanings. What the root means must be in both words.",
+    "See what the derived word adds: a time in the verb, the one who does it in the active participle, the one it is done to in the passive participle.",
+    "The word that names the bare act, without a time and without a doer, is the source, as the Basrans see it."
+  ],
+  "kinds": [
+    {
+      "name": "The small",
+      "arabic": "الِاشْتِقَاقُ الصَّغِيرُ",
+      "text": "The same letters in the same order. This is what ṣarf means when it says derivation.",
+      "example": "ضَرَبَ مِنَ الضَّرْبِ"
+    },
+    {
+      "name": "The great",
+      "arabic": "الِاشْتِقَاقُ الْكَبِيرُ",
+      "text": "The same letters in another order: jabadha, “he pulled”, from jadhb, “pulling”.",
+      "example": "جَبَذَ مِنَ الْجَذْبِ"
+    },
+    {
+      "name": "The greatest",
+      "arabic": "الِاشْتِقَاقُ الْأَكْبَرُ",
+      "text": "Letters made at nearly the same place in the mouth: naʿaqa, “he cried out”, from nahq, “braying”. The ʿayn and the hāʾ are both of the throat.",
+      "example": "نَعَقَ مِنَ النَّهْقِ"
+    }
   ],
   "examples": [
     {
-      "arabic": "ضَرَبَ – يَضْرِبُ – ضَارِبٌ – مَضْرُوبٌ",
-      "text": "ḍaraba, yaḍribu, ḍārib, maḍrūb: one root, one meaning, different forms."
+      "arabic": "ضَرَبَ، يَضْرِبُ، ضَارِبٌ، مَضْرُوبٌ",
+      "text": "One root, ḍ-r-b, in four words.",
+      "source": "al-Shāfiya",
+      "irab": [
+        { "word": "ضَرَبَ", "role": "past verb, faʿala: the striking and a past time" },
+        { "word": "يَضْرِبُ", "role": "muḍāriʿ, yafʿilu: the striking, now or later" },
+        { "word": "ضَارِبٌ", "role": "active participle, fāʿil: the one who does it" },
+        { "word": "مَضْرُوبٌ", "role": "passive participle, mafʿūl: the one it is done to" }
+      ]
+    },
+    {
+      "arabic": "ضَرَبْتُ ضَرْبًا",
+      "text": "I struck, a striking.",
+      "source": "Marāḥ al-arwāḥ",
+      "irab": [
+        { "word": "ضَرَبْتُ", "role": "past verb of ḍ-r-b, fixed on sukūn; the tāʾ is its doer" },
+        { "word": "ضَرْبًا", "role": "the verbal noun of the same root; absolute object, in naṣb with fatḥa: it stresses the verb" }
+      ]
+    },
+    {
+      "arabic": "وَالصَّافَّاتِ صَفًّا",
+      "text": "By those who range themselves in ranks.",
+      "source": "al-Ṣāffāt 37:1",
+      "irab": [
+        { "word": "وَالصَّافَّاتِ", "role": "the wāw of the oath; active participle of ṣ-f-f in the sound feminine plural, in jarr with kasra" },
+        { "word": "صَفًّا", "role": "the verbal noun of the same root; absolute object, in naṣb with fatḥa" }
+      ]
     }
   ],
-  "related": [
-    "masdar",
-    "ism-fail",
-    "ism-maful",
-    "khilaf"
+  "compare": [
+    {
+      "slug": "jamid-mushtaqq",
+      "text": "Ishtiqāq is the taking of one word from another. Mushtaqq is the word that was taken, such as ضَارِبٌ (ḍāribun), “one who strikes”. A word that was not taken from an act, such as رَجُلٌ (rajulun), “a man”, is jāmid."
+    }
   ],
-  "books": [
-    "shafiya"
-  ]
+  "passages": [
+    { "book": "hidaya", "lesson": 43, "text": 0 },
+    { "book": "marah", "lesson": 2, "text": 2 },
+    { "book": "alfiyya", "lesson": 84, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "izzi", "lesson": 1 },
+    { "book": "hidaya", "lesson": 43 },
+    { "book": "marah", "lesson": 2 },
+    { "book": "marah", "lesson": 3 },
+    { "book": "shafiya", "lesson": 119 },
+    { "book": "alfiyya", "lesson": 84 },
+    { "book": "jami", "lesson": 166 }
+  ],
+  "quiz": ["hidaya-43-2", "marah-2-3", "marah-3-1", "marah-2-4", "shafiya-119-1"],
+  "related": ["masdar", "jamid-mushtaqq", "ism-fail", "ism-maful", "basriyyun-kufiyyun", "asl"],
+  "books": ["izzi", "shafiya", "alfiyya"]
 }

@@ -3,34 +3,105 @@
   "name": "Ẓanna and its sisters",
   "arabic": "ظَنَّ وَأَخَوَاتُهَا",
   "transliteration": "ẓanna wa-akhawātuhā",
-  "alsoKnownAs": [
-    "zanna and its sisters",
-    "ẓanantu",
-    "verbs of the heart"
-  ],
+  "alsoKnownAs": ["zanna and its sisters", "dhanna wa akhawatuha", "ẓanantu", "verbs of the heart", "afʿāl al-qulūb", "verbs with two objects", "doubly transitive verbs", "afʿāl al-taṣyīr", "ḥasiba", "raʾā"],
   "category": "governors",
-  "definition": "Verbs of thinking, knowing and making that come upon a mubtadaʾ and its khabar and put both in naṣb, as their two objects.",
+  "definition": "Verbs of thinking, knowing and making that put both halves of a nominal sentence in naṣb, as two objects: “I thought Zayd to be leaving”.",
+  "facts": {
+    "english": "Verbs with two objects: think, know, make",
+    "state": "Both nouns in naṣb"
+  },
   "body": [
-    "Ẓanantu zaydan munṭaliqan: I thought Zayd was leaving. What was a nominal sentence (zaydun munṭaliqun) has become the two objects of the verb.",
-    "Al-Ājurrūmiyya names ẓanantu, ḥasibtu, khiltu, zaʿamtu, raʾaytu, ʿalimtu, wajadtu, ittakhadhtu, jaʿaltu and samiʿtu."
+    "ظَنَنْتُ زَيْدًا مُنْطَلِقًا (ẓanantu Zaydan munṭaliqan), “I thought Zayd was leaving”. Under it lies a sentence of its own, Zaydun munṭaliqun, “Zayd is leaving”. The verb has its doer, the -tu, and takes the subject as its first object and the predicate as its second. So both go into naṣb.",
+    "Most of these verbs name what happens in the mind, and are called the verbs of the heart (afʿāl al-qulūb). They tell on what the sentence rests: on knowledge or on opinion. Others are the verbs of turning (afʿāl al-taṣyīr), to make one thing into another. The lists differ. Al-Ājurrūmiyya has ten, with samiʿtu, “I heard”, which many do not count. Ibn al-Ḥājib gives seven verbs of the heart, Ibn Mālik more.",
+    "The two objects belong together, for one alone is half a sentence. “I knew Zayd” does not say what you knew of him. So neither is left out unless the context shows it. In the same way the meaning decides: raʾaytu, “I saw with my eyes”, takes one object; raʾaytu, “I held to be”, takes two.",
+    "The verb of the heart is strong only in front. In the middle or at the end its work may be cancelled: زَيْدٌ ظَنَنْتُ قَائِمٌ (Zaydun ẓanantu qāʾimun), “Zayd, I thought, is standing”. Before a question, a negation or the lām of beginning it is suspended, and the two nouns stay in rafʿ."
+  ],
+  "recognise": [
+    "Look for a verb of thinking, knowing or making with two nouns in naṣb after it.",
+    "Take away the verb with its doer and put the two nouns in rafʿ. If they make a sentence, “Zayd is leaving”, the verb is one of these.",
+    "The first noun is the first object, the one spoken of. The second says something of it.",
+    "If there is only one object, the verb has another meaning: “I saw Zayd”, “I found the lost camel”."
+  ],
+  "kinds": [
+    {
+      "name": "Thinking",
+      "arabic": "ظَنَنْتُ وَحَسِبْتُ وَخِلْتُ وَزَعَمْتُ",
+      "text": "I thought, I reckoned, I imagined, I claimed: an opinion. “Do not think it bad for you” (al-Nūr 24:11).",
+      "example": "لَا تَحْسَبُوهُ شَرًّا لَكُمْ"
+    },
+    {
+      "name": "Knowing",
+      "arabic": "عَلِمْتُ وَرَأَيْتُ وَوَجَدْتُ",
+      "text": "I knew, I held, I found: certainty. “I knew Zayd to be trustworthy”.",
+      "example": "عَلِمْتُ زَيْدًا أَمِينًا"
+    },
+    {
+      "name": "Turning into",
+      "arabic": "صَيَّرَ وَجَعَلَ وَاتَّخَذَ وَتَرَكَ",
+      "text": "He made into, he took as, he left as. No act of the mind, but the same two objects: “I took Zayd as a friend”.",
+      "example": "اتَّخَذْتُ زَيْدًا صَدِيقًا"
+    },
+    {
+      "name": "Making someone know: three objects",
+      "arabic": "أَعْلَمَ وَأَرَى",
+      "text": "One more object comes in front, the person told: “God made Zayd know ʿAmr to be excellent”.",
+      "example": "أَعْلَمَ اللَّهُ زَيْدًا عَمْرًا فَاضِلًا"
+    }
   ],
   "examples": [
     {
       "arabic": "ظَنَنْتُ زَيْدًا مُنْطَلِقًا",
-      "text": "I thought Zayd was leaving (al-Ājurrūmiyya)."
+      "text": "I thought Zayd was leaving.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "ظَنَنْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ" },
+        { "word": "زَيْدًا", "role": "first object, in naṣb with fatḥa" },
+        { "word": "مُنْطَلِقًا", "role": "second object, in naṣb with fatḥa" }
+      ]
     },
     {
       "arabic": "خِلْتُ عَمْرًا شَاخِصًا",
-      "text": "I imagined ʿAmr was setting out (al-Ājurrūmiyya)."
+      "text": "I imagined ʿAmr was setting out.",
+      "source": "al-Ājurrūmiyya"
+    },
+    {
+      "arabic": "وَاتَّخَذَ اللَّهُ إِبْرَاهِيمَ خَلِيلًا",
+      "text": "And God took Ibrāhīm as a friend.",
+      "source": "al-Nisāʾ 4:125",
+      "irab": [
+        { "word": "وَاتَّخَذَ", "role": "the wāw begins; past verb of turning, fixed on fatḥa" },
+        { "word": "اللَّهُ", "role": "its doer, in rafʿ with ḍamma" },
+        { "word": "إِبْرَاهِيمَ", "role": "first object, in naṣb with fatḥa; no tanwīn, for it is a foreign name" },
+        { "word": "خَلِيلًا", "role": "second object, in naṣb with fatḥa" }
+      ]
     }
   ],
-  "related": [
-    "inna-wa-akhawatuha",
-    "maful-bih"
+  "compare": [
+    {
+      "slug": "kana-wa-akhawatuha",
+      "text": "Kāna leaves the subject in rafʿ and has no other doer: كَانَ زَيْدٌ قَائِمًا (kāna Zaydun qāʾiman). Ẓanna has a doer of its own, so both nouns are its objects: ظَنَنْتُ زَيْدًا قَائِمًا (ẓanantu Zaydan qāʾiman)."
+    },
+    {
+      "slug": "lazim-mutaaddi",
+      "text": "“To give” has two objects as well: أَعْطَيْتُ زَيْدًا دِرْهَمًا (aʿṭaytu Zaydan dirhaman), “I gave Zayd a dirham”. But these were never a sentence: “Zayd is a dirham” says nothing. So either may be left out, and the verb is never cancelled."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 19, "text": 0 },
+    { "book": "hidaya", "lesson": 53, "text": 2 },
+    { "book": "kafiya", "lesson": 198, "text": 0 },
+    { "book": "alfiyya", "lesson": 64, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 19 },
+    { "book": "nahwmir", "lesson": 27 },
+    { "book": "hidaya", "lesson": 53 },
+    { "book": "izhar", "lesson": 14 },
+    { "book": "qatr", "lesson": 23 },
+    { "book": "kafiya", "lesson": 198 },
+    { "book": "alfiyya", "lesson": 64 }
+  ],
+  "quiz": ["ajurrumiyya-19-1", "ajurrumiyya-19-2", "ajurrumiyya-19-4", "ajurrumiyya-19-6", "alfiyya-64-7"],
+  "related": ["ilgha-taliq", "kana-wa-akhawatuha", "inna-wa-akhawatuha", "maful-bih", "lazim-mutaaddi", "mubtada"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

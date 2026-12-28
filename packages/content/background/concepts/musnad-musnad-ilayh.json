@@ -1,0 +1,195 @@
+{
+  "slug": "musnad-musnad-ilayh",
+  "name": "Predicate and subject (musnad, musnad ilayhi)",
+  "arabic": "الْمُسْنَدُ وَالْمُسْنَدُ إِلَيْهِ",
+  "transliteration": "al-musnad wa-l-musnad ilayhi",
+  "alsoKnownAs": [
+    "musnad",
+    "musnad ilayh",
+    "musnad ilaihi",
+    "musnad ilayhi",
+    "isnād",
+    "isnad",
+    "predication",
+    "predicate and subject",
+    "al-musnad bihi",
+    "ʿumda",
+    "pillars of the sentence"
+  ],
+  "category": "sentence",
+  "definition": "The two pillars of every sentence: what is said (musnad) and the one it is said of (musnad ilayhi). In “Zayd stood”: “stood” and “Zayd”.",
+  "facts": {
+    "english": "Predicate and subject",
+    "asks": "What is said? Of whom?",
+    "opposite": "faḍla, what the sentence can spare"
+  },
+  "body": [
+    "Take زَيْدٌ عَالِمٌ (Zaydun ʿālimun), “Zayd is learned”, and ضَرَبَ زَيْدٌ (ḍaraba Zaydun), “Zayd hit”. In both something is said of Zayd. He is the musnad ilayhi, literally “that to which something is attributed”. “Learned” and “hit” are the musnad, “what is attributed”. In the first sentence the books call the two mubtadaʾ and khabar, in the second doer and verb. Musnad and musnad ilayhi are the names that fit both.",
+    "The tie between them is isnād, predication: relating one word to another so that the listener has a complete sense, after which you may fall silent. غُلَامُ زَيْدٍ (ghulāmu Zaydin), “Zayd's servant”, has two words and no isnād, so it is no sentence.",
+    "Each kind of word has its part in this. A noun can be either: in “Zayd is learned” both are nouns. A verb can only be the musnad, for nothing is said of a verb. A particle can be neither. That is why a sentence is made of two nouns or of a verb and a noun, and why a word of which something is said must be a noun.",
+    "All the rest of a sentence, its objects, times and states, is an addition (faḍla). Naḥw-i Mīr makes the two pillars the goal of parsing: look how the words belong together, until the musnad and the musnad ilayhi appear, and then you know for certain what the sentence means."
+  ],
+  "recognise": [
+    "Is there a verb? It is a musnad. Ask “who?”: the doer, or the deputy after a passive, is the musnad ilayhi.",
+    "Is there no verb? Ask what the sentence is about: that is the musnad ilayhi. What you learn about it is the musnad.",
+    "If you find only one of the two, the other is meant and not said: in iḍrib, “hit!”, it is “you”.",
+    "Take everything else away. If what is left still makes sense, you have the two pillars."
+  ],
+  "kinds": [
+    {
+      "name": "Verb and doer",
+      "arabic": "الْفِعْلُ وَالْفَاعِلُ",
+      "text": "The musnad comes first, the musnad ilayhi after it.",
+      "example": "ضَرَبَ زَيْدٌ"
+    },
+    {
+      "name": "Passive verb and deputy",
+      "arabic": "نَائِبُ الْفَاعِلِ",
+      "text": "The same order. The act is said of the one it was done to.",
+      "example": "ضُرِبَ زَيْدٌ"
+    },
+    {
+      "name": "Mubtadaʾ and khabar",
+      "arabic": "الْمُبْتَدَأُ وَالْخَبَرُ",
+      "text": "The musnad ilayhi comes first, the musnad after it.",
+      "example": "زَيْدٌ عَالِمٌ"
+    },
+    {
+      "name": "Ism and khabar of inna and kāna",
+      "arabic": "اسْمُ إِنَّ وَخَبَرُهَا",
+      "text": "Inna and kāna change an ending. What is said of whom stays the same.",
+      "example": "إِنَّ زَيْدًا قَائِمٌ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "زَيْدٌ عَالِمٌ",
+      "text": "Zayd is learned.",
+      "source": "Naḥw-i Mīr",
+      "irab": [
+        {
+          "word": "زَيْدٌ",
+          "role": "the musnad ilayhi: subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "عَالِمٌ",
+          "role": "the musnad: predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
+    },
+    {
+      "arabic": "ضَرَبَ زَيْدٌ عَمْرًا",
+      "text": "Zayd hit ʿAmr.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        {
+          "word": "ضَرَبَ",
+          "role": "the musnad: past verb, fixed on fatḥa"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "the musnad ilayhi: its doer (fāʿil), in rafʿ with ḍamma"
+        },
+        {
+          "word": "عَمْرًا",
+          "role": "neither of the two, an addition: direct object, in naṣb with fatḥa"
+        }
+      ]
+    },
+    {
+      "arabic": "وَقُضِيَ الْأَمْرُ",
+      "text": "And the matter was decided.",
+      "source": "al-Baqara 2:210",
+      "irab": [
+        {
+          "word": "وَقُضِيَ",
+          "role": "the wāw joins; the musnad: past verb in the passive, fixed on fatḥa"
+        },
+        {
+          "word": "الْأَمْرُ",
+          "role": "the musnad ilayhi: the deputy of the doer, in rafʿ with ḍamma"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "mubtada",
+      "text": "Every mubtadaʾ of which something is said is a musnad ilayhi, but not the other way round: the doer of a verb is one too. There is one mubtadaʾ of which nothing is said. In مَا قَائِمٌ الزَّيْدَانِ (mā qāʾimun al-Zaydāni), “the two Zayds are not standing”, qāʾimun is the mubtadaʾ and still the musnad."
+    },
+    {
+      "slug": "khabar",
+      "text": "The khabar is the musnad of a nominal sentence only; in a verbal sentence the verb is the musnad. Al-Ājurrūmiyya's definition of the khabar has the words al-musnad ilayhi. The commentators read them there as “attributed to it”, to the mubtadaʾ."
+    }
+  ],
+  "passages": [
+    {
+      "book": "hidaya",
+      "lesson": 13,
+      "text": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 2,
+      "text": 0
+    },
+    {
+      "book": "jami",
+      "lesson": 8,
+      "text": 3
+    }
+  ],
+  "lessons": [
+    {
+      "book": "nahwmir",
+      "lesson": 2
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 5
+    },
+    {
+      "book": "hidaya",
+      "lesson": 3
+    },
+    {
+      "book": "kafiya",
+      "lesson": 2
+    },
+    {
+      "book": "kafiya",
+      "lesson": 3
+    },
+    {
+      "book": "kafiya",
+      "lesson": 30
+    },
+    {
+      "book": "jami",
+      "lesson": 8
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 3
+    }
+  ],
+  "quiz": [
+    "nahwmir-2-3",
+    "nahwmir-2-4",
+    "nahwmir-2-5",
+    "kafiya-2-3",
+    "kafiya-2-5"
+  ],
+  "related": [
+    "kalam",
+    "mubtada",
+    "khabar",
+    "fail",
+    "jumla-ismiyya",
+    "jumla-filiyya"
+  ],
+  "books": [
+    "kafiya",
+    "alfiyya"
+  ]
+}

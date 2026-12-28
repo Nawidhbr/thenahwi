@@ -1,42 +1,218 @@
 {
   "slug": "lazim-mutaaddi",
   "name": "Intransitive and transitive (lāzim, mutaʿaddī)",
-  "arabic": "اللَّازِمُ وَالمُتَعَدِّي",
+  "arabic": "اللَّازِمُ وَالْمُتَعَدِّي",
   "transliteration": "al-lāzim wa-l-mutaʿaddī",
   "alsoKnownAs": [
     "lazim",
     "lāzim",
     "mutaaddi",
     "mutaʿaddī",
-    "transitive",
-    "intransitive",
-    "taʿdiya"
+    "mutaaddi and lazim",
+    "muta'addi",
+    "transitive verb",
+    "intransitive verb",
+    "taʿdiya",
+    "tadiya"
   ],
   "category": "verb",
-  "definition": "A verb is intransitive (lāzim) when its meaning stays with the doer and takes no direct object, transitive (mutaʿaddī) when it passes to an object.",
+  "definition": "An intransitive verb (lāzim) stops at its doer: “he sat”. A transitive one (mutaʿaddī) passes on to an object: “he struck Zayd”.",
+  "facts": {
+    "english": "Intransitive and transitive verb",
+    "state": "The object of the transitive: naṣb",
+    "asks": "Does the act need someone it is done to?"
+  },
   "body": [
-    "Karuma, 'to be noble', is lāzim; ḍaraba, 'to strike', is mutaʿaddī. An intransitive verb can be made transitive in three ways the ṣarf books list: by the pattern afʿala (karuma, akrama, 'to honour'), by the pattern faʿʿala, or by a particle of jarr (dhahaba bihi, 'he took him away'). The muṭāwaʿa patterns go the other way and make a transitive verb intransitive."
+    "قَعَدَ زَيْدٌ (qaʿada Zaydun), “Zayd sat”, is understood with its doer alone. ضَرَبَ (ḍaraba), “he struck”, is not: one waits to hear who was struck. The first verb is lāzim, “clinging”, because its meaning stays with the doer. The second is mutaʿaddī, “passing beyond”, because it passes on to a direct object, which it puts in naṣb.",
+    "Some verbs can only be intransitive. The pattern faʿula tells of natures, such as حَسُنَ (ḥasuna), “to be good or handsome”, and a nature does not pass to anyone else. Verbs of cleanness and dirt, verbs of a passing state, such as being ill or glad, and the pattern infaʿala are always intransitive too.",
+    "An intransitive verb can be made transitive. Two ways change its form: the pattern afʿala, from jalasa, “he sat”, أَجْلَسْتُهُ (ajlastuhu), “I seated him”; and the doubled middle letter (the ʿayn), from fariḥa, “he was glad”, فَرَّحْتُ زَيْدًا (farraḥtu Zaydan), “I gladdened Zayd”. The third is a particle of jarr, and it serves any verb: ذَهَبْتُ بِزَيْدٍ (dhahabtu bi-Zaydin), “I took Zayd away”.",
+    "The difference matters for the passive. An intransitive verb has no object that could take the doer's place, so by itself it gives no passive and no passive participle."
+  ],
+  "recognise": [
+    "Ask whether the act needs someone or something it is done to. Striking needs one who is struck; sitting does not.",
+    "Try to join -hu, “it”, to the verb: عَمِلْتُهُ (ʿamiltuhu), “I did it”. If that is right, and -hu does not mean the act itself, the verb is transitive.",
+    "Look at the pattern: faʿula and infaʿala take no object.",
+    "If the verb reaches its noun only through a particle, as marra does with bi-, it is intransitive."
+  ],
+  "kinds": [
+    {
+      "name": "Intransitive",
+      "arabic": "اللَّازِمُ",
+      "text": "No direct object: “Zayd was good”.",
+      "example": "حَسُنَ زَيْدٌ"
+    },
+    {
+      "name": "With one object",
+      "arabic": "الْمُتَعَدِّي",
+      "text": "The common kind.",
+      "example": "ضَرَبَ زَيْدٌ عَمْرًا"
+    },
+    {
+      "name": "With two objects",
+      "arabic": "الْمُتَعَدِّي إِلَى مَفْعُولَيْنِ",
+      "text": "Two different things, and one may be left out: “I gave Zayd a dirham”.",
+      "example": "أَعْطَيْتُ زَيْدًا دِرْهَمًا"
+    },
+    {
+      "name": "The verbs of the heart",
+      "arabic": "أَفْعَالُ الْقُلُوبِ",
+      "text": "“To know” and “to think”: the second object is said of the first, and neither may be left out alone.",
+      "example": "عَلِمْتُ زَيْدًا فَاضِلًا"
+    },
+    {
+      "name": "With three objects",
+      "arabic": "الْمُتَعَدِّي إِلَى ثَلَاثَةٍ",
+      "text": "Seven verbs that mean “to make known”, such as aʿlama.",
+      "example": "أَعْلَمَ اللَّهُ زَيْدًا عَمْرًا فَاضِلًا"
+    }
   ],
   "examples": [
     {
       "arabic": "كَرُمَ",
-      "text": "karuma, 'he was noble': lāzim."
+      "text": "He was noble: intransitive.",
+      "source": "al-Shāfiya",
+      "irab": [
+        {
+          "word": "كَرُمَ",
+          "role": "root k-r-m, pattern faʿula, the pattern of natures: it takes no object"
+        }
+      ]
     },
     {
       "arabic": "أَكْرَمَ",
-      "text": "akrama, 'he honoured': made transitive by the pattern afʿala."
+      "text": "He honoured: the same root, now transitive.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        {
+          "word": "أَكْرَمَ",
+          "role": "root k-r-m, pattern afʿala: the added hamza makes the verb pass on to an object"
+        }
+      ]
     },
     {
-      "arabic": "ضَرَبَ",
-      "text": "ḍaraba, 'he struck': mutaʿaddī."
+      "arabic": "ضَرَبَ زَيْدٌ عَمْرًا",
+      "text": "Zayd struck ʿAmr.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        {
+          "word": "ضَرَبَ",
+          "role": "past verb, transitive to one object, fixed on fatḥa"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "its doer (fāʿil), in rafʿ with ḍamma"
+        },
+        {
+          "word": "عَمْرًا",
+          "role": "direct object, in naṣb with fatḥa"
+        }
+      ]
+    },
+    {
+      "arabic": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ",
+      "text": "We have given you al-Kawthar.",
+      "source": "al-Kawthar 108:1",
+      "irab": [
+        {
+          "word": "إِنَّا",
+          "role": "inna with its ism, the pronoun -nā, in the place of naṣb"
+        },
+        {
+          "word": "أَعْطَيْنَاكَ",
+          "role": "past verb, transitive to two objects, fixed on sukūn; -nā is its doer, the kāf its first object; the sentence is the predicate (khabar) of inna"
+        },
+        {
+          "word": "الْكَوْثَرَ",
+          "role": "second object, in naṣb with fatḥa"
+        }
+      ]
     }
   ],
+  "compare": [
+    {
+      "slug": "mutawaa",
+      "text": "The two go opposite ways. Making transitive gives a verb an object: jalasa, “he sat”, ajlasa, “he seated”. The muṭāwaʿa takes one away: كَسَرَ (kasara), “he broke it”, انْكَسَرَ (inkasara), “it broke”."
+    },
+    {
+      "slug": "huruf-al-jarr",
+      "text": "In مَرَرْتُ بِزَيْدٍ (marartu bi-Zaydin), “I passed by Zayd”, Zayd looks like an object in English. In Arabic the verb is lāzim, and Zayd is in jarr by the particle."
+    }
+  ],
+  "passages": [
+    {
+      "book": "izzi",
+      "lesson": 5,
+      "text": 0
+    },
+    {
+      "book": "izzi",
+      "lesson": 5,
+      "text": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 197,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 79,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "izzi",
+      "lesson": 5
+    },
+    {
+      "book": "maqsud",
+      "lesson": 15
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 27
+    },
+    {
+      "book": "hidaya",
+      "lesson": 53
+    },
+    {
+      "book": "shafiya",
+      "lesson": 20
+    },
+    {
+      "book": "shafiya",
+      "lesson": 22
+    },
+    {
+      "book": "kafiya",
+      "lesson": 197
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 79
+    }
+  ],
+  "quiz": [
+    "izzi-5-1",
+    "izzi-5-3",
+    "kafiya-197-2",
+    "shafiya-20-2",
+    "izzi-5-4"
+  ],
   "related": [
-    "mutawaa",
     "maful-bih",
-    "mazid"
+    "mutawaa",
+    "majhul",
+    "mazid",
+    "zanna-wa-akhawatuha",
+    "huruf-al-jarr"
   ],
   "books": [
-    "izzi"
+    "izzi",
+    "shafiya",
+    "kafiya",
+    "alfiyya"
   ]
 }

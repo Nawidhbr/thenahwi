@@ -1,34 +1,217 @@
 {
   "slug": "mubtada",
+  "term": "mubtada",
   "name": "The subject (mubtadaʾ)",
-  "arabic": "المُبْتَدَأُ",
+  "arabic": "الْمُبْتَدَأُ",
   "transliteration": "al-mubtadaʾ",
   "alsoKnownAs": [
     "mubtada",
     "mubtadaʾ",
-    "subject of a nominal sentence"
+    "al-mubtada",
+    "mubtadaa",
+    "mubtada'",
+    "subject of a nominal sentence",
+    "topic",
+    "inchoative",
+    "ibtidāʾ",
+    "mubtada and khabar"
   ],
   "category": "sentence",
-  "definition": "The noun a nominal sentence begins with and speaks about. It is marfūʿ, free of any governor in the words.",
+  "definition": "The noun a nominal sentence is about: “Zayd” in Zaydun qāʾimun, “Zayd is standing”. It is in rafʿ, with no word before it that governs it.",
+  "facts": {
+    "english": "Subject of a nominal sentence",
+    "state": "Rafʿ, always",
+    "asks": "Who or what is this about?",
+    "opposite": "khabar, what is said of it"
+  },
   "body": [
-    "In زَيْدٌ قَائِمٌ, zaydun is the mubtadaʾ: the sentence tells us something about Zayd. It is usually definite, something the listener can recognise.",
-    "Al-Ājurrūmiyya defines it as the marfūʿ noun that is bare of governors in the wording. In the view most books follow, what makes it marfūʿ is its standing at the start (ibtidāʾ), a governor of meaning rather than a word."
+    "In الْكِتَابُ جَدِيدٌ (al-kitābu jadīdun), “the book is new”, you name a thing, the book, and then say something of it. The noun you begin with is the mubtadaʾ. What you say of it is the khabar. Arabic needs no word for “is”: the two nouns side by side make the sentence.",
+    "What puts the mubtadaʾ in rafʿ, the case with the ending -u? No verb and no particle stands before it, so it is no word that you can hear. It is the ibtidāʾ, its being put at the head so that something is said of it. This is an abstract governor: an idea, not a word. For many it raises the khabar too; for Sībawayh and Ibn Mālik the mubtadaʾ raises the khabar; for the Kufans each raises the other. The endings are the same.",
+    "You speak about what the listener knows. So the mubtadaʾ is as a rule definite: a name, a pronoun, a noun with al-. An indefinite noun can be one when it is made general or narrower: after a negation, مَا رَجُلٌ فِي الدَّارِ (mā rajulun fī al-dāri), “no man is in the house”; with an adjective; or when a phrase stands before it, as in فِي الدَّارِ رَجُلٌ (fī al-dāri rajulun), “in the house is a man”.",
+    "Its place is first. The khabar may go before it, and must when it is a question word: أَيْنَ زَيْدٌ (ayna Zaydun), “where is Zayd?”. A mubtadaʾ that is known may be left out: asked “how is Zayd?”, you answer “sick”."
+  ],
+  "recognise": [
+    "Look for a noun in rafʿ that has no verb and no governing particle before it.",
+    "Ask “who or what is this about?”. That is the mubtadaʾ. Then ask “what about it?”. That is the khabar.",
+    "If one of two nouns is definite and the other is not, the definite one is the mubtadaʾ. If both are definite, take the first: the speaker may choose which of the two to speak about, and that one goes first.",
+    "If a verb comes after the noun, the noun is still a mubtadaʾ: the verb has its own doer, hidden in it.",
+    "If the sentence opens with a phrase or a question word, look for the noun in rafʿ after it."
+  ],
+  "kinds": [
+    {
+      "name": "A noun you see",
+      "arabic": "الظَّاهِرُ",
+      "text": "A name or any other noun. Its rafʿ shows at its end.",
+      "example": "زَيْدٌ قَائِمٌ"
+    },
+    {
+      "name": "A pronoun",
+      "arabic": "الْمُضْمَرُ",
+      "text": "One of the twelve separate pronouns, such as anā, “I”, and huwa, “he”. Its ending is fixed, so it is “in the place of rafʿ”.",
+      "example": "أَنَا قَائِمٌ"
+    },
+    {
+      "name": "A clause read as a noun",
+      "arabic": "فِي تَأْوِيلِ الْمُفْرَدِ",
+      "text": "أَنْ (an) or أَنَّ (anna) with what follows it: “that you fast is better for you”, that is, your fasting (al-Baqara 2:184).",
+      "example": "وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ"
+    },
+    {
+      "name": "An adjective with a doer, and no khabar",
+      "arabic": "الصِّفَةُ الرَّافِعَةُ لِلظَّاهِرِ",
+      "text": "After a negation or a question: “the two Zayds are not standing”. The noun after it is its doer and fills the place of the khabar.",
+      "example": "مَا قَائِمٌ الزَّيْدَانِ"
+    }
   ],
   "examples": [
     {
-      "arabic": "الكِتَابُ جَدِيدٌ",
-      "text": "The book is new: al-kitābu is the mubtadaʾ."
+      "arabic": "الْكِتَابُ جَدِيدٌ",
+      "text": "The book is new.",
+      "irab": [
+        {
+          "word": "الْكِتَابُ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma; definite by al-"
+        },
+        {
+          "word": "جَدِيدٌ",
+          "role": "its predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
     },
     {
       "arabic": "أَنَا طَالِبٌ",
-      "text": "I am a student: the pronoun anā is the mubtadaʾ."
+      "text": "I am a student.",
+      "irab": [
+        {
+          "word": "أَنَا",
+          "role": "subject (mubtadaʾ): a separate pronoun with a fixed ending, in the place of rafʿ"
+        },
+        {
+          "word": "طَالِبٌ",
+          "role": "its predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
+    },
+    {
+      "arabic": "وَلَعَبْدٌ مُؤْمِنٌ خَيْرٌ مِنْ مُشْرِكٍ",
+      "text": "And a believing slave is better than an idolater. An indefinite mubtadaʾ, narrowed by its adjective.",
+      "source": "al-Baqara 2:221",
+      "irab": [
+        {
+          "word": "وَلَعَبْدٌ",
+          "role": "the wāw joins, the lām is for emphasis; ʿabdun is the subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "مُؤْمِنٌ",
+          "role": "its adjective, in rafʿ like it"
+        },
+        {
+          "word": "خَيْرٌ",
+          "role": "the predicate (khabar), in rafʿ with ḍamma"
+        },
+        {
+          "word": "مِنْ مُشْرِكٍ",
+          "role": "particle of jarr and its noun, in jarr with kasra; attached to khayrun"
+        }
+      ]
+    },
+    {
+      "arabic": "فِي الدَّارِ رَجُلٌ",
+      "text": "In the house is a man.",
+      "source": "al-Kāfiya",
+      "irab": [
+        {
+          "word": "فِي الدَّارِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; attached to an unsaid “is settled”: the predicate (khabar), put first"
+        },
+        {
+          "word": "رَجُلٌ",
+          "role": "subject (mubtadaʾ), put after its predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "fail",
+      "text": "Both are in rafʿ, and the order decides. In قَامَ زَيْدٌ (qāma Zaydun) the verb comes first and Zayd is its doer. In زَيْدٌ قَامَ (Zaydun qāma) Zayd is a mubtadaʾ, and the doer is a “he” hidden in qāma."
+    },
+    {
+      "slug": "khabar",
+      "text": "The mubtadaʾ is what you speak of, the khabar what you say of it. In زَيْدٌ أَخُوكَ (Zaydun akhūka), “Zayd is your brother”, both are definite, so the first is the mubtadaʾ."
+    }
+  ],
+  "passages": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 15,
+      "text": 0
+    },
+    {
+      "book": "hidaya",
+      "lesson": 13,
+      "text": 1
+    },
+    {
+      "book": "qatr",
+      "lesson": 16,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 29,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 15
+    },
+    {
+      "book": "hidaya",
+      "lesson": 13
+    },
+    {
+      "book": "izhar",
+      "lesson": 31
+    },
+    {
+      "book": "qatr",
+      "lesson": 16
+    },
+    {
+      "book": "kafiya",
+      "lesson": 29
+    },
+    {
+      "book": "kafiya",
+      "lesson": 31
+    },
+    {
+      "book": "jami",
+      "lesson": 42
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 39
+    }
+  ],
+  "quiz": [
+    "ajurrumiyya-15-1",
+    "ajurrumiyya-15-6",
+    "hidaya-13-7",
+    "qatr-16-2",
+    "kafiya-29-2"
   ],
   "related": [
     "khabar",
-    "jumla-ismiyya"
+    "jumla-ismiyya",
+    "fail",
+    "musnad-musnad-ilayh",
+    "kana-wa-akhawatuha",
+    "inna-wa-akhawatuha"
   ],
-  "term": "mubtada",
   "books": [
     "ajurrumiyya",
     "qatr",

@@ -1,35 +1,93 @@
 {
   "slug": "mahall",
   "name": "The place in iʿrāb (maḥall)",
-  "arabic": "المَحَلُّ",
+  "arabic": "الْمَحَلُّ",
   "transliteration": "al-maḥall",
-  "alsoKnownAs": [
-    "mahall",
-    "maḥall",
-    "fi mahall",
-    "in the place of",
-    "irab mahalli",
-    "iʿrāb maḥallī"
-  ],
+  "alsoKnownAs": ["mahall", "mahal", "maḥall", "fi mahall", "fi mahalli raf", "in the place of", "irab mahalli", "iʿrāb maḥallī", "virtual case"],
   "category": "jargon",
-  "definition": "The case a word or a sentence would have if it showed iʿrāb: said of mabnī words and of whole sentences that stand where a declinable word would stand.",
+  "definition": "The state a word or sentence would show if it could. In “these came”, hāʾulāʾi, “these”, never changes, yet it is “in the place of rafʿ”.",
+  "facts": {
+    "english": "Case by position",
+    "asks": "Which state would another word have here?",
+    "opposite": "iʿrāb lafẓī, the ending that is heard"
+  },
   "body": [
-    "A mabnī word cannot change its ending, but it still fills a place in the sentence: in jāʾa hāʾulāʾi the demonstrative is 'mabnī on the kasra, in the place of rafʿ' (fī maḥalli rafʿin) as the doer. A sentence that stands as a predicate, an adjective or a ḥāl has a place too: in zaydun abūhu karīmun the sentence abūhu karīmun is 'in the place of rafʿ' as the predicate of zaydun. A sentence that takes no such place 'has no place in iʿrāb' (lā maḥalla lahā min al-iʿrāb), and Ibn Hishām's Mughnī lists the sentences of both kinds.",
-    "Maḥall (place) and taqdīr (assumption) are kept apart: the assumed iʿrāb belongs to a declinable word whose ending cannot be pronounced, the place to a word that does not decline at all."
+    "In جَاءَنِي هَؤُلَاءِ (jāʾanī hāʾulāʾi), “these came to me”, the word for “these” is the doer. A doer is in rafʿ, but hāʾulāʾi has a fixed ending and cannot show it. Put Zayd there and he would be Zaydun. So the grammarians say: it is fixed on the kasra, in the place of rafʿ (fī maḥalli rafʿin), as the doer.",
+    "Whole sentences can have a place too. In زَيْدٌ أَبُوهُ قَائِمٌ (Zaydun abūhu qāʾimun), “Zayd, his father is standing”, the words “his father is standing” are what is said of Zayd. One word, “standing”, could be there in rafʿ, so the sentence is in the place of rafʿ. A sentence that stands where no single word could “has no place in iʿrāb” (lā maḥalla lahā).",
+    "Al-Birgivī adds a third case: a word that changes, but whose ending is already taken. In “I passed by Zayd” Zayd is in jarr in the wording. In meaning he is the one passed by, an object, and so his place is naṣb.",
+    "Do not confuse this with another use of the word. In Hidāyat al-naḥw the maḥall of iʿrāb is the last letter of the word, where the sign sits: the dāl of Zaydun."
+  ],
+  "recognise": [
+    "See whether the word itself can change. A pronoun, “this”, “who” and a past verb cannot.",
+    "Put a name such as Zayd in its place. The state he would take is its place.",
+    "With a sentence, try one word: “standing” for “his father is standing”. If a word fits, the sentence has a place.",
+    "Say it in this order: the fixed ending, the place, the role. “Fixed on sukūn, in the place of naṣb, the object.”"
+  ],
+  "kinds": [
+    {
+      "name": "A word with a fixed ending",
+      "arabic": "الْمَبْنِيُّ",
+      "text": "Pronouns, demonstratives, relatives: “I am standing”, where “I” is in the place of rafʿ.",
+      "example": "أَنَا قَائِمٌ"
+    },
+    {
+      "name": "A sentence",
+      "arabic": "الْجُمْلَةُ",
+      "text": "As predicate, object, ḥāl, adjective, or answer to an “if”: “Zayd, his father is standing”.",
+      "example": "زَيْدٌ أَبُوهُ قَائِمٌ"
+    },
+    {
+      "name": "A past verb after “if”",
+      "arabic": "الْمَاضِي",
+      "text": "Its ending is fixed, but it stands where a present verb (muḍāriʿ) would be in jazm: “if you hit, I hit”.",
+      "example": "إِنْ ضَرَبْتَ ضَرَبْتُ"
+    }
   ],
   "examples": [
     {
-      "arabic": "جَاءَ هٰؤُلَاءِ",
-      "text": "These came: hāʾulāʾi is mabnī on the kasra, in the place of rafʿ as the doer."
+      "arabic": "جَاءَنِي هَؤُلَاءِ",
+      "text": "These came to me.",
+      "irab": [
+        { "word": "جَاءَنِي", "role": "past verb, fixed on fatḥa; the yāʾ is its object, in the place of naṣb" },
+        { "word": "هَؤُلَاءِ", "role": "its doer (fāʿil), fixed on kasra, in the place of rafʿ" }
+      ]
+    },
+    {
+      "arabic": "إِيَّاكَ نَعْبُدُ",
+      "text": "You alone we worship.",
+      "source": "al-Fātiḥa 1:5",
+      "irab": [
+        { "word": "إِيَّاكَ", "role": "direct object, put first: a pronoun with a fixed ending, in the place of naṣb" },
+        { "word": "نَعْبُدُ", "role": "muḍāriʿ in rafʿ with ḍamma; its doer is hidden: “we”" }
+      ]
+    },
+    {
+      "arabic": "فَزَيْدٌ مَرْفُوعُ الْمَحَلِّ عَلَى الْفَاعِلِيَّةِ",
+      "text": "“Zayd is in rafʿ in his place, as the doer.” Al-Birgivī says this of “Zayd's hitting pleased me”: Zayd is in jarr as the second noun of the iḍāfa, but it is he who hit.",
+      "source": "Iẓhār al-asrār"
     }
   ],
-  "related": [
-    "taqdir",
-    "bina",
-    "irab"
+  "compare": [
+    {
+      "slug": "irab-taqdiri",
+      "text": "The assumed ending belongs to a word that can change but whose last letter cannot carry the vowel: الْفَتَى (al-fatā), “the young man”, is in rafʿ with an assumed ḍamma. The place belongs to a word that does not change at all. No vowel is assumed on hāʾulāʾi."
+    }
   ],
-  "books": [
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "awamil", "lesson": 18, "text": 0 },
+    { "book": "izhar", "lesson": 47, "text": 1 },
+    { "book": "izhar", "lesson": 49, "text": 3 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 15 },
+    { "book": "awamil", "lesson": 18 },
+    { "book": "izhar", "lesson": 26 },
+    { "book": "izhar", "lesson": 49 },
+    { "book": "kafiya", "lesson": 119 },
+    { "book": "kafiya", "lesson": 192 },
+    { "book": "alfiyya", "lesson": 21 }
+  ],
+  "quiz": ["ajurrumiyya-15-6", "kafiya-119-4", "izhar-26-2", "kafiya-192-5", "izhar-49-6"],
+  "related": ["bina", "irab-taqdiri", "jumal-mahall", "taqdir", "damir", "irab"],
+  "books": ["ajurrumiyya", "kafiya", "qatr", "alfiyya"]
 }

@@ -1,40 +1,113 @@
 {
   "slug": "fil",
-  "name": "The verb",
-  "arabic": "الفِعْلُ",
+  "term": "fil",
+  "name": "The verb (fiʿl)",
+  "arabic": "الْفِعْلُ",
   "transliteration": "al-fiʿl",
-  "alsoKnownAs": [
-    "fil",
-    "fiʿl",
-    "verb"
-  ],
+  "alsoKnownAs": ["fil", "fiʿl", "fi'l", "al-fil", "fiʿil", "verb", "afʿāl", "signs of the verb", "ʿalāmāt al-fiʿl"],
   "category": "word",
-  "definition": "A word that shows a meaning in itself together with one of the three times: past, present or future.",
+  "definition": "A word that shows an act or a state together with its time, such as naṣara, “he helped”. It is a past, a present and future form, or a command.",
+  "facts": {
+    "english": "Verb",
+    "state": "Only the muḍāriʿ: rafʿ, naṣb or jazm",
+    "asks": "What is done, and when?",
+    "plural": "أَفْعَالٌ (afʿāl)"
+  },
   "body": [
-    "نَصَرَ (he helped) gives an act and a past time; يَنْصُرُ (he helps, he will help) the act in the present or the future; اُنْصُرْ (help!) a command for the time to come.",
-    "Al-Ājurrūmiyya gives the verb its signs: qad before it (قَدْ نَصَرَ), the sīn and sawfa of the future (سَيَنْصُرُ), and the tāʾ of the feminine with sukūn (نَصَرَتْ)."
+    "نَصَرَ (naṣara), “he helped”, tells two things at once: an act, which comes from its root, and a time, the past, which comes from its pattern. يَنْصُرُ (yanṣuru) is the same act in the present or the future, “he helps” or “he will help”. The command asks for it. That is how the books define the verb: it shows a meaning in itself, joined with one of the three times.",
+    "A verb is always what is said, never what something is said of. So it needs a noun: every verb has a doer (fāʿil), and puts it in rafʿ. In قَامَ زَيْدٌ (qāma Zaydun), “Zayd stood”, you see him. In زَيْدٌ قَامَ (Zaydun qāma) the doer is a “he” hidden in the verb. A verb whose act falls on something has an object too, in naṣb.",
+    "Of the three forms only the muḍāriʿ, the present and future, changes its ending. It is in rafʿ until a particle puts it in naṣb or in jazm, as lam does in لَمْ يَضْرِبْ (lam yaḍrib), “he did not hit”. The past is fixed. The command is fixed too for the Basrans; the Kufans, and al-Ājurrūmiyya with them, call it majzūm.",
+    "Some verbs do not look like verbs. لَيْسَ (laysa), “is not”, and niʿma, “how good is”, have no present and no command, but they take the tāʾ of the past, so they are verbs in the soundest view."
+  ],
+  "recognise": [
+    "Put qad before it: it goes with the past and the muḍāriʿ and with no noun.",
+    "Put sa-, sawfa or lam before it. If one fits, it is a muḍāriʿ.",
+    "Look for the silent tāʾ of the feminine at its end, as in ضَرَبَتْ (ḍarabat), “she hit”, or the tāʾ of the doer, as in ضَرَبْتُ (ḍarabtu), “I hit”. That is a past.",
+    "If it asks for something and can take the yāʾ of a woman addressed, as iḍrib and iḍribī, “hit!”, it is a command.",
+    "If it has al- or tanwīn, it is no verb, whatever it means."
+  ],
+  "kinds": [
+    {
+      "name": "The past",
+      "arabic": "الْمَاضِي",
+      "text": "Known by the silent tāʾ. Its ending is fixed, on fatḥa where nothing is joined to it.",
+      "example": "ضَرَبَ"
+    },
+    {
+      "name": "The present and future",
+      "arabic": "الْمُضَارِعُ",
+      "text": "It begins with an added hamza, nūn, yāʾ or tāʾ, and lam can stand before it.",
+      "example": "يَضْرِبُ"
+    },
+    {
+      "name": "The command",
+      "arabic": "الْأَمْرُ",
+      "text": "It asks for an act and has its doer, “you”, hidden in it.",
+      "example": "اضْرِبْ"
+    }
   ],
   "examples": [
     {
       "arabic": "قَدْ نَصَرَ",
-      "text": "qad naṣara, he has helped: qad marks a verb."
+      "text": "He has helped: qad marks a verb.",
+      "irab": [
+        { "word": "قَدْ", "role": "a particle that goes only with verbs" },
+        { "word": "نَصَرَ", "role": "past verb, fixed on fatḥa; its doer is hidden: “he”" }
+      ]
     },
     {
       "arabic": "سَيَنْصُرُ",
-      "text": "sa-yanṣuru, he will help: sa- marks a verb."
+      "text": "He will help: sa- marks a muḍāriʿ.",
+      "irab": [
+        { "word": "سَيَنْصُرُ", "role": "sa-, the particle of the future; then the muḍāriʿ, in rafʿ with ḍamma; its doer is hidden: “he”" }
+      ]
+    },
+    {
+      "arabic": "قَالَتِ الْأَعْرَابُ",
+      "text": "The Bedouins said.",
+      "source": "al-Ḥujurāt 49:14",
+      "irab": [
+        { "word": "قَالَتِ", "role": "past verb, fixed on fatḥa; the tāʾ of the feminine, silent by itself, has a kasra to join the next word" },
+        { "word": "الْأَعْرَابُ", "role": "its doer (fāʿil), in rafʿ with ḍamma" }
+      ]
+    },
+    {
+      "arabic": "لَمْ يَضْرِبْ",
+      "text": "He did not hit.",
+      "source": "Naḥw-i Mīr",
+      "irab": [
+        { "word": "لَمْ", "role": "a particle of negation that puts the muḍāriʿ in jazm" },
+        { "word": "يَضْرِبْ", "role": "muḍāriʿ in jazm with sukūn; its doer is hidden: “he”" }
+      ]
     }
   ],
-  "related": [
-    "kalima",
-    "madi",
-    "mudari",
-    "amr"
+  "compare": [
+    {
+      "slug": "masdar",
+      "text": "The maṣdar names the act and leaves the time out: ضَرْبٌ (ḍarbun), “hitting”. The verb says that it happened, happens or should happen: ضَرَبَ (ḍaraba), “he hit”. The maṣdar is a noun and takes tanwīn."
+    },
+    {
+      "slug": "ism-fil",
+      "text": "صَهْ (ṣah), “be silent!”, asks for something as a command does. But it does not take the yāʾ of the woman addressed, so it is a noun with the meaning of a verb."
+    }
   ],
-  "term": "fil",
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "kafiya",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 2, "text": 1 },
+    { "book": "ajurrumiyya", "lesson": 9, "text": 0 },
+    { "book": "kafiya", "lesson": 182, "text": 0 },
+    { "book": "alfiyya", "lesson": 4, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 2 },
+    { "book": "ajurrumiyya", "lesson": 9 },
+    { "book": "nahwmir", "lesson": 6 },
+    { "book": "hidaya", "lesson": 2 },
+    { "book": "qatr", "lesson": 2 },
+    { "book": "qatr", "lesson": 3 },
+    { "book": "kafiya", "lesson": 182 },
+    { "book": "alfiyya", "lesson": 4 }
+  ],
+  "quiz": ["ajurrumiyya-2-2", "ajurrumiyya-2-4", "hidaya-2-4", "kafiya-182-4", "kafiya-182-1"],
+  "related": ["ism", "harf", "madi", "mudari", "amr", "fail"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

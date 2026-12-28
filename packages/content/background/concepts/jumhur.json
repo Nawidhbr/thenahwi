@@ -1,23 +1,121 @@
 {
   "slug": "jumhur",
   "name": "The majority (al-jumhūr)",
-  "arabic": "الجُمْهُورُ",
+  "arabic": "الْجُمْهُورُ",
   "transliteration": "al-jumhūr",
   "alsoKnownAs": [
     "jumhur",
     "jumhūr",
-    "majority"
+    "jumhoor",
+    "majority",
+    "most grammarians",
+    "ʿinda al-jumhūr",
+    "jumhūr al-nuḥāt",
+    "al-aktharūn",
+    "al-akthar"
   ],
   "category": "jargon",
-  "definition": "The view of most grammarians, against that of one school or one scholar.",
+  "definition": "Most of the grammarians. “In the view of most” (ʿinda al-jumhūr) gives the common view and tells you that someone holds another.",
+  "facts": {
+    "english": "The majority of the grammarians"
+  },
   "body": [
-    "'According to the majority' (ʿinda al-jumhūr) gives the received view while leaving room for others; it is weaker than 'by agreement' (bi-l-ittifāq, ijmāʿan) and is often set against 'and al-Akhfash held…' or 'and the Kufans allowed…'. In Ibn ʿAqīl and al-Ushmūnī the majority is usually the Basrans."
+    "لَا تَكْفُرْ تَدْخُلِ النَّارَ (lā takfur tadkhuli al-nāra), “do not disbelieve, you will enter the Fire”: is that good Arabic? Not “in the view of most, against al-Kisāʾī”, says Jāmī. For most the words imply the condition “if you do not disbelieve, you will enter the Fire”, which is plainly false. Al-Kisāʾī goes by usage: everyone understands “if you do disbelieve”. That is how al-jumhūr is used. It gives the received view, and in the same breath the one who differs.",
+    "Who are they? In the later handbooks mostly the Basrans. Jāmī ascribes one view to “Sībawayh, al-Khalīl and the majority”, and another to “most of the grammarians, who are the Basrans”.",
+    "Numbers are not a proof. Ibn al-Ḥājib leaves the majority more than once. Most grammarians require a ḥāl to be a derived word; he holds that any word will do if it shows a state. Most define the inflected word (muʿrab) as what changes its ending; he calls that its rule and gives another definition. Both times Jāmī points it out and explains why.",
+    "The word stands between two others. “By agreement” means that no one differs. “On the more correct view” gives the author's own choice, however many hold it."
   ],
-  "examples": [],
+  "recognise": [
+    "ʿInda al-jumhūr, jumhūr al-nuḥāt, al-akthar, al-mashhūr (“what is well known”): a view that most hold.",
+    "Read on for khilāfan li-, “against”, or wa-qīla, “and it is said”: there is the other side.",
+    "Find the reason of each side. Jāmī mostly gives both.",
+    "See where the author stands. He may only be reporting the majority."
+  ],
+  "examples": [
+    {
+      "arabic": "امْتَنَعَ لَا تَكْفُرْ تَدْخُلِ النَّارَ عِنْدَ الْجُمْهُورِ خِلَافًا لِلْكِسَائِيِّ",
+      "text": "“‘Do not disbelieve, you will enter the Fire’ is impossible in the view of most, against al-Kisāʾī.” “In the view of most” is Jāmī's addition; the rest is al-Kāfiya's.",
+      "source": "Sharḥ Jāmī"
+    },
+    {
+      "arabic": "لِأَنَّهُ أَصْلُ الْمَرْفُوعَاتِ عِنْدَ الْجُمْهُورِ",
+      "text": "“Because it is the origin of the nouns in rafʿ, in the view of most.” So the doer is treated before the subject. One of the reasons: its governor, the verb, is a word one hears, and so is stronger. Others give the first place to the subject.",
+      "source": "Sharḥ Jāmī"
+    },
+    {
+      "arabic": "وَمَا وَقَعَ ظَرْفًا فَالْأَكْثَرُ أَنَّهُ مُقَدَّرٌ بِجُمْلَةٍ",
+      "text": "“And where it comes as an adverb, most hold that a sentence is supplied.” In “Zayd is in the house” they understand a verb, istaqarra, “is settled”. These are the Basrans. Others supply a noun, mustaqirrun, “settled”.",
+      "source": "al-Kāfiya"
+    },
+    {
+      "arabic": "وَهَذَا رَدٌّ عَلَى جُمْهُورِ النُّحَاةِ",
+      "text": "“And this is a reply to the greater number of the grammarians.” With these words Jāmī shows where al-Kāfiya goes its own way about the ḥāl.",
+      "source": "Sharḥ Jāmī"
+    }
+  ],
+  "compare": [
+    {
+      "slug": "ijma-al-nuhat",
+      "text": "“By agreement” (bi-al-ittifāq) means all, and the question is closed. Al-jumhūr means most, and the question is still open."
+    },
+    {
+      "slug": "ala-al-asahh",
+      "text": "Al-jumhūr tells you who holds a view. Al-aṣaḥḥ, “the more correct”, tells you what the author thinks of it. The two need not fall together."
+    }
+  ],
+  "passages": [
+    {
+      "book": "kafiya",
+      "lesson": 32,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 194,
+      "text": 0
+    },
+    {
+      "book": "jami",
+      "lesson": 188,
+      "text": 1
+    }
+  ],
+  "lessons": [
+    {
+      "book": "hidaya",
+      "lesson": 14
+    },
+    {
+      "book": "kafiya",
+      "lesson": 32
+    },
+    {
+      "book": "kafiya",
+      "lesson": 194
+    },
+    {
+      "book": "jami",
+      "lesson": 34
+    },
+    {
+      "book": "jami",
+      "lesson": 84
+    }
+  ],
+  "quiz": [
+    "hidaya-14-2",
+    "kafiya-32-7",
+    "kafiya-194-4",
+    "jami-34-3",
+    "jami-84-1"
+  ],
   "related": [
     "ijma-al-nuhat",
     "khilaf",
-    "ala-al-asahh"
+    "ala-al-asahh",
+    "basriyyun-kufiyyun"
   ],
-  "books": []
+  "books": [
+    "kafiya"
+  ]
 }

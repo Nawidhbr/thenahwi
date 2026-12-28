@@ -1,38 +1,203 @@
 {
   "slug": "mithal",
   "name": "The verb with a weak first letter (mithāl)",
-  "arabic": "المِثَالُ",
+  "arabic": "الْمِثَالُ",
   "transliteration": "al-mithāl",
   "alsoKnownAs": [
     "mithal",
-    "mithāl",
+    "mithaal",
+    "misal",
     "assimilated verb",
-    "first-weak verb"
+    "first-weak verb",
+    "initial-weak verb",
+    "muʿtall al-fāʾ",
+    "fiʿl mithāl"
   ],
   "category": "sound-weak",
-  "definition": "A verb whose first root letter is wāw or yāʾ, such as waʿada; called mithāl, 'like', because its past tense is like the sound verb's.",
+  "definition": "A verb whose first root letter is a wāw or a yāʾ, as waʿada, “to promise”. The wāw drops in the present: yaʿidu, “he promises”.",
+  "facts": {
+    "english": "Assimilated verb",
+    "opposite": "الصَّحِيحُ (al-ṣaḥīḥ), the sound verb"
+  },
   "body": [
-    "The wāw of a mithāl drops in the present and the imperative of the bāb of ḍaraba (waʿada, yaʿidu, ʿid), and in the maṣdar on the pattern ʿida; it stays where the present has a fatḥa or a ḍamma after it (wajila, yawjalu). In the pattern iftaʿala it becomes tāʾ (ittaʿada). Marāḥ al-arwāḥ and al-ʿIzzī give it its own chapter."
+    "In وَعَدَ (waʿada), “he promised”, the first root letter is a wāw. In the past nothing happens to it: it takes its vowel like any other letter. That is where the name comes from. Mithāl is “like”, for the verb is like the sound one in bearing the vowels. Marāḥ al-arwāḥ knows a second reason: its imperative عِدْ (ʿid), “promise!”, has two letters, like that of a hollow verb.",
+    "In the present the wāw is gone: يَعِدُ (yaʿidu), “he promises”, from يَوْعِدُ (yawʿidu). A wāw between the yāʾ of the prefix and a kasra is heavy, so it drops. Taʿidu and aʿidu follow, and so does the imperative. It drops as well from the maṣdar on the measure fiʿla, where a tāʾ at the end makes up for it: عِدَةٌ (ʿidatun), “a promise”.",
+    "Without a kasra after it the wāw stays: وَجِلَ يَوْجَلُ (wajila yawjalu), “to be afraid”, and in the passive يُوعَدُ (yūʿadu), “he is promised”. Yet وَضَعَ يَضَعُ (waḍaʿa yaḍaʿu), “to put”, has a fatḥa and no wāw. It was yawḍiʿu, the books explain: the wāw dropped before the kasra, and then the throat letter ʿayn turned the kasra into a fatḥa.",
+    "A yāʾ in the first place does not drop: يَسَرَ يَيْسِرُ (yasara yaysiru), “to play at lots”. In the pattern iftaʿala both letters become a tāʾ and merge with the tāʾ of the pattern: اتَّعَدَ (ittaʿada), “he accepted a promise”."
+  ],
+  "recognise": [
+    "Look at the past: a three-letter verb that begins with a wāw or a yāʾ, as waʿada or waritha, “to inherit”.",
+    "Look at the present. If only two root letters are left after the prefix, as in yaʿidu, a wāw has dropped at the start. Al-ʿIzzī calls this the proof that the root has a wāw.",
+    "An imperative of two letters may come from it: ʿid, hab, “give!”. The present decides: yahabu, “he gives”, has no long vowel, while that of a hollow verb has one."
+  ],
+  "kinds": [
+    {
+      "name": "With wāw",
+      "arabic": "الْمِثَالُ الْوَاوِيُّ",
+      "text": "The wāw drops before a kasra and stays elsewhere.",
+      "example": "وَعَدَ يَعِدُ"
+    },
+    {
+      "name": "With yāʾ",
+      "arabic": "الْمِثَالُ الْيَائِيُّ",
+      "text": "The yāʾ does not drop. Silent after a ḍamma it becomes a wāw: aysara yūsiru, “to become rich”.",
+      "example": "يَسَرَ يَيْسِرُ"
+    }
   ],
   "examples": [
     {
-      "arabic": "وَعَدَ – يَعِدُ – عِدْ",
-      "text": "waʿada, yaʿidu, ʿid: the wāw drops in the present and the imperative."
+      "arabic": "وَعَدَ يَعِدُ عِدْ",
+      "text": "waʿada, yaʿidu, ʿid, “to promise”: the wāw drops in the present and the imperative.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "وَعَدَ",
+          "role": "past, root w-ʿ-d, measure faʿala: nothing has changed"
+        },
+        {
+          "word": "يَعِدُ",
+          "role": "muḍāriʿ, from yawʿidu on the measure yafʿilu: the wāw dropped between the yāʾ and the kasra"
+        },
+        {
+          "word": "عِدْ",
+          "role": "imperative, from taʿidu without its prefix; the ʿayn has a vowel, so no hamza is needed in front"
+        }
+      ]
     },
     {
       "arabic": "اتَّعَدَ",
-      "text": "ittaʿada: the wāw becomes tāʾ in iftaʿala."
+      "text": "ittaʿada, “he accepted a promise”: the wāw becomes a tāʾ in iftaʿala.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "اتَّعَدَ",
+          "role": "past of iftaʿala, root w-ʿ-d: the wāw became a tāʾ and merged with the added tāʾ"
+        }
+      ]
+    },
+    {
+      "arabic": "الشَّيْطَانُ يَعِدُكُمُ الْفَقْرَ",
+      "text": "Satan promises you poverty.",
+      "source": "al-Baqara 2:268",
+      "irab": [
+        {
+          "word": "الشَّيْطَانُ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "يَعِدُكُمُ",
+          "role": "muḍāriʿ in rafʿ with ḍamma, from yawʿidu; its doer is hidden: “he”; -kum is its first object, in the place of naṣb; the sentence is the predicate (khabar)"
+        },
+        {
+          "word": "الْفَقْرَ",
+          "role": "second object, in naṣb with fatḥa"
+        }
+      ]
+    },
+    {
+      "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "text": "He did not beget, and He was not begotten.",
+      "source": "al-Ikhlāṣ 112:3",
+      "irab": [
+        {
+          "word": "لَمْ",
+          "role": "negates and puts the verb in jazm"
+        },
+        {
+          "word": "يَلِدْ",
+          "role": "muḍāriʿ in jazm with sukūn, root w-l-d, from yawlidu: the wāw dropped before the kasra; its doer is hidden: “He”"
+        },
+        {
+          "word": "وَلَمْ",
+          "role": "the wāw joins; lam as before"
+        },
+        {
+          "word": "يُولَدْ",
+          "role": "passive muḍāriʿ in jazm with sukūn: a fatḥa follows, so the wāw stays, as a long ū; its deputy of the doer is hidden: “He”"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "ajwaf",
+      "text": "Both can have an imperative of two letters: ʿid, “promise!”, and قُلْ (qul), “say!”. In ʿid the first root letter is missing, in qul the middle one. The past tells them apart: waʿada begins with a wāw, قَالَ (qāla), “he said”, has an alif in the middle."
+    }
+  ],
+  "passages": [
+    {
+      "book": "maqsud",
+      "lesson": 26,
+      "text": 0
+    },
+    {
+      "book": "izzi",
+      "lesson": 16,
+      "text": 1
+    },
+    {
+      "book": "marah",
+      "lesson": 42,
+      "text": 0
+    },
+    {
+      "book": "shafiya",
+      "lesson": 152,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "bina",
+      "lesson": 14
+    },
+    {
+      "book": "maqsud",
+      "lesson": 26
+    },
+    {
+      "book": "izzi",
+      "lesson": 16
+    },
+    {
+      "book": "izzi",
+      "lesson": 17
+    },
+    {
+      "book": "marah",
+      "lesson": 42
+    },
+    {
+      "book": "marah",
+      "lesson": 43
+    },
+    {
+      "book": "shafiya",
+      "lesson": 152
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 264
+    }
+  ],
+  "quiz": [
+    "bina-14-3",
+    "maqsud-26-6",
+    "izzi-16-2",
+    "izzi-16-4",
+    "shafiya-152-1"
   ],
   "related": [
     "mutall",
     "ilal",
     "ajwaf",
     "naqis",
-    "lafif"
+    "lafif",
+    "ibdal"
   ],
   "books": [
     "izzi",
-    "shafiya"
+    "shafiya",
+    "alfiyya"
   ]
 }

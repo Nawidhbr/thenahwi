@@ -1,35 +1,198 @@
 {
   "slug": "mutall",
-  "name": "The weak verb",
-  "arabic": "المُعْتَلُّ",
+  "term": "mutall",
+  "name": "The weak verb (muʿtall)",
+  "arabic": "الْمُعْتَلُّ",
   "transliteration": "al-muʿtall",
   "alsoKnownAs": [
     "mutall",
+    "mutal",
+    "mu'tall",
     "muʿtall",
-    "weak verb"
+    "weak verb",
+    "weak root",
+    "irregular verb",
+    "fiʿl muʿtall",
+    "weak letters in the verb"
   ],
   "category": "sound-weak",
-  "definition": "A verb with a weak letter (wāw, yāʾ or alif) among its root letters. These letters often change or drop when it is conjugated.",
+  "definition": "A verb with a weak letter (wāw, yāʾ or alif) in its root, which often changes or drops: qāla, “he said”, comes from the root q-w-l.",
+  "facts": {
+    "english": "Weak verb",
+    "opposite": "الصَّحِيحُ (al-ṣaḥīḥ), the sound verb"
+  },
   "body": [
-    "قَالَ (he said) has the root ق و ل: its wāw shows in يَقُولُ but becomes an alif in قَالَ. رَمَى (he threw) has the root ر م ي. وَعَدَ (he promised) loses its wāw in يَعِدُ.",
-    "The books name the weak verb by the place of the weak letter: mithāl at the start (وَعَدَ), ajwaf in the middle (قَالَ), nāqiṣ at the end (رَمَى). The rules for these changes, iʿlāl, are a large part of ṣarf."
+    "The root of قَالَ (qāla), “he said”, is q-w-l. Its wāw can be heard in يَقُولُ (yaqūlu), “he says”. In qāla it has become an alif, and in قُلْ (qul), “say!”, it has dropped. A verb with such a letter in its root is called muʿtall. The letters are three, wāw, yāʾ and alif: the ḥurūf al-ʿilla, “letters of weakness”.",
+    "An alif is never a root letter in a verb. Al-ʿIzzī and al-Shāfiya both say so: where a root seems to have one, it has come from a wāw or a yāʾ. The present (muḍāriʿ) or the noun of the act (maṣdar) shows which. Yaqūlu and قَوْلٌ (qawlun), “a saying”, show the wāw of qāla; يَرْمِي (yarmī), “he throws”, shows the yāʾ of رَمَى (ramā), “he threw”.",
+    "The weak verb is named by the place of its weak letter: first (mithāl), middle (ajwaf), last (nāqiṣ), or two at once (lafīf). Al-ʿIzzī counts seven kinds in all, but two of them are found only in nouns, as يَوْمٌ (yawmun), “a day”.",
+    "Weak verbs are not a list of exceptions. Al-Maqṣūd teaches one method for all of them: make the form as from a sound verb, then apply the rule that fits. So yaqūlu begins as يَقْوُلُ (yaqwulu), on the measure of yanṣuru, “he helps”. The vowel of the wāw moves back to the qāf, and yaqūlu is left. Such changes are called iʿlāl."
+  ],
+  "recognise": [
+    "Look at the second and third letter of a three-letter past. An alif there, as in qāla or ramā, is a wāw or a yāʾ in disguise.",
+    "Look at the present. If a letter seems to be missing after the prefix, as in yaʿidu, “he promises”, a wāw has dropped.",
+    "Take the maṣdar or the “I” form to find the letter itself: qawl, ramaytu, “I threw”.",
+    "An imperative of two letters, as qul, or of one, as qi, “guard!”, mostly points to a weak root. But khudh, kul and mur, “take!, eat!, command!”, come from roots with a hamza."
+  ],
+  "kinds": [
+    {
+      "name": "Weak at the start (mithāl)",
+      "arabic": "الْمِثَالُ",
+      "text": "The wāw drops in the present when a kasra follows it.",
+      "example": "وَعَدَ يَعِدُ"
+    },
+    {
+      "name": "Weak in the middle (ajwaf)",
+      "arabic": "الْأَجْوَفُ",
+      "text": "The hollow verb: an alif in the past, a long vowel in the present.",
+      "example": "قَالَ يَقُولُ"
+    },
+    {
+      "name": "Weak at the end (nāqiṣ)",
+      "arabic": "النَّاقِصُ",
+      "text": "The defective verb: it loses its last letter in jazm, lam yarmi, “he did not throw”.",
+      "example": "رَمَى يَرْمِي"
+    },
+    {
+      "name": "Weak in two places (lafīf)",
+      "arabic": "اللَّفِيفُ",
+      "text": "The two weak letters stand side by side, as in ṭawā, “to fold”, or apart, as in waqā, “to guard”.",
+      "example": "وَقَى يَقِي"
+    }
   ],
   "examples": [
     {
-      "arabic": "قَالَ – يَقُولُ",
-      "text": "qāla, yaqūlu: hollow (ajwaf)."
+      "arabic": "قَالَ يَقُولُ",
+      "text": "qāla yaqūlu, “to say”: hollow (ajwaf).",
+      "source": "al-Maqṣūd",
+      "irab": [
+        {
+          "word": "قَالَ",
+          "role": "past, root q-w-l, from qawala on the measure faʿala: the wāw had a vowel after a fatḥa and became an alif"
+        },
+        {
+          "word": "يَقُولُ",
+          "role": "muḍāriʿ, from yaqwulu on the measure yafʿulu: the ḍamma of the wāw moved back to the qāf"
+        }
+      ]
     },
     {
-      "arabic": "رَمَى – يَرْمِي",
-      "text": "ramā, yarmī: defective (nāqiṣ)."
+      "arabic": "رَمَى يَرْمِي",
+      "text": "ramā yarmī, “to throw”: defective (nāqiṣ).",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "رَمَى",
+          "role": "past, root r-m-y, from ramaya: the yāʾ had a vowel after a fatḥa and became an alif"
+        },
+        {
+          "word": "يَرْمِي",
+          "role": "muḍāriʿ, from yarmiyu on the measure yafʿilu: the ḍamma is too heavy on the yāʾ and is not said"
+        }
+      ]
+    },
+    {
+      "arabic": "وَلَمْ يَخْشَ إِلَّا اللَّهَ",
+      "text": "And he feared none but God.",
+      "source": "al-Tawba 9:18",
+      "irab": [
+        {
+          "word": "وَلَمْ",
+          "role": "the wāw joins; lam negates and puts the verb in jazm"
+        },
+        {
+          "word": "يَخْشَ",
+          "role": "muḍāriʿ in jazm, its sign the dropping of the alif of yakhshā; root kh-sh-y; its doer is hidden: “he”"
+        },
+        {
+          "word": "إِلَّا",
+          "role": "particle of exception, without effect here"
+        },
+        {
+          "word": "اللَّهَ",
+          "role": "direct object, in naṣb with fatḥa: the sentence before illā had no object yet"
+        }
+      ]
     }
   ],
-  "related": [
-    "sahih"
+  "compare": [
+    {
+      "slug": "sahih",
+      "text": "Put نَصَرَ يَنْصُرُ (naṣara yanṣuru), “to help”, beside qāla yaqūlu. In the first the middle letter is the same in both forms, in the second it is an alif and then a long ū. In naḥw only the last letter is asked about: there yarmī is weak, but yaqūlu is not."
+    },
+    {
+      "slug": "mahmuz",
+      "text": "The hamza is not a weak letter: سَأَلَ (saʾala), “he asked”, goes like a sound verb. But a verb can have both. جَاءَ (jāʾa), “he came”, is weak in the middle and has a hamza at the end."
+    }
   ],
-  "term": "mutall",
+  "passages": [
+    {
+      "book": "maqsud",
+      "lesson": 19,
+      "text": 0
+    },
+    {
+      "book": "izzi",
+      "lesson": 16,
+      "text": 0
+    },
+    {
+      "book": "shafiya",
+      "lesson": 8,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "bina",
+      "lesson": 14
+    },
+    {
+      "book": "maqsud",
+      "lesson": 19
+    },
+    {
+      "book": "maqsud",
+      "lesson": 30
+    },
+    {
+      "book": "izzi",
+      "lesson": 16
+    },
+    {
+      "book": "marah",
+      "lesson": 44
+    },
+    {
+      "book": "shafiya",
+      "lesson": 8
+    },
+    {
+      "book": "shafiya",
+      "lesson": 149
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 18
+    }
+  ],
+  "quiz": [
+    "bina-14-2",
+    "bina-14-6",
+    "izzi-16-1",
+    "maqsud-30-1",
+    "shafiya-8-1"
+  ],
+  "related": [
+    "sahih",
+    "mithal",
+    "ajwaf",
+    "naqis",
+    "lafif",
+    "ilal"
+  ],
   "books": [
     "izzi",
-    "shafiya"
+    "shafiya",
+    "alfiyya"
   ]
 }

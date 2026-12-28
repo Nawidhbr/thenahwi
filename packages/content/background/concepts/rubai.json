@@ -3,38 +3,117 @@
   "name": "The four-letter verb (rubāʿī)",
   "arabic": "الرُّبَاعِيُّ",
   "transliteration": "al-rubāʿī",
-  "alsoKnownAs": [
-    "rubai",
-    "rubāʿī",
-    "quadriliteral"
-  ],
+  "alsoKnownAs": ["rubai", "rubāʿī", "rubaai", "rubaei", "quadriliteral", "quadriliteral verb", "four-letter root", "daḥraja", "dahraja", "rubāʿī mujarrad"],
   "category": "root",
-  "definition": "A verb with four root letters, such as daḥraja, 'he rolled'; bare on the pattern faʿlala, with its own augmented patterns.",
+  "definition": "A verb with four root letters, such as daḥraja, “he rolled”. Bare, it has one pattern, faʿlala; with letters added, it has three.",
+  "facts": {
+    "english": "Quadriliteral verb",
+    "opposite": "Al-thulāthī, the three-letter verb"
+  },
   "body": [
-    "The bare rubāʿī has one pattern, faʿlala (daḥraja, yudaḥriju); its augmented forms are tafaʿlala (tadaḥraja, compliant), ifʿanlala and ifʿalalla (iqshaʿarra, 'to shudder'). Some three-letter verbs are built to match it by an added letter: these are the mulḥaq verbs."
+    "In دَحْرَجَ زَيْدٌ الْحَجَرَ (daḥraja Zaydun al-ḥajara), “Zayd rolled the stone”, the verb has four letters, d, ḥ, r and j, and none of them was added. That makes it rubāʿī, “of four”. On the scale of ṣarf the fourth letter is written as a second lām: faʿlala.",
+    "The bare verb has this one pattern. Four vowels in a row would be too heavy, so the second letter is silent (it has a sukūn) and the others have a fatḥa. The present takes a ḍamma on its prefix: يُدَحْرِجُ (yudaḥriju). There are two verbal nouns, دَحْرَجَةٌ (daḥrajatun) and دِحْرَاجٌ (diḥrājun), “rolling”. Every four-letter verb has the first. The second is used where it has been heard.",
+    "The bare verb may have an object or not. Its augmented patterns never have one. There are three, and the list below shows them.",
+    "A special kind says two letters twice: زَلْزَلَ (zalzala), “he shook”, وَسْوَسَ (waswasa), “he whispered”. For Ibn al-Ḥājib all four are root letters. The Kufans derived zalzala from زَلَّ (zalla), because the meanings agree. Mind the word rubāʿī itself. In some passages it counts the letters of the past and not those of the root. Then even أَكْرَمَ (akrama), “he honoured”, is “of four letters”."
+  ],
+  "recognise": [
+    "Go to the past, “he”. Four letters that sound a, silence, a, a: da-ḥ-ra-ja.",
+    "See whether a letter can be taken off. In akrama the hamza can: karuma remains. In حَوْقَلَ (ḥawqala), “he grew old and weak”, the wāw was added to ḥ-q-l. Neither is a four-letter verb.",
+    "The same two letters twice, as in waswasa: take all four as the root, for without them no meaning is left.",
+    "If ta- stands in front, or a hamza with a nūn or a doubled end, count what remains. Four root letters: it is one of the augmented patterns."
+  ],
+  "kinds": [
+    {
+      "name": "Bare",
+      "arabic": "فَعْلَلَ",
+      "text": "“He rolled”. Its verbal noun is daḥraja, on faʿlala.",
+      "example": "دَحْرَجَ"
+    },
+    {
+      "name": "With a tāʾ in front",
+      "arabic": "تَفَعْلَلَ",
+      "text": "“It rolled”. It answers the bare verb: I rolled it, and it rolled.",
+      "example": "تَدَحْرَجَ"
+    },
+    {
+      "name": "With a hamza and a nūn",
+      "arabic": "افْعَنْلَلَ",
+      "text": "“They crowded together”.",
+      "example": "احْرَنْجَمَ"
+    },
+    {
+      "name": "With a hamza and the last letter doubled",
+      "arabic": "افْعَلَلَّ",
+      "text": "“It shuddered”. A strong degree, as in Form IX of the three-letter verb.",
+      "example": "اقْشَعَرَّ"
+    }
   ],
   "examples": [
     {
-      "arabic": "دَحْرَجَ – يُدَحْرِجُ",
-      "text": "daḥraja, yudaḥriju: the bare four-letter verb."
+      "arabic": "دَحْرَجَ يُدَحْرِجُ",
+      "text": "He rolled, he rolls.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        { "word": "دَحْرَجَ", "role": "root d-ḥ-r-j, pattern faʿlala: bare, four root letters" },
+        { "word": "يُدَحْرِجُ", "role": "its muḍāriʿ, yufaʿlilu: ḍamma on the prefix, kasra before the last letter" }
+      ]
     },
     {
-      "arabic": "تَدَحْرَجَ",
-      "text": "tadaḥraja: augmented, compliant."
+      "arabic": "دَحْرَجْتُ الْحَجَرَ فَتَدَحْرَجَ ذَلِكَ الْحَجَرُ",
+      "text": "I rolled the stone, and the stone rolled.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        { "word": "دَحْرَجْتُ", "role": "the bare verb; past, fixed on sukūn; the tāʾ is its doer" },
+        { "word": "الْحَجَرَ", "role": "its object, in naṣb with fatḥa" },
+        { "word": "فَتَدَحْرَجَ", "role": "the fāʾ joins; the same root with an added tāʾ, tafaʿlala; past verb, fixed on fatḥa" },
+        { "word": "ذَلِكَ", "role": "demonstrative, its doer, in the place of rafʿ" },
+        { "word": "الْحَجَرُ", "role": "the noun pointed at; it follows dhālika and is in rafʿ with ḍamma" }
+      ]
     },
     {
-      "arabic": "اقْشَعَرَّ",
-      "text": "iqshaʿarra: augmented by two letters."
+      "arabic": "اقْشَعَرَّ جِلْدُ الرَّجُلِ",
+      "text": "The man's skin shuddered.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        { "word": "اقْشَعَرَّ", "role": "root q-sh-ʿ-r, pattern ifʿalalla: a hamza in front and the last letter doubled; past verb, fixed on fatḥa" },
+        { "word": "جِلْدُ", "role": "its doer, in rafʿ with ḍamma; it is muḍāf" },
+        { "word": "الرَّجُلِ", "role": "muḍāf ilayhi, in jarr with kasra" }
+      ]
+    },
+    {
+      "arabic": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+      "text": "When the earth is shaken with its shaking.",
+      "source": "al-Zalzala 99:1",
+      "irab": [
+        { "word": "إِذَا", "role": "“when”, a noun of time for the future, muḍāf to the sentence after it" },
+        { "word": "زُلْزِلَتِ", "role": "root z-l-z-l; past verb in the passive, fuʿlila; the tāʾ marks the feminine, and its kasra only joins it to the next word" },
+        { "word": "الْأَرْضُ", "role": "deputy of the doer, in rafʿ with ḍamma" },
+        { "word": "زِلْزَالَهَا", "role": "verbal noun on fiʿlāl; absolute object, in naṣb with fatḥa; -hā is muḍāf ilayhi" }
+      ]
     }
   ],
-  "related": [
-    "mujarrad",
-    "mazid",
-    "ilhaq",
-    "mutawaa"
+  "compare": [
+    {
+      "slug": "ilhaq",
+      "text": "جَلْبَبَ (jalbaba), “he clothed in a jilbāb”, sounds just like daḥraja. But its root has three letters, j-l-b, and the second bāʾ repeats the last of them. In daḥraja all four letters are of the root. The one is attached to the four-letter verb, the other is a four-letter verb."
+    }
   ],
-  "books": [
-    "izzi",
-    "shafiya"
-  ]
+  "passages": [
+    { "book": "izzi", "lesson": 3, "text": 0 },
+    { "book": "bina", "lesson": 8, "text": 0 },
+    { "book": "shafiya", "lesson": 30, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "bina", "lesson": 8 },
+    { "book": "bina", "lesson": 10 },
+    { "book": "maqsud", "lesson": 2 },
+    { "book": "izzi", "lesson": 3 },
+    { "book": "izzi", "lesson": 4 },
+    { "book": "marah", "lesson": 6 },
+    { "book": "shafiya", "lesson": 30 },
+    { "book": "shafiya", "lesson": 53 }
+  ],
+  "quiz": ["izzi-3-1", "bina-8-2", "shafiya-53-4", "shafiya-30-5"],
+  "related": ["mujarrad", "mazid", "ilhaq", "mutawaa", "mizan"],
+  "books": ["izzi", "shafiya"]
 }

@@ -1,40 +1,199 @@
 {
   "slug": "ajwaf",
   "name": "The hollow verb (ajwaf)",
-  "arabic": "الأَجْوَفُ",
+  "arabic": "الْأَجْوَفُ",
   "transliteration": "al-ajwaf",
   "alsoKnownAs": [
     "ajwaf",
+    "ajouf",
     "hollow verb",
-    "middle-weak verb"
+    "middle-weak verb",
+    "muʿtall al-ʿayn",
+    "dhū al-thalātha",
+    "verbs like qāla"
   ],
   "category": "sound-weak",
-  "definition": "A verb whose middle root letter is wāw or yāʾ, such as qāla (q-w-l) and bāʿa (b-y-ʿ); called 'hollow' because its middle is empty of a sound letter.",
+  "definition": "A verb whose middle root letter is a wāw or a yāʾ, as qāla, “he said”, from q-w-l, and bāʿa, “he sold”, from b-y-ʿ.",
+  "facts": {
+    "english": "Hollow verb",
+    "opposite": "الصَّحِيحُ (al-ṣaḥīḥ), the sound verb"
+  },
   "body": [
-    "In the past the weak middle letter becomes alif (qāla, bāʿa); in the present it shows as a long vowel (yaqūlu, yabīʿu); in the imperative and the jussive, when the last letter is silent, it drops (qul). The active participle puts a hamza in its place (qāʾil). The books also call it dhū al-thalātha, 'the one of three', since its first-person past has three letters (qultu)."
+    "The middle root letter of قَالَ (qāla), “he said”, is a wāw: q-w-l. That of بَاعَ (bāʿa), “he sold”, is a yāʾ: b-y-ʿ. Ajwaf is “hollow”: the inside of the verb is empty of a sound letter, as Marāḥ al-arwāḥ explains. In the past both letters became an alif, because they had a vowel after a fatḥa: qāla was قَوَلَ (qawala).",
+    "In the present the vowel of the weak letter moves back to the letter before it, which was silent (without a vowel), and a long vowel is left: يَقُولُ (yaqūlu) from yaqwulu, يَبِيعُ (yabīʿu) from yabyiʿu. In يَخَافُ (yakhāfu), “he fears”, from yakhwafu, the wāw then becomes an alif as well.",
+    "When the last letter is silent, two silent letters would meet, and the weak one drops: قُلْتُ (qultu), “I said”, بِعْتُ (biʿtu), “I sold”, قُلْ (qul), “say!”. The first letter keeps a trace of it: a ḍamma for the wāw, a kasra for the yāʾ. خِفْتُ (khiftu), “I feared”, has a kasra though its letter is a wāw, because its base is khawifa. When the last letter has a vowel, the long vowel is back: قُولَا (qūlā), “say!” to two.",
+    "The active participle has a hamza in the place of the weak letter: قَائِلٌ (qāʾilun), “saying”. The passive participle has lost a letter: مَقُولٌ (maqūlun), “said”, from maqwūl. Sībawayh says that the added wāw dropped, al-Akhfash that the root letter did."
+  ],
+  "recognise": [
+    "Look for a three-letter past with an alif in the middle: qāla, bāʿa, khāfa, “he feared”.",
+    "Look at the present: a long ū points to a wāw, a long ī to a yāʾ. With a long ā, as in yakhāfu, ask the maṣdar: khawf, “fear”, has a wāw.",
+    "Add -tu, “I”: the middle disappears and three letters are left, qultu. So the books also say dhū al-thalātha, “the one of three”."
+  ],
+  "kinds": [
+    {
+      "name": "With wāw",
+      "arabic": "الْأَجْوَفُ الْوَاوِيُّ",
+      "text": "A long ū in the present, and a ḍamma before -tu: qultu.",
+      "example": "قَالَ يَقُولُ"
+    },
+    {
+      "name": "With yāʾ",
+      "arabic": "الْأَجْوَفُ الْيَائِيُّ",
+      "text": "A long ī in the present, and a kasra before -tu: biʿtu.",
+      "example": "بَاعَ يَبِيعُ"
+    },
+    {
+      "name": "With a kasra in its base",
+      "text": "On the measure faʿila yafʿalu: a long ā in the present, and a kasra before -tu, whichever the letter.",
+      "example": "خَافَ يَخَافُ"
+    }
   ],
   "examples": [
     {
-      "arabic": "قَالَ – يَقُولُ – قُلْ",
-      "text": "qāla, yaqūlu, qul: from q-w-l."
+      "arabic": "قَالَ يَقُولُ",
+      "text": "qāla yaqūlu, “to say”, from q-w-l.",
+      "source": "al-Maqṣūd",
+      "irab": [
+        {
+          "word": "قَالَ",
+          "role": "past, from qawala on the measure faʿala: the wāw had a vowel after a fatḥa and became an alif"
+        },
+        {
+          "word": "يَقُولُ",
+          "role": "muḍāriʿ, from yaqwulu on the measure yafʿulu: the ḍamma moved back to the qāf, and the wāw is now a long ū"
+        }
+      ]
     },
     {
-      "arabic": "بَاعَ – يَبِيعُ",
-      "text": "bāʿa, yabīʿu: from b-y-ʿ."
+      "arabic": "بَاعَ يَبِيعُ",
+      "text": "bāʿa yabīʿu, “to sell”, from b-y-ʿ.",
+      "source": "Marāḥ al-arwāḥ",
+      "irab": [
+        {
+          "word": "بَاعَ",
+          "role": "past, from bayaʿa on the measure faʿala: the yāʾ became an alif"
+        },
+        {
+          "word": "يَبِيعُ",
+          "role": "muḍāriʿ, from yabyiʿu on the measure yafʿilu: the kasra moved back to the bāʾ"
+        }
+      ]
     },
     {
       "arabic": "قَائِلٌ",
-      "text": "qāʾil, the active participle: hamza in place of the wāw."
+      "text": "qāʾil, “saying”, the active participle.",
+      "source": "al-Maqṣūd",
+      "irab": [
+        {
+          "word": "قَائِلٌ",
+          "role": "root q-w-l, measure fāʿil, from qāwil: the alif of the pattern met the alif made from the wāw, and the second became a hamza"
+        }
+      ]
+    },
+    {
+      "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+      "text": "Say: He is God, One.",
+      "source": "al-Ikhlāṣ 112:1",
+      "irab": [
+        {
+          "word": "قُلْ",
+          "role": "imperative, from uqwul: the ḍamma moved to the qāf, the wāw dropped before the silent lām, and the hamza was no longer needed; its doer is hidden: “you”"
+        },
+        {
+          "word": "هُوَ",
+          "role": "pronoun of the matter (ḍamīr al-shaʾn), “it is so that”; subject (mubtadaʾ), in the place of rafʿ"
+        },
+        {
+          "word": "اللَّهُ",
+          "role": "subject (mubtadaʾ) of the sentence that explains it, in rafʿ with ḍamma"
+        },
+        {
+          "word": "أَحَدٌ",
+          "role": "its predicate (khabar), in rafʿ with ḍamma; this sentence is the predicate (khabar) of huwa"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "naqis",
+      "text": "The hollow verb is weak in the middle, the defective verb at the end. Qāla and رَمَى (ramā), “he threw”, both have an alif in the past, but in qāla a letter follows it. Before -tu the hollow verb loses its weak letter, qultu; the defective verb shows it, رَمَيْتُ (ramaytu), “I threw”."
+    }
+  ],
+  "passages": [
+    {
+      "book": "maqsud",
+      "lesson": 23,
+      "text": 0
+    },
+    {
+      "book": "izzi",
+      "lesson": 18,
+      "text": 0
+    },
+    {
+      "book": "marah",
+      "lesson": 44,
+      "text": 0
+    },
+    {
+      "book": "shafiya",
+      "lesson": 162,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "bina",
+      "lesson": 14
+    },
+    {
+      "book": "maqsud",
+      "lesson": 21
+    },
+    {
+      "book": "maqsud",
+      "lesson": 24
+    },
+    {
+      "book": "izzi",
+      "lesson": 18
+    },
+    {
+      "book": "izzi",
+      "lesson": 19
+    },
+    {
+      "book": "marah",
+      "lesson": 44
+    },
+    {
+      "book": "shafiya",
+      "lesson": 162
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 74
+    }
+  ],
+  "quiz": [
+    "bina-14-2",
+    "maqsud-21-2",
+    "maqsud-24-1",
+    "izzi-19-3",
+    "marah-44-2"
   ],
   "related": [
     "mutall",
     "ilal",
     "mithal",
-    "naqis"
+    "naqis",
+    "ism-fail",
+    "majhul"
   ],
   "books": [
     "izzi",
-    "shafiya"
+    "shafiya",
+    "alfiyya"
   ]
 }

@@ -1,11 +1,13 @@
 {
   "slug": "ala-al-asahh",
-  "name": "'On the more correct view' (ʿalā al-aṣaḥḥ)",
-  "arabic": "عَلَى الأَصَحِّ",
+  "name": "“On the more correct view” (ʿalā al-aṣaḥḥ)",
+  "arabic": "عَلَى الْأَصَحِّ",
   "transliteration": "ʿalā al-aṣaḥḥ",
   "alsoKnownAs": [
     "asahh",
     "aṣaḥḥ",
+    "al-aṣaḥḥ",
+    "on the sounder view",
     "al-sahih",
     "al-ṣaḥīḥ",
     "rajih",
@@ -17,25 +19,151 @@
     "qīla"
   ],
   "category": "jargon",
-  "definition": "A phrase of preference: of two or more views, each with some support, the author takes the one he holds more correct.",
+  "definition": "“On the sounder, more correct view”: the grammarians differ, and this is the view the author prefers. So there is another to know.",
+  "facts": {
+    "english": "“On the sounder view”"
+  },
   "body": [
-    "The handbooks weigh views with a fixed set of words. Al-aṣaḥḥ, 'the more correct', prefers one sound view to another; al-ṣaḥīḥ, 'the correct', sets a view against one the author holds unsound; al-rājiḥ and al-marjūḥ are the stronger and the weaker; al-mukhtār is the author's own choice. 'It was said' (qīla) before a view usually marks it as weak, and 'he claimed' (zaʿama) as one the author rejects.",
-    "Al-Suyūṭī's Hamʿ al-hawāmiʿ and Ibn Mālik's al-Tashīl use these terms with care, and the commentators argue over which a given author meant."
+    "Al-aṣaḥḥ is a comparative: “the sounder, the more correct”. The phrase says two things at once: what the author holds, and that someone holds otherwise. In دَخَلْتُ الدَّارَ (dakhaltu al-dāra), “I entered the house”, al-Kāfiya takes “the house” as the place of the act, a mafʿūl fīhi, and adds ʿalā al-aṣaḥḥ. On the other view it is the object, a mafʿūl bihi.",
+    "The text does not name the others. That is the work of the commentary. Al-Kāfiya says that تَمْرٌ (tamrun), “dates”, and رَكْبٌ (rakbun), “riders”, are no plurals on the sounder view: the first is the noun of a kind, the second of a band. Jāmī fills in the names. This is the view of Sībawayh; al-Akhfash called rakb a plural, and al-Farrāʾ tamr as well.",
+    "It is a preference, not a proof. At “I entered the house” Jāmī stops, weighs the reasons, and finds the other view the clearer one. The phrase binds no one but its author.",
+    "A view may also be reported without support, with qīla or yuqālu, “it is said”. Al-Kāfiya writes: “It is said that dhā is for the near, dhālika for the far and dhāka for the one between.” Jāmī explains why: the author saw how often each is used for the others, and did not make the distinction his own. “He claimed” (zaʿama) goes further. It mostly marks a view that the author rejects."
+  ],
+  "recognise": [
+    "Write down what exactly is disputed: here the noun after dakhaltu, not every noun of place.",
+    "Look up the other view, and who holds it, in the commentary.",
+    "When you parse, give the author's view first and name the second.",
+    "Do not read the phrase as “by agreement”. It says the opposite."
+  ],
+  "kinds": [
+    {
+      "name": "The correct",
+      "arabic": "الصَّحِيحُ",
+      "text": "The other view is unsound, in the author's eyes.",
+      "example": "عَلَى الصَّحِيحِ خِلَافًا لِبَعْضِهِمْ"
+    },
+    {
+      "name": "The preferred",
+      "arabic": "الْمُخْتَارُ",
+      "text": "Of two ways that are both allowed, the one the author would take.",
+      "example": "وَالْمُخْتَارُ فِي خَبَرِ بَابِ كَانَ الِانْفِصَالُ"
+    },
+    {
+      "name": "The stronger",
+      "arabic": "الرَّاجِحُ",
+      "text": "Its reasons weigh more. The weaker side is al-marjūḥ.",
+      "example": "وَالرَّاجِحُ هُوَ الْقَوْلُ الثَّانِي"
+    },
+    {
+      "name": "The more eloquent",
+      "arabic": "الْأَفْصَحُ",
+      "text": "Not a view but a form: both are heard, and this one is better Arabic.",
+      "example": "وَهُوَ أَفْصَحُ مِنْ اُؤْمُرْ"
+    },
+    {
+      "name": "It is said",
+      "arabic": "قِيلَ",
+      "text": "A view the author reports and does not make his own.",
+      "example": "وَقِيلَ نَفْيُهُ يَكُونُ لِلْإِثْبَاتِ"
+    }
   ],
   "examples": [
     {
-      "arabic": "عَلَى الأَصَحِّ",
-      "text": "'On the more correct view.'"
+      "arabic": "دَخَلْتُ الدَّارَ",
+      "text": "I entered the house: one sentence, two parsings.",
+      "source": "al-Kāfiya",
+      "irab": [
+        {
+          "word": "دَخَلْتُ",
+          "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ"
+        },
+        {
+          "word": "الدَّارَ",
+          "role": "in naṣb with fatḥa: on the sounder view the place of the act (mafʿūl fīhi), on the other its object (mafʿūl bihi)"
+        }
+      ]
     },
     {
-      "arabic": "وَقِيلَ",
-      "text": "'And it was said': a weaker view follows."
+      "arabic": "فَنَحْوُ تَمْرٍ وَرَكْبٍ لَيْسَ بِجَمْعٍ عَلَى الْأَصَحِّ",
+      "text": "“So the like of tamr and rakb is no plural, on the sounder view.”",
+      "source": "al-Kāfiya"
+    },
+    {
+      "arabic": "وَإِنَّمَا قَالَ عَلَى الْأَصَحِّ وَهُوَ قَوْلُ سِيبَوَيْهِ",
+      "text": "“He said ‘on the sounder view’, which is the saying of Sībawayh, because …”, and Jāmī names those who said otherwise. So he opens the phrase up: whose view it is, and against whom.",
+      "source": "Sharḥ Jāmī"
+    },
+    {
+      "arabic": "وَإِذَا دَخَلَ النَّفْيُ عَلَى كَادَ فَهُوَ كَالْأَفْعَالِ عَلَى الْأَصَحِّ. وَقِيلَ نَفْيُهُ يَكُونُ لِلْإِثْبَاتِ",
+      "text": "“When a negation comes upon kāda, it is like the other verbs, on the sounder view. And it is said: its negation is an affirmation.” So mā kāda yafʿalu is “he did not come near doing it”. Only on the view after qīla does it mean that he did it.",
+      "source": "al-Kāfiya"
     }
   ],
-  "related": [
-    "fihi-nazar",
-    "jumhur",
-    "khilaf"
+  "compare": [
+    {
+      "slug": "jumhur",
+      "text": "“In the view of most” counts the holders of a view, “on the sounder view” gives the author's own choice. An author may report the majority and prefer the other side."
+    }
   ],
-  "books": []
+  "passages": [
+    {
+      "book": "shafiya",
+      "lesson": 99,
+      "text": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 205,
+      "text": 0
+    },
+    {
+      "book": "jami",
+      "lesson": 162,
+      "text": 2
+    }
+  ],
+  "lessons": [
+    {
+      "book": "qatr",
+      "lesson": 2
+    },
+    {
+      "book": "kafiya",
+      "lesson": 67
+    },
+    {
+      "book": "kafiya",
+      "lesson": 205
+    },
+    {
+      "book": "shafiya",
+      "lesson": 99
+    },
+    {
+      "book": "jami",
+      "lesson": 134
+    },
+    {
+      "book": "jami",
+      "lesson": 162
+    }
+  ],
+  "quiz": [
+    "kafiya-67-6",
+    "shafiya-99-2",
+    "jami-162-5",
+    "kafiya-205-1",
+    "jami-134-7"
+  ],
+  "related": [
+    "khilaf",
+    "jumhur",
+    "fihi-nazar",
+    "ijma-al-nuhat"
+  ],
+  "books": [
+    "kafiya",
+    "shafiya",
+    "qatr"
+  ]
 }

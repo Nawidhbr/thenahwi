@@ -1,40 +1,109 @@
 {
   "slug": "nawasib-jawazim",
-  "name": "What puts the present verb in naṣb or jazm",
+  "name": "What gives naṣb or jazm (nawāṣib, jawāzim)",
   "arabic": "النَّوَاصِبُ وَالْجَوَازِمُ",
   "transliteration": "al-nawāṣib wa-l-jawāzim",
-  "alsoKnownAs": [
-    "nawasib",
-    "jawazim",
-    "nawāṣib",
-    "jawāzim",
-    "subjunctive",
-    "jussive"
-  ],
+  "alsoKnownAs": ["nawasib", "jawazim", "nawāṣib", "jawāzim", "nasib", "jazim", "subjunctive particles", "jussive particles", "huruf al-nasb", "huruf al-jazm"],
   "category": "governors",
-  "definition": "The particles that take the muḍāriʿ out of its rafʿ: ten put it in naṣb, eighteen in jazm (al-Ājurrūmiyya).",
+  "definition": "The words that change the ending of a present verb: lan, “will not”, gives naṣb (lan yaḍriba), and lam, “did not”, gives jazm (lam yaḍrib).",
+  "facts": {
+    "english": "Subjunctive and jussive particles",
+    "plural": "نَوَاصِبُ، جَوَازِمُ (of nāṣib, jāzim)"
+  },
   "body": [
-    "The muḍāriʿ is in rafʿ until something comes upon it. The nawāṣib: an, lan, idhan, kay, the lām of kay, the lām of denial, ḥattā, and the answer with fa, wa and aw. The jawāzim: lam, lammā, a-lam, a-lammā, the lām of command, lā of prohibition, and the conditional words in, mā, man, mahmā, idhmā, ayy, matā, ayyāna, ayna, annā, ḥaythumā, kayfamā (and idhā in poetry).",
-    "In naṣb the singular verb takes fatḥa (lan yaḍriba); in jazm it takes sukūn (lam yaḍrib); the verbs ending in -āni, -ūna, -īna lose their nūn in both."
+    "A present verb (muḍāriʿ) is in rafʿ until a word comes upon it that changes this. يَضْرِبُ (yaḍribu), “he strikes”, becomes yaḍriba after a word of naṣb and yaḍrib after a word of jazm. The five verbs, which end in -āni, -ūna or -īna, lose their nūn in both.",
+    "Four words give naṣb by themselves: أَنْ (an, “that”), لَنْ (lan, “will not”), كَيْ (kay, “so that”) and إِذَنْ (idhan, “then”). Al-Ājurrūmiyya counts ten, adding the li- of purpose, the li- after a denied kāna, ḥattā (“until”), fa- and wa- in answer to a request or a denial, and aw (“until, unless”). The Basrans say that after these six it is an unspoken أَنْ that does the work.",
+    "Jazm of one verb comes from lam, lammā (“not yet”), the li- of command and the lā of “do not”. Jazm of two verbs comes from the words of condition: إِنْ (in, “if”), مَنْ (man, “whoever”), mā (“whatever”), matā (“whenever”), aynamā (“wherever”) and others. Al-Ājurrūmiyya counts eighteen words of jazm, and names idhā, “when”, as one that gives jazm in verse only. Its kayfamā, “however”, is counted by the Kufans and not by the Basrans.",
+    "Two of the words need care. Idhan works only at the head of its sentence and before a verb about the future. And after a verb of knowing, أَنْ is a lightened form of أَنَّ (anna) and leaves the verb in rafʿ: عَلِمْتُ أَنْ سَيَقُومُ (ʿalimtu an sa-yaqūmu), “I know that he will stand”."
+  ],
+  "recognise": [
+    "Lam or lan? Lam speaks of the past and gives jazm, lan of the future and gives naṣb.",
+    "Li- before a verb: “so that” gives naṣb; “let him” gives jazm, as in لِيَنْصُرْ (li-yanṣur), “let him help”.",
+    "Lā before a verb: “do not” gives jazm; “does not” changes nothing.",
+    "Fa- or wa- before a verb, after a request or a denial: if the verb answers it, naṣb.",
+    "“If”, “whoever”, “wherever” and their like: look for two verbs in jazm."
+  ],
+  "kinds": [
+    {
+      "name": "Naṣb, by themselves",
+      "arabic": "النَّوَاصِبُ",
+      "text": "An, lan, kay and idhan: “he will not strike”.",
+      "example": "لَنْ يَضْرِبَ"
+    },
+    {
+      "name": "Naṣb, with “that” unspoken",
+      "arabic": "أَنْ مُضْمَرَةٌ",
+      "text": "After li-, ḥattā, aw, and the fa- or wa- of an answer: “I sat down to write”.",
+      "example": "جَلَسْتُ لِأَكْتُبَ"
+    },
+    {
+      "name": "Jazm of one verb",
+      "arabic": "الْجَوَازِمُ",
+      "text": "Lam, lammā, the li- of command and the lā of “do not”: “do not strike”.",
+      "example": "لَا تَضْرِبْ"
+    },
+    {
+      "name": "Jazm of two verbs",
+      "arabic": "كَلِمُ الْمُجَازَاةِ",
+      "text": "The words of condition: “if you strike, I strike”.",
+      "example": "إِنْ تَضْرِبْ أَضْرِبْ"
+    }
   ],
   "examples": [
     {
       "arabic": "لَنْ يَضْرِبَ",
-      "text": "he will not strike: naṣb."
+      "text": "He will not strike: naṣb."
     },
     {
       "arabic": "لَمْ يَضْرِبْ",
-      "text": "he did not strike: jazm."
+      "text": "He did not strike: jazm."
+    },
+    {
+      "arabic": "وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ",
+      "text": "And that you fast is better for you.",
+      "source": "al-Baqara 2:184",
+      "irab": [
+        { "word": "وَأَنْ", "role": "the wāw joins; an, “that”, gives naṣb and makes a noun of its verb: “your fasting”" },
+        { "word": "تَصُومُوا", "role": "muḍāriʿ in naṣb, its sign the dropping of the nūn; the wāw is its doer. “That you fast” is the subject (mubtadaʾ)" },
+        { "word": "خَيْرٌ", "role": "its predicate (khabar), in rafʿ with ḍamma" },
+        { "word": "لَكُمْ", "role": "li- with a pronoun, in the place of jarr" }
+      ]
+    },
+    {
+      "arabic": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+      "text": "Did We not open your breast for you?",
+      "source": "al-Sharḥ 94:1",
+      "irab": [
+        { "word": "أَلَمْ", "role": "the hamza asks; lam gives jazm" },
+        { "word": "نَشْرَحْ", "role": "muḍāriʿ in jazm with sukūn; its doer is hidden: “We”" },
+        { "word": "لَكَ", "role": "li- with a pronoun, in the place of jarr" },
+        { "word": "صَدْرَكَ", "role": "direct object, in naṣb with fatḥa; the kāf is in the place of jarr" }
+      ]
     }
   ],
-  "related": [
-    "mudari",
-    "irab",
-    "amil"
+  "compare": [
+    {
+      "slug": "inna-wa-akhawatuha",
+      "text": "أَنْ (an) and أَنَّ (anna) both mean “that”. The first comes before a present verb and puts it in naṣb, the second before a noun and puts that in naṣb. The lightened anna, after a verb of knowing, looks like the first, but it leaves the verb in rafʿ."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 10, "text": 0 },
+    { "book": "ajurrumiyya", "lesson": 11, "text": 0 },
+    { "book": "kafiya", "lesson": 186, "text": 0 },
+    { "book": "kafiya", "lesson": 191, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 10 },
+    { "book": "ajurrumiyya", "lesson": 11 },
+    { "book": "nahwmir", "lesson": 21 },
+    { "book": "hidaya", "lesson": 49 },
+    { "book": "hidaya", "lesson": 50 },
+    { "book": "qatr", "lesson": 8 },
+    { "book": "kafiya", "lesson": 191 },
+    { "book": "alfiyya", "lesson": 188 }
+  ],
+  "quiz": ["ajurrumiyya-10-2", "ajurrumiyya-11-1", "ajurrumiyya-10-4", "ajurrumiyya-10-7", "qatr-8-6"],
+  "related": ["nasb", "jazm", "mudari", "shart", "afal-khamsa", "amil"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

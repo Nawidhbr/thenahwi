@@ -1,37 +1,126 @@
 {
   "slug": "majhul",
-  "name": "The verb in the passive (al-majhūl)",
-  "arabic": "الفِعْلُ المَجْهُولُ",
+  "name": "The passive (majhūl)",
+  "arabic": "الْفِعْلُ الْمَجْهُولُ",
   "transliteration": "al-fiʿl al-majhūl",
-  "alsoKnownAs": [
-    "majhul",
-    "majhūl",
-    "passive",
-    "mabni lil-majhul",
-    "mabnī li-l-majhūl"
-  ],
+  "alsoKnownAs": ["majhul", "majhūl", "majhool", "passive", "passive voice", "passive verb", "mabni lil-majhul", "mabnī li-l-majhūl", "mabnī li-l-mafʿūl", "fiʿl mā lam yusamma fāʿiluhu"],
   "category": "verb",
-  "definition": "The verb whose doer is not named, built for its object: in the past with u on the first letter and i before the last (nuṣira), in the present with u on the prefix and a before the last (yunṣaru).",
+  "definition": "The verb whose doer is not named: nuṣira, “he was helped”, from naṣara, “he helped”. Its vowels change, and the object takes the doer's place.",
+  "facts": {
+    "english": "Passive voice",
+    "state": "The noun it speaks of is in rafʿ",
+    "opposite": "Al-maʿlūm, the active"
+  },
   "body": [
-    "The books call it the verb 'built for the unknown' (al-mabnī li-l-majhūl) or 'for the object' (li-l-mafʿūl), and the noun that takes the doer's place the nāʾib al-fāʿil. Its forms are made from the active by changing the vowels, and every bāb gives the same pattern; the engine of the conjugation tables makes them from the active verb."
+    "In ضُرِبَ زَيْدٌ (ḍuriba Zaydun), “Zayd was struck”, nobody says who struck. The doer has been left out. Zayd was the object; now he stands in the doer's place and has the doer's rafʿ. The verb shows the change in its vowels. It is called majhūl, “unknown”, because its doer is not named. The books also say “the verb whose doer is not named” and “built for the object”.",
+    "The rule is short. In the past the first letter takes a ḍamma and the letter before the last a kasra: نُصِرَ (nuṣira), “he was helped”, أُكْرِمَ (ukrima), “he was honoured”. In the muḍāriʿ the first letter takes a ḍamma and the letter before the last a fatḥa: يُنْصَرُ (yunṣaru), “he is helped”. The vowels of the active make no difference, and the endings stay: نُصِرْتُ (nuṣirtu), “I was helped”.",
+    "Verbs that begin with an added tāʾ or with a hamza of joining need one ḍamma more, for fear of confusion. Without it تُعُلِّمَ (tuʿullima), “it was learnt”, would sound at a pause like تُعَلِّمُ (tuʿallimu), “you teach”.",
+    "As a rule only a verb that takes an object has a passive, for something must take the doer's place. A phrase can do so too: مُرَّ بِزَيْدٍ (murra bi-Zaydin), “Zayd was passed by”. The doer may be left out because everyone knows him, because no one knows him, or because one would rather not name him. “Man was created weak” (al-Nisāʾ 4:28): the Creator is known."
+  ],
+  "recognise": [
+    "Listen to the first letter. A ḍamma at the head of a past verb is the mark: ḍuriba, ukrima.",
+    "In the muḍāriʿ the ḍamma is not enough, for يُكْرِمُ (yukrimu), “he honours”, is active. Look at the letter before the last: with fatḥa, يُكْرَمُ (yukramu), it is “he is honoured”.",
+    "Look at the noun in rafʿ after it. It is the one to whom the act was done.",
+    "In a text without vowels both readings may be possible. Ask who can have done the act, and whether the object is there."
+  ],
+  "kinds": [
+    {
+      "name": "The past",
+      "arabic": "الْمَاضِي الْمَجْهُولُ",
+      "text": "Ḍamma on the first letter, kasra before the last. In the bare verb always fuʿila.",
+      "example": "ضُرِبَ"
+    },
+    {
+      "name": "The present and future",
+      "arabic": "الْمُضَارِعُ الْمَجْهُولُ",
+      "text": "Ḍamma on the prefix, fatḥa before the last letter. In the bare verb always yufʿalu.",
+      "example": "يُضْرَبُ"
+    },
+    {
+      "name": "With a hamza of joining",
+      "arabic": "مَا فِي أَوَّلِهِ هَمْزَةُ وَصْلٍ",
+      "text": "The third letter takes a ḍamma too: “it was brought out”.",
+      "example": "اُسْتُخْرِجَ"
+    },
+    {
+      "name": "With an added tāʾ in front",
+      "arabic": "مَا فِي أَوَّلِهِ تَاءٌ زَائِدَةٌ",
+      "text": "The second letter takes a ḍamma too: “it was learnt”.",
+      "example": "تُعُلِّمَ"
+    },
+    {
+      "name": "With a weak middle letter",
+      "arabic": "مُعْتَلُّ الْعَيْنِ",
+      "text": "The past takes a kasra, “it was said”. In the muḍāriʿ the weak letter is an alif, yuqālu.",
+      "example": "قِيلَ"
+    }
   ],
   "examples": [
     {
-      "arabic": "نُصِرَ – يُنْصَرُ",
-      "text": "nuṣira, yunṣaru: the passive of naṣara."
+      "arabic": "نُصِرَ زَيْدٌ",
+      "text": "Zayd was helped.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        { "word": "نُصِرَ", "role": "root n-ṣ-r, pattern fuʿila; past verb in the passive, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "deputy of the doer (nāʾib al-fāʿil), in rafʿ with ḍamma" }
+      ]
     },
     {
-      "arabic": "ضُرِبَ – يُضْرَبُ",
-      "text": "ḍuriba, yuḍrabu: the passive of ḍaraba."
+      "arabic": "يُضْرَبُ زَيْدٌ",
+      "text": "Zayd is struck.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "يُضْرَبُ", "role": "root ḍ-r-b, pattern yufʿalu; muḍāriʿ in the passive, in rafʿ with ḍamma" },
+        { "word": "زَيْدٌ", "role": "deputy of the doer, in rafʿ with ḍamma" }
+      ]
+    },
+    {
+      "arabic": "كُتِبَتِ الرِّسَالَةُ",
+      "text": "The letter was written.",
+      "source": "al-Alfiyya",
+      "irab": [
+        { "word": "كُتِبَتِ", "role": "root k-t-b, pattern fuʿila; past verb in the passive; the tāʾ marks the feminine, and its kasra only joins it to the next word" },
+        { "word": "الرِّسَالَةُ", "role": "deputy of the doer, in rafʿ with ḍamma" }
+      ]
+    },
+    {
+      "arabic": "وَخُلِقَ الْإِنْسَانُ ضَعِيفًا",
+      "text": "And man was created weak.",
+      "source": "al-Nisāʾ 4:28",
+      "irab": [
+        { "word": "وَخُلِقَ", "role": "the wāw joins; past verb in the passive, fixed on fatḥa" },
+        { "word": "الْإِنْسَانُ", "role": "deputy of the doer, in rafʿ with ḍamma" },
+        { "word": "ضَعِيفًا", "role": "ḥāl, in naṣb with fatḥa: the state in which he was created" }
+      ]
     }
   ],
-  "related": [
-    "naib-al-fail",
-    "madi",
-    "mudari"
+  "compare": [
+    {
+      "slug": "mutawaa",
+      "text": "كَسَرْتُهُ فَانْكَسَرَ (kasartuhu fa-nkasara) is “I broke it, and it broke”. Inkasara is an active verb with letters added, and the thing that broke is its doer. In ḍuriba Zaydun no letter is added, only vowels change, and Zayd is not the doer: he stands in for one who is left out."
+    },
+    {
+      "slug": "ism-maful",
+      "text": "ضُرِبَ (ḍuriba), “he was struck”, is a verb: it has a time. مَضْرُوبٌ (maḍrūbun), “struck”, is a noun that describes someone, and it takes tanwīn like other nouns."
+    }
   ],
-  "books": [
-    "izzi",
-    "kafiya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 14, "text": 0 },
+    { "book": "izzi", "lesson": 7, "text": 4 },
+    { "book": "hidaya", "lesson": 52, "text": 1 },
+    { "book": "kafiya", "lesson": 196, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "amthila", "lesson": 4 },
+    { "book": "amthila", "lesson": 6 },
+    { "book": "ajurrumiyya", "lesson": 14 },
+    { "book": "izzi", "lesson": 6 },
+    { "book": "hidaya", "lesson": 52 },
+    { "book": "marah", "lesson": 22 },
+    { "book": "kafiya", "lesson": 196 },
+    { "book": "alfiyya", "lesson": 73 }
+  ],
+  "quiz": ["amthila-4-1", "amthila-6-3", "hidaya-52-4", "hidaya-52-6"],
+  "related": ["naib-al-fail", "madi", "mudari", "lazim-mutaaddi", "ism-maful", "maful-bih"],
+  "books": ["ajurrumiyya", "izzi", "kafiya", "alfiyya"]
 }

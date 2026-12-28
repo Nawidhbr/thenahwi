@@ -1,0 +1,118 @@
+{
+  "slug": "nasb",
+  "name": "Accusative and subjunctive (naṣb)",
+  "arabic": "النَّصْبُ",
+  "transliteration": "al-naṣb",
+  "alsoKnownAs": ["nasb", "nasab", "mansub", "mansoob", "manṣūb", "accusative", "subjunctive", "fatha"],
+  "category": "irab",
+  "definition": "The case of the object, and the mood of a present verb after lan, “will not”. Its basic sign is -a: raʾaytu Zaydan, “I saw Zayd”.",
+  "facts": {
+    "english": "Accusative (noun), subjunctive (verb)",
+    "state": "Of nouns and of present verbs",
+    "asks": "Whom? What? When? Where? How? Why?"
+  },
+  "body": [
+    "In رَأَيْتُ زَيْدًا (raʾaytu Zaydan), “I saw Zayd”, the name ends in -an. Zayd does not see: he is the one who is seen. The state that shows this is naṣb, and a word in it is manṣūb. Verbs have it too: لَنْ يَضْرِبَ (lan yaḍriba), “he will not strike”.",
+    "Most nouns in naṣb are additions (faḍla). The sentence is complete without them, and they add whom, when, where, how or why. Hidāyat al-naḥw and al-Kāfiya count twelve: the five objects, the ḥāl, the tamyīz, the noun after “except”, and four that a special word puts in naṣb, among them the noun of inna and the predicate of kāna. Ibn al-Ḥājib sums them up: naṣb is the mark of being an object.",
+    "A present verb (muḍāriʿ) is in naṣb after four particles: أَنْ (an, “that”), lan (“will not”), kay (“so that”) and idhan (“then”). It is also in naṣb after some others, such as ḥattā (“until”) and the li- of purpose.",
+    "Naṣb often borrows its form. In the dual and in both sound plurals it looks like jarr, and in the five verbs like jazm. The best known trap is رَأَيْتُ الْمُسْلِمَاتِ (raʾaytu al-muslimāti), “I saw the Muslim women”: the word ends in -i, yet it is the object, in naṣb."
+  ],
+  "recognise": [
+    "A present verb: look before it for one of the particles of naṣb.",
+    "A noun: find the core first, a verb with its doer or a subject with its predicate. What is left over, with no particle of jarr before it, is as a rule in naṣb.",
+    "Ask what it adds: whom or what (the object), when or where, how (the ḥāl), in what respect (the tamyīz), why.",
+    "Look for inna or kāna. Inna puts the first of its two nouns in naṣb, kāna the second.",
+    "Check the sign that belongs to this kind of word, not only the -a."
+  ],
+  "kinds": [
+    {
+      "name": "The fatḥa",
+      "arabic": "الْفَتْحَةُ",
+      "text": "The basic sign: in the singular, the broken plural, and a present verb with nothing attached to its end.",
+      "example": "رَأَيْتُ زَيْدًا"
+    },
+    {
+      "name": "The alif",
+      "arabic": "الْأَلِفُ",
+      "text": "In the five nouns: “I saw your father”.",
+      "example": "رَأَيْتُ أَبَاكَ"
+    },
+    {
+      "name": "The kasra",
+      "arabic": "الْكَسْرَةُ",
+      "text": "In the sound feminine plural, in place of the fatḥa.",
+      "example": "رَأَيْتُ الْمُسْلِمَاتِ"
+    },
+    {
+      "name": "The yāʾ",
+      "arabic": "الْيَاءُ",
+      "text": "In the dual (-ayni) and in the sound masculine plural (-īna): “I saw the two men”.",
+      "example": "رَأَيْتُ الرَّجُلَيْنِ"
+    },
+    {
+      "name": "The dropping of the nūn",
+      "arabic": "حَذْفُ النُّونِ",
+      "text": "In the five verbs: yaḍribūna becomes “they will not strike”.",
+      "example": "لَنْ يَضْرِبُوا"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "رَأَيْتُ زَيْدًا",
+      "text": "I saw Zayd.",
+      "irab": [
+        { "word": "رَأَيْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ" },
+        { "word": "زَيْدًا", "role": "direct object, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "إِنَّ زَيْدًا لَنْ يَقُومَ",
+      "text": "Zayd will not stand: naṣb in a noun and in a verb.",
+      "source": "Qaṭr al-nadā",
+      "irab": [
+        { "word": "إِنَّ", "role": "particle that puts its noun in naṣb and its predicate in rafʿ" },
+        { "word": "زَيْدًا", "role": "the noun of inna, in naṣb with fatḥa" },
+        { "word": "لَنْ", "role": "particle that denies the future and gives naṣb" },
+        { "word": "يَقُومَ", "role": "muḍāriʿ in naṣb with fatḥa; its doer is hidden: “he”. “Will not stand” is the predicate of inna" }
+      ]
+    },
+    {
+      "arabic": "خَلَقَ اللَّهُ السَّمَاوَاتِ",
+      "text": "God created the heavens.",
+      "source": "al-ʿAnkabūt 29:44",
+      "irab": [
+        { "word": "خَلَقَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "اللَّهُ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "السَّمَاوَاتِ", "role": "direct object, in naṣb with kasra, as a sound feminine plural" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "jarr",
+      "text": "In the dual and the sound plurals the two have one form: رَأَيْتُ مُسْلِمِينَ (raʾaytu muslimīna), “I saw Muslims”, and مَرَرْتُ بِمُسْلِمِينَ (marartu bi-muslimīna), “I passed by Muslims”. The word before decides: a verb that wants an object gives naṣb, a particle of jarr or a muḍāf gives jarr."
+    },
+    {
+      "slug": "jazm",
+      "text": "The five verbs drop their nūn in both. Look at the particle: لَنْ يَضْرِبُوا (lan yaḍribū), “they will not strike”, is naṣb; لَمْ يَضْرِبُوا (lam yaḍribū), “they did not strike”, is jazm."
+    }
+  ],
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 5, "text": 0 },
+    { "book": "ajurrumiyya", "lesson": 24, "text": 0 },
+    { "book": "kafiya", "lesson": 186, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 5 },
+    { "book": "ajurrumiyya", "lesson": 24 },
+    { "book": "hidaya", "lesson": 16 },
+    { "book": "hidaya", "lesson": 49 },
+    { "book": "qatr", "lesson": 8 },
+    { "book": "kafiya", "lesson": 39 },
+    { "book": "kafiya", "lesson": 186 },
+    { "book": "alfiyya", "lesson": 188 }
+  ],
+  "quiz": ["ajurrumiyya-5-2", "ajurrumiyya-5-3", "ajurrumiyya-5-4", "ajurrumiyya-24-3", "kafiya-5-3"],
+  "related": ["raf", "jarr", "jazm", "maful-bih", "hal", "nawasib-jawazim"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+}

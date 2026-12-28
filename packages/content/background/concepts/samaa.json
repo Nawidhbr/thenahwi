@@ -5,23 +5,185 @@
   "transliteration": "al-samāʿ",
   "alsoKnownAs": [
     "sama",
+    "samaa",
     "samāʿ",
+    "sama'",
+    "samāʿī",
+    "samai",
+    "hearing",
     "naql",
     "transmission",
-    "hearing"
+    "attested usage",
+    "masmūʿ"
   ],
   "category": "jargon",
-  "definition": "What has been heard from the Arabs whose speech counts as evidence: the Qurʾān, the speech of the Prophet as far as its wording is sure, and the poetry and prose of the Arabs of the age of evidence.",
+  "definition": "What was heard from the Arabs whose speech is proof. “By samāʿ” means: known from their use alone, with no rule behind it.",
+  "facts": {
+    "english": "Attested usage; “by usage only”",
+    "opposite": "Qiyās, what goes by rule"
+  },
   "body": [
-    "Samāʿ, also called naql (transmission), is the first source of grammar: a rule stands only on what the Arabs were heard to say. The grammarians drew a line in time and place, the 'age of evidence': the poets down to about the middle of the second/eighth century, and the Bedouin of the desert whose speech had not mixed with that of the cities. Al-Kisāʾī's fifteen bottles of ink, filled among the Bedouin of Najd and the Ḥijāz, and the Bedouin called in at the masʾala zunbūriyya, belong to this search.",
-    "What is heard is weighed: a usage heard often is followed and may be extended by analogy (qiyās); one heard rarely is kept to the words heard and called shādhdh or nādir. The Kufans were readier than the Basrans to build a rule on a single report, which is one of the main differences between the schools."
+    "Every rule of Arabic grammar rests on samāʿ: on what the Arabs were heard to say. It is also called naql, transmission. What counts is the Qurʾān, the speech of the Prophet as far as its wording is sure, and the poetry and prose of the Arabs of the age of evidence: the poets down to about the middle of the second/eighth century, and the Bedouin whose speech had not mixed with that of the cities.",
+    "In the handbooks the word has a narrower sense. “By hearing” (samāʿan, samāʿī) says: for this there is no rule. سَقْيًا (saqyan), “may God give you to drink!”, is always said without its verb. Jāmī explains samāʿan as “resting on what has been heard, with no rule by which it could be known”. Al-Iẓhār draws the conclusion: يُحْفَظُ وَلَا يُقَاسُ عَلَيْهِ (yuḥfaẓu wa-lā yuqāsu ʿalayhi), “it is learnt by heart, and no analogy is drawn from it”.",
+    "Where a rule and a heard form meet, the heard form wins. Al-Shāfiya says that most intransitive verbs on faʿala have a verbal noun on fuʿūl. Expect that; but if another form was heard, that one is right. And where a word has no like to compare it with, only hearing decides: no pattern tells you that الْعَصَا (al-ʿaṣā), “the staff”, ends in a plain ā, and الْأَبَاءُ (al-abāʾu), “reeds”, in ā and a hamza.",
+    "What was heard is also weighed. A use heard often may become a rule; one heard rarely is kept to its own words. The Kufans were readier than the Basrans to build a rule on a single report, which is one of the main differences between the schools."
   ],
-  "examples": [],
+  "recognise": [
+    "Samāʿan, samāʿī, masmūʿ, “it is learnt by heart” (yuḥfaẓu): there is no rule here. Learn the words the book lists, and stop there.",
+    "“Confined to hearing” (maqṣūr ʿalā al-samāʿ): this sentence is right, but you may not make others like it.",
+    "If you need such a word and do not know it, open the dictionary. Do not form it yourself."
+  ],
+  "kinds": [
+    {
+      "name": "The verbal noun of three letters",
+      "arabic": "مَصْدَرُ الثُّلَاثِيِّ",
+      "text": "Each verb has its own maṣdar, and the verb does not show which.",
+      "example": "خُرُوجٌ وَعِلْمٌ وَشُرْبٌ"
+    },
+    {
+      "name": "The broken plural of three letters",
+      "arabic": "الْمُكَسَّرُ مِنَ الثُّلَاثِيِّ",
+      "text": "It has many patterns, known by hearing: “men”, “horses”, “coins”.",
+      "example": "كَرِجَالٍ وَأَفْرَاسٍ وَفُلُوسٍ"
+    },
+    {
+      "name": "The feminine without a sign",
+      "arabic": "الْمُؤَنَّثَاتُ السَّمَاعِيَّةُ",
+      "text": "Nouns the Arabs treat as feminine though no tāʾ is seen: “house”, “fire”, “sandal”, “foot”.",
+      "example": "كَدَارٍ وَنَارٍ وَنَعْلٍ وَقَدَمٍ"
+    },
+    {
+      "name": "The verb that is never said",
+      "arabic": "حَذْفُ الْفِعْلِ سَمَاعًا",
+      "text": "A few words of prayer, thanks and wonder, always without their verb: “thanks!”.",
+      "example": "شُكْرًا"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "سَقْيًا",
+      "text": "May God give you to drink! A prayer for someone, said without its verb by samāʿ.",
+      "source": "al-Kāfiya",
+      "irab": [
+        {
+          "word": "سَقْيًا",
+          "role": "absolute object in naṣb with fatḥa; its verb is always left out: saqāka Allāhu, “may God give you to drink”"
+        }
+      ]
+    },
+    {
+      "arabic": "كَفَى بِاللَّهِ شَهِيدًا",
+      "text": "God suffices as a witness. The bāʾ before the doer is additional, says Hidāyat al-naḥw, by samāʿ: you may not put it before just any doer.",
+      "source": "al-Raʿd 13:43",
+      "irab": [
+        {
+          "word": "كَفَى",
+          "role": "past verb, fixed on a fatḥa assumed on the alif"
+        },
+        {
+          "word": "بِاللَّهِ",
+          "role": "the bāʾ is additional; the name of God is in jarr by it, in the place of rafʿ as its doer (fāʿil)"
+        },
+        {
+          "word": "شَهِيدًا",
+          "role": "in naṣb with fatḥa: a tamyīz, “in respect of being a witness”"
+        }
+      ]
+    },
+    {
+      "arabic": "مَا خَالَفَ الْقِيَاسَ يُقْتَصَرُ عَلَى مَوْرِدِ السَّمَاعِ",
+      "text": "“What goes against the rule is confined to where it has been heard.” So Jāmī explains why “in the house is Zayd, and [in] the room ʿAmr” may do without its second “in”, but only in this order.",
+      "source": "Sharḥ Jāmī"
+    },
+    {
+      "arabic": "تَسْمَعُ بِالْمُعَيْدِيِّ خَيْرٌ مِنْ أَنْ تَرَاهُ",
+      "text": "To hear of al-Muʿaydī is better than to see him. A verb stands where a noun should, taken as “your hearing”. Al-Iẓhār adds: “confined to hearing”. Do not begin a sentence of your own so.",
+      "source": "Iẓhār al-asrār, a proverb"
+    }
+  ],
+  "compare": [
+    {
+      "slug": "qiyas",
+      "text": "Ask whether you may make another example yourself. The maṣdar of akhraja goes by qiyās: every verb of this form has one like ikhrāj. That of a three-letter verb goes by samāʿ: ḍaraba has ḍarb, but kharaja has khurūj."
+    },
+    {
+      "slug": "shahid",
+      "text": "A shāhid is one piece of evidence, a line of verse or a verse of the Qurʾān quoted for a rule. Samāʿ is the whole store it comes from."
+    }
+  ],
+  "passages": [
+    {
+      "book": "hidaya",
+      "lesson": 42,
+      "text": 1
+    },
+    {
+      "book": "maqsud",
+      "lesson": 4,
+      "text": 0
+    },
+    {
+      "book": "shafiya",
+      "lesson": 45,
+      "text": 1
+    },
+    {
+      "book": "jami",
+      "lesson": 53,
+      "text": 2
+    }
+  ],
+  "lessons": [
+    {
+      "book": "maqsud",
+      "lesson": 4
+    },
+    {
+      "book": "hidaya",
+      "lesson": 42
+    },
+    {
+      "book": "izhar",
+      "lesson": 7
+    },
+    {
+      "book": "lamiyya",
+      "lesson": 14
+    },
+    {
+      "book": "kafiya",
+      "lesson": 41
+    },
+    {
+      "book": "shafiya",
+      "lesson": 45
+    },
+    {
+      "book": "shafiya",
+      "lesson": 117
+    },
+    {
+      "book": "jami",
+      "lesson": 53
+    }
+  ],
+  "quiz": [
+    "maqsud-4-3",
+    "kafiya-41-8",
+    "lamiyya-14-7",
+    "shafiya-45-7",
+    "shafiya-117-6"
+  ],
   "related": [
     "qiyas",
-    "shadhdh",
     "shahid",
-    "ijma-al-nuhat"
+    "shadhdh",
+    "ijma-al-nuhat",
+    "lugha",
+    "basriyyun-kufiyyun"
   ],
-  "books": []
+  "books": [
+    "kafiya",
+    "shafiya"
+  ]
 }

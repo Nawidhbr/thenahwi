@@ -5,31 +5,219 @@
   "transliteration": "kāna wa-akhawātuhā",
   "alsoKnownAs": [
     "kana and its sisters",
+    "kana wa akhawatuha",
     "kāna",
     "incomplete verbs",
-    "al-afʿāl al-nāqiṣa"
+    "defective verbs",
+    "al-afʿāl al-nāqiṣa",
+    "ism kāna",
+    "khabar kāna",
+    "nawāsikh",
+    "laysa",
+    "mā zāla",
+    "mā dāma"
   ],
   "category": "governors",
-  "definition": "Verbs that come upon a mubtadaʾ and its khabar, keep the first in rafʿ as their ism, and put the second in naṣb as their khabar.",
+  "definition": "Verbs such as “was”, “became” and “is not” that enter a nominal sentence: its subject stays in rafʿ, its predicate goes into naṣb.",
+  "facts": {
+    "english": "Linking verbs: was, became, is not",
+    "state": "Its ism in rafʿ, its khabar in naṣb",
+    "opposite": "Inna and its sisters"
+  },
   "body": [
-    "Kāna 'was' and its sisters do not tell of an act but of time or a state: they add it to a nominal sentence. Their ism stays marfūʿ and their khabar becomes manṣūb: zaydun qāʾimun becomes kāna zaydun qāʾiman.",
-    "Al-Ājurrūmiyya lists them: kāna, amsā, aṣbaḥa, aḍḥā, ẓalla, bāta, ṣāra, laysa, mā zāla, mā nfakka, mā fatiʾa, mā bariḥa, mā dāma, and what is formed from them (yakūnu, kun, yuṣbiḥu …)."
+    "Kāna comes before a sentence made of a subject and a predicate. زَيْدٌ قَائِمٌ (Zaydun qāʾimun), “Zayd is standing”, becomes كَانَ زَيْدٌ قَائِمًا (kāna Zaydun qāʾiman), “Zayd was standing”. The subject keeps its rafʿ and is now called the ism (“noun”) of kāna. The predicate goes into naṣb and is called its khabar. The sisters are the other verbs that do the same.",
+    "These verbs do not tell of an act. They lay a time, a change or a denial upon the predicate. They are called incomplete (nāqiṣa), because with their ism alone they say nothing whole: “Zayd was” waits for its khabar. Their other forms do the same work: yakūnu, kun, yuṣbiḥu. Laysa and dāma have the past form only.",
+    "The khabar may stand before the ism with all of them: وَكَانَ حَقًّا عَلَيْنَا نَصْرُ الْمُؤْمِنِينَ (wa-kāna ḥaqqan ʿalaynā naṣru al-muʾminīna), “and it was a duty upon Us to help the believers” (al-Rūm 30:47). It may even stand before the verb, قَائِمًا كَانَ زَيْدٌ (qāʾiman kāna Zaydun), but not before a verb that begins with mā, such as mā zāla. About laysa they differ: Ibn al-Ḥājib only reports the dispute, Ibn Mālik bars it.",
+    "Kāna can also be complete (tāmma), “to be there, to take place”. Then it has a doer and no khabar: وَإِنْ كَانَ ذُو عُسْرَةٍ (wa-in kāna dhū ʿusratin), “and if there is one in hardship” (al-Baqara 2:280). And it can be additional, without any work, as in مَا كَانَ أَحْسَنَ زَيْدًا (mā kāna aḥsana Zaydan), “how fine Zayd was!”."
+  ],
+  "recognise": [
+    "Look for one of these verbs, in any of its forms: kāna, yakūnu, kun, aṣbaḥa, laysa, mā zāla.",
+    "Take it away. If a whole sentence of subject and predicate is left, the verb is one of this family.",
+    "Read the subject in rafʿ and the predicate in naṣb, with whatever sign they take: كَانَ الزَّيْدُونَ قَائِمِينَ (kāna al-Zaydūna qāʾimīna), “the Zayds were standing”.",
+    "If no noun is in naṣb, a sentence or a phrase may be the khabar: kāna Zaydun fī al-dāri, “Zayd was in the house”. If nothing at all answers “was what?”, kāna is complete."
+  ],
+  "kinds": [
+    {
+      "name": "Was",
+      "arabic": "كَانَ",
+      "text": "Kāna puts the khabar in the past. Whether it lasted or ended is known from elsewhere.",
+      "example": "كَانَ زَيْدٌ قَائِمًا"
+    },
+    {
+      "name": "Was or became, at a time of day",
+      "arabic": "أَصْبَحَ وَأَضْحَى وَأَمْسَى وَظَلَّ وَبَاتَ",
+      "text": "Aṣbaḥa in the morning, aḍḥā in the forenoon, amsā in the evening, ẓalla by day, bāta by night. “Zayd was remembering God in the morning”. They often mean simply “became”.",
+      "example": "أَصْبَحَ زَيْدٌ ذَاكِرًا"
+    },
+    {
+      "name": "Became",
+      "arabic": "صَارَ",
+      "text": "Ṣāra tells of passing from one state into another: “Zayd became rich”.",
+      "example": "صَارَ زَيْدٌ غَنِيًّا"
+    },
+    {
+      "name": "Still, did not cease",
+      "arabic": "مَا زَالَ وَمَا بَرِحَ وَمَا فَتِئَ وَمَا انْفَكَّ",
+      "text": "Each verb alone means “ceased”. With the negation, which they must have, they mean going on: “Zayd never ceased to be learned”.",
+      "example": "مَا زَالَ زَيْدٌ عَالِمًا"
+    },
+    {
+      "name": "As long as",
+      "arabic": "مَا دَامَ",
+      "text": "It times one thing by another, so it needs a sentence beside it: “I stand as long as the prince is sitting”.",
+      "example": "أَقُومُ مَا دَامَ الْأَمِيرُ جَالِسًا"
+    },
+    {
+      "name": "Is not",
+      "arabic": "لَيْسَ",
+      "text": "Laysa denies the sentence in the present. Some say: in any time.",
+      "example": "لَيْسَ عَمْرٌو شَاخِصًا"
+    }
   ],
   "examples": [
     {
       "arabic": "كَانَ زَيْدٌ قَائِمًا",
-      "text": "Zayd was standing: zaydun the ism of kāna, qāʾiman its khabar."
+      "text": "Zayd was standing.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "كَانَ",
+          "role": "past verb, incomplete, fixed on fatḥa"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "ism of kāna, in rafʿ with ḍamma"
+        },
+        {
+          "word": "قَائِمًا",
+          "role": "predicate (khabar) of kāna, in naṣb with fatḥa"
+        }
+      ]
+    },
+    {
+      "arabic": "وَكَانَ رَبُّكَ قَدِيرًا",
+      "text": "And your Lord is powerful: kāna for what lasts.",
+      "source": "al-Furqān 25:54",
+      "irab": [
+        {
+          "word": "وَكَانَ",
+          "role": "the wāw begins; kāna, past verb, incomplete, fixed on fatḥa"
+        },
+        {
+          "word": "رَبُّكَ",
+          "role": "ism of kāna, in rafʿ with ḍamma, and muḍāf; the kāf is its muḍāf ilayhi, in the place of jarr"
+        },
+        {
+          "word": "قَدِيرًا",
+          "role": "predicate (khabar) of kāna, in naṣb with fatḥa"
+        }
+      ]
+    },
+    {
+      "arabic": "لَيْسَ عَمْرٌو شَاخِصًا",
+      "text": "ʿAmr is not setting out.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "لَيْسَ",
+          "role": "past verb in form, incomplete, fixed on fatḥa; it denies"
+        },
+        {
+          "word": "عَمْرٌو",
+          "role": "ism of laysa, in rafʿ with ḍamma"
+        },
+        {
+          "word": "شَاخِصًا",
+          "role": "predicate (khabar) of laysa, in naṣb with fatḥa"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "inna-wa-akhawatuha",
+      "text": "Kāna is a verb: rafʿ first, then naṣb, كَانَ زَيْدٌ قَائِمًا (kāna Zaydun qāʾiman). Inna is a particle and does the reverse: إِنَّ زَيْدًا قَائِمٌ (inna Zaydan qāʾimun). Learn the two sentences as a pair."
+    },
+    {
+      "slug": "hal",
+      "text": "The khabar of kāna looks like a ḥāl: a noun in naṣb that describes. But the ḥāl can be left out: in جَاءَ زَيْدٌ رَاكِبًا (jāʾa Zaydun rākiban), “Zayd came riding”, “Zayd came” is whole. Leave out qāʾiman after kāna, and nothing has been said."
+    }
+  ],
+  "passages": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 17,
+      "text": 1
+    },
+    {
+      "book": "hidaya",
+      "lesson": 54,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 200,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 47,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 17
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 28
+    },
+    {
+      "book": "hidaya",
+      "lesson": 54
+    },
+    {
+      "book": "izhar",
+      "lesson": 16
+    },
+    {
+      "book": "qatr",
+      "lesson": 18
+    },
+    {
+      "book": "kafiya",
+      "lesson": 200
+    },
+    {
+      "book": "kafiya",
+      "lesson": 201
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 47
+    }
+  ],
+  "quiz": [
+    "ajurrumiyya-17-1",
+    "ajurrumiyya-17-5",
+    "ajurrumiyya-17-3",
+    "hidaya-15-5",
+    "kafiya-201-3"
   ],
   "related": [
     "mubtada",
     "khabar",
     "inna-wa-akhawatuha",
+    "zanna-wa-akhawatuha",
+    "kada-wa-akhawatuha",
     "amil"
   ],
   "books": [
     "ajurrumiyya",
     "qatr",
+    "kafiya",
     "alfiyya"
   ]
 }

@@ -1,31 +1,167 @@
 {
   "slug": "illa",
   "name": "The cause of a rule (ʿilla)",
-  "arabic": "العِلَّةُ",
+  "arabic": "الْعِلَّةُ",
   "transliteration": "al-ʿilla",
   "alsoKnownAs": [
     "illa",
     "ʿilla",
+    "illah",
     "ilal",
     "ʿilal",
     "cause",
-    "causes of grammar"
+    "reason",
+    "taʿlīl",
+    "talil",
+    "causes of grammar",
+    "ʿilal al-naḥw"
   ],
   "category": "jargon",
-  "definition": "The reason the grammarians give for a rule: why a word takes the ending or form it takes.",
+  "definition": "The reason the grammarians give for a rule: why a word has the ending or the form it has. “Zayd is in rafʿ because it is the doer.”",
+  "facts": {
+    "english": "The cause, the reason",
+    "asks": "Why?",
+    "plural": "عِلَلٌ (ʿilal)"
+  },
   "body": [
-    "Al-Zajjājī, in al-Īḍāḥ fī ʿilal al-naḥw, sorted the causes into three degrees. The teaching cause (ʿilla taʿlīmiyya) is the one a student needs: zaydun is in rafʿ because it is the doer. The analogical cause (qiyāsiyya) asks why the doer is in rafʿ at all, and the speculative cause (jadaliyya naẓariyya) asks why it took rafʿ and not naṣb; later books call these the first, second and third causes.",
-    "The causes were a pride of the Basran school and a target of its critics. Ibn Maḍāʾ asked the grammarians to keep the first cause and drop the second and third, since they explain nothing a speaker needs. In the commentaries the word appears constantly: 'the ʿilla of its being mabnī is its likeness to the particle'."
+    "In ضَرَبَ زَيْدٌ عَمْرًا (ḍaraba Zaydun ʿAmran), “Zayd struck ʿAmr”, why does “Zayd” end in -un? Because it is the doer. That is a ʿilla. One can ask further: why is a doer in rafʿ at all? And why rafʿ, and not naṣb? Al-Zajjājī, in the oldest book on these causes that we still have, sorts them into three degrees, one for each of these questions. Later books call them the first, the second and the third cause.",
+    "The first helps you to parse. The others explain a rule you already know, and not everyone thought them needed. Ibn Maḍāʾ asked the grammarians to keep the first and drop the rest. The author of Hidāyat al-naḥw says that he leaves out the proofs and the reasons, “lest they distract the beginner's mind”. In the commentaries you meet them on every page.",
+    "Some causes do real work: the rule comes and goes with them. A noun is a diptote (ghayr munṣarif) if two of nine causes meet in it, or one that counts for two. مَرَرْتُ بِأَحْمَدَ (marartu bi-Aḥmada), “I passed by Aḥmad”, has no kasra and no tanwīn, because Aḥmad is a proper name and has the pattern of a verb. مُحَمَّدٌ (Muḥammadun) is a proper name only. That is one cause, and it is declined in full.",
+    "So too with the noun after yā, “O”. It is fixed because it is like a particle. Put before it the lām of calling for help, which belongs to nouns, and the likeness grows weak: the noun is inflected again."
+  ],
+  "recognise": [
+    "Li-anna, “because”; li- with a noun, as li-kathratihi, “for its frequency”; wa-min thammata, “and for that reason”: a ʿilla is given, or has just been given.",
+    "Take the rule first. Say it to yourself without the reason, and see that you can apply it.",
+    "Then test the reason: take the cause away. If the rule falls with it, as with the diptote, learn the cause as a condition. If not, it is an aid to memory."
+  ],
+  "kinds": [
+    {
+      "name": "The teaching cause (ʿilla taʿlīmiyya)",
+      "text": "The one a student needs: Zayd is in rafʿ because it is the doer."
+    },
+    {
+      "name": "The analogical cause (ʿilla qiyāsiyya)",
+      "text": "It asks why the doer is in rafʿ at all: to tell it from the object."
+    },
+    {
+      "name": "The speculative cause (jadaliyya naẓariyya)",
+      "text": "It asks why the doer has rafʿ and not naṣb: a verb has one doer and many objects, and the heavier ending went to the fewer."
+    }
   ],
   "examples": [
     {
       "arabic": "ضَرَبَ زَيْدٌ عَمْرًا",
-      "text": "Zayd struck ʿAmr: why is zaydun in rafʿ? Because it is the doer (the first cause); why the doer in rafʿ? To tell it from the object (the second); why rafʿ and not naṣb? Because the doer is one and the objects many, and the heavier vowel went to the fewer (a third cause given by the grammarians)."
+      "text": "Zayd struck ʿAmr. Each ending has its ʿilla.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "ضَرَبَ",
+          "role": "past verb, fixed on fatḥa; the cause: verbs are fixed by origin"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "in rafʿ with ḍamma; the cause: it is the doer"
+        },
+        {
+          "word": "عَمْرًا",
+          "role": "in naṣb with fatḥa; the cause: it is the object"
+        }
+      ]
+    },
+    {
+      "arabic": "فَأُعْطِيَ الثَّقِيلُ لِلْقَلِيلِ",
+      "text": "“So the heavy was given to the few.” Jāmī's reason for the third question: rafʿ is heavy and the doer is one, naṣb is light and the objects are five.",
+      "source": "Sharḥ Jāmī"
+    },
+    {
+      "arabic": "مَرَرْتُ بِأَحْمَدَ",
+      "text": "I passed by Aḥmad: two causes, so no kasra and no tanwīn.",
+      "source": "Sharḥ Jāmī",
+      "irab": [
+        {
+          "word": "مَرَرْتُ",
+          "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ"
+        },
+        {
+          "word": "بِأَحْمَدَ",
+          "role": "the bāʾ gives jarr; Aḥmad is in jarr with fatḥa in place of kasra, since it is a diptote"
+        }
+      ]
+    },
+    {
+      "arabic": "لِأَنَّ عِلَّةَ بِنَائِهِ كَانَتْ مُشَابَهَتَهُ لِلْحَرْفِ",
+      "text": "“Because the ʿilla of its being fixed was its likeness to the particle.” The shape in which you will meet the word most often: the ʿilla of this is that.",
+      "source": "Sharḥ Jāmī"
     }
+  ],
+  "compare": [
+    {
+      "slug": "huruf-al-illa",
+      "text": "The same word with another sense. ʿIlla also means weakness, and ḥurūf al-ʿilla are the weak letters: wāw, alif and yāʾ. “The ʿilla of its being fixed” is a cause; “a verb with a letter of ʿilla” is a weak verb."
+    },
+    {
+      "slug": "amil",
+      "text": "The governor (ʿāmil) is the word that brings the ending, the ʿilla is the reason for it. In قَامَ زَيْدٌ (qāma Zaydun), “Zayd stood”, the governor is qāma. The cause of the rafʿ is that Zayd is the doer."
+    }
+  ],
+  "passages": [
+    {
+      "book": "marah",
+      "lesson": 17,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 10,
+      "text": 0
+    },
+    {
+      "book": "jami",
+      "lesson": 15,
+      "text": 2
+    }
+  ],
+  "lessons": [
+    {
+      "book": "hidaya",
+      "lesson": 1
+    },
+    {
+      "book": "marah",
+      "lesson": 17
+    },
+    {
+      "book": "izhar",
+      "lesson": 2
+    },
+    {
+      "book": "kafiya",
+      "lesson": 10
+    },
+    {
+      "book": "jami",
+      "lesson": 15
+    },
+    {
+      "book": "jami",
+      "lesson": 60
+    }
+  ],
+  "quiz": [
+    "hidaya-1-2",
+    "kafiya-10-1",
+    "kafiya-10-5",
+    "jami-15-4"
   ],
   "related": [
     "qiyas",
-    "samaa"
+    "amil",
+    "ghayr-munsarif",
+    "huruf-al-illa",
+    "bina",
+    "hadd"
   ],
-  "books": []
+  "books": [
+    "kafiya"
+  ]
 }

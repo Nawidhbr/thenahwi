@@ -1,40 +1,120 @@
 {
   "slug": "ilhaq",
-  "name": "Assimilation to a pattern (ilḥāq)",
-  "arabic": "الإِلْحَاقُ",
+  "name": "Joining to a longer pattern (ilḥāq)",
+  "arabic": "الْإِلْحَاقُ",
   "transliteration": "al-ilḥāq",
-  "alsoKnownAs": [
-    "ilhaq",
-    "ilḥāq",
-    "mulhaq",
-    "mulḥaq"
-  ],
+  "alsoKnownAs": ["ilhaq", "ilḥāq", "ilhaaq", "mulhaq", "mulḥaq", "attachment", "attached forms", "joining to a pattern", "mulḥaq bi-daḥraja", "mulhaq bi rubai", "quasi-quadriliteral"],
   "category": "root",
-  "definition": "Adding a letter to a word so that it matches a longer pattern and is treated like it: three-letter verbs made to match the four-letter daḥraja.",
+  "definition": "Adding a letter to a root of three only to give it the shape of a longer word: jalbaba, from j-l-b, is conjugated like daḥraja.",
+  "facts": {
+    "english": "Quasi-quadriliteral formation",
+    "opposite": "An addition that brings a meaning"
+  },
   "body": [
-    "Jalbaba, 'to put on a cloak', adds a second bāʾ to j-l-b; ḥawqala adds a wāw; bayṭara adds a yāʾ: each now conjugates exactly like daḥraja (yujalbibu like yudaḥriju), and is called mulḥaq bi-daḥraja. The added letter gives no new meaning, which is what separates ilḥāq from the augmented patterns, whose letters do. Al-ʿIzzī and Marāḥ al-arwāḥ list the patterns of ilḥāq after the four-letter verb."
+    "جَلْبَبَ (jalbaba), “he clothed in a jilbāb”, has the root j-l-b. The second bāʾ was added. It says nothing new; it only makes the word as long as دَحْرَجَ (daḥraja), “he rolled”. From then on the word is treated as daḥraja is: يُجَلْبِبُ (yujalbibu) like يُدَحْرِجُ (yudaḥriju). That is ilḥāq, “joining”. Jalbaba is the mulḥaq, the word joined, and daḥraja the mulḥaq bihi, the word it is joined to.",
+    "The test is the verbal noun. A joined verb has the same one as its model: جَلْبَبَةً (jalbabatan) like دَحْرَجَةً (daḥrajatan). أَكْرَمَ (akrama), “he honoured”, has four letters as well, but its verbal noun is إِكْرَامٌ (ikrāmun), and its hamza has a meaning. So akrama is an augmented verb and not a joined one.",
+    "The letter that joins stands in the middle of the word or at its end, never at the head. In تَجَلْبَبَ (tajalbaba), “he put on a jilbāb”, it is again the second bāʾ. The tāʾ in front has another task: it says that the act was taken on, as in tadaḥraja.",
+    "Nouns are joined too. قَرْدَدٌ (qardadun), “hard ground”, from q-r-d, is joined to جَعْفَرٌ (jaʿfarun). Two like letters normally merge, but here the two dāls stay apart, because the word has to keep that shape. مَقْتَلٌ (maqtalun) only looks like jaʿfar. Its mīm has a meaning, a place or a time, so it is not joined."
+  ],
+  "recognise": [
+    "Find the root. If the word has four letters and only three are of the root, one was added.",
+    "Ask what the added letter means. If it only makes the word longer, think of ilḥāq.",
+    "Make the verbal noun. If it runs like daḥraja, the verb is joined to it.",
+    "Weigh the word. A repeated letter is written as the one it repeats, any other as itself: jalbaba is faʿlala, ḥawqala is fawʿala."
+  ],
+  "kinds": [
+    {
+      "name": "A wāw after the first letter",
+      "arabic": "فَوْعَلَ",
+      "text": "“He grew old and weak”, from ḥ-q-l.",
+      "example": "حَوْقَلَ"
+    },
+    {
+      "name": "A yāʾ after the first letter",
+      "arabic": "فَيْعَلَ",
+      "text": "“He slit”, or “he treated animals”, from b-ṭ-r.",
+      "example": "بَيْطَرَ"
+    },
+    {
+      "name": "A wāw after the second letter",
+      "arabic": "فَعْوَلَ",
+      "text": "“He said aloud”, from j-h-r.",
+      "example": "جَهْوَرَ"
+    },
+    {
+      "name": "The last letter repeated",
+      "arabic": "فَعْلَلَ",
+      "text": "“He clothed in a jilbāb”, from j-l-b.",
+      "example": "جَلْبَبَ"
+    },
+    {
+      "name": "Joined to tadaḥraja",
+      "arabic": "الْمُلْحَقُ بِتَدَحْرَجَ",
+      "text": "The same with a tāʾ in front: “he put on a jilbāb”.",
+      "example": "تَجَلْبَبَ"
+    },
+    {
+      "name": "Joined to iḥranjama",
+      "arabic": "الْمُلْحَقُ بِاحْرَنْجَمَ",
+      "text": "With a hamza and a nūn: “he thrust out his chest”, from q-ʿ-s. The second sīn is what joins it.",
+      "example": "اقْعَنْسَسَ"
+    }
   ],
   "examples": [
     {
-      "arabic": "جَلْبَبَ",
-      "text": "jalbaba, from j-l-b with a second bāʾ."
+      "arabic": "جَلْبَبَ زَيْدٌ الْجِلْبَابَ",
+      "text": "Zayd put the jilbāb on someone.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        { "word": "جَلْبَبَ", "role": "root j-l-b, pattern faʿlala: the second bāʾ repeats the last root letter and joins the verb to daḥraja; past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer, in rafʿ with ḍamma" },
+        { "word": "الْجِلْبَابَ", "role": "its object, in naṣb with fatḥa" }
+      ]
     },
     {
-      "arabic": "حَوْقَلَ",
-      "text": "ḥawqala, with a wāw added."
+      "arabic": "حَوْقَلَ زَيْدٌ",
+      "text": "Zayd grew old and weak.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        { "word": "حَوْقَلَ", "role": "root ḥ-q-l, pattern fawʿala: the wāw is added; past verb, fixed on fatḥa; it never has an object" },
+        { "word": "زَيْدٌ", "role": "its doer, in rafʿ with ḍamma" }
+      ]
     },
     {
-      "arabic": "بَيْطَرَ",
-      "text": "bayṭara, with a yāʾ added."
+      "arabic": "بَيْطَرَ زَيْدٌ الْقَلَمَ",
+      "text": "Zayd slit the pen.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        { "word": "بَيْطَرَ", "role": "root b-ṭ-r, pattern fayʿala: the yāʾ is added; past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer, in rafʿ with ḍamma" },
+        { "word": "الْقَلَمَ", "role": "its object, in naṣb with fatḥa" }
+      ]
     }
   ],
-  "related": [
-    "rubai",
-    "mazid",
-    "mizan"
+  "compare": [
+    {
+      "slug": "rubai",
+      "text": "The scale writes both daḥraja and jalbaba as faʿlala. Only the root tells them apart. Daḥraja has four root letters. Jalbaba has three, and its fourth letter repeats the third."
+    },
+    {
+      "slug": "mazid",
+      "text": "In the augmented verb the added letter does something: the hamza of akrama gives the verb an object, the sīn and tāʾ of istafʿala mean asking. In ilḥāq it serves the shape alone."
+    }
   ],
-  "books": [
-    "izzi",
-    "shafiya"
-  ]
+  "passages": [
+    { "book": "bina", "lesson": 9, "text": 2 },
+    { "book": "bina", "lesson": 11, "text": 5 },
+    { "book": "shafiya", "lesson": 118, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "bina", "lesson": 8 },
+    { "book": "bina", "lesson": 9 },
+    { "book": "maqsud", "lesson": 2 },
+    { "book": "marah", "lesson": 6 },
+    { "book": "shafiya", "lesson": 15 },
+    { "book": "shafiya", "lesson": 118 }
+  ],
+  "quiz": ["bina-8-3", "bina-9-2", "shafiya-15-2", "bina-9-7", "shafiya-118-5"],
+  "related": ["rubai", "mazid", "mizan", "huruf-al-ziyada", "masdar", "idgham"],
+  "books": ["shafiya"]
 }

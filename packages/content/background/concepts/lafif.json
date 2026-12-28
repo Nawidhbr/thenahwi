@@ -5,34 +5,185 @@
   "transliteration": "al-lafīf",
   "alsoKnownAs": [
     "lafif",
-    "lafīf",
+    "lafeef",
+    "doubly weak verb",
     "mafruq",
     "mafrūq",
     "maqrun",
     "maqrūn",
-    "doubly weak"
+    "lafīf mafrūq",
+    "lafīf maqrūn",
+    "verbs like waqā"
   ],
   "category": "sound-weak",
-  "definition": "A verb with two weak root letters: 'separated' (mafrūq) when they are the first and third, as in waqā; 'joined' (maqrūn) when they are the second and third, as in ṭawā.",
+  "definition": "A verb with two weak root letters: side by side, as ṭawā, “to fold”, or with a sound letter between them, as waqā, “to guard”.",
+  "facts": {
+    "english": "Doubly weak verb",
+    "opposite": "الصَّحِيحُ (al-ṣaḥīḥ), the sound verb"
+  },
   "body": [
-    "The lafīf mafrūq takes the changes of the mithāl and the nāqiṣ together, so that its imperative can shrink to one letter: from waqā, 'to guard', the imperative is qi. The lafīf maqrūn keeps its middle letter and treats its last as in the nāqiṣ (ṭawā, yaṭwī). The ṣarf books close the weak verbs with this chapter."
+    "The root of وَقَى (waqā), “he guarded”, is w-q-y: a wāw at the start and a yāʾ at the end. The root of طَوَى (ṭawā), “he folded”, is ṭ-w-y: the two weak letters stand side by side. Such a verb is called lafīf, “wrapped”. Marāḥ al-arwāḥ explains that the two weak letters are wrapped together in it.",
+    "The separated kind (mafrūq) follows two rules at once. Its first letter goes like that of waʿada, “to promise”, and drops in the present: يَقِي (yaqī), “he guards”. Its last letter goes like that of ramā, “to throw”, and drops in jazm and in the imperative. So the imperative of waqā is one letter: قِ (qi), “guard!”. When one stops on it, a hāʾ is added: قِهْ (qih).",
+    "The joined kind (maqrūn) is simpler. Its middle letter stays as if it were sound, and only the last one changes: ṭawā yaṭwī goes like ramā yarmī. By the rule for a wāw with a vowel after a fatḥa, the middle letter should become an alif too. It stays, so that two changes do not meet in one word.",
+    "Two finer points. The first letter of the separated kind stays where no kasra follows it: وَجِيَ يَوْجَى (wajiya yawjā), “to have worn hoofs”. And al-Shāfiya also calls a word joined when its first two letters are weak, as يَوْمٌ (yawmun), “a day”. Al-ʿIzzī gives such words a kind of their own and adds that no verb is built from them."
+  ],
+  "recognise": [
+    "Find the root and count its weak letters. Two of them make a lafīf.",
+    "See where they stand: first and third is separated, second and third is joined.",
+    "A present with a single letter between the prefix and a final ī, as yaqī, is a separated one.",
+    "A wāw that stands firm before a final long vowel, as in yaṭwī, points to a joined one."
+  ],
+  "kinds": [
+    {
+      "name": "Separated (mafrūq)",
+      "arabic": "اللَّفِيفُ الْمَفْرُوقُ",
+      "text": "First and third letter weak. It joins the rules of the mithāl and the nāqiṣ.",
+      "example": "وَقَى يَقِي"
+    },
+    {
+      "name": "Joined (maqrūn)",
+      "arabic": "اللَّفِيفُ الْمَقْرُونُ",
+      "text": "Second and third letter weak. It goes like the nāqiṣ, and its middle letter stays.",
+      "example": "طَوَى يَطْوِي"
+    }
   ],
   "examples": [
     {
-      "arabic": "وَقَى – قِ",
-      "text": "waqā, imperative qi: one letter left."
+      "arabic": "وَقَى يَقِي قِ",
+      "text": "waqā, yaqī, qi, “to guard”: the imperative has one letter left.",
+      "source": "al-Maqṣūd",
+      "irab": [
+        {
+          "word": "وَقَى",
+          "role": "past, root w-q-y, from waqaya: the yāʾ became an alif, the wāw stays"
+        },
+        {
+          "word": "يَقِي",
+          "role": "muḍāriʿ, from yawqiyu on the measure yafʿilu: the wāw dropped before the kasra, and the ḍamma of the yāʾ is not said"
+        },
+        {
+          "word": "قِ",
+          "role": "imperative, from taqī: the prefix is gone, and the yāʾ has dropped as in jazm"
+        }
+      ]
     },
     {
-      "arabic": "طَوَى – يَطْوِي",
-      "text": "ṭawā, yaṭwī: the middle wāw stays."
+      "arabic": "طَوَى يَطْوِي",
+      "text": "ṭawā yaṭwī, “to fold”: the middle wāw stays.",
+      "source": "Marāḥ al-arwāḥ",
+      "irab": [
+        {
+          "word": "طَوَى",
+          "role": "past, root ṭ-w-y, from ṭawaya: only the yāʾ became an alif"
+        },
+        {
+          "word": "يَطْوِي",
+          "role": "muḍāriʿ, from yaṭwiyu on the measure yafʿilu: the wāw keeps its kasra, the yāʾ is silent"
+        }
+      ]
+    },
+    {
+      "arabic": "قُوا أَنْفُسَكُمْ وَأَهْلِيكُمْ نَارًا",
+      "text": "Guard yourselves and your families against a Fire.",
+      "source": "al-Taḥrīm 66:6",
+      "irab": [
+        {
+          "word": "قُوا",
+          "role": "imperative to men, fixed on the dropping of the nūn; root w-q-y: the first and the last root letter have dropped, only the qāf is left; the wāw is its doer, in the place of rafʿ"
+        },
+        {
+          "word": "أَنْفُسَكُمْ",
+          "role": "first object, in naṣb with fatḥa; -kum is muḍāf ilayhi, in the place of jarr"
+        },
+        {
+          "word": "وَأَهْلِيكُمْ",
+          "role": "joined to it by the wāw, in naṣb with yāʾ, for it is inflected like the sound masculine plural; -kum is muḍāf ilayhi, in the place of jarr"
+        },
+        {
+          "word": "نَارًا",
+          "role": "second object, in naṣb with fatḥa"
+        }
+      ]
     }
   ],
+  "compare": [
+    {
+      "slug": "naqis",
+      "text": "Every lafīf that is a verb is weak at its end, like the nāqiṣ, and its last letter follows the same rules. The rest of the root decides. رَمَى (ramā), from r-m-y, has one weak letter, ṭawā has two."
+    },
+    {
+      "slug": "mithal",
+      "text": "The mithāl is weak only at the start, so its imperative keeps two letters: عِدْ (ʿid), “promise!”. Waqā is weak at the end as well, so qi keeps one."
+    }
+  ],
+  "passages": [
+    {
+      "book": "maqsud",
+      "lesson": 27,
+      "text": 0
+    },
+    {
+      "book": "maqsud",
+      "lesson": 27,
+      "text": 1
+    },
+    {
+      "book": "izzi",
+      "lesson": 27,
+      "text": 0
+    },
+    {
+      "book": "marah",
+      "lesson": 61,
+      "text": 1
+    }
+  ],
+  "lessons": [
+    {
+      "book": "bina",
+      "lesson": 14
+    },
+    {
+      "book": "maqsud",
+      "lesson": 19
+    },
+    {
+      "book": "maqsud",
+      "lesson": 27
+    },
+    {
+      "book": "izzi",
+      "lesson": 27
+    },
+    {
+      "book": "marah",
+      "lesson": 61
+    },
+    {
+      "book": "shafiya",
+      "lesson": 8
+    },
+    {
+      "book": "shafiya",
+      "lesson": 154
+    }
+  ],
+  "quiz": [
+    "bina-14-4",
+    "maqsud-27-2",
+    "maqsud-27-4",
+    "maqsud-27-5",
+    "izzi-27-7"
+  ],
   "related": [
-    "mithal",
     "naqis",
-    "mutall"
+    "mithal",
+    "mutall",
+    "ilal",
+    "amr"
   ],
   "books": [
-    "izzi"
+    "izzi",
+    "shafiya"
   ]
 }

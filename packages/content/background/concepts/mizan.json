@@ -1,38 +1,121 @@
 {
   "slug": "mizan",
-  "name": "The morphological scale (faʿala)",
-  "arabic": "المِيزَانُ الصَّرْفِيُّ",
+  "name": "The morphological scale (mīzān)",
+  "arabic": "الْمِيزَانُ الصَّرْفِيُّ",
   "transliteration": "al-mīzān al-ṣarfī",
-  "alsoKnownAs": [
-    "mizan",
-    "wazn",
-    "pattern",
-    "faʿala"
-  ],
+  "alsoKnownAs": ["mizan", "mizan sarfi", "mīzān ṣarfī", "wazn", "awzān", "awzan", "pattern", "template", "measure", "faʿala", "fa ʿayn lam", "ʿayn al-fiʿl"],
   "category": "root",
-  "definition": "The pattern فَعَلَ, whose letters fāʾ, ʿayn and lām stand for the first, second and third root letters of any word.",
+  "definition": "The letters fāʾ, ʿayn and lām, put for the root letters of a word to show its build: naṣara is weighed faʿala, yanṣuru yafʿulu.",
+  "facts": {
+    "english": "Pattern, template, measure",
+    "asks": "Which letters are root, which are added?",
+    "plural": "أَوْزَانٌ (awzān), of wazn, “weight”"
+  },
   "body": [
-    "To describe the form of a word, ṣarf weighs it against فعل. نَصَرَ is on the pattern فَعَلَ: its nūn is the fāʾ, its ṣād the ʿayn, its rāʾ the lām. يَنْصُرُ is on the pattern يَفْعُلُ, and نَاصِرٌ on فَاعِلٌ.",
-    "Letters added to the root appear in the pattern as they are: أَكْرَمَ is أَفْعَلَ, and اِسْتَغْفَرَ is اِسْتَفْعَلَ. So the scale shows at a glance which letters belong to the root and which were added."
+    "To say how a word is built, ṣarf weighs it on فَعَلَ (faʿala), “he did”. The first root letter is matched by the fāʾ, the second by the ʿayn, the third by the lām, and the scale takes over the vowels of the word. نَصَرَ (naṣara), “he helped”, is faʿala: its nūn is the fāʾ, its ṣād the ʿayn, its rāʾ the lām. That is why the books say “the ʿayn of the verb” for its middle root letter.",
+    "An added letter stands on the scale as itself. أَكْرَمَ (akrama), “he honoured”, is أَفْعَلَ (afʿala). ضَارِبٌ (ḍāribun), “one who hits”, is فَاعِلٌ (fāʿilun). مَضْرُوبٌ (maḍrūbun), “one who is hit”, is مَفْعُولٌ (mafʿūlun). So the measure, called wazn, shows at a glance which letters are of the root and which have been put on.",
+    "The scale shows the pattern and not the sound that a word happens to have. A few kinds of letters need care for that reason; the list below has them. Particles and pronouns are not weighed at all. No one asks for the root of مِنْ (min), “from”, or هُوَ (huwa), “he”.",
+    "Why these three letters? Marāḥ al-arwāḥ answers that they come from the three regions of speech: the lips, the throat and the middle of the mouth. Others add that “to do” is a meaning common to all verbs."
+  ],
+  "recognise": [
+    "Find the root. Take away what falls off in related words: مَكْتُوبٌ (maktūbun), “written”, beside كَتَبَ (kataba), “he wrote”, leaves k-t-b.",
+    "Write fāʾ, ʿayn and lām in place of the three root letters.",
+    "Put each added letter in its own place, unchanged: here the mīm and the wāw.",
+    "Give every letter the vowel or the sukūn that it has in the word: mafʿūl."
+  ],
+  "kinds": [
+    {
+      "name": "An added letter",
+      "arabic": "الزَّائِدُ",
+      "text": "Written as itself.",
+      "example": "أَكْرَمَ: أَفْعَلَ"
+    },
+    {
+      "name": "A fourth or fifth root letter",
+      "arabic": "لَامٌ ثَانِيَةٌ وَثَالِثَةٌ",
+      "text": "Written as a second and a third lām.",
+      "example": "جَعْفَرٌ: فَعْلَلٌ"
+    },
+    {
+      "name": "A repeated letter",
+      "arabic": "الْمُكَرَّرُ",
+      "text": "Written as the letter it repeats: the doubled ṭāʾ as a doubled ʿayn.",
+      "example": "قَطَّعَ: فَعَّلَ"
+    },
+    {
+      "name": "A tāʾ changed by its neighbour",
+      "arabic": "الْمُبْدَلُ مِنْ تَاءِ الِافْتِعَالِ",
+      "text": "In iftaʿala the tāʾ may become a ṭāʾ or a dāl. On the scale it stays a tāʾ.",
+      "example": "اِضْطَرَبَ: افْتَعَلَ"
+    },
+    {
+      "name": "A dropped letter",
+      "arabic": "الْحَذْفُ",
+      "text": "It drops from the scale too: ʿida, “a promise”, from w-ʿ-d, is ʿila.",
+      "example": "عِدَةٌ"
+    },
+    {
+      "name": "Letters that changed places",
+      "arabic": "الْقَلْبُ",
+      "text": "The scale follows them: ayisa, “he despaired”, from yaʾisa, is ʿafila.",
+      "example": "أَيِسَ: عَفِلَ"
+    }
   ],
   "examples": [
     {
       "arabic": "نَصَرَ ← فَعَلَ",
-      "text": "naṣara is on the pattern faʿala."
+      "text": "He helped: on the pattern faʿala.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        { "word": "نَصَرَ", "role": "three letters, all of the root: n the fāʾ, ṣ the ʿayn, r the lām; each has a fatḥa" },
+        { "word": "فَعَلَ", "role": "its measure, with the same three vowels" }
+      ]
     },
     {
       "arabic": "اِسْتَغْفَرَ ← اِسْتَفْعَلَ",
-      "text": "istaghfara is on the pattern istafʿala: the alif, sīn and tāʾ are added."
+      "text": "He asked for forgiveness: on the pattern istafʿala.",
+      "source": "al-Maqṣūd",
+      "irab": [
+        { "word": "اِسْتَغْفَرَ", "role": "root gh-f-r; the hamza, the sīn and the tāʾ in front are added" },
+        { "word": "اِسْتَفْعَلَ", "role": "its measure: the three added letters as themselves, then fāʾ, ʿayn and lām" }
+      ]
+    },
+    {
+      "arabic": "لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ",
+      "text": "To it what it has gained, and against it what it has earned.",
+      "source": "al-Baqara 2:286",
+      "irab": [
+        { "word": "لَهَا", "role": "a particle of jarr with a pronoun: not weighed" },
+        { "word": "مَا", "role": "“what”, a fixed noun: not weighed" },
+        { "word": "كَسَبَتْ", "role": "root k-s-b, measure faʿalat; the tāʾ of the feminine as itself" },
+        { "word": "وَعَلَيْهَا", "role": "particles and a pronoun: not weighed" },
+        { "word": "مَا", "role": "as before" },
+        { "word": "اكْتَسَبَتْ", "role": "the same root, measure iftaʿalat: a hamza in front and a tāʾ after the fāʾ are added" }
+      ]
     }
   ],
-  "related": [
-    "mujarrad",
-    "mazid",
-    "ilm-al-sarf"
+  "compare": [
+    {
+      "slug": "abwab",
+      "text": "A measure is the build of one word: ḍaraba is faʿala, yaḍribu is yafʿilu. A bāb puts two measures of one verb together, the past and the present: faʿala yafʿilu."
+    }
   ],
+  "passages": [
+    { "book": "shafiya", "lesson": 3, "text": 0 },
+    { "book": "shafiya", "lesson": 4, "text": 0 },
+    { "book": "alfiyya", "lesson": 249, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "mizan", "lesson": 1 },
+    { "book": "bina", "lesson": 1 },
+    { "book": "izzi", "lesson": 1 },
+    { "book": "marah", "lesson": 2 },
+    { "book": "shafiya", "lesson": 3 },
+    { "book": "shafiya", "lesson": 4 },
+    { "book": "alfiyya", "lesson": 249 }
+  ],
+  "quiz": ["mizan-1-5", "mizan-1-3", "shafiya-4-2", "shafiya-3-4", "shafiya-4-3"],
+  "related": ["mujarrad", "mazid", "huruf-al-ziyada", "ishtiqaq", "qalb-makani", "ilm-al-sarf"],
   "term": "mizan",
-  "books": [
-    "izzi",
-    "shafiya"
-  ]
+  "books": ["izzi", "shafiya", "alfiyya"]
 }

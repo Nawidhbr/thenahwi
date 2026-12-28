@@ -5,27 +5,198 @@
   "transliteration": "lā al-nāfiya li-l-jins",
   "alsoKnownAs": [
     "la nafiya lil jins",
-    "lā al-nāfiya li-l-jins",
-    "lā of absolute negation"
+    "la an-nafiyah lil jins",
+    "lā of absolute negation",
+    "absolute negation",
+    "generic lā",
+    "lā li-nafy al-jins",
+    "ism lā",
+    "la hawla wa la quwwata",
+    "la rayba fihi"
   ],
   "category": "governors",
-  "definition": "Lā before an indefinite noun, denying every one of its kind: the noun is in naṣb without tanwīn.",
+  "definition": "Lā before an indefinite noun, denying every one of its kind: lā rajula fī al-dāri, “there is no man at all in the house”.",
+  "facts": {
+    "english": "Absolute negation: “there is no …”",
+    "state": "Its noun in naṣb, or fixed as in naṣb",
+    "opposite": "Inna, which affirms"
+  },
   "body": [
-    "Lā rajula fī al-dāri: there is no man at all in the house. Al-Ājurrūmiyya's conditions: lā comes straight before the indefinite noun and is not repeated.",
-    "If something comes between them, the noun is in rafʿ and lā must be repeated (lā fī al-dāri rajulun wa-lā mraʾatun); if lā is repeated, both ways are allowed."
+    "لَا رَجُلَ فِي الدَّارِ (lā rajula fī al-dāri), “there is no man in the house”: not one, not two, none of the kind “man”. This lā works as inna works. The noun after it is its ism, in naṣb; what is said of it is the khabar, in rafʿ. Here a phrase, fī al-dāri, is the khabar.",
+    "It governs on two conditions: its noun is indefinite, and it stands straight after lā. If the noun is definite, or something comes between, lā has no hold on it. The noun then takes rafʿ and lā is said twice: لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ (lā fī al-dāri rajulun wa-lā imraʾatun), “there is in the house neither man nor woman”; لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو (lā Zaydun fī al-dāri wa-lā ʿAmrun), “neither Zayd is in the house nor ʿAmr”.",
+    "Why does rajula have no tanwīn? Al-Ājurrūmiyya only says “naṣb without tanwīn”. The later books say that a single noun after this lā is not in naṣb at all but fixed (mabnī) on the sign it would have in naṣb. Only a noun that is muḍāf, or like one, really takes naṣb.",
+    "When lā is repeated, more ways open. لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ (lā ḥawla wa-lā quwwata illā bi-llāhi), “there is no might and no power but through God”, may be read in five ways. The khabar is often left out when it is clear: قَالُوا لَا ضَيْرَ (qālū lā ḍayra), “they said: no harm” (al-Shuʿarāʾ 26:50), that is, to us. So too in لَا إِلَهَ إِلَّا اللَّهُ (lā ilāha illā llāhu), “there is no god but God”."
+  ],
+  "recognise": [
+    "Look at what follows lā. A verb: it is another lā. An indefinite noun straight after it: go on.",
+    "Hear the end of that noun. A fatḥa without tanwīn, as in rajula or rayba, is the surest sign.",
+    "Try the meaning “there is no … at all”.",
+    "If the noun has rafʿ and lā comes twice, this lā is not governing."
+  ],
+  "kinds": [
+    {
+      "name": "A single noun: fixed",
+      "arabic": "الْمُفْرَدُ",
+      "text": "“Single” here means: not muḍāf and not like it. A dual or a plural is single too: lā rajulayni, “no two men”, is fixed on the yāʾ.",
+      "example": "لَا رَجُلَيْنِ وَلَا مُسْلِمِينَ"
+    },
+    {
+      "name": "A muḍāf: in naṣb",
+      "arabic": "الْمُضَافُ",
+      "text": "The noun is joined to a second one: “there is no man's servant in the house”.",
+      "example": "لَا غُلَامَ رَجُلٍ فِي الدَّارِ"
+    },
+    {
+      "name": "Like a muḍāf: in naṣb with tanwīn or nūn",
+      "arabic": "الْمُشَبَّهُ بِالْمُضَافِ",
+      "text": "The noun is only complete with a word it governs: “you have not twenty dirhams”.",
+      "example": "لَا عِشْرِينَ دِرْهَمًا لَكَ"
+    }
   ],
   "examples": [
     {
       "arabic": "لَا رَجُلَ فِي الدَّارِ",
-      "text": "There is no man in the house (al-Ājurrūmiyya)."
+      "text": "There is no man in the house.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "لَا",
+          "role": "lā that denies the whole kind; it works like inna"
+        },
+        {
+          "word": "رَجُلَ",
+          "role": "ism of lā, fixed on fatḥa, in the place of naṣb"
+        },
+        {
+          "word": "فِي الدَّارِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; they stand as the predicate (khabar)"
+        }
+      ]
+    },
+    {
+      "arabic": "لَا إِكْرَاهَ فِي الدِّينِ",
+      "text": "There is no compulsion in religion.",
+      "source": "al-Baqara 2:256",
+      "irab": [
+        {
+          "word": "لَا",
+          "role": "lā that denies the whole kind"
+        },
+        {
+          "word": "إِكْرَاهَ",
+          "role": "ism of lā, fixed on fatḥa, in the place of naṣb"
+        },
+        {
+          "word": "فِي الدِّينِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; they stand as the predicate (khabar)"
+        }
+      ]
+    },
+    {
+      "arabic": "لَا صَاحِبَ عِلْمٍ مَمْقُوتٌ",
+      "text": "No possessor of knowledge is hated: here the ism is muḍāf, and the khabar is one word in rafʿ.",
+      "source": "Qaṭr al-nadā",
+      "irab": [
+        {
+          "word": "لَا",
+          "role": "lā that denies the whole kind"
+        },
+        {
+          "word": "صَاحِبَ",
+          "role": "ism of lā, in naṣb with fatḥa; it is muḍāf"
+        },
+        {
+          "word": "عِلْمٍ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        },
+        {
+          "word": "مَمْقُوتٌ",
+          "role": "predicate (khabar) of lā, in rafʿ with ḍamma"
+        }
+      ]
     }
   ],
+  "compare": [
+    {
+      "slug": "la-anwauha",
+      "text": "Lā that works like laysa also takes an indefinite noun, but in rafʿ, and its khabar in naṣb: لَا رَجُلٌ أَفْضَلَ مِنْكَ (lā rajulun afḍala minka), “no man is better than you”. The ending of the noun tells them apart: rajula, or rajulun."
+    },
+    {
+      "slug": "inna-wa-akhawatuha",
+      "text": "The work is the same, naṣb and then rafʿ, but inna affirms and takes definite nouns too: إِنَّ زَيْدًا قَائِمٌ (inna Zaydan qāʾimun). Lā denies and takes indefinite ones only."
+    }
+  ],
+  "passages": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 32,
+      "text": 0
+    },
+    {
+      "book": "hidaya",
+      "lesson": 23,
+      "text": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 89,
+      "text": 1
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 62,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 32
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 20
+    },
+    {
+      "book": "hidaya",
+      "lesson": 23
+    },
+    {
+      "book": "qatr",
+      "lesson": 22
+    },
+    {
+      "book": "kafiya",
+      "lesson": 89
+    },
+    {
+      "book": "kafiya",
+      "lesson": 91
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 62
+    }
+  ],
+  "quiz": [
+    "ajurrumiyya-32-1",
+    "ajurrumiyya-32-2",
+    "ajurrumiyya-32-5",
+    "hidaya-23-4",
+    "qatr-22-5"
+  ],
   "related": [
-    "inna-wa-akhawatuha"
+    "inna-wa-akhawatuha",
+    "la-anwauha",
+    "bina",
+    "marifa-nakira",
+    "idafa",
+    "mahall"
   ],
   "books": [
     "ajurrumiyya",
     "qatr",
+    "kafiya",
     "alfiyya"
   ]
 }

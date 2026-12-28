@@ -1,38 +1,127 @@
 {
   "slug": "mazid",
-  "name": "The augmented form",
-  "arabic": "المَزِيدُ",
+  "name": "The augmented form (mazīd)",
+  "arabic": "الْمَزِيدُ",
   "transliteration": "al-mazīd",
-  "alsoKnownAs": [
-    "mazid",
-    "mazīd fīhi",
-    "derived forms",
-    "verb forms II–X"
-  ],
+  "alsoKnownAs": ["mazid", "mazeed", "mazid fihi", "mazīd fīhi", "augmented verb", "derived forms", "verb forms II to X", "Forms II-X", "Form II", "Form IV", "Form X", "thulāthī mazīd fīhi"],
   "category": "root",
-  "definition": "A verb or noun with one or more letters added to its root letters, which usually change or add to its meaning.",
+  "definition": "A word with letters added to its root, mostly for a new sense: ʿalima, “he knew”, ʿallama, “he taught”. For verbs: Forms II to X.",
+  "facts": {
+    "english": "Derived forms, Forms II to X",
+    "opposite": "Al-mujarrad, the bare form"
+  },
   "body": [
-    "From عَلِمَ (he knew) come عَلَّمَ (he taught), with a doubled ʿayn, and تَعَلَّمَ (he learnt), with a tāʾ in front as well. Each added pattern has meanings it often carries: أَفْعَلَ often makes a verb transitive, and تَفَاعَلَ often shows an act done to one another.",
-    "Grammars written in Europe number these patterns II to X. The madrasa books name them by their maṣdar: bāb al-tafʿīl for فَعَّلَ, bāb al-ifʿāl for أَفْعَلَ, bāb al-istifʿāl for اِسْتَفْعَلَ."
+    "From عَلِمَ (ʿalima), “he knew”, come two longer verbs. With the middle letter doubled it is عَلَّمَ (ʿallama), “he taught”. With a tāʾ in front as well it is تَعَلَّمَ (taʿallama), “he learnt”. The root is still ʿ-l-m. Such a verb is mazīd fīhi, “added to”.",
+    "European grammars number the patterns: the bare verb is Form I, and the list below gives II to X. The books of the madrasa name each pattern, or bāb, by its verbal noun: the bāb of tafʿīl for فَعَّلَ (faʿʿala), the bāb of ifʿāl for أَفْعَلَ (afʿala).",
+    "One, two or three letters may be added, and a verb never has more than six in all. Twelve patterns are usually taught for a root of three letters. Three of them are rare and fall outside the numbers II to X, such as اعْشَوْشَبَ (iʿshawshaba), “it was thick with grass”. A root of four letters has three patterns of its own.",
+    "The meaning given for a pattern is what it mostly has. Whether a root has the pattern at all, and in which sense, is learnt from usage."
+  ],
+  "recognise": [
+    "Go back to the past tense, “he”. More than three letters: the verb is augmented, unless all four are of the root, as in دَحْرَجَ (daḥraja), “he rolled”.",
+    "Find what was added: a doubled middle letter (II), an alif after the first (III), a hamza in front (IV), a tāʾ before II and before III (V and VI), a hamza and nūn in front (VII), a hamza in front and a tāʾ after the first letter (VIII), a hamza and a doubled last letter (IX), or ista- (X).",
+    "What is left is the root. Compare the meaning of its bare verb.",
+    "In the present, a ḍamma on the prefix points to II, III or IV: يُكْرِمُ (yukrimu). The hamza of VII to X is gone there: يَنْكَسِرُ (yankasiru), يَسْتَخْرِجُ (yastakhriju)."
+  ],
+  "kinds": [
+    {
+      "name": "Forms II and IV: to make, to do much",
+      "arabic": "فَعَّلَ وَأَفْعَلَ",
+      "text": "IV mostly gives a verb an object: jalasa, “he sat”, ajlasa, “he seated”. II can do so too, but mostly it means much: “Zayd went round the Kaʿba many times”.",
+      "example": "طَوَّفَ زَيْدٌ الْكَعْبَةَ"
+    },
+    {
+      "name": "Forms III and VI: between two",
+      "arabic": "فَاعَلَ وَتَفَاعَلَ",
+      "text": "An act shared: “Zayd fought ʿAmr”. III makes one the doer and the other the object, VI makes both the doers. VI also serves for pretending.",
+      "example": "قَاتَلَ زَيْدٌ عَمْرًا"
+    },
+    {
+      "name": "Form V: to take on, step by step",
+      "arabic": "تَفَعَّلَ",
+      "text": "The answer to II, or a thing gained bit by bit: “I learnt knowledge question after question”.",
+      "example": "تَعَلَّمْتُ الْعِلْمَ مَسْأَلَةً بَعْدَ مَسْأَلَةٍ"
+    },
+    {
+      "name": "Forms VII and VIII: to undergo",
+      "arabic": "انْفَعَلَ وَافْتَعَلَ",
+      "text": "The thing takes on the act: “I broke it, and it broke”. VII never has an object. VIII may also mean doing something for oneself.",
+      "example": "كَسَرْتُهُ فَانْكَسَرَ"
+    },
+    {
+      "name": "Form IX: colours and defects",
+      "arabic": "افْعَلَّ",
+      "text": "A quality in a strong degree: “Zayd turned red”.",
+      "example": "احْمَرَّ زَيْدٌ"
+    },
+    {
+      "name": "Form X: to ask for, to turn into",
+      "arabic": "اسْتَفْعَلَ",
+      "text": "“I ask God for forgiveness”. Also a change: “the clay turned to stone”.",
+      "example": "أَسْتَغْفِرُ اللَّهَ"
+    }
   ],
   "examples": [
     {
       "arabic": "كَرُمَ ← أَكْرَمَ",
-      "text": "karuma, he was noble; akrama, he honoured: a hamza is added."
+      "text": "He was noble; he honoured.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        { "word": "كَرُمَ", "role": "root k-r-m, pattern faʿula: bare, and without an object" },
+        { "word": "أَكْرَمَ", "role": "Form IV, afʿala: a hamza added, and now the verb takes an object" }
+      ]
     },
     {
       "arabic": "عَلِمَ ← تَعَلَّمَ",
-      "text": "ʿalima, he knew; taʿallama, he learnt: a tāʾ and a doubled ʿayn are added."
+      "text": "He knew; he learnt.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        { "word": "عَلِمَ", "role": "root ʿ-l-m, pattern faʿila: bare" },
+        { "word": "تَعَلَّمَ", "role": "Form V, tafaʿʿala: a tāʾ in front and the middle letter doubled" }
+      ]
+    },
+    {
+      "arabic": "وَغَلَّقَتِ الْأَبْوَابَ",
+      "text": "And she shut the doors fast.",
+      "source": "Yūsuf 12:23",
+      "irab": [
+        { "word": "وَغَلَّقَتِ", "role": "the wāw joins; root gh-l-q on faʿʿala, Form II, for the doors were many; past verb, its doer a hidden “she”" },
+        { "word": "الْأَبْوَابَ", "role": "its object, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "اسْتَخْرَجَ زَيْدٌ الْمَالَ",
+      "text": "Zayd brought out the money.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        { "word": "اسْتَخْرَجَ", "role": "root kh-r-j on istafʿala, Form X: hamza, sīn and tāʾ added; past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer, in rafʿ with ḍamma" },
+        { "word": "الْمَالَ", "role": "its object, in naṣb with fatḥa" }
+      ]
     }
   ],
-  "related": [
-    "mizan",
-    "mujarrad",
-    "masdar"
+  "compare": [
+    {
+      "slug": "ilhaq",
+      "text": "Both have a letter that is not of the root. In أَكْرَمَ (akrama) it brings a meaning, and the verbal noun has a shape of its own, إِكْرَامٌ (ikrāmun). In جَلْبَبَ (jalbaba), “he clothed in a jilbāb”, the second bāʾ only gives the root the length of daḥraja."
+    }
   ],
+  "passages": [
+    { "book": "izzi", "lesson": 3, "text": 1 },
+    { "book": "maqsud", "lesson": 3, "text": 0 },
+    { "book": "shafiya", "lesson": 17, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "bina", "lesson": 4 },
+    { "book": "bina", "lesson": 7 },
+    { "book": "maqsud", "lesson": 3 },
+    { "book": "izzi", "lesson": 3 },
+    { "book": "izzi", "lesson": 4 },
+    { "book": "marah", "lesson": 6 },
+    { "book": "shafiya", "lesson": 17 },
+    { "book": "shafiya", "lesson": 22 }
+  ],
+  "quiz": ["bina-4-2", "bina-4-4", "bina-7-1", "shafiya-22-1", "shafiya-17-3"],
+  "related": ["mujarrad", "huruf-al-ziyada", "mizan", "mutawaa", "ilhaq", "rubai"],
   "term": "mazid",
-  "books": [
-    "izzi",
-    "shafiya"
-  ]
+  "books": ["izzi", "shafiya"]
 }

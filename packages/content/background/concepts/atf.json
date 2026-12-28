@@ -3,37 +3,126 @@
   "name": "Joining (ʿaṭf)",
   "arabic": "الْعَطْفُ",
   "transliteration": "al-ʿaṭf",
-  "alsoKnownAs": [
-    "atf",
-    "ʿaṭf",
-    "conjunction",
-    "coordination",
-    "ʿaṭf al-nasaq"
-  ],
+  "alsoKnownAs": ["atf", "ʿaṭf", "ataf", "conjunction", "coordination", "atf al-nasaq", "ʿaṭf al-nasaq", "huruf al-atf", "ḥurūf al-ʿaṭf", "maʿṭūf", "maʿṭūf ʿalayhi"],
   "category": "followers",
-  "definition": "A follower joined to the word before it by a particle of joining, taking its iʿrāb: rafʿ after rafʿ, naṣb after naṣb, jarr after jarr, jazm after jazm.",
+  "definition": "Joining a word to the one before it with a particle such as wa, “and”; it takes the same case: qāma Zaydun wa-ʿAmrun, “Zayd and ʿAmr stood”.",
+  "facts": {
+    "english": "Conjunction, coordination",
+    "state": "That of the word it is joined to"
+  },
   "body": [
-    "The ten particles of al-Ājurrūmiyya: wa, fa, thumma, aw, am, immā, bal, lā, lākin, and ḥattā in some places. Each joins with a meaning of its own (wa together, fa in sequence at once, thumma after a while, aw one or the other).",
-    "Qāma zaydun wa-ʿamrun: ʿamrun is in rafʿ because zaydun is; in raʾaytu zaydan wa-ʿamran both are in naṣb."
+    "In قَامَ زَيْدٌ وَعَمْرٌو (qāma Zaydun wa-ʿAmrun), “Zayd and ʿAmr stood”, the wāw joins ʿAmr to Zayd. The word after the particle is the maʿṭūf, “the joined”; the word before it is the maʿṭūf ʿalayhi, “the joined to”. ʿAmr is in rafʿ because Zayd is. After naṣb it has naṣb, after jarr it has jarr.",
+    "The standing is said of both men. That sets this follower apart from the others. Its full name is ʿaṭf al-nasaq, “joining in sequence”, because there is another ʿaṭf, the ʿaṭf al-bayān, that has no particle.",
+    "Al-Ājurrūmiyya, Hidāyat al-naḥw and al-Kāfiya count ten particles: wa, fa, thumma, ḥattā, aw, immā, am, lā, bal and lākin. The Alfiyya has nine: it leaves immā out, since the wāw before the second immā does the joining. Each particle has a meaning of its own.",
+    "Verbs are joined too, so the rule holds for jazm as well: لَمْ يَجْلِسْ وَيَكْتُبْ (lam yajlis wa-yaktub), “he did not sit and write”. Two pronouns need care. A joined pronoun of rafʿ is first repeated as a separate word: ضَرَبْتُ أَنَا وَزَيْدٌ (ḍarabtu anā wa-Zaydun), “I and Zayd hit”. After a pronoun in jarr the word that gave the jarr is said again: مَرَرْتُ بِكَ وَبِزَيْدٍ (marartu bika wa-bi-Zaydin), “I passed by you and by Zayd”. The grammarians of Kūfa and Ibn Mālik do not require this last repetition."
+  ],
+  "recognise": [
+    "Find one of the ten particles between two words of the same sort: two nouns, two verbs, two sentences.",
+    "Compare the endings. In ʿaṭf the second word has the state of the first, and could stand in its place.",
+    "Beware of the wāw: in وَاللَّهِ (wa-llāhi), “by God”, it is an oath and gives jarr."
+  ],
+  "kinds": [
+    {
+      "name": "wa: and",
+      "arabic": "الْوَاوُ",
+      "text": "Gathers the two and says nothing of their order: either may have come first.",
+      "example": "جَاءَنِي زَيْدٌ وَعَمْرٌو"
+    },
+    {
+      "name": "fa and thumma: then",
+      "arabic": "الْفَاءُ وَثُمَّ",
+      "text": "Both give the order. With fa the second follows at once, with thumma after a while.",
+      "example": "قَامَ زَيْدٌ فَعَمْرٌو"
+    },
+    {
+      "name": "ḥattā: even",
+      "arabic": "حَتَّى",
+      "text": "What it joins is a part of what came before, and its highest or lowest point: “the people died, even the prophets”.",
+      "example": "مَاتَ النَّاسُ حَتَّى الْأَنْبِيَاءُ"
+    },
+    {
+      "name": "aw and immā: or",
+      "arabic": "أَوْ وَإِمَّا",
+      "text": "One of two, left open: a choice after a request, doubt after a statement. Here: “we stayed a day or part of a day” (al-Kahf 18:19).",
+      "example": "لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ"
+    },
+    {
+      "name": "am: or, in a question",
+      "arabic": "أَمْ",
+      "text": "Asks which of the two it is, after the hamza of the question. The answer is a name, not yes or no.",
+      "example": "أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو"
+    },
+    {
+      "name": "lā, bal and lākin: not, but",
+      "arabic": "لَا وَبَلْ وَلَكِنْ",
+      "text": "They share out the case but not the judgement: only one of the two did it. Here: “Zayd did not stand, rather ʿAmr”.",
+      "example": "مَا قَامَ زَيْدٌ بَلْ عَمْرٌو"
+    }
   ],
   "examples": [
     {
       "arabic": "قَامَ زَيْدٌ وَعَمْرٌو",
-      "text": "Zayd and ʿAmr stood."
+      "text": "Zayd and ʿAmr stood.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "قَامَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "وَعَمْرٌو", "role": "wāw of ʿaṭf; ʿAmr is joined to Zayd, in rafʿ with ḍamma" }
+      ]
     },
     {
       "arabic": "مَرَرْتُ بِزَيْدٍ وَعَمْرٍو",
-      "text": "I passed by Zayd and ʿAmr (al-Ājurrūmiyya)."
+      "text": "I passed by Zayd and ʿAmr: jarr after jarr.",
+      "source": "al-Ājurrūmiyya"
+    },
+    {
+      "arabic": "لَمْ يَجْلِسْ وَيَكْتُبْ",
+      "text": "He did not sit and write.",
+      "irab": [
+        { "word": "لَمْ", "role": "particle of negation, which puts the verb in jazm" },
+        { "word": "يَجْلِسْ", "role": "muḍāriʿ in jazm with sukūn; its doer is hidden: “he”" },
+        { "word": "وَيَكْتُبْ", "role": "wāw of ʿaṭf; a verb joined to yajlis, in jazm with sukūn" }
+      ]
+    },
+    {
+      "arabic": "اسْكُنْ أَنْتَ وَزَوْجُكَ الْجَنَّةَ",
+      "text": "Dwell, you and your wife, in the Garden.",
+      "source": "al-Baqara 2:35",
+      "irab": [
+        { "word": "اسْكُنْ", "role": "command, fixed on sukūn; its doer is hidden: “you”" },
+        { "word": "أَنْتَ", "role": "separate pronoun that stresses the hidden one, so that a noun can be joined to it" },
+        { "word": "وَزَوْجُكَ", "role": "wāw of ʿaṭf; zawj is joined to the hidden pronoun, in rafʿ with ḍamma, and muḍāf to the kāf" },
+        { "word": "الْجَنَّةَ", "role": "direct object (others: an adverb of place), in naṣb with fatḥa" }
+      ]
     }
   ],
-  "related": [
-    "naat",
-    "tawkid",
-    "badal"
+  "compare": [
+    {
+      "slug": "badal",
+      "text": "In the ʿaṭf a particle stands between the two words and both are meant. The badal has no particle, and only the second is meant: جَاءَنِي زَيْدٌ أَخُوكَ (jāʾanī Zaydun akhūka), “Zayd, your brother, came to me”, is about one man."
+    },
+    {
+      "slug": "maful-maahu",
+      "text": "Both come after a wāw. With rafʿ, جَاءَ الْأَمِيرُ وَالْجَيْشُ (jāʾa al-amīru wa-l-jayshu), the army came as well as the prince: ʿaṭf. With naṣb, جَاءَ الْأَمِيرُ وَالْجَيْشَ (jāʾa al-amīru wa-l-jaysha), the prince came “with” the army."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 21, "text": 0 },
+    { "book": "ajurrumiyya", "lesson": 21, "text": 1 },
+    { "book": "hidaya", "lesson": 27, "text": 0 },
+    { "book": "kafiya", "lesson": 110, "text": 1 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 21 },
+    { "book": "hidaya", "lesson": 27 },
+    { "book": "hidaya", "lesson": 64 },
+    { "book": "izhar", "lesson": 42 },
+    { "book": "qatr", "lesson": 43 },
+    { "book": "kafiya", "lesson": 110 },
+    { "book": "alfiyya", "lesson": 150 },
+    { "book": "alfiyya", "lesson": 155 }
+  ],
+  "quiz": ["ajurrumiyya-21-1", "ajurrumiyya-21-2", "ajurrumiyya-21-4", "hidaya-27-1", "kafiya-110-3"],
+  "related": ["badal", "atf-bayan", "naat", "tawkid", "maful-maahu", "waw-anwauha"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

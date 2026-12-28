@@ -2,28 +2,101 @@
   "slug": "lugha",
   "name": "A dialect usage (lugha)",
   "arabic": "اللُّغَةُ",
-  "transliteration": "lugha",
-  "alsoKnownAs": [
-    "lugha",
-    "lughat",
-    "lughāt",
-    "dialect",
-    "akaluni al-baraghith"
-  ],
+  "transliteration": "al-lugha",
+  "alsoKnownAs": ["lugha", "lughah", "lughat", "lughāt", "dialect", "Arabic dialects", "tribal usage", "akaluni al-baraghith", "mā al-ḥijāziyya", "lughat Tamim"],
   "category": "jargon",
-  "definition": "In the books of grammar, a way of speaking of one tribe or group of Arabs that differs from the common usage: 'there are two lughas in it'.",
+  "definition": "In the books of grammar: the way of speaking of one tribe or region of the Arabs, where it differs from the common one. Plural lughāt.",
+  "facts": {
+    "english": "Dialect, variant usage",
+    "plural": "لُغَاتٌ (lughāt), dual لُغَتَانِ (lughatāni)",
+    "opposite": "لَحْنٌ (laḥn), a mistake"
+  },
   "body": [
-    "The grammarians collected the usages of the tribes, Tamīm, Ḥijāz, Ṭayyiʾ and others, and kept them as lughāt beside the rule. The Ḥijāzīs give mā the work of laysa (mā zaydun qāʾiman), the Tamīmīs do not; and some Arabs put a sign of the plural on a verb before its plural subject, the usage the books call 'the dialect of akalūnī al-barāghīth', after the example 'the fleas ate me'. Al-Zubaydī reports that ʿĪsā ibn ʿUmar was the first to build a book on the usage of most Arabs and call the rest lughāt."
+    "In a dictionary lugha is “language”. When a grammarian writes وَهَذِهِ لُغَةُ أَهْلِ الْحِجَازِ (wa-hādhihi lughatu ahli al-Ḥijāzi), “this is the lugha of the people of the Ḥijāz”, he means their way of saying one thing. The best-known case is mā, “not”. The Ḥijāzīs let it work like laysa and put the khabar in naṣb: مَا زَيْدٌ قَائِمًا (mā Zaydun qāʾiman). Tamīm leave the sentence as it is: مَا زَيْدٌ قَائِمٌ (mā Zaydun qāʾimun). Both mean “Zayd is not standing”.",
+    "A lugha is not a mistake. It is the good Arabic of those who say it, and the grammarians wrote it down beside the rule. The Qurʾān itself came in the usage of the Ḥijāz here: “this is no mortal” (Yūsuf 12:31) has basharan, in naṣb.",
+    "The word is also used of the forms of a single word. The Hidāya says that there are lughāt in laʿalla, “perhaps”, such as ʿalla and laʿanna, and Marāḥ al-arwāḥ counts three for qīla, “it was said”. A book may rank them: the more eloquent, the rare, the weak.",
+    "Al-Zubaydī reports that ʿĪsā ibn ʿUmar of Basra (d. 149/766) was the first to build a book on what most Arabs say and to call the rest lughāt."
+  ],
+  "recognise": [
+    "See lugha with the name of a people after it: read “in the usage of”.",
+    "See “there are two lughas in it” (fīhi lughatāni): read “it is said in two ways, and both are right”.",
+    "Ask which usage the book takes as its rule. The other is there so that you understand a verse or a reading, not so that you copy it."
+  ],
+  "kinds": [
+    {
+      "name": "The Ḥijāz",
+      "arabic": "لُغَةُ أَهْلِ الْحِجَازِ",
+      "text": "Mā works like laysa. After an exception that is cut off, always naṣb.",
+      "example": "مَا زَيْدٌ قَائِمًا"
+    },
+    {
+      "name": "Tamīm",
+      "arabic": "لُغَةُ بَنِي تَمِيمٍ",
+      "text": "Mā does no work. They, and most of the people of Najd, lean ā towards ī (imāla).",
+      "example": "مَا زَيْدٌ قَائِمٌ"
+    },
+    {
+      "name": "Ṭayyiʾ",
+      "arabic": "لُغَةُ بَنِي طَيِّئٍ",
+      "text": "Dhū in the sense of alladhī: “my well is the one I dug”.",
+      "example": "وَبِئْرِي ذُو حَفَرْتُ"
+    },
+    {
+      "name": "A weak usage",
+      "arabic": "لُغَةٌ ضَعِيفَةٌ",
+      "text": "Heard, but heavy or rare: qūla for qīla, “it was said”.",
+      "example": "قُوْلَ"
+    }
   ],
   "examples": [
     {
-      "arabic": "أَكَلُونِي البَرَاغِيثُ",
-      "text": "'The fleas ate me': the dialect that marks the plural on the verb before a plural subject."
+      "arabic": "أَكَلُونِي الْبَرَاغِيثُ",
+      "text": "“The fleas ate me”. The name of a lugha: some Arabs put the sign of the plural on a verb although its plural doer follows. In the common usage the verb has no wāw here.",
+      "source": "Qaṭr al-nadā"
+    },
+    {
+      "arabic": "مَا هَذَا بَشَرًا",
+      "text": "This is no mortal: the Ḥijāzī mā in the Qurʾān.",
+      "source": "Yūsuf 12:31",
+      "irab": [
+        { "word": "مَا", "role": "particle of negation, working like laysa" },
+        { "word": "هَذَا", "role": "its ism: a demonstrative, fixed on sukūn, in the place of rafʿ" },
+        { "word": "بَشَرًا", "role": "its predicate (khabar), in naṣb with fatḥa; in the usage of Tamīm it would be in rafʿ" }
+      ]
+    },
+    {
+      "arabic": "فَأَجَابَ مَا قَتْلُ الْمُحِبِّ حَرَامُ",
+      "text": "“He answered: killing the lover is not forbidden.” The poet has asked a slender one for his lineage. By saying ḥarāmu in rafʿ after mā he shows that he is of Tamīm.",
+      "source": "Hidāyat al-naḥw"
+    },
+    {
+      "arabic": "وَذُو بِمَعْنَى الَّذِي فِي لُغَةِ بَنِي طَيِّئٍ",
+      "text": "“And dhū is in the sense of alladhī in the lugha of the Banū Ṭayyiʾ”: how a book reports a usage before it quotes a verse for it.",
+      "source": "Hidāyat al-naḥw"
     }
   ],
-  "related": [
-    "samaa",
-    "shadhdh"
+  "compare": [
+    {
+      "slug": "shadhdh",
+      "text": "Shādhdh, “irregular”, is said of a form that goes against the rule. A lugha is regular among those who speak it. The two can meet: “angels follow one another among you”, with a plural verb before its doer, is irregular for Ibn Hishām, and for Ibn Mālik a usage of some Arabs."
+    }
   ],
-  "books": []
+  "passages": [
+    { "book": "hidaya", "lesson": 32, "text": 3 },
+    { "book": "kafiya", "lesson": 94, "text": 0 },
+    { "book": "marah", "lesson": 53, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "hidaya", "lesson": 23 },
+    { "book": "hidaya", "lesson": 32 },
+    { "book": "qatr", "lesson": 24 },
+    { "book": "kafiya", "lesson": 94 },
+    { "book": "marah", "lesson": 53 },
+    { "book": "alfiyya", "lesson": 51 },
+    { "book": "alfiyya", "lesson": 69 },
+    { "book": "jami", "lesson": 93 }
+  ],
+  "quiz": ["hidaya-23-6", "kafiya-94-1", "kafiya-94-6", "hidaya-32-6", "marah-53-2"],
+  "related": ["samaa", "shadhdh", "shahid", "ma-anwauha", "imala", "basriyyun-kufiyyun"],
+  "books": ["qatr", "kafiya", "alfiyya"]
 }

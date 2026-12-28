@@ -1,36 +1,153 @@
 {
   "slug": "fihi-nazar",
-  "name": "'There is a question in it' (wa-fīhi naẓar)",
+  "name": "“There is a question in it” (fīhi naẓar)",
   "arabic": "وَفِيهِ نَظَرٌ",
   "transliteration": "wa-fīhi naẓar",
   "alsoKnownAs": [
     "fihi nazar",
     "fīhi naẓar",
+    "wa fihi nazar",
     "nazar",
     "naẓar",
     "taammal",
-    "taʾammal"
+    "taʾammal",
+    "fa-taʾammal",
+    "tadabbar",
+    "maḥall taʾammul",
+    "open to question"
   ],
   "category": "jargon",
-  "definition": "The commentator's polite way of saying that a view just quoted is open to objection, usually followed by the objection or left for the reader to find.",
+  "definition": "A commentator's polite way of doubting the view just quoted. The reason may follow, or the reader is left to find it.",
+  "facts": {
+    "english": "“This is open to question”"
+  },
   "body": [
-    "Commentaries and glosses have a small vocabulary of judgement that a reader must know. Wa-fīhi naẓar, 'there is a question in it', signals doubt; taʾammal, 'reflect', or fa-tadabbar, 'think it over', points to a difficulty the author does not spell out; wa-huwa ḍaʿīf, 'it is weak', and wa-huwa wahm, 'it is a slip', are sharper. A gloss may add 'its point is that…' (wajhuhu) to explain why a doubt was raised at all.",
-    "In the madrasa these words are part of reading: a student who passes over a fīhi naẓar has not yet read the line."
+    "Naẓar is “looking, consideration”. Fīhi naẓar, “there is something in it to look at”, comes right after a view and puts a question mark behind it. It is not a refutation. The author reports the view, lets it stand, and warns you not to lean on it.",
+    "Hidāyat al-naḥw lists the meanings of the particle li-. After a verb of saying, it reports, li- may mean “about”, as in “and those who disbelieve say of those who believe” (al-Aḥqāf 46:11). Then come two words, وَفِيهِ نَظَرٌ (wa-fīhi naẓarun), and the book goes on. What troubles it is not said.",
+    "Jāmī mostly gives the reason. In “Zayd the learned and the intelligent came to me”, Ibn al-Ḥājib calls the last word still an attribute, not really coordinated. “Some have said that this is open to question, because …”: the “and” there joins, as it joins everywhere. From “because” (li-anna) on, you are reading the objection.",
+    "The doubt has degrees, and each has its own words; the most common stand below. In glosses you also meet taʾammal, “reflect”, and fa-tadabbar, “think it over”: there is more in the line than it says. In the madrasa these words are part of the reading. A student who passes over a fīhi naẓar has not yet read the line."
+  ],
+  "recognise": [
+    "Ask what “it” points to: the whole view, or only the proof brought for it.",
+    "Read on. If li-anna or fa-inna follows, the next words are the objection.",
+    "If nothing follows, look for the weak spot yourself: try the view on another example, or open the next commentary.",
+    "Do not strike the view out. Write the doubt beside it."
+  ],
+  "kinds": [
+    {
+      "name": "“This calls for reflection”",
+      "arabic": "وَهَذَا مَحَلُّ تَأَمُّلٍ",
+      "text": "Jāmī's form. He then argues for the other view."
+    },
+    {
+      "name": "“Against it is that …”",
+      "arabic": "وَفِيهِ أَنَّهُ",
+      "text": "The objection itself follows at once, without a verdict."
+    },
+    {
+      "name": "“It is not hidden from you that …”",
+      "arabic": "وَلَا يَخْفَى عَلَيْكَ أَنَّ",
+      "text": "The author takes the flaw to be plain, and corrects it."
+    },
+    {
+      "name": "“Weak”",
+      "arabic": "ضَعِيفٌ",
+      "text": "Of a form: heard, but from few and against the common way. Of a view or a proof: little holds it up.",
+      "example": "وَوَجَدَ يَجُدُ ضَعِيفٌ"
+    },
+    {
+      "name": "“A slip”",
+      "arabic": "وَهَمٌ",
+      "text": "Someone was mistaken. So al-Shāfiya says of a list with letters missing."
+    },
+    {
+      "name": "“Strained and forced”",
+      "arabic": "تَكَلُّفٌ وَتَعَسُّفٌ",
+      "text": "Hard words. Jāmī says them of three readings that explain a verse away, kāffatan li-l-nās (Sabaʾ 34:28).",
+      "example": "وَالْكُلُّ تَكَلُّفٌ وَتَعَسُّفٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "وَفِيهِ نَظَرٌ",
-      "text": "'And there is a question in it': the view just quoted is doubted."
+      "text": "“And in this there is room for consideration.” The book doubts that li- means “about” in the verse it has just quoted.",
+      "source": "Hidāyat al-naḥw"
     },
     {
-      "arabic": "فَتَأَمَّلْ",
-      "text": "'So reflect': there is more in the line than it says."
+      "arabic": "وَهَذَا مَحَلُّ تَأَمُّلٍ؛ فَإِنَّ الْفِعْلَ لَا يَطْلُبُ الْمَفْعُولَ فِيهِ إِلَّا بَعْدَ تَمَامِ مَعْنَاهُ",
+      "text": "“This calls for reflection, for the verb looks for its place only after its sense is complete.” Al-Kāfiya takes “the house” in “I entered the house” as the place of the act. Jāmī doubts it: without the house there is no entering, so it looks like the object.",
+      "source": "Sharḥ Jāmī"
+    },
+    {
+      "arabic": "وَقَالَ بَعْضُهُمْ فِيهِ نَظَرٌ؛ لِأَنَّ الْحَرْفَ الْمُتَوَسِّطَ بَيْنَهُمَا عَاطِفَةٌ فِي الصِّفَاتِ",
+      "text": "“Some have said that this is open to question, because the particle that stands between them does join in attributes.” The view, the doubt and the reason, in that order.",
+      "source": "Sharḥ Jāmī"
+    },
+    {
+      "arabic": "وَفِي تَقْدِيمِ أَغْلَبِهِمَا عَلَيْهَا نَظَرٌ",
+      "text": "“Whether the more frequent of the two should be put before it is open to question.” Here the point in doubt is named: it stands between fī and naẓar.",
+      "source": "al-Shāfiya"
     }
+  ],
+  "compare": [
+    {
+      "slug": "khilaf",
+      "text": "Fīhi khilāf, “there is disagreement on it”, reports that others hold another view. Fīhi naẓar is a doubt about the view itself, and no other view need be named."
+    },
+    {
+      "slug": "ala-al-asahh",
+      "text": "“On the more correct view” takes a side. “There is a question in it” leaves you with the view and a warning."
+    }
+  ],
+  "passages": [
+    {
+      "book": "hidaya",
+      "lesson": 59,
+      "text": 0
+    },
+    {
+      "book": "jami",
+      "lesson": 76,
+      "text": 1
+    },
+    {
+      "book": "jami",
+      "lesson": 76,
+      "text": 2
+    }
+  ],
+  "lessons": [
+    {
+      "book": "hidaya",
+      "lesson": 59
+    },
+    {
+      "book": "shafiya",
+      "lesson": 132
+    },
+    {
+      "book": "jami",
+      "lesson": 76
+    },
+    {
+      "book": "jami",
+      "lesson": 120
+    }
+  ],
+  "quiz": [
+    "hidaya-59-2",
+    "jami-76-4",
+    "jami-76-5",
+    "jami-120-7"
   ],
   "related": [
     "ala-al-asahh",
     "fa-in-qila",
+    "khilaf",
+    "hadd",
     "matn-sharh-hashiya"
   ],
-  "books": []
+  "books": [
+    "shafiya"
+  ]
 }

@@ -3,35 +3,124 @@
   "name": "The substitute (badal)",
   "arabic": "الْبَدَلُ",
   "transliteration": "al-badal",
-  "alsoKnownAs": [
-    "badal",
-    "apposition",
-    "substitute"
-  ],
+  "alsoKnownAs": ["badal", "badl", "substitute", "apposition", "appositive", "permutative", "mubdal minhu", "badal al-kull", "badal al-baʿḍ", "badal al-ishtimāl", "badal al-ghalaṭ"],
   "category": "followers",
-  "definition": "A follower that stands in for the word before it and is the one really meant, taking all of its iʿrāb.",
+  "definition": "A word put after another to name what is really meant, in the same case: jāʾanī Zaydun akhūka, “Zayd, your brother, came to me”.",
+  "facts": {
+    "english": "Apposition, substitute",
+    "state": "That of the word it stands in for",
+    "asks": "Who or what exactly?"
+  },
   "body": [
-    "Four kinds: the thing for the thing (jāʾanī zaydun akhūka, Zayd, your brother), the part for the whole (akaltu al-raghīfa thuluthahu, the loaf, a third of it), inclusion (nafaʿanī zaydun ʿilmuhu, Zayd, his knowledge), and the slip (raʾaytu zaydan al-farasa: you meant to say 'the horse' and said 'Zayd' by mistake).",
-    "In the part and inclusion kinds the substitute carries a pronoun that goes back to the first word (-hu)."
+    "In جَاءَنِي زَيْدٌ أَخُوكَ (jāʾanī Zaydun akhūka), “Zayd, your brother, came to me”, the speaker wants to say that your brother came. “Zayd” only prepares for it. Akhūka is the badal; the word before it is the mubdal minhu, “the one it stands in for”.",
+    "It is a follower (tābiʿ): it takes the case of the first word, here rafʿ. No particle stands between them, as one does in ʿaṭf, “Zayd and your brother”. In the other followers the first word is what is meant, or both are; in the badal it is the second.",
+    "The second may be the same thing as the first, a part of it, or something that belongs to it. A part and a belonging need a pronoun that goes back to the first word, spoken or understood: ثُلُثَهُ (thuluthahu), “a third of it”; عِلْمُهُ (ʿilmuhu), “his knowledge”. A fourth kind puts right a slip of the tongue. Al-Ājurrūmiyya and al-Kāfiya stop at these four; Qaṭr al-nadā counts six.",
+    "The two need not agree in definiteness. But an indefinite badal of a definite noun is described, or it would say less than the word before it: بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ (bi-l-nāṣiyati nāṣiyatin kādhibatin), “by the forelock, a lying forelock” (al-ʿAlaq 96:15-16). And as a rule no noun is a badal of the whole for “I” or “you”, which are clear already. For “him” it is: ضَرَبْتُهُ زَيْدًا (ḍarabtuhu Zaydan), “I hit him, Zayd”."
+  ],
+  "recognise": [
+    "Two words follow each other in the same case, with no particle between them.",
+    "Put the second in the place of the first. If the sentence then says what the speaker is after, it is a badal.",
+    "Ask how the two are related: the same thing, a part, a belonging, or a mistake put right. A part and a belonging have a pronoun: raʾsahu, “his head”."
+  ],
+  "kinds": [
+    {
+      "name": "The whole for the whole",
+      "arabic": "بَدَلُ الْكُلِّ مِنَ الْكُلِّ",
+      "text": "Both words name the same person or thing. Ibn Mālik calls it “the one that matches”.",
+      "example": "جَاءَنِي زَيْدٌ أَخُوكَ"
+    },
+    {
+      "name": "The part for the whole",
+      "arabic": "بَدَلُ الْبَعْضِ مِنَ الْكُلِّ",
+      "text": "The second is a part of the first: “I hit Zayd, his head”.",
+      "example": "ضَرَبْتُ زَيْدًا رَأْسَهُ"
+    },
+    {
+      "name": "Inclusion",
+      "arabic": "بَدَلُ الِاشْتِمَالِ",
+      "text": "The second is no part of the first but belongs to it, and one waits to hear it: “Zayd was robbed, his garment”.",
+      "example": "سُلِبَ زَيْدٌ ثَوْبُهُ"
+    },
+    {
+      "name": "The mistake",
+      "arabic": "بَدَلُ الْغَلَطِ",
+      "text": "The first word was a slip: “I saw Zayd, the horse”. Careful speech puts bal, “no, rather”, between.",
+      "example": "رَأَيْتُ زَيْدًا الْفَرَسَ"
+    },
+    {
+      "name": "Turning away, and forgetting",
+      "arabic": "بَدَلُ الْإِضْرَابِ",
+      "text": "“A dirham, a dinar”: the speaker meant the first and then turned to better (iḍrāb), or saw that he was wrong (nisyān).",
+      "example": "تَصَدَّقْتُ بِدِرْهَمٍ دِينَارٍ"
+    },
+    {
+      "name": "A verb for a verb",
+      "arabic": "يُبْدَلُ الْفِعْلُ مِنَ الْفِعْلِ",
+      "text": "It takes the mood of the first, here jazm: “he will meet the penalty: the punishment will be doubled for him” (al-Furqān 25:68-69).",
+      "example": "يَلْقَ أَثَامًا يُضَاعَفْ لَهُ الْعَذَابُ"
+    }
   ],
   "examples": [
     {
       "arabic": "جَاءَنِي زَيْدٌ أَخُوكَ",
-      "text": "Zayd, your brother, came to me."
+      "text": "Zayd, your brother, came to me.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "جَاءَنِي", "role": "past verb, fixed on fatḥa; the yāʾ, “me”, is its object" },
+        { "word": "زَيْدٌ", "role": "doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "أَخُوكَ", "role": "badal of the whole for Zayd, in rafʿ with wāw, being one of the five nouns; muḍāf to the kāf" }
+      ]
     },
     {
       "arabic": "أَكَلْتُ الرَّغِيفَ ثُلُثَهُ",
-      "text": "I ate the loaf, a third of it (al-Ājurrūmiyya)."
+      "text": "I ate the loaf, a third of it.",
+      "source": "al-Ājurrūmiyya"
+    },
+    {
+      "arabic": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+      "text": "Guide us on the straight path, the path of those whom You have blessed.",
+      "source": "al-Fātiḥa 1:6-7"
+    },
+    {
+      "arabic": "يَسْأَلُونَكَ عَنِ الشَّهْرِ الْحَرَامِ قِتَالٍ فِيهِ",
+      "text": "They ask you about the sacred month, about fighting in it.",
+      "source": "al-Baqara 2:217",
+      "irab": [
+        { "word": "يَسْأَلُونَكَ", "role": "muḍāriʿ in rafʿ by keeping its nūn; the wāw is its doer, the kāf its object" },
+        { "word": "عَنِ الشَّهْرِ", "role": "particle of jarr and its noun, in jarr with kasra" },
+        { "word": "الْحَرَامِ", "role": "naʿt of the month, in jarr with kasra" },
+        { "word": "قِتَالٍ", "role": "badal of inclusion for the month, in jarr with kasra" },
+        { "word": "فِيهِ", "role": "particle of jarr and its pronoun, which goes back to the month; attached to qitāl" }
+      ]
     }
   ],
-  "related": [
-    "naat",
-    "atf",
-    "tawkid"
+  "compare": [
+    {
+      "slug": "atf-bayan",
+      "text": "“Abū Ḥafṣ ʿUmar” can be read both ways. If the speaker is after the second word, it is a badal; if the second only explains the first, an ʿaṭf al-bayān. That one always names the same thing as the first word, never a part of it."
+    },
+    {
+      "slug": "naat",
+      "text": "A naʿt names a quality, a badal a thing. زَيْدٌ الْعَاقِلُ (Zaydun al-ʿāqilu), “sensible Zayd”, has a naʿt; زَيْدٌ أَخُوكَ (Zaydun akhūka), “Zayd, your brother”, a badal. The naʿt must agree in definiteness, the badal need not."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 23, "text": 0 },
+    { "book": "ajurrumiyya", "lesson": 23, "text": 1 },
+    { "book": "kafiya", "lesson": 116, "text": 1 },
+    { "book": "kafiya", "lesson": 117, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 23 },
+    { "book": "hidaya", "lesson": 29 },
+    { "book": "izhar", "lesson": 43 },
+    { "book": "qatr", "lesson": 44 },
+    { "book": "kafiya", "lesson": 116 },
+    { "book": "kafiya", "lesson": 117 },
+    { "book": "jami", "lesson": 125 },
+    { "book": "alfiyya", "lesson": 157 }
+  ],
+  "quiz": ["ajurrumiyya-23-4", "ajurrumiyya-23-2", "ajurrumiyya-23-7", "kafiya-116-3", "hidaya-29-5"],
+  "related": ["atf-bayan", "naat", "atf", "tawkid", "asma-khamsa"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

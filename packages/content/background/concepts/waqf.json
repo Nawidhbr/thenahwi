@@ -1,0 +1,203 @@
+{
+  "slug": "waqf",
+  "name": "The pause (waqf)",
+  "arabic": "الْوَقْفُ",
+  "transliteration": "al-waqf",
+  "alsoKnownAs": [
+    "waqf",
+    "wakf",
+    "al-waqf",
+    "pausal form",
+    "pause in Arabic",
+    "stopping on a word",
+    "iskān",
+    "rawm",
+    "ishmām",
+    "hāʾ al-sakt",
+    "waqf and wasl"
+  ],
+  "category": "sound",
+  "definition": "Stopping on a word, and how its end is then said: the last vowel goes, so that raḥmatun becomes raḥmah and Zaydun becomes Zayd.",
+  "facts": {
+    "english": "Pause, pausal form",
+    "state": "The last letter has sukūn",
+    "opposite": "الْوَصْلُ (al-waṣl), going on without a stop"
+  },
+  "body": [
+    "Arabic begins a word with a vowelled letter and stops on a letter without a vowel. Whoever stops after قَامَ زَيْدٌ (qāma Zaydun), “Zayd stood”, says Zayd, not Zaydun. Al-Shāfiya defines the pause as cutting the word off from what follows it. The case is still there: the grammarians say that it is assumed (taqdīrī).",
+    "Most endings lose their vowel, and their tanwīn with it. Three kinds of ending do more. A tanwīn after fatḥa becomes an alif: رَأَيْتُ زَيْدًا (raʾaytu Zaydan) is said raʾaytu Zaydā. The tāʾ of the feminine in a noun becomes a hāʾ: raḥmatun, raḥmah; but the tāʾ of a verb stays, and so does that of the sound feminine plural. And a noun such as qāḍin, “a judge”, is best said qāḍ in rafʿ and jarr, while al-qāḍī keeps its yāʾ.",
+    "Sometimes a letter is added so that a vowel is not lost: the hāʾ of silence (hāʾ al-sakt), as in qih, “guard!”, a verb of which only one letter is left.",
+    "The pause also explains the spelling. A word is written as it sounds when one begins with it and stops on it. Hence the alif of Zaydan, the hāʾ with two dots of raḥma, and the alif of أَنَا (anā), “I”, which is said short when one goes on."
+  ],
+  "recognise": [
+    "Does the voice stop here, at the end of a sentence or a verse? Then say the pausal form.",
+    "Look at the last letter. An alif with tanwīn: say ā. A tāʾ with two dots on a hāʾ: say h.",
+    "Any other ending: leave out the vowel and the tanwīn, and say the last letter with sukūn.",
+    "When you parse the word, give it the case it would have if you went on. The sukūn of the pause is no sign of jazm."
+  ],
+  "kinds": [
+    {
+      "name": "Sukūn",
+      "arabic": "الْإِسْكَانُ",
+      "text": "The vowel is dropped and nothing is added. The first and best way, for every vowel.",
+      "example": "بَكْرْ"
+    },
+    {
+      "name": "A faint vowel",
+      "arabic": "الرَّوْمُ",
+      "text": "The vowel is whispered, so that one who is near can hear which it was. Rare with fatḥa."
+    },
+    {
+      "name": "Rounded lips",
+      "arabic": "الْإِشْمَامُ",
+      "text": "After the sukūn the lips are rounded without a sound. Only for ḍamma, and only the eye notices it."
+    },
+    {
+      "name": "Alif for tanwīn",
+      "arabic": "إِبْدَالُ الْأَلِفِ",
+      "text": "After a fatḥa: “I hit Zayd”.",
+      "example": "ضَرَبْتُ زَيْدَا"
+    },
+    {
+      "name": "Hāʾ for the tāʾ",
+      "arabic": "إِبْدَالُ تَاءِ التَّأْنِيثِ",
+      "text": "In a feminine noun: “mercy”.",
+      "example": "رَحْمَهْ"
+    },
+    {
+      "name": "The hāʾ of silence",
+      "arabic": "هَاءُ السَّكْتِ",
+      "text": "Added to keep a vowel. Required where one letter is left, elsewhere allowed.",
+      "example": "قِهْ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "رَأَيْتُ زَيْدًا",
+      "text": "I saw Zayd. In the pause: raʾaytu Zaydā.",
+      "source": "Qaṭr al-nadā",
+      "irab": [
+        {
+          "word": "رَأَيْتُ",
+          "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ"
+        },
+        {
+          "word": "زَيْدًا",
+          "role": "direct object, in naṣb with fatḥa; in the pause the tanwīn becomes an alif, so the naṣb can still be heard"
+        }
+      ]
+    },
+    {
+      "arabic": "وَلِكُلِّ قَوْمٍ هَادٍ",
+      "text": "And for every people there is a guide. In the pause: hād. Ibn Kathīr stops on it with the yāʾ, hādī.",
+      "source": "al-Raʿd 13:7",
+      "irab": [
+        {
+          "word": "وَلِكُلِّ",
+          "role": "the wāw joins; the lām is a particle of jarr with its noun, in jarr with kasra: the predicate (khabar), put first; kull is muḍāf"
+        },
+        {
+          "word": "قَوْمٍ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        },
+        {
+          "word": "هَادٍ",
+          "role": "subject (mubtadaʾ), put after its predicate (khabar), in rafʿ, with a ḍamma assumed on the yāʾ that was dropped"
+        }
+      ]
+    },
+    {
+      "arabic": "فَبِهُدَاهُمُ اقْتَدِهْ",
+      "text": "So follow their guidance.",
+      "source": "al-Anʿām 6:90",
+      "irab": [
+        {
+          "word": "فَبِهُدَاهُمُ",
+          "role": "the fāʾ joins; particle of jarr and its noun, in jarr with a kasra assumed on the alif; hum is muḍāf ilayhi, in the place of jarr"
+        },
+        {
+          "word": "اقْتَدِهْ",
+          "role": "imperative, fixed on the dropping of its weak last letter; its doer is hidden: “you”; the hāʾ is the hāʾ of silence, which keeps the kasra of the dāl"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "jazm",
+      "text": "Both end a word in sukūn. Jazm is brought by a governor and stays when one goes on: lam yaḍrib. The sukūn of the pause is brought by the stop alone and is gone as soon as one goes on."
+    },
+    {
+      "slug": "hamzat-al-wasl",
+      "text": "The pause belongs to the end of a word, the joining hamza to its beginning. That hamza is said when one begins with the word and dropped when one goes on to it, as in ibn, “son”."
+    }
+  ],
+  "passages": [
+    {
+      "book": "qatr",
+      "lesson": 48,
+      "text": 0
+    },
+    {
+      "book": "qatr",
+      "lesson": 48,
+      "text": 1
+    },
+    {
+      "book": "shafiya",
+      "lesson": 108,
+      "text": 0
+    },
+    {
+      "book": "shafiya",
+      "lesson": 202,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "qatr",
+      "lesson": 48
+    },
+    {
+      "book": "izhar",
+      "lesson": 49
+    },
+    {
+      "book": "shafiya",
+      "lesson": 108
+    },
+    {
+      "book": "shafiya",
+      "lesson": 109
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 239
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 241
+    }
+  ],
+  "quiz": [
+    "qatr-48-1",
+    "qatr-48-4",
+    "shafiya-110-2",
+    "shafiya-203-1",
+    "shafiya-108-4"
+  ],
+  "related": [
+    "harakat",
+    "tanwin",
+    "jazm",
+    "hamzat-al-wasl",
+    "irab-taqdiri",
+    "maqsur-mamdud-manqus"
+  ],
+  "books": [
+    "qatr",
+    "shafiya",
+    "alfiyya"
+  ]
+}

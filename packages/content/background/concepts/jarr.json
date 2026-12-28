@@ -1,0 +1,107 @@
+{
+  "slug": "jarr",
+  "name": "The genitive (jarr)",
+  "arabic": "الْجَرُّ",
+  "transliteration": "al-jarr",
+  "alsoKnownAs": ["jar", "jarr", "majrur", "majroor", "majrūr", "genitive", "genitive case", "khafd", "kasra"],
+  "category": "irab",
+  "definition": "The case of a noun after a particle such as bi- or min, and of the second noun of an iḍāfa. Its basic sign is -i: bi-Zaydin, “by Zayd”.",
+  "facts": {
+    "english": "Genitive",
+    "state": "Of nouns only",
+    "asks": "Whose? By what? From where?"
+  },
+  "body": [
+    "In مَرَرْتُ بِزَيْدٍ (marartu bi-Zaydin), “I passed by Zayd”, the little word bi- puts Zayd in jarr, and he ends in -in. A noun in this state is majrūr, and the word that gives it is called جَارٌّ (jārr), with a long a. Only nouns have jarr. A verb never does: it has jazm instead.",
+    "A noun comes into jarr in one of three ways. A particle of jarr stands before it, such as min (“from”), ilā (“to”), ʿalā (“on”), fī (“in”), bi- (“by, with”) or li- (“for”). Or it is the second noun of an iḍāfa: in غُلَامُ زَيْدٍ (ghulāmu Zaydin), “Zayd's servant”, Zayd is always in jarr. Or it follows a noun in jarr, as its adjective does.",
+    "Ibn al-Ḥājib brings the first two under one head: jarr is the mark of iḍāfa. A noun is in jarr when something is related to it by a particle of jarr, said or understood. Behind ghulāmu Zaydin stands ghulāmun li-Zaydin, “a servant belonging to Zayd”.",
+    "In an iḍāfa only the second noun has jarr from it. The first takes the state of its own role, so it can be ghulāmu, ghulāma or ghulāmi. Al-Ājurrūmiyya calls this whole state khafḍ; most later books say jarr."
+  ],
+  "recognise": [
+    "Make sure the word is a noun.",
+    "Look just before it for a particle of jarr. The short ones, bi-, li- and ka-, are written on to the noun.",
+    "No particle? Look at the noun before it. If that has lost its tanwīn or its final nūn and has no al-, the two are an iḍāfa.",
+    "Neither? See whether it describes a noun in jarr, or is joined to one by “and”.",
+    "Do not wait for an -i. In abīka, al-Zaydayni and Aḥmada the jarr has another sign."
+  ],
+  "kinds": [
+    {
+      "name": "The kasra",
+      "arabic": "الْكَسْرَةُ",
+      "text": "The basic sign: in the singular and the broken plural that are fully declined, and in the sound feminine plural.",
+      "example": "مَرَرْتُ بِزَيْدٍ"
+    },
+    {
+      "name": "The yāʾ",
+      "arabic": "الْيَاءُ",
+      "text": "In the five nouns, the dual and the sound masculine plural: “I passed by your father”.",
+      "example": "مَرَرْتُ بِأَبِيكَ"
+    },
+    {
+      "name": "The fatḥa",
+      "arabic": "الْفَتْحَةُ",
+      "text": "In the diptote, a noun that takes no tanwīn: “I passed by Aḥmad”.",
+      "example": "مَرَرْتُ بِأَحْمَدَ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "مَرَرْتُ بِأَبِيكَ",
+      "text": "I passed by your father.",
+      "irab": [
+        { "word": "مَرَرْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ" },
+        { "word": "بِأَبِيكَ", "role": "the particle bi- and its noun, in jarr with the yāʾ, as one of the five nouns; the kāf is muḍāf ilayhi, in the place of jarr" }
+      ]
+    },
+    {
+      "arabic": "ذَنْبُ الْعَبْدِ يُسَوِّدُ قَلْبَهُ",
+      "text": "The servant's sin blackens his heart.",
+      "source": "al-ʿAwāmil",
+      "irab": [
+        { "word": "ذَنْبُ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma; it is muḍāf" },
+        { "word": "الْعَبْدِ", "role": "muḍāf ilayhi, in jarr with kasra" },
+        { "word": "يُسَوِّدُ", "role": "muḍāriʿ (present verb) in rafʿ with ḍamma; its doer is hidden: “it”. The sentence is the predicate (khabar)" },
+        { "word": "قَلْبَهُ", "role": "direct object, in naṣb with fatḥa; the hāʾ is in the place of jarr" }
+      ]
+    },
+    {
+      "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "text": "Praise belongs to God, the Lord of the worlds: the three ways into jarr in one verse.",
+      "source": "al-Fātiḥa 1:2",
+      "irab": [
+        { "word": "الْحَمْدُ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma" },
+        { "word": "لِلَّهِ", "role": "li- and its noun, in jarr with kasra; the phrase is the predicate (khabar)" },
+        { "word": "رَبِّ", "role": "adjective (naʿt) of the name of God, in jarr with kasra because that is in jarr; others call it a badal. It is muḍāf" },
+        { "word": "الْعَالَمِينَ", "role": "muḍāf ilayhi, in jarr with the yāʾ, as it is declined like the sound masculine plural" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "nasb",
+      "text": "Three kinds of word have one form for both: the dual, the sound plurals and the diptote. رَأَيْتُ أَحْمَدَ (raʾaytu Aḥmada) is “I saw Aḥmad”, naṣb; مَرَرْتُ بِأَحْمَدَ (marartu bi-Aḥmada) is “I passed by Aḥmad”, jarr. Only the word before tells them apart."
+    },
+    {
+      "slug": "huruf-al-jarr",
+      "text": "Jarr is the state; the particles of jarr are one of the things that bring it about. In ghulāmu Zaydin there is jarr without any particle."
+    }
+  ],
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 6, "text": 0 },
+    { "book": "ajurrumiyya", "lesson": 35, "text": 0 },
+    { "book": "kafiya", "lesson": 95, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 6 },
+    { "book": "ajurrumiyya", "lesson": 35 },
+    { "book": "awamil", "lesson": 12 },
+    { "book": "hidaya", "lesson": 24 },
+    { "book": "qatr", "lesson": 37 },
+    { "book": "kafiya", "lesson": 95 },
+    { "book": "jami", "lesson": 105 },
+    { "book": "alfiyya", "lesson": 15 }
+  ],
+  "quiz": ["ajurrumiyya-35-1", "ajurrumiyya-35-2", "ajurrumiyya-6-2", "ajurrumiyya-6-1", "kafiya-95-3"],
+  "related": ["huruf-al-jarr", "idafa", "khafd", "ghayr-munsarif", "nasb", "raf"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+}

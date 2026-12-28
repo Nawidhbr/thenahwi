@@ -1,0 +1,121 @@
+{
+  "slug": "irab-taqdiri",
+  "name": "The assumed ending (iʿrāb taqdīrī)",
+  "arabic": "الْإِعْرَابُ التَّقْدِيرِيُّ",
+  "transliteration": "al-iʿrāb al-taqdīrī",
+  "alsoKnownAs": ["irab taqdiri", "i'rab taqdiri", "muqaddar", "implied iʿrāb", "virtual inflection", "implicit case ending", "estimated iʿrāb", "taʿadhdhur", "istithqāl"],
+  "category": "irab",
+  "definition": "An ending that is there by the rule but cannot be heard: in jāʾa al-fatā, “the young man came”, the last letter, an alif, carries no -u.",
+  "facts": {
+    "english": "Implied (virtual) inflection",
+    "opposite": "iʿrāb lafẓī, the ending that is heard"
+  },
+  "body": [
+    "In جَاءَ زَيْدٌ (jāʾa Zaydun), “Zayd came”, you hear the ḍamma of the doer. In جَاءَ الْفَتَى (jāʾa al-fatā), “the young man came”, you hear nothing, though he is just as much the doer. The grammarians say that he is in rafʿ with a ḍamma assumed (muqaddar) on the alif. The rule is the same; only the sound is missing.",
+    "There are two reasons. The first is that the vowel is impossible (taʿadhdhur): an alif can carry none at all. The second is that it is heavy (istithqāl). In الْقَاضِي (al-qāḍī), “the judge”, the yāʾ could carry a ḍamma or a kasra, but al-qāḍiyu is heavy on the tongue, so they are left unsaid. A fatḥa is light, and it is heard: رَأَيْتُ الْقَاضِيَ (raʾaytu al-qāḍiya), “I saw the judge”.",
+    "A noun with “my” has an assumed ending as well. In غُلَامِي (ghulāmī), “my servant”, the yāʾ wants a kasra before it, and that leaves no room for another vowel. Some said that in bi-ghulāmī the kasra is the sign of jarr. Jāmī rejects this: it was there for the yāʾ before bi- came.",
+    "Present verbs (muḍāriʿ) that end in a weak letter follow the same reasons. Their jazm is never assumed, for in jazm the letter itself drops."
+  ],
+  "recognise": [
+    "Put Zayd in the place of the word. If he would change and the word does not, look at its last letter.",
+    "An alif: every vowel is assumed.",
+    "A yāʾ after a kasra: ḍamma and kasra are assumed, fatḥa is heard.",
+    "“My” at the end of a noun: every vowel is assumed.",
+    "Make sure that it is not a word with a fixed ending, such as “this” or “who”. Such a word has a place in the sentence, not an assumed vowel."
+  ],
+  "kinds": [
+    {
+      "name": "A noun that ends in alif",
+      "arabic": "الْمَقْصُورُ",
+      "text": "All three states are assumed. Without al- it is fatan, and the alif falls in speech.",
+      "example": "جَاءَ الْفَتَى"
+    },
+    {
+      "name": "A noun that ends in yāʾ",
+      "arabic": "الْمَنْقُوصُ",
+      "text": "Rafʿ and jarr are assumed, naṣb is heard.",
+      "example": "رَأَيْتُ الْقَاضِيَ"
+    },
+    {
+      "name": "A noun with “my”",
+      "arabic": "الْمُضَافُ إِلَى يَاءِ الْمُتَكَلِّمِ",
+      "text": "All three are assumed. In a sound masculine plural, muslimiyya, “my Muslims”, only the rafʿ is.",
+      "example": "جَاءَ غُلَامِي"
+    },
+    {
+      "name": "A verb that ends in alif",
+      "arabic": "الْمُعْتَلُّ بِالْأَلِفِ",
+      "text": "Rafʿ and naṣb are assumed: “he will not fear”.",
+      "example": "لَنْ يَخْشَى"
+    },
+    {
+      "name": "A verb that ends in wāw or yāʾ",
+      "arabic": "الْمُعْتَلُّ بِالْوَاوِ وَالْيَاءِ",
+      "text": "Only the rafʿ is assumed; the naṣb is heard: “he will not throw”.",
+      "example": "لَنْ يَرْمِيَ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "جَاءَ الْفَتَى",
+      "text": "The young man came.",
+      "irab": [
+        { "word": "جَاءَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "الْفَتَى", "role": "its doer (fāʿil), in rafʿ with a ḍamma assumed on the alif" }
+      ]
+    },
+    {
+      "arabic": "إِنَّ الْقَاضِيَ لَنْ يَقْضِيَ وَلَنْ يَدْعُوَ",
+      "text": "The judge will not judge and will not call: here every fatḥa is heard.",
+      "source": "Qaṭr al-nadā",
+      "irab": [
+        { "word": "إِنَّ", "role": "particle that gives naṣb to its noun" },
+        { "word": "الْقَاضِيَ", "role": "the noun of inna, in naṣb with a fatḥa heard on the yāʾ" },
+        { "word": "لَنْ", "role": "particle that gives naṣb to the verb" },
+        { "word": "يَقْضِيَ", "role": "muḍāriʿ in naṣb with a fatḥa heard on the yāʾ" },
+        { "word": "وَلَنْ", "role": "the wāw joins; lan again" },
+        { "word": "يَدْعُوَ", "role": "muḍāriʿ in naṣb with a fatḥa heard on the wāw; joined to the verb before it, which with its lan is the predicate of inna" }
+      ]
+    },
+    {
+      "arabic": "حَتَّى يَرْجِعَ إِلَيْنَا مُوسَى",
+      "text": "Until Moses returns to us.",
+      "source": "Ṭā Hā 20:91",
+      "irab": [
+        { "word": "حَتَّى", "role": "“until”; an unspoken “that” (an) after it gives naṣb" },
+        { "word": "يَرْجِعَ", "role": "muḍāriʿ in naṣb with fatḥa" },
+        { "word": "إِلَيْنَا", "role": "particle of jarr with a pronoun, in the place of jarr; attached to the verb" },
+        { "word": "مُوسَى", "role": "its doer (fāʿil), in rafʿ with a ḍamma assumed on the alif" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "mahall",
+      "text": "Both are said of a word that does not change. Al-fatā could change, but its last letter prevents it: its vowel is assumed. هَؤُلَاءِ (hāʾulāʾi), “these”, belongs to the words that never change: no vowel is assumed, and we say only that it is “in the place of” rafʿ."
+    },
+    {
+      "slug": "taqdir",
+      "text": "Taqdīr is the wider word: assuming anything that is not said, a pronoun or a whole verb too. The assumed ending is one use of it."
+    }
+  ],
+  "passages": [
+    { "book": "qatr", "lesson": 7, "text": 1 },
+    { "book": "hidaya", "lesson": 6, "text": 4 },
+    { "book": "kafiya", "lesson": 9, "text": 0 },
+    { "book": "alfiyya", "lesson": 17, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 3 },
+    { "book": "nahwmir", "lesson": 17 },
+    { "book": "hidaya", "lesson": 6 },
+    { "book": "izhar", "lesson": 48 },
+    { "book": "qatr", "lesson": 7 },
+    { "book": "kafiya", "lesson": 9 },
+    { "book": "jami", "lesson": 19 },
+    { "book": "alfiyya", "lesson": 17 }
+  ],
+  "quiz": ["ajurrumiyya-3-5", "awamil-18-4", "qatr-7-6", "qatr-7-7", "kafiya-9-4"],
+  "related": ["irab", "mahall", "taqdir", "maqsur-mamdud-manqus", "naqis", "alamat-al-irab"],
+  "books": ["qatr", "kafiya", "alfiyya", "ajurrumiyya"]
+}

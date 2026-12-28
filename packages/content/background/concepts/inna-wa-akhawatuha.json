@@ -5,34 +5,224 @@
   "transliteration": "inna wa-akhawātuhā",
   "alsoKnownAs": [
     "inna and its sisters",
+    "inna wa akhawatuha",
     "inna",
-    "particles like verbs"
+    "anna",
+    "lākinna",
+    "kaʾanna",
+    "layta",
+    "laʿalla",
+    "particles like verbs",
+    "al-ḥurūf al-mushabbaha bi-l-fiʿl",
+    "ism inna",
+    "innamā"
   ],
   "category": "governors",
-  "definition": "Particles that come upon a mubtadaʾ and its khabar, put the first in naṣb as their ism, and leave the second in rafʿ as their khabar.",
+  "definition": "Six particles, such as inna (“indeed”), that enter a nominal sentence: they put its subject in naṣb and its predicate in rafʿ.",
+  "facts": {
+    "english": "Particles: indeed, that, but, as if, if only",
+    "state": "Their ism in naṣb, their khabar in rafʿ",
+    "opposite": "Kāna and its sisters"
+  },
   "body": [
-    "They work the other way round from kāna: inna zaydan qāʾimun. Six of them: inna and anna for emphasis, lākinna for correcting what went before, kaʾanna for likening, layta for wishing, laʿalla for hoping and expecting, as al-Ājurrūmiyya gives their meanings.",
-    "A beginner's trap: the noun after inna looks like a mubtadaʾ but is manṣūb (zaydan), and the khabar keeps its rafʿ."
+    "زَيْدٌ قَائِمٌ (Zaydun qāʾimun), “Zayd is standing”, has both its words in rafʿ. Put inna before it, and it becomes إِنَّ زَيْدًا قَائِمٌ (inna Zaydan qāʾimun), “Zayd is indeed standing”. The subject is now in naṣb and is called the ism (“noun”) of inna. The predicate is in rafʿ, now by inna, and is called its khabar. Five other particles work in the same way.",
+    "The books call them the particles that resemble the verb. They have three letters or more, they end in a fatḥa like the past verb, and each has a verb's meaning: “I affirm”, “I wish”, “I hope”. But they are weaker than a verb, so the order is fixed: first the ism, then the khabar. Only an adverb, or a particle of jarr with its noun, may stand before the ism: إِنَّ إِلَيْنَا إِيَابَهُمْ (inna ilaynā iyābahum), “to Us is their return” (al-Ghāshiya 88:25).",
+    "Inna or anna? Inna leaves the sentence a sentence: it stands at the beginning, and after “he said”. Anna turns its sentence into one noun inside a larger one: عَلِمْتُ أَنَّ زَيْدًا قَائِمٌ (ʿalimtu anna Zaydan qāʾimun), “I knew that Zayd is standing”. If a verbal noun fits, “I knew of Zayd's standing”, say anna.",
+    "When مَا (mā) is joined to them, they stop governing: إِنَّمَا اللَّهُ إِلَهٌ وَاحِدٌ (innamā Allāhu ilāhun wāḥidun), “God is only one God” (al-Nisāʾ 4:171). Layta alone may still govern with it. And lākin, without the doubled nūn, does not govern."
+  ],
+  "recognise": [
+    "Look for one of the six: inna, anna, kaʾanna, lākinna, layta, laʿalla.",
+    "Check that no mā is joined to it. After innamā both words are in rafʿ, as if nothing had come in.",
+    "The word in naṣb after it is its ism. It is often a pronoun: innahu, “he indeed”.",
+    "Then find what is said of the ism: that is the khabar, in rafʿ. It may also be a sentence or a phrase.",
+    "If a phrase with a particle of jarr comes first, the ism stands after it, still in naṣb."
+  ],
+  "kinds": [
+    {
+      "name": "Inna: indeed",
+      "arabic": "إِنَّ",
+      "text": "It affirms the sentence. A lām may strengthen the khabar, as here: “Zayd is surely standing”.",
+      "example": "إِنَّ زَيْدًا لَقَائِمٌ"
+    },
+    {
+      "name": "Anna: that",
+      "arabic": "أَنَّ",
+      "text": "It affirms too, but its sentence takes the place of one noun, here a doer: “it has reached me that Zayd is standing”.",
+      "example": "بَلَغَنِي أَنَّ زَيْدًا قَائِمٌ"
+    },
+    {
+      "name": "Kaʾanna: as if",
+      "arabic": "كَأَنَّ",
+      "text": "It likens: “it is as if Zayd were a lion”.",
+      "example": "كَأَنَّ زَيْدًا أَسَدٌ"
+    },
+    {
+      "name": "Lākinna: but",
+      "arabic": "لَكِنَّ",
+      "text": "It sets right what the words before might suggest: “Zayd was absent, but Bakr is present”.",
+      "example": "غَابَ زَيْدٌ لَكِنَّ بَكْرًا حَاضِرٌ"
+    },
+    {
+      "name": "Layta: if only",
+      "arabic": "لَيْتَ",
+      "text": "It wishes, even for what cannot be: “would that youth came back”.",
+      "example": "لَيْتَ الشَّبَابَ رَاجِعٌ"
+    },
+    {
+      "name": "Laʿalla: perhaps",
+      "arabic": "لَعَلَّ",
+      "text": "It hopes or fears, only for what may be: “perhaps the Hour is near” (al-Shūrā 42:17).",
+      "example": "لَعَلَّ السَّاعَةَ قَرِيبٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "إِنَّ زَيْدًا قَائِمٌ",
-      "text": "Truly Zayd is standing (al-Ājurrūmiyya)."
+      "text": "Zayd is indeed standing.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "إِنَّ",
+          "role": "particle that affirms and resembles the verb"
+        },
+        {
+          "word": "زَيْدًا",
+          "role": "ism of inna, in naṣb with fatḥa"
+        },
+        {
+          "word": "قَائِمٌ",
+          "role": "predicate (khabar) of inna, in rafʿ with ḍamma"
+        }
+      ]
     },
     {
       "arabic": "لَيْتَ عَمْرًا شَاخِصٌ",
-      "text": "Would that ʿAmr were leaving (al-Ājurrūmiyya)."
+      "text": "If only ʿAmr were setting out.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "لَيْتَ",
+          "role": "particle of wishing, a sister of inna"
+        },
+        {
+          "word": "عَمْرًا",
+          "role": "ism of layta, in naṣb with fatḥa"
+        },
+        {
+          "word": "شَاخِصٌ",
+          "role": "predicate (khabar) of layta, in rafʿ with ḍamma"
+        }
+      ]
+    },
+    {
+      "arabic": "إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ",
+      "text": "God is forgiving, merciful: one ism with two khabars.",
+      "source": "al-Baqara 2:173",
+      "irab": [
+        {
+          "word": "إِنَّ",
+          "role": "particle that affirms"
+        },
+        {
+          "word": "اللَّهَ",
+          "role": "ism of inna, in naṣb with fatḥa"
+        },
+        {
+          "word": "غَفُورٌ",
+          "role": "predicate (khabar) of inna, in rafʿ with ḍamma"
+        },
+        {
+          "word": "رَحِيمٌ",
+          "role": "a second predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "kana-wa-akhawatuha",
+      "text": "Both enter a nominal sentence, but they work the other way round. Kāna is a verb and gives rafʿ first: كَانَ زَيْدٌ قَائِمًا (kāna Zaydun qāʾiman). Inna is a particle and gives naṣb first: إِنَّ زَيْدًا قَائِمٌ (inna Zaydan qāʾimun)."
+    },
+    {
+      "slug": "la-nafiya-lil-jins",
+      "text": "This lā also puts its ism in naṣb and its khabar in rafʿ. But it denies, it takes only an indefinite noun, and a single noun after it has no tanwīn: لَا رَجُلَ فِي الدَّارِ (lā rajula fī al-dāri), “there is no man in the house”."
+    }
+  ],
+  "passages": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 18,
+      "text": 0
+    },
+    {
+      "book": "hidaya",
+      "lesson": 61,
+      "text": 2
+    },
+    {
+      "book": "kafiya",
+      "lesson": 217,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 55,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 18
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 19
+    },
+    {
+      "book": "hidaya",
+      "lesson": 62
+    },
+    {
+      "book": "izhar",
+      "lesson": 8
+    },
+    {
+      "book": "qatr",
+      "lesson": 20
+    },
+    {
+      "book": "kafiya",
+      "lesson": 217
+    },
+    {
+      "book": "kafiya",
+      "lesson": 218
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 55
+    }
+  ],
+  "quiz": [
+    "ajurrumiyya-18-1",
+    "ajurrumiyya-18-2",
+    "ajurrumiyya-18-5",
+    "hidaya-15-2",
+    "izhar-8-4"
   ],
   "related": [
     "kana-wa-akhawatuha",
     "zanna-wa-akhawatuha",
+    "la-nafiya-lil-jins",
     "mubtada",
-    "khabar"
+    "khabar",
+    "masdar-muawwal"
   ],
   "books": [
     "ajurrumiyya",
     "qatr",
+    "kafiya",
     "alfiyya"
   ]
 }

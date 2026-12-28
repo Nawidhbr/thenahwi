@@ -1,0 +1,101 @@
+{
+  "slug": "tarkhim",
+  "name": "Shortening a called name (tarkhīm)",
+  "arabic": "التَّرْخِيمُ",
+  "transliteration": "al-tarkhīm",
+  "alsoKnownAs": ["tarkhim", "tarkhīm", "tarkheem", "shortened vocative", "apocopated vocative", "clipping a name", "munada murakhkham", "al-munādā al-murakhkham"],
+  "category": "accusatives",
+  "definition": "Dropping the end of a noun that is called, to make it light: yā Māli for yā Māliku, “O Mālik!”.",
+  "facts": {
+    "english": "Shortened (apocopated) vocative",
+    "state": "Last vowel kept, or a ḍamma"
+  },
+  "body": [
+    "يَا مَالِ (yā Māli) is a call to a man named Mālik. The last letter has been dropped for lightness. No rule of ṣarf asks for it: the speaker only wants the call to be short. The word tarkhīm means softening the voice. It belongs to the call, because the call is only the way to what one wants to say. Outside the call it is a licence of verse.",
+    "Not every noun allows it. A noun with the tāʾ of the feminine may always be shortened, whether it is a name or not: يَا فَاطِمَ (yā Fāṭima) for yā Fāṭimatu. Another noun must be a proper name of more than three letters. So يَا جَعْفَ (yā Jaʿfa) is right for Jaʿfar, but Zayd is too short. A muḍāf is not shortened. Nor is a name in a cry for help or in mourning, for there the voice is drawn out.",
+    "Mostly one letter falls. Two fall when an added long vowel stands before the last letter and is at least the fourth letter: Manṣūr becomes يَا مَنْصُ (yā Manṣu), ʿUthmān becomes يَا عُثْمَ (yā ʿUthma). Of a name made of two words the second falls: Maʿdī Karib becomes يَا مَعْدِي (yā Maʿdī)."
+  ],
+  "recognise": [
+    "Look for a call with a name that seems cut off: yā Ḥāri, yā Fāṭima.",
+    "Supply the end: a tāʾ, one letter, or a long vowel with the letter after it.",
+    "Look at the last vowel. If it fits the full name, the speaker still thinks of the missing letter. If it is a ḍamma, he treats what is left as a whole name.",
+    "Outside a call, expect a line of verse."
+  ],
+  "kinds": [
+    {
+      "name": "The way of one who waits",
+      "arabic": "لُغَةُ مَنْ يَنْتَظِرُ",
+      "text": "The last letter left keeps its own vowel, as if the rest were still to come. This is more common: from Ḥārith, yā Ḥāri.",
+      "example": "يَا حَارِ"
+    },
+    {
+      "name": "The way of one who does not wait",
+      "arabic": "لُغَةُ مَنْ لَا يَنْتَظِرُ",
+      "text": "What is left counts as a whole name and takes the ḍamma of one: yā Ḥāru. It is avoided with a word such as muslima, for yā muslimu would call a man.",
+      "example": "يَا حَارُ"
+    },
+    {
+      "name": "In verse, outside the call",
+      "arabic": "تَرْخِيمُ الضَّرُورَةِ",
+      "text": "A poet may shorten a noun that is fit to be called: ibn Māl for ibn Mālik.",
+      "example": "طَرِيفُ بْنُ مَالٍ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "يَا مَالِ",
+      "text": "O Mālik!",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "يَا", "role": "particle of calling" },
+        { "word": "مَالِ", "role": "munādā, “Mālik” with its kāf dropped; fixed on the ḍamma of that kāf, in the place of naṣb; the kasra is the lām's own vowel" }
+      ]
+    },
+    {
+      "arabic": "يَا مَنْصُ",
+      "text": "O Manṣūr!",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "يَا", "role": "particle of calling" },
+        { "word": "مَنْصُ", "role": "munādā, “Manṣūr” with its rāʾ and the wāw before it dropped; fixed on the ḍamma of that rāʾ, in the place of naṣb. Treated as a whole name it sounds the same, with the ḍamma of the call" }
+      ]
+    },
+    {
+      "arabic": "يَا حَارُ",
+      "text": "O Ḥārith! Here what is left is treated as a whole name.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "يَا", "role": "particle of calling" },
+        { "word": "حَارُ", "role": "munādā, “Ḥārith” with its thāʾ dropped, fixed on ḍamma, in the place of naṣb" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "tasghir",
+      "text": "The diminutive has a tarkhīm of its own: all added letters are dropped, and what is left is made small, Ḥumayd from Aḥmad. That is a change inside the word, in any sentence. The tarkhīm of the call cuts the end off and leaves the rest as it is."
+    },
+    {
+      "slug": "istighatha-nudba",
+      "text": "They go opposite ways. Tarkhīm shortens the name, yā Māli. A cry for help or a lament draws it out with an alif: يَا زَيْدَاهْ (yā Zaydāh)."
+    }
+  ],
+  "passages": [
+    { "book": "qatr", "lesson": 31, "text": 0 },
+    { "book": "kafiya", "lesson": 54, "text": 0 },
+    { "book": "kafiya", "lesson": 56, "text": 0 },
+    { "book": "alfiyya", "lesson": 170, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "hidaya", "lesson": 18 },
+    { "book": "qatr", "lesson": 31 },
+    { "book": "kafiya", "lesson": 54 },
+    { "book": "kafiya", "lesson": 56 },
+    { "book": "jami", "lesson": 66 },
+    { "book": "alfiyya", "lesson": 170 },
+    { "book": "alfiyya", "lesson": 171 }
+  ],
+  "quiz": ["qatr-31-1", "qatr-31-2", "qatr-31-4", "alfiyya-170-4", "kafiya-56-7"],
+  "related": ["munada", "istighatha-nudba", "alam", "tasghir", "darura", "bina"],
+  "books": ["qatr", "kafiya", "alfiyya"]
+}

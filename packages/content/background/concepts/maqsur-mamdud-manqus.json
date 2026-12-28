@@ -1,0 +1,110 @@
+{
+  "slug": "maqsur-mamdud-manqus",
+  "name": "Maqṣūr, mamdūd, manqūṣ: nouns in alif or yāʾ",
+  "arabic": "الْمَقْصُورُ وَالْمَمْدُودُ وَالْمَنْقُوصُ",
+  "transliteration": "al-maqṣūr wa-l-mamdūd wa-l-manqūṣ",
+  "alsoKnownAs": ["maqsur", "ism maqsur", "mamdud", "ism mamdood", "manqus", "ism manqoos", "alif maqsura", "alif mamduda", "shortened noun", "lengthened noun", "defective noun"],
+  "category": "noun",
+  "definition": "Nouns by their last letter: maqṣūr in alif (al-fatā), mamdūd in alif and hamza (al-kisāʾ), manqūṣ in yāʾ after kasra (al-qāḍī).",
+  "facts": {
+    "english": "Shortened, lengthened, defective noun",
+    "state": "Case assumed, heard, or heard only in naṣb"
+  },
+  "body": [
+    "Most Arabic nouns show their case on the last letter. Some end in a sound that cannot carry every vowel. الْفَتَى (al-fatā), “the youth”, ends in a bare alif: a maqṣūr, “shortened”. الْقَاضِي (al-qāḍī), “the judge”, ends in a yāʾ with a kasra before it: a manqūṣ. الْكِسَاءُ (al-kisāʾu), “the garment”, ends in an alif with a hamza after it: a mamdūd, “lengthened”.",
+    "In the maqṣūr no case is heard at all, for an alif takes no vowel: al-fatā in rafʿ, naṣb and jarr. In the manqūṣ only naṣb is heard: a fatḥa on the yāʾ is light, ḍamma and kasra are heavy and are left unsaid. One says jāʾanī al-qāḍī, but raʾaytu al-qāḍiya. In the mamdūd the hamza carries all three. A case that is not heard is called assumed (muqaddar).",
+    "Without al- the first two take tanwīn and lose their last sound: هَذَا فَتًى (hādhā fatan), هَذَا قَاضٍ (hādhā qāḍin). In naṣb the yāʾ comes back: raʾaytu qāḍiyan.",
+    "Whether a noun is maqṣūr or mamdūd goes by rule where a sound word of the same pattern exists. Muʿṭā, “given”, is like mukram, with a fatḥa before the last letter: maqṣūr. Al-iʿṭāʾ, “giving”, is like al-ikrām, with an alif before it: mamdūd. All other words are learnt from the dictionary."
+  ],
+  "recognise": [
+    "Look at the end. A bare alif, written ا or ى: maqṣūr. An alif and a hamza: mamdūd. A yāʾ after a kasra: manqūṣ.",
+    "If a quiet letter stands before the yāʾ, as in ẓaby, “gazelle”, it is no manqūṣ and takes every vowel.",
+    "With tanwīn the last letter may be gone: qāḍin is qāḍī, fatan is fatā. Put al- before it and it returns.",
+    "In parsing, name the case and say that its vowel is assumed."
+  ],
+  "kinds": [
+    {
+      "name": "Maqṣūr: in alif",
+      "arabic": "الْمَقْصُورُ",
+      "text": "In the dual the alif becomes a wāw if it came from a wāw in a word of three letters, else a yāʾ: ʿaṣawāni, “two staffs”, fatayāni, “two youths”.",
+      "example": "عَصًا وَعَصَوَانِ"
+    },
+    {
+      "name": "Mamdūd: in alif and hamza",
+      "arabic": "الْمَمْدُودُ",
+      "text": "A hamza of the root stays in the dual, a feminine one becomes a wāw. One that stands for a root letter may do either.",
+      "example": "حَمْرَاءُ وَحَمْرَاوَانِ"
+    },
+    {
+      "name": "Manqūṣ: in yāʾ after kasra",
+      "arabic": "الْمَنْقُوصُ",
+      "text": "Indefinite, in rafʿ and jarr, its yāʾ falls and the tanwīn stands in its place.",
+      "example": "مَرَرْتُ بِقَاضٍ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "جَاءَنِي الْقَاضِي",
+      "text": "The judge came to me.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "جَاءَنِي", "role": "past verb, fixed on fatḥa; the yāʾ, “me”, is its object" },
+        { "word": "الْقَاضِي", "role": "doer (fāʿil), in rafʿ with a ḍamma assumed on the yāʾ: a manqūṣ" }
+      ]
+    },
+    {
+      "arabic": "رَأَيْتُ الْقَاضِيَ",
+      "text": "I saw the judge.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "رَأَيْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer" },
+        { "word": "الْقَاضِيَ", "role": "direct object, in naṣb with a fatḥa that is heard" }
+      ]
+    },
+    {
+      "arabic": "قَالُوا سَمِعْنَا فَتًى يَذْكُرُهُمْ",
+      "text": "They said: We heard a youth speak of them.",
+      "source": "al-Anbiyāʾ 21:60",
+      "irab": [
+        { "word": "قَالُوا", "role": "past verb, fixed on ḍamma; the wāw is its doer" },
+        { "word": "سَمِعْنَا", "role": "past verb, fixed on sukūn; nā is its doer" },
+        { "word": "فَتًى", "role": "direct object, in naṣb with a fatḥa assumed on the alif that fell before the tanwīn: a maqṣūr" },
+        { "word": "يَذْكُرُهُمْ", "role": "muḍāriʿ in rafʿ with ḍamma; its doer is hidden: “he”; hum is its object; the sentence describes fatan" }
+      ]
+    },
+    {
+      "arabic": "وَالسَّمَاءَ رَفَعَهَا",
+      "text": "And the sky, He raised it: a mamdūd, with its fatḥa heard on the hamza.",
+      "source": "al-Raḥmān 55:7"
+    }
+  ],
+  "compare": [
+    {
+      "slug": "naqis",
+      "text": "The names are easily mixed up. The manqūṣ is a noun, al-qāḍī, “the judge”. The nāqiṣ is a verb whose last root letter is weak: qaḍā, “he judged”."
+    },
+    {
+      "slug": "irab-taqdiri",
+      "text": "The assumed ending is the name for a case that is not heard; maqṣūr and manqūṣ are two sorts of noun that have it. It is found elsewhere too, as in غُلَامِي (ghulāmī), “my servant”, where the kasra before the yāʾ leaves no room for the vowel."
+    }
+  ],
+  "passages": [
+    { "book": "hidaya", "lesson": 6, "text": 3 },
+    { "book": "hidaya", "lesson": 6, "text": 4 },
+    { "book": "shafiya", "lesson": 115, "text": 0 },
+    { "book": "alfiyya", "lesson": 17, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "hidaya", "lesson": 6 },
+    { "book": "nahwmir", "lesson": 17 },
+    { "book": "qatr", "lesson": 7 },
+    { "book": "kafiya", "lesson": 158 },
+    { "book": "shafiya", "lesson": 115 },
+    { "book": "alfiyya", "lesson": 17 },
+    { "book": "alfiyya", "lesson": 214 },
+    { "book": "alfiyya", "lesson": 215 }
+  ],
+  "quiz": ["qatr-7-4", "hidaya-6-6", "alfiyya-17-4", "shafiya-115-6", "kafiya-158-1"],
+  "related": ["irab-taqdiri", "muthanna", "tanwin", "naqis", "mudhakkar-muannath", "waqf"],
+  "books": ["shafiya", "qatr", "kafiya", "alfiyya"]
+}

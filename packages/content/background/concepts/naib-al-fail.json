@@ -3,35 +3,119 @@
   "name": "The deputy of the doer (nāʾib al-fāʿil)",
   "arabic": "نَائِبُ الْفَاعِلِ",
   "transliteration": "nāʾib al-fāʿil",
-  "alsoKnownAs": [
-    "naib al-fail",
-    "nāʾib al-fāʿil",
-    "al-mafʿūl alladhī lam yusamma fāʿiluh",
-    "subject of a passive verb"
-  ],
+  "alsoKnownAs": ["naib al-fail", "nāʾib al-fāʿil", "naib fail", "naaib al-faa'il", "na'ib al-fa'il", "subject of a passive verb", "passive subject", "al-mafʿūl alladhī lam yusamma fāʿiluh", "mafʿūl mā lam yusamma fāʿiluhu"],
   "category": "sentence",
-  "definition": "The marfūʿ noun after a verb in the passive, standing where the doer would stand: the one to whom the act was done.",
+  "definition": "The noun in rafʿ after a passive verb, standing where the doer would stand: “Zayd” in ḍuriba Zaydun, “Zayd was struck”.",
+  "facts": {
+    "english": "Subject of a passive verb",
+    "state": "Rafʿ, always",
+    "asks": "Who or what was it done to?",
+    "opposite": "fāʿil, the doer himself"
+  },
   "body": [
-    "When the doer is left out, the verb is put into the passive and the object takes the doer's place and its rafʿ. Al-Ājurrūmiyya calls it 'the object whose doer is not named' (al-mafʿūl alladhī lam yusamma fāʿiluh) and defines it as the marfūʿ noun whose doer is not mentioned with it.",
-    "Its verb is recognised by its vowels: in the past the first letter takes ḍamma and the one before the last kasra (ḍuriba), in the present the first letter takes ḍamma and the one before the last fatḥa (yuḍrabu). Like the doer, it is a noun you see or a pronoun."
+    "Take ضَرَبَ عَمْرٌو زَيْدًا (ḍaraba ʿAmrun Zaydan), “ʿAmr struck Zayd”, and leave ʿAmr out. The object takes his place and his case, rafʿ, and the verb changes its form: ضُرِبَ زَيْدٌ (ḍuriba Zaydun), “Zayd was struck”. Zayd is now the deputy of the doer. A doer is left out because everyone knows him, because no one knows him, out of fear or respect, or to be brief.",
+    "The new form of the verb is the sign of all this. In the past the first letter takes ḍamma and the letter before the last kasra: ḍuriba. In the present the first takes ḍamma and the letter before the last fatḥa: يُضْرَبُ (yuḍrabu), “he is struck”. Written without vowels, “Zayd struck” and “Zayd was struck” look exactly the same.",
+    "The deputy takes over everything that belongs to the doer. It is in rafʿ, it comes after its verb, and it cannot be left out. The verb stays singular before it and takes a tāʾ for a feminine: كُتِبَتِ الرِّسَالَةُ (kutibati al-risālatu), “the letter was written”.",
+    "If there is an object, it is the deputy, and all the rest stays in naṣb. A verb without an object can have a phrase, an adverb or a verbal noun as deputy, if that says something definite. Al-Kāfiya and al-Ājurrūmiyya call it by its older name, “the object whose doer is not named”. Nāʾib al-fāʿil is the name in the Alfiyya and Qaṭr al-nadā."
+  ],
+  "recognise": [
+    "Look at the vowels of the verb first: ḍamma at the start, then kasra (past) or fatḥa (present) before the last letter. That is a passive.",
+    "Take the noun in rafʿ after it. Ask “who was it done to?”, not “who did it?”.",
+    "If there is no such noun, look for a pronoun, as the -tu in ضُرِبْتُ (ḍuribtu), “I was struck”.",
+    "If there is no pronoun either, a phrase may be the deputy, as in murra bi-Zaydin, “Zayd was passed by”."
+  ],
+  "kinds": [
+    {
+      "name": "The object",
+      "arabic": "الْمَفْعُولُ بِهِ",
+      "text": "The first choice: where there is an object, the Basrans let nothing else be the deputy.",
+      "example": "ضُرِبَ زَيْدٌ"
+    },
+    {
+      "name": "A particle of jarr with its noun",
+      "arabic": "الْجَارُّ وَالْمَجْرُورُ",
+      "text": "The noun keeps its kasra and is only in the place of rafʿ. The verb stays masculine.",
+      "example": "مُرَّ بِزَيْدٍ"
+    },
+    {
+      "name": "A verbal noun",
+      "arabic": "الْمَصْدَرُ",
+      "text": "Only if a word such as an adjective narrows it: “when one blast is blown on the trumpet” (al-Ḥāqqa 69:13).",
+      "example": "فَإِذَا نُفِخَ فِي الصُّورِ نَفْخَةٌ وَاحِدَةٌ"
+    },
+    {
+      "name": "An adverb",
+      "arabic": "الظَّرْفُ",
+      "text": "Only one that can be more than an adverb: “there was sitting before the emir”. ʿInda, “with”, cannot.",
+      "example": "جُلِسَ أَمَامُ الْأَمِيرِ"
+    }
   ],
   "examples": [
     {
       "arabic": "ضُرِبَ زَيْدٌ",
-      "text": "Zayd was struck (al-Ājurrūmiyya)."
+      "text": "Zayd was struck.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "ضُرِبَ", "role": "past verb in the passive, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "the deputy of the doer, in rafʿ with ḍamma" }
+      ]
     },
     {
       "arabic": "يُكْرَمُ عَمْرٌو",
-      "text": "ʿAmr is honoured (al-Ājurrūmiyya)."
+      "text": "ʿAmr is honoured.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "يُكْرَمُ", "role": "muḍāriʿ in the passive, in rafʿ with ḍamma" },
+        { "word": "عَمْرٌو", "role": "the deputy of the doer, in rafʿ with ḍamma" }
+      ]
+    },
+    {
+      "arabic": "وَخُلِقَ الْإِنْسَانُ ضَعِيفًا",
+      "text": "And man was created weak. The doer is left out because He is known.",
+      "source": "al-Nisāʾ 4:28",
+      "irab": [
+        { "word": "وَخُلِقَ", "role": "the wāw joins; past verb in the passive, fixed on fatḥa" },
+        { "word": "الْإِنْسَانُ", "role": "the deputy of the doer, in rafʿ with ḍamma" },
+        { "word": "ضَعِيفًا", "role": "ḥāl, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "كُتِبَتِ الرِّسَالَةُ",
+      "text": "The letter was written.",
+      "source": "al-Alfiyya",
+      "irab": [
+        { "word": "كُتِبَتِ", "role": "past verb in the passive, fixed on fatḥa; the tāʾ marks the feminine, with a kasra only because the next letter has no vowel" },
+        { "word": "الرِّسَالَةُ", "role": "the deputy of the doer, in rafʿ with ḍamma" }
+      ]
     }
   ],
-  "related": [
-    "fail",
-    "maful-bih"
+  "compare": [
+    {
+      "slug": "fail",
+      "text": "Both are in rafʿ after their verb. The act comes from the fāʿil or is in him; it falls on the deputy. In ضَرَبَ زَيْدٌ (ḍaraba Zaydun) Zayd struck, in ضُرِبَ زَيْدٌ (ḍuriba Zaydun) he was struck. Al-Zamakhsharī counts the deputy as a fāʿil all the same; Ibn al-Ḥājib gives it a class of its own."
+    },
+    {
+      "slug": "maful-bih",
+      "text": "In meaning the deputy is an object still: the act falls on it. In form it is not. After an active verb Zayd is in naṣb, Zaydan; after the passive he is in rafʿ, Zaydun."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 14, "text": 0 },
+    { "book": "qatr", "lesson": 26, "text": 0 },
+    { "book": "kafiya", "lesson": 27, "text": 0 },
+    { "book": "alfiyya", "lesson": 73, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 14 },
+    { "book": "nahwmir", "lesson": 26 },
+    { "book": "hidaya", "lesson": 13 },
+    { "book": "izhar", "lesson": 27 },
+    { "book": "qatr", "lesson": 26 },
+    { "book": "kafiya", "lesson": 27 },
+    { "book": "alfiyya", "lesson": 73 },
+    { "book": "alfiyya", "lesson": 75 }
+  ],
+  "quiz": ["ajurrumiyya-14-1", "ajurrumiyya-14-2", "ajurrumiyya-14-7", "qatr-26-1", "qatr-26-5"],
+  "related": ["fail", "maful-bih", "majhul", "jumla-filiyya", "lazim-mutaaddi"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

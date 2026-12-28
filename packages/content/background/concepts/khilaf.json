@@ -1,25 +1,161 @@
 {
   "slug": "khilaf",
   "name": "Disagreement (khilāf)",
-  "arabic": "الخِلَافُ",
+  "arabic": "الْخِلَافُ",
   "transliteration": "al-khilāf",
   "alsoKnownAs": [
     "khilaf",
     "khilāf",
+    "khilāfan li",
+    "fīhi khilāf",
+    "fihi khilaf",
+    "ikhtilaf",
+    "ikhtilāf",
+    "mukhtalaf fīhi",
     "masail al-khilaf",
     "masāʾil al-khilāf",
-    "disagreement"
+    "disagreement",
+    "dispute"
   ],
   "category": "jargon",
-  "definition": "A question on which the grammarians hold different views; masāʾil al-khilāf are above all the questions disputed between Basra and Kufa.",
+  "definition": "A point on which the grammarians differ. “Khilāfan li-…” means “against so-and-so”: the one named holds another view.",
+  "facts": {
+    "english": "Disagreement; “against so-and-so”",
+    "opposite": "Ijmāʿ, agreement"
+  },
   "body": [
-    "The books mark a question as disputed (fīhi khilāf, 'there is disagreement on it') and then give the views (madhāhib): the Basrans', the Kufans', and those of single grammarians such as al-Akhfash or al-Farrāʾ. Ibn al-Anbārī's al-Inṣāf collects 121 of them, al-ʿUkbarī's al-Tabyīn more; among the best known are whether the maṣdar or the verb is the origin of derivation, whether the mubtadaʾ and the khabar govern each other, and whether niʿma and biʾsa are verbs or nouns."
+    "“It is not allowed, against al-Farrāʾ.” So al-Kāfiya packs a whole dispute into two words, خِلَافًا لِلْفَرَّاءِ (khilāfan li-al-Farrāʾi). Read them like this: the rule is the author's, and the one named after li- rejects it. Here al-Farrāʾ allows what the book forbids.",
+    "At other times the views are set out. The signal is fīhi khilāf, “there is disagreement on it”, or ukhtulifa fī, “they differed on”. Then each view (madhhab) comes with its holder: the Basrans, the Kufans, or a single master such as Sībawayh or al-Akhfash. The disputes between Basra and Kufa are known as masāʾil al-khilāf; Ibn al-Anbārī's al-Inṣāf sets out 121 of them. One is the origin of derivation: for the Basrans it is the verbal noun (maṣdar), for the Kufans the verb.",
+    "Ask how deep a dispute goes. Sometimes the sentence itself is at stake. Sometimes all say the sentence, and only its parsing is disputed. And sometimes both ways are allowed, and the schools differ on the better one. When two verbs want one noun, the Basrans prefer to let the second govern it, since it is nearer, and the Kufans the first, since it came first."
   ],
-  "examples": [],
+  "recognise": [
+    "Khilāfan li- and a name: that person is against the rule you have just read.",
+    "Bi-khilāfi, “unlike”, is no dispute. It sets one case against another: بِخِلَافِ الظَّرْفِ (bi-khilāfi al-ẓarfi), “unlike the adverb”.",
+    "ʿAlā khilāf al-qiyās is “against the rule”. It judges a form, not a person.",
+    "For each view note who holds it, what it says and why. Then see what it changes in your sentence."
+  ],
+  "kinds": [
+    {
+      "name": "On the sentence",
+      "text": "One side calls it good Arabic, the other does not. Al-Farrāʾ allows “the striker of Zayd”, most do not.",
+      "example": "الضَّارِبُ زَيْدٍ"
+    },
+    {
+      "name": "On the parsing",
+      "text": "All say it, and differ on what a word in it is. Is “the house” in “I entered the house” a place or an object?",
+      "example": "دَخَلْتُ الدَّارَ"
+    },
+    {
+      "name": "On the better way",
+      "text": "Both are allowed. Which verb governs “Zayd” in “he hit me and honoured me”?",
+      "example": "ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ"
+    },
+    {
+      "name": "On the origin",
+      "text": "The forms are the same for all. Does the verb come from the maṣdar, or the maṣdar from the verb?",
+      "example": "ضَرَبَ مِنَ الضَّرْبِ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "وَإِذَا عُطِفَ عَلَى عَامِلَيْنِ مُخْتَلِفَيْنِ لَمْ يَجُزْ، خِلَافًا لِلْفَرَّاءِ، إِلَّا فِي نَحْوِ: فِي الدَّارِ زَيْدٌ وَالْحُجْرَةِ عَمْرٌو، خِلَافًا لِسِيبَوَيْهِ",
+      "text": "“When words are joined under two different governors, it is not allowed, against al-Farrāʾ, except in the like of ‘in the house is Zayd, and [in] the room ʿAmr’, against Sībawayh.” Three views in one sentence: al-Farrāʾ always allows it, Sībawayh never, the book in this one order.",
+      "source": "al-Kāfiya"
+    },
+    {
+      "arabic": "قَالَ الْكُوفِيُّونَ: يَنْبَغِي أَنْ يَكُونَ الْفِعْلُ أَصْلًا",
+      "text": "“The Kufans said: the verb should be the origin.” The book gives them three arguments, and only then answers, with qulnā, “we say”: its author takes the side of Basra.",
+      "source": "Marāḥ al-arwāḥ"
+    },
+    {
+      "arabic": "فَإِنَّ فِيهِ خِلَافًا، فَسِيبَوَيْهِ لَا يُجَوِّزُهُ أَصْلًا",
+      "text": "“For on it there is disagreement: Sībawayh does not allow it at all.” The next words are “and al-Akhfash allows it, on condition that …”. The question is whether a ḥāl may stand before an adverb that governs it.",
+      "source": "Sharḥ Jāmī"
+    },
+    {
+      "arabic": "وَلَا تَتَقَدَّمُ عَلَى الْعَامِلِ الْمَعْنَوِيِّ بِخِلَافِ الظَّرْفِ",
+      "text": "“It does not come before the abstract governor, unlike the adverb.” The word khilāf, but no dispute: the ḥāl and the adverb are set against each other.",
+      "source": "al-Kāfiya"
+    }
+  ],
+  "compare": [
+    {
+      "slug": "fihi-nazar",
+      "text": "Fīhi khilāf tells you that others think otherwise. Fīhi naẓar tells you that the author has a doubt about the view just quoted."
+    },
+    {
+      "slug": "ijma-al-nuhat",
+      "text": "The two often stand in one sentence, and draw its border. “By agreement” covers the settled part, khilāfan li- the disputed one."
+    }
+  ],
+  "passages": [
+    {
+      "book": "kafiya",
+      "lesson": 112,
+      "text": 0
+    },
+    {
+      "book": "marah",
+      "lesson": 3,
+      "text": 1
+    },
+    {
+      "book": "jami",
+      "lesson": 83,
+      "text": 1
+    },
+    {
+      "book": "shafiya",
+      "lesson": 158,
+      "text": 1
+    }
+  ],
+  "lessons": [
+    {
+      "book": "marah",
+      "lesson": 2
+    },
+    {
+      "book": "marah",
+      "lesson": 3
+    },
+    {
+      "book": "hidaya",
+      "lesson": 11
+    },
+    {
+      "book": "kafiya",
+      "lesson": 112
+    },
+    {
+      "book": "shafiya",
+      "lesson": 158
+    },
+    {
+      "book": "jami",
+      "lesson": 32
+    },
+    {
+      "book": "jami",
+      "lesson": 83
+    }
+  ],
+  "quiz": [
+    "marah-2-2",
+    "hidaya-11-3",
+    "kafiya-112-3",
+    "marah-3-6"
+  ],
   "related": [
     "basriyyun-kufiyyun",
     "jumhur",
-    "ala-al-asahh"
+    "ijma-al-nuhat",
+    "ala-al-asahh",
+    "fihi-nazar",
+    "tanazu"
   ],
-  "books": []
+  "books": [
+    "kafiya",
+    "shafiya"
+  ]
 }

@@ -1,0 +1,115 @@
+{
+  "slug": "damir-mustatir",
+  "name": "The hidden pronoun (ḍamīr mustatir)",
+  "arabic": "الضَّمِيرُ الْمُسْتَتِرُ",
+  "transliteration": "al-ḍamīr al-mustatir",
+  "alsoKnownAs": ["damir mustatir", "dhamir mustatir", "zamir mustatir", "damir mustatar", "hidden pronoun", "implied pronoun", "latent pronoun", "understood subject", "wājib al-istitār", "jāʾiz al-istitār"],
+  "category": "noun",
+  "definition": "A doer that is meant in the verb but not heard: in Zaydun qāma, “Zayd stood”, the verb holds a hidden “he”.",
+  "facts": {
+    "english": "Implied (latent) pronoun",
+    "state": "In the place of rafʿ, always",
+    "asks": "Who does it, if no one is named?",
+    "opposite": "Ḍamīr bāriz (the pronoun that is heard)"
+  },
+  "body": [
+    "Every verb has a doer, and the doer comes after it. In زَيْدٌ قَامَ (Zaydun qāma), “Zayd stood”, Zayd comes before, so he is the subject of the sentence and not the doer of qāma. The doer is a pronoun, huwa, “he”, which is meant and not said. So too اِضْرِبْ (iḍrib), “hit!”, is one word on paper and yet a whole sentence, for “you” is hidden in it.",
+    "Only the attached pronoun of rafʿ can hide. The doer is almost a part of its verb, so the verb alone can show it. An object or a pronoun in jarr that is not said is called dropped (maḥdhūf), not hidden.",
+    "It hides in the past for “he” and “she”: ضَرَبَ (ḍaraba) and ضَرَبَتْ (ḍarabat). In the muḍāriʿ it hides for “I”, “we”, “you” (one man), “he” and “she”, and in the command for “you” (one man). In all other forms a letter is heard, and that letter is the pronoun: the alif of ضَرَبَا (ḍarabā), the wāw of ḍarabū, the yāʾ of taḍribīna. On this yāʾ al-Akhfash differs: for him it is only a sign, and the doer is hidden there too.",
+    "The tāʾ of ḍarabat is no pronoun but the sign of the feminine. The proof is that it stays when the doer is named: ضَرَبَتْ هِنْدٌ (ḍarabat Hindun), “Hind hit”. If it were a pronoun, the verb would have two doers."
+  ],
+  "recognise": [
+    "Find the verb and ask who does it.",
+    "Is there a noun in rafʿ after it that answers? Then that is the doer, and nothing is hidden.",
+    "Is there a pronoun at its end that you can hear, as -tu, -nā or -ū? Then nothing is hidden either.",
+    "If not, the form tells which pronoun it is: aḍribu hides anā, naḍribu naḥnu, yaḍribu huwa, and taḍribu hides anta or hiya.",
+    "Then try a noun in its place. If yaqūmu Zaydun can be said, the hiding is only allowed; if no noun fits, as with aqūmu, it is necessary."
+  ],
+  "kinds": [
+    {
+      "name": "Hidden of necessity",
+      "arabic": "وَاجِبُ الِاسْتِتَارِ",
+      "text": "No noun could ever take its place: “I”, “we” and “you” (one man) in the muḍāriʿ, and “you” in the command.",
+      "example": "أَضْرِبُ وَنَضْرِبُ وَتَضْرِبُ"
+    },
+    {
+      "name": "Hidden by permission",
+      "arabic": "جَائِزُ الِاسْتِتَارِ",
+      "text": "“He” and “she”. A noun may stand there instead: “Zayd, his father stood”.",
+      "example": "زَيْدٌ قَامَ أَبُوهُ"
+    },
+    {
+      "name": "Hidden in an adjective",
+      "arabic": "الْمُسْتَتِرُ فِي الصِّفَةِ",
+      "text": "In participles and other adjectives. The alif of ḍāribāni is no pronoun, for it changes: ḍāribayni. So a “they two” is hidden behind it.",
+      "example": "الزَّيْدَانِ ضَارِبَانِ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "زَيْدٌ قَامَ",
+      "text": "Zayd stood.",
+      "source": "al-Alfiyya",
+      "irab": [
+        { "word": "زَيْدٌ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma" },
+        { "word": "قَامَ", "role": "past verb, fixed on fatḥa; its doer is a hidden pronoun, huwa, which goes back to Zayd; the sentence is the predicate" }
+      ]
+    },
+    {
+      "arabic": "هِنْدٌ ضَرَبَتْ",
+      "text": "Hind hit.",
+      "source": "al-Kāfiya",
+      "irab": [
+        { "word": "هِنْدٌ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma" },
+        { "word": "ضَرَبَتْ", "role": "past verb; the tāʾ is the sign of the feminine; its doer is a hidden pronoun, hiya, “she”; the sentence is the predicate" }
+      ]
+    },
+    {
+      "arabic": "افْعَلْ أُوَافِقْ نَغْتَبِطْ إِذْ تَشْكُرُ",
+      "text": "Do it, I shall agree; we are glad when you give thanks: Ibn Mālik's four hidden pronouns in one line.",
+      "source": "al-Alfiyya",
+      "irab": [
+        { "word": "افْعَلْ", "role": "command, fixed on sukūn; hidden: anta, “you”" },
+        { "word": "أُوَافِقْ", "role": "muḍāriʿ in jazm with sukūn, as the answer to the command; hidden: anā, “I”" },
+        { "word": "نَغْتَبِطْ", "role": "muḍāriʿ in jazm with sukūn, as a badal of uwāfiq; hidden: naḥnu, “we”" },
+        { "word": "إِذْ", "role": "“when”, an adverb of time, fixed on sukūn; muḍāf to the sentence after it" },
+        { "word": "تَشْكُرُ", "role": "muḍāriʿ in rafʿ with ḍamma; hidden: anta, “you”" }
+      ]
+    },
+    {
+      "arabic": "وَلَا تَمْنُنْ تَسْتَكْثِرُ",
+      "text": "And do not give, seeking more.",
+      "source": "al-Muddaththir 74:6",
+      "irab": [
+        { "word": "وَلَا", "role": "the wāw joins; lā of prohibition, which puts the verb in jazm" },
+        { "word": "تَمْنُنْ", "role": "muḍāriʿ in jazm with sukūn; hidden: anta, of necessity" },
+        { "word": "تَسْتَكْثِرُ", "role": "muḍāriʿ in rafʿ with ḍamma; hidden: anta; the sentence is a ḥāl, in the place of naṣb" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "hadhf",
+      "text": "Hidden is not the same as dropped. In زَيْدٌ قَامَ (Zaydun qāma) the doer is hidden: the verb shows it, and it is a doer. In قَامَ الَّذِي ضَرَبْتُ (qāma alladhī ḍarabtu), “the one I hit stood”, an object, -hu, has been dropped and could be said again."
+    }
+  ],
+  "passages": [
+    { "book": "marah", "lesson": 13, "text": 0 },
+    { "book": "hidaya", "lesson": 31, "text": 0 },
+    { "book": "kafiya", "lesson": 122, "text": 0 },
+    { "book": "alfiyya", "lesson": 22, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "nahwmir", "lesson": 5 },
+    { "book": "ajurrumiyya", "lesson": 13 },
+    { "book": "marah", "lesson": 13 },
+    { "book": "hidaya", "lesson": 31 },
+    { "book": "izhar", "lesson": 28 },
+    { "book": "qatr", "lesson": 12 },
+    { "book": "kafiya", "lesson": 122 },
+    { "book": "alfiyya", "lesson": 22 }
+  ],
+  "quiz": ["nahwmir-5-2", "ajurrumiyya-13-2", "ajurrumiyya-13-4", "qatr-12-4", "kafiya-122-6"],
+  "related": ["damir", "fail", "hadhf", "amr", "mudari", "taqdir"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+}

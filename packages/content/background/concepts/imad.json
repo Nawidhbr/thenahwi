@@ -1,34 +1,208 @@
 {
   "slug": "imad",
   "name": "The pronoun of separation (faṣl, ʿimād)",
-  "arabic": "ضَمِيرُ الفَصْلِ",
+  "arabic": "ضَمِيرُ الْفَصْلِ",
   "transliteration": "ḍamīr al-faṣl",
   "alsoKnownAs": [
     "imad",
     "ʿimād",
+    "'imad",
     "fasl",
     "faṣl",
-    "pronoun of separation"
+    "damir al-fasl",
+    "ḍamīr al-ʿimād",
+    "pronoun of separation",
+    "separating pronoun",
+    "copula pronoun"
   ],
-  "category": "jargon",
-  "definition": "A detached pronoun of rafʿ set between the subject and a definite predicate, to show that what follows is the predicate and not an adjective; the Basrans call it faṣl, the Kufans ʿimād, 'support'.",
+  "category": "noun",
+  "definition": "A pronoun between subject and predicate that shows the predicate has come: huwa in Zaydun huwa al-qāʾimu, “Zayd is the one standing”.",
+  "facts": {
+    "english": "Separating pronoun, copula",
+    "state": "None: no place in iʿrāb (al-Khalīl)",
+    "asks": "Predicate or adjective?"
+  },
   "body": [
-    "In zaydun huwa al-qāʾimu the pronoun huwa keeps al-qāʾimu from being read as an adjective of zaydun, and adds emphasis: 'Zayd is the one standing'. The Basrans held that it has no place in iʿrāb at all (lā maḥall lahu); the Kufans gave it a place, in the case of what came before or after it, and al-Inṣāf records the question. In al-Zubaydī's account of the masʾala zunbūriyya, a note explains al-Kisāʾī's answer fa-idhā huwa iyyāhā in these terms: he took huwa as an ʿimād and put what follows it in naṣb.",
-    "The standard example of the handbooks is a verse of the Qurʾān, where the pronoun stands between kunta and its predicate."
+    "A listener who hears زَيْدٌ الْقَائِمُ (Zaydun al-qāʾimu) may take it for a name with its description, “Zayd, the standing one”, and wait for the rest. A small word settles it: زَيْدٌ هُوَ الْقَائِمُ (Zaydun huwa al-qāʾimu), “Zayd is the one standing”. Huwa shows that the khabar has come. The Basrans call it faṣl, “separation”, because it separates the khabar from an adjective. The Kufans call it ʿimād, “support”.",
+    "It has the form of a separate pronoun of rafʿ and agrees with the mubtadaʾ: huwa for one man, hum for men, anta for “you”. The khabar after it must be definite, for only then is there a doubt to remove. Or it is a comparative with min (afʿalu min), “better than”, which is like a definite noun in that it cannot take al-.",
+    "It also stands after kāna, inna and ẓanna, and there you see that it changes nothing. In “You were the Watcher over them” (al-Māʾida 5:117) the word al-raqība stays in naṣb as the khabar of kāna, as if anta were not there. In time it came to be used where no one could be misled, as in this verse.",
+    "What is it, then? For al-Khalīl it is a particle in the shape of a pronoun, with no place in iʿrāb. Others call it a noun that nothing governs. The Kufans gave it a place, in the case of the word before it or after it. And some Arabs treat it as a real mubtadaʾ with the next word as its khabar. They say كَانَ زَيْدٌ هُوَ أَفْضَلُ مِنْ عَمْرٍو (kāna Zaydun huwa afḍalu min ʿAmrin), with rafʿ."
+  ],
+  "recognise": [
+    "Look for huwa, hiya, hum, anta or a pronoun like them between two nouns that belong together as subject and predicate.",
+    "Check the word after it: it has al- or is definite in another way, or it is a comparative with min.",
+    "Take the pronoun out. If the sentence still stands and only a doubt comes back, it was a faṣl.",
+    "After kāna look at the ending of the next word. In naṣb: a faṣl. In rafʿ: the pronoun is a mubtadaʾ."
   ],
   "examples": [
     {
       "arabic": "كُنْتَ أَنْتَ الرَّقِيبَ عَلَيْهِمْ",
-      "text": "Q 5:117: anta is the pronoun of separation between kāna's subject and its predicate al-raqība."
+      "text": "You were the Watcher over them.",
+      "source": "al-Māʾida 5:117",
+      "irab": [
+        {
+          "word": "كُنْتَ",
+          "role": "kāna, a past verb, fixed on sukūn; -ta, “you”, is its ism, in the place of rafʿ"
+        },
+        {
+          "word": "أَنْتَ",
+          "role": "pronoun of separation, without a place in iʿrāb"
+        },
+        {
+          "word": "الرَّقِيبَ",
+          "role": "predicate (khabar) of kāna, in naṣb with fatḥa"
+        },
+        {
+          "word": "عَلَيْهِمْ",
+          "role": "particle of jarr with a pronoun in the place of jarr; attached to al-raqība"
+        }
+      ]
+    },
+    {
+      "arabic": "زَيْدٌ هُوَ الْقَائِمُ",
+      "text": "Zayd is the one standing.",
+      "source": "al-Kāfiya",
+      "irab": [
+        {
+          "word": "زَيْدٌ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "هُوَ",
+          "role": "pronoun of separation, without a place in iʿrāb"
+        },
+        {
+          "word": "الْقَائِمُ",
+          "role": "predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
+    },
+    {
+      "arabic": "كَانَ زَيْدٌ هُوَ أَفْضَلَ مِنْ عَمْرٍو",
+      "text": "Zayd was better than ʿAmr.",
+      "source": "al-Kāfiya",
+      "irab": [
+        {
+          "word": "كَانَ",
+          "role": "past verb, fixed on fatḥa; it puts the first noun in rafʿ and the second in naṣb"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "the ism of kāna, in rafʿ with ḍamma"
+        },
+        {
+          "word": "هُوَ",
+          "role": "pronoun of separation, without a place"
+        },
+        {
+          "word": "أَفْضَلَ",
+          "role": "predicate (khabar) of kāna, in naṣb with fatḥa"
+        },
+        {
+          "word": "مِنْ عَمْرٍو",
+          "role": "particle of jarr and its noun, in jarr with kasra; attached to afḍala"
+        }
+      ]
+    },
+    {
+      "arabic": "إِنَّ هَذَا لَهُوَ الْقَصَصُ الْحَقُّ",
+      "text": "This is indeed the true story.",
+      "source": "Āl ʿImrān 3:62",
+      "irab": [
+        {
+          "word": "إِنَّ",
+          "role": "a particle that confirms; it puts the first noun in naṣb"
+        },
+        {
+          "word": "هَذَا",
+          "role": "the ism of inna: a fixed noun, in the place of naṣb"
+        },
+        {
+          "word": "لَهُوَ",
+          "role": "the lām of emphasis on the pronoun of separation"
+        },
+        {
+          "word": "الْقَصَصُ",
+          "role": "predicate (khabar) of inna, in rafʿ with ḍamma"
+        },
+        {
+          "word": "الْحَقُّ",
+          "role": "its adjective, in rafʿ with ḍamma"
+        }
+      ]
     }
   ],
+  "compare": [
+    {
+      "slug": "damir",
+      "text": "In قُلْ هُوَ اللَّهُ أَحَدٌ (qul huwa Allāhu aḥadun), “say: He is God, One” (al-Ikhlāṣ 112:1), huwa stands at the head, and a whole sentence after it explains it. That is the pronoun of the matter, a real mubtadaʾ. The faṣl stands in the middle and is explained by nothing."
+    },
+    {
+      "slug": "naat",
+      "text": "An adjective follows its noun with nothing between them. As soon as huwa stands between them, the second word is no adjective but the khabar."
+    }
+  ],
+  "passages": [
+    {
+      "book": "hidaya",
+      "lesson": 31,
+      "text": 2
+    },
+    {
+      "book": "kafiya",
+      "lesson": 126,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 126,
+      "text": 1
+    }
+  ],
+  "lessons": [
+    {
+      "book": "hidaya",
+      "lesson": 31
+    },
+    {
+      "book": "izhar",
+      "lesson": 24
+    },
+    {
+      "book": "qatr",
+      "lesson": 21
+    },
+    {
+      "book": "kafiya",
+      "lesson": 126
+    },
+    {
+      "book": "jami",
+      "lesson": 132
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 58
+    }
+  ],
+  "quiz": [
+    "hidaya-31-6",
+    "kafiya-126-3",
+    "kafiya-126-7",
+    "hidaya-31-7",
+    "kafiya-126-6"
+  ],
   "related": [
-    "khafd",
-    "basriyyun-kufiyyun",
-    "mahall"
+    "khabar",
+    "mubtada",
+    "naat",
+    "damir",
+    "mahall",
+    "basriyyun-kufiyyun"
   ],
   "books": [
     "qatr",
+    "kafiya",
     "alfiyya"
   ]
 }

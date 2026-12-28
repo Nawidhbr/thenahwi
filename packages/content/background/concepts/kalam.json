@@ -1,34 +1,209 @@
 {
   "slug": "kalam",
-  "name": "Speech (a complete statement)",
-  "arabic": "الكَلَامُ",
+  "term": "kalam",
+  "name": "Speech, a complete statement (kalām)",
+  "arabic": "الْكَلَامُ",
   "transliteration": "al-kalām",
   "alsoKnownAs": [
+    "kalam",
+    "kalām",
     "kalaam",
-    "complete sentence"
+    "al-kalam",
+    "complete sentence",
+    "speech",
+    "utterance",
+    "jumla",
+    "jumla mufīda",
+    "kalim",
+    "qawl",
+    "lafẓ"
   ],
   "category": "foundations",
-  "definition": "Words joined so that they give a complete meaning, and the listener is not left waiting for more.",
+  "definition": "In grammar, two words or more that give a complete meaning, so that the listener waits for nothing more: “Zayd stood”, but not “if Zayd stood”.",
+  "facts": {
+    "english": "Speech; a complete sentence",
+    "asks": "Is the listener left waiting?",
+    "opposite": "ghayr mufīd, not complete"
+  },
   "body": [
-    "Al-Ājurrūmiyya defines kalām as the composed utterance that gives benefit by convention. It needs at least two words, such as a noun with a noun or a verb with a noun.",
-    "زَيْدٌ قَائِمٌ (Zayd is standing) and قَامَ زَيْدٌ (Zayd stood) are kalām. إِنْ قَامَ زَيْدٌ (if Zayd stood) is not: the listener waits for the rest."
+    "In everyday Arabic kalām is talk. In the grammar books it is a technical word: a complete statement. قَامَ زَيْدٌ (qāma Zaydun), “Zayd stood”, is kalām, for the listener has learnt something. إِنْ قَامَ زَيْدٌ (in qāma Zaydun), “if Zayd stood”, has one word more and is not: one waits for the rest.",
+    "Al-Ājurrūmiyya defines it by four conditions. It is an utterance (lafẓ), a sound made of letters, so a nod of the head is not kalām. It is compound (murakkab), made of two words or more. It conveys a meaning (mufīd) on which one can stop. And it is so by convention (bi-l-waḍʿ), which some commentators read as “in words the Arabs coined” and others as “said with intent”.",
+    "Ibn al-Ḥājib says it in one word: the two words must be joined by isnād, the tie between what is said and the one it is said of. A noun can stand on either side of it, a verb only on the side of what is said, a particle on neither. So kalām is made of two nouns, or of a verb and a noun, and of nothing less.",
+    "One written word can be enough: اسْتَقِمْ (istaqim), “be upright!”, holds its doer, “you”. Ibn Mālik also sets two neighbours apart. Kalim is three words or more, complete or not. Qawl is anything said that has a meaning, a word or a sentence. And jumla, “sentence”, is for many the same as kalām. For others it is wider, and covers a sentence that is only a part of another one."
+  ],
+  "recognise": [
+    "Count the words. There must be two at least, said or meant. A command holds “you”.",
+    "Look for the two sides: something said, and the one it is said of. “Zayd's servant” is two words and says nothing.",
+    "Stop where the words stop. If the listener has to ask “and then?”, it is not yet kalām."
+  ],
+  "kinds": [
+    {
+      "name": "A nominal sentence",
+      "arabic": "الْجُمْلَةُ الِاسْمِيَّةُ",
+      "text": "It begins with a noun: a mubtadaʾ and its khabar.",
+      "example": "زَيْدٌ قَائِمٌ"
+    },
+    {
+      "name": "A verbal sentence",
+      "arabic": "الْجُمْلَةُ الْفِعْلِيَّةُ",
+      "text": "It begins with a verb: the verb and its doer.",
+      "example": "قَامَ زَيْدٌ"
+    },
+    {
+      "name": "A report",
+      "arabic": "الْجُمْلَةُ الْخَبَرِيَّةُ",
+      "text": "It can be called true or false.",
+      "example": "زَيْدٌ عَالِمٌ"
+    },
+    {
+      "name": "A sentence that does something",
+      "arabic": "الْجُمْلَةُ الْإِنْشَائِيَّةُ",
+      "text": "A command, a question, a wish, an oath: neither true nor false.",
+      "example": "هَلْ ضَرَبَ زَيْدٌ"
+    }
   ],
   "examples": [
     {
-      "arabic": "الكَلَامُ هُوَ اللَّفْظُ المُرَكَّبُ المُفِيدُ بِالوَضْعِ",
-      "text": "Speech is the composed utterance that gives benefit by convention (the opening of al-Ājurrūmiyya)."
+      "arabic": "الْكَلَامُ هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ",
+      "text": "Speech is the utterance that is compound and conveys a meaning, by convention. The definition is itself a kalām.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "الْكَلَامُ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "هُوَ",
+          "role": "pronoun of separation between the two, without a place in iʿrāb"
+        },
+        {
+          "word": "اللَّفْظُ",
+          "role": "predicate (khabar), in rafʿ with ḍamma"
+        },
+        {
+          "word": "الْمُرَكَّبُ",
+          "role": "its adjective, in rafʿ with ḍamma"
+        },
+        {
+          "word": "الْمُفِيدُ",
+          "role": "a second adjective, in rafʿ with ḍamma"
+        },
+        {
+          "word": "بِالْوَضْعِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; attached to al-mufīdu"
+        }
+      ]
     },
     {
       "arabic": "زَيْدٌ قَائِمٌ",
-      "text": "Zayd is standing: two nouns, and the meaning is complete."
+      "text": "Zayd is standing: two nouns, and the meaning is complete.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "زَيْدٌ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma: the one it is said of"
+        },
+        {
+          "word": "قَائِمٌ",
+          "role": "predicate (khabar), in rafʿ with ḍamma: what is said"
+        }
+      ]
+    },
+    {
+      "arabic": "مَتَى نَصْرُ اللَّهِ",
+      "text": "When is God's help? A question is kalām as well: one can stop after it.",
+      "source": "al-Baqara 2:214",
+      "irab": [
+        {
+          "word": "مَتَى",
+          "role": "a question word for time, fixed on sukūn, in the place of naṣb as an adverb (ẓarf); attached to an unsaid “is”: the predicate (khabar), put first"
+        },
+        {
+          "word": "نَصْرُ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma; it is muḍāf"
+        },
+        {
+          "word": "اللَّهِ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "kalima",
+      "text": "A kalima is one word with one meaning, as رَجُلٌ (rajulun), “a man”. Kalām is a statement made of words, as قَامَ رَجُلٌ (qāma rajulun), “a man stood”. But kalima is at times said of a whole speech, as in the Qurʾān of a man's whole plea (al-Muʾminūn 23:100)."
+    }
+  ],
+  "passages": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 1,
+      "text": 0
+    },
+    {
+      "book": "qatr",
+      "lesson": 4,
+      "text": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 2,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 2,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 1
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 1
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 3
+    },
+    {
+      "book": "hidaya",
+      "lesson": 3
+    },
+    {
+      "book": "qatr",
+      "lesson": 4
+    },
+    {
+      "book": "kafiya",
+      "lesson": 2
+    },
+    {
+      "book": "jami",
+      "lesson": 7
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 2
+    }
+  ],
+  "quiz": [
+    "ajurrumiyya-1-2",
+    "ajurrumiyya-1-3",
+    "ajurrumiyya-1-4",
+    "qatr-4-7",
+    "kafiya-2-3"
   ],
   "related": [
     "kalima",
     "jumla-ismiyya",
-    "jumla-filiyya"
+    "jumla-filiyya",
+    "musnad-musnad-ilayh"
   ],
-  "term": "kalam",
   "books": [
     "ajurrumiyya",
     "qatr",

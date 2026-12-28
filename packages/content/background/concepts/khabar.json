@@ -1,33 +1,224 @@
 {
   "slug": "khabar",
+  "term": "khabar",
   "name": "The predicate (khabar)",
-  "arabic": "الخَبَرُ",
+  "arabic": "الْخَبَرُ",
   "transliteration": "al-khabar",
   "alsoKnownAs": [
     "khabar",
-    "predicate"
+    "al-khabar",
+    "predicate",
+    "predicate of a nominal sentence",
+    "comment",
+    "khabar al-mubtada",
+    "khabar mufrad",
+    "shibh al-jumla",
+    "rābiṭ",
+    "ʿāʾid"
   ],
   "category": "sentence",
-  "definition": "What is said about the mubtadaʾ, completing the meaning of the nominal sentence. It is marfūʿ.",
+  "definition": "What a nominal sentence says of its subject: “standing” in Zaydun qāʾimun, “Zayd is standing”. It is in rafʿ and makes the sense complete.",
+  "facts": {
+    "english": "Predicate of a nominal sentence",
+    "state": "Rafʿ",
+    "asks": "What about him, her or it?",
+    "plural": "أَخْبَارٌ (akhbār)",
+    "opposite": "mubtadaʾ, what it is said of"
+  },
   "body": [
-    "In زَيْدٌ قَائِمٌ, qāʾimun is the khabar: it tells what Zayd is. The khabar can be a single word, a sentence (زَيْدٌ قَامَ أَبُوهُ, Zayd, his father stood) or a phrase (زَيْدٌ فِي الدَّارِ, Zayd is in the house).",
-    "A single-word khabar is usually indefinite and agrees with the mubtadaʾ in number and gender: الطَّالِبَانِ مُجْتَهِدَانِ (the two students are diligent)."
+    "In زَيْدٌ قَائِمٌ (Zaydun qāʾimun), “Zayd is standing”, you name Zayd, the mubtadaʾ, and then tell what is new: he is standing. Qāʾimun is the khabar. Like the mubtadaʾ it is in rafʿ, the case with the ending -u. The Alfiyya calls it “the part that completes the sense”: as long as it is missing, the listener waits.",
+    "A khabar of one word agrees as a rule with its mubtadaʾ in number and gender: الزَّيْدَانِ قَائِمَانِ (al-Zaydāni qāʾimāni), “the two Zayds are standing”. It is as a rule indefinite, for what you tell is new. It may be definite too: اللَّهُ رَبُّنَا (Allāhu rabbunā), “God is our Lord”.",
+    "A whole sentence can be the khabar, and then it needs, as a rule, a tie to the mubtadaʾ. In زَيْدٌ قَامَ أَبُوهُ (Zaydun qāma abūhu), “Zayd, his father stood”, the tie is -hu, “his”. Take it away, and the sentence says nothing of Zayd. The tie is mostly a pronoun. It can also be a word that points back, as “that” in “but the garment of godfearing, that is best” (al-Aʿrāf 7:26).",
+    "The place of the khabar is after the mubtadaʾ. It may come first where nothing is confused, and it must come first when it is a question word, as in أَيْنَ زَيْدٌ (ayna Zaydun), “where is Zayd?”. One mubtadaʾ may have several: “Zayd is learned, excellent, wise”. After lawlā, “were it not for”, it is left out."
+  ],
+  "recognise": [
+    "Find the mubtadaʾ, the noun the sentence is about, and ask “what about it?”. The answer is the khabar.",
+    "If the answer is one word, check that it is in rafʿ and agrees with the mubtadaʾ in number and gender.",
+    "If a verb or a second noun with its own khabar follows, take that whole sentence as the khabar and look for the pronoun that goes back.",
+    "If only a phrase follows, such as “in the house” or “with you”, supply “is”: the phrase stands for the khabar."
+  ],
+  "kinds": [
+    {
+      "name": "A single word",
+      "arabic": "الْخَبَرُ الْمُفْرَدُ",
+      "text": "“Single” means: not a sentence and not a phrase. A dual or a plural is single too.",
+      "example": "زَيْدٌ قَائِمٌ"
+    },
+    {
+      "name": "A verbal sentence",
+      "arabic": "الْفِعْلُ مَعَ فَاعِلِهِ",
+      "text": "A verb with its doer. The whole of it is in the place of rafʿ.",
+      "example": "زَيْدٌ قَامَ أَبُوهُ"
+    },
+    {
+      "name": "A nominal sentence",
+      "arabic": "الْمُبْتَدَأُ مَعَ خَبَرِهِ",
+      "text": "A second mubtadaʾ with its own khabar: “Zayd, his father is standing”.",
+      "example": "زَيْدٌ أَبُوهُ قَائِمٌ"
+    },
+    {
+      "name": "A particle of jarr with its noun",
+      "arabic": "الْجَارُّ وَالْمَجْرُورُ",
+      "text": "It hangs on a word that is not said. Most supply a verb, istaqarra, “is settled”; others a noun, mustaqirrun.",
+      "example": "زَيْدٌ فِي الدَّارِ"
+    },
+    {
+      "name": "An adverb",
+      "arabic": "الظَّرْفُ",
+      "text": "It hangs on the same unsaid word. An adverb of time is not said of a person: not “Zayd is today”, but “the fighting is today”.",
+      "example": "زَيْدٌ عِنْدَكَ"
+    }
   ],
   "examples": [
     {
       "arabic": "زَيْدٌ فِي الدَّارِ",
-      "text": "Zayd is in the house: a phrase as khabar."
+      "text": "Zayd is in the house.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "زَيْدٌ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "فِي الدَّارِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; attached to an unsaid “is settled”: the predicate (khabar)"
+        }
+      ]
     },
     {
       "arabic": "الطَّالِبَانِ مُجْتَهِدَانِ",
-      "text": "The two students are diligent: the khabar agrees in number."
+      "text": "The two students are diligent.",
+      "irab": [
+        {
+          "word": "الطَّالِبَانِ",
+          "role": "subject (mubtadaʾ), in rafʿ with alif, for it is a dual"
+        },
+        {
+          "word": "مُجْتَهِدَانِ",
+          "role": "predicate (khabar), in rafʿ with alif; a dual like its subject (mubtadaʾ)"
+        }
+      ]
+    },
+    {
+      "arabic": "زَيْدٌ قَامَ أَبُوهُ",
+      "text": "Zayd, his father stood.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "زَيْدٌ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "قَامَ",
+          "role": "past verb, fixed on fatḥa"
+        },
+        {
+          "word": "أَبُوهُ",
+          "role": "its doer (fāʿil), in rafʿ with wāw; -hu is muḍāf ilayhi and goes back to Zayd. The sentence “his father stood” is the predicate (khabar), in the place of rafʿ"
+        }
+      ]
+    },
+    {
+      "arabic": "وَالرَّكْبُ أَسْفَلَ مِنْكُمْ",
+      "text": "And the caravan was below you.",
+      "source": "al-Anfāl 8:42",
+      "irab": [
+        {
+          "word": "وَالرَّكْبُ",
+          "role": "the wāw joins; al-rakbu is the subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "أَسْفَلَ",
+          "role": "adverb of place, in naṣb with fatḥa; attached to an unsaid “is settled”: the predicate (khabar)"
+        },
+        {
+          "word": "مِنْكُمْ",
+          "role": "particle of jarr with a pronoun in the place of jarr; attached to asfala"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "mubtada",
+      "text": "The mubtadaʾ is known to the listener, the khabar is the news. So the definite noun is the mubtadaʾ and the indefinite one the khabar. If both are definite, only the order tells: زَيْدٌ أَخُوكَ (Zaydun akhūka) is “Zayd is your brother”."
+    },
+    {
+      "slug": "naat",
+      "text": "An adjective agrees with its noun in definiteness too, and the sentence is not complete with it. In زَيْدٌ الْقَائِمُ (Zaydun al-qāʾimu), “Zayd, the standing one”, you may still be waiting for the news. In زَيْدٌ قَائِمٌ (Zaydun qāʾimun) the second word is indefinite after a name, so it is the khabar."
+    }
+  ],
+  "passages": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 16,
+      "text": 1
+    },
+    {
+      "book": "hidaya",
+      "lesson": 14,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 30,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 40,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 15
+    },
+    {
+      "book": "ajurrumiyya",
+      "lesson": 16
+    },
+    {
+      "book": "hidaya",
+      "lesson": 14
+    },
+    {
+      "book": "izhar",
+      "lesson": 32
+    },
+    {
+      "book": "qatr",
+      "lesson": 17
+    },
+    {
+      "book": "kafiya",
+      "lesson": 32
+    },
+    {
+      "book": "kafiya",
+      "lesson": 34
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 40
+    }
+  ],
+  "quiz": [
+    "ajurrumiyya-16-1",
+    "ajurrumiyya-15-4",
+    "ajurrumiyya-16-4",
+    "hidaya-14-5",
+    "kafiya-34-1"
   ],
   "related": [
     "mubtada",
-    "jumla-ismiyya"
+    "jumla-ismiyya",
+    "mutaalliq",
+    "jumal-mahall",
+    "imad",
+    "hadhf"
   ],
-  "term": "khabar",
   "books": [
     "ajurrumiyya",
     "qatr",

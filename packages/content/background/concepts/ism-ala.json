@@ -1,35 +1,192 @@
 {
   "slug": "ism-ala",
   "name": "The noun of instrument (ism al-āla)",
-  "arabic": "اسْمُ الآلَةِ",
+  "arabic": "اسْمُ الْآلَةِ",
   "transliteration": "ism al-āla",
   "alsoKnownAs": [
     "ism al-ala",
-    "ism al-āla",
+    "ism ala",
+    "ism aalah",
     "noun of instrument",
+    "noun of tool",
+    "instrumental noun",
+    "mifʿal",
     "mifal",
-    "mifʿal"
+    "mifʿāl",
+    "mifʿala"
   ],
   "category": "derived",
-  "definition": "A noun for the tool with which an action is done, on the patterns mifʿal, mifʿāl and mifʿala: miftāḥ, 'key', from fataḥa.",
+  "definition": "A noun for the tool with which an act is done, made with mi- in front: miftāḥ, “key”, the thing one opens with, from yaftaḥu, “he opens”.",
+  "facts": {
+    "english": "Noun of instrument",
+    "asks": "With what is it done?",
+    "plural": "مَفَاعِلُ (mafāʿil), مَفَاعِيلُ (mafāʿīl)"
+  },
   "body": [
-    "It is made from a three-letter transitive verb with a kasra on the mīm: minṣar (an instrument of help, the example of the Ottoman primers), miftāḥ (key), and others heard on other patterns. Al-Amthila and al-ʿIzzī list it among the forms derived from each verb."
+    "From يَفْتَحُ (yaftaḥu), “he opens”, comes مِفْتَاحٌ (miftāḥun), “a key”: the thing with which he opens. Al-ʿIzzī defines the noun of instrument as that with which the doer works on the thing done to, for the effect to reach it. Its mark is an added mīm with kasra. With fatḥa the mīm would mean the place: miqaṣṣ is a pair of scissors, maqaṣṣ a place of cutting.",
+    "It has three patterns: مِفْعَلٌ (mifʿal), مِفْعَالٌ (mifʿāl) and مِفْعَلَةٌ (mifʿala). They do not differ in meaning. Which one a verb has is learnt by hearing, and some verbs have two: a key is miftāḥ or, without the alif, miftaḥ. The vowel of the present tense plays no part, unlike in the noun of place.",
+    "The noun of instrument is made from a bare verb of three letters, and as a rule from a transitive one, since a tool is used upon something. Where no word was heard, a new one may be formed on these patterns.",
+    "A few names of vessels and tools have ḍamma on the mīm and on the middle letter: الْمُنْخُلُ (al-munkhulu), “the sieve”, and الْمُكْحُلَةُ (al-mukḥulatu), “the kohl jar”. They are not made by the rule. Sībawayh says that they are names given to certain vessels: a kohl jar is called mukḥula even when it stands empty. The Lāmiyya allows kasra in them too, if one means the tool."
+  ],
+  "recognise": [
+    "Look for an added mīm with kasra at the front: mi-.",
+    "Take it off and look for three root letters. An alif may stand before the last of them (miftāḥ), or a tāʾ after it (miksaḥa).",
+    "Ask “with what is the act done?”. If the word names the tool, it is a noun of instrument.",
+    "In a text without vowels, and in the plural, the noun of place looks the same: manāṣir is the plural of manṣar and of minṣar. Let the sentence decide."
+  ],
+  "kinds": [
+    {
+      "name": "mifʿal",
+      "arabic": "مِفْعَلٌ",
+      "text": "Kasra on the mīm, fatḥa on the middle letter: the milking vessel, from yaḥlubu, “he milks”.",
+      "example": "الْمِحْلَبُ"
+    },
+    {
+      "name": "mifʿāl",
+      "arabic": "مِفْعَالٌ",
+      "text": "The same with an alif before the last letter: the key. The plural too has a long vowel before the last letter, mafāʿīl.",
+      "example": "الْمِفْتَاحُ"
+    },
+    {
+      "name": "mifʿala",
+      "arabic": "مِفْعَلَةٌ",
+      "text": "The same with a tāʾ at the end: the broom, from yaksaḥu, “he sweeps”.",
+      "example": "الْمِكْسَحَةُ"
+    },
+    {
+      "name": "Names with ḍamma, not by rule",
+      "arabic": "لَيْسَ بِقِيَاسٍ",
+      "text": "Six words in al-Shāfiya, among them the vessel for nose drops, the sieve and the pounder.",
+      "example": "الْمُسْعُطُ، وَالْمُنْخُلُ"
+    }
   ],
   "examples": [
     {
       "arabic": "مِفْتَاحٌ",
-      "text": "miftāḥ, a key, from f-t-ḥ."
+      "text": "A key: the thing to open with.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "مِفْتَاحٌ",
+          "role": "root f-t-ḥ, pattern mifʿāl: an added mīm with kasra in front, and an added alif before the last root letter"
+        }
+      ]
     },
     {
       "arabic": "مِنْصَرٌ",
-      "text": "minṣar, the instrument of naṣara in al-Amthila."
+      "text": "An instrument of helping, the model word of al-Amthila.",
+      "source": "al-Amthila",
+      "irab": [
+        {
+          "word": "مِنْصَرٌ",
+          "role": "root n-ṣ-r, pattern mifʿal: an added mīm with kasra, sukūn on the first root letter, fatḥa on the second"
+        }
+      ]
+    },
+    {
+      "arabic": "الْمِصْبَاحُ فِي زُجَاجَةٍ",
+      "text": "The lamp is in a glass.",
+      "source": "al-Nūr 24:35",
+      "irab": [
+        {
+          "word": "الْمِصْبَاحُ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma: root ṣ-b-ḥ, pattern mifʿāl"
+        },
+        {
+          "word": "فِي زُجَاجَةٍ",
+          "role": "particle of jarr and its noun, in jarr with kasra; together they stand as the predicate (khabar)"
+        }
+      ]
+    },
+    {
+      "arabic": "وَلَا تُخْسِرُوا الْمِيزَانَ",
+      "text": "And do not make the balance fall short.",
+      "source": "al-Raḥmān 55:9",
+      "irab": [
+        {
+          "word": "وَلَا",
+          "role": "the wāw joins; lā of prohibition, which puts the verb in jazm"
+        },
+        {
+          "word": "تُخْسِرُوا",
+          "role": "muḍāriʿ in jazm, its sign the dropping of the nūn; the wāw is its doer, in the place of rafʿ"
+        },
+        {
+          "word": "الْمِيزَانَ",
+          "role": "direct object, in naṣb with fatḥa: root w-z-n, pattern mifʿāl; miwzān became mīzān, for a wāw with sukūn after kasra turns into yāʾ"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "ism-zaman-makan",
+      "text": "The mīm tells them apart: kasra for the tool, fatḥa for the place. Of مِرْقَاةٌ (mirqātun), “a ladder”, al-ʿIzzī says that whoever gives its mīm fatḥa means the place of climbing, not the thing one climbs with."
+    },
+    {
+      "slug": "sighat-mubalagha",
+      "text": "Mifʿāl is also a pattern for someone who does a thing much: مِهْذَارٌ (mihdhārun) is a talkative person, not a tool. The noun of instrument names a thing; the intensive form describes a doer."
+    }
+  ],
+  "passages": [
+    {
+      "book": "marah",
+      "lesson": 27,
+      "text": 2
+    },
+    {
+      "book": "shafiya",
+      "lesson": 58,
+      "text": 0
+    },
+    {
+      "book": "lamiyya",
+      "lesson": 19,
+      "text": 1
+    }
+  ],
+  "lessons": [
+    {
+      "book": "amthila",
+      "lesson": 16
+    },
+    {
+      "book": "mizan",
+      "lesson": 20
+    },
+    {
+      "book": "izzi",
+      "lesson": 32
+    },
+    {
+      "book": "marah",
+      "lesson": 27
+    },
+    {
+      "book": "lamiyya",
+      "lesson": 19
+    },
+    {
+      "book": "shafiya",
+      "lesson": 58
+    }
+  ],
+  "quiz": [
+    "amthila-16-1",
+    "shafiya-58-2",
+    "shafiya-58-3",
+    "shafiya-58-5",
+    "shafiya-58-6"
   ],
   "related": [
     "ism-zaman-makan",
-    "ishtiqaq"
+    "ism-marra-haya",
+    "sighat-mubalagha",
+    "ishtiqaq",
+    "jamid-mushtaqq"
   ],
   "books": [
-    "izzi"
+    "izzi",
+    "shafiya"
   ]
 }

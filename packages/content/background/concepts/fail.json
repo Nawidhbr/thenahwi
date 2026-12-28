@@ -1,39 +1,123 @@
 {
   "slug": "fail",
+  "term": "fail",
   "name": "The doer (fāʿil)",
-  "arabic": "الفَاعِلُ",
+  "arabic": "الْفَاعِلُ",
   "transliteration": "al-fāʿil",
-  "alsoKnownAs": [
-    "fail",
-    "fāʿil",
-    "agent",
-    "subject of a verb"
-  ],
+  "alsoKnownAs": ["fail", "fāʿil", "faa'il", "fa'il", "faail", "al-fail", "agent", "doer", "subject of a verb", "subject of a verbal sentence"],
   "category": "sentence",
-  "definition": "The marfūʿ noun that comes after its verb and names the one who did the act, or of whom the act is told.",
+  "definition": "The subject of a verb: “Zayd” in qāma Zaydun, “Zayd stood”. It comes after its verb, is in rafʿ, and tells who does the act or in whom it is.",
+  "facts": {
+    "english": "Subject of a verb, agent",
+    "state": "Rafʿ, always",
+    "asks": "Who did it? Who is it said of?",
+    "opposite": "mafʿūl bihi, the object"
+  },
   "body": [
-    "In قَامَ زَيْدٌ, zaydun is the fāʿil. In مَاتَ زَيْدٌ (Zayd died) it is the fāʿil too, though dying is not something he did: the term belongs to grammar, not to acting.",
-    "Al-Ājurrūmiyya defines it as the marfūʿ noun whose verb is mentioned before it. It can be a noun you see (قَامَ زَيْدٌ) or a pronoun (قُمْتُ, I stood, where the -tu is the fāʿil)."
+    "In قَامَ زَيْدٌ (qāma Zaydun), “Zayd stood”, the verb says “stood”, and Zayd is the one of whom it is said. He is the fāʿil, and the verb puts him in rafʿ, the case with the ending -u. “Doer” is a word of grammar, not of the world. In مَاتَ زَيْدٌ (māta Zaydun), “Zayd died”, he did nothing. In مَا ضَرَبَ زَيْدٌ عَمْرًا (mā ḍaraba Zaydun ʿAmran), “Zayd did not hit ʿAmr”, nothing was done at all. He is the fāʿil in both.",
+    "The verb must come before it: that is part of the definition. In زَيْدٌ قَامَ (Zaydun qāma) Zayd is a mubtadaʾ, and the fāʿil is a “he” hidden in the verb. So the Basrans teach; the Kufans let the fāʿil stand before its verb. No verb is without a fāʿil. If no noun is there, it is a pronoun, attached or hidden.",
+    "Before a fāʿil that is a noun, the verb stays singular: قَامَ الزَّيْدَانِ (qāma al-Zaydāni), “the two Zayds stood”. For a feminine fāʿil the verb takes a tāʾ. This is required for a female named right after the verb, قَامَتْ هِنْدٌ (qāmat Hindun), “Hind stood”. It is free for a word that is feminine only in grammar: “the sun rose” is طَلَعَتِ الشَّمْسُ (ṭalaʿati al-shamsu) or طَلَعَ الشَّمْسُ (ṭalaʿa al-shamsu).",
+    "Its place is right after the verb, before the object. The object may step between them, for the endings show who is who. Where they cannot be heard and nothing else decides, the first noun is the fāʿil: ضَرَبَ مُوسَى عِيسَى (ḍaraba Mūsā ʿĪsā), “Mūsā hit ʿĪsā”."
+  ],
+  "recognise": [
+    "Find the verb, or a word that works like one, such as a participle.",
+    "Look after it for a noun in rafʿ: with ḍamma, with alif in a dual, with wāw in a sound masculine plural or in akhūka, “your brother”.",
+    "Ask “who?” of the verb: who stood? who died? The answer is the fāʿil.",
+    "If no noun answers, take the pronoun: the tāʾ in ضَرَبْتُ (ḍarabtu), “I struck”, the wāw in ضَرَبُوا (ḍarabū), “they struck”, or a hidden “he”, “she”, “I” or “you”. The silent -t of “she struck” is only the sign of the feminine.",
+    "Look at the vowels of the verb. If it is passive, the noun in rafʿ is not the fāʿil but its deputy."
+  ],
+  "kinds": [
+    {
+      "name": "A noun you see",
+      "arabic": "الظَّاهِرُ",
+      "text": "The verb before it is always singular.",
+      "example": "قَامَ أَخُوكَ"
+    },
+    {
+      "name": "An attached pronoun",
+      "arabic": "الضَّمِيرُ الْبَارِزُ",
+      "text": "A letter or two at the end of the verb, in the place of rafʿ: -tu, “I”; the wāw, “they”.",
+      "example": "ضَرَبْتُ"
+    },
+    {
+      "name": "A hidden pronoun",
+      "arabic": "الضَّمِيرُ الْمُسْتَتِرُ",
+      "text": "It is meant, but no letter shows it: “Zayd, he struck”.",
+      "example": "زَيْدٌ ضَرَبَ"
+    },
+    {
+      "name": "A clause read as a noun",
+      "arabic": "فِي تَأْوِيلِ الْمُفْرَدِ",
+      "text": "أَنْ (an) or أَنَّ (anna) with what follows: “it has reached me that you are standing”, that is, your standing.",
+      "example": "بَلَغَنِي أَنَّكَ قَائِمٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "قَامَ زَيْدٌ",
-      "text": "Zayd stood: zaydun is the fāʿil."
+      "text": "Zayd stood.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "قَامَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" }
+      ]
     },
     {
       "arabic": "قُمْتُ",
-      "text": "I stood: the -tu is the fāʿil."
+      "text": "I stood.",
+      "irab": [
+        { "word": "قُمْتُ", "role": "past verb, fixed on sukūn; the -tu is its doer (fāʿil), a pronoun in the place of rafʿ" }
+      ]
+    },
+    {
+      "arabic": "قَدْ أَفْلَحَ الْمُؤْمِنُونَ",
+      "text": "The believers have prospered.",
+      "source": "al-Muʾminūn 23:1",
+      "irab": [
+        { "word": "قَدْ", "role": "a particle that confirms the verb" },
+        { "word": "أَفْلَحَ", "role": "past verb, fixed on fatḥa; singular, though its doer is a plural" },
+        { "word": "الْمُؤْمِنُونَ", "role": "its doer (fāʿil), in rafʿ with wāw: a sound masculine plural" }
+      ]
+    },
+    {
+      "arabic": "وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ",
+      "text": "And when his Lord tried Abraham. The fāʿil comes last, for its “his” goes back to Abraham.",
+      "source": "al-Baqara 2:124",
+      "irab": [
+        { "word": "وَإِذِ", "role": "the wāw joins; idh, “when”, is an adverb (ẓarf) of past time, fixed on sukūn (the kasra only joins the next word), in the place of naṣb by an unsaid “remember”" },
+        { "word": "ابْتَلَى", "role": "past verb, fixed on a fatḥa that the alif cannot show" },
+        { "word": "إِبْرَاهِيمَ", "role": "direct object, put first, in naṣb with fatḥa" },
+        { "word": "رَبُّهُ", "role": "its doer (fāʿil), in rafʿ with ḍamma; -hu is muḍāf ilayhi, in the place of jarr" }
+      ]
     }
   ],
-  "related": [
-    "jumla-filiyya",
-    "maful-bih"
+  "compare": [
+    {
+      "slug": "mubtada",
+      "text": "The verb before the noun makes a fāʿil, the noun before the verb a mubtadaʾ. Try a dual: ضَرَبَ الزَّيْدَانِ (ḍaraba al-Zaydāni) has the noun as fāʿil; in الزَّيْدَانِ ضَرَبَا (al-Zaydāni ḍarabā) the fāʿil is the alif, “they two”."
+    },
+    {
+      "slug": "naib-al-fail",
+      "text": "In ضَرَبَ زَيْدٌ (ḍaraba Zaydun) Zayd struck. In ضُرِبَ زَيْدٌ (ḍuriba Zaydun) he was struck: the act fell on him, and he only stands in the doer's place."
+    }
   ],
-  "term": "fail",
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "kafiya",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 13, "text": 0 },
+    { "book": "qatr", "lesson": 24, "text": 0 },
+    { "book": "kafiya", "lesson": 20, "text": 0 },
+    { "book": "alfiyya", "lesson": 69, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 13 },
+    { "book": "nahwmir", "lesson": 26 },
+    { "book": "hidaya", "lesson": 9 },
+    { "book": "izhar", "lesson": 29 },
+    { "book": "qatr", "lesson": 24 },
+    { "book": "qatr", "lesson": 25 },
+    { "book": "kafiya", "lesson": 20 },
+    { "book": "alfiyya", "lesson": 69 }
+  ],
+  "quiz": ["ajurrumiyya-13-2", "ajurrumiyya-13-3", "ajurrumiyya-13-4", "hidaya-9-4", "qatr-25-3"],
+  "related": ["naib-al-fail", "maful-bih", "jumla-filiyya", "mubtada", "damir-mustatir", "tanazu"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

@@ -1,0 +1,195 @@
+{
+  "slug": "nun-al-wiqaya",
+  "name": "The protecting nūn (nūn al-wiqāya)",
+  "arabic": "نُونُ الْوِقَايَةِ",
+  "transliteration": "nūn al-wiqāya",
+  "alsoKnownAs": [
+    "nun al-wiqaya",
+    "nun al-wiqayah",
+    "noon al-wiqaya",
+    "nūn of protection",
+    "protecting nun",
+    "guarding nun",
+    "-nī",
+    "ni in Arabic",
+    "yāʾ al-mutakallim"
+  ],
+  "category": "particles",
+  "definition": "The n between a verb and “me”. It keeps a kasra away from the end of the verb: ḍarabanī, “he hit me”, is ḍaraba, n, and the ī of “me”.",
+  "facts": {
+    "english": "The n of -nī, “me”",
+    "state": "With kasra, before the yāʾ of “me”"
+  },
+  "body": [
+    "“He hit me” is ضَرَبَنِي (ḍarabanī). The pronoun in it is only the long ī at the end, the yāʾ of the speaker. That yāʾ wants a kasra before it, as in غُلَامِي (ghulāmī), “my servant”. But a kasra does not belong at the end of a verb: it is the sister of jarr, and jarr is for nouns. So a nūn comes between them and takes the kasra, and ḍaraba keeps its own fatḥa. Wiqāya means “protection”.",
+    "With a verb the nūn is required: in the past, ḍarabanī; in the muḍāriʿ, يَضْرِبُنِي (yaḍribunī), “he hits me”; in the imperative, أَكْرِمْنِي (akrimnī), “honour me!”. One case leaves a choice. Where the verb already ends in the nūn of rafʿ, as in “they hit me”, both يَضْرِبُونَنِي (yaḍribūnanī) and يَضْرِبُونِي (yaḍribūnī) are right.",
+    "A verb does sometimes end in a kasra, as in قُلِ الْحَقُّ (quli al-ḥaqqu), “say: the truth …” (al-Kahf 18:29). Jāmī answers that this kasra is there by chance. It keeps two silent letters apart, and goes when the next word changes. The nūn keeps off only a kasra that would stand there by right.",
+    "Some particles and a few nouns take the nūn as well, to save the vowel or the sukūn at their own end. How far they need it differs from word to word: see the list below."
+  ],
+  "recognise": [
+    "Look for -nī at the end of a word that means “me” or “I”.",
+    "Take it off. If a whole verb or particle is left, such as ḍaraba or layta, the nūn is the protecting one.",
+    "In the parsing keep the two apart: the nūn protects, and only the yāʾ is the pronoun, here the object.",
+    "Compare “us”: ضَرَبَنَا (ḍarabanā), “he hit us”. There the pronoun is -nā itself, and no nūn has been added."
+  ],
+  "kinds": [
+    {
+      "name": "With every verb: required",
+      "arabic": "مَعَ الْفِعْلِ",
+      "text": "Without it only in verse, as laysī for laysanī, “not me”.",
+      "example": "ضَرَبَنِي"
+    },
+    {
+      "name": "With min and ʿan",
+      "arabic": "مِنْ وَعَنْ",
+      "text": "“From me”, “about me”. Ibn Mālik requires it, except in verse; al-Kāfiya calls it the better form.",
+      "example": "مِنِّي"
+    },
+    {
+      "name": "With layta: much preferred",
+      "arabic": "لَيْتَ",
+      "text": "“Would that I were dust!” (al-Nabaʾ 78:40). Laytī is rare. The nūn is also the usual form in ladunnī, “from me”, and qadnī, “enough for me”.",
+      "example": "يَا لَيْتَنِي كُنْتُ تُرَابًا"
+    },
+    {
+      "name": "With inna, anna, kaʾanna, lākinna: free",
+      "arabic": "إِنَّ وَأَنَّ وَكَأَنَّ وَلَكِنَّ",
+      "text": "Both forms are good. One sūra has innanī anā Allāhu, “I am God” (Ṭāhā 20:14), and innī anā rabbuka, “I am your Lord” (Ṭāhā 20:12).",
+      "example": "إِنَّنِي أَنَا اللَّهُ"
+    },
+    {
+      "name": "With laʿalla: mostly left out",
+      "arabic": "لَعَلَّ",
+      "text": "“That I may reach the ways” (Ghāfir 40:36). Its lāms are close in sound to a nūn, so one nūn more is felt to be too many.",
+      "example": "لَعَلِّي أَبْلُغُ الْأَسْبَابَ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "ضَرَبَنِي زَيْدٌ",
+      "text": "Zayd hit me.",
+      "source": "Qaṭr al-nadā",
+      "irab": [
+        {
+          "word": "ضَرَبَنِي",
+          "role": "past verb, fixed on fatḥa, which the nūn protects; the yāʾ is its object, in the place of naṣb"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "its doer, in rafʿ with ḍamma"
+        }
+      ]
+    },
+    {
+      "arabic": "أَعْجَبَنِي قِيَامُ زَيْدٍ",
+      "text": "Zayd's standing pleased me.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        {
+          "word": "أَعْجَبَنِي",
+          "role": "past verb, fixed on fatḥa; the protecting nūn; the yāʾ is its object, in the place of naṣb"
+        },
+        {
+          "word": "قِيَامُ",
+          "role": "its doer, in rafʿ with ḍamma; it is muḍāf"
+        },
+        {
+          "word": "زَيْدٍ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        }
+      ]
+    },
+    {
+      "arabic": "يَا لَيْتَنِي كُنْتُ تُرَابًا",
+      "text": "Would that I were dust!",
+      "source": "al-Nabaʾ 78:40",
+      "irab": [
+        {
+          "word": "يَا",
+          "role": "“O”, here only to call attention"
+        },
+        {
+          "word": "لَيْتَنِي",
+          "role": "layta, a sister of inna; the protecting nūn; the yāʾ is its ism, in the place of naṣb"
+        },
+        {
+          "word": "كُنْتُ",
+          "role": "kāna, fixed on sukūn; the tāʾ is its ism, in the place of rafʿ"
+        },
+        {
+          "word": "تُرَابًا",
+          "role": "predicate (khabar) of kāna, in naṣb with fatḥa; the whole sentence is the predicate (khabar) of layta"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "afal-khamsa",
+      "text": "In يَضْرِبُونَ (yaḍribūna), “they hit”, the nūn is a sign of rafʿ. It has a fatḥa, stands without any “me”, and drops after lan and lam. The protecting nūn has nothing to do with rafʿ and stays in jazm: إِنْ تَضْرِبْنِي (in taḍribnī), “if you hit me”."
+    },
+    {
+      "slug": "nun-al-tawkid",
+      "text": "The nūn of emphasis adds “surely” and stands at the very end: اضْرِبَنَّ (iḍribanna), “do hit!”. The protecting nūn has no meaning of its own and stands before the yāʾ of “me”."
+    }
+  ],
+  "passages": [
+    {
+      "book": "kafiya",
+      "lesson": 125,
+      "text": 1
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 25,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 26,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 25
+    },
+    {
+      "book": "kafiya",
+      "lesson": 125
+    },
+    {
+      "book": "jami",
+      "lesson": 132
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 25
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 26
+    }
+  ],
+  "quiz": [
+    "ajurrumiyya-25-2",
+    "jami-132-1",
+    "kafiya-125-4",
+    "kafiya-125-6",
+    "kafiya-125-5"
+  ],
+  "related": [
+    "damir",
+    "inna-wa-akhawatuha",
+    "afal-khamsa",
+    "nun-al-tawkid",
+    "maful-bih",
+    "bina"
+  ],
+  "books": [
+    "ajurrumiyya",
+    "kafiya",
+    "alfiyya"
+  ]
+}

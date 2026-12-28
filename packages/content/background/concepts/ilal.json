@@ -1,41 +1,203 @@
 {
   "slug": "ilal",
   "name": "Change of the weak letters (iʿlāl)",
-  "arabic": "الإِعْلَالُ",
+  "arabic": "الْإِعْلَالُ",
   "transliteration": "al-iʿlāl",
   "alsoKnownAs": [
     "ilal",
+    "i'lal",
+    "ilaal",
     "iʿlāl",
-    "qalb",
-    "weak letter changes"
+    "weak letter changes",
+    "vowel changes in weak verbs",
+    "iʿlāl bi-l-qalb",
+    "iʿlāl bi-l-naql",
+    "iʿlāl bi-l-ḥadhf"
   ],
   "category": "sound-weak",
-  "definition": "The changes that wāw, yāʾ and alif (and hamza) undergo in a word for ease of speech: turned into another letter, made silent, or dropped.",
+  "definition": "The changes of the weak letters for ease of speech: turned into another letter, made silent, or dropped. So qawala became qāla, “he said”.",
+  "facts": {
+    "english": "Changes of the weak radicals",
+    "asks": "What happened to the weak letter?"
+  },
   "body": [
-    "Iʿlāl has three kinds. By change (qalb) a weak letter becomes another: the wāw of the root w-z-n becomes yāʾ in mīzān, whose underlying form is miwzān. By making silent (taskīn or naql) a weak letter loses its vowel to the letter before it: yaqūlu from an underlying yaqwulu. By dropping (ḥadhf) it falls away: the wāw of waʿada in yaʿidu and ʿid.",
-    "The books of ṣarf give most of their pages to these rules, in the chapters on the mithāl, the ajwaf, the nāqiṣ and the lafīf: Marāḥ al-arwāḥ has a chapter for each, and al-Shāfiya and al-Mumtiʿ set out the rules with their conditions and exceptions. Where a form keeps its weak letter against the rule it is called shādhdh."
+    "Al-Shāfiya defines iʿlāl in a few words: changing a weak letter to lighten it. The weak letters are wāw, yāʾ and alif. Two limits follow. What happens to a hamza or to a firm letter has other names. And a change that a governor asks for is not meant: akhūka and akhāka, “your brother”, differ in case, not for ease.",
+    "There are three ways, and the root q-w-l shows them all. The letter turns into another (qalb): قَوَلَ (qawala) became قَالَ (qāla), “he said”. Or it loses its vowel (iskān), which often moves to the letter before it, if that is silent, without a vowel (naql): يَقْوُلُ (yaqwulu) became يَقُولُ (yaqūlu), “he says”. Or it drops (ḥadhf): قُلْ (qul), “say!”, has no wāw left.",
+    "A few rules cover most forms. A wāw or yāʾ with a vowel after a fatḥa becomes an alif. A silent wāw after a kasra becomes a yāʾ, a silent yāʾ after a ḍamma a wāw: مُوسِرٌ (mūsirun), “rich”, from muysir. A wāw between a yāʾ and a kasra drops. So does a weak letter that meets another silent letter.",
+    "A weak letter can also have a reason to stay. In قَوْلٌ (qawlun), “a saying”, the wāw is silent from the start, after a light fatḥa. In طَوَى (ṭawā), “he folded”, only the last letter is changed, so that two changes do not meet. عَوِرَ (ʿawira), “he was one-eyed”, keeps its wāw though the cause is there."
+  ],
+  "recognise": [
+    "Find the root and put it on the measure of a sound verb. Q-w-l on faʿala gives qawala: that is the base.",
+    "Ask two questions: which vowel has the weak letter, and which has the letter before it? Marāḥ al-arwāḥ draws all its cases from these two.",
+    "Apply the rule that fits: turn the letter, move its vowel, or drop it.",
+    "Look at the result. If two silent letters now stand together, the weak one goes: li-yaqūl becomes li-yaqul, “let him say”."
+  ],
+  "kinds": [
+    {
+      "name": "Turning (qalb)",
+      "arabic": "الْقَلْبُ",
+      "text": "The weak letter becomes another weak letter, or a hamza, as in qāʾil, “saying”.",
+      "example": "مِيزَانٌ"
+    },
+    {
+      "name": "Moving the vowel (naql, iskān)",
+      "arabic": "الْإِعْلَالُ بِالنَّقْلِ",
+      "text": "The vowel goes back to the silent letter before it. If that letter has a vowel already, it is only taken off, as in yarmī, “he throws”.",
+      "example": "يَقُولُ"
+    },
+    {
+      "name": "Dropping (ḥadhf)",
+      "arabic": "الْإِعْلَالُ بِالْحَذْفِ",
+      "text": "The weak letter falls away, and a vowel or a tāʾ may be left to recall it.",
+      "example": "يَعِدُ"
+    }
   ],
   "examples": [
     {
       "arabic": "مِوْزَانٌ ← مِيزَانٌ",
-      "text": "miwzān becomes mīzān: the wāw after a kasra turns to yāʾ (Marāḥ al-arwāḥ)."
+      "text": "miwzān becomes mīzān, “scales”: the wāw after a kasra turns into a yāʾ.",
+      "source": "Marāḥ al-arwāḥ",
+      "irab": [
+        {
+          "word": "مِوْزَانٌ",
+          "role": "the base: root w-z-n, measure mifʿāl"
+        },
+        {
+          "word": "مِيزَانٌ",
+          "role": "the form in use: the wāw was silent after a kasra and became a yāʾ, now a long ī"
+        }
+      ]
     },
     {
-      "arabic": "وَعَدَ – يَعِدُ – عِدْ",
-      "text": "waʿada, yaʿidu, ʿid: the wāw drops in the present and the imperative."
+      "arabic": "وَعَدَ يَعِدُ عِدْ",
+      "text": "waʿada, yaʿidu, ʿid, “to promise”: the wāw drops in the present and the imperative.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "وَعَدَ",
+          "role": "past, root w-ʿ-d: at the head of a word the wāw stays"
+        },
+        {
+          "word": "يَعِدُ",
+          "role": "muḍāriʿ, from yawʿidu: the wāw dropped between the yāʾ and the kasra"
+        },
+        {
+          "word": "عِدْ",
+          "role": "imperative: it follows the muḍāriʿ"
+        }
+      ]
+    },
+    {
+      "arabic": "قِيلَ",
+      "text": "qīla, “it was said”: two changes, one after the other.",
+      "source": "al-Maqṣūd",
+      "irab": [
+        {
+          "word": "قِيلَ",
+          "role": "passive past, from quwila on the measure fuʿila: the kasra moved back to the qāf, and the wāw, now silent after a kasra, became a yāʾ"
+        }
+      ]
+    },
+    {
+      "arabic": "وَوَضَعَ الْمِيزَانَ",
+      "text": "And He set up the balance.",
+      "source": "al-Raḥmān 55:7",
+      "irab": [
+        {
+          "word": "وَوَضَعَ",
+          "role": "the first wāw joins; past, root w-ḍ-ʿ, fixed on fatḥa: at the head of the verb the wāw stays; its doer is hidden: “He”"
+        },
+        {
+          "word": "الْمِيزَانَ",
+          "role": "direct object, in naṣb with fatḥa; root w-z-n, from miwzān"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "ibdal",
+      "text": "Ibdāl is putting any letter in the place of another. Iʿlāl concerns the weak letters alone, but it takes in moving a vowel and dropping as well. The alif of qāla is both. The ṭāʾ of اصْطَبَرَ (iṣṭabara), “he was patient”, for a tāʾ, is ibdāl only; the lost wāw of yaʿidu is iʿlāl only."
+    },
+    {
+      "slug": "takhfif-al-hamza",
+      "text": "The hamza can be turned into another letter or dropped too: rās for raʾs, “a head”. But it is not a weak letter, so the books treat this apart, and as a rule it is allowed, not required."
+    }
+  ],
+  "passages": [
+    {
+      "book": "maqsud",
+      "lesson": 30,
+      "text": 0
+    },
+    {
+      "book": "izzi",
+      "lesson": 19,
+      "text": 0
+    },
+    {
+      "book": "marah",
+      "lesson": 44,
+      "text": 1
+    },
+    {
+      "book": "shafiya",
+      "lesson": 149,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "maqsud",
+      "lesson": 20
+    },
+    {
+      "book": "maqsud",
+      "lesson": 22
+    },
+    {
+      "book": "izzi",
+      "lesson": 18
+    },
+    {
+      "book": "marah",
+      "lesson": 44
+    },
+    {
+      "book": "marah",
+      "lesson": 48
+    },
+    {
+      "book": "shafiya",
+      "lesson": 149
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 261
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 264
+    }
+  ],
+  "quiz": [
+    "maqsud-20-1",
+    "maqsud-20-7",
+    "maqsud-22-2",
+    "marah-48-1",
+    "shafiya-149-2"
   ],
   "related": [
     "mutall",
+    "huruf-al-illa",
     "ibdal",
     "idgham",
-    "mithal",
     "ajwaf",
-    "naqis",
     "asl"
   ],
   "books": [
     "shafiya",
-    "izzi"
+    "izzi",
+    "alfiyya"
   ]
 }

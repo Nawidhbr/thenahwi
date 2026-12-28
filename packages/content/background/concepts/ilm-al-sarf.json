@@ -3,31 +3,84 @@
   "name": "Morphology (ṣarf)",
   "arabic": "عِلْمُ الصَّرْفِ",
   "transliteration": "ʿilm al-ṣarf",
-  "alsoKnownAs": [
-    "sarf",
-    "tasrif",
-    "taṣrīf",
-    "Arabic morphology"
-  ],
+  "alsoKnownAs": ["sarf", "serf", "what is sarf", "ilm al-sarf", "ilm us sarf", "ilm e sarf", "taṣrīf", "tasrif", "tasreef", "Arabic morphology", "Arabic conjugation", "sarf and nahw"],
   "category": "foundations",
-  "definition": "The science of the forms of single words: how one root takes different patterns, and what changes inside a word apart from its ending.",
+  "definition": "Ṣarf is Arabic morphology: the science of the single word, and of how one root takes many forms, such as naṣara, “he helped”, and nāṣir, “helper”.",
+  "facts": {
+    "english": "Morphology",
+    "asks": "What form is this word, and how is it made?",
+    "opposite": "Naḥw, the science of the sentence"
+  },
   "body": [
-    "Ṣarf, also called taṣrīf, looks at a word on its own. It studies the patterns (awzān) that root letters are poured into, how a verb is conjugated through persons and tenses, and how nouns such as the doer and the one acted on are derived from one root.",
-    "In the madrasa, ṣarf is usually read first, because naḥw speaks of the endings of words whose forms the student must already recognise. A saying the teachers repeat calls ṣarf the mother of the sciences and naḥw their father."
+    "From the root n-ṣ-r come نَصَرَ (naṣara), “he helped”, يَنْصُرُ (yanṣuru), “he helps”, نَاصِرٌ (nāṣirun), “a helper”, and مَنْصُورٌ (manṣūrun), “one who is helped”. Each form has a meaning that no other gives. Al-ʿIzzī defines ṣarf, or taṣrīf, by this: turning a single origin into different forms, for meanings that are obtained only through them. As an ordinary word taṣrīf means “change”.",
+    "Al-Shāfiya defines it as the science: a knowledge of rules by which one knows the states of the patterns of words that are not iʿrāb. The last words draw the border with naḥw. The end of yaḍribu, yaḍriba, yaḍrib is changed by governors and belongs to naḥw; everything else about its form belongs to ṣarf. Its subject is the declinable noun and the verb that changes. Particles and fixed words have no such forms.",
+    "What does one learn first? The scale f-ʿ-l, on which every word is weighed, and one sound verb through all its persons. Then the bare and the augmented patterns, then the weak, doubled and hamzated verbs, whose letters change. The fruit is that one recognises a word and can find it, by its root, in a dictionary. Al-Mabādiʾ, our own free first book (level 0), begins with ṣarf and explains its first terms one by one.",
+    "At first ṣarf was a part of naḥw, as in Sībawayh's al-Kitāb. Later scholars name Muʿādh al-Harrāʾ of Kufa (d. 187/803) as the first to treat it by itself, but no book of his survives. The oldest that does is al-Taṣrīf of al-Māzinī (d. 249/863). The madrasas of India and the Ottoman lands begin with ṣarf, with Mīzān al-ṣarf and al-Amthila, for one must know a word before one can judge its ending. Marāḥ al-arwāḥ calls ṣarf the mother of the sciences and naḥw their father."
+  ],
+  "recognise": [
+    "Is the question about the inside of a word: its root, its pattern, an added or a missing letter? That is ṣarf.",
+    "Is it about tense, person, active and passive, singular and plural, or how a participle is made? That is ṣarf.",
+    "Is it about the last vowel and what brings it about? Then it is naḥw.",
+    "To work on a word as ṣarf does, find the root letters, weigh the word on f-ʿ-l, and explain what was added, changed or dropped."
   ],
   "examples": [
     {
       "arabic": "نَصَرَ، يَنْصُرُ، نَاصِرٌ، مَنْصُورٌ",
-      "text": "From one root, n-ṣ-r: he helped, he helps, a helper, helped."
+      "text": "From one root: he helped, he helps, a helper, one who is helped.",
+      "source": "al-Amthila",
+      "irab": [
+        { "word": "نَصَرَ", "role": "root n-ṣ-r, pattern faʿala: past, “he”, active" },
+        { "word": "يَنْصُرُ", "role": "pattern yafʿulu: a yāʾ added in front, muḍāriʿ, “he”" },
+        { "word": "نَاصِرٌ", "role": "pattern fāʿil: an alif added after the first root letter, active participle" },
+        { "word": "مَنْصُورٌ", "role": "pattern mafʿūl: a mīm in front and a wāw before the last letter, passive participle" }
+      ]
+    },
+    {
+      "arabic": "إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ",
+      "text": "If you help God, He will help you.",
+      "source": "Muḥammad 47:7",
+      "irab": [
+        { "word": "إِنْ", "role": "particle of the condition; as a particle it is outside ṣarf" },
+        { "word": "تَنْصُرُوا", "role": "root n-ṣ-r, muḍāriʿ: the tāʾ and the wāw say “you” (plural); its nūn has dropped, which naḥw explains as jazm" },
+        { "word": "اللَّهَ", "role": "the object, in naṣb with fatḥa" },
+        { "word": "يَنْصُرْكُمْ", "role": "the same root and tense with the yāʾ of “he”; kum, “you”, is the object" }
+      ]
+    },
+    {
+      "arabic": "قَالَ",
+      "text": "He said.",
+      "source": "Marāḥ al-arwāḥ",
+      "irab": [
+        { "word": "قَالَ", "role": "root q-w-l, pattern faʿala: qawala became qāla, for a wāw with a vowel after a fatḥa turns into alif" }
+      ]
     }
   ],
-  "related": [
-    "ilm-al-nahw",
-    "mizan"
+  "compare": [
+    {
+      "slug": "ilm-al-nahw",
+      "text": "Ṣarf looks at the word on its own, naḥw at the word in its sentence. Why is it nāṣir and not manṣūr? Ṣarf answers. Why is it nāṣirun here and nāṣiran there? Naḥw answers."
+    },
+    {
+      "slug": "ghayr-munsarif",
+      "text": "The word ṣarf has a second sense. In mamnūʿ min al-ṣarf, “barred from ṣarf”, it is the tanwīn of a fully declined noun. That is a matter of endings and belongs to naḥw."
+    }
   ],
+  "passages": [
+    { "book": "izzi", "lesson": 1, "text": 0 },
+    { "book": "lamiyya", "lesson": 1, "text": 1 },
+    { "book": "shafiya", "lesson": 2, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "amthila", "lesson": 1 },
+    { "book": "mizan", "lesson": 1 },
+    { "book": "izzi", "lesson": 1 },
+    { "book": "marah", "lesson": 1 },
+    { "book": "lamiyya", "lesson": 1 },
+    { "book": "shafiya", "lesson": 2 },
+    { "book": "shafiya", "lesson": 13 }
+  ],
+  "quiz": ["izzi-1-1", "izzi-1-2", "shafiya-2-5", "shafiya-2-4", "marah-1-1"],
+  "related": ["ilm-al-nahw", "mizan", "ishtiqaq", "abwab", "ilal", "asl"],
   "term": "ilm-al-sarf",
-  "books": [
-    "izzi",
-    "shafiya"
-  ]
+  "books": ["izzi", "shafiya"]
 }

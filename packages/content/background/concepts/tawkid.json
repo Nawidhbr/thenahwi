@@ -3,36 +3,111 @@
   "name": "Emphasis (tawkīd)",
   "arabic": "التَّوْكِيدُ",
   "transliteration": "al-tawkīd",
-  "alsoKnownAs": [
-    "tawkid",
-    "tawkīd",
-    "taʾkīd",
-    "corroboration"
-  ],
+  "alsoKnownAs": ["tawkid", "tawkeed", "tawkīd", "takid", "taʾkīd", "corroboration", "emphasis", "muʾakkad", "tawkīd maʿnawī", "tawkīd lafẓī"],
   "category": "followers",
-  "definition": "A follower that confirms the word before it with set words (nafs, ʿayn, kull, ajmaʿ), agreeing with it in iʿrāb and definiteness.",
+  "definition": "A word that follows another and removes a doubt about it, in the same case: qāma Zaydun nafsuhu, “Zayd himself stood”.",
+  "facts": {
+    "english": "Corroboration, emphasis",
+    "state": "That of the word it stresses",
+    "asks": "Really he? Really all of them?"
+  },
   "body": [
-    "Qāma zaydun nafsuhu: Zayd himself stood, not someone sent by him. Raʾaytu al-qawma kullahum: I saw the people, all of them, not only some.",
-    "Al-Ājurrūmiyya teaches the 'meaning' kind with these words (al-nafs, al-ʿayn, kull, ajmaʿ and its followers aktaʿ, abtaʿ, abṣaʿ); repeating the word itself is the 'verbal' kind, taught in the longer books."
+    "Someone says: “The prince came.” Did he come himself, or did he send a messenger or a letter? With نَفْسُهُ (nafsuhu), “himself”, that doubt is gone: جَاءَ الْأَمِيرُ نَفْسُهُ (jāʾa al-amīru nafsuhu). Someone says: “I saw the people.” All of them, or most? كُلَّهُمْ (kullahum), “all of them”, leaves no one out. A word that does this is the tawkīd, also called taʾkīd; the word it stresses is the muʾakkad.",
+    "It is a follower (tābiʿ): it adds nothing new and takes the case of the word before it. In qāma Zaydun nafsuhu it is in rafʿ, in raʾaytu al-qawma kullahum in naṣb.",
+    "The emphasis of meaning uses a few set words. Nafs, ʿayn, kull, kilā and kiltā need a pronoun that goes back to the word they stress and agrees with it: nafsuhu, nafsuhā, kulluhum. Ajmaʿ mostly comes after kull and has no pronoun. Kull and ajmaʿ are said only of what has parts, or can be taken in part: not “Zayd came, all of him”, but “I bought the slave, all of him” is right, since one can buy a share.",
+    "Because of that pronoun the words of emphasis are definite. The Baṣrans therefore forbid them after an indefinite noun; the Kūfans and Ibn Mālik allow it where it tells something, as “a whole month”. If nafs or ʿayn stresses a joined pronoun of rafʿ, a separate pronoun comes first: ضَرَبْتَ أَنْتَ نَفْسُكَ (ḍarabta anta nafsuka), “you hit, you yourself”."
+  ],
+  "recognise": [
+    "Look for one of the set words (nafs, ʿayn, kull, kilā, kiltā, ajmaʿ) after a noun or a pronoun, or for the same word said twice.",
+    "Check the pronoun: it must go back to the word before it.",
+    "Compare the case: it is that of the word before.",
+    "Leave it out. The sentence stays whole and says the same, only less firmly."
+  ],
+  "kinds": [
+    {
+      "name": "Self",
+      "arabic": "النَّفْسُ وَالْعَيْنُ",
+      "text": "Not someone else. With a dual or a plural they take the plural form: anfusuhum, “they themselves”.",
+      "example": "جَاءَنِي الزَّيْدُونَ أَنْفُسُهُمْ"
+    },
+    {
+      "name": "Both",
+      "arabic": "كِلَا وَكِلْتَا",
+      "text": "Kilā for two masculine, kiltā for two feminine: “the two Zayds came, both of them”.",
+      "example": "جَاءَ الزَّيْدَانِ كِلَاهُمَا"
+    },
+    {
+      "name": "All",
+      "arabic": "كُلٌّ وَأَجْمَعُ",
+      "text": "No one left out. Aktaʿ, abtaʿ and abṣaʿ only strengthen ajmaʿ and come after it.",
+      "example": "مَرَرْتُ بِالْقَوْمِ أَجْمَعِينَ"
+    },
+    {
+      "name": "Saying it again",
+      "arabic": "التَّوْكِيدُ اللَّفْظِيُّ",
+      "text": "The emphasis of wording: the word itself is repeated. It may be a noun, a verb, a particle or a whole sentence.",
+      "example": "جَاءَ جَاءَ زَيْدٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "قَامَ زَيْدٌ نَفْسُهُ",
-      "text": "Zayd himself stood."
+      "text": "Zayd himself stood.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "قَامَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "نَفْسُهُ", "role": "tawkīd of Zayd, in rafʿ with ḍamma; muḍāf to the pronoun that goes back to him" }
+      ]
     },
     {
       "arabic": "رَأَيْتُ الْقَوْمَ كُلَّهُمْ",
-      "text": "I saw the people, all of them (al-Ājurrūmiyya)."
+      "text": "I saw the people, all of them.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "رَأَيْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer" },
+        { "word": "الْقَوْمَ", "role": "direct object, in naṣb with fatḥa" },
+        { "word": "كُلَّهُمْ", "role": "tawkīd of al-qawm, in naṣb with fatḥa; muḍāf to the pronoun hum" }
+      ]
+    },
+    {
+      "arabic": "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ",
+      "text": "So the angels bowed down, all of them together.",
+      "source": "al-Ḥijr 15:30",
+      "irab": [
+        { "word": "فَسَجَدَ", "role": "the fāʾ joins; past verb, fixed on fatḥa" },
+        { "word": "الْمَلَائِكَةُ", "role": "its doer, in rafʿ with ḍamma" },
+        { "word": "كُلُّهُمْ", "role": "tawkīd, in rafʿ with ḍamma; muḍāf to the pronoun hum" },
+        { "word": "أَجْمَعُونَ", "role": "second tawkīd, in rafʿ with wāw; it has no pronoun" }
+      ]
     }
   ],
-  "related": [
-    "naat",
-    "atf",
-    "badal"
+  "compare": [
+    {
+      "slug": "naat",
+      "text": "A naʿt tells something new of its noun, “sensible Zayd”; the tawkīd only makes sure of what was said, “Zayd himself”. Adjectives may be joined with wa, words of emphasis may not: one does not say kulluhum wa-ajmaʿūna."
+    },
+    {
+      "slug": "nun-al-tawkid",
+      "text": "That is a nūn at the end of a verb, not a word of its own. One verse has both: لَأُغْوِيَنَّهُمْ أَجْمَعِينَ (la-ughwiyannahum ajmaʿīna), “I will surely lead them all astray” (Ṣād 38:82). The double nūn stresses the verb, ajmaʿīna stresses “them”."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 22, "text": 0 },
+    { "book": "hidaya", "lesson": 28, "text": 0 },
+    { "book": "qatr", "lesson": 42, "text": 2 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 22 },
+    { "book": "nahwmir", "lesson": 35 },
+    { "book": "hidaya", "lesson": 28 },
+    { "book": "qatr", "lesson": 42 },
+    { "book": "kafiya", "lesson": 113 },
+    { "book": "kafiya", "lesson": 115 },
+    { "book": "alfiyya", "lesson": 146 },
+    { "book": "alfiyya", "lesson": 147 }
+  ],
+  "quiz": ["ajurrumiyya-22-2", "ajurrumiyya-22-7", "nahwmir-35-4", "hidaya-28-5", "kafiya-115-2"],
+  "related": ["naat", "badal", "atf", "nun-al-tawkid", "damir"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

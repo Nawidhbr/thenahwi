@@ -1,38 +1,108 @@
 {
   "slug": "zarf",
-  "name": "The adverb of time and place (ẓarf, mafʿūl fīh)",
+  "name": "The adverb of time and place (ẓarf)",
   "arabic": "الظَّرْفُ",
   "transliteration": "al-ẓarf",
-  "alsoKnownAs": [
-    "zarf",
-    "ẓarf",
-    "mafʿūl fīh",
-    "adverb of time",
-    "adverb of place"
-  ],
+  "alsoKnownAs": ["zarf", "ẓarf", "dharf", "maful fihi", "mafʿūl fīhi", "mafool fihi", "adverb of time", "adverb of place", "accusative of time and place", "ẓarf al-zamān", "ẓarf al-makān"],
   "category": "accusatives",
-  "definition": "A noun of time or place in naṣb, with the meaning of 'in' understood: al-yawma, today; amāma, in front.",
+  "definition": "A noun of time or place in naṣb, with “in” understood: ṣumtu yawma al-jumuʿati, “I fasted on Friday”.",
+  "facts": {
+    "english": "Adverbial accusative of time and place",
+    "state": "Naṣb, while “in” is not said",
+    "asks": "When? Where?",
+    "plural": "ظُرُوفٌ (ẓurūf)"
+  },
   "body": [
-    "Al-Ājurrūmiyya defines the ẓarf of time as the noun of time in naṣb 'by supposing fī': ṣumtu al-yawma means I fasted on (fī) the day. Its lists: al-yawma, al-laylata, ghudwatan, bukratan, saḥaran, ghadan … and for place amāma, khalfa, quddāma, warāʾa, fawqa, taḥta, ʿinda, maʿa …",
-    "When fī is said, the noun is no longer a ẓarf but in jarr after the particle."
+    "In صُمْتُ يَوْمَ الْجُمُعَةِ (ṣumtu yawma al-jumuʿati), “I fasted on Friday”, the word for “day” is in naṣb. It holds the sense of فِي (fī), “in”, but fī is not said. Such a noun is a ẓarf, “a vessel”: the act is in it as water is in a jar. As one of the five objects its name is mafʿūl fīhi, “that in which it is done”.",
+    "If fī is said, the noun goes into jarr, which al-Ājurrūmiyya calls khafḍ: جَلَسْتُ فِي الْمَسْجِدِ (jalastu fī al-masjidi), “I sat in the mosque”. And if nothing is done in the time, it is no ẓarf. In يَوْمُ الْجُمُعَةِ يَوْمٌ طَيِّبٌ (yawmu al-jumuʿati yawmun ṭayyibun), “Friday is a good day”, the day is what one speaks about: a mubtadaʾ, in rafʿ.",
+    "Every noun of time can be a ẓarf. Of the nouns of place only the vague ones can, those without bounds of their own: the six directions, such as “behind” and “above”, words like عِنْدَ (ʿinda), “with”, measures such as a mile, and a noun of place from the root of its own verb. A house has walls, so one says jalastu fī al-dāri. Al-Kāfiya makes an exception for دَخَلْتُ الدَّارَ (dakhaltu al-dāra), “I entered the house”; Ibn Mālik does not call that a ẓarf.",
+    "It is governed by what takes place in it, mostly a verb. In زَيْدٌ عِنْدَكَ (Zaydun ʿindaka), “Zayd is with you”, where the ẓarf is the predicate, one supplies a word such as “is settled”. A maṣdar may stand for a time: خَرَجْتُ طُلُوعَ الشَّمْسِ (kharajtu ṭulūʿa al-shamsi), “I went out at sunrise”."
+  ],
+  "recognise": [
+    "Look for a noun of time or place in naṣb, or a fixed word such as hunā, “here”.",
+    "Ask “when?” or “where?” of the verb.",
+    "Put “in” before it. If the sense stays, and fī is not said, it is a ẓarf.",
+    "Make sure the time or place is not itself what is spoken about, or what the act falls on."
+  ],
+  "kinds": [
+    {
+      "name": "Adverb of time",
+      "arabic": "ظَرْفُ الزَّمَانِ",
+      "text": "Vague, such as “a while”, or with fixed limits, such as “a month”: both take naṣb.",
+      "example": "سَافَرْتُ شَهْرًا"
+    },
+    {
+      "name": "Adverb of place",
+      "arabic": "ظَرْفُ الْمَكَانِ",
+      "text": "Only a vague place: “I sat behind you”.",
+      "example": "جَلَسْتُ خَلْفَكَ"
+    },
+    {
+      "name": "The free ẓarf",
+      "arabic": "الظَّرْفُ الْمُتَصَرِّفُ",
+      "text": "A word that is also used as a subject, a doer and so on, such as “day”.",
+      "example": "يَوْمُ الْجُمُعَةِ يَوْمٌ مُبَارَكٌ"
+    },
+    {
+      "name": "The bound ẓarf",
+      "arabic": "غَيْرُ الْمُتَصَرِّفِ",
+      "text": "A word that is only a ẓarf, or in jarr after a particle such as min: “from God”.",
+      "example": "مِنْ عِنْدِ اللَّهِ"
+    }
   ],
   "examples": [
     {
-      "arabic": "الْيَوْمَ",
-      "text": "today (a ẓarf of time)"
+      "arabic": "جَلَسْتُ الْيَوْمَ",
+      "text": "I sat today.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "جَلَسْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer" },
+        { "word": "الْيَوْمَ", "role": "ẓarf of time, in naṣb with fatḥa; attached to jalastu" }
+      ]
     },
     {
-      "arabic": "أَمَامَ",
-      "text": "in front (a ẓarf of place)"
+      "arabic": "جَلَسْتُ أَمَامَ الشَّيْخِ",
+      "text": "I sat in front of the shaykh.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "جَلَسْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer" },
+        { "word": "أَمَامَ", "role": "ẓarf of place, in naṣb with fatḥa; attached to jalastu; it is muḍāf" },
+        { "word": "الشَّيْخِ", "role": "muḍāf ilayhi, in jarr with kasra" }
+      ]
+    },
+    {
+      "arabic": "كُنَّا نَقْعُدُ مِنْهَا مَقَاعِدَ لِلسَّمْعِ",
+      "text": "We used to sit there in places for listening: the noun of place has the root of its verb.",
+      "source": "al-Jinn 72:9"
     }
   ],
-  "related": [
-    "hal",
-    "maful-bih"
+  "compare": [
+    {
+      "slug": "maful-bih",
+      "text": "In صُمْتُ يَوْمَ الْجُمُعَةِ (ṣumtu yawma al-jumuʿati), “I fasted on Friday”, the day is when I fasted: a ẓarf. In شَهِدْتُ يَوْمَ الْجُمُعَةِ (shahidtu yawma al-jumuʿati), “I witnessed the Friday”, the day is the very thing I witnessed: a mafʿūl bihi. Try “in”: only the first allows it."
+    },
+    {
+      "slug": "ism-zaman-makan",
+      "text": "The noun of time and place is a form in ṣarf: a noun made on a pattern, such as majlis, “place of sitting”. The ẓarf is a role in the sentence. Such a noun is a ẓarf only beside a verb of its own root: جَلَسْتُ مَجْلِسَ زَيْدٍ (jalastu majlisa Zaydin), “I sat where Zayd sits”."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 27, "text": 0 },
+    { "book": "hidaya", "lesson": 19, "text": 1 },
+    { "book": "kafiya", "lesson": 66, "text": 0 },
+    { "book": "alfiyya", "lesson": 89, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 27 },
+    { "book": "hidaya", "lesson": 19 },
+    { "book": "izhar", "lesson": 6 },
+    { "book": "qatr", "lesson": 33 },
+    { "book": "kafiya", "lesson": 66 },
+    { "book": "kafiya", "lesson": 67 },
+    { "book": "alfiyya", "lesson": 89 },
+    { "book": "alfiyya", "lesson": 90 }
+  ],
+  "quiz": ["ajurrumiyya-27-1", "ajurrumiyya-27-2", "ajurrumiyya-27-5", "hidaya-19-3", "alfiyya-89-2"],
+  "related": ["maful-bih", "hal", "huruf-al-jarr", "mutaalliq", "khabar", "ism-zaman-makan"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

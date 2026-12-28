@@ -1,26 +1,171 @@
 {
   "slug": "shahid",
-  "name": "Evidence verse (shāhid)",
+  "name": "The proof text (shāhid)",
   "arabic": "الشَّاهِدُ",
   "transliteration": "al-shāhid",
   "alsoKnownAs": [
     "shahid",
-    "shāhid",
+    "shaahid",
     "shawahid",
     "shawāhid",
-    "evidence",
-    "proof verse"
+    "shahid in grammar",
+    "proof text",
+    "proof verse",
+    "evidence verse",
+    "locus probans",
+    "istishhād",
+    "istishhad"
   ],
   "category": "jargon",
-  "definition": "A verse of poetry, a verse of the Qurʾān or a saying of the Arabs quoted to prove a rule; plural shawāhid.",
+  "definition": "A line of poetry, a verse of the Qurʾān or a saying of the Arabs that is quoted to prove a rule of grammar; plural shawāhid.",
+  "facts": {
+    "english": "Proof text, evidence",
+    "plural": "شَوَاهِدُ (shawāhid)",
+    "opposite": "مِثَالٌ (mithāl), a made-up example"
+  },
   "body": [
-    "The books of grammar are built on their evidence: Sībawayh's al-Kitāb quotes about a thousand verses, and it is often said that fifty of them have no known poet. Later scholars wrote whole books on the evidence of the great handbooks: al-ʿAynī's al-Maqāṣid al-naḥwiyya explains every verse quoted in four commentaries on the Alfiyya, and al-Suyūṭī commented on the evidence of the Mughnī.",
-    "A shāhid is different from a mithāl, an example the grammarian makes up to show a rule (zaydun qāʾimun): the example teaches, the shāhid proves."
+    "Shāhid means “witness”. The rules of Arabic were drawn from what the Arabs said, so whoever states a rule must be able to call a witness for it. That is the shāhid. It differs from the mithāl, an example the grammarian makes himself, such as زَيْدٌ قَائِمٌ (Zaydun qāʾimun): the mithāl shows a rule, the shāhid proves it.",
+    "The witnesses are of a few kinds: the Qurʾān and its readings, the poetry of the old Arabs, the speech of Bedouin, and in some books ḥadīth. In a commentary they come after “as in His saying, exalted is He” or “as the poet says”. Often the poet is not named. Sībawayh's al-Kitāb quotes about a thousand lines of verse, and it is often said that the poets of fifty are unknown.",
+    "A witness can be questioned. The commentators have four answers. The line is also handed down in another form, in which the proof is gone. It is a licence of verse and no rule. The words can be parsed differently. Or the meaning would be ruined if one parsed them so.",
+    "The witnesses have books of their own. The best known is al-Maqāṣid al-naḥwiyya of al-ʿAynī (d. 855/1451), which explains every line quoted in four commentaries on the Alfiyya: who said it, what it means and where its point lies."
   ],
-  "examples": [],
+  "recognise": [
+    "Look for the opening words: ka-qawlihi taʿālā before the Qurʾān, ka-qawli al-shāʿir or wa-anshadū, “and they recite”, before verse.",
+    "Find the one word the line is quoted for. The rest is only there to carry it.",
+    "Ask what the ending of that word would be if the rule were not true. If nothing changes, you have not found the point yet."
+  ],
+  "kinds": [
+    {
+      "name": "The Qurʾān",
+      "arabic": "كَقَوْلِهِ تَعَالَى",
+      "text": "The Book of God, with its readings: a single reading can be the witness.",
+      "example": "آتُونِي أُفْرِغْ عَلَيْهِ قِطْرًا"
+    },
+    {
+      "name": "Poetry",
+      "arabic": "كَقَوْلِ الشَّاعِرِ",
+      "text": "Lines of the old poets, named or not.",
+      "example": "وَمَا كَانَ نَفْسًا بِالْفِرَاقِ تَطِيبُ"
+    },
+    {
+      "name": "Ḥadīth",
+      "arabic": "الْحَدِيثُ",
+      "text": "Ibn Mālik builds on it: “angels follow one another among you”.",
+      "example": "يَتَعَاقَبُونَ فِيكُمْ مَلَائِكَةٌ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "آتُونِي أُفْرِغْ عَلَيْهِ قِطْرًا",
+      "text": "“Bring me, that I may pour over it, molten copper.” Both verbs want the copper as their object. The Basrans say that the second gets it, and this verse is their witness: otherwise the second would have a pronoun, ufrighhu.",
+      "source": "al-Kahf 18:96"
+    },
+    {
+      "arabic": "وَمَا كَانَ نَفْسًا بِالْفِرَاقِ تَطِيبُ",
+      "text": "“And she was never glad at heart at parting.” Al-Māzinī and al-Mubarrad quote it to prove that a tamyīz may stand before its verb. The others answer that it is also handed down with nafsī, “my heart”, and then there is no tamyīz in it.",
+      "source": "quoted on al-Kāfiya",
+      "irab": [
+        {
+          "word": "وَمَا",
+          "role": "the wāw joins; mā of negation"
+        },
+        {
+          "word": "كَانَ",
+          "role": "past verb, fixed on fatḥa; its ism is hidden: the pronoun of the matter (ḍamīr al-shaʾn), “it was so that”"
+        },
+        {
+          "word": "نَفْسًا",
+          "role": "tamyīz, in naṣb with fatḥa: the point of the line, for it stands before its verb, taṭību"
+        },
+        {
+          "word": "بِالْفِرَاقِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; attached to taṭību"
+        },
+        {
+          "word": "تَطِيبُ",
+          "role": "muḍāriʿ in rafʿ with ḍamma; its doer is hidden: “she”; the sentence is the predicate (khabar) of kāna, in the place of naṣb"
+        }
+      ]
+    },
+    {
+      "arabic": "وَمُسْتَنَدُهُمَا فِي ذَلِكَ قَوْلُ الشَّاعِرِ",
+      "text": "“Their support in this is the words of the poet.” So Jāmī brings in the line of two grammarians who allow a pronoun before the noun it refers to: “May his Lord requite ʿAdī”. Then he gives the answers to it: it is a necessity of verse, and the pronoun may refer to something else.",
+      "source": "Sharḥ Jāmī"
+    }
+  ],
+  "compare": [
+    {
+      "slug": "samaa",
+      "text": "Samāʿ, “hearing”, is all that has been heard from the Arabs: the ground on which rules stand. A shāhid is one piece of it, quoted at the place where it is needed."
+    },
+    {
+      "slug": "qiyas",
+      "text": "Qiyās, “analogy”, carries a rule over to cases no one has heard. The shāhid shows that the rule itself is sound."
+    }
+  ],
+  "passages": [
+    {
+      "book": "hidaya",
+      "lesson": 32,
+      "text": 3
+    },
+    {
+      "book": "jami",
+      "lesson": 35,
+      "text": 2
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 88,
+      "text": 1
+    }
+  ],
+  "lessons": [
+    {
+      "book": "hidaya",
+      "lesson": 23
+    },
+    {
+      "book": "hidaya",
+      "lesson": 32
+    },
+    {
+      "book": "kafiya",
+      "lesson": 79
+    },
+    {
+      "book": "jami",
+      "lesson": 35
+    },
+    {
+      "book": "jami",
+      "lesson": 40
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 82
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 88
+    }
+  ],
+  "quiz": [
+    "kafiya-79-3",
+    "kafiya-79-5",
+    "alfiyya-82-6",
+    "jami-35-7"
+  ],
   "related": [
     "samaa",
-    "darura"
+    "darura",
+    "lugha",
+    "qiyas",
+    "khilaf",
+    "matn-sharh-hashiya"
   ],
-  "books": []
+  "books": [
+    "kafiya",
+    "alfiyya"
+  ]
 }

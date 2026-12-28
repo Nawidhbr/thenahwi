@@ -1,36 +1,213 @@
 {
   "slug": "mujarrad",
-  "name": "The bare form",
-  "arabic": "المُجَرَّدُ",
+  "name": "The bare form (mujarrad)",
+  "arabic": "الْمُجَرَّدُ",
   "transliteration": "al-mujarrad",
   "alsoKnownAs": [
     "mujarrad",
+    "al-mujarrad",
     "bare verb",
-    "thulāthī mujarrad"
+    "bare form",
+    "Form I",
+    "ground form",
+    "basic stem",
+    "thulathi mujarrad",
+    "thulāthī mujarrad",
+    "rubāʿī mujarrad",
+    "aṣlī"
   ],
   "category": "root",
-  "definition": "A verb or noun made only of its root letters, with no added letter.",
+  "definition": "A verb or noun made of its root letters alone: karuma, “he was noble”, is bare; akrama, “he honoured”, has a hamza added to it.",
+  "facts": {
+    "english": "Form I, the ground form",
+    "opposite": "Al-mazīd, the augmented form"
+  },
   "body": [
-    "Most verbs have three root letters (thulāthī): نَصَرَ، ضَرَبَ، فَتَحَ. A few have four (rubāʿī), such as دَحْرَجَ (he rolled). In the bare form, the past tense of the third person has only these letters.",
-    "The bare three-letter verb comes in six patterns (abwāb), named by the vowel of the ʿayn in the past and in the present: نَصَرَ يَنْصُرُ، ضَرَبَ يَضْرِبُ، فَتَحَ يَفْتَحُ، سَمِعَ يَسْمَعُ، كَرُمَ يَكْرُمُ، حَسِبَ يَحْسِبُ. Which pattern a verb takes is learnt by hearing it, not by a rule."
+    "كَرُمَ (karuma), “he was noble”, has three letters, k, r and m, and all three belong to the root. Nothing has been added, so the verb is called mujarrad, “bare”. Put a hamza in front and you have أَكْرَمَ (akrama), “he honoured”, which is no longer bare. Every verb is one or the other. Al-Maqṣūd calls the bare verb aṣlī, “original”.",
+    "One judges by the past tense, in the form “he”. يَكْرُمُ (yakrumu), “he is noble”, has a letter more, but that letter belongs to the tense and not to the pattern of the verb.",
+    "A bare verb has three root letters or four, and never more: نَصَرَ (naṣara), “he helped”, دَحْرَجَ (daḥraja), “he rolled”. A bare noun may have five: سَفَرْجَلٌ (safarjalun), “a quince”. Where a noun or a verb has fewer than three, a letter has been lost, as in يَدٌ (yadun), “a hand”.",
+    "The bare verb of three letters has a fatḥa on its first letter; what varies is the middle vowel. That vowel, together with the one in the present, gives the six bābs. Which of them a verb takes is learnt by hearing it and from the dictionary. The same is true of its verbal noun. The augmented verb is easier here: it makes its verbal noun by rule."
+  ],
+  "recognise": [
+    "Go back to the past tense, “he”: from يَعْلَمُ (yaʿlamu), “he knows”, to عَلِمَ (ʿalima), “he knew”.",
+    "Count the letters. Three: the verb is bare.",
+    "Four: see whether one can be taken off. Take the hamza from akrama and karuma remains, so akrama is not bare. In daḥraja all four letters are of the root, so it is.",
+    "Five or six: the verb is augmented."
+  ],
+  "kinds": [
+    {
+      "name": "The bare verb of three letters",
+      "arabic": "الثُّلَاثِيُّ الْمُجَرَّدُ",
+      "text": "Three patterns in the past, by the middle vowel: faʿala, faʿila, faʿula.",
+      "example": "نَصَرَ"
+    },
+    {
+      "name": "The bare verb of four letters",
+      "arabic": "الرُّبَاعِيُّ الْمُجَرَّدُ",
+      "text": "One pattern only, faʿlala.",
+      "example": "دَحْرَجَ"
+    },
+    {
+      "name": "The bare noun",
+      "arabic": "الِاسْمُ الْمُجَرَّدُ",
+      "text": "Three, four or five letters, on many patterns: “horse”, “stream”, “quince”.",
+      "example": "سَفَرْجَلٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "نَصَرَ يَنْصُرُ",
-      "text": "naṣara yanṣuru: a in the past, u in the present."
+      "text": "He helped, he helps.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "نَصَرَ",
+          "role": "root n-ṣ-r, pattern faʿala: three letters, all of the root, so the verb is bare"
+        },
+        {
+          "word": "يَنْصُرُ",
+          "role": "its muḍāriʿ: the yāʾ belongs to the tense, and the verb is still bare"
+        }
+      ]
     },
     {
       "arabic": "سَمِعَ يَسْمَعُ",
-      "text": "samiʿa yasmaʿu: i in the past, a in the present."
+      "text": "He heard, he hears.",
+      "source": "Mīzān al-ṣarf",
+      "irab": [
+        {
+          "word": "سَمِعَ",
+          "role": "root s-m-ʿ, pattern faʿila; bare"
+        },
+        {
+          "word": "يَسْمَعُ",
+          "role": "its muḍāriʿ, pattern yafʿalu"
+        }
+      ]
+    },
+    {
+      "arabic": "دَحْرَجَ زَيْدٌ الْحَجَرَ",
+      "text": "Zayd rolled the stone.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        {
+          "word": "دَحْرَجَ",
+          "role": "root d-ḥ-r-j, pattern faʿlala: four letters, all of the root, so the verb is bare; past verb, fixed on fatḥa"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "its doer, in rafʿ with ḍamma"
+        },
+        {
+          "word": "الْحَجَرَ",
+          "role": "its object, in naṣb with fatḥa"
+        }
+      ]
+    },
+    {
+      "arabic": "وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ",
+      "text": "And after their being overcome they will overcome.",
+      "source": "al-Rūm 30:3",
+      "irab": [
+        {
+          "word": "وَهُمْ",
+          "role": "the wāw joins; separate pronoun, the subject (mubtadaʾ), in the place of rafʿ"
+        },
+        {
+          "word": "مِنْ بَعْدِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; it is muḍāf"
+        },
+        {
+          "word": "غَلَبِهِمْ",
+          "role": "muḍāf ilayhi, in jarr with kasra; a verbal noun of the root gh-l-b, with no letter added; -him is the pronoun"
+        },
+        {
+          "word": "سَيَغْلِبُونَ",
+          "role": "sa- for the future; muḍāriʿ in rafʿ, its sign the nūn; the wāw is its doer, and the sentence is the predicate (khabar). In the past it is ghalaba, a bare verb"
+        }
+      ]
     }
   ],
+  "compare": [
+    {
+      "slug": "mazid",
+      "text": "The bare verb has only its root letters, the augmented verb has one, two or three more. عَلِمَ (ʿalima), “he knew”, is bare. عَلَّمَ (ʿallama), “he taught”, has its middle letter doubled, and تَعَلَّمَ (taʿallama), “he learnt”, a tāʾ besides."
+    },
+    {
+      "slug": "sahih",
+      "text": "Bare asks whether a letter was added; sound asks what the root letters are. وَعَدَ (waʿada), “he promised”, is bare but not sound, for it has a wāw in its root. أَكْرَمَ (akrama) is sound but not bare."
+    }
+  ],
+  "passages": [
+    {
+      "book": "maqsud",
+      "lesson": 1,
+      "text": 2
+    },
+    {
+      "book": "izzi",
+      "lesson": 1,
+      "text": 1
+    },
+    {
+      "book": "shafiya",
+      "lesson": 14,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "maqsud",
+      "lesson": 1
+    },
+    {
+      "book": "bina",
+      "lesson": 8
+    },
+    {
+      "book": "bina",
+      "lesson": 13
+    },
+    {
+      "book": "izzi",
+      "lesson": 1
+    },
+    {
+      "book": "izzi",
+      "lesson": 2
+    },
+    {
+      "book": "marah",
+      "lesson": 5
+    },
+    {
+      "book": "shafiya",
+      "lesson": 14
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 247
+    }
+  ],
+  "quiz": [
+    "maqsud-1-2",
+    "izzi-1-5",
+    "bina-8-2",
+    "shafiya-14-2",
+    "bina-13-2"
+  ],
   "related": [
+    "mazid",
+    "abwab",
+    "rubai",
     "mizan",
-    "mazid"
+    "huruf-al-ziyada",
+    "sahih"
   ],
   "term": "mujarrad",
   "books": [
     "izzi",
-    "shafiya"
+    "shafiya",
+    "alfiyya"
   ]
 }

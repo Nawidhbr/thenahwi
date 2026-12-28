@@ -1,34 +1,184 @@
 {
   "slug": "sahih",
-  "name": "The sound verb",
+  "term": "sahih",
+  "name": "The sound verb (ṣaḥīḥ)",
   "arabic": "الصَّحِيحُ",
   "transliteration": "al-ṣaḥīḥ",
   "alsoKnownAs": [
     "sahih",
+    "saheeh",
+    "ṣaḥīḥ",
     "sound verb",
-    "sālim"
+    "strong verb",
+    "regular verb",
+    "sālim",
+    "salim",
+    "fiʿl ṣaḥīḥ"
   ],
   "category": "sound-weak",
-  "definition": "A verb whose root letters include none of the weak letters: wāw, yāʾ and alif.",
+  "definition": "A verb with no weak letter (wāw, yāʾ or alif) in its root, as naṣara, “to help”. In most primers it has no hamza and no doubled letter either.",
+  "facts": {
+    "english": "Sound verb, strong verb",
+    "opposite": "الْمُعْتَلُّ (al-muʿtall), the weak verb"
+  },
   "body": [
-    "نَصَرَ، ضَرَبَ، كَتَبَ are sound. Their letters stay as they are in every form, so their conjugation follows the patterns exactly.",
-    "Within the sound verbs the books separate the sālim (no hamza and no doubled letter, as نَصَرَ), the mahmūz (with a hamza, as أَكَلَ) and the muḍāʿaf (with the second and third root letters the same, as مَدَّ). The Nahwi's conjugation tool works on the sālim."
+    "Every verb is measured on فَعَلَ (faʿala): its first root letter is called the fāʾ, the second the ʿayn, the third the lām. In نَصَرَ (naṣara), “he helped”, these are nūn, ṣād and rāʾ. None of them is a wāw, a yāʾ or an alif, the weak letters that turn into one another or drop. So all three are heard in every form: يَنْصُرُ (yanṣuru), “he helps”, اُنْصُرْ (unṣur), “help!”, نَاصِرٌ (nāṣirun), “helping”.",
+    "How much the name covers differs from book to book. In al-Bināʾ, al-Maqṣūd and Marāḥ al-arwāḥ a sound verb has no weak letter, no hamza and no doubled letter. So أَكَلَ (akala), “he ate”, and مَدَّ (madda), “he stretched”, are not sound there. Al-Shāfiya divides in two only: what has a weak letter is weak, and all the rest is sound, akala and madda with it. Al-ʿIzzī calls the verb that is free of all three السَّالِمُ (al-sālim). So every sālim verb is ṣaḥīḥ in the wide sense of al-Shāfiya, but akala is ṣaḥīḥ there and not sālim.",
+    "Marāḥ al-arwāḥ gives the reason for the strict sense. A hamza can be softened into a weak letter, and one of two like letters can turn into one too. Such verbs do not always keep their letters.",
+    "Only the root counts. أَكْرَمَ (akrama), “he honoured”, begins with a hamza, but that hamza is added. Its root is k-r-m, and the verb is sound. The sound verb is also the measure for all others. Al-Maqṣūd closes with this advice: make every form as you would from a sound verb, and change only what a rule tells you to change."
+  ],
+  "recognise": [
+    "Take the past in the “he” form and leave out the added letters. What is left is the root.",
+    "Look in it for a wāw, a yāʾ or an alif. An alif there is always a changed wāw or yāʾ, so qāla, “he said”, and ramā, “he threw”, are weak.",
+    "Look for a hamza, or for the same letter twice at the end. With one of these most primers no longer call the verb sound.",
+    "If you find none of them, the verb is sound, and its forms follow the patterns exactly."
+  ],
+  "kinds": [
+    {
+      "name": "Free of all three (sālim)",
+      "arabic": "السَّالِمُ",
+      "text": "No weak letter, no hamza, no doubling. For the strict books this is the only sound verb.",
+      "example": "نَصَرَ"
+    },
+    {
+      "name": "With a hamza (mahmūz)",
+      "arabic": "الْمَهْمُوزُ",
+      "text": "Sound in al-Shāfiya, a class of its own in the primers.",
+      "example": "أَخَذَ"
+    },
+    {
+      "name": "Doubled (muḍāʿaf)",
+      "arabic": "الْمُضَاعَفُ",
+      "text": "Second and third root letter alike. Sound in al-Shāfiya, a class of its own in the primers.",
+      "example": "مَدَّ"
+    }
   ],
   "examples": [
     {
       "arabic": "كَتَبَ يَكْتُبُ",
-      "text": "kataba yaktubu: sound; every letter stays."
+      "text": "kataba yaktubu, “to write”: every root letter stays.",
+      "irab": [
+        {
+          "word": "كَتَبَ",
+          "role": "past, root k-t-b, measure faʿala: the kāf is the fāʾ, the tāʾ the ʿayn, the bāʾ the lām"
+        },
+        {
+          "word": "يَكْتُبُ",
+          "role": "muḍāriʿ, measure yafʿulu: the yāʾ is a prefix, and the three root letters follow unchanged"
+        }
+      ]
     },
     {
       "arabic": "أَكَلَ",
-      "text": "akala, he ate: sound, with a hamza (mahmūz)."
+      "text": "akala, “he ate”: sound for al-Shāfiya, a hamzated verb (mahmūz) for the primers."
+    },
+    {
+      "arabic": "أَكْرَمَ",
+      "text": "akrama, “he honoured”: sound, though it begins with a hamza.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "أَكْرَمَ",
+          "role": "past, root k-r-m, measure afʿala: the hamza belongs to the pattern, not to the root"
+        }
+      ]
+    },
+    {
+      "arabic": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+      "text": "Did We not open your breast for you?",
+      "source": "al-Sharḥ 94:1",
+      "irab": [
+        {
+          "word": "أَلَمْ",
+          "role": "the hamza asks a question; lam negates and puts the verb in jazm"
+        },
+        {
+          "word": "نَشْرَحْ",
+          "role": "muḍāriʿ in jazm with sukūn; root sh-r-ḥ, measure nafʿal, all three letters in place; its doer is hidden: “We”"
+        },
+        {
+          "word": "لَكَ",
+          "role": "particle of jarr and its pronoun, in the place of jarr; attached to the verb"
+        },
+        {
+          "word": "صَدْرَكَ",
+          "role": "direct object, in naṣb with fatḥa; the kāf is muḍāf ilayhi, in the place of jarr"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "mutall",
+      "text": "The sound verb keeps its letters: نَصَرْتُ (naṣartu), “I helped”, still has all three. The weak verb may lose one: قُلْتُ (qultu), “I said”, has only the qāf and the lām of q-w-l. In naḥw the two words look at the last letter alone, because the endings stand there. So يَقُومُ (yaqūmu), “he stands”, is weak in ṣarf and counts as sound in naḥw (al-Kāfiya)."
+    }
+  ],
+  "passages": [
+    {
+      "book": "bina",
+      "lesson": 14,
+      "text": 0
+    },
+    {
+      "book": "marah",
+      "lesson": 2,
+      "text": 0
+    },
+    {
+      "book": "izzi",
+      "lesson": 1,
+      "text": 1
+    },
+    {
+      "book": "shafiya",
+      "lesson": 8,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "bina",
+      "lesson": 14
+    },
+    {
+      "book": "maqsud",
+      "lesson": 19
+    },
+    {
+      "book": "maqsud",
+      "lesson": 30
+    },
+    {
+      "book": "izzi",
+      "lesson": 1
+    },
+    {
+      "book": "marah",
+      "lesson": 2
+    },
+    {
+      "book": "shafiya",
+      "lesson": 8
+    },
+    {
+      "book": "kafiya",
+      "lesson": 185
+    }
+  ],
+  "quiz": [
+    "bina-14-1",
+    "izzi-1-4",
+    "izzi-1-5",
+    "izzi-1-7"
   ],
   "related": [
     "mutall",
-    "mujarrad"
+    "mahmuz",
+    "mudaaf",
+    "mujarrad",
+    "mizan",
+    "asl"
   ],
-  "term": "sahih",
   "books": [
     "izzi",
     "shafiya"

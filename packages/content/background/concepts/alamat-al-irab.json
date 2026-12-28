@@ -1,0 +1,105 @@
+{
+  "slug": "alamat-al-irab",
+  "name": "The signs of iʿrāb (ʿalāmāt)",
+  "arabic": "عَلَامَاتُ الْإِعْرَابِ",
+  "transliteration": "ʿalāmāt al-iʿrāb",
+  "alsoKnownAs": ["alamat al-irab", "alamat al-i'rab", "signs of irab", "case endings", "case markers", "ʿalāma", "harakat al-irab", "fourteen signs"],
+  "category": "irab",
+  "definition": "What you see or hear at the end of a word that shows its state: the -u of Zaydun, but also the wāw of abūka, “your father”.",
+  "facts": {
+    "english": "Case and mood endings",
+    "plural": "عَلَامَاتٌ (ʿalāmāt), of ʿalāma, “sign”",
+    "asks": "What shows the state of this word?"
+  },
+  "body": [
+    "The state of a word is one thing, its sign another. In جَاءَ زَيْدٌ (jāʾa Zaydun), “Zayd came”, and جَاءَ أَبُوكَ (jāʾa abūka), “your father came”, both nouns are in rafʿ, as doers. But Zayd shows it with a vowel, and “father” with a letter, the wāw.",
+    "Each state has one basic sign: ḍamma for rafʿ, fatḥa for naṣb, kasra for jarr, sukūn for jazm. In some kinds of word another sign stands in for it: a letter, a different vowel, or the dropping of something.",
+    "Al-Ājurrūmiyya counts the signs state by state: four for rafʿ, five for naṣb, three for jarr and two for jazm, fourteen in all. Al-Birgivī counts them by what they are: three vowels, four letters and three droppings, ten in all. The endings are the same. One sign, such as the yāʾ, serves more than one state, so the first way counts it more than once.",
+    "Because signs are shared, the sign alone does not tell you the state. The kasra of al-muslimāti may be jarr or naṣb, and the yāʾ of al-Zaydayni too. Al-Birgivī calls a word “complete” in iʿrāb when each of its states has its own sign, as in Zaydun, Zaydan, Zaydin, and “incomplete” when two states share one."
+  ],
+  "recognise": [
+    "Say what kind of word you have: singular, dual, plural, one of the five nouns, verb.",
+    "In a singular, a broken plural, a plural in -āt and most present verbs (muḍāriʿ), read the last vowel.",
+    "Mind three exceptions: the plural in -āt has kasra in naṣb, the diptote has fatḥa in jarr, and a verb with a weak last letter drops it in jazm.",
+    "In a dual and a sound masculine plural, read the letter before the nūn, not the vowel of the nūn; in the five nouns, the long vowel. In the five verbs, see whether the nūn is there.",
+    "If two states share the sign, let the word before decide."
+  ],
+  "kinds": [
+    {
+      "name": "Vowels",
+      "arabic": "الْحَرَكَاتُ",
+      "text": "Ḍamma, fatḥa and kasra, in the singular, the broken plural, the sound feminine plural, and a present verb with nothing attached to its end.",
+      "example": "رَأَيْتُ زَيْدًا"
+    },
+    {
+      "name": "Letters",
+      "arabic": "الْحُرُوفُ",
+      "text": "Wāw, alif and yāʾ in the dual, the sound masculine plural and the five nouns; the nūn in the five verbs.",
+      "example": "قَامَ أَخُوكَ"
+    },
+    {
+      "name": "Dropping",
+      "arabic": "الْحَذْفُ",
+      "text": "Only in verbs: a vowel falls, or a weak last letter, or the nūn.",
+      "example": "لَمْ يَضْرِبُوا"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "ذِكْرُ اللَّهِ عَبْدَهُ يَسُرُّ",
+      "text": "God's remembering His servant gladdens: basic signs only.",
+      "source": "al-Alfiyya",
+      "irab": [
+        { "word": "ذِكْرُ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma; it is muḍāf" },
+        { "word": "اللَّهِ", "role": "muḍāf ilayhi, in jarr with kasra" },
+        { "word": "عَبْدَهُ", "role": "object of “remembering”, in naṣb with fatḥa; the hāʾ is in the place of jarr" },
+        { "word": "يَسُرُّ", "role": "muḍāriʿ in rafʿ with ḍamma; its doer is hidden: “it”. The sentence is the predicate (khabar)" }
+      ]
+    },
+    {
+      "arabic": "جَاءَ أَخُو بَنِي نَمِرٍ",
+      "text": "The brother of the Banū Namir came: two signs that stand in.",
+      "source": "al-Alfiyya",
+      "irab": [
+        { "word": "جَاءَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "أَخُو", "role": "its doer (fāʿil), in rafʿ with the wāw, as one of the five nouns; it is muḍāf" },
+        { "word": "بَنِي", "role": "muḍāf ilayhi, in jarr with the yāʾ, declined like the sound masculine plural; its nūn has dropped because it is muḍāf too" },
+        { "word": "نَمِرٍ", "role": "muḍāf ilayhi, in jarr with kasra" }
+      ]
+    },
+    {
+      "arabic": "فَإِنْ لَمْ تَفْعَلُوا وَلَنْ تَفْعَلُوا",
+      "text": "But if you do not, and you will not: one sign, the dropped nūn, for jazm and then for naṣb.",
+      "source": "al-Baqara 2:24"
+    }
+  ],
+  "compare": [
+    {
+      "slug": "anwa-al-irab",
+      "text": "The states are four: rafʿ, naṣb, jarr, jazm. The signs are what shows them. “In rafʿ with the wāw” names both: first the state, then the sign."
+    },
+    {
+      "slug": "bina",
+      "text": "A vowel at the end of a fixed word is no sign of iʿrāb. The -i of هَؤُلَاءِ (hāʾulāʾi), “these”, is there in every place in the sentence."
+    }
+  ],
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 7, "text": 0 },
+    { "book": "qatr", "lesson": 5, "text": 0 },
+    { "book": "izhar", "lesson": 44, "text": 1 },
+    { "book": "alfiyya", "lesson": 9, "text": 1 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 7 },
+    { "book": "ajurrumiyya", "lesson": 8 },
+    { "book": "awamil", "lesson": 14 },
+    { "book": "hidaya", "lesson": 5 },
+    { "book": "izhar", "lesson": 44 },
+    { "book": "qatr", "lesson": 5 },
+    { "book": "kafiya", "lesson": 7 },
+    { "book": "alfiyya", "lesson": 9 }
+  ],
+  "quiz": ["ajurrumiyya-6-6", "ajurrumiyya-7-2", "ajurrumiyya-8-1", "awamil-14-1", "awamil-14-6"],
+  "related": ["anwa-al-irab", "irab", "irab-taqdiri", "asma-khamsa", "afal-khamsa", "muthanna"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+}

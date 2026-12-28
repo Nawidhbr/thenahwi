@@ -3,31 +3,115 @@
   "name": "The noun of preference (ism al-tafḍīl)",
   "arabic": "اسْمُ التَّفْضِيلِ",
   "transliteration": "ism al-tafḍīl",
-  "alsoKnownAs": [
-    "ism al-tafdil",
-    "ism al-tafḍīl",
-    "afal",
-    "afʿal",
-    "elative",
-    "comparative"
-  ],
+  "alsoKnownAs": ["ism tafdil", "ism al-tafdil", "ism tafdeel", "ism al-tafḍīl", "afal al-tafdil", "afʿal al-tafḍīl", "elative", "comparative", "superlative"],
   "category": "derived",
-  "definition": "A noun on the pattern afʿal that says one thing has more of a quality than another: akbar, 'greater'.",
+  "definition": "A noun on the pattern afʿal that says one thing has more of a quality than another: akbar, “greater, greatest”.",
+  "facts": {
+    "english": "Elative: comparative and superlative",
+    "asks": "Who is more, who is most?",
+    "state": "Diptote: no tanwīn, jarr with fatḥa"
+  },
   "body": [
-    "It is made from a three-letter verb that can be compared, on afʿal for the masculine and fuʿlā for the feminine. It is used in three ways: with min after it (akbaru min…), with the article (al-akbaru), or in iḍāfa (akbaru al-qawmi). Where a verb does not allow the pattern, the books put ashaddu or akthar before the maṣdar. The Alfiyya and Qaṭr al-nadā set out when it agrees with its noun and when it does not."
+    "In زَيْدٌ أَفْضَلُ مِنْ عَمْرٍو (Zaydun afḍalu min ʿAmrin), “Zayd is better than ʿAmr”, two people share a quality and one has more of it. The word that says so, afḍalu, is the ism al-tafḍīl. Arabic uses the same word for “better” and for “best”. The masculine is on afʿal, the feminine on fuʿlā: أَكْبَرُ (akbaru), الْكُبْرَى (al-kubrā).",
+    "It is made only from a bare verb of three letters whose quality can be more or less, and not from a colour or a defect, since there afʿal is already the plain adjective: aḥmar is “red”, not “redder”. For such verbs one takes “stronger” or “more” and puts the maṣdar after it as a tamyīz: هُوَ أَشَدُّ حُمْرَةً مِنْهُ (huwa ashaddu ḥumratan minhu), “it is redder than that”. Three words have lost their hamza by much use: khayr, “better”, sharr, “worse”, and in verse ḥabb, “dearer”.",
+    "It is used in one of three ways, never in two at once: with min, with al-, or in an iḍāfa. The way decides whether it changes with the noun it describes. If the one surpassed is known, min may be left out: اللَّهُ أَكْبَرُ (Allāhu akbaru), “God is greater”, than everything.",
+    "It is weak in governing. Its doer is a pronoun hidden in it, and it never puts an object in naṣb. One famous sentence, about the kohl in Zayd's eye, is the exception in which it raises a noun."
+  ],
+  "recognise": [
+    "A word on afʿal without tanwīn, or on fuʿlā for the feminine.",
+    "Look for min after it, for al- before it, or for a noun in jarr that it is joined to.",
+    "Ask whether it compares. Akrama, with fatḥa at the end, is a verb, “he honoured”; aḥmar is a colour. Neither compares.",
+    "Then check the agreement: after min it must be masculine singular."
+  ],
+  "kinds": [
+    {
+      "name": "With min: “than”",
+      "arabic": "بِمِنْ",
+      "text": "Always masculine singular, whoever is described: two Zayds, or Hind.",
+      "example": "هِنْدٌ أَفْضَلُ مِنْ عَمْرٍو"
+    },
+    {
+      "name": "With al-",
+      "arabic": "بِأَلْ",
+      "text": "It agrees like any adjective, and takes no min: “Hind is the best”.",
+      "example": "هِنْدٌ الْفُضْلَى"
+    },
+    {
+      "name": "Joined to a definite noun",
+      "arabic": "مُضَافًا لِمَعْرِفَةٍ",
+      "text": "The best of a known group. It may stay as it is or agree.",
+      "example": "زَيْدٌ أَفْضَلُ النَّاسِ"
+    },
+    {
+      "name": "Joined to an indefinite noun",
+      "arabic": "مُضَافًا لِنَكِرَةٍ",
+      "text": "It stays masculine singular; the noun after it shows the number: afḍalu rajulin, “the best man”, afḍalu rajulayni, “the best two men”.",
+      "example": "زَيْدٌ أَفْضَلُ رَجُلٍ"
+    }
   ],
   "examples": [
     {
       "arabic": "أَكْبَرُ",
-      "text": "akbaru, 'greater', from k-b-r."
+      "text": "Greater, greatest.",
+      "irab": [
+        { "word": "أَكْبَرُ", "role": "root k-b-r, pattern afʿal: a hamza before the root, no tanwīn; its feminine is kubrā" }
+      ]
+    },
+    {
+      "arabic": "زَيْدٌ أَفْضَلُ مِنْ عَمْرٍو",
+      "text": "Zayd is better than ʿAmr.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "زَيْدٌ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma" },
+        { "word": "أَفْضَلُ", "role": "ism al-tafḍīl: the predicate (khabar), in rafʿ with ḍamma, no tanwīn; its doer is hidden: “he”" },
+        { "word": "مِنْ عَمْرٍو", "role": "particle of jarr and its noun, in jarr with kasra: the one surpassed" }
+      ]
+    },
+    {
+      "arabic": "لَيُوسُفُ وَأَخُوهُ أَحَبُّ إِلَى أَبِينَا مِنَّا",
+      "text": "Joseph and his brother are dearer to our father than we: singular, though it is said of two.",
+      "source": "Yūsuf 12:8",
+      "irab": [
+        { "word": "لَيُوسُفُ", "role": "the lām of the beginning; subject (mubtadaʾ), in rafʿ with ḍamma, a diptote" },
+        { "word": "وَأَخُوهُ", "role": "joined to Yūsuf, in rafʿ with wāw; muḍāf to the pronoun" },
+        { "word": "أَحَبُّ", "role": "ism al-tafḍīl: the predicate (khabar), in rafʿ with ḍamma" },
+        { "word": "إِلَى أَبِينَا", "role": "particle of jarr and its noun, in jarr with yāʾ, being one of the five nouns; muḍāf to the pronoun nā" },
+        { "word": "مِنَّا", "role": "min and its pronoun: those surpassed" }
+      ]
+    },
+    {
+      "arabic": "وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَى",
+      "text": "To God belong the most beautiful names: with al- it agrees, here in the feminine.",
+      "source": "al-Aʿrāf 7:180"
     }
   ],
-  "related": [
-    "sifa-mushabbaha",
-    "ism-fail"
+  "compare": [
+    {
+      "slug": "sifa-mushabbaha",
+      "text": "أَحْمَرُ (aḥmaru), “red”, and أَفْضَلُ (afḍalu), “better”, have one pattern. The first gives a quality to one thing alone, and its feminine is faʿlāʾ; the second looks at two sides, and its feminine is fuʿlā."
+    },
+    {
+      "slug": "sighat-mubalagha",
+      "text": "An intensive form such as naṣṣār, “a great helper”, says “much”. The ism al-tafḍīl anṣar, “more helpful”, says “more than another”."
+    }
   ],
-  "books": [
-    "alfiyya",
-    "qatr"
-  ]
+  "passages": [
+    { "book": "hidaya", "lesson": 46, "text": 0 },
+    { "book": "qatr", "lesson": 40, "text": 1 },
+    { "book": "kafiya", "lesson": 177, "text": 0 },
+    { "book": "alfiyya", "lesson": 140, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "mizan", "lesson": 21 },
+    { "book": "amthila", "lesson": 19 },
+    { "book": "hidaya", "lesson": 46 },
+    { "book": "qatr", "lesson": 40 },
+    { "book": "kafiya", "lesson": 176 },
+    { "book": "kafiya", "lesson": 177 },
+    { "book": "kafiya", "lesson": 179 },
+    { "book": "alfiyya", "lesson": 140 }
+  ],
+  "quiz": ["mizan-21-3", "amthila-19-4", "kafiya-177-2", "kafiya-176-4", "alfiyya-140-5"],
+  "related": ["sifa-mushabbaha", "taajjub", "sighat-mubalagha", "tamyiz", "ghayr-munsarif", "ism-fail"],
+  "books": ["shafiya", "qatr", "kafiya", "alfiyya"]
 }

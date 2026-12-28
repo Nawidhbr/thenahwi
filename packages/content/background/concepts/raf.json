@@ -1,0 +1,111 @@
+{
+  "slug": "raf",
+  "name": "Nominative and indicative (rafʿ)",
+  "arabic": "الرَّفْعُ",
+  "transliteration": "al-rafʿ",
+  "alsoKnownAs": ["raf", "raf'", "rafa", "marfu", "marfoo", "marfūʿ", "nominative", "indicative", "damma"],
+  "category": "irab",
+  "definition": "The case of the doer and the subject, and the mood of a plain present verb. Its basic sign is -u: qāma Zaydun, “Zayd stood”.",
+  "facts": {
+    "english": "Nominative (noun), indicative (verb)",
+    "state": "Of nouns and of present verbs",
+    "asks": "Who did it? What is it about?"
+  },
+  "body": [
+    "In قَامَ زَيْدٌ (qāma Zaydun), “Zayd stood”, the name ends in -un. That ending shows that Zayd is the one who stood. The state it marks is called rafʿ, and a word in it is marfūʿ. Verbs have rafʿ as well: in يَقُومُ زَيْدٌ (yaqūmu Zaydun), “Zayd stands”, both words are marfūʿ.",
+    "A noun is in rafʿ because of its role in the sentence. Al-Ājurrūmiyya counts seven such roles: the doer (fāʿil), the object whose doer is not named, the subject (mubtadaʾ), its predicate (khabar), the noun of kāna, the predicate of inna, and whatever follows a noun in rafʿ, such as its adjective. Ibn al-Ḥājib sums them up: rafʿ is the mark of being a doer. The others are like the doer and take its mark.",
+    "A present verb (muḍāriʿ) is in rafʿ as long as no word before it gives it naṣb or jazm. What then gives it rafʿ? The Kufans say: just that freedom. The Basrans say: it stands where a noun could stand. Most later books follow the Kufans here.",
+    "Rafʿ is the name of the state, not of the vowel. In الزَّيْدَانِ (al-Zaydāni), “the two Zayds”, there is no -u at the end, and the word is marfūʿ all the same: in some kinds of word a letter stands in for the ḍamma."
+  ],
+  "recognise": [
+    "Ask first what kind of word it is, for the sign depends on that.",
+    "A singular, a broken plural or a feminine plural in -āt: look for -u or -un.",
+    "The dual ends in -āni, the sound masculine plural in -ūna, and one of the five nouns has a long ū, as in abūka, “your father”.",
+    "A present verb: -u at its end, or a nūn that is still in its place, as in تَضْرِبِينَ (taḍribīna), “you (a woman) strike”.",
+    "Then name the role: doer, subject, predicate. The role is the reason; the ending only shows it."
+  ],
+  "kinds": [
+    {
+      "name": "The ḍamma",
+      "arabic": "الضَّمَّةُ",
+      "text": "The basic sign: in the singular, the broken plural, the sound feminine plural, and a present verb with nothing attached to its end.",
+      "example": "يَقُومُ زَيْدٌ"
+    },
+    {
+      "name": "The wāw",
+      "arabic": "الْوَاوُ",
+      "text": "In the sound masculine plural and in the five nouns: “your brother stood”.",
+      "example": "قَامَ أَخُوكَ"
+    },
+    {
+      "name": "The alif",
+      "arabic": "الْأَلِفُ",
+      "text": "In the dual of nouns only: “the two Zayds stood”. In a verb such as yaḍribāni the alif is a pronoun, the doer.",
+      "example": "قَامَ الزَّيْدَانِ"
+    },
+    {
+      "name": "The nūn",
+      "arabic": "النُّونُ",
+      "text": "In the five verbs: the nūn that stays at the end. “The two strike.”",
+      "example": "يَضْرِبَانِ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "يَقُومُ زَيْدٌ",
+      "text": "Zayd stands.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "يَقُومُ", "role": "muḍāriʿ in rafʿ with ḍamma: no word of naṣb or jazm is before it" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" }
+      ]
+    },
+    {
+      "arabic": "الزَّيْدَانِ قَائِمَانِ",
+      "text": "The two Zayds are standing.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "الزَّيْدَانِ", "role": "subject (mubtadaʾ), in rafʿ with the alif, as a dual" },
+        { "word": "قَائِمَانِ", "role": "its predicate (khabar), in rafʿ with the alif" }
+      ]
+    },
+    {
+      "arabic": "وَكَانَ رَبُّكَ قَدِيرًا",
+      "text": "And your Lord is powerful.",
+      "source": "al-Furqān 25:54",
+      "irab": [
+        { "word": "وَكَانَ", "role": "the wāw joins; kāna, a past verb fixed on fatḥa, which puts its noun in rafʿ and its predicate in naṣb" },
+        { "word": "رَبُّكَ", "role": "the noun of kāna, in rafʿ with ḍamma; it is muḍāf, and the kāf is in the place of jarr" },
+        { "word": "قَدِيرًا", "role": "the predicate of kāna, in naṣb with fatḥa" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "nasb",
+      "text": "The role keeps them apart. In ضَرَبَ زَيْدٌ عَمْرًا (ḍaraba Zaydun ʿAmran), “Zayd hit ʿAmr”, the doer is in rafʿ and the object in naṣb. In ضَرَبَ زَيْدًا عَمْرٌو (ḍaraba Zaydan ʿAmrun) the order is the same, but now it is ʿAmr who hit."
+    },
+    {
+      "slug": "bina",
+      "text": "The -u of a word with a fixed ending is not rafʿ. حَيْثُ (ḥaythu), “where”, ends in -u in every place: it is “fixed on ḍamm”. Rafʿ is said only of an ending that a governor has brought."
+    }
+  ],
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 4, "text": 0 },
+    { "book": "ajurrumiyya", "lesson": 12, "text": 0 },
+    { "book": "kafiya", "lesson": 5, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 4 },
+    { "book": "ajurrumiyya", "lesson": 12 },
+    { "book": "nahwmir", "lesson": 33 },
+    { "book": "hidaya", "lesson": 9 },
+    { "book": "qatr", "lesson": 8 },
+    { "book": "kafiya", "lesson": 20 },
+    { "book": "jami", "lesson": 182 },
+    { "book": "alfiyya", "lesson": 9 }
+  ],
+  "quiz": ["ajurrumiyya-4-1", "ajurrumiyya-4-2", "ajurrumiyya-4-5", "ajurrumiyya-12-3", "kafiya-5-2"],
+  "related": ["nasb", "jarr", "jazm", "fail", "mubtada", "alamat-al-irab"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+}

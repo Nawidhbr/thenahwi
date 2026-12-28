@@ -1,35 +1,128 @@
 {
   "slug": "ism-maful",
-  "name": "The passive participle",
-  "arabic": "اسْمُ المَفْعُولِ",
+  "term": "ism-maful",
+  "name": "The passive participle (ism al-mafʿūl)",
+  "arabic": "اسْمُ الْمَفْعُولِ",
   "transliteration": "ism al-mafʿūl",
-  "alsoKnownAs": [
-    "ism maful",
-    "ism al-mafʿūl",
-    "passive participle"
-  ],
+  "alsoKnownAs": ["ism maful", "ism al-maful", "ism mafool", "ism al-mafʿūl", "passive participle", "past participle", "noun of the object", "nomen patientis"],
   "category": "derived",
-  "definition": "A noun derived from a verb for the one to whom the act is done, such as manṣūr (helped) from naṣara.",
+  "definition": "A noun made from a verb for the one to whom the act is done: maktūb, “written”, from kataba, “he wrote”.",
+  "facts": {
+    "english": "Passive participle",
+    "asks": "To whom, or to what, is it done?",
+    "opposite": "Ism al-fāʿil, the active participle"
+  },
   "body": [
-    "From the bare verb it is on the pattern مَفْعُولٌ: مَنْصُورٌ، مَضْرُوبٌ، مَكْتُوبٌ (written). From the added patterns it is like the active participle, but with a fatḥa before the last letter: مُكْرَمٌ (honoured), مُعَلَّمٌ (taught)."
+    "From كَتَبَ (kataba), “he wrote”, comes مَكْتُوبٌ (maktūbun), “written”. This is the ism al-mafʿūl: it names or describes the one on whom the act falls. It belongs to the passive verb as the ism al-fāʿil belongs to the active: maktūb goes with “it was written”, kātib with “he wrote”.",
+    "From the bare verb of three letters it is on the pattern mafʿūl: a mīm with fatḥa before the root, a long ū before the last letter. From every longer verb it is the active participle with one change: the letter before the last has a fatḥa for the kasra. مُسْتَخْرِجٌ (mustakhrijun) is “one who extracts”, مُسْتَخْرَجٌ (mustakhrajun) “extracted”. As a noun it has gender and number: manṣūrun, manṣūrāni, manṣūrūna, and manṣūratun for a woman.",
+    "Only a verb that takes an object has a passive participle of its own. A verb that reaches its object through a particle keeps the particle: مَمْرُورٌ بِهِ (mamrūrun bihi), “passed by”. For the feminine and the plural only the pronoun changes: mamrūrun bihā, mamrūrun bihim.",
+    "It governs as its passive verb does, on the same conditions as the active participle: without al- it must mean the present or the future and lean on something before it. What stands in rafʿ after it is the deputy of the doer (nāʾib al-fāʿil): زَيْدٌ مَضْرُوبٌ غُلَامُهُ (Zaydun maḍrūbun ghulāmuhu), “Zayd, his servant is beaten”."
+  ],
+  "recognise": [
+    "A word with ma- before the root and a long ū before the last letter: maktūb, manṣūr, maḍrūb.",
+    "Or a word that begins with mu- and has a fatḥa before its last letter: mukram, mustakhraj.",
+    "Ask “who or what undergoes it?”. If the word names the one who does it, it is the active participle.",
+    "If the vowel before the last cannot be seen, as in مُخْتَارٌ (mukhtārun), “choosing” or “chosen”, only the sense decides."
+  ],
+  "kinds": [
+    {
+      "name": "From the bare verb",
+      "arabic": "مَفْعُولٌ",
+      "text": "One pattern for every bāb.",
+      "example": "مَضْرُوبٌ وَمَكْتُوبٌ"
+    },
+    {
+      "name": "From a longer verb",
+      "arabic": "مُفْعَلٌ",
+      "text": "The active participle with a fatḥa before the last letter.",
+      "example": "مُكْرَمٌ"
+    },
+    {
+      "name": "From a verb with a weak middle letter",
+      "arabic": "الْأَجْوَفُ",
+      "text": "One letter falls out: maqūl, “said”, from maqwūl; mabīʿ, “sold”, from mabyūʿ. Sībawayh and al-Akhfash differ over which one it is.",
+      "example": "مَقُولٌ"
+    },
+    {
+      "name": "From a verb with a weak last letter",
+      "arabic": "النَّاقِصُ",
+      "text": "The long ū runs together with the weak letter: marmiyy, “thrown”; maghzuww, “raided”.",
+      "example": "مَرْمِيٌّ"
+    },
+    {
+      "name": "Faʿīl with the same sense",
+      "arabic": "فَعِيلٌ بِمَعْنَى مَفْعُولٍ",
+      "text": "Qatīl, “slain”, jarīḥ, “wounded”: heard, not formed at will. After its noun it is the same for a man and a woman.",
+      "example": "رَجُلٍ جَرِيحٍ وَامْرَأَةٍ جَرِيحٍ"
+    }
   ],
   "examples": [
     {
       "arabic": "مَنْصُورٌ",
-      "text": "manṣūrun, helped."
+      "text": "Helped, one who is helped.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        { "word": "مَنْصُورٌ", "role": "root n-ṣ-r, from the passive nuṣira, “he was helped”; pattern mafʿūl: ma- before the root, ū after the ṣād" }
+      ]
     },
     {
       "arabic": "مُكْرَمٌ",
-      "text": "mukramun, honoured."
+      "text": "Honoured.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        { "word": "مُكْرَمٌ", "role": "root k-r-m, from akrama, “he honoured”; mu- with a fatḥa before the last letter" }
+      ]
+    },
+    {
+      "arabic": "زَيْدٌ مَضْرُوبٌ غُلَامُهُ",
+      "text": "Zayd, his servant is beaten.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "زَيْدٌ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma" },
+        { "word": "مَضْرُوبٌ", "role": "ism al-mafʿūl: the predicate (khabar), in rafʿ with ḍamma" },
+        { "word": "غُلَامُهُ", "role": "deputy of the doer of maḍrūb, in rafʿ with ḍamma; the hu ties it to Zayd" }
+      ]
+    },
+    {
+      "arabic": "ذَلِكَ يَوْمٌ مَجْمُوعٌ لَهُ النَّاسُ",
+      "text": "That is a day for which people are gathered.",
+      "source": "Hūd 11:103",
+      "irab": [
+        { "word": "ذَلِكَ", "role": "demonstrative, fixed, in the place of rafʿ: the subject (mubtadaʾ)" },
+        { "word": "يَوْمٌ", "role": "predicate (khabar), in rafʿ with ḍamma" },
+        { "word": "مَجْمُوعٌ", "role": "ism al-mafʿūl of jamaʿa: naʿt of yawm, in rafʿ with ḍamma" },
+        { "word": "لَهُ", "role": "particle of jarr and its pronoun, which goes back to the day" },
+        { "word": "النَّاسُ", "role": "deputy of the doer of majmūʿ, in rafʿ with ḍamma" }
+      ]
     }
   ],
-  "related": [
-    "ism-fail",
-    "masdar"
+  "compare": [
+    {
+      "slug": "ism-fail",
+      "text": "Kasra for the one who does it, fatḥa for the one it is done to: مُكْرِمٌ (mukrimun), “one who honours”, مُكْرَمٌ (mukramun), “honoured”. From the bare verb the patterns differ altogether: nāṣir, “helper”, manṣūr, “helped”."
+    },
+    {
+      "slug": "maful-bih",
+      "text": "The mafʿūl bihi is a place in the sentence, the object of a verb; the ism al-mafʿūl is a form of the word. In رَأَيْتُ زَيْدًا (raʾaytu Zaydan), “I saw Zayd”, Zayd is the object but no participle."
+    }
   ],
-  "term": "ism-maful",
-  "books": [
-    "izzi",
-    "shafiya"
-  ]
+  "passages": [
+    { "book": "mizan", "lesson": 19, "text": 3 },
+    { "book": "hidaya", "lesson": 44, "text": 3 },
+    { "book": "kafiya", "lesson": 171, "text": 0 },
+    { "book": "alfiyya", "lesson": 130, "text": 1 }
+  ],
+  "lessons": [
+    { "book": "mizan", "lesson": 19 },
+    { "book": "amthila", "lesson": 9 },
+    { "book": "izzi", "lesson": 12 },
+    { "book": "hidaya", "lesson": 44 },
+    { "book": "qatr", "lesson": 39 },
+    { "book": "kafiya", "lesson": 171 },
+    { "book": "alfiyya", "lesson": 124 },
+    { "book": "alfiyya", "lesson": 130 }
+  ],
+  "quiz": ["amthila-9-1", "mizan-19-7", "amthila-9-3", "izzi-12-3", "kafiya-171-4"],
+  "related": ["ism-fail", "majhul", "naib-al-fail", "masdar", "ajwaf", "mizan"],
+  "books": ["izzi", "shafiya", "qatr", "kafiya", "alfiyya"]
 }

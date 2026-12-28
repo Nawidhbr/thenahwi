@@ -1,43 +1,108 @@
 {
   "slug": "kalima",
-  "name": "The word",
-  "arabic": "الكَلِمَةُ",
+  "term": "kalima",
+  "name": "The word (kalima)",
+  "arabic": "الْكَلِمَةُ",
   "transliteration": "al-kalima",
-  "alsoKnownAs": [
-    "kalimah",
-    "word"
-  ],
+  "alsoKnownAs": ["kalima", "kalimah", "kalimat", "al-kalima", "word", "parts of speech", "ism fiʿl ḥarf", "kalim", "aqsām al-kalima"],
   "category": "foundations",
-  "definition": "A single utterance made for a single meaning. Every word is a noun, a verb or a particle.",
+  "definition": "A single utterance with a single meaning, such as rajul, “a man”. Every Arabic word is one of three kinds: a noun, a verb or a particle.",
+  "facts": {
+    "english": "Word",
+    "asks": "Noun, verb or particle?",
+    "plural": "كَلِمَاتٌ، كَلِمٌ (kalimāt, kalim)",
+    "opposite": "kalām, a whole statement"
+  },
   "body": [
-    "A kalima is one word with one meaning, such as رَجُلٌ (a man) or ذَهَبَ (he went). The grammarians divide every word into three kinds, and nothing falls outside them: the noun (ism), the verb (fiʿl) and the particle (ḥarf).",
-    "A word on its own does not yet say anything complete. When words are joined so that the listener has a complete meaning, the result is kalām."
+    "رَجُلٌ (rajulun), “a man”, ضَرَبَ (ḍaraba), “he hit”, and فِي (fī), “in”, are each a kalima. The books define it as an utterance laid down for a single meaning. An utterance is a sound made of letters, so a gesture is no word. Laid down means that the Arabs gave it a meaning: dayz, which is Zayd read backwards, never got one. And the meaning is single: غُلَامُ زَيْدٍ (ghulāmu Zaydin), “Zayd's servant”, is two words for two meanings.",
+    "There are three kinds of word and no fourth. Al-Kāfiya proves it with two questions. Does the word give a meaning by itself? If not, it is a particle. If it does, does a time come with that meaning, past, present or future? If so, it is a verb; if not, a noun. Each question is answered by yes or no, so nothing is left outside.",
+    "This is where all parsing begins. When the words of a sentence are many, says Naḥw-i Mīr, first tell the noun, the verb and the particle apart. Then ask whether each can change its ending, and what governs what.",
+    "A kalima need not be written on its own. The -tu of قُمْتُ (qumtu), “I stood”, is a word, a noun of one letter, for the standing is said of it. And a word alone tells no one anything yet. Joined to another so that the sense is complete, it becomes part of kalām."
+  ],
+  "recognise": [
+    "Take one piece that has one meaning of its own. The z of Zayd has none: it is a letter and no word.",
+    "Try the signs of the noun: al-, tanwīn, a particle of jarr before it. One is enough.",
+    "Try the signs of the verb: qad, sa-, sawfa or lam before it, the silent tāʾ or the -tu of “I” at its end.",
+    "If no sign of either fits, it is a particle."
+  ],
+  "kinds": [
+    {
+      "name": "The noun",
+      "arabic": "الِاسْمُ",
+      "text": "It has a meaning by itself, and no time comes with it: “a man”.",
+      "example": "رَجُلٌ"
+    },
+    {
+      "name": "The verb",
+      "arabic": "الْفِعْلُ",
+      "text": "It has a meaning by itself together with a time: “he hit”.",
+      "example": "ضَرَبَ"
+    },
+    {
+      "name": "The particle",
+      "arabic": "الْحَرْفُ",
+      "text": "Its meaning shows only in another word: “from Basra”.",
+      "example": "مِنَ الْبَصْرَةِ"
+    }
   ],
   "examples": [
     {
       "arabic": "رَجُلٌ",
-      "text": "rajulun, a man: a noun."
+      "text": "A man: a noun. It takes tanwīn."
     },
     {
       "arabic": "ذَهَبَ",
-      "text": "dhahaba, he went: a verb."
+      "text": "He went: a verb. An act, and the past."
     },
     {
       "arabic": "فِي",
-      "text": "fī, in: a particle."
+      "text": "In: a particle. In what? It waits for a noun."
+    },
+    {
+      "arabic": "قَدْ أَفْلَحَ الْمُؤْمِنُونَ",
+      "text": "The believers have prospered: all three kinds in three words.",
+      "source": "al-Muʾminūn 23:1",
+      "irab": [
+        { "word": "قَدْ", "role": "particle: it takes no sign of the noun or the verb, and confirms the verb" },
+        { "word": "أَفْلَحَ", "role": "verb: qad stands before it; a past, fixed on fatḥa" },
+        { "word": "الْمُؤْمِنُونَ", "role": "noun: it has al-; its doer (fāʿil), in rafʿ with wāw" }
+      ]
+    },
+    {
+      "arabic": "سِرْتُ مِنَ الْبَصْرَةِ إِلَى الْكُوفَةِ",
+      "text": "I travelled from Basra to Kufa.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "سِرْتُ", "role": "two words: a past verb, and the pronoun -tu, a noun, its doer in the place of rafʿ" },
+        { "word": "مِنَ", "role": "particle of jarr; it marks where the journey begins" },
+        { "word": "الْبَصْرَةِ", "role": "noun, in jarr with kasra" },
+        { "word": "إِلَى", "role": "particle of jarr; it marks where it ends" },
+        { "word": "الْكُوفَةِ", "role": "noun, in jarr with kasra" }
+      ]
     }
   ],
-  "related": [
-    "ism",
-    "fil",
-    "harf",
-    "kalam"
+  "compare": [
+    {
+      "slug": "kalam",
+      "text": "A kalima is one word, kalām a complete statement. زَيْدٌ (Zaydun) alone leaves the listener waiting; زَيْدٌ قَائِمٌ (Zaydun qāʾimun), “Zayd is standing”, does not. Yet kalima is sometimes said of a whole speech: kalimat al-tawḥīd, “the word of God's oneness”, is the sentence “there is no god but God”."
+    }
   ],
-  "term": "kalima",
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "kafiya",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "qatr", "lesson": 1, "text": 0 },
+    { "book": "hidaya", "lesson": 1, "text": 2 },
+    { "book": "kafiya", "lesson": 1, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 1 },
+    { "book": "ajurrumiyya", "lesson": 2 },
+    { "book": "nahwmir", "lesson": 1 },
+    { "book": "hidaya", "lesson": 1 },
+    { "book": "izhar", "lesson": 1 },
+    { "book": "qatr", "lesson": 1 },
+    { "book": "kafiya", "lesson": 1 },
+    { "book": "alfiyya", "lesson": 2 }
+  ],
+  "quiz": ["qatr-1-1", "qatr-1-2", "kafiya-1-3", "kafiya-1-4", "kafiya-1-6"],
+  "related": ["ism", "fil", "harf", "kalam", "musnad-musnad-ilayh"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

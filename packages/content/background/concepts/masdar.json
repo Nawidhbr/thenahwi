@@ -1,38 +1,138 @@
 {
   "slug": "masdar",
-  "name": "The verbal noun",
-  "arabic": "المَصْدَرُ",
+  "term": "masdar",
+  "name": "The verbal noun (maṣdar)",
+  "arabic": "الْمَصْدَرُ",
   "transliteration": "al-maṣdar",
-  "alsoKnownAs": [
-    "masdar",
-    "maṣdar",
-    "infinitive",
-    "verbal noun"
-  ],
+  "alsoKnownAs": ["masdar", "maṣdar", "al-masdar", "verbal noun", "infinitive", "gerund", "action noun", "nomen actionis", "ism al-ḥadath"],
   "category": "derived",
-  "definition": "A noun that names the act itself, without a time, such as naṣr (helping) from naṣara.",
+  "definition": "A noun that names the act itself, without a time or a doer: naṣr, “helping, help”, from naṣara, “he helped”.",
+  "facts": {
+    "english": "Verbal noun, infinitive",
+    "asks": "What is the act called?",
+    "plural": "مَصَادِرُ (maṣādir)"
+  },
   "body": [
-    "نَصْرٌ (helping), ضَرْبٌ (striking), عِلْمٌ (knowing). For the bare three-letter verb the maṣdar is learnt by hearing; for the added patterns it follows a rule: تَعْلِيمٌ from عَلَّمَ, إِكْرَامٌ from أَكْرَمَ, اِسْتِغْفَارٌ from اِسْتَغْفَرَ.",
-    "The grammarians of Basra held that the maṣdar is the source from which the verb and the other forms are taken; those of Kufa held that the verb is the source. The name maṣdar, the place something issues from, reflects the Basran view."
+    "نَصْرٌ (naṣrun) is “helping” or “help”. The verb naṣara says that someone helped, at some time. The maṣdar names the act alone: no time, no doer. It is a noun, so it takes cases and al-. The madrasa recites it third, after the past and the present: ضَرَبَ يَضْرِبُ ضَرْبًا (ḍaraba, yaḍribu, ḍarban), “he hit, he hits, a hitting”.",
+    "The maṣdar of the bare verb of three letters is learnt by hearing, and the dictionary gives it: there are more than thirty patterns. Some hold for most verbs. A verb with an object mostly has faʿl, as ḍarb; a verb on faʿala without one has fuʿūl, as julūs, “sitting”; a trade has fiʿāla, as kitāba, “writing”. The longer verbs follow a rule, so whoever knows akrama has ikrām.",
+    "It does the work of its verb, in any time, wherever “that he did it” could stand in its place. Most often it is joined to its doer, and the object follows in naṣb: أَعْجَبَنِي ضَرْبُ زَيْدٍ عَمْرًا (aʿjabanī ḍarbu Zaydin ʿAmran), “Zayd's hitting ʿAmr pleased me”. What it governs never comes before it. The doer may be left out, which no verb allows.",
+    "Which came first, the verb or the maṣdar? For the grammarians of Baṣra the maṣdar is the origin, since it means one thing, the act, and the verb means two, the act and its time; the very name means “source”. Those of Kūfa held that the verb is the origin."
+  ],
+  "recognise": [
+    "Ask whether the word names an act: “helping”, “going out”, “honouring”.",
+    "Look for a time or a doer in it. If it says “he helped” it is a verb, if it says “one who helps” a participle.",
+    "Test the longer patterns: an alif before the last letter (ikrām, istikhrāj), taf- with a long ī (taqdīs), or a ḍamma before the last (tajammul).",
+    "For a bare verb look it up: it stands beside the verb in the dictionary, in naṣb."
+  ],
+  "kinds": [
+    {
+      "name": "From the bare verb",
+      "arabic": "مَصْدَرُ الثُّلَاثِيِّ",
+      "text": "By hearing: “he understood, an understanding”.",
+      "example": "فَهِمَ فَهْمًا"
+    },
+    {
+      "name": "From faʿʿala: tafʿīl",
+      "arabic": "التَّفْعِيلُ",
+      "text": "By rule. If the last root letter is weak, tafʿila: tazkiya, “purifying”.",
+      "example": "قَدَّسَ تَقْدِيسًا"
+    },
+    {
+      "name": "From afʿala: ifʿāl",
+      "arabic": "الْإِفْعَالُ",
+      "text": "By rule: “he brought out, a bringing out”.",
+      "example": "أَخْرَجَ إِخْرَاجًا"
+    },
+    {
+      "name": "From verbs that begin with a joining hamza",
+      "arabic": "الِاسْتِفْعَالُ وَالِانْفِعَالُ",
+      "text": "A kasra on the third letter and an alif before the last.",
+      "example": "اسْتَخْرَجَ اسْتِخْرَاجًا"
+    },
+    {
+      "name": "With a mīm",
+      "arabic": "الْمَصْدَرُ الْمِيمِيُّ",
+      "text": "On mafʿal, with the same sense: maqtal, “killing”.",
+      "example": "مَقْتَلٌ"
+    },
+    {
+      "name": "Of one time, of manner",
+      "arabic": "اسْمُ الْمَرَّةِ وَالْهَيْئَةِ",
+      "text": "With fatḥa, faʿla, “one sitting”; with kasra, fiʿla, a way of sitting.",
+      "example": "جَلَسَ جَلْسَةً"
+    }
   ],
   "examples": [
     {
       "arabic": "نَصْرٌ",
-      "text": "naṣrun, helping."
+      "text": "Helping, help.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        { "word": "نَصْرٌ", "role": "root n-ṣ-r, from naṣara; pattern faʿl, known by hearing" }
+      ]
     },
     {
       "arabic": "إِكْرَامٌ",
-      "text": "ikrāmun, honouring, from akrama."
+      "text": "Honouring.",
+      "source": "Qaṭr al-nadā",
+      "irab": [
+        { "word": "إِكْرَامٌ", "role": "root k-r-m, from akrama, “he honoured”; pattern ifʿāl, by rule" }
+      ]
+    },
+    {
+      "arabic": "أَعْجَبَنِي ضَرْبُ زَيْدٍ عَمْرًا",
+      "text": "Zayd's hitting ʿAmr pleased me.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "أَعْجَبَنِي", "role": "past verb, fixed on fatḥa; the yāʾ, “me”, is its object" },
+        { "word": "ضَرْبُ", "role": "maṣdar: the doer of aʿjaba, in rafʿ with ḍamma, and muḍāf" },
+        { "word": "زَيْدٍ", "role": "muḍāf ilayhi, in jarr with kasra; in meaning the doer of the hitting" },
+        { "word": "عَمْرًا", "role": "object of the maṣdar, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "وَلَوْلَا دَفْعُ اللَّهِ النَّاسَ",
+      "text": "Were it not for God's driving back people.",
+      "source": "al-Baqara 2:251",
+      "irab": [
+        { "word": "وَلَوْلَا", "role": "wāw; lawlā, “were it not for”, after which a subject (mubtadaʾ) stands" },
+        { "word": "دَفْعُ", "role": "maṣdar: the subject (mubtadaʾ), in rafʿ with ḍamma, and muḍāf; its predicate is understood" },
+        { "word": "اللَّهِ", "role": "muḍāf ilayhi, in jarr with kasra; in meaning the doer" },
+        { "word": "النَّاسَ", "role": "object of the maṣdar, in naṣb with fatḥa" }
+      ]
     }
   ],
-  "related": [
-    "ism-fail",
-    "ism-maful",
-    "mazid"
+  "compare": [
+    {
+      "slug": "maful-mutlaq",
+      "text": "The maṣdar is a kind of word; the mafʿūl muṭlaq is one of its places. Beside its own verb, in naṣb, it is a mafʿūl muṭlaq: ضَرَبْتُ ضَرْبًا (ḍarabtu ḍarban), “I hit hard”, literally “I hit a hitting”. There it governs nothing. Elsewhere it may be a doer, a subject or an object."
+    },
+    {
+      "slug": "masdar-muawwal",
+      "text": "“I want your standing” has a plain maṣdar: أُرِيدُ قِيَامَكَ (urīdu qiyāmaka). “I want you to stand” has a clause that is read as one: أُرِيدُ أَنْ تَقُومَ (urīdu an taqūma)."
+    },
+    {
+      "slug": "ism-fail",
+      "text": "Naṣr is the helping, nāṣir the one who helps."
+    }
   ],
-  "term": "masdar",
-  "books": [
-    "izzi",
-    "shafiya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 26, "text": 0 },
+    { "book": "hidaya", "lesson": 43, "text": 0 },
+    { "book": "kafiya", "lesson": 164, "text": 0 },
+    { "book": "qatr", "lesson": 38, "text": 1 }
+  ],
+  "lessons": [
+    { "book": "amthila", "lesson": 7 },
+    { "book": "ajurrumiyya", "lesson": 26 },
+    { "book": "hidaya", "lesson": 43 },
+    { "book": "marah", "lesson": 2 },
+    { "book": "kafiya", "lesson": 164 },
+    { "book": "kafiya", "lesson": 165 },
+    { "book": "alfiyya", "lesson": 125 },
+    { "book": "alfiyya", "lesson": 127 }
+  ],
+  "quiz": ["amthila-7-6", "hidaya-43-3", "kafiya-164-3", "marah-2-2", "kafiya-165-5"],
+  "related": ["masdar-muawwal", "maful-mutlaq", "masdar-mimi", "ism-marra-haya", "ism-fail", "ishtiqaq"],
+  "books": ["ajurrumiyya", "izzi", "shafiya", "qatr", "kafiya", "alfiyya"]
 }

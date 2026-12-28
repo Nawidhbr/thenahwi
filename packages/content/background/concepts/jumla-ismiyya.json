@@ -1,35 +1,183 @@
 {
   "slug": "jumla-ismiyya",
-  "name": "The nominal sentence",
-  "arabic": "الجُمْلَةُ الاسْمِيَّةُ",
+  "term": "jumla-ismiyya",
+  "name": "The nominal sentence (jumla ismiyya)",
+  "arabic": "الْجُمْلَةُ الِاسْمِيَّةُ",
   "transliteration": "al-jumla al-ismiyya",
   "alsoKnownAs": [
     "jumla ismiyya",
-    "nominal sentence"
+    "jumlah ismiyyah",
+    "al-jumla al-ismiyya",
+    "jumla ismiya",
+    "nominal sentence",
+    "noun sentence",
+    "verbless sentence",
+    "equational sentence"
   ],
   "category": "sentence",
-  "definition": "A sentence that begins with a noun. At its simplest it is a mubtadaʾ and its khabar.",
+  "definition": "A sentence that begins with a noun, such as Zaydun qāʾimun, “Zayd is standing”: a subject (mubtadaʾ) and what is said of it (khabar).",
+  "facts": {
+    "english": "Nominal sentence, noun first",
+    "state": "Both parts in rafʿ",
+    "opposite": "jumla fiʿliyya, the verbal sentence"
+  },
   "body": [
-    "زَيْدٌ قَائِمٌ (Zayd is standing), العِلْمُ نُورٌ (knowledge is light). Arabic needs no word for “is”: the two nouns side by side give the complete meaning.",
-    "In the basic sentence both parts are marfūʿ. Words such as كَانَ and إِنَّ can come before it and change the ending of one part; the books treat them after the mubtadaʾ and the khabar."
+    "زَيْدٌ قَائِمٌ (Zaydun qāʾimun), “Zayd is standing”, is two nouns and a complete statement. The first, the mubtadaʾ, names what the sentence is about. The second, the khabar, says something of it. Where English needs “is”, Arabic puts the two side by side, and the listener waits for nothing more.",
+    "A khabar of one word agrees as a rule with the mubtadaʾ in number and gender. But the khabar need not be a noun. It can be a phrase, as in زَيْدٌ فِي الدَّارِ (Zaydun fī al-dāri), “Zayd is in the house”, or a sentence of its own, as in زَيْدٌ قَامَ أَبُوهُ (Zaydun qāma abūhu), “Zayd, his father stood”. There is a verb in that last one, and still the sentence is nominal, for it begins with Zayd and speaks about Zayd.",
+    "Both parts are in rafʿ, the case with the ending -u, as long as no governor stands in front. Kāna, “was”, keeps the first in rafʿ and puts the second in naṣb, with -a: كَانَ زَيْدٌ قَائِمًا (kāna Zaydun qāʾiman). Inna, “indeed”, does the opposite: إِنَّ زَيْدًا قَائِمٌ (inna Zaydan qāʾimun). With inna the sentence is a nominal one still, as Birgivī says in al-Iẓhār.",
+    "The mubtadaʾ comes first by its nature, but the order may change: فِي الدَّارِ زَيْدٌ (fī al-dāri Zaydun), “in the house is Zayd”. This is the same nominal sentence with its khabar in front."
+  ],
+  "recognise": [
+    "Look at the first word that is not a particle. If it is a noun in rafʿ, the sentence is nominal.",
+    "Find the khabar: ask “what about it?”.",
+    "If the sentence opens with a phrase or an adverb, look after it for a noun in rafʿ: its khabar was put first.",
+    "If the first noun is in naṣb and a verb follows, it may be the object of that verb, and the sentence is verbal. After inna and its sisters it is still nominal."
   ],
   "examples": [
     {
       "arabic": "زَيْدٌ قَائِمٌ",
-      "text": "Zayd is standing."
+      "text": "Zayd is standing.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "زَيْدٌ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "قَائِمٌ",
+          "role": "its predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
     },
     {
-      "arabic": "العِلْمُ نُورٌ",
-      "text": "Knowledge is light."
+      "arabic": "الْعِلْمُ نُورٌ",
+      "text": "Knowledge is light.",
+      "irab": [
+        {
+          "word": "الْعِلْمُ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma; definite by al-"
+        },
+        {
+          "word": "نُورٌ",
+          "role": "its predicate (khabar), in rafʿ with ḍamma; indefinite"
+        }
+      ]
+    },
+    {
+      "arabic": "مُحَمَّدٌ رَسُولُ اللَّهِ",
+      "text": "Muḥammad is the Messenger of God.",
+      "source": "al-Fatḥ 48:29",
+      "irab": [
+        {
+          "word": "مُحَمَّدٌ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "رَسُولُ",
+          "role": "its predicate (khabar), in rafʿ with ḍamma; it is muḍāf"
+        },
+        {
+          "word": "اللَّهِ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        }
+      ]
+    },
+    {
+      "arabic": "إِنَّ زَيْدًا قَائِمٌ",
+      "text": "Indeed, Zayd is standing.",
+      "source": "Naḥw-i Mīr",
+      "irab": [
+        {
+          "word": "إِنَّ",
+          "role": "a particle that confirms; it puts the first noun in naṣb"
+        },
+        {
+          "word": "زَيْدًا",
+          "role": "the ism of inna, once the subject (mubtadaʾ), in naṣb with fatḥa"
+        },
+        {
+          "word": "قَائِمٌ",
+          "role": "the predicate (khabar) of inna, in rafʿ with ḍamma"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "jumla-filiyya",
+      "text": "The first part decides. قَامَ زَيْدٌ (qāma Zaydun) begins with its verb: a verbal sentence, and Zayd is the doer. زَيْدٌ قَامَ (Zaydun qāma) begins with a noun: a nominal sentence, and “he stood” is its khabar. In English both are “Zayd stood”."
+    },
+    {
+      "slug": "kalam",
+      "text": "Kalām is any complete statement. The nominal sentence is one of its two shapes, the verbal sentence the other. “Zayd's servant” begins with a noun too, but it is no sentence: nothing is said of him."
+    }
+  ],
+  "passages": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 15,
+      "text": 0
+    },
+    {
+      "book": "qatr",
+      "lesson": 4,
+      "text": 1
+    },
+    {
+      "book": "izhar",
+      "lesson": 25,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 15
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 2
+    },
+    {
+      "book": "hidaya",
+      "lesson": 3
+    },
+    {
+      "book": "hidaya",
+      "lesson": 13
+    },
+    {
+      "book": "izhar",
+      "lesson": 25
+    },
+    {
+      "book": "qatr",
+      "lesson": 16
+    },
+    {
+      "book": "kafiya",
+      "lesson": 30
+    },
+    {
+      "book": "jami",
+      "lesson": 45
+    }
+  ],
+  "quiz": [
+    "nahwmir-2-2",
+    "ajurrumiyya-15-7",
+    "ajurrumiyya-15-4",
+    "izhar-25-3",
+    "kafiya-33-5"
   ],
   "related": [
     "mubtada",
     "khabar",
     "jumla-filiyya",
-    "kalam"
+    "kana-wa-akhawatuha",
+    "inna-wa-akhawatuha",
+    "jumal-mahall"
   ],
-  "term": "jumla-ismiyya",
   "books": [
     "ajurrumiyya",
     "qatr",

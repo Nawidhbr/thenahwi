@@ -1,34 +1,155 @@
 {
   "slug": "tanbih",
-  "name": "Headings of the commentaries (tanbīh, fāʾida, tatimma)",
+  "name": "Headings of commentaries (tanbīh, fāʾida)",
   "arabic": "تَنْبِيهٌ، فَائِدَةٌ، تَتِمَّةٌ",
   "transliteration": "tanbīh, fāʾida, tatimma",
   "alsoKnownAs": [
     "tanbih",
     "tanbīh",
+    "tanbīhan ʿalā",
     "faida",
     "fāʾida",
     "tatimma",
+    "takmila",
     "khatima",
-    "khātima"
+    "khātima",
+    "fasl",
+    "faṣl",
+    "iʿlam anna"
   ],
   "category": "jargon",
-  "definition": "The small headings under which a commentary adds what is not in its text: a warning (tanbīh), a useful point (fāʾida), a completion (tatimma), a closing section (khātima).",
+  "definition": "Headings under which a commentary adds to its text: tanbīh, a point to watch; fāʾida, something useful; tatimma, what was left out.",
+  "facts": {
+    "english": "“Note”, “useful point”, “supplement”"
+  },
   "body": [
-    "A tanbīh draws attention to a point the reader might miss or get wrong; a fāʾida adds something useful beside the question; a tatimma or takmila completes a chapter with what the text left out; a khātima closes a book or a part. Al-Suyūṭī's books and the Azhar glosses use them freely, and in Sharḥ Ibn ʿAqīl a 'tanbīh' often settles a point of the Alfiyya's wording."
+    "A commentary follows its text word by word. What does not fit into that gets a small heading of its own, one of those below. Al-Suyūṭī's books and the glosses of the Azhar use them freely.",
+    "You meet the same words inside a sentence. تَنْبِيهًا عَلَى (tanbīhan ʿalā), “to draw attention to”, is one of Jāmī's ways of explaining a choice of words. Al-Kāfiya says that Sībawayh differed from al-Akhfash, though al-Akhfash was the pupil. That is not how one speaks of a master. Jāmī answers: the pupil's view is the clearer one here, so the author made it the base, and put it in this way “to draw attention to this”. A tanbīh can thus lie hidden in the wording, and the commentary brings it out.",
+    "Two terms of grammar sound the same. Ḥarf al-tanbīh is a particle that calls for attention, such as the hā of هَذَا (hādhā), “this”: it is there, says Hidāyat al-naḥw, so that the hearer misses nothing of what is said. And the fāʾida of a sentence is the sense it gives: to be speech it needs a fāʾida tāmma, a complete one, after which the hearer is not left waiting.",
+    "The handbooks are plainer. Hidāyat al-naḥw is cut into sections, each opened with faṣl. It marks what you must keep with وَاعْلَمْ أَنَّ (wa-iʿlam anna), “and know that”."
+  ],
+  "recognise": [
+    "At a tanbīh, slow down: a mistake is being headed off. Write it beside the rule.",
+    "At a fāʾida, take it as an addition. The rule stands without it.",
+    "At a tatimma, compare with the text: what had it left out?",
+    "At “and know that”, learn the sentence as it stands."
+  ],
+  "kinds": [
+    {
+      "name": "Tanbīh",
+      "arabic": "تَنْبِيهٌ",
+      "text": "“Drawing attention”: a point you might miss or get wrong."
+    },
+    {
+      "name": "Fāʾida",
+      "arabic": "فَائِدَةٌ",
+      "text": "“Benefit”: something useful beside the question. In the plural it makes a title: Jāmī named his commentary al-Fawāʾid al-Ḍiyāʾiyya, for his son Ḍiyāʾ al-Dīn.",
+      "example": "بِالْفَوَائِدِ الضِّيَائِيَّةِ"
+    },
+    {
+      "name": "Tatimma",
+      "arabic": "تَتِمَّةٌ",
+      "text": "“Completion”: what the text left out of a chapter. Also called takmila.",
+      "example": "مِنْ تَتِمَّةِ التَّعْرِيفِ"
+    },
+    {
+      "name": "Khātima",
+      "arabic": "خَاتِمَةٌ",
+      "text": "“Conclusion” of a book or a part. It need not be short: in Hidāyat al-naḥw the khātima of the first chapter holds all the followers.",
+      "example": "مُقَدِّمَةٌ وَثَلَاثَةُ مَقَاصِدَ وَخَاتِمَةٌ"
+    },
+    {
+      "name": "Faṣl",
+      "arabic": "فَصْلٌ",
+      "text": "“Section”: the plain cut between two questions.",
+      "example": "فَصْلٌ: الْمَصْدَرُ اسْمٌ يَدُلُّ عَلَى الْحَدَثِ فَقَطْ"
+    }
   ],
   "examples": [
     {
-      "arabic": "تَنْبِيهٌ",
-      "text": "A warning."
+      "arabic": "وَإِنَّمَا أَوْرَدَ مِثَالَيْنِ تَنْبِيهًا عَلَى أَنَّ الِاسْمَ الْوَاقِعَ مَوْقِعَ الْخَبَرِ يَنْقَسِمُ إِلَى النَّكِرَةِ وَالْمَعْرِفَةِ",
+      "text": "“He gave two examples only to draw attention to this: the noun that stands in the place of the predicate may be indefinite or definite.” When a short text gives two examples, ask what the second one is for.",
+      "source": "Sharḥ Jāmī"
     },
     {
-      "arabic": "فَائِدَةٌ",
-      "text": "A useful point."
+      "arabic": "وَاعْلَمْ أَنَّ نُونَ التَّثْنِيَةِ مَكْسُورَةٌ أَبَدًا، وَنُونَ جَمْعِ السَّلَامَةِ مَفْتُوحَةٌ أَبَدًا",
+      "text": "“And know that the nūn of the dual always has kasra, and the nūn of the sound plural always fatḥa.” One of the sentences to learn by heart.",
+      "source": "Hidāyat al-naḥw"
+    },
+    {
+      "arabic": "هَا إِنَّ زَيْدًا قَائِمٌ",
+      "text": "Look, Zayd is standing. This is tanbīh as a term of grammar.",
+      "source": "Sharḥ Jāmī",
+      "irab": [
+        {
+          "word": "هَا",
+          "role": "particle that calls for attention (ḥarf al-tanbīh); it governs nothing"
+        },
+        {
+          "word": "إِنَّ",
+          "role": "particle that puts its noun in naṣb and its predicate in rafʿ"
+        },
+        {
+          "word": "زَيْدًا",
+          "role": "the noun of inna, in naṣb with fatḥa"
+        },
+        {
+          "word": "قَائِمٌ",
+          "role": "its predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
     }
   ],
+  "passages": [
+    {
+      "book": "hidaya",
+      "lesson": 4,
+      "text": 0
+    },
+    {
+      "book": "hidaya",
+      "lesson": 6,
+      "text": 2
+    },
+    {
+      "book": "jami",
+      "lesson": 32,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "hidaya",
+      "lesson": 6
+    },
+    {
+      "book": "hidaya",
+      "lesson": 66
+    },
+    {
+      "book": "kafiya",
+      "lesson": 129
+    },
+    {
+      "book": "jami",
+      "lesson": 1
+    },
+    {
+      "book": "jami",
+      "lesson": 32
+    }
+  ],
+  "quiz": [
+    "hidaya-6-3",
+    "kafiya-129-1",
+    "jami-1-1",
+    "jami-32-2"
+  ],
   "related": [
-    "matn-sharh-hashiya"
+    "matn-sharh-hashiya",
+    "fa-in-qila",
+    "fihi-nazar",
+    "hadd"
   ],
   "books": []
 }

@@ -3,35 +3,120 @@
   "name": "Exception (istithnāʾ)",
   "arabic": "الِاسْتِثْنَاءُ",
   "transliteration": "al-istithnāʾ",
-  "alsoKnownAs": [
-    "istithna",
-    "istithnāʾ",
-    "exception",
-    "illā"
-  ],
+  "alsoKnownAs": ["istithna", "istithnāʾ", "istisna", "exception", "exceptive", "illa", "illā", "mustathna", "al-mustathnā", "mustathnā minhu", "ghayr and siwā", "istithnāʾ mufarragh"],
   "category": "accusatives",
-  "definition": "Taking a word out of what was said of the rest, with illā or its sisters; the word taken out is the mustathnā.",
+  "definition": "Taking one out of what is said of the rest, with illā, “except”: “the people stood except Zayd”. The one taken out is the mustathnā.",
+  "facts": {
+    "english": "Exception, exceptive sentence",
+    "state": "Mustathnā: naṣb, badal, or by its governor",
+    "asks": "All but whom?"
+  },
   "body": [
-    "After illā in a complete, affirmative sentence the mustathnā is in naṣb: qāma al-qawmu illā zaydan. In a complete, negative sentence it may follow as a badal or be in naṣb: mā qāma aḥadun illā zaydun / zaydan. In an incomplete sentence it takes whatever case the governor gives: mā qāma illā zaydun.",
-    "After ghayr, siwā, suwā and sawāʾ it is in jarr; after khalā, ʿadā and ḥāshā either naṣb or jarr."
+    "In قَامَ الْقَوْمُ إِلَّا زَيْدًا (qāma al-qawmu illā Zaydan), “the people stood except Zayd”, illā takes Zayd out of what is said of the others. Zayd is the mustathnā, “the excepted”. The people are the mustathnā minhu, “what he is excepted from”.",
+    "The case after illā depends on two questions. Is the group named? Then the sentence is complete (tāmm). Is it free of negation, prohibition and question? Then it is affirmative (mūjab). In a complete affirmative sentence the mustathnā is in naṣb, and nothing else is allowed. In a complete one that is not affirmative it best follows the group as a badal: مَا قَامَ أَحَدٌ إِلَّا زَيْدٌ (mā qāma aḥadun illā Zaydun), “no one stood except Zayd”. The naṣb, illā Zaydan, is allowed too.",
+    "If the group is not named, illā has no effect on the case. In مَا قَامَ إِلَّا زَيْدٌ (mā qāma illā Zaydun), “none stood but Zayd”, Zayd is the doer of the verb. Such a sentence means “only”.",
+    "A mustathnā put before the group is in naṣb, even after a negation. Al-Kāfiya allows only that; Ibn Mālik reports a rafʿ as well, but chooses the naṣb. After ghayr and siwā, which are nouns, the mustathnā is in jarr (khafḍ), and ghayr itself takes the case that the mustathnā would have after illā."
+  ],
+  "recognise": [
+    "Find the word of exception: illā, ghayr, siwā, khalā, ʿadā or ḥāshā.",
+    "Look before it for the group. If it is not named, cover “not” and illā and read on: the word has its plain place in the sentence.",
+    "If the group is named, look for a negation, a prohibition or a question. Without one: naṣb.",
+    "With one: the same case as the group, or naṣb."
+  ],
+  "kinds": [
+    {
+      "name": "Connected",
+      "arabic": "الْمُسْتَثْنَى الْمُتَّصِلُ",
+      "text": "The one excepted belonged to the group.",
+      "example": "خَرَجَ الْقَوْمُ إِلَّا زَيْدًا"
+    },
+    {
+      "name": "Disconnected",
+      "arabic": "الْمُسْتَثْنَى الْمُنْقَطِعُ",
+      "text": "It never belonged to the group: “the people came to me, except a donkey”. It is in naṣb; only the tribe of Tamīm also allow the badal after a negation.",
+      "example": "جَاءَنِي الْقَوْمُ إِلَّا حِمَارًا"
+    },
+    {
+      "name": "Emptied",
+      "arabic": "الِاسْتِثْنَاءُ الْمُفَرَّغُ",
+      "text": "The group is not named, so the governor is free for the word after illā: “Muḥammad is only a messenger” (Āl ʿImrān 3:144).",
+      "example": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ"
+    },
+    {
+      "name": "With khalā, ʿadā, ḥāshā",
+      "arabic": "أَفْعَالُ الِاسْتِثْنَاءِ",
+      "text": "Taken as verbs they give naṣb, taken as particles jarr. After mā khalā, mā ʿadā, laysa and lā yakūnu there is only naṣb.",
+      "example": "قَامَ الْقَوْمُ خَلَا زَيْدًا"
+    }
   ],
   "examples": [
     {
       "arabic": "قَامَ الْقَوْمُ إِلَّا زَيْدًا",
-      "text": "The people stood except Zayd."
+      "text": "The people stood except Zayd.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "قَامَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "الْقَوْمُ", "role": "its doer (fāʿil), in rafʿ with ḍamma; the mustathnā minhu" },
+        { "word": "إِلَّا", "role": "particle of exception" },
+        { "word": "زَيْدًا", "role": "mustathnā, in naṣb with fatḥa" }
+      ]
     },
     {
       "arabic": "مَا قَامَ إِلَّا زَيْدٌ",
-      "text": "None stood but Zayd (al-Ājurrūmiyya)."
+      "text": "None stood but Zayd.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "مَا", "role": "particle of negation" },
+        { "word": "قَامَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "إِلَّا", "role": "particle of exception, without effect on the case" },
+        { "word": "زَيْدٌ", "role": "the doer (fāʿil) of qāma, in rafʿ with ḍamma" }
+      ]
+    },
+    {
+      "arabic": "فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِنْهُمْ",
+      "text": "They drank of it, except a few of them.",
+      "source": "al-Baqara 2:249",
+      "irab": [
+        { "word": "فَشَرِبُوا", "role": "the fāʾ joins; past verb, fixed on ḍamma; the wāw is its doer, and the mustathnā minhu" },
+        { "word": "مِنْهُ", "role": "particle of jarr and a pronoun in the place of jarr; attached to the verb" },
+        { "word": "إِلَّا", "role": "particle of exception" },
+        { "word": "قَلِيلًا", "role": "mustathnā, in naṣb with fatḥa" },
+        { "word": "مِنْهُمْ", "role": "particle of jarr and a pronoun in the place of jarr; together they describe qalīlan" }
+      ]
+    },
+    {
+      "arabic": "مَا فَعَلُوهُ إِلَّا قَلِيلٌ مِنْهُمْ",
+      "text": "They would not have done it, except a few of them: after a negation, a badal in rafʿ. Ibn ʿĀmir reads qalīlan, in naṣb.",
+      "source": "al-Nisāʾ 4:66"
     }
   ],
-  "related": [
-    "badal",
-    "amil"
+  "compare": [
+    {
+      "slug": "badal",
+      "text": "In mā qāma aḥadun illā Zaydun, “no one stood except Zayd”, Zayd is excepted in sense and a badal of aḥadun in case: rafʿ after rafʿ. After an affirmative sentence that is impossible: “Zayd” in the place of “the people” would say that Zayd stood."
+    },
+    {
+      "slug": "naat",
+      "text": "Ghayr is in origin an adjective, “other than”, and then follows its noun. In an exception it takes the case of the mustathnā: قَامَ الْقَوْمُ غَيْرَ زَيْدٍ (qāma al-qawmu ghayra Zaydin). Illā in turn may mean “other than”, as in “gods other than God” (al-Anbiyāʾ 21:22)."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 30, "text": 1 },
+    { "book": "qatr", "lesson": 36, "text": 0 },
+    { "book": "kafiya", "lesson": 81, "text": 0 },
+    { "book": "alfiyya", "lesson": 92, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 30 },
+    { "book": "ajurrumiyya", "lesson": 31 },
+    { "book": "hidaya", "lesson": 21 },
+    { "book": "hidaya", "lesson": 22 },
+    { "book": "qatr", "lesson": 36 },
+    { "book": "kafiya", "lesson": 80 },
+    { "book": "kafiya", "lesson": 81 },
+    { "book": "alfiyya", "lesson": 92 }
+  ],
+  "quiz": ["ajurrumiyya-30-2", "ajurrumiyya-30-3", "ajurrumiyya-30-4", "ajurrumiyya-31-1", "hidaya-21-5"],
+  "related": ["badal", "maful-bih", "naat", "huruf-al-jarr", "idafa", "tamyiz"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

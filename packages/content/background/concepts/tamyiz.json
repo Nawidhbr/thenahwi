@@ -3,34 +3,116 @@
   "name": "The specification (tamyīz)",
   "arabic": "التَّمْيِيزُ",
   "transliteration": "al-tamyīz",
-  "alsoKnownAs": [
-    "tamyiz",
-    "tamyīz",
-    "specification",
-    "accusative of specification"
-  ],
+  "alsoKnownAs": ["tamyiz", "tamyīz", "tamyeez", "tameez", "specification", "accusative of specification", "mumayyiz", "tamyīz al-nisba", "tamyīz al-mufrad"],
   "category": "accusatives",
-  "definition": "An indefinite noun in naṣb that makes clear what was vague in a thing or a quantity.",
+  "definition": "An indefinite noun in naṣb that says of what, or in what respect: “twenty dirhams”, “Zayd is glad at heart”.",
+  "facts": {
+    "english": "Accusative of specification",
+    "state": "Naṣb; after some numbers jarr",
+    "asks": "Of what? In what respect?"
+  },
   "body": [
-    "Taṣabbaba zaydun ʿaraqan: Zayd dripped — with what? With sweat. Ishtaraytu ʿishrīna ghulāman: twenty — of what? Boys. Where the ḥāl explains a state, the tamyīz explains a thing.",
-    "Al-Ājurrūmiyya: always indefinite, and only after the sentence is complete."
+    "In عِنْدِي عِشْرُونَ دِرْهَمًا (ʿindī ʿishrūna dirhaman), “I have twenty dirhams”, the word “twenty” is vague by itself: twenty of what? Dirhaman answers. That word is the tamyīz: it takes away the vagueness of the word before it.",
+    "The vagueness can also lie in the whole sentence. In طَابَ زَيْدٌ نَفْسًا (ṭāba Zaydun nafsan), “Zayd is glad at heart”, each word is clear, but one asks: glad in what? Nafsan, “in heart”, tells it. Such a tamyīz is often the doer in meaning, for it is Zayd's heart that is glad.",
+    "Two conditions: it is always indefinite, and it comes after a sentence that is already complete. As a rule it is an underived noun, the name of a thing. An adjective also occurs: لِلَّهِ دَرُّهُ فَارِسًا (li-llāhi darruhu fārisan), “how excellent a horseman he is!”.",
+    "After a number or a measure it is that word itself that governs the tamyīz; in a sentence it is the verb. The tamyīz does not come before a noun that governs it. Most grammarians say the same of a verb, but al-Kisāʾī, al-Māzinī and al-Mubarrad allow it there."
+  ],
+  "recognise": [
+    "Look for an indefinite noun in naṣb after a number, a measure, or a sentence that is already complete.",
+    "Ask “of what?” or “in what respect?”. If the word answers, it is a tamyīz.",
+    "After a measure, try “of” before it: “a pound of oil”. Ibn Mālik says that the tamyīz holds the sense of مِنْ (min), “of”.",
+    "Check that it names a thing. A word that describes someone, such as “riding”, is mostly a ḥāl."
+  ],
+  "kinds": [
+    {
+      "name": "After a number",
+      "arabic": "مُمَيِّزُ الْعَدَدِ",
+      "text": "From eleven to ninety-nine the thing counted is a single noun in naṣb. After three to ten it is a plural in jarr, after a hundred and a thousand a singular in jarr.",
+      "example": "عِشْرُونَ دِرْهَمًا"
+    },
+    {
+      "name": "After a measure",
+      "arabic": "الْمِقْدَارُ",
+      "text": "A weight, a volume or a length says how much; the tamyīz says of what: “a pound of oil”.",
+      "example": "رِطْلٌ زَيْتًا"
+    },
+    {
+      "name": "Of a relation",
+      "arabic": "تَمْيِيزُ النِّسْبَةِ",
+      "text": "It clears up what is said in a sentence, or in a comparison: “Zayd is nobler than you in his father”.",
+      "example": "زَيْدٌ أَكْرَمُ مِنْكَ أَبًا"
+    },
+    {
+      "name": "After the asking kam",
+      "arabic": "كَمِ الِاسْتِفْهَامِيَّةُ",
+      "text": "“How many?” takes a single noun in naṣb. The kam that means “how many a …!” takes jarr.",
+      "example": "كَمْ عَبْدًا مَلَكْتَ"
+    }
   ],
   "examples": [
     {
       "arabic": "تَصَبَّبَ زَيْدٌ عَرَقًا",
-      "text": "Zayd dripped with sweat."
+      "text": "Zayd dripped with sweat.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "تَصَبَّبَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "عَرَقًا", "role": "tamyīz of the relation, in naṣb with fatḥa; the sense is “Zayd's sweat dripped”" }
+      ]
     },
     {
       "arabic": "اشْتَرَيْتُ عِشْرِينَ غُلَامًا",
-      "text": "I bought twenty boys (al-Ājurrūmiyya)."
+      "text": "I bought twenty slave boys.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "اشْتَرَيْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ" },
+        { "word": "عِشْرِينَ", "role": "direct object, in naṣb with yāʾ" },
+        { "word": "غُلَامًا", "role": "tamyīz of the number, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "وَاشْتَعَلَ الرَّأْسُ شَيْبًا",
+      "text": "And the head is aflame with grey hair.",
+      "source": "Maryam 19:4",
+      "irab": [
+        { "word": "وَاشْتَعَلَ", "role": "the wāw joins; past verb, fixed on fatḥa" },
+        { "word": "الرَّأْسُ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "شَيْبًا", "role": "tamyīz, in naṣb with fatḥa, turned from the doer: “the grey hair of the head is aflame”" }
+      ]
+    },
+    {
+      "arabic": "أَنَا أَكْثَرُ مِنْكَ مَالًا",
+      "text": "I have more than you in wealth: a tamyīz after a comparison.",
+      "source": "al-Kahf 18:34"
     }
   ],
-  "related": [
-    "hal"
+  "compare": [
+    {
+      "slug": "hal",
+      "text": "Both are indefinite nouns in naṣb after a complete sentence. The ḥāl answers “how?”: جَاءَ زَيْدٌ رَاكِبًا (jāʾa Zaydun rākiban), “Zayd came riding”. The tamyīz answers “in what respect?”: طَابَ زَيْدٌ نَفْسًا (ṭāba Zaydun nafsan), “Zayd is glad at heart”."
+    },
+    {
+      "slug": "idafa",
+      "text": "“A pound of oil” can be said in both ways. In رِطْلٌ زَيْتًا (riṭlun zaytan) the tanwīn stays, and zayt is a tamyīz in naṣb. In رِطْلُ زَيْتٍ (riṭlu zaytin) the tanwīn has gone, and zayt is a muḍāf ilayhi in jarr."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 29, "text": 0 },
+    { "book": "hidaya", "lesson": 21, "text": 0 },
+    { "book": "kafiya", "lesson": 75, "text": 0 },
+    { "book": "alfiyya", "lesson": 102, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 29 },
+    { "book": "nahwmir", "lesson": 25 },
+    { "book": "hidaya", "lesson": 21 },
+    { "book": "izhar", "lesson": 21 },
+    { "book": "qatr", "lesson": 35 },
+    { "book": "kafiya", "lesson": 75 },
+    { "book": "kafiya", "lesson": 77 },
+    { "book": "alfiyya", "lesson": 102 }
+  ],
+  "quiz": ["ajurrumiyya-29-2", "ajurrumiyya-29-3", "ajurrumiyya-29-4", "ajurrumiyya-29-5", "qatr-35-4"],
+  "related": ["hal", "adad", "ism-tafdil", "idafa", "maful-bih", "nima-bisa"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

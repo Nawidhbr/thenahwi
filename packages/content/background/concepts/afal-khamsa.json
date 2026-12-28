@@ -1,0 +1,116 @@
+{
+  "slug": "afal-khamsa",
+  "name": "The five verbs (al-afʿāl al-khamsa)",
+  "arabic": "الْأَفْعَالُ الْخَمْسَةُ",
+  "transliteration": "al-afʿāl al-khamsa",
+  "alsoKnownAs": ["afal khamsa", "afal al-khamsa", "af'al al-khamsa", "five verbs", "al-amthila al-khamsa", "five patterns", "dropping the nun", "nun of raf"],
+  "category": "irab",
+  "definition": "Present verbs that end in -āni, -ūna or -īna. They keep their nūn in rafʿ and drop it in naṣb and jazm: yaḍribūna, lam yaḍribū.",
+  "facts": {
+    "english": "Present verbs in -āni, -ūna and -īna",
+    "state": "Rafʿ with the nūn, naṣb and jazm without"
+  },
+  "body": [
+    "They are not five verbs but five shapes. Any present verb (muḍāriʿ) has them when one of three pronouns is joined to its end: the alif of two, the wāw of a group, or the yāʾ of the woman spoken to. يَضْرِبُونَ (yaḍribūna), “they strike”, is one of them.",
+    "Other present verbs show their state with a vowel. Here the pronoun takes up the end, and a nūn after it does the work. The nūn is there in rafʿ. It drops in naṣb and in jazm, so these two look the same: lan yaḍribū, “they will not strike”, and lam yaḍribū, “they did not strike”. Only the word before tells which it is.",
+    "The alif, the wāw and the yāʾ are pronouns, the doers of the verb, and they stay in every state. The nūn is no pronoun, only a sign. That is the reverse of the noun: in al-Zaydūna the wāw is the sign, and the nūn is not.",
+    "Do not confuse this nūn with the nūn of the women in يَضْرِبْنَ (yaḍribna), “they (women) strike”. That one is a pronoun, and it never drops. The verb with it has a fixed ending: lam yaḍribna, “they did not strike”. Al-Ājurrūmiyya names the five by the pattern of faʿala, yafʿalāni and so on; Ibn Hishām calls them the five patterns (al-amthila al-khamsa)."
+  ],
+  "recognise": [
+    "Is it a present verb?",
+    "Does a long ā, ū or ī stand at its end for the ones who act?",
+    "Is there a nūn after it? Then it is in rafʿ.",
+    "Is the nūn gone? Look before the verb: after lan or أَنْ (an, “that”) it is naṣb, after lam, “do not” or “if” it is jazm."
+  ],
+  "kinds": [
+    {
+      "name": "They two",
+      "arabic": "يَفْعَلَانِ",
+      "text": "The alif is the pronoun: “the two strike”.",
+      "example": "يَضْرِبَانِ"
+    },
+    {
+      "name": "You two",
+      "arabic": "تَفْعَلَانِ",
+      "text": "The same alif, with the tāʾ of “you”.",
+      "example": "تَضْرِبَانِ"
+    },
+    {
+      "name": "They",
+      "arabic": "يَفْعَلُونَ",
+      "text": "The wāw is the pronoun: “they strike”.",
+      "example": "يَضْرِبُونَ"
+    },
+    {
+      "name": "You (a group)",
+      "arabic": "تَفْعَلُونَ",
+      "text": "The same wāw, with the tāʾ of “you”.",
+      "example": "تَضْرِبُونَ"
+    },
+    {
+      "name": "You (a woman)",
+      "arabic": "تَفْعَلِينَ",
+      "text": "The yāʾ is the pronoun of the woman spoken to.",
+      "example": "تَضْرِبِينَ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "هُمْ يَضْرِبُونَ",
+      "text": "They strike.",
+      "source": "Naḥw-i Mīr",
+      "irab": [
+        { "word": "هُمْ", "role": "subject (mubtadaʾ), a pronoun with a fixed ending, in the place of rafʿ" },
+        { "word": "يَضْرِبُونَ", "role": "muḍāriʿ in rafʿ, its sign the nūn that stays; the wāw is its doer. Together they are the predicate (khabar)" }
+      ]
+    },
+    {
+      "arabic": "فَإِنْ لَمْ تَفْعَلُوا وَلَنْ تَفْعَلُوا",
+      "text": "But if you do not, and you will not.",
+      "source": "al-Baqara 2:24",
+      "irab": [
+        { "word": "فَإِنْ", "role": "the fāʾ joins; in, “if”" },
+        { "word": "لَمْ", "role": "particle that denies the past and gives jazm" },
+        { "word": "تَفْعَلُوا", "role": "muḍāriʿ in jazm, its sign the dropping of the nūn; the wāw is its doer" },
+        { "word": "وَلَنْ", "role": "the wāw joins; lan denies the future and gives naṣb" },
+        { "word": "تَفْعَلُوا", "role": "muḍāriʿ in naṣb, its sign the dropping of the nūn; the wāw is its doer" }
+      ]
+    },
+    {
+      "arabic": "لَمْ تَكُونِي لِتَرُومِي مَظْلَمَةً",
+      "text": "You (a woman) were not one to seek a wrong.",
+      "source": "al-Alfiyya",
+      "irab": [
+        { "word": "لَمْ", "role": "particle that gives jazm" },
+        { "word": "تَكُونِي", "role": "muḍāriʿ of kāna, in jazm, its sign the dropping of the nūn; the yāʾ is its noun" },
+        { "word": "لِتَرُومِي", "role": "the li- after a denied kāna, with an unspoken “that” (an); muḍāriʿ in naṣb, its sign the dropping of the nūn; the yāʾ is its doer" },
+        { "word": "مَظْلَمَةً", "role": "direct object, in naṣb with fatḥa" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "jam-mudhakkar-salim",
+      "text": "مُسْلِمُونَ (muslimūna), “Muslims”, and يَضْرِبُونَ (yaḍribūna) end alike. In the noun the wāw is the sign of rafʿ, and in naṣb it turns into a yāʾ: muslimīna. In the verb the wāw is the doer and never changes, and the nūn is the sign."
+    }
+  ],
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 8, "text": 0 },
+    { "book": "qatr", "lesson": 7, "text": 0 },
+    { "book": "hidaya", "lesson": 48, "text": 1 },
+    { "book": "alfiyya", "lesson": 16, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 4 },
+    { "book": "ajurrumiyya", "lesson": 8 },
+    { "book": "nahwmir", "lesson": 18 },
+    { "book": "awamil", "lesson": 17 },
+    { "book": "hidaya", "lesson": 48 },
+    { "book": "qatr", "lesson": 7 },
+    { "book": "kafiya", "lesson": 185 },
+    { "book": "alfiyya", "lesson": 16 }
+  ],
+  "quiz": ["ajurrumiyya-8-4", "ajurrumiyya-4-5", "qatr-7-1", "ajurrumiyya-8-5", "alfiyya-16-6"],
+  "related": ["mudari", "nasb", "jazm", "nawasib-jawazim", "alamat-al-irab", "damir"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+}

@@ -1,34 +1,187 @@
 {
   "slug": "harf",
-  "name": "The particle",
-  "arabic": "الحَرْفُ",
+  "term": "harf",
+  "name": "The particle (ḥarf)",
+  "arabic": "الْحَرْفُ",
   "transliteration": "al-ḥarf",
   "alsoKnownAs": [
     "harf",
     "ḥarf",
-    "particle"
+    "al-harf",
+    "huruf",
+    "ḥurūf",
+    "particle",
+    "preposition",
+    "conjunction",
+    "ḥarf al-maʿnā"
   ],
   "category": "word",
-  "definition": "A word whose meaning only appears together with another word; it is neither a noun nor a verb.",
+  "definition": "A word whose meaning shows only together with another word, such as fī, “in”, or lam, “not”. It is neither a noun nor a verb.",
+  "facts": {
+    "english": "Particle: preposition, conjunction …",
+    "state": "None: its ending is fixed",
+    "asks": "“In” what? “Not” what?",
+    "plural": "حُرُوفٌ (ḥurūf)"
+  },
   "body": [
-    "فِي (in), مِنْ (from), لَمْ (did not) and هَلْ (is it?) are particles. فِي on its own says little; فِي البَيْتِ (in the house) is clear.",
-    "Al-Ājurrūmiyya defines the particle by what it lacks: it takes none of the signs of the noun or of the verb. Many particles govern: they put a noun into khafḍ, or a verb into naṣb or jazm."
+    "مِنْ (min), “from”, means that something begins somewhere. But where? Only the next word tells: سِرْتُ مِنَ الْبَصْرَةِ إِلَى الْكُوفَةِ (sirtu mina al-Baṣrati ilā al-Kūfati), “I travelled from Basra to Kufa”. So the books say that a particle shows a meaning not in itself but in another word.",
+    "The name ḥarf means “edge”. The particle stands at the edge of speech: it is never one of the two sides of a sentence. It is not said of anything, and nothing is said of it. It serves the others. It links two nouns, as in زَيْدٌ فِي الدَّارِ (Zaydun fī al-dāri), “Zayd is in the house”, a verb and a noun, or two whole sentences, as “if” does.",
+    "It has no sign of its own. Its sign is that no sign of the noun and none of the verb fits it. Teachers compare it to the letter ḥāʾ, which is known between jīm and khāʾ by having no dot.",
+    "Many particles govern: fī puts a noun in jarr, inna puts one in naṣb, lam puts a verb in jazm. Others, such as hal, “is it?”, and qad, change no ending. No particle is ever governed itself, and all of them have a fixed ending. Take care with the name: ḥarf is also a letter of the alphabet. That is why al-Ājurrūmiyya speaks of “the ḥarf that comes for a meaning”."
+  ],
+  "recognise": [
+    "Try the signs of the noun. It takes no al- and no tanwīn.",
+    "Try the signs of the verb. It takes no qad, no lam and no tāʾ.",
+    "Ask whether it can be one side of a sentence. If nothing can be said of it and it cannot be said of anything, it is a particle.",
+    "Check that it has a meaning once the next word is there. The z of Zayd never has one: that is a letter."
+  ],
+  "kinds": [
+    {
+      "name": "Before nouns only",
+      "text": "As the particles of jarr: “in the house”.",
+      "example": "فِي الدَّارِ"
+    },
+    {
+      "name": "Before verbs only",
+      "text": "As lam, qad, sa- and sawfa: “he did not hit”.",
+      "example": "لَمْ يَضْرِبْ"
+    },
+    {
+      "name": "Before both",
+      "text": "As hal: “did Zayd hit?”, “is Zayd standing?”. It governs neither.",
+      "example": "هَلْ ضَرَبَ زَيْدٌ"
+    }
   ],
   "examples": [
     {
-      "arabic": "فِي البَيْتِ",
-      "text": "fī l-bayti, in the house: fī puts al-bayt into khafḍ."
+      "arabic": "فِي الْبَيْتِ",
+      "text": "In the house.",
+      "irab": [
+        {
+          "word": "فِي",
+          "role": "particle of jarr, with a fixed ending"
+        },
+        {
+          "word": "الْبَيْتِ",
+          "role": "a noun, put in jarr by fī, with kasra"
+        }
+      ]
     },
     {
       "arabic": "لَمْ يَذْهَبْ",
-      "text": "lam yadhhab, he did not go: lam puts the verb into jazm."
+      "text": "He did not go.",
+      "irab": [
+        {
+          "word": "لَمْ",
+          "role": "particle of negation; it puts the muḍāriʿ in jazm"
+        },
+        {
+          "word": "يَذْهَبْ",
+          "role": "muḍāriʿ in jazm with sukūn; its doer is hidden: “he”"
+        }
+      ]
+    },
+    {
+      "arabic": "وَعَلَى أَبْصَارِهِمْ غِشَاوَةٌ",
+      "text": "And over their eyes is a covering.",
+      "source": "al-Baqara 2:7",
+      "irab": [
+        {
+          "word": "وَعَلَى",
+          "role": "two particles: the wāw, “and”, which joins, and ʿalā, “over”, a particle of jarr"
+        },
+        {
+          "word": "أَبْصَارِهِمْ",
+          "role": "a noun in jarr with kasra; -him is its muḍāf ilayhi, in the place of jarr. With ʿalā it is the predicate (khabar), put first"
+        },
+        {
+          "word": "غِشَاوَةٌ",
+          "role": "subject (mubtadaʾ), put after its predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
     }
   ],
-  "related": [
-    "kalima",
-    "anwa-al-irab"
+  "compare": [
+    {
+      "slug": "ism",
+      "text": "الِابْتِدَاءُ (al-ibtidāʾ), “beginning”, is a noun: you can say of it that it is hard. مِنْ (min), “from”, has the same meaning at heart, but nothing can be said of it."
+    },
+    {
+      "slug": "fil",
+      "text": "لَيْسَ (laysa) and مَا (mā) both say “is not”. Laysa takes the tāʾ of the doer, لَسْتُ (lastu), “I am not”, so it is a verb. Mā takes no sign at all, so it is a particle."
+    }
   ],
-  "term": "harf",
+  "passages": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 2,
+      "text": 1
+    },
+    {
+      "book": "qatr",
+      "lesson": 4,
+      "text": 0
+    },
+    {
+      "book": "hidaya",
+      "lesson": 3,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 211,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 1
+    },
+    {
+      "book": "ajurrumiyya",
+      "lesson": 2
+    },
+    {
+      "book": "hidaya",
+      "lesson": 3
+    },
+    {
+      "book": "izhar",
+      "lesson": 1
+    },
+    {
+      "book": "qatr",
+      "lesson": 4
+    },
+    {
+      "book": "kafiya",
+      "lesson": 211
+    },
+    {
+      "book": "jami",
+      "lesson": 9
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 4
+    }
+  ],
+  "quiz": [
+    "ajurrumiyya-2-3",
+    "ajurrumiyya-1-6",
+    "hidaya-3-1",
+    "qatr-4-2",
+    "alfiyya-4-6"
+  ],
+  "related": [
+    "ism",
+    "fil",
+    "kalima",
+    "huruf-al-jarr",
+    "amil",
+    "ma-anwauha"
+  ],
   "books": [
     "ajurrumiyya",
     "qatr",

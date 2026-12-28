@@ -1,37 +1,190 @@
 {
   "slug": "idgham",
   "name": "Merging (idghām)",
-  "arabic": "الإِدْغَامُ",
+  "arabic": "الْإِدْغَامُ",
   "transliteration": "al-idghām",
   "alsoKnownAs": [
     "idgham",
-    "idghām",
+    "idghaam",
     "assimilation",
+    "gemination",
     "merging",
-    "tashdid"
+    "shadda",
+    "tashdid",
+    "mudgham",
+    "fakk al-idghām"
   ],
   "category": "sound-weak",
-  "definition": "Joining two like letters into one doubled letter, the first silent and the second voweled; in ṣarf above all the doubled verb, whose second and third root letters are the same.",
+  "definition": "Saying two like letters as one doubled letter, the first silent and the second with a vowel: madada becomes madda, “he stretched”.",
+  "facts": {
+    "english": "Assimilation, gemination",
+    "opposite": "الْإِظْهَارُ (al-iẓhār), keeping apart"
+  },
   "body": [
-    "In the doubled verb (muḍāʿaf) the underlying madada becomes madda: the first dāl loses its vowel and merges into the second. When the second letter must be silent, as in the jussive and the imperative, the merging can be undone (lam yamdud) or kept with a helping vowel (lam yamudda), and the books set out both usages.",
-    "The rules of idghām belong to ṣarf and to the recitation of the Qurʾān (tajwīd), where letters that are near in place of articulation also merge; al-Shāfiya ends with a long chapter on it."
+    "To merge is to say two letters in one stroke of the tongue. The first is made silent and folded into the second: مَدَدَ (madada) becomes مَدَّ (madda), “he stretched”. In writing one letter is left, with a shadda, but it counts as two. The first is called mudgham, “merged”, the second mudgham fīhi, “merged into”.",
+    "One question settles most cases: does the second letter have a vowel? If it does, merging is required: madda, يَمُدُّ (yamuddu), “he stretches”. If an ending such as -tu or -na keeps it silent, merging is impossible: مَدَدْتُ (madadtu), “I stretched”. If it is silent only through jazm or the imperative, you may choose: لَمْ يَمُدَّ (lam yamudda) or لَمْ يَمْدُدْ (lam yamdud), “he did not stretch”.",
+    "When you merge in jazm, the last letter needs a vowel. The fatḥa is the lightest, the kasra is the usual vowel for a silent letter, and the ḍamma is allowed if one stands before it, as in lam yamuddu. Keeping apart is the speech of the Ḥijāz, merging that of Tamīm, and the Qurʾān has both.",
+    "Two letters made close together in the mouth can merge as well, once one has been changed into the other: ادَّكَرَ (iddakara), “he remembered”, from dh-k-r. And some words stay apart for a reason. قَرْدَدٌ (qardadun), “rough high ground”, was built to match a four-letter pattern, and merging would spoil the match."
+  ],
+  "recognise": [
+    "A shadda shows two letters, the first without a vowel.",
+    "Undo it to find the measure: madda is madada, so it is faʿala.",
+    "In a doubled verb look at the last letter. With a vowel it merges; before -tu, -na and -nā it does not.",
+    "After lam and in the imperative expect either form: mudda and umdud, “stretch!”, are the same command."
+  ],
+  "kinds": [
+    {
+      "name": "Required",
+      "arabic": "الْإِدْغَامُ الْوَاجِبُ",
+      "text": "Both letters have a vowel, or only the second has one.",
+      "example": "مَدَّ يَمُدُّ"
+    },
+    {
+      "name": "Allowed",
+      "arabic": "الْإِدْغَامُ الْجَائِزُ",
+      "text": "The second is silent for the moment, through jazm or the imperative.",
+      "example": "لَمْ يَمُدَّ"
+    },
+    {
+      "name": "Impossible",
+      "arabic": "الْإِدْغَامُ الْمُمْتَنِعُ",
+      "text": "The second is always silent there, before an ending that begins with a consonant.",
+      "example": "مَدَدْتُ"
+    }
   ],
   "examples": [
     {
-      "arabic": "مَدَّ – يَمُدُّ",
-      "text": "madda, yamuddu: from m-d-d, the two dāls merged."
+      "arabic": "مَدَّ يَمُدُّ",
+      "text": "madda yamuddu, “to stretch”, from m-d-d: the two dāls merged.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        {
+          "word": "مَدَّ",
+          "role": "past, from madada: the first dāl lost its vowel and was folded into the second"
+        },
+        {
+          "word": "يَمُدُّ",
+          "role": "muḍāriʿ, from yamdudu: the ḍamma of the first dāl moved back to the silent mīm, then the two merged"
+        }
+      ]
     },
     {
-      "arabic": "مَدَدَ ← مَدَّ",
-      "text": "The underlying madada becomes madda."
+      "arabic": "رَدَدَ ← رَدَّ",
+      "text": "radada becomes radda, “he sent back”.",
+      "source": "al-ʿIzzī"
+    },
+    {
+      "arabic": "وَمَنْ يَرْتَدِدْ مِنْكُمْ عَنْ دِينِهِ",
+      "text": "And whoever of you turns back from his religion: kept apart.",
+      "source": "al-Baqara 2:217",
+      "irab": [
+        {
+          "word": "وَمَنْ",
+          "role": "the wāw joins; man, “whoever”, puts the verb in jazm; subject (mubtadaʾ), in the place of rafʿ"
+        },
+        {
+          "word": "يَرْتَدِدْ",
+          "role": "muḍāriʿ of iftaʿala in jazm with sukūn, root r-d-d: the second dāl is silent and the two stay apart; its doer is hidden: “he”"
+        },
+        {
+          "word": "مِنْكُمْ",
+          "role": "particle of jarr and its pronoun, in the place of jarr"
+        },
+        {
+          "word": "عَنْ دِينِهِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; the hāʾ is muḍāf ilayhi, in the place of jarr"
+        }
+      ]
+    },
+    {
+      "arabic": "مَنْ يَرْتَدَّ مِنْكُمْ عَنْ دِينِهِ",
+      "text": "Whoever of you turns back from his religion: the same verb in jazm, merged, with a fatḥa.",
+      "source": "al-Māʾida 5:54"
     }
+  ],
+  "compare": [
+    {
+      "slug": "mudaaf",
+      "text": "The muḍāʿaf is a verb with two like root letters. Idghām is what is done with them. It also happens where the root has no like letters, as in iddakara, and a doubled verb can be without it, as in madadtu."
+    },
+    {
+      "slug": "ibdal",
+      "text": "Ibdāl changes a letter, idghām folds one into the next. In اتَّعَدَ (ittaʿada), “he accepted a promise”, from w-ʿ-d, both happen: the wāw first becomes a tāʾ, then it merges with the tāʾ of the pattern."
+    }
+  ],
+  "passages": [
+    {
+      "book": "bina",
+      "lesson": 15,
+      "text": 0
+    },
+    {
+      "book": "izzi",
+      "lesson": 14,
+      "text": 0
+    },
+    {
+      "book": "shafiya",
+      "lesson": 179,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 266,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "bina",
+      "lesson": 15
+    },
+    {
+      "book": "maqsud",
+      "lesson": 28
+    },
+    {
+      "book": "izzi",
+      "lesson": 14
+    },
+    {
+      "book": "izzi",
+      "lesson": 15
+    },
+    {
+      "book": "marah",
+      "lesson": 28
+    },
+    {
+      "book": "shafiya",
+      "lesson": 179
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 265
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 266
+    }
+  ],
+  "quiz": [
+    "bina-15-2",
+    "bina-15-4",
+    "izzi-14-4",
+    "izzi-14-7",
+    "maqsud-28-2"
   ],
   "related": [
     "mudaaf",
+    "ibdal",
     "ilal",
-    "ibdal"
+    "jazm",
+    "ilhaq"
   ],
   "books": [
-    "shafiya"
+    "izzi",
+    "shafiya",
+    "alfiyya"
   ]
 }

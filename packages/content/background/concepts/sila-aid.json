@@ -1,0 +1,113 @@
+{
+  "slug": "sila-aid",
+  "name": "The ṣila and its returning pronoun (ʿāʾid)",
+  "arabic": "الصِّلَةُ وَالْعَائِدُ",
+  "transliteration": "al-ṣila wa-l-ʿāʾid",
+  "alsoKnownAs": ["sila", "silah", "silat al-mawsul", "aid", "a'id", "ʿāʾid", "relative clause", "returning pronoun", "resumptive pronoun", "ḥadhf al-ʿāʾid"],
+  "category": "noun",
+  "definition": "The ṣila is the clause after a relative noun; the ʿāʾid is the pronoun in it that goes back: “the one whose father is learned”.",
+  "facts": {
+    "english": "Relative clause; resumptive pronoun",
+    "asks": "What do we know of him?"
+  },
+  "body": [
+    "A relative noun such as alladhī, “the one who”, is empty until something is told after it. In جَاءَنِي الَّذِي أَبُوهُ عَالِمٌ (jāʾanī alladhī abūhu ʿālimun), “the one whose father is learned came to me”, the words abūhu ʿālimun are the ṣila. The -hu in them is the ʿāʾid, “the one that returns”. It ties the clause to alladhī; without it these would be two sentences side by side. The case stands on the relative noun; the ṣila itself has no place in the iʿrāb.",
+    "The ṣila must be a statement, and one that the hearer can know, for it is to show who is meant. A command or a question cannot do that. In place of a sentence an adverb or a phrase will serve: الَّذِي فِي الدَّارِ (alladhī fī al-dāri), “the one in the house”. A verb is understood with it, istaqarra, “is settled”.",
+    "The ʿāʾid agrees with the relative: abūhu after alladhī, abūhā after allatī. It may be a hidden pronoun, as in alladhī kharaja, “the one who went out”. After man and mā it may follow the form or the meaning: the Qurʾān has both man yastamiʿu (al-Anʿām 6:25) and man yastamiʿūna (Yūnus 10:42), “those who listen”.",
+    "As an object it is often dropped: قَامَ الَّذِي ضَرَبْتُ (qāma alladhī ḍarabtu), “the one I hit stood”, for ḍarabtuhu. A doer is never dropped so. A pronoun in jarr may go if it stays clear, and a subject mostly only after ayy or in a long clause."
+  ],
+  "recognise": [
+    "Find the relative noun and take what follows until the thought about it is complete. That is the ṣila.",
+    "Look in it for a pronoun that means the relative and agrees with it in gender and number.",
+    "If you hear none, look into the verb: “he” or “she” may be hidden there.",
+    "If the verb needs an object and has none, add -hu or -hā. If the sense is right, the ʿāʾid was dropped.",
+    "What comes after the ṣila belongs to the main sentence again."
+  ],
+  "kinds": [
+    {
+      "name": "A verbal sentence",
+      "arabic": "الْجُمْلَةُ الْفِعْلِيَّةُ",
+      "text": "A verb with its doer: “whose father stood”.",
+      "example": "جَاءَ الَّذِي قَامَ أَبُوهُ"
+    },
+    {
+      "name": "A nominal sentence",
+      "arabic": "الْجُمْلَةُ الِاسْمِيَّةُ",
+      "text": "A subject with its predicate: “whose father is learned”.",
+      "example": "جَاءَنِي الَّذِي أَبُوهُ عَالِمٌ"
+    },
+    {
+      "name": "The like of a sentence",
+      "arabic": "شِبْهُ الْجُمْلَةِ",
+      "text": "An adverb, or a particle of jarr with its noun, that is complete in sense.",
+      "example": "جَاءَنِي الَّذِي فِي الدَّارِ"
+    },
+    {
+      "name": "A participle after al-",
+      "arabic": "الصِّفَةُ الصَّرِيحَةُ",
+      "text": "Only for the relative al-. It is a sentence in meaning and one word in form.",
+      "example": "جَاءَنِي الضَّارِبُ زَيْدًا"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "جَاءَنِي الَّذِي أَبُوهُ عَالِمٌ",
+      "text": "The one whose father is learned came to me.",
+      "source": "al-Kāfiya",
+      "irab": [
+        { "word": "جَاءَنِي", "role": "past verb; the yāʾ, “me”, is its object, in the place of naṣb" },
+        { "word": "الَّذِي", "role": "relative noun, the doer, in the place of rafʿ" },
+        { "word": "أَبُوهُ", "role": "subject of the ṣila, in rafʿ with the wāw; muḍāf to the hāʾ, which is the ʿāʾid" },
+        { "word": "عَالِمٌ", "role": "predicate of the ṣila, in rafʿ with ḍamma" }
+      ]
+    },
+    {
+      "arabic": "أَهَذَا الَّذِي بَعَثَ اللَّهُ رَسُولًا",
+      "text": "Is this the one whom God has sent as a messenger?",
+      "source": "al-Furqān 25:41",
+      "irab": [
+        { "word": "أَهَذَا", "role": "the hamza asks; hādhā, subject, in the place of rafʿ" },
+        { "word": "الَّذِي", "role": "relative noun, predicate, in the place of rafʿ" },
+        { "word": "بَعَثَ", "role": "past verb, the ṣila begins; its object -hu, the ʿāʾid, has been dropped" },
+        { "word": "اللَّهُ", "role": "its doer, in rafʿ with ḍamma" },
+        { "word": "رَسُولًا", "role": "ḥāl, in naṣb with fatḥa: “as a messenger”" }
+      ]
+    },
+    {
+      "arabic": "فَاقْضِ مَا أَنْتَ قَاضٍ",
+      "text": "So decide what you are deciding.",
+      "source": "Ṭāhā 20:72",
+      "irab": [
+        { "word": "فَاقْضِ", "role": "the fāʾ; a command, fixed by dropping the yāʾ; its doer is hidden: “you”" },
+        { "word": "مَا", "role": "relative noun, the object, in the place of naṣb" },
+        { "word": "أَنْتَ", "role": "subject of the ṣila, in the place of rafʿ" },
+        { "word": "قَاضٍ", "role": "its predicate, in rafʿ with a ḍamma assumed on the dropped yāʾ; the ʿāʾid, in jarr after it, is dropped: qāḍīhi" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "naat",
+      "text": "After an indefinite noun the same words are an adjective, and no relative noun is used. جَاءَنِي رَجُلٌ أَبُوهُ قَائِمٌ (jāʾanī rajulun abūhu qāʾimun) is “a man whose father is standing came to me”. After a definite noun one needs alladhī, and the words become its ṣila. Both need a pronoun that goes back."
+    }
+  ],
+  "passages": [
+    { "book": "qatr", "lesson": 14, "text": 1 },
+    { "book": "kafiya", "lesson": 130, "text": 0 },
+    { "book": "kafiya", "lesson": 131, "text": 1 },
+    { "book": "alfiyya", "lesson": 34, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "hidaya", "lesson": 32 },
+    { "book": "qatr", "lesson": 14 },
+    { "book": "izhar", "lesson": 41 },
+    { "book": "kafiya", "lesson": 130 },
+    { "book": "kafiya", "lesson": 131 },
+    { "book": "jami", "lesson": 135 },
+    { "book": "alfiyya", "lesson": 34 },
+    { "book": "alfiyya", "lesson": 36 }
+  ],
+  "quiz": ["hidaya-32-5", "kafiya-130-7", "kafiya-130-4", "kafiya-131-6", "alfiyya-34-4"],
+  "related": ["ism-mawsul", "damir", "hadhf", "naat", "khabar", "ism-fail"],
+  "books": ["qatr", "kafiya", "alfiyya"]
+}

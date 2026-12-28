@@ -1,38 +1,212 @@
 {
   "slug": "ism-zaman-makan",
   "name": "The noun of time and place (ism al-zamān wa-l-makān)",
-  "arabic": "اسْمُ الزَّمَانِ وَالمَكَانِ",
+  "arabic": "اسْمُ الزَّمَانِ وَالْمَكَانِ",
   "transliteration": "ism al-zamān wa-l-makān",
   "alsoKnownAs": [
     "ism al-zaman wal-makan",
+    "ism zaman",
+    "ism makan",
+    "ism al-makan",
     "noun of place",
     "noun of time",
-    "mafal",
+    "ism al-ẓarf",
     "mafʿal",
-    "masdar mimi",
-    "maṣdar mīmī"
+    "mafal",
+    "mafʿil",
+    "mafil"
   ],
   "category": "derived",
-  "definition": "A noun on the pattern mafʿal or mafʿil for the time or place of an action: manṣar, 'the place or time of helping'.",
+  "definition": "A noun made from a verb for the place or the time of the act, with ma- in front: majlis, “place of sitting”, from yajlisu, “he sits”.",
+  "facts": {
+    "english": "Noun of place, noun of time",
+    "asks": "Where? When?",
+    "plural": "مَفَاعِلُ (mafāʿil), as manāṣir"
+  },
   "body": [
-    "From a three-letter verb it is mafʿal when the present has a or u in its middle (manṣar from yanṣuru) and mafʿil when it has i (majlis from yajlisu); from the augmented verbs it takes the form of the passive participle. The same pattern mafʿal also makes the 'maṣdar with mīm' (maṣdar mīmī), the verbal noun with a mīm before it: context tells which is meant."
+    "From يَجْلِسُ (yajlisu), “he sits”, Arabic makes الْمَجْلِسُ (al-majlisu), “the place of sitting”. The mark is a mīm with fatḥa in front of the root. One form serves for place and time, and the sentence decides: مَقْتَلُ الْحُسَيْنِ (maqtalu al-Ḥusayni) is the place where al-Ḥusayn was killed, or the time of his killing.",
+    "Which vowel comes in the middle? Look at the present tense, not at the past. If its middle root letter has fatḥa or ḍamma, the noun is mafʿal: yaqtulu gives maqtal, “place of killing”. If it has kasra, the noun is mafʿil, as majlis. There is no mafʿul, for Arabic has no such pattern for a single noun.",
+    "Weak letters go before this rule. A verb that begins with wāw always has kasra: مَوْعِدٌ (mawʿidun), “time or place of a promise”. A verb that ends in a weak letter always has fatḥa: مَرْمًى (marman), “place of throwing”, though yarmī has kasra. If both ends are weak, the books differ: al-Maqṣūd gives kasra, Lāmiyyat al-afʿāl fatḥa.",
+    "Some very common words break the rule. Yasjudu has ḍamma, so one expects masjad, yet everyone says الْمَسْجِدُ (al-masjidu), “the mosque”. Al-Shāfiya lists twelve such words. Sībawayh explains that masjid has become the name of a building and is no longer bound to its verb."
+  ],
+  "recognise": [
+    "Look for an added mīm with fatḥa before three root letters: ma-. With kasra, mi-, the word is a tool.",
+    "Ask “where does it happen?” or “when?”. If the word itself answers, it is this noun.",
+    "Check the vowel against the present tense: fatḥa or ḍamma gives mafʿal, kasra gives mafʿil.",
+    "If it begins with mu-, as al-mudkhal, only the sentence shows whether it is a place, a time, the act, or the one it was done to."
+  ],
+  "kinds": [
+    {
+      "name": "With fatḥa: mafʿal",
+      "arabic": "مَفْعَلٌ",
+      "text": "The present has fatḥa or ḍamma, or the verb ends in a weak letter: the place of going, the place of drinking.",
+      "example": "الْمَذْهَبُ وَالْمَشْرَبُ"
+    },
+    {
+      "name": "With kasra: mafʿil",
+      "arabic": "مَفْعِلٌ",
+      "text": "The present has kasra, or the verb begins with wāw: the place of sitting, the place to spend the night.",
+      "example": "الْمَجْلِسُ وَالْمَبِيتُ"
+    },
+    {
+      "name": "Kasra against the rule",
+      "arabic": "الشَّاذُّ",
+      "text": "Learnt by heart: the mosque, the east, the west.",
+      "example": "الْمَسْجِدُ، وَالْمَشْرِقُ، وَالْمَغْرِبُ"
+    },
+    {
+      "name": "From longer verbs",
+      "arabic": "لَفْظُ الْمَفْعُولِ",
+      "text": "One form only, that of the passive participle: the entrance, from adkhala.",
+      "example": "الْمُدْخَلُ وَالْمُقَامُ"
+    },
+    {
+      "name": "The place full of something",
+      "arabic": "مَفْعَلَةٌ",
+      "text": "Made from a noun, not from a verb: a land full of beasts of prey.",
+      "example": "أَرْضٌ مَسْبَعَةٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "مَنْصَرٌ",
-      "text": "manṣar, the place or time of helping, in al-Amthila."
+      "text": "The place or time of helping.",
+      "source": "al-Amthila",
+      "irab": [
+        {
+          "word": "مَنْصَرٌ",
+          "role": "root n-ṣ-r, pattern mafʿal: an added mīm with fatḥa; the ṣād has fatḥa because the present, yanṣuru, has ḍamma"
+        }
+      ]
     },
     {
-      "arabic": "مَضْرَبٌ",
-      "text": "maḍrab, the place or time of striking."
+      "arabic": "مَضْرِبٌ",
+      "text": "The place or time of striking.",
+      "source": "al-Shāfiya",
+      "irab": [
+        {
+          "word": "مَضْرِبٌ",
+          "role": "root ḍ-r-b, pattern mafʿil: the rāʾ has kasra because the present, yaḍribu, has kasra"
+        }
+      ]
+    },
+    {
+      "arabic": "إِنَّ مَوْعِدَهُمُ الصُّبْحُ",
+      "text": "Their appointed time is the morning. Here mawʿid is a time.",
+      "source": "Hūd 11:81",
+      "irab": [
+        {
+          "word": "إِنَّ",
+          "role": "particle that puts its ism in naṣb"
+        },
+        {
+          "word": "مَوْعِدَهُمُ",
+          "role": "its ism, in naṣb with fatḥa: a noun of time from waʿada; hum is muḍāf ilayhi, in the place of jarr"
+        },
+        {
+          "word": "الصُّبْحُ",
+          "role": "its predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
+    },
+    {
+      "arabic": "وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ",
+      "text": "To God belong the east and the west: the places where the sun rises and sets.",
+      "source": "al-Baqara 2:115",
+      "irab": [
+        {
+          "word": "وَلِلَّهِ",
+          "role": "the wāw joins; the lām is a particle of jarr with its noun: the predicate (khabar), put first"
+        },
+        {
+          "word": "الْمَشْرِقُ",
+          "role": "subject (mubtadaʾ), put after its predicate (khabar), in rafʿ with ḍamma: a noun of place, with kasra against the rule"
+        },
+        {
+          "word": "وَالْمَغْرِبُ",
+          "role": "joined to it by the wāw, in rafʿ with ḍamma"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "ism-ala",
+      "text": "Only the vowel of the mīm differs: مَنْصَرٌ (manṣarun) is a place or time of helping, مِنْصَرٌ (minṣarun) an instrument of helping. Their plural is the same, manāṣir."
+    },
+    {
+      "slug": "masdar-mimi",
+      "text": "The maṣdar with mīm names the act and has fatḥa: مَضْرَبٌ (maḍrabun) is “striking”, مَضْرِبٌ (maḍribun) its place or time. Where the present has fatḥa or ḍamma, one form, such as maqtal, is both."
+    },
+    {
+      "slug": "zarf",
+      "text": "The ẓarf is a role in the sentence, a word in naṣb that tells when or where. This noun is a form of the word and can have any role. In جَلَسْتُ مَجْلِسَ زَيْدٍ (jalastu majlisa Zaydin), “I sat in Zayd's place”, majlis is both."
+    }
+  ],
+  "passages": [
+    {
+      "book": "izzi",
+      "lesson": 31,
+      "text": 0
+    },
+    {
+      "book": "maqsud",
+      "lesson": 4,
+      "text": 1
+    },
+    {
+      "book": "shafiya",
+      "lesson": 55,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "amthila",
+      "lesson": 16
+    },
+    {
+      "book": "maqsud",
+      "lesson": 5
+    },
+    {
+      "book": "izzi",
+      "lesson": 31
+    },
+    {
+      "book": "marah",
+      "lesson": 27
+    },
+    {
+      "book": "lamiyya",
+      "lesson": 17
+    },
+    {
+      "book": "shafiya",
+      "lesson": 55
+    },
+    {
+      "book": "shafiya",
+      "lesson": 56
+    }
+  ],
+  "quiz": [
+    "amthila-16-3",
+    "izzi-31-4",
+    "shafiya-55-5",
+    "shafiya-56-1",
+    "izzi-32-1"
   ],
   "related": [
     "ism-ala",
-    "masdar",
-    "ishtiqaq"
+    "masdar-mimi",
+    "ism-maful",
+    "zarf",
+    "mithal",
+    "naqis"
   ],
   "books": [
-    "izzi"
+    "izzi",
+    "shafiya"
   ]
 }

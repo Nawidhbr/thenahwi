@@ -1,31 +1,136 @@
 {
   "slug": "hadd",
   "name": "Definition (ḥadd)",
-  "arabic": "الحَدُّ",
+  "arabic": "الْحَدُّ",
   "transliteration": "al-ḥadd",
   "alsoKnownAs": [
     "hadd",
     "ḥadd",
+    "had",
     "hudud",
     "ḥudūd",
-    "taʿrif",
+    "taʿrīf",
+    "tarif",
     "definition",
-    "jami mani"
+    "jāmiʿ māniʿ",
+    "jami mani",
+    "qayd",
+    "iḥtirāz"
   ],
   "category": "jargon",
-  "definition": "A definition of a term of grammar that takes in everything it names and keeps out everything else (jāmiʿ māniʿ), in the way of the logicians.",
+  "definition": "A definition of a term that takes in all it names and keeps out everything else: in a good one, every word has work to do.",
+  "facts": {
+    "english": "Definition",
+    "asks": "What is it?",
+    "plural": "حُدُودٌ (ḥudūd)"
+  },
   "body": [
-    "Handbooks open their chapters with a ḥadd, and the commentaries test it word by word: each word is a 'genus' (jins) or a 'difference' (faṣl) that excludes something, and the commentator asks what it keeps out. Al-Ājurrūmiyya's first line is the classic case: 'speech is the utterance, composed, useful, by convention', and its commentators explain why each of the four words is there. Al-Rummānī's Kitāb al-Ḥudūd collects the definitions of grammar."
+    "Al-Ājurrūmiyya opens with one: speech is اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ (al-lafẓu al-murakkabu al-mufīdu bi-al-waḍʿi), “an utterance, composed, conveying a meaning, by convention”. Take away one word and something false slips in. Without “utterance” a nod would be speech. Without “composed” the single word “Zayd” would be. Without “conveying a meaning”, إِنْ قَامَ زَيْدٌ (in qāma Zaydun), “if Zayd stood …”, would be, though the hearer still waits. “By convention” keeps out, on one reading, the words of a sleeper. A definition that gathers in all that belongs and bars all that does not is called jāmiʿ māniʿ.",
+    "The commentators read it as the logicians do. The first word is the widest, the genus (jins). Each word after it is a limit (qayd) that shuts something out. The active participle is “what is derived from a verb”: so far every derived noun comes in. “For the one in whom the act stands” shuts out the passive participle, for on the one who is struck the act only falls. “In the sense of coming about” shuts out an adjective for a lasting quality, such as حَسَنٌ (ḥasanun), “handsome”.",
+    "A definition must also not need the thing it explains. Most grammarians defined the inflected word (muʿrab) as “what changes its ending”. Ibn al-Ḥājib made that its rule (ḥukm), not its ḥadd. The learner wants to know which words are inflected in order to change their endings, and cannot start from the change.",
+    "A ḥadd also shows what its author wants to include. For al-Zamakhsharī the subject of a passive verb is a kind of doer, for Ibn al-Ḥājib it is not. So each has his own ḥadd of the doer."
+  ],
+  "recognise": [
+    "Find the opening: “it is what …” (huwa mā), “its definition is” (ḥadduhu), “every noun that …” (kullu ismin). What follows is weighed word by word.",
+    "Take the first word as the genus and ask what it lets in.",
+    "At each further word ask what it keeps out. The commentary says so with kharaja (“it went out”), yukhriju (“it puts out”) or iḥtirāz ʿan (“a guard against”).",
+    "Try the whole on one word that belongs and on one that does not.",
+    "Do not take a sign (ʿalāma) for a definition. “It takes tanwīn” is a sign of the noun, and some nouns never take it."
   ],
   "examples": [
     {
-      "arabic": "الكَلَامُ هُوَ اللَّفْظُ المُرَكَّبُ المُفِيدُ بِالوَضْعِ",
-      "text": "Al-Ājurrūmiyya's definition of speech: utterance, composed, useful, by convention; each word keeps something out."
+      "arabic": "الْكَلَامُ هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ",
+      "text": "Speech is an utterance, composed, conveying a meaning, by convention. Four words after “speech is”, and each keeps something out.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "الْكَلَامُ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "هُوَ",
+          "role": "pronoun of separation: it shows that the predicate follows"
+        },
+        {
+          "word": "اللَّفْظُ",
+          "role": "predicate (khabar), in rafʿ with ḍamma"
+        },
+        {
+          "word": "الْمُرَكَّبُ",
+          "role": "its adjective, in rafʿ with ḍamma"
+        },
+        {
+          "word": "الْمُفِيدُ",
+          "role": "a second adjective, in rafʿ with ḍamma"
+        },
+        {
+          "word": "بِالْوَضْعِ",
+          "role": "particle of jarr and its noun, in jarr with kasra"
+        }
+      ]
+    },
+    {
+      "arabic": "كَلِمَةٌ تَدُلُّ عَلَى مَعْنًى فِي نَفْسِهَا غَيْرِ مُقْتَرِنٍ بِأَحَدِ الْأَزْمِنَةِ الثَّلَاثَةِ",
+      "text": "The noun: “a word that indicates a meaning in itself, not joined with one of the three times.” “In itself” keeps out the particle, “not joined with a time” keeps out the verb.",
+      "source": "Hidāyat al-naḥw"
+    },
+    {
+      "arabic": "وَقَوْلُهُ بِمَعْنَى الْحُدُوثِ يُخْرِجُ الصِّفَةَ الْمُشَبَّهَةَ",
+      "text": "“And his words ‘in the sense of coming about’ put out the ṣifa mushabbaha”, the adjective of a lasting quality. So a commentary tests a ḥadd: it takes up a few words and names what they keep out.",
+      "source": "Sharḥ Jāmī"
     }
+  ],
+  "passages": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 1,
+      "text": 0
+    },
+    {
+      "book": "hidaya",
+      "lesson": 2,
+      "text": 0
+    },
+    {
+      "book": "jami",
+      "lesson": 167,
+      "text": 1
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 1
+    },
+    {
+      "book": "hidaya",
+      "lesson": 2
+    },
+    {
+      "book": "izhar",
+      "lesson": 2
+    },
+    {
+      "book": "jami",
+      "lesson": 13
+    },
+    {
+      "book": "jami",
+      "lesson": 167
+    }
+  ],
+  "quiz": [
+    "ajurrumiyya-1-2",
+    "ajurrumiyya-1-3",
+    "jami-167-3",
+    "jami-13-2"
   ],
   "related": [
     "kalam",
-    "fihi-nazar"
+    "ism",
+    "fa-in-qila",
+    "fihi-nazar",
+    "matn-sharh-hashiya"
   ],
   "books": [
     "ajurrumiyya",

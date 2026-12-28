@@ -3,35 +3,122 @@
   "name": "The one called (munādā)",
   "arabic": "الْمُنَادَى",
   "transliteration": "al-munādā",
-  "alsoKnownAs": [
-    "munada",
-    "munādā",
-    "vocative",
-    "yā"
-  ],
+  "alsoKnownAs": ["munada", "munādā", "munaadaa", "vocative", "nida", "nidāʾ", "ya", "yā", "the call", "harf al-nida", "ḥarf al-nidāʾ"],
   "category": "accusatives",
-  "definition": "The noun called with yā or its sisters: of five kinds, two built on ḍamma and three in naṣb.",
+  "definition": "The noun that is called with yā, “O”: yā Zaydu, “O Zayd!”, with a fixed ḍamma, or yā ʿAbda Allāhi, “O ʿAbd Allāh!”, in naṣb.",
+  "facts": {
+    "english": "Vocative",
+    "state": "Fixed on its sign of rafʿ, or naṣb",
+    "asks": "Who is called?"
+  },
   "body": [
-    "A single proper name (yā zaydu) and an indefinite noun meaning someone in particular (yā rajulu, 'O man' to one man before you) are built on ḍamma without tanwīn.",
-    "An indefinite noun meaning no one in particular, the muḍāf (yā ʿabda llāhi) and what is like a muḍāf are in naṣb."
+    "In يَا زَيْدُ (yā Zaydu), “O Zayd!”, yā does the work of a verb, أَدْعُو (adʿū), “I call”, which is never said with it. So the one called is in origin a direct object. His place is naṣb, even where one hears a ḍamma.",
+    "The ḍamma belongs to a noun that is both single and definite. “Single” (mufrad) means here: without a word after it that completes it. A dual and a plural are then single too. “Definite” is a name, or a noun that the call itself makes definite: يَا رَجُلُ (yā rajulu), said to one man before you. Such a noun is fixed, without tanwīn, on the sign it has in rafʿ: ḍamma, the alif of يَا زَيْدَانِ (yā Zaydāni), “O two Zayds”, or the wāw of يَا زَيْدُونَ (yā Zaydūna), “O Zayds”.",
+    "All others are in naṣb: a muḍāf (the first noun of an iḍāfa), a noun like a muḍāf, and an indefinite noun that means no one in particular. A blind man who calls out to anyone at all says يَا رَجُلًا خُذْ بِيَدِي (yā rajulan khudh bi-yadī), “O some man, take my hand!”.",
+    "Yā does not stand straight before al-. A bridge comes between them: يَا أَيُّهَا الرَّجُلُ (yā ayyuhā al-rajulu), “O man!”. Only the name of God is called without it: يَا اللَّهُ (yā Allāhu). Yā itself may be left out: يُوسُفُ أَعْرِضْ عَنْ هَذَا (Yūsufu aʿriḍ ʿan hādhā), “Joseph, turn away from this” (Yūsuf 12:29)."
+  ],
+  "recognise": [
+    "Look for yā, or a sister: ayā, hayā, ay, or a hamza for one who is near.",
+    "Is yā missing? A name with ḍamma and no tanwīn, followed by a command, is mostly a call.",
+    "See whether the noun is completed by the next word. If it is, expect naṣb.",
+    "If it stands alone, ask whether someone in particular is meant. If so, ḍamma without tanwīn; if not, naṣb with tanwīn."
+  ],
+  "kinds": [
+    {
+      "name": "A single name",
+      "arabic": "الْمُفْرَدُ الْعَلَمُ",
+      "text": "Fixed on ḍamma, or on alif or wāw.",
+      "example": "يَا زَيْدُ"
+    },
+    {
+      "name": "The meant indefinite",
+      "arabic": "النَّكِرَةُ الْمَقْصُودَةُ",
+      "text": "A common noun for one person before you: fixed on ḍamma.",
+      "example": "يَا رَجُلُ"
+    },
+    {
+      "name": "The unmeant indefinite",
+      "arabic": "النَّكِرَةُ غَيْرُ الْمَقْصُودَةِ",
+      "text": "Anyone at all: in naṣb, with tanwīn.",
+      "example": "يَا رَجُلًا خُذْ بِيَدِي"
+    },
+    {
+      "name": "The muḍāf",
+      "arabic": "الْمُضَافُ",
+      "text": "The first noun of an iḍāfa: in naṣb.",
+      "example": "يَا عَبْدَ اللَّهِ"
+    },
+    {
+      "name": "Like the muḍāf",
+      "arabic": "الْمُشَبَّهُ بِالْمُضَافِ",
+      "text": "A noun that governs a word after it: “O you who are climbing a mountain!”. In naṣb.",
+      "example": "يَا طَالِعًا جَبَلًا"
+    }
   ],
   "examples": [
     {
       "arabic": "يَا زَيْدُ",
-      "text": "O Zayd!"
+      "text": "O Zayd!",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "يَا", "role": "particle of calling, in the place of “I call”" },
+        { "word": "زَيْدُ", "role": "munādā, fixed on ḍamma, in the place of naṣb" }
+      ]
     },
     {
       "arabic": "يَا رَجُلُ",
-      "text": "O man! (al-Ājurrūmiyya)"
+      "text": "O man! Said to one man who is meant.",
+      "source": "al-Ājurrūmiyya"
+    },
+    {
+      "arabic": "يَا عَبْدَ اللَّهِ",
+      "text": "O ʿAbd Allāh!",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "يَا", "role": "particle of calling" },
+        { "word": "عَبْدَ", "role": "munādā, in naṣb with fatḥa; it is muḍāf" },
+        { "word": "اللَّهِ", "role": "muḍāf ilayhi, in jarr with kasra" }
+      ]
+    },
+    {
+      "arabic": "يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمْ",
+      "text": "O people, serve your Lord.",
+      "source": "al-Baqara 2:21",
+      "irab": [
+        { "word": "يَا", "role": "particle of calling" },
+        { "word": "أَيُّهَا", "role": "ayyu is the munādā, fixed on ḍamma, in the place of naṣb; hā calls attention" },
+        { "word": "النَّاسُ", "role": "adjective of ayyu, in rafʿ with ḍamma" },
+        { "word": "اعْبُدُوا", "role": "command, fixed on the dropping of the nūn; the wāw is its doer" },
+        { "word": "رَبَّكُمْ", "role": "direct object, in naṣb with fatḥa; -kum is its muḍāf ilayhi" }
+      ]
     }
   ],
-  "related": [
-    "bina",
-    "idafa"
+  "compare": [
+    {
+      "slug": "ikhtisas",
+      "text": "Both can use ayyuhā. The munādā calls someone else and may have yā before it. The noun of ikhtiṣāṣ calls no one: after “I” or “we” it says who the speaker is, and yā never comes before it."
+    },
+    {
+      "slug": "istighatha-nudba",
+      "text": "A plain call asks someone to turn to you. The call for help puts a lām before the name, yā la-Zaydin, and the lament uses wā, wā Zaydāh, “alas, Zayd!”."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 33, "text": 0 },
+    { "book": "qatr", "lesson": 29, "text": 1 },
+    { "book": "kafiya", "lesson": 46, "text": 0 },
+    { "book": "alfiyya", "lesson": 160, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 33 },
+    { "book": "hidaya", "lesson": 18 },
+    { "book": "qatr", "lesson": 29 },
+    { "book": "kafiya", "lesson": 46 },
+    { "book": "kafiya", "lesson": 48 },
+    { "book": "alfiyya", "lesson": 159 },
+    { "book": "alfiyya", "lesson": 160 }
+  ],
+  "quiz": ["ajurrumiyya-33-2", "ajurrumiyya-33-3", "ajurrumiyya-33-5", "ajurrumiyya-33-6", "hidaya-18-5"],
+  "related": ["istighatha-nudba", "tarkhim", "ikhtisas", "bina", "maful-bih", "idafa"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

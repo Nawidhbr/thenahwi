@@ -5,33 +5,214 @@
   "transliteration": "al-nāqiṣ",
   "alsoKnownAs": [
     "naqis",
-    "nāqiṣ",
+    "naaqis",
     "defective verb",
-    "last-weak verb"
+    "last-weak verb",
+    "final-weak verb",
+    "muʿtall al-lām",
+    "dhū al-arbaʿa",
+    "verbs like ramā"
   ],
   "category": "sound-weak",
-  "definition": "A verb whose last root letter is wāw or yāʾ, such as ghazā (gh-z-w) and ramā (r-m-y); 'defective' because it lacks the last vowel or letter in some forms.",
+  "definition": "A verb whose last root letter is a wāw or a yāʾ, as ramā, “he threw”, from r-m-y. In jazm that letter drops: lam yarmi.",
+  "facts": {
+    "english": "Defective verb",
+    "opposite": "الصَّحِيحُ (al-ṣaḥīḥ), the sound verb"
+  },
   "body": [
-    "The final weak letter becomes alif in the past (ghazā, ramā), stays as a long vowel in the present (yaghzū, yarmī), and drops in the jussive and the imperative (lam yarmi, irmi). The present in rafʿ has its ḍamma assumed, not pronounced, so the books speak of taqdīr here too. In naḥw the same word nāqiṣ names a different thing: kāna and its sisters, the 'incomplete' verbs that need a predicate."
+    "The last root letter of رَمَى (ramā), “he threw”, is a yāʾ: r-m-y. That of غَزَا (ghazā), “he raided”, is a wāw: gh-z-w. Both had a vowel after a fatḥa and became an alif. Nāqiṣ is “defective”: the verb falls short at its end, for the last letter is lost in many forms. With “I” it has four letters, رَمَيْتُ (ramaytu), “I threw”, so the books also call it dhū al-arbaʿa, “the one of four”.",
+    "The present shows what a weak letter can bear. In rafʿ the ḍamma is too heavy for it and is only assumed: يَرْمِي (yarmī), يَغْزُو (yaghzū), يَخْشَى (yakhshā), “he fears”. In naṣb the light fatḥa is said on the wāw and the yāʾ, لَنْ يَرْمِيَ (lan yarmiya), “he will not throw”. An alif takes no vowel at all, so yakhshā stays as it is. In jazm the letter drops: لَمْ يَرْمِ (lam yarmi), “he did not throw”.",
+    "In the past it drops before the wāw of the men, رَمَوْا (ramaw), “they threw”, and before the tāʾ of the feminine, رَمَتْ (ramat), “she threw”. But after a kasra the yāʾ stays before that tāʾ: رَضِيَتْ (raḍiyat), “she was pleased”. The active participle loses its yāʾ before the tanwīn, رَامٍ (rāmin), “throwing”, and has it again with the article, الرَّامِي (al-rāmī)."
+  ],
+  "recognise": [
+    "Look for a past that ends in a long ā or in -iya: ramā, ghazā, raḍiya, “he was pleased”.",
+    "Add -tu, “I”, to a three-letter verb: ramaytu shows a yāʾ, ghazawtu a wāw.",
+    "Look for a present that ends in a long ī, ū or ā, with no other letter after it.",
+    "After lam and in the imperative the last letter is gone, and only its short vowel is left: lam yarmi, اُدْعُ (udʿu), “call!”."
+  ],
+  "kinds": [
+    {
+      "name": "Present in ū",
+      "text": "The root has a wāw. Naṣb: lan yaghzuwa. Jazm: lam yaghzu.",
+      "example": "غَزَا يَغْزُو"
+    },
+    {
+      "name": "Present in ī",
+      "text": "The root has a yāʾ. Naṣb: lan yarmiya. Jazm: lam yarmi.",
+      "example": "رَمَى يَرْمِي"
+    },
+    {
+      "name": "Present in ā",
+      "text": "The past mostly has a kasra before its yāʾ. Rafʿ and naṣb sound the same, yarḍā. Jazm: lam yarḍa.",
+      "example": "رَضِيَ يَرْضَى"
+    }
   ],
   "examples": [
     {
-      "arabic": "رَمَى – يَرْمِي",
-      "text": "ramā, yarmī: from r-m-y."
+      "arabic": "رَمَى يَرْمِي",
+      "text": "ramā yarmī, “to throw”, from r-m-y.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "رَمَى",
+          "role": "past, from ramaya on the measure faʿala: the yāʾ had a vowel after a fatḥa and became an alif"
+        },
+        {
+          "word": "يَرْمِي",
+          "role": "muḍāriʿ in rafʿ, from yarmiyu on the measure yafʿilu: the ḍamma is assumed on the yāʾ"
+        }
+      ]
     },
     {
-      "arabic": "غَزَا – يَغْزُو",
-      "text": "ghazā, yaghzū: from gh-z-w."
+      "arabic": "غَزَا يَغْزُو",
+      "text": "ghazā yaghzū, “to raid”, from gh-z-w.",
+      "source": "al-Maqṣūd",
+      "irab": [
+        {
+          "word": "غَزَا",
+          "role": "past, from ghazawa on the measure faʿala: the wāw became an alif"
+        },
+        {
+          "word": "يَغْزُو",
+          "role": "muḍāriʿ in rafʿ, from yaghzuwu on the measure yafʿulu: the ḍamma is assumed on the wāw"
+        }
+      ]
+    },
+    {
+      "arabic": "لَنْ نَدْعُوَ مِنْ دُونِهِ إِلَهًا",
+      "text": "We will not call on any god but Him.",
+      "source": "al-Kahf 18:14",
+      "irab": [
+        {
+          "word": "لَنْ",
+          "role": "negates the future and puts the verb in naṣb"
+        },
+        {
+          "word": "نَدْعُوَ",
+          "role": "muḍāriʿ in naṣb, its fatḥa said on the wāw; root d-ʿ-w; its doer is hidden: “we”"
+        },
+        {
+          "word": "مِنْ دُونِهِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; the hāʾ is muḍāf ilayhi, in the place of jarr"
+        },
+        {
+          "word": "إِلَهًا",
+          "role": "direct object, in naṣb with fatḥa"
+        }
+      ]
+    },
+    {
+      "arabic": "وَلَا تَدْعُ مَعَ اللَّهِ إِلَهًا آخَرَ",
+      "text": "And do not call on another god beside God.",
+      "source": "al-Qaṣaṣ 28:88",
+      "irab": [
+        {
+          "word": "وَلَا",
+          "role": "the wāw joins; lā of prohibition, which puts the verb in jazm"
+        },
+        {
+          "word": "تَدْعُ",
+          "role": "muḍāriʿ in jazm, its sign the dropping of the wāw; root d-ʿ-w; its doer is hidden: “you”"
+        },
+        {
+          "word": "مَعَ",
+          "role": "ẓarf, in naṣb with fatḥa; it is muḍāf"
+        },
+        {
+          "word": "اللَّهِ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        },
+        {
+          "word": "إِلَهًا",
+          "role": "direct object, in naṣb with fatḥa"
+        },
+        {
+          "word": "آخَرَ",
+          "role": "its adjective, in naṣb with fatḥa; a diptote, so without tanwīn"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "kana-wa-akhawatuha",
+      "text": "In naḥw the same word nāqiṣ names kāna and its sisters: they are “incomplete” because they need a khabar, as in كَانَ زَيْدٌ قَائِمًا (kāna Zaydun qāʾiman), “Zayd was standing”. In ṣarf it is the letters that fall short, as in ramā. Kāna itself is a hollow verb there, from k-w-n."
+    },
+    {
+      "slug": "maqsur-mamdud-manqus",
+      "text": "Manqūṣ in naḥw is a noun that ends in -ī, as الْقَاضِي (al-qāḍī), “the judge”. Al-Shāfiya uses that word for any root with a weak end, the verb ramā too."
+    }
+  ],
+  "passages": [
+    {
+      "book": "maqsud",
+      "lesson": 23,
+      "text": 1
+    },
+    {
+      "book": "izzi",
+      "lesson": 22,
+      "text": 0
+    },
+    {
+      "book": "marah",
+      "lesson": 54,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 18,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "bina",
+      "lesson": 14
+    },
+    {
+      "book": "maqsud",
+      "lesson": 23
+    },
+    {
+      "book": "izzi",
+      "lesson": 21
+    },
+    {
+      "book": "izzi",
+      "lesson": 22
+    },
+    {
+      "book": "marah",
+      "lesson": 54
+    },
+    {
+      "book": "shafiya",
+      "lesson": 165
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 18
+    }
+  ],
+  "quiz": [
+    "bina-14-6",
+    "maqsud-23-4",
+    "izzi-22-4",
+    "izzi-21-3",
+    "marah-54-2"
   ],
   "related": [
     "mutall",
     "ilal",
+    "ajwaf",
     "lafif",
-    "kana-wa-akhawatuha"
+    "jazm",
+    "irab-taqdiri"
   ],
   "books": [
     "izzi",
-    "shafiya"
+    "shafiya",
+    "alfiyya"
   ]
 }

@@ -1,30 +1,191 @@
 {
   "slug": "qiyas",
   "name": "Analogy (qiyās)",
-  "arabic": "القِيَاسُ",
+  "arabic": "الْقِيَاسُ",
   "transliteration": "al-qiyās",
   "alsoKnownAs": [
     "qiyas",
     "qiyās",
-    "analogy"
+    "qiyaas",
+    "analogy",
+    "by rule",
+    "qiyāsī",
+    "qiyasi",
+    "regular",
+    "muṭṭarid",
+    "muttarid",
+    "khilāf al-qiyās",
+    "qiyās maʿa al-fāriq"
   ],
   "category": "jargon",
-  "definition": "Carrying a rule from what was heard over to what was not, because the two share the reason for the rule: the second source of grammar after samāʿ.",
+  "definition": "Applying a rule drawn from the speech of the Arabs to words no one heard them say; hence “by qiyās”: by rule, not by hearing.",
+  "facts": {
+    "english": "Analogy; “by rule”, “regular”",
+    "opposite": "Samāʿ, what is known by hearing"
+  },
   "body": [
-    "The grammarians' analogy has four parts, as Ibn al-Anbārī sets them out on the model of legal analogy: the base (aṣl), the case it is extended to (farʿ), the cause they share (ʿilla) and the ruling (ḥukm). Because the Arabs were heard putting the doer in rafʿ, every doer is put in rafʿ, including those in words the Arabs never said.",
-    "Ibn Abī Isḥāq, al-Zubaydī reports, was the first to stretch analogy, and the Basrans held it more strictly than the Kufans: what goes against it they called shādhdh, explained away (taʾwīl) or put down to the needs of verse (ḍarūra). The saying 'grammar is analogy that is followed' (al-naḥw qiyās yuttabaʿ) is quoted in many books."
+    "Qiyās is measuring one thing by another. The Arabs were heard to say أَخْرَجَ إِخْرَاجًا (akhraja ikhrājan), “he brought out, a bringing out”, and so with verb after verb of this form. From these the grammarians drew a rule. When you meet such a verb for the first time, you form its verbal noun in the same way, though no one has told you that it was ever said. Ibn Mālik has it in half a line, said of another rule: وَلْيُقَسْ مَا لَمْ يُقَلْ (wa-l-yuqas mā lam yuqal), “and let what has not been said be measured by it”.",
+    "In the books the word mostly stands for the result: the rule itself. Qiyāsan is “by rule”, qiyāsī “regular”. Al-Iẓhār gives the test: a thing goes by qiyās if a general rule can be stated for it whose cases have no limit, such as “every verb gives rafʿ”.",
+    "An analogy has four parts, which Ibn al-Anbārī sets out on the model of the jurists: the base, the new case, the cause (ʿilla) they share, and the ruling. It stands or falls with the third. Al-Farrāʾ allowed الضَّارِبُ زَيْدٍ (al-ḍāribu Zaydin), “the striker of Zayd”, perhaps, Jāmī supposes, because الضَّارِبُ الرَّجُلِ (al-ḍāribu al-rajuli), “the striker of the man”, is said. But that one is allowed because both its words have the article. Zayd has none, so the analogy fails at the very point that counts.",
+    "Two things limit it. What was heard goes before the rule: خُذْ (khudh), “take!”, breaks it and is right all the same. And the masters may differ on what the rule is, so that a form is irregular for Sībawayh and regular for al-Akhfash."
+  ],
+  "recognise": [
+    "Qiyāsan, qiyāsī, muṭṭarid (“without exception”): here is a rule. Learn its condition, then make examples of your own.",
+    "ʿAlā ghayr al-qiyās, ʿalā khilāf al-qiyās, “its qiyās would be …”: the form is good Arabic, but against the rule. Learn it, and do not copy it.",
+    "“The qiyās of Sībawayh”, “the qiyās of al-Māzinī”: what follows from that scholar's own principles. Keep the name beside the rule.",
+    "Where someone argues by qiyās, ask what Jāmī asks: do the two cases share the reason of the rule?"
+  ],
+  "kinds": [
+    {
+      "name": "By rule",
+      "arabic": "قِيَاسِيٌّ",
+      "text": "The form follows from the pattern of its kind. You may make it yourself.",
+      "example": "اسْتَخْرَجَ اسْتِخْرَاجًا"
+    },
+    {
+      "name": "Against the rule",
+      "arabic": "عَلَى غَيْرِ الْقِيَاسِ",
+      "text": "The Arabs said it otherwise than the rule would have it, here because the words are used so much.",
+      "example": "خُذْ وَكُلْ وَمُرْ"
+    },
+    {
+      "name": "A false analogy",
+      "arabic": "قِيَاسٌ مَعَ الْفَارِقِ",
+      "text": "“An analogy in spite of a difference”: the two cases are unlike in the point on which the rule rests.",
+      "example": "الضَّارِبُ زَيْدٍ"
+    }
   ],
   "examples": [
     {
       "arabic": "كُلُّ فَاعِلٍ مَرْفُوعٌ",
-      "text": "Every doer is in rafʿ: a rule heard in the speech of the Arabs and extended by analogy to every doer."
+      "text": "Every doer is in rafʿ. The rule was drawn from what was heard, and by qiyās it holds for every doer, also in sentences no Arab ever spoke.",
+      "irab": [
+        {
+          "word": "كُلُّ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma; it is muḍāf"
+        },
+        {
+          "word": "فَاعِلٍ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        },
+        {
+          "word": "مَرْفُوعٌ",
+          "role": "predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
+    },
+    {
+      "arabic": "وَهُوَ مِنَ الثُّلَاثِيِّ سَمَاعٌ، وَمِنْ غَيْرِهِ قِيَاسٌ",
+      "text": "“From the verb of three letters it goes by what is heard, and from any other by rule.” This is said of the verbal noun (maṣdar). So look up the maṣdar of ḍaraba, and form that of akrama yourself.",
+      "source": "al-Kāfiya"
+    },
+    {
+      "arabic": "مَا أَنْتَ إِلَّا سَيْرًا",
+      "text": "You do nothing but go. The verb is left out by rule (qiyāsan).",
+      "source": "al-Kāfiya",
+      "irab": [
+        {
+          "word": "مَا",
+          "role": "mā of denial; it governs nothing here"
+        },
+        {
+          "word": "أَنْتَ",
+          "role": "subject (mubtadaʾ), a pronoun in the place of rafʿ"
+        },
+        {
+          "word": "إِلَّا",
+          "role": "particle that restricts: “nothing but”"
+        },
+        {
+          "word": "سَيْرًا",
+          "role": "absolute object in naṣb with fatḥa, of a verb that must be left out: tasīru, “you go”, which is the predicate"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "samaa",
+      "text": "Qiyās gives you a rule, samāʿ a list. سَقْيًا (saqyan), “may God give you to drink!”, stands without its verb because it was heard so, and you cannot make others like it. مَا أَنْتَ إِلَّا سَيْرًا (mā anta illā sayran), “you do nothing but go”, stands without its verb by rule: put any act in the place of the going."
+    },
+    {
+      "slug": "illa",
+      "text": "The ʿilla is the reason, qiyās the step you take with it. That a word is in rafʿ because it is the doer is a ʿilla. That a doer you have never met is therefore in rafʿ too is qiyās."
+    }
+  ],
+  "passages": [
+    {
+      "book": "kafiya",
+      "lesson": 164,
+      "text": 0
+    },
+    {
+      "book": "izhar",
+      "lesson": 7,
+      "text": 1
+    },
+    {
+      "book": "izhar",
+      "lesson": 13,
+      "text": 0
+    },
+    {
+      "book": "jami",
+      "lesson": 110,
+      "text": 3
+    }
+  ],
+  "lessons": [
+    {
+      "book": "maqsud",
+      "lesson": 4
+    },
+    {
+      "book": "hidaya",
+      "lesson": 43
+    },
+    {
+      "book": "izhar",
+      "lesson": 13
+    },
+    {
+      "book": "kafiya",
+      "lesson": 42
+    },
+    {
+      "book": "kafiya",
+      "lesson": 164
+    },
+    {
+      "book": "shafiya",
+      "lesson": 145
+    },
+    {
+      "book": "jami",
+      "lesson": 54
+    },
+    {
+      "book": "jami",
+      "lesson": 110
+    }
+  ],
+  "quiz": [
+    "maqsud-4-7",
+    "kafiya-164-4",
+    "shafiya-145-1",
+    "jami-110-7"
   ],
   "related": [
     "samaa",
     "illa",
     "shadhdh",
-    "tawil"
+    "ijma-al-nuhat",
+    "tawil",
+    "basriyyun-kufiyyun"
   ],
-  "books": []
+  "books": [
+    "kafiya",
+    "shafiya",
+    "alfiyya"
+  ]
 }

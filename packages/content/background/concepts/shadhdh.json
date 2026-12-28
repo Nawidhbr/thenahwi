@@ -6,29 +6,187 @@
   "alsoKnownAs": [
     "shadhdh",
     "shādhdh",
+    "shadh",
+    "shaz",
+    "shadhdha",
+    "shudhūdh",
     "irregular",
+    "exceptional",
     "nadir",
     "nādir",
     "muttarid",
     "muṭṭarid"
   ],
   "category": "jargon",
-  "definition": "A usage or form that departs from the rule (the qiyās) or from what most Arabs say; kept where it was heard but not taken as a model.",
+  "definition": "A form that goes against the rule though the Arabs said it: right where it was heard, never a model. Abā yaʾbā, “to refuse”, is one.",
+  "facts": {
+    "english": "Irregular, exceptional",
+    "plural": "شَوَاذُّ (shawādhdh)",
+    "opposite": "Muṭṭarid, regular"
+  },
   "body": [
-    "The commentaries grade usage: muṭṭarid (regular, following the rule), kathīr (frequent), qalīl (rare), nādir (very rare) and shādhdh (going against the rule). Ibn Jinnī distinguished four cases: regular in rule and usage (the doer in rafʿ), regular in rule but rare in usage, rare in rule but regular in usage, and irregular in both.",
-    "A form can be shādhdh by the rule and still perfectly good Arabic: the commentators' example is istaḥwadha in the Qurʾān, which keeps its wāw where the rule of iʿlāl would turn it to alif. Such a form is kept where it was heard and not used to build others. A shādhdh reading of the Qurʾān is a different thing: one outside the canonical readings."
+    "A verb may have fatḥa in both past and present if its second or third root letter is a throat letter, as in سَأَلَ يَسْأَلُ (saʾala yasʾalu), “to ask”. أَبَى يَأْبَى (abā yaʾbā), “to refuse”, has none there, and has the two fatḥas all the same. “Irregular”, says al-ʿIzzī. It does not say “wrong”. Everyone says abā yaʾbā, and so does the Qurʾān (al-Tawba 9:32).",
+    "The word judges a form by the rule, not by its use. Rule and use are two scales. Al-Shāfiya says of مَاءٌ (māʾun), “water”, that it is شَاذٌّ لَازِمٌ (shādhdhun lāzimun), “irregular but necessary”: no rule gives the word its hamza, and no one says it otherwise. Ibn Jinnī counts four cases: regular in both, in the rule alone, in use alone, and in neither.",
+    "A shādhdh form is used, but not copied. The noun of place of sajada should by rule be masjad. You say al-masjid, and you do not form others like it. Of such things Ibn Mālik says: وَلَا تَقِسْ عَلَى الَّذِي مِنْهُ أُثِرْ (wa-lā taqis ʿalā alladhī minhu uthir), “and do not form others after what is handed down of it”.",
+    "Two cautions. The word can mean little more than “rare”: so al-Kāfiya uses it of lā working like laysa, “is not”, and Jāmī adds “few”. And what breaks the rule depends on whose rule it is: a form may be irregular for Sībawayh and regular for al-Akhfash. A shādhdh reading of the Qurʾān is another matter: one outside the canonical readings."
+  ],
+  "recognise": [
+    "Shādhdh, shadhdha, ʿalā al-shudhūdh, or ashadhdh, “more irregular still”: the form breaks a rule.",
+    "Find that rule. It mostly stands in the sentence before. If you cannot say what is broken, read again.",
+    "Learn the form by heart, with the few others named beside it.",
+    "Do not correct it in a text, and do not build on it."
+  ],
+  "kinds": [
+    {
+      "name": "Regular",
+      "arabic": "مُطَّرِدٌ",
+      "text": "The rule holds throughout: every three-letter verb has a verbal noun on mafʿal.",
+      "example": "كَمَقْتَلٍ وَمَضْرَبٍ"
+    },
+    {
+      "name": "Rare",
+      "arabic": "نَادِرٌ",
+      "text": "Heard, but hardly ever. Al-Shāfiya knows two verbal nouns on mafʿul.",
+      "example": "مَكْرُمٌ وَمَعُونٌ"
+    },
+    {
+      "name": "Weak",
+      "arabic": "ضَعِيفٌ",
+      "text": "Heard, but from few and against the common way.",
+      "example": "وَوَجَدَ يَجُدُ ضَعِيفٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "اسْتَحْوَذَ عَلَيْهِمُ الشَّيْطَانُ",
-      "text": "Q 58:19: istaḥwadha keeps its wāw against the rule of iʿlāl; irregular by analogy, eloquent in use."
+      "text": "Satan has gained mastery over them. By rule the wāw should have become an alif. It stays, says Marāḥ al-arwāḥ, to point to the origin, as in mā aqwalahu, “how eloquent he is!”",
+      "source": "al-Mujādala 58:19",
+      "irab": [
+        {
+          "word": "اسْتَحْوَذَ",
+          "role": "past verb on istafʿala, from the root ḥ-w-dh, fixed on fatḥa"
+        },
+        {
+          "word": "عَلَيْهِمُ",
+          "role": "particle of jarr and its pronoun, in the place of jarr"
+        },
+        {
+          "word": "الشَّيْطَانُ",
+          "role": "its doer (fāʿil), in rafʿ with ḍamma"
+        }
+      ]
+    },
+    {
+      "arabic": "أَبَى يَأْبَى",
+      "text": "To refuse: the first example of a shādhdh verb in al-ʿIzzī.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "أَبَى",
+          "role": "past on faʿala, root ʾ-b-y; the last letter has become an alif"
+        },
+        {
+          "word": "يَأْبَى",
+          "role": "present on yafʿalu; the second root letter is b, the third y, neither of them a throat letter: shādhdh"
+        }
+      ]
+    },
+    {
+      "arabic": "وَشَذَّ الْمَسْجِدُ، وَالْمَشْرِقُ، وَالْمَغْرِبُ",
+      "text": "“Irregular are al-masjid, al-mashriq and al-maghrib”: the mosque, the east and the west. Their verbs have ḍamma in the present, and the noun of place should have fatḥa; it has kasra.",
+      "source": "al-ʿIzzī"
+    },
+    {
+      "arabic": "وَثَقَفِيٌّ، وَقُرَشِيٌّ",
+      "text": "Of Thaqīf, of Quraysh. By rule the yāʾ is dropped only together with a tāʾ, as in ḥanafī from Ḥanīfa. These two names have no tāʾ, and lose their yāʾ all the same: shādhdh.",
+      "source": "al-Shāfiya"
     }
+  ],
+  "compare": [
+    {
+      "slug": "darura",
+      "text": "A licence of verse (ḍarūra) is granted to the poet because the metre needs it. A shādhdh form is said in plain prose too."
+    },
+    {
+      "slug": "samaa",
+      "text": "Every shādhdh form is known by hearing (samāʿ), but not all that is known by hearing is shādhdh. The verbal noun of a three-letter verb must be heard, and breaks no rule, since there is none."
+    }
+  ],
+  "passages": [
+    {
+      "book": "izzi",
+      "lesson": 31,
+      "text": 1
+    },
+    {
+      "book": "shafiya",
+      "lesson": 67,
+      "text": 1
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 193,
+      "text": 1
+    },
+    {
+      "book": "jami",
+      "lesson": 22,
+      "text": 1
+    }
+  ],
+  "lessons": [
+    {
+      "book": "izzi",
+      "lesson": 2
+    },
+    {
+      "book": "izzi",
+      "lesson": 31
+    },
+    {
+      "book": "marah",
+      "lesson": 49
+    },
+    {
+      "book": "lamiyya",
+      "lesson": 4
+    },
+    {
+      "book": "kafiya",
+      "lesson": 38
+    },
+    {
+      "book": "shafiya",
+      "lesson": 71
+    },
+    {
+      "book": "shafiya",
+      "lesson": 173
+    },
+    {
+      "book": "jami",
+      "lesson": 22
+    }
+  ],
+  "quiz": [
+    "izzi-2-3",
+    "izzi-31-3",
+    "marah-49-1",
+    "shafiya-71-5",
+    "shafiya-173-5"
   ],
   "related": [
     "qiyas",
     "samaa",
     "darura",
-    "ilal"
+    "tawil",
+    "ilal",
+    "nisba"
   ],
-  "books": []
+  "books": [
+    "izzi",
+    "shafiya",
+    "kafiya",
+    "alfiyya"
+  ]
 }

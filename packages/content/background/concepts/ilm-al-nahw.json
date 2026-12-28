@@ -3,33 +3,80 @@
   "name": "Syntax (naḥw)",
   "arabic": "عِلْمُ النَّحْوِ",
   "transliteration": "ʿilm al-naḥw",
-  "alsoKnownAs": [
-    "nahw",
-    "Arabic grammar",
-    "Arabic syntax",
-    "iʿrāb"
-  ],
+  "alsoKnownAs": ["nahw", "nahu", "nahv", "naho", "what is nahw", "ilm al-nahw", "ilm un nahw", "ilm e nahw", "Arabic syntax", "Arabic grammar", "nahw and sarf"],
   "category": "foundations",
-  "definition": "The science of how words join into sentences, and of the endings (iʿrāb) that show the role of each word.",
+  "definition": "Naḥw is Arabic syntax: the science of how words join into sentences, and of the endings (iʿrāb) that show the role of each word.",
+  "facts": {
+    "english": "Syntax; in a wide sense, Arabic grammar",
+    "asks": "What does this word do in the sentence?",
+    "opposite": "Ṣarf, the science of the single word"
+  },
   "body": [
-    "Naḥw looks at the word inside a sentence: whether it is the doer or the one acted on, why its last letter carries a ḍamma, fatḥa or kasra, and which words govern others. The books call it the science of the states of the endings of words, in iʿrāb and bināʾ.",
-    "Its aim is to keep the tongue from error in the Arabic of the Qurʾān and the Sunna, and to read the texts with understanding. Its first books, such as al-Ājurrūmiyya, begin with what speech is and how words are divided."
+    "In ضَرَبَ زَيْدٌ عَمْرًا (ḍaraba Zaydun ʿAmran), “Zayd hit ʿAmr”, the ending -un shows who hit and the ending -an who was hit. Turn the names round, ضَرَبَ عَمْرًا زَيْدٌ (ḍaraba ʿAmran Zaydun), and it is still Zayd who hits. Naḥw explains such endings: which role each word has, and which other word brings its ending about.",
+    "The Hidāya gives the three things a student should know of a science before he begins. The definition: naḥw is a knowledge of rules by which one knows the states of the ends of words, whether they change (iʿrāb) or stay (bināʾ), and how words are put together. The subject: the word and speech. The aim: to guard the mind from error in the wording of Arabic. Its fruit is that one can read the Qurʾān, the Sunna and the books of the scholars with understanding.",
+    "The tradition names Abū al-Aswad al-Duʾalī of Basra (d. 69/688) as its founder. In a well-known report ʿAlī ibn Abī Ṭālib gave him the division of the word and told him to “follow this way” (unḥu hādhā al-naḥw), which would explain the name. The first great book is al-Kitāb of Sībawayh (d. ca. 180/796), the student of al-Khalīl.",
+    "What does one learn first? What speech is; the noun, the verb and the particle; then iʿrāb, its four states and their signs; then the words that are in rafʿ, naṣb and jarr. In the Arab world this is learnt from al-Ājurrūmiyya, in India from Naḥw-i Mīr, in the Ottoman lands from Birgivī's al-ʿAwāmil. Al-Kāfiya and the Alfiyya come at the end. Someone who knows nothing yet can begin with al-Mabādiʾ, our own free first book (level 0), which explains the first terms of ṣarf and naḥw one by one."
+  ],
+  "recognise": [
+    "Is the question about the last letter of a word, and why it has this vowel? That is naḥw.",
+    "Is it about the role of a word: doer, object, adjective, khabar? That is naḥw too.",
+    "Is it about the inside of the word, its root, its pattern or its tense? Then it is ṣarf. From ḍaraba to yaḍribu the form changes: ṣarf. From yaḍribu to lam yaḍrib the ending changes through a governor: naḥw.",
+    "See who is speaking. In older use naḥw is the whole of grammar, ṣarf included, as in the opening of the Alfiyya."
   ],
   "examples": [
     {
       "arabic": "ضَرَبَ زَيْدٌ عَمْرًا",
-      "text": "Zayd struck ʿAmr: Zayd ends in -un as the doer, ʿAmr in -an as the one acted on."
+      "text": "Zayd hit ʿAmr.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "ضَرَبَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "عَمْرًا", "role": "direct object, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "قَامَ زَيْدٌ، رَأَيْتُ زَيْدًا، مَرَرْتُ بِزَيْدٍ",
+      "text": "Zayd stood; I saw Zayd; I passed by Zayd. One name in three roles, with three endings.",
+      "source": "al-Ājurrūmiyya"
+    },
+    {
+      "arabic": "وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ",
+      "text": "And when his Lord tested Ibrāhīm. The one tested stands first; the endings show who tests.",
+      "source": "al-Baqara 2:124",
+      "irab": [
+        { "word": "وَإِذِ", "role": "the wāw joins; idh, “when”, a noun of past time, fixed on sukūn, in the place of naṣb; the kasra only joins it to the next word" },
+        { "word": "ابْتَلَى", "role": "past verb, fixed on a fatḥa assumed on the alif" },
+        { "word": "إِبْرَاهِيمَ", "role": "direct object, put before the doer, in naṣb with fatḥa; a diptote, so without tanwīn" },
+        { "word": "رَبُّهُ", "role": "its doer (fāʿil), put last, in rafʿ with ḍamma; the hāʾ, “his”, is muḍāf ilayhi, in the place of jarr, and goes back to Ibrāhīm" }
+      ]
     }
   ],
-  "related": [
-    "ilm-al-sarf",
-    "irab"
+  "compare": [
+    {
+      "slug": "ilm-al-sarf",
+      "text": "Ṣarf shapes the word, naḥw sets it to work in a sentence. That زَيْدٌ (Zaydun) is the doer in ضَرَبَ زَيْدٌ (ḍaraba Zaydun) is naḥw. That ḍaraba is a past verb with the root ḍ-r-b, and that ḍārib and maḍrūb are made from it, is ṣarf."
+    },
+    {
+      "slug": "irab",
+      "text": "Iʿrāb is the change at the end of a word that a governor brings about. It is the heart of naḥw but not all of it: naḥw also treats the words whose end never changes, and the order of words."
+    }
   ],
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 1, "text": 0 },
+    { "book": "hidaya", "lesson": 1, "text": 1 },
+    { "book": "izhar", "lesson": 1, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 1 },
+    { "book": "ajurrumiyya", "lesson": 3 },
+    { "book": "nahwmir", "lesson": 1 },
+    { "book": "hidaya", "lesson": 1 },
+    { "book": "izhar", "lesson": 1 },
+    { "book": "jami", "lesson": 1 },
+    { "book": "alfiyya", "lesson": 1 }
+  ],
+  "quiz": ["hidaya-1-3", "ajurrumiyya-3-7", "hidaya-1-5", "hidaya-1-4", "alfiyya-1-4"],
+  "related": ["ilm-al-sarf", "irab", "kalam", "amil", "basriyyun-kufiyyun", "matn-sharh-hashiya"],
   "term": "ilm-al-nahw",
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "kafiya",
-    "alfiyya"
-  ]
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

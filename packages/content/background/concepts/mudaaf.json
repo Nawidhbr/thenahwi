@@ -1,36 +1,195 @@
 {
   "slug": "mudaaf",
   "name": "The doubled verb (muḍāʿaf)",
-  "arabic": "المُضَاعَفُ",
+  "arabic": "الْمُضَاعَفُ",
   "transliteration": "al-muḍāʿaf",
   "alsoKnownAs": [
     "mudaaf",
-    "muḍāʿaf",
+    "mudaʿaf",
+    "muda'af",
     "doubled verb",
-    "geminate",
-    "asamm"
+    "geminate verb",
+    "aṣamm",
+    "asamm",
+    "fiʿl muḍaʿʿaf",
+    "verbs like madda"
   ],
   "category": "sound-weak",
-  "definition": "A verb whose second and third root letters are the same, such as madda (m-d-d) and marra (m-r-r); also called aṣamm, 'the deaf', for its hardness.",
+  "definition": "A verb whose second and third root letters are the same, as madda, “to stretch”, from m-d-d. The two are mostly said as one doubled letter.",
+  "facts": {
+    "english": "Doubled verb, geminate verb",
+    "opposite": "السَّالِمُ (al-sālim), the plain sound verb"
+  },
   "body": [
-    "The two like letters merge (idghām) wherever the second is voweled: madda, yamuddu. Where the last must be silent, in the jussive, the imperative and the past with a suffix, they are written apart (madadtu) or kept merged with a vowel added. The ṣarf books count it among the 'unsound' verbs though it has no weak letter, and Marāḥ al-arwāḥ treats it first, before the hamzated and the weak."
+    "In مَدَّ (madda), “he stretched”, the root is m-d-d: the second and the third letter are both a dāl. Underneath it stands مَدَدَ (madada). The first dāl lost its vowel and was folded into the second, and the two are written once, with a shadda. This is called idghām, “merging”. The verb is also named al-aṣamm, “the deaf”, for its hardness.",
+    "Whether you hear one letter or two depends on the last one. If it has a vowel, the two merge: madda, يَمُدُّ (yamuddu), “he stretches”. Before an ending such as -tu or -na it is silent, and they stay apart: مَدَدْتُ (madadtu), “I stretched”. In jazm and in the imperative, where no ending follows, both are good Arabic: مُدَّ (mudda) or امْدُدْ (umdud), “stretch!”.",
+    "The doubled verb has no weak letter, yet the primers do not call it sound. Al-ʿIzzī gives the reason: a doubled letter can be replaced or dropped, as a weak one can. The Arabs said أَمْلَيْتُ (amlaytu) for أَمْلَلْتُ (amlaltu), “I dictated”, and ظَلْتُ (ẓaltu) for ظَلِلْتُ (ẓaliltu), “I remained”. For al-Shāfiya, which asks only for wāw, yāʾ and alif, it is sound.",
+    "The vowel of the present often goes with the meaning. On the measure faʿala, a doubled verb that takes an object has as a rule a ḍamma, yamuddu; one that takes none has mostly a kasra, يَفِرُّ (yafirru), “he flees”."
+  ],
+  "recognise": [
+    "Look for a shadda on the last letter of a three-letter verb: madda, farra, “he fled”.",
+    "Count the shadda as two letters. Madda has three root letters, m-d-d, not two.",
+    "Add -tu, “I”. If the letter now comes out twice, as in madadtu, both belong to the root.",
+    "A four-letter verb with two like halves, as zalzala, “to shake”, is called doubled too."
+  ],
+  "kinds": [
+    {
+      "name": "Of three letters",
+      "arabic": "الثُّلَاثِيُّ",
+      "text": "Second and third root letter alike, in the bare verb and in the longer forms: aʿadda, “to prepare”, from ʿ-d-d.",
+      "example": "مَدَّ"
+    },
+    {
+      "name": "Of four letters, “the matching”",
+      "arabic": "الْمُطَابِقُ",
+      "text": "First and third letter alike, second and fourth alike. Nothing merges, for the like letters are not neighbours.",
+      "example": "زَلْزَلَ"
+    }
   ],
   "examples": [
     {
-      "arabic": "مَدَّ – يَمُدُّ",
-      "text": "madda, yamuddu, from m-d-d."
+      "arabic": "مَدَّ يَمُدُّ",
+      "text": "madda yamuddu, “to stretch”, from m-d-d.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        {
+          "word": "مَدَّ",
+          "role": "past, from madada on the measure faʿala: the first dāl lost its vowel and merged"
+        },
+        {
+          "word": "يَمُدُّ",
+          "role": "muḍāriʿ, from yamdudu on the measure yafʿulu: the ḍamma of the first dāl moved back to the mīm, then the two merged"
+        }
+      ]
     },
     {
       "arabic": "مَرَّ",
-      "text": "marra, 'he passed', from m-r-r."
+      "text": "marra, “he passed”, from m-r-r.",
+      "irab": [
+        {
+          "word": "مَرَّ",
+          "role": "past, from marara on the measure faʿala: the first rāʾ merged into the second"
+        }
+      ]
+    },
+    {
+      "arabic": "وَرَدَّ اللَّهُ الَّذِينَ كَفَرُوا",
+      "text": "And God turned back those who disbelieved.",
+      "source": "al-Aḥzāb 33:25",
+      "irab": [
+        {
+          "word": "وَرَدَّ",
+          "role": "the wāw joins; past, root r-d-d, from radada; fixed on fatḥa"
+        },
+        {
+          "word": "اللَّهُ",
+          "role": "its doer (fāʿil), in rafʿ with ḍamma"
+        },
+        {
+          "word": "الَّذِينَ",
+          "role": "relative noun, fixed; direct object, in the place of naṣb"
+        },
+        {
+          "word": "كَفَرُوا",
+          "role": "past, fixed on ḍamma; the wāw is its doer, in the place of rafʿ; the sentence is the ṣila of alladhīna"
+        }
+      ]
+    },
+    {
+      "arabic": "وَاغْضُضْ مِنْ صَوْتِكَ",
+      "text": "And lower your voice.",
+      "source": "Luqmān 31:19",
+      "irab": [
+        {
+          "word": "وَاغْضُضْ",
+          "role": "the wāw joins; imperative, root gh-ḍ-ḍ, measure ufʿul, fixed on sukūn: the last ḍād is silent, and here the two are kept apart; its doer is hidden: “you”"
+        },
+        {
+          "word": "مِنْ صَوْتِكَ",
+          "role": "particle of jarr and its noun, in jarr with kasra, attached to the verb; the kāf is muḍāf ilayhi, in the place of jarr"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "mazid",
+      "text": "In عَلَّمَ (ʿallama), “he taught”, the shadda stands on the middle letter. Its root is ʿ-l-m, and the doubling was added to make the measure faʿʿala. In madda both like letters belong to the root."
+    },
+    {
+      "slug": "idgham",
+      "text": "Muḍāʿaf is a kind of verb, idghām is what happens in it. The two do not always go together: madadtu is a form of a doubled verb without merging."
+    }
+  ],
+  "passages": [
+    {
+      "book": "bina",
+      "lesson": 15,
+      "text": 0
+    },
+    {
+      "book": "maqsud",
+      "lesson": 28,
+      "text": 0
+    },
+    {
+      "book": "izzi",
+      "lesson": 13,
+      "text": 0
+    },
+    {
+      "book": "marah",
+      "lesson": 28,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "bina",
+      "lesson": 15
+    },
+    {
+      "book": "maqsud",
+      "lesson": 28
+    },
+    {
+      "book": "izzi",
+      "lesson": 13
+    },
+    {
+      "book": "izzi",
+      "lesson": 14
+    },
+    {
+      "book": "marah",
+      "lesson": 28
+    },
+    {
+      "book": "lamiyya",
+      "lesson": 3
+    },
+    {
+      "book": "shafiya",
+      "lesson": 34
+    }
+  ],
+  "quiz": [
+    "bina-15-1",
+    "bina-15-3",
+    "izzi-13-7",
+    "izzi-13-1",
+    "izzi-13-5"
   ],
   "related": [
     "idgham",
     "sahih",
-    "mahmuz"
+    "mahmuz",
+    "mazid",
+    "rubai"
   ],
   "books": [
-    "izzi"
+    "izzi",
+    "shafiya",
+    "alfiyya"
   ]
 }

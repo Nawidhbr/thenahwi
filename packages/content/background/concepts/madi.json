@@ -1,38 +1,113 @@
 {
   "slug": "madi",
-  "name": "The past tense",
-  "arabic": "الفِعْلُ المَاضِي",
+  "name": "The past tense (māḍī)",
+  "arabic": "الْفِعْلُ الْمَاضِي",
   "transliteration": "al-fiʿl al-māḍī",
-  "alsoKnownAs": [
-    "madi",
-    "māḍī",
-    "perfect",
-    "past tense"
-  ],
+  "alsoKnownAs": ["madi", "māḍī", "maadi", "fiil madi", "past tense", "perfect", "perfect tense", "past verb", "al-māḍī"],
   "category": "verb",
-  "definition": "A verb that shows an act which happened before the time of speaking.",
+  "definition": "The verb for an act that was done before the moment of speaking: naṣara, “he helped”. Its last vowel does not depend on the words around it.",
+  "facts": {
+    "english": "Past tense, perfect",
+    "state": "Fixed: on fatḥa, ḍamma or sukūn",
+    "opposite": "Al-muḍāriʿ, the present and future"
+  },
   "body": [
-    "نَصَرَ (he helped), كَتَبَ (he wrote). It is conjugated with endings for the fourteen persons: نَصَرَا (they two helped), نَصَرُوا (they helped), نَصَرْتُ (I helped), نَصَرْنَا (we helped).",
-    "In naḥw the past tense is mabnī: its ending does not change with the sentence. It is mabnī on fatḥa (نَصَرَ), on ḍamma before the wāw of the plural (نَصَرُوا), and on sukūn before a vowelled pronoun of the doer (نَصَرْتُ)."
+    "نَصَرَ (naṣara), “he helped”, tells of an act that was over before you spoke. That is how the books define the māḍī: it points to a time before your time. This form, “he”, has no ending for its doer. The doer is a hidden “he”, or a noun after it, as in خَرَجَ زَيْدٌ (kharaja Zaydun), “Zayd went out”.",
+    "The past has fourteen forms, one for each person. The stem stays and the end changes: نَصَرَا (naṣarā), “they two helped”, نَصَرُوا (naṣarū), “they helped”, نَصَرْتُ (naṣartu), “I helped”. These endings are pronouns: each is the doer itself. One is not. The tāʾ of نَصَرَتْ (naṣarat), “she helped”, is only a sign that the doer is feminine.",
+    "The past is fixed (mabnī): its last vowel does not depend on the words before it. Its base is the fatḥa, naṣara. Before the wāw of the plural it takes a ḍamma, which suits the wāw. Before a vowelled pronoun of the doer it takes a sukūn, so that four vowels do not follow one another in what is like a single word. Al-Ājurrūmiyya says more briefly that the past always ends in fatḥa.",
+    "The bare verb of three letters has three patterns in the past, told apart by the middle vowel: ضَرَبَ (ḍaraba), “he hit”, سَمِعَ (samiʿa), “he heard”, كَرُمَ (karuma), “he was noble”. The form stays past where the sense is not. In إِنْ ضَرَبْتَ (in ḍarabta), “if you hit”, the act lies in the future, but that comes from in, “if”, and not from the verb."
+  ],
+  "recognise": [
+    "Try the silent tāʾ of the feminine: نَصَرَتْ (naṣarat). A word that takes it is a past verb. So laysa, “is not”, is one too, since one says laysat.",
+    "Look at the end. The pronouns -tu, -ta, -ti, -tum and -tunna are joined to the past and tell you who did it.",
+    "Do not be misled by a hamza in front. In أَكْرَمَ (akrama), “he honoured”, it is part of the pattern. The present is يُكْرِمُ (yukrimu).",
+    "Before -nā look at the vowel. ضَرَبْنَا (ḍarabnā), with sukūn, is “we struck”. ضَرَبَنَا (ḍarabanā), with fatḥa, is “he struck us”."
+  ],
+  "kinds": [
+    {
+      "name": "On fatḥa",
+      "arabic": "الْمَبْنِيُّ عَلَى الْفَتْحِ",
+      "text": "Alone, and with the alif of the dual, the silent tāʾ of “she”, or a pronoun that is the object: “he hit”, “they two hit”, “she hit”, “he hit us”.",
+      "example": "ضَرَبَ"
+    },
+    {
+      "name": "On ḍamma",
+      "arabic": "الْمَبْنِيُّ عَلَى الضَّمِّ",
+      "text": "With the wāw of the plural: “they hit”.",
+      "example": "ضَرَبُوا"
+    },
+    {
+      "name": "On sukūn",
+      "arabic": "الْمَبْنِيُّ عَلَى السُّكُونِ",
+      "text": "With a vowelled pronoun that is the doer: “I hit”, “you hit”, “we hit”, “they (women) hit”.",
+      "example": "ضَرَبْتُ"
+    }
   ],
   "examples": [
     {
       "arabic": "نَصَرَ",
-      "text": "naṣara, he helped."
+      "text": "He helped.",
+      "source": "al-Amthila",
+      "irab": [
+        { "word": "نَصَرَ", "role": "root n-ṣ-r, pattern faʿala; past verb, fixed on fatḥa; its doer is a hidden “he”" }
+      ]
     },
     {
       "arabic": "نَصَرْنَا",
-      "text": "naṣarnā, we helped."
+      "text": "We helped.",
+      "source": "al-Amthila",
+      "irab": [
+        { "word": "نَصَرْنَا", "role": "the same root; past verb, fixed on sukūn; -nā is its doer, in the place of rafʿ" }
+      ]
+    },
+    {
+      "arabic": "خَرَجَ زَيْدٌ",
+      "text": "Zayd went out.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        { "word": "خَرَجَ", "role": "root kh-r-j, pattern faʿala; past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" }
+      ]
+    },
+    {
+      "arabic": "وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا",
+      "text": "And God spoke to Moses indeed.",
+      "source": "al-Nisāʾ 4:164",
+      "irab": [
+        { "word": "وَكَلَّمَ", "role": "the wāw joins; past verb on faʿʿala, fixed on fatḥa" },
+        { "word": "اللَّهُ", "role": "its doer, in rafʿ with ḍamma" },
+        { "word": "مُوسَى", "role": "direct object, in naṣb; the fatḥa cannot be heard on the final alif" },
+        { "word": "تَكْلِيمًا", "role": "absolute object (mafʿūl muṭlaq), in naṣb with fatḥa: it strengthens the verb" }
+      ]
     }
   ],
-  "related": [
-    "fil",
-    "mudari",
-    "bina"
+  "compare": [
+    {
+      "slug": "mudari",
+      "text": "The past changes at its end only, the muḍāriʿ also at its beginning: نَصَرْتُ (naṣartu), “I helped”, أَنْصُرُ (anṣuru), “I help”. The past is fixed; the muḍāriʿ changes its end with the word before it. لَمْ يَنْصُرْ (lam yanṣur), “he did not help”, speaks of the past, but the verb in it is a muḍāriʿ: lam has moved its time."
+    },
+    {
+      "slug": "majhul",
+      "text": "Without vowels the active and the passive look alike. نَصَرَ (naṣara), with fatḥa on the first letter, is “he helped”. نُصِرَ (nuṣira), with ḍamma on the first and kasra before the last, is “he was helped”."
+    }
   ],
+  "passages": [
+    { "book": "hidaya", "lesson": 47, "text": 0 },
+    { "book": "qatr", "lesson": 2, "text": 0 },
+    { "book": "kafiya", "lesson": 183, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "amthila", "lesson": 3 },
+    { "book": "ajurrumiyya", "lesson": 9 },
+    { "book": "izzi", "lesson": 6 },
+    { "book": "marah", "lesson": 7 },
+    { "book": "hidaya", "lesson": 47 },
+    { "book": "qatr", "lesson": 2 },
+    { "book": "shafiya", "lesson": 14 },
+    { "book": "kafiya", "lesson": 183 }
+  ],
+  "quiz": ["amthila-3-4", "qatr-2-1", "qatr-2-4", "kafiya-183-3", "kafiya-183-4"],
+  "related": ["fil", "mudari", "amr", "majhul", "bina", "abwab"],
   "term": "madi",
-  "books": [
-    "izzi",
-    "shafiya"
-  ]
+  "books": ["ajurrumiyya", "izzi", "qatr", "shafiya", "kafiya"]
 }

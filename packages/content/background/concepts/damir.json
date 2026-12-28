@@ -1,0 +1,128 @@
+{
+  "slug": "damir",
+  "name": "The pronoun (ḍamīr)",
+  "arabic": "الضَّمِيرُ",
+  "transliteration": "al-ḍamīr",
+  "alsoKnownAs": ["damir", "dhamir", "dhameer", "zamir", "muḍmar", "personal pronoun", "suffix pronoun", "attached pronoun", "detached pronoun", "ḍamīr muttaṣil", "ḍamīr munfaṣil"],
+  "category": "noun",
+  "definition": "A noun that stands for one who speaks, is spoken to, or was mentioned before: anā, “I”, anta, “you”, huwa, “he”.",
+  "facts": {
+    "english": "Personal pronoun; suffix pronoun",
+    "state": "Fixed: in the place of rafʿ, naṣb or jarr",
+    "asks": "Who? I, you or he?",
+    "plural": "ضَمَائِرُ (ḍamāʾir)"
+  },
+  "body": [
+    "“I” and “you” are clear from the talk itself. “He” is not: someone must have been mentioned first. In ضَرَبَ زَيْدٌ غُلَامَهُ (ḍaraba Zaydun ghulāmahu), “Zayd hit his servant”, the -hu goes back to Zayd. The pronoun is the most definite of all nouns.",
+    "A detached pronoun (munfaṣil) stands alone, as أَنَا (anā), “I”. An attached one (muttaṣil) hangs on the word before it: the tāʾ of قُمْتُ (qumtu), “I stood”, the kāf of أَكْرَمَكَ (akramaka), “he honoured you”, the hāʾ of غُلَامِهِ (ghulāmihi), “his servant”.",
+    "Every pronoun is fixed. Instead of other endings it has other words for other places: “I” is -tu or anā in rafʿ, -nī or iyyāya in naṣb, -ī in jarr. In jarr there is no detached pronoun, since it always hangs on its particle or noun. That makes five sets. With twelve in each, al-Hidāya counts sixty pronouns; Naḥw-i Mīr counts the dual of men and of women apart and comes to seventy.",
+    "Where the attached pronoun is possible, the detached one is not used. Akramtuka is right, akramtu iyyāka is not. The detached one comes where nothing stands before it to hang on, as in إِيَّاكَ نَعْبُدُ (iyyāka naʿbudu), “You alone we worship”, and after illā, “except”."
+  ],
+  "recognise": [
+    "Look for a word that names no one but points to “I”, “you” or “he”.",
+    "Does it stand alone? Anā, anta, huwa and their like are in the place of rafʿ, everything with iyyā- in the place of naṣb.",
+    "Does it hang on a verb? Then it is the doer (-tu, -ta, the wāw of -ū) or the object (-nī, -ka, -hu).",
+    "Does it hang on a noun or on a particle such as li-? Then it is in the place of jarr. After inna it is in naṣb.",
+    "Do you hear none, though the verb has no doer named? Then the pronoun is hidden."
+  ],
+  "kinds": [
+    {
+      "name": "Detached, in rafʿ",
+      "arabic": "الْمَرْفُوعُ الْمُنْفَصِلُ",
+      "text": "Anā, naḥnu; anta, anti, antumā, antum, antunna; huwa, hiya, humā, hum, hunna.",
+      "example": "أَنَا قَائِمٌ"
+    },
+    {
+      "name": "Detached, in naṣb",
+      "arabic": "الْمَنْصُوبُ الْمُنْفَصِلُ",
+      "text": "Iyyāya, “me”, iyyānā, iyyāka, iyyāhu and so on: an object that stands first or after illā.",
+      "example": "إِيَّاكَ نَعْبُدُ"
+    },
+    {
+      "name": "Attached, in rafʿ",
+      "arabic": "الْمَرْفُوعُ الْمُتَّصِلُ",
+      "text": "The doer on its verb: -tu, -nā, -ta, -ti, the alif of two, the wāw of men, the nūn of women.",
+      "example": "ضَرَبْتُ"
+    },
+    {
+      "name": "Attached, in naṣb",
+      "arabic": "الْمَنْصُوبُ الْمُتَّصِلُ",
+      "text": "The object on its verb, or the noun of inna: -nī, -nā, -ka, -hu, -hā.",
+      "example": "ضَرَبَنِي"
+    },
+    {
+      "name": "Attached, in jarr",
+      "arabic": "الْمَجْرُورُ الْمُتَّصِلُ",
+      "text": "After a noun or a particle of jarr. The forms are those of naṣb: -ka in bika is the -ka of akramaka.",
+      "example": "غُلَامِي وَلِي"
+    },
+    {
+      "name": "Hidden",
+      "arabic": "الْمُسْتَتِرُ",
+      "text": "A doer that is meant and not heard: “he” in qāma, “he stood”.",
+      "example": "زَيْدٌ قَامَ"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "إِيَّاكَ نَعْبُدُ",
+      "text": "You alone we worship.",
+      "source": "al-Fātiḥa 1:5",
+      "irab": [
+        { "word": "إِيَّاكَ", "role": "detached pronoun, in the place of naṣb: the object, put before its verb" },
+        { "word": "نَعْبُدُ", "role": "muḍāriʿ, in rafʿ with ḍamma; its doer is a hidden pronoun, naḥnu, “we”" }
+      ]
+    },
+    {
+      "arabic": "ضَرَبَ زَيْدٌ غُلَامَهُ",
+      "text": "Zayd hit his servant.",
+      "source": "al-Kāfiya",
+      "irab": [
+        { "word": "ضَرَبَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "غُلَامَهُ", "role": "direct object, in naṣb with fatḥa, muḍāf; the hāʾ is an attached pronoun, in the place of jarr, and goes back to Zayd" }
+      ]
+    },
+    {
+      "arabic": "اعْرِفْ بِنَا فَإِنَّنَا نِلْنَا الْمِنَحَ",
+      "text": "Know us, for we have won the gifts: one pronoun, nā, in three places.",
+      "source": "al-Alfiyya",
+      "irab": [
+        { "word": "اعْرِفْ", "role": "command, fixed on sukūn; its doer is hidden: “you”" },
+        { "word": "بِنَا", "role": "bi- and the pronoun nā, in the place of jarr; attached to the command" },
+        { "word": "فَإِنَّنَا", "role": "the fāʾ, inna, and nā, its noun, in the place of naṣb" },
+        { "word": "نِلْنَا", "role": "past verb, fixed on sukūn; nā is its doer, in the place of rafʿ; the sentence is the predicate of inna" },
+        { "word": "الْمِنَحَ", "role": "direct object, in naṣb with fatḥa" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "ism-ishara",
+      "text": "Both point, but the pronoun points in the mind and the demonstrative with the hand or the eye. The kāf shows how close they look: in أَكْرَمَكَ (akramaka) it is a pronoun, “you”; in ذَاكَ (dhāka), “that”, it is a particle that tells to whom one speaks."
+    },
+    {
+      "slug": "imad",
+      "text": "In زَيْدٌ هُوَ الْقَائِمُ (Zaydun huwa al-qāʾimu), “Zayd is the one standing”, huwa has only the form of a pronoun. It only keeps the predicate from being heard as an adjective, and for al-Khalīl it has no place in the iʿrāb."
+    }
+  ],
+  "passages": [
+    { "book": "qatr", "lesson": 12, "text": 1 },
+    { "book": "kafiya", "lesson": 120, "text": 0 },
+    { "book": "kafiya", "lesson": 121, "text": 0 },
+    { "book": "alfiyya", "lesson": 21, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "nahwmir", "lesson": 8 },
+    { "book": "ajurrumiyya", "lesson": 25 },
+    { "book": "marah", "lesson": 10 },
+    { "book": "hidaya", "lesson": 30 },
+    { "book": "qatr", "lesson": 12 },
+    { "book": "kafiya", "lesson": 120 },
+    { "book": "kafiya", "lesson": 121 },
+    { "book": "alfiyya", "lesson": 20 }
+  ],
+  "quiz": ["nahwmir-8-5", "ajurrumiyya-25-5", "nahwmir-8-7", "qatr-12-6", "kafiya-120-5"],
+  "related": ["damir-mustatir", "marifa-nakira", "imad", "nun-al-wiqaya", "bina", "fail"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+}

@@ -1,39 +1,112 @@
 {
   "slug": "mutawaa",
   "name": "Compliance (muṭāwaʿa)",
-  "arabic": "المُطَاوَعَةُ",
+  "arabic": "الْمُطَاوَعَةُ",
   "transliteration": "al-muṭāwaʿa",
-  "alsoKnownAs": [
-    "mutawaa",
-    "muṭāwaʿa",
-    "compliance",
-    "reflexive-passive"
-  ],
+  "alsoKnownAs": ["mutawaa", "muṭāwaʿa", "mutawaah", "mutawi", "muṭāwiʿ", "compliance", "reflexive-passive", "quasi-passive", "resultative", "infaʿala", "tāʾ al-muṭāwaʿa"],
   "category": "verb",
-  "definition": "The meaning of a pattern that shows the object of another verb yielding to it: 'I broke it, and it broke'. Several augmented patterns have it, infaʿala and tafaʿʿala above all.",
+  "definition": "The sense of a verb that says a thing took on the effect of an act: kasartuhu fa-nkasara, “I broke it, and it broke”.",
+  "facts": {
+    "english": "Quasi-passive, resultative",
+    "asks": "What came of the act?"
+  },
   "body": [
-    "Kasara, 'he broke', has the compliant inkasara, 'it broke'; kassara, 'he shattered', has takassara, 'it shattered'; daḥraja, 'he rolled it', has tadaḥraja, 'it rolled'. The compliant verb is intransitive, since its subject is what the first verb acted on. Al-ʿIzzī and al-Maqṣūd list muṭāwaʿa among the meanings of the augmented patterns."
+    "كَسَرْتُهُ فَانْكَسَرَ (kasartuhu fa-nkasara) is “I broke it, and it broke”. The first verb acts. The second answers it: the thing received the act. This second verb is called muṭāwiʿ, “complying”, and what it expresses is the muṭāwaʿa. Bināʾ al-afʿāl defines it as the effect of a transitive verb coming about in the thing it was done to.",
+    "The roles change on the way. In كَسَرْتُ الزُّجَاجَ (kasartu al-zujāja), “I broke the glass”, the glass is the object. When one says that it broke, inkasara, the glass is the doer, in rafʿ. No object is left. In general the complying verb has one object fewer than the verb it answers. So after a verb with two it keeps one: فَهَّمْتُ زَيْدًا الْمَسْأَلَةَ فَفَهِمَهَا (fahhamtu Zaydan al-masʾalata fa-fahimahā), “I made Zayd understand the question, and he understood it”.",
+    "For the pattern infaʿala this is the only meaning, and al-Shāfiya sets it a limit. It is for acts of the limbs that leave a mark, such as breaking or cutting. For an act of the mind one uses another pattern: عَلَّمَ (ʿallama), “he taught”, is answered by تَعَلَّمَ (taʿallama), “he learnt”. That is why some call انْعَدَمَ (inʿadama), “it ceased to exist”, a mistake: to lack a thing does nothing to it."
+  ],
+  "recognise": [
+    "Look for two verbs of one root joined by fa-. The first acts on something, the second says that it worked.",
+    "Often only the second is there. Then ask what happened to its doer: the glass broke, the stone rolled.",
+    "Look at the pattern: a hamza and nūn in front, a tāʾ after the first letter, or a tāʾ in front.",
+    "See that it has no object where the first verb would have one."
+  ],
+  "kinds": [
+    {
+      "name": "Infaʿala answers faʿala",
+      "arabic": "فَعَلَ ← انْفَعَلَ",
+      "text": "Only for acts of the limbs: “I broke it, and it broke”.",
+      "example": "كَسَرْتُهُ فَانْكَسَرَ"
+    },
+    {
+      "name": "Iftaʿala answers faʿala",
+      "arabic": "فَعَلَ ← افْتَعَلَ",
+      "text": "For any act, of the hand or of the heart: “I grieved him, and he was grieved”. The pattern has other meanings too.",
+      "example": "غَمَمْتُهُ فَاغْتَمَّ"
+    },
+    {
+      "name": "Tafaʿʿala answers faʿʿala",
+      "arabic": "فَعَّلَ ← تَفَعَّلَ",
+      "text": "“I broke it in pieces, and it broke in pieces.”",
+      "example": "كَسَّرْتُهُ فَتَكَسَّرَ"
+    },
+    {
+      "name": "Tafāʿala answers fāʿala",
+      "arabic": "فَاعَلَ ← تَفَاعَلَ",
+      "text": "“I put him at a distance, and he moved away.” Mostly this pattern means an act that several share.",
+      "example": "بَاعَدْتُهُ فَتَبَاعَدَ"
+    },
+    {
+      "name": "Tafaʿlala answers faʿlala",
+      "arabic": "فَعْلَلَ ← تَفَعْلَلَ",
+      "text": "The same for the verb of four root letters: “I rolled the stone, and the stone rolled”.",
+      "example": "دَحْرَجْتُ الْحَجَرَ فَتَدَحْرَجَ ذَلِكَ الْحَجَرُ"
+    }
   ],
   "examples": [
     {
-      "arabic": "كَسَرَ – اِنْكَسَرَ",
-      "text": "kasara, inkasara: he broke it, and it broke (infaʿala)."
+      "arabic": "كَسَرْتُ الزُّجَاجَ فَانْكَسَرَ ذَلِكَ الزُّجَاجُ",
+      "text": "I broke the glass, and the glass broke.",
+      "source": "Bināʾ al-afʿāl",
+      "irab": [
+        { "word": "كَسَرْتُ", "role": "root k-s-r, pattern faʿala; past verb, fixed on sukūn; the tāʾ is its doer" },
+        { "word": "الزُّجَاجَ", "role": "its object, in naṣb with fatḥa" },
+        { "word": "فَانْكَسَرَ", "role": "the fāʾ joins; the same root on infaʿala; past verb, fixed on fatḥa" },
+        { "word": "ذَلِكَ", "role": "demonstrative, its doer, in the place of rafʿ" },
+        { "word": "الزُّجَاجُ", "role": "the noun pointed at; it follows dhālika and is in rafʿ with ḍamma" }
+      ]
     },
     {
-      "arabic": "كَسَّرَ – تَكَسَّرَ",
-      "text": "kassara, takassara: he shattered it, and it shattered (tafaʿʿala)."
+      "arabic": "كَسَّرْتُهُ فَتَكَسَّرَ",
+      "text": "I broke it in pieces, and it broke in pieces.",
+      "source": "al-Shāfiya",
+      "irab": [
+        { "word": "كَسَّرْتُهُ", "role": "root k-s-r on faʿʿala; past verb, fixed on sukūn; the tāʾ is its doer, the hāʾ its object" },
+        { "word": "فَتَكَسَّرَ", "role": "the fāʾ joins; the same root on tafaʿʿala; past verb, fixed on fatḥa; its doer is a hidden “it”" }
+      ]
     },
     {
-      "arabic": "دَحْرَجَ – تَدَحْرَجَ",
-      "text": "daḥraja, tadaḥraja: the four-letter verb and its compliant."
+      "arabic": "إِذَا السَّمَاءُ انْشَقَّتْ",
+      "text": "When the sky splits.",
+      "source": "al-Inshiqāq 84:1",
+      "irab": [
+        { "word": "إِذَا", "role": "“when”, a noun of time for the future" },
+        { "word": "السَّمَاءُ", "role": "in rafʿ with ḍamma: the doer of a verb that is left out and explained by the next one, as the Basrans say" },
+        { "word": "انْشَقَّتْ", "role": "root sh-q-q on infaʿala: the sky takes on the splitting; past verb, the tāʾ marks the feminine, its doer is a hidden “she”" }
+      ]
     }
   ],
-  "related": [
-    "mazid",
-    "lazim-mutaaddi",
-    "rubai"
+  "compare": [
+    {
+      "slug": "majhul",
+      "text": "ضُرِبَ زَيْدٌ (ḍuriba Zaydun), “Zayd was struck”, is passive: the doer has been left out and the object stands in his place. In inkasara no one is left out. The thing itself is the doer of its verb. The form differs too: the passive changes vowels, the complying verb adds letters."
+    }
   ],
-  "books": [
-    "izzi"
-  ]
+  "passages": [
+    { "book": "bina", "lesson": 5, "text": 1 },
+    { "book": "bina", "lesson": 10, "text": 0 },
+    { "book": "shafiya", "lesson": 27, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "bina", "lesson": 5 },
+    { "book": "bina", "lesson": 10 },
+    { "book": "lamiyya", "lesson": 9 },
+    { "book": "shafiya", "lesson": 26 },
+    { "book": "shafiya", "lesson": 27 },
+    { "book": "alfiyya", "lesson": 79 },
+    { "book": "alfiyya", "lesson": 251 }
+  ],
+  "quiz": ["bina-5-1", "bina-5-4", "bina-10-1", "shafiya-27-5", "shafiya-27-6"],
+  "related": ["mazid", "lazim-mutaaddi", "majhul", "rubai", "fail", "maful-bih"],
+  "books": ["shafiya", "alfiyya"]
 }

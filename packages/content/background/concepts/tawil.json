@@ -6,20 +6,169 @@
   "alsoKnownAs": [
     "tawil",
     "taʾwīl",
+    "ta'wil",
+    "taweel",
     "muawwal",
-    "interpretation"
+    "muʾawwal",
+    "mutaawwal",
+    "mutaʾawwal",
+    "interpretation",
+    "reinterpretation"
   ],
   "category": "jargon",
-  "definition": "Reading a usage that seems to break a rule in a way that brings it back under the rule: by supplying a hidden word, by another iʿrāb, or by another sense.",
+  "definition": "Reading a phrase that seems to break a rule so that it keeps it: a word is supplied, or it is parsed or understood in another way.",
+  "facts": {
+    "english": "Reinterpretation, explaining away",
+    "asks": "How does this agree with the rule?"
+  },
   "body": [
-    "When a verse or a saying goes against a rule, the grammarian has three answers: call it shādhdh, call it a licence of verse (ḍarūra), or interpret it (taʾwīl). The Basrans used taʾwīl much more than the Kufans, who would rather make a new rule from the usage; in al-Inṣāf most of Ibn al-Anbārī's answers for Basra are taʾwīls of the Kufans' evidence. The commentaries mark it with 'it is to be interpreted as…' (muʾawwal bi-…) or 'on the assumption of…' (ʿalā taqdīr…)."
+    "A ḥāl must be indefinite, says al-Kāfiya, and then it quotes مَرَرْتُ بِهِ وَحْدَهُ (marartu bihi waḥdahu), “I passed by him alone”. Waḥdahu is a ḥāl and has a pronoun joined to it, so it is definite. One word answers: mutaʾawwal, “interpreted”. Take it as munfaridan, “being alone”, which is indefinite, and the rule stands. That is taʾwīl.",
+    "When a saying goes against a rule, the grammarian has three ways out: to call it irregular (shādhdh), to call it a licence of verse (ḍarūra), or to read it so that it agrees after all. The Basrans use the third way much more than the Kufans, for a rule that rests on a reason is not given up for a handful of phrases. The Kufans more often take the phrase as it stands. For them مَسْجِدُ الْجَامِعِ (masjidu al-jāmiʿi) is simply “the gathering mosque”; the Basrans read “the mosque of the gathering time”, since no noun is annexed to its own adjective.",
+    "A taʾwīl must make sense, and it can be judged. That kind of reading, says Jāmī, does not easily fit جَانِبُ الْغَرْبِيِّ (jānibu al-gharbiyyi), “the western side”: it is the side itself that is western, not a place whose side it is. Where the wording itself supports a reading, he says so. Of three readings that explain away a verse (Sabaʾ 34:28) he says that all of it is “strained and forced”."
   ],
-  "examples": [],
+  "recognise": [
+    "Mutaʾawwal, muʾawwal bi-, ʿalā taqdīri (“on the supposition of”): the plain sense is being left, and another reading follows.",
+    "Find the rule that the phrase seems to break. It mostly stands just above.",
+    "Look after ay, “that is”, or after bi-: there is the new reading. Put it into the sentence and see whether the sense stays.",
+    "Fī taʾwīl al-mufrad, “counting as a single noun”, is milder: a whole clause stands where a noun could stand, and no rule is in danger."
+  ],
+  "kinds": [
+    {
+      "name": "A word is supplied",
+      "text": "“The mosque of the gathering time”: the adjective now describes “time”.",
+      "example": "مَسْجِدُ الْوَقْتِ الْجَامِعِ"
+    },
+    {
+      "name": "Another parsing",
+      "text": "In “he sent them jostling” the definite al-ʿirāka is not the ḥāl itself but the maṣdar of a verb left out.",
+      "example": "تَعْتَرِكُ الْعِرَاكَ"
+    },
+    {
+      "name": "Another sense",
+      "text": "The name of a famous judge is taken for his quality: “no true judge for it”.",
+      "example": "وَلَا فَيْصَلَ لَهَا"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "مَرَرْتُ بِهِ وَحْدَهُ",
+      "text": "I passed by him alone.",
+      "source": "al-Kāfiya",
+      "irab": [
+        {
+          "word": "مَرَرْتُ",
+          "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ"
+        },
+        {
+          "word": "بِهِ",
+          "role": "the bāʾ gives jarr; the pronoun is in the place of jarr"
+        },
+        {
+          "word": "وَحْدَهُ",
+          "role": "ḥāl, in naṣb with fatḥa and muḍāf to the pronoun; read as munfaridan, “being alone”"
+        }
+      ]
+    },
+    {
+      "arabic": "اللَّيْلَةَ الْهِلَالُ",
+      "text": "Tonight is the new moon. A time is not given as the predicate of a thing, only of an event. So this is interpreted: the rising of the new moon is tonight.",
+      "source": "Qaṭr al-nadā",
+      "irab": [
+        {
+          "word": "اللَّيْلَةَ",
+          "role": "adverb of time, in naṣb with fatḥa; it is the predicate, put first"
+        },
+        {
+          "word": "الْهِلَالُ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma, for “the rising of the new moon”"
+        }
+      ]
+    },
+    {
+      "arabic": "وَأَمَّا قَوْلُهُمْ: قَدْ كَانَ مِنْ مَطَرٍ، وَشِبْهُهُ، فَمُتَأَوَّلٌ",
+      "text": "“As for their saying ‘there has been some rain’, and the like, it is interpreted.” An additional min needs a denial or a question. Here there is none, so it is read as “some rain”. The Kufans see an additional min and leave it at that.",
+      "source": "Hidāyat al-naḥw"
+    },
+    {
+      "arabic": "قَضِيَّةٌ وَلَا أَبَا حَسَنٍ لَهَا",
+      "text": "A case, and no Abū Ḥasan for it! Lā that denies a whole kind does not govern a name, and Abū Ḥasan is ʿAlī. So the name is read as “no one like Abū Ḥasan”.",
+      "source": "al-Kāfiya"
+    }
+  ],
+  "compare": [
+    {
+      "slug": "taqdir",
+      "text": "Taqdīr supplies what is not heard, also where no rule is in danger, such as the hidden doer of a verb. Taʾwīl answers a phrase that seems to break a rule, and supplying a word is only one of its means."
+    },
+    {
+      "slug": "shadhdh",
+      "text": "To call a form shādhdh is to grant that it breaks the rule, and to set it apart. Taʾwīl denies that the rule is broken."
+    }
+  ],
+  "passages": [
+    {
+      "book": "kafiya",
+      "lesson": 71,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 100,
+      "text": 0
+    },
+    {
+      "book": "jami",
+      "lesson": 100,
+      "text": 2
+    },
+    {
+      "book": "jami",
+      "lesson": 111,
+      "text": 2
+    }
+  ],
+  "lessons": [
+    {
+      "book": "hidaya",
+      "lesson": 57
+    },
+    {
+      "book": "qatr",
+      "lesson": 17
+    },
+    {
+      "book": "kafiya",
+      "lesson": 71
+    },
+    {
+      "book": "kafiya",
+      "lesson": 100
+    },
+    {
+      "book": "jami",
+      "lesson": 100
+    },
+    {
+      "book": "jami",
+      "lesson": 111
+    }
+  ],
+  "quiz": [
+    "qatr-17-2",
+    "kafiya-71-3",
+    "kafiya-71-4",
+    "kafiya-100-7"
+  ],
   "related": [
     "taqdir",
     "shadhdh",
     "darura",
-    "qiyas"
+    "qiyas",
+    "masdar-muawwal",
+    "basriyyun-kufiyyun"
   ],
-  "books": []
+  "books": [
+    "kafiya",
+    "qatr"
+  ]
 }

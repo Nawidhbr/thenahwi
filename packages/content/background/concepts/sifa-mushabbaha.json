@@ -1,31 +1,128 @@
 {
   "slug": "sifa-mushabbaha",
-  "name": "The adjective like the participle (al-ṣifa al-mushabbaha)",
-  "arabic": "الصِّفَةُ المُشَبَّهَةُ",
+  "name": "The resembling adjective (ṣifa mushabbaha)",
+  "arabic": "الصِّفَةُ الْمُشَبَّهَةُ",
   "transliteration": "al-ṣifa al-mushabbaha",
-  "alsoKnownAs": [
-    "sifa mushabbaha",
-    "ṣifa mushabbaha",
-    "assimilated adjective"
-  ],
+  "alsoKnownAs": ["sifa mushabbaha", "sifah mushabbahah", "ṣifa mushabbaha", "assimilated adjective", "adjective resembling the participle", "al-sifa al-mushabbaha", "stative adjective"],
   "category": "derived",
-  "definition": "An adjective made from an intransitive verb that names a lasting quality, such as ḥasan, 'handsome', from ḥasuna: 'likened' to the active participle because it governs as it does.",
+  "definition": "An adjective for a lasting quality, made from a verb without an object: ḥasan, “handsome”. It governs like the active participle.",
+  "facts": {
+    "english": "Assimilated adjective",
+    "asks": "What is he like?"
+  },
   "body": [
-    "Where the active participle (ḍārib) names someone doing something at a time, the ṣifa mushabbaha names a quality that lasts. It is mostly made from verbs of the bāb of karuma and samiʿa, on patterns that are learnt by hearing: ḥasan, karīm, ṣaʿb and many more. In naḥw it governs a noun after it in three ways (ḥasanu al-wajhi, ḥasanun wajhuhu, ḥasanun wajhan), which the Alfiyya treats in its own chapter."
+    "حَسَنٌ (ḥasanun), “handsome”, comes from حَسُنَ (ḥasuna), “he was handsome”. It does not say that beauty came to him at some moment, only that it is his. An adjective like this, for a quality that lasts, is a ṣifa mushabbaha. Its full name is “the adjective made to resemble the ism al-fāʿil”: like the active participle it has a masculine and a feminine, a dual and a plural, and by that likeness it can govern.",
+    "It is made from an intransitive verb, one that passes on to no object. Its form follows no fixed rule. Which pattern a verb has is learnt by hearing, though some patterns go with a kind of meaning, as afʿal with colours.",
+    "It leans on something before it, as the participle does, but needs no condition of time: what lasts is not tied to a time. The noun after it can have each of the three cases. In rafʿ it is its doer: زَيْدٌ حَسَنٌ وَجْهُهُ (Zaydun ḥasanun wajhuhu), “Zayd, his face is handsome”. In naṣb: حَسَنٌ وَجْهًا (ḥasanun wajhan), “handsome as to face”, a tamyīz. In jarr, by an iḍāfa: حَسَنُ الْوَجْهِ (ḥasanu al-wajhi), “handsome of face”.",
+    "That last use is its mark. The face is what is handsome, so it is the doer in meaning, and yet it is in jarr. With a participle this cannot be done: “Zayd's father strikes” is not Zaydun ḍāribu al-abi. The noun it governs never comes before it, and must belong to the one described."
+  ],
+  "recognise": [
+    "An adjective from a verb of three letters that is not on the pattern فَاعِلٌ (fāʿil): ḥasan, ṣaʿb, karīm, ʿaṭshān.",
+    "Ask what it tells. If it is a lasting quality, it is a ṣifa mushabbaha; if it is an act that comes and passes, a participle.",
+    "Look at the verb: it has no object, as ḥasuna, “he was handsome”.",
+    "Try an iḍāfa to the thing that has the quality: “handsome of face”. If that is good Arabic, it is a ṣifa mushabbaha."
+  ],
+  "kinds": [
+    {
+      "name": "faʿal",
+      "arabic": "فَعَلٌ",
+      "text": "“Handsome”, from ḥasuna; also baṭal, “brave”.",
+      "example": "حَسَنٌ"
+    },
+    {
+      "name": "faʿl",
+      "arabic": "فَعْلٌ",
+      "text": "“Hard, difficult”, from ṣaʿuba. Common for verbs on faʿula.",
+      "example": "صَعْبٌ"
+    },
+    {
+      "name": "faʿīl",
+      "arabic": "فَعِيلٌ",
+      "text": "“Noble, generous”, from karuma: the usual form for verbs on faʿula.",
+      "example": "كَرِيمٌ"
+    },
+    {
+      "name": "faʿil",
+      "arabic": "فَعِلٌ",
+      "text": "“Glad”, from fariḥa: for states of mind, from verbs on faʿila.",
+      "example": "فَرِحٌ"
+    },
+    {
+      "name": "afʿal",
+      "arabic": "أَفْعَلُ",
+      "text": "“Black”: for colours and what is seen in the build. The feminine is faʿlāʾ.",
+      "example": "أَسْوَدُ"
+    },
+    {
+      "name": "faʿlān",
+      "arabic": "فَعْلَانُ",
+      "text": "“Thirsty”: for being full or empty. The feminine is faʿlā.",
+      "example": "عَطْشَانُ"
+    }
   ],
   "examples": [
     {
-      "arabic": "حَسُنَ – حَسَنٌ",
-      "text": "ḥasuna, 'to be handsome', and the adjective ḥasan."
+      "arabic": "حَسَنٌ",
+      "text": "Handsome, good.",
+      "source": "al-Kāfiya",
+      "irab": [
+        { "word": "حَسَنٌ", "role": "root ḥ-s-n, from ḥasuna, “he was handsome”; pattern faʿal, known by hearing" }
+      ]
+    },
+    {
+      "arabic": "زَيْدٌ حَسَنٌ وَجْهُهُ",
+      "text": "Zayd, his face is handsome.",
+      "source": "Iẓhār al-asrār",
+      "irab": [
+        { "word": "زَيْدٌ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma" },
+        { "word": "حَسَنٌ", "role": "ṣifa mushabbaha: the predicate (khabar), in rafʿ with ḍamma" },
+        { "word": "وَجْهُهُ", "role": "doer of ḥasan, in rafʿ with ḍamma; the hu ties it to Zayd" }
+      ]
+    },
+    {
+      "arabic": "مَرَرْتُ بِرَجُلٍ حَسَنِ الْوَجْهِ",
+      "text": "I passed by a man handsome of face.",
+      "source": "al-Kāfiya",
+      "irab": [
+        { "word": "مَرَرْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer" },
+        { "word": "بِرَجُلٍ", "role": "particle of jarr and its noun, in jarr with kasra" },
+        { "word": "حَسَنِ", "role": "ṣifa mushabbaha: naʿt of rajul, in jarr with kasra, and muḍāf; still indefinite" },
+        { "word": "الْوَجْهِ", "role": "muḍāf ilayhi, in jarr with kasra: the doer in meaning" }
+      ]
+    },
+    {
+      "arabic": "فَصَبْرٌ جَمِيلٌ",
+      "text": "So a beautiful patience! Jamīl, “beautiful”, is on فَعِيلٌ (faʿīl), from jamula.",
+      "source": "Yūsuf 12:18"
     }
   ],
-  "related": [
-    "ism-fail",
-    "ism-tafdil",
-    "abwab"
+  "compare": [
+    {
+      "slug": "ism-fail",
+      "text": "The participle tells of something that happens, the ṣifa of something that stays. From ḥasuna one can make both: ḥasan is “handsome”; ḥāsin, on fāʿil, is said of a beauty that will come tomorrow."
+    },
+    {
+      "slug": "ism-tafdil",
+      "text": "Both may be on afʿal. أَسْوَدُ (aswadu), “black”, gives a quality to one alone; أَكْبَرُ (akbaru), “greater”, compares. Colours have no afʿal of comparison, just because their adjective already has that form."
+    }
   ],
-  "books": [
-    "alfiyya",
-    "kafiya"
-  ]
+  "passages": [
+    { "book": "hidaya", "lesson": 45, "text": 0 },
+    { "book": "izhar", "lesson": 19, "text": 0 },
+    { "book": "kafiya", "lesson": 172, "text": 0 },
+    { "book": "alfiyya", "lesson": 131, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "nahwmir", "lesson": 31 },
+    { "book": "marah", "lesson": 24 },
+    { "book": "hidaya", "lesson": 45 },
+    { "book": "qatr", "lesson": 40 },
+    { "book": "kafiya", "lesson": 172 },
+    { "book": "shafiya", "lesson": 39 },
+    { "book": "jami", "lesson": 170 },
+    { "book": "alfiyya", "lesson": 131 }
+  ],
+  "quiz": ["marah-24-1", "hidaya-45-1", "kafiya-172-4", "hidaya-45-3", "qatr-40-4"],
+  "related": ["ism-fail", "ism-tafdil", "sighat-mubalagha", "naat", "lazim-mutaaddi", "abwab"],
+  "books": ["shafiya", "qatr", "kafiya", "alfiyya"]
 }

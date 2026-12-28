@@ -1,0 +1,108 @@
+{
+  "slug": "jazm",
+  "name": "The jussive (jazm)",
+  "arabic": "الْجَزْمُ",
+  "transliteration": "al-jazm",
+  "alsoKnownAs": ["jazm", "jazim", "majzum", "majzoom", "majzūm", "jussive", "jussive mood", "apocopate", "sukun"],
+  "category": "irab",
+  "definition": "The mood of a present verb after lam, “did not”, or in “do not!” and “if”. The verb loses its ending: lam yaḍrib, “he did not strike”.",
+  "facts": {
+    "english": "Jussive",
+    "state": "Of present verbs only"
+  },
+  "body": [
+    "يَضْرِبُ (yaḍribu), “he strikes”, ends in -u. After لَمْ (lam), “did not”, that vowel goes: لَمْ يَضْرِبْ (lam yaḍrib), “he did not strike”. The state is called jazm, and a verb in it is majzūm. Only the present verb (muḍāriʿ) has it. Nouns never do, just as verbs never have jarr.",
+    "Jazm is a loss, and what is lost depends on the end of the verb: a vowel, a weak letter, or a nūn. The books count this in two ways. Al-Ājurrūmiyya has two signs, the sukūn and the dropping. Al-Birgivī has three, all of them droppings, and for him the sukūn of lam yaḍrib is “the dropping of the vowel”.",
+    "Four words give jazm to one verb: lam, lammā (“not yet”), the li- of command (“let him”) and the lā of “do not”. The words of condition, such as إِنْ (in, “if”) and مَنْ (man, “whoever”), give it to two: إِنْ تَضْرِبْ أَضْرِبْ (in taḍrib aḍrib), “if you strike, I strike”. A verb that answers a command is in jazm too, by an “if” that is understood: زُرْنِي أُكْرِمْكَ (zurnī ukrimka), “visit me, and I will honour you”.",
+    "On the imperative the schools differ. Iḍrib, “strike!”, is in jazm for the Kufans, and al-Ājurrūmiyya says so. For the Basrans its sukūn is a fixed ending."
+  ],
+  "recognise": [
+    "Look before the verb for lam, lammā, li-, lā or a word of condition.",
+    "With lā, ask what it does. لَا تَكْتُبْ (lā taktub), “do not write”, asks and gives jazm; لَا تَكْتُبُ (lā taktubu), “you do not write”, only tells and leaves the rafʿ.",
+    "Look at the end: no vowel, a short vowel where a long one belongs, or no nūn.",
+    "After a word of condition look for the second verb, the answer. It is in jazm as well."
+  ],
+  "kinds": [
+    {
+      "name": "The sukūn",
+      "arabic": "السُّكُونُ",
+      "text": "In a verb whose last letter is sound: its vowel goes.",
+      "example": "لَمْ يَضْرِبْ"
+    },
+    {
+      "name": "The dropping of the weak letter",
+      "arabic": "حَذْفُ الْآخِرِ",
+      "text": "In a verb that ends in wāw, yāʾ or alif: yaghzū, “he raids”, loses its wāw.",
+      "example": "لَمْ يَغْزُ"
+    },
+    {
+      "name": "The dropping of the nūn",
+      "arabic": "حَذْفُ النُّونِ",
+      "text": "In the five verbs: yaḍribūna loses its nūn.",
+      "example": "لَمْ يَضْرِبُوا"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "text": "He did not beget and was not begotten.",
+      "source": "al-Ikhlāṣ 112:3",
+      "irab": [
+        { "word": "لَمْ", "role": "particle that denies the past and gives jazm" },
+        { "word": "يَلِدْ", "role": "muḍāriʿ in jazm with sukūn; its doer is hidden: “He”" },
+        { "word": "وَلَمْ", "role": "the wāw joins; lam again" },
+        { "word": "يُولَدْ", "role": "muḍāriʿ in the passive, in jazm with sukūn; the deputy of its doer is hidden: “He”" }
+      ]
+    },
+    {
+      "arabic": "وَلَمْ يَخْشَ إِلَّا اللَّهَ",
+      "text": "And he has feared none but God.",
+      "source": "al-Tawba 9:18",
+      "irab": [
+        { "word": "وَلَمْ", "role": "the wāw joins; lam gives jazm" },
+        { "word": "يَخْشَ", "role": "muḍāriʿ in jazm, its sign the dropping of the alif of yakhshā; its doer is hidden: “he”" },
+        { "word": "إِلَّا", "role": "“but”, here without effect on the ending" },
+        { "word": "اللَّهَ", "role": "direct object, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "إِنْ تُكْرِمْنِي أُكْرِمْكَ",
+      "text": "If you honour me, I honour you.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "إِنْ", "role": "“if”: gives jazm to two verbs" },
+        { "word": "تُكْرِمْنِي", "role": "the condition, in jazm with sukūn; the yāʾ is its object, in the place of naṣb" },
+        { "word": "أُكْرِمْكَ", "role": "the answer, in jazm with sukūn; the kāf is its object, in the place of naṣb" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "nasb",
+      "text": "One letter apart: lam looks back and gives jazm, lan looks ahead and gives naṣb. لَمْ يَضْرِبْ (lam yaḍrib) is “he did not strike”; لَنْ يَضْرِبَ (lan yaḍriba) is “he will not strike”."
+    },
+    {
+      "slug": "jarr",
+      "text": "A verb that ends in -i is not in jarr. In أَسْلِمْ تَدْخُلِ الْجَنَّةَ (aslim tadkhuli al-jannata), “accept Islam and you will enter Paradise”, the second verb is in jazm as the answer to a command; the kasra only joins it to the next word."
+    }
+  ],
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 6, "text": 2 },
+    { "book": "ajurrumiyya", "lesson": 11, "text": 0 },
+    { "book": "qatr", "lesson": 10, "text": 1 },
+    { "book": "alfiyya", "lesson": 194, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 6 },
+    { "book": "ajurrumiyya", "lesson": 11 },
+    { "book": "hidaya", "lesson": 50 },
+    { "book": "qatr", "lesson": 10 },
+    { "book": "qatr", "lesson": 11 },
+    { "book": "kafiya", "lesson": 191 },
+    { "book": "kafiya", "lesson": 194 },
+    { "book": "alfiyya", "lesson": 194 }
+  ],
+  "quiz": ["ajurrumiyya-6-3", "ajurrumiyya-11-1", "ajurrumiyya-6-4", "qatr-7-3", "hidaya-50-5"],
+  "related": ["nawasib-jawazim", "shart", "mudari", "afal-khamsa", "nasb", "lam-anwauha"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+}

@@ -3,35 +3,110 @@
   "name": "Supplying what is understood (taqdīr)",
   "arabic": "التَّقْدِيرُ",
   "transliteration": "al-taqdīr",
-  "alsoKnownAs": [
-    "taqdir",
-    "taqdīr",
-    "muqaddar",
-    "muqaddara",
-    "irab taqdiri",
-    "iʿrāb taqdīrī",
-    "assumed"
-  ],
+  "alsoKnownAs": ["taqdir", "taqdeer", "taqdīr", "muqaddar", "muqaddara", "taqdiruhu", "underlying form", "assumed", "implied"],
   "category": "jargon",
-  "definition": "Assuming a word, a vowel or a governor that is not pronounced but is needed to explain the iʿrāb: the vowel 'assumed' on a word ending in alif, the hidden subject of a verb, the governor of an adverbial phrase.",
+  "definition": "Assuming what is not said but is needed: the vowel that al-fatā cannot carry, the “you” in iḍrib, “strike!”, or a word that is left out.",
+  "facts": {
+    "english": "Assumption, underlying form",
+    "asks": "What is meant here but not said?",
+    "opposite": "lafẓ, what is said"
+  },
   "body": [
-    "Taqdīr works at two levels. On the ending of a word it gives the assumed iʿrāb (iʿrāb taqdīrī): in jāʾa al-fatā the ḍamma cannot be pronounced on the final alif and is said to be muqaddara. In the sentence it supplies what is understood: in zaydun fī al-dāri the phrase fī al-dāri hangs on an unspoken word such as 'is settled' (kāʾinun or istaqarra), and a verb has a hidden pronoun as its subject when none is expressed.",
-    "The commentaries are full of it ('its taqdīr is…', 'by the taqdīr of…'), and its overuse was one of Ibn Maḍāʾ's charges against the grammarians."
+    "Taqdīr is the grammarian's way of naming what a sentence contains without saying it. It begins at the end of the word. In جَاءَ الْفَتَى (jāʾa al-fatā), “the young man came”, the doer should end in a ḍamma, but an alif cannot carry one. So the ḍamma is there by taqdīr: it is assumed (muqaddar).",
+    "It goes on in the sentence. A verb needs a doer, and in iḍrib, “strike!”, none is heard, so “you” is assumed. In زَيْدٌ فِي الدَّارِ (Zaydun fī al-dāri), “Zayd is in the house”, the phrase must be attached to something. Most grammarians, the Basrans, supply a verb, istaqarra, “is settled”. The Kufans supply a participle, “settled”.",
+    "One may leave out a word only when something points to it: another word, or the situation. To someone who arrives you say خَيْرَ مَقْدَمٍ (khayra maqdamin), “the best of arrivals”. The noun is in naṣb with no governor in sight, and the situation shows which one is meant: “you have arrived”.",
+    "In the commentaries the word means “its underlying form is”. The writer quotes a phrase, says taqdīruhu, and gives it in full. The full form explains the ending or the sense. It is not a better way to say the sentence."
+  ],
+  "recognise": [
+    "Something the rule asks for is missing: a doer, a governor, a vowel, something for a phrase to hang on.",
+    "Ask what the listener understands without being told. That is what is supplied.",
+    "In a commentary look for taqdīruhu, for muqaddar, or for ay, “that is”, before a longer version of the same phrase."
+  ],
+  "kinds": [
+    {
+      "name": "A vowel",
+      "arabic": "الْإِعْرَابُ الْمُقَدَّرُ",
+      "text": "On a last letter that cannot carry it, or finds it heavy: “the young man came”.",
+      "example": "جَاءَ الْفَتَى"
+    },
+    {
+      "name": "A pronoun",
+      "arabic": "الضَّمِيرُ الْمُسْتَتِرُ",
+      "text": "The hidden doer of a verb: “strike!” holds “you”.",
+      "example": "اضْرِبْ"
+    },
+    {
+      "name": "A particle",
+      "arabic": "أَنِ الْمُقَدَّرَةُ",
+      "text": "An unspoken an, “that”, puts the verb in naṣb after the li- of purpose: “Zayd stood up to go”.",
+      "example": "قَامَ زَيْدٌ لِيَذْهَبَ"
+    },
+    {
+      "name": "What a phrase is attached to",
+      "arabic": "الْمُتَعَلَّقُ",
+      "text": "“Is settled”, for a phrase that serves as predicate.",
+      "example": "زَيْدٌ فِي الدَّارِ"
+    }
   ],
   "examples": [
     {
-      "arabic": "جَاءَ الفَتَى",
-      "text": "The young man came: al-fatā is in rafʿ by an assumed ḍamma (muqaddara) on the alif."
+      "arabic": "جَاءَ الْفَتَى",
+      "text": "The young man came.",
+      "irab": [
+        { "word": "جَاءَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "الْفَتَى", "role": "its doer (fāʿil), in rafʿ with a ḍamma assumed on the alif" }
+      ]
     },
     {
       "arabic": "زَيْدٌ فِي الدَّارِ",
-      "text": "Zayd is in the house: the predicate is the phrase fī al-dāri, attached to an understood word ('is settled')."
+      "text": "Zayd is in the house.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "زَيْدٌ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma" },
+        { "word": "فِي الدَّارِ", "role": "particle of jarr and its noun, in jarr with kasra; attached to an assumed “is settled”, and so the predicate (khabar)" }
+      ]
+    },
+    {
+      "arabic": "وَاسْأَلِ الْقَرْيَةَ",
+      "text": "“Ask the town”: that is, the people of the town.",
+      "source": "Yūsuf 12:82",
+      "irab": [
+        { "word": "وَاسْأَلِ", "role": "the wāw joins; imperative, fixed on sukūn: the kasra only joins it to the next word. Its doer is hidden: “you”" },
+        { "word": "الْقَرْيَةَ", "role": "object in the wording, in naṣb with fatḥa; “people of” is assumed before it, and its naṣb has passed to this word" }
+      ]
+    },
+    {
+      "arabic": "غُلَامُ زَيْدٍ، تَقْدِيرُهُ: غُلَامٌ لِزَيْدٍ",
+      "text": "“Zayd's servant: its underlying form is ‘a servant belonging to Zayd’.” This is how the books use the word: the li- explains why Zayd is in jarr.",
+      "source": "Hidāyat al-naḥw"
     }
   ],
-  "related": [
-    "mahall",
-    "irab",
-    "tawil"
+  "compare": [
+    {
+      "slug": "hadhf",
+      "text": "Ḥadhf is the dropping: the speaker leaves a word out. Taqdīr is the answer to it: the grammarian says which word it was. In “Ask the town” the ḥadhf is the missing word “people”; the taqdīr is putting it back."
+    },
+    {
+      "slug": "mahall",
+      "text": "Taqdīr supplies a vowel that belongs on the word. Maḥall supplies nothing: it only says which state another word would have in this place."
+    }
   ],
-  "books": []
+  "passages": [
+    { "book": "kafiya", "lesson": 9, "text": 0 },
+    { "book": "hidaya", "lesson": 14, "text": 0 },
+    { "book": "jami", "lesson": 45, "text": 3 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 3 },
+    { "book": "nahwmir", "lesson": 5 },
+    { "book": "hidaya", "lesson": 14 },
+    { "book": "hidaya", "lesson": 49 },
+    { "book": "izhar", "lesson": 38 },
+    { "book": "qatr", "lesson": 17 },
+    { "book": "jami", "lesson": 45 },
+    { "book": "alfiyya", "lesson": 41 }
+  ],
+  "quiz": ["nahwmir-5-2", "ajurrumiyya-3-5", "hidaya-14-2", "hidaya-24-2"],
+  "related": ["irab-taqdiri", "hadhf", "damir-mustatir", "mutaalliq", "mahall", "tawil"],
+  "books": ["qatr", "kafiya", "alfiyya"]
 }

@@ -1,39 +1,107 @@
 {
   "slug": "jumla-filiyya",
-  "name": "The verbal sentence",
-  "arabic": "الجُمْلَةُ الفِعْلِيَّةُ",
+  "term": "jumla-filiyya",
+  "name": "The verbal sentence (jumla fiʿliyya)",
+  "arabic": "الْجُمْلَةُ الْفِعْلِيَّةُ",
   "transliteration": "al-jumla al-fiʿliyya",
-  "alsoKnownAs": [
-    "jumla filiyya",
-    "verbal sentence"
-  ],
+  "alsoKnownAs": ["jumla filiyya", "jumlah fi'liyyah", "jumla fi'liyya", "al-jumla al-fiʿliyya", "verbal sentence", "verb-subject-object", "VSO sentence"],
   "category": "sentence",
-  "definition": "A sentence that begins with a verb. At its simplest it is a verb and its doer (fāʿil).",
+  "definition": "A sentence that begins with a verb, such as qāma Zaydun, “Zayd stood”: a verb and its doer (fāʿil), and an object if the verb takes one.",
+  "facts": {
+    "english": "Verbal sentence, verb first",
+    "state": "The doer in rafʿ, objects in naṣb",
+    "opposite": "jumla ismiyya, the nominal sentence"
+  },
   "body": [
-    "قَامَ زَيْدٌ (Zayd stood), كَتَبَ الطَّالِبُ الدَّرْسَ (the student wrote the lesson). The verb comes first, then the doer, then, for a verb that takes one, the object.",
-    "When the doer is a noun after the verb, the verb stays singular in the usage the books follow: قَامَ الرِّجَالُ (the men stood)."
+    "قَامَ زَيْدٌ (qāma Zaydun), “Zayd stood”, is a verb and a noun, and nothing is missing. The verb is what is said, and the noun after it, its doer (fāʿil), is the one it is said of. A verb that reaches further has an object as well: كَتَبَ زَيْدٌ الدَّرْسَ (kataba Zaydun al-darsa), “Zayd wrote the lesson”.",
+    "Verb, doer, object is the natural order. The object may move: before the doer, or even to the front, الدَّرْسَ كَتَبَ زَيْدٌ (al-darsa kataba Zaydun). The doer may not stand before its verb. Put Zayd first, and he becomes a mubtadaʾ and the sentence a nominal one. So the Basrans; the Kufans allow the doer in front.",
+    "Before a doer that is a noun, the verb stays singular: قَامَ الرِّجَالُ (qāma al-rijālu), “the men stood”. If you do not see a doer, it is a pronoun, attached to the verb or hidden in it. So one written word can be a whole verbal sentence: اضْرِبْ (iḍrib), “hit!”, holds “you”.",
+    "If the verb is passive, the deputy of the doer takes his place. A condition with its answer counts as a verbal sentence too, and so does “O Zayd!”, for the word yā stands for “I call”. Birgivī's al-Iẓhār puts the rule in general terms: what makes a sentence verbal is a verb, or a word that works like one, with its doer, and not the look of the first word."
+  ],
+  "recognise": [
+    "Look at the first word that is not a particle. If it is a verb, the sentence is verbal.",
+    "Find the doer: the noun in rafʿ after the verb, or a pronoun in the verb.",
+    "See whether nouns in naṣb follow: objects, a time, a place, a state.",
+    "If the sentence opens with a noun in naṣb and a verb follows, see whether the verb governs it. Then it is an object put first, and the sentence is verbal all the same."
+  ],
+  "kinds": [
+    {
+      "name": "A verb and a doer you see",
+      "arabic": "الظَّاهِرُ",
+      "text": "The verb stays singular, whatever the number of the doer.",
+      "example": "قَامَ زَيْدٌ"
+    },
+    {
+      "name": "A verb with a pronoun as doer",
+      "arabic": "الْمُضْمَرُ",
+      "text": "Attached, as the -tu, “I”, here, or hidden, as “he” in ḍaraba, “he struck”.",
+      "example": "ضَرَبْتُ"
+    },
+    {
+      "name": "A passive verb and its deputy",
+      "arabic": "نَائِبُ الْفَاعِلِ",
+      "text": "The doer is not named, and the object stands in his place.",
+      "example": "ضُرِبَ زَيْدٌ"
+    },
+    {
+      "name": "A condition and its answer",
+      "arabic": "الشَّرْطُ وَالْجَزَاءُ",
+      "text": "Two verbs in jazm tied by إِنْ (in), “if”: “if you honour me, I will honour you”.",
+      "example": "إِنْ تُكْرِمْنِي أُكْرِمْكَ"
+    }
   ],
   "examples": [
     {
       "arabic": "قَامَ زَيْدٌ",
-      "text": "Zayd stood."
+      "text": "Zayd stood.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "قَامَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" }
+      ]
     },
     {
       "arabic": "كَتَبَ الطَّالِبُ الدَّرْسَ",
-      "text": "The student wrote the lesson."
+      "text": "The student wrote the lesson.",
+      "irab": [
+        { "word": "كَتَبَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "الطَّالِبُ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "الدَّرْسَ", "role": "direct object, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "إِيَّاكَ نَعْبُدُ",
+      "text": "You alone we worship. The object stands first, and the sentence is verbal still.",
+      "source": "al-Fātiḥa 1:5",
+      "irab": [
+        { "word": "إِيَّاكَ", "role": "direct object, put first: a separate pronoun in the place of naṣb" },
+        { "word": "نَعْبُدُ", "role": "muḍāriʿ in rafʿ with ḍamma; its doer is hidden: “we”" }
+      ]
     }
   ],
-  "related": [
-    "fail",
-    "maful-bih",
-    "jumla-ismiyya",
-    "kalam"
+  "compare": [
+    {
+      "slug": "jumla-ismiyya",
+      "text": "Turn قَامَ زَيْدٌ (qāma Zaydun) round and you have زَيْدٌ قَامَ (Zaydun qāma), a nominal sentence whose khabar is a small verbal one. With a dual you hear it in the verb: ضَرَبَ الزَّيْدَانِ (ḍaraba al-Zaydāni), but الزَّيْدَانِ ضَرَبَا (al-Zaydāni ḍarabā)."
+    }
   ],
-  "term": "jumla-filiyya",
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "kafiya",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "qatr", "lesson": 4, "text": 1 },
+    { "book": "izhar", "lesson": 25, "text": 0 },
+    { "book": "hidaya", "lesson": 9, "text": 2 },
+    { "book": "alfiyya", "lesson": 72, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 13 },
+    { "book": "nahwmir", "lesson": 2 },
+    { "book": "hidaya", "lesson": 3 },
+    { "book": "hidaya", "lesson": 10 },
+    { "book": "izhar", "lesson": 25 },
+    { "book": "qatr", "lesson": 24 },
+    { "book": "kafiya", "lesson": 21 },
+    { "book": "alfiyya", "lesson": 72 }
+  ],
+  "quiz": ["ajurrumiyya-13-3", "ajurrumiyya-13-2", "alfiyya-72-1", "izhar-25-1", "hidaya-3-7"],
+  "related": ["fail", "naib-al-fail", "maful-bih", "fil", "jumla-ismiyya", "kalam"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

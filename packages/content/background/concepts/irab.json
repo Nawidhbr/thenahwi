@@ -1,40 +1,103 @@
 {
   "slug": "irab",
   "name": "Inflection of the ending (iʿrāb)",
-  "arabic": "الإِعْرَابُ",
+  "arabic": "الْإِعْرَابُ",
   "transliteration": "al-iʿrāb",
-  "alsoKnownAs": [
-    "irab",
-    "iʿrāb",
-    "case endings",
-    "declension"
-  ],
+  "alsoKnownAs": ["irab", "i'rab", "eraab", "iʿrāb", "case endings", "declension", "inflection", "murab", "muʿrab", "parsing"],
   "category": "irab",
-  "definition": "The change at the end of a word caused by the governors (ʿawāmil) that enter on it, whether the change is heard or only assumed.",
+  "definition": "The change at the end of a word that the word governing it brings about: Zaydun, Zaydan, Zaydin for one and the same Zayd.",
+  "facts": {
+    "english": "Inflection for case and mood",
+    "asks": "What ending has this word, and why?",
+    "opposite": "bināʾ, the fixed ending"
+  },
   "body": [
-    "In جَاءَ زَيْدٌ (Zayd came), رَأَيْتُ زَيْدًا (I saw Zayd) and مَرَرْتُ بِزَيْدٍ (I passed by Zayd), the same word ends in -un, -an and -in. Each time another word governs it: the verb as its doer, the verb as its object, the particle bi-.",
-    "Al-Ājurrūmiyya defines iʿrāb as the change of the endings of words because of the different governors that enter on them, in pronunciation or by assumption. A word that changes in this way is muʿrab."
+    "In جَاءَ زَيْدٌ (jāʾa Zaydun), “Zayd came”, رَأَيْتُ زَيْدًا (raʾaytu Zaydan), “I saw Zayd”, and مَرَرْتُ بِزَيْدٍ (marartu bi-Zaydin), “I passed by Zayd”, the same name ends in -un, -an and -in. Each time something else governs it: the verb as its doer, the verb as its object, the particle bi-. That change is iʿrāb, and a word that has it is muʿrab.",
+    "The books define it in two ways. For al-Ājurrūmiyya iʿrāb is the change itself. For Ibn al-Ḥājib it is that by which the end changes, the vowel or the letter. Both speak of the end only. When ḍaraba, “he struck”, becomes yaḍribu, “he strikes”, that is a change of form, and it belongs to ṣarf.",
+    "Iʿrāb shows who does what, whatever the order of the words. In ضَرَبَ زَيْدًا عَمْرٌو (ḍaraba Zaydan ʿAmrun) it is ʿAmr who hit Zayd, though Zayd is named first. Jāmī first explains the name from this: aʿraba is “to make clear”.",
+    "Only two kinds of word are muʿrab: the noun, unless it is like a particle, and the present verb (muḍāriʿ), unless the nūn of the women or of emphasis is joined to it. All others have a fixed ending. In the madrasa “the iʿrāb of a sentence” also means parsing it: saying of every word its kind, its state, its sign and what governs it."
+  ],
+  "recognise": [
+    "To give the iʿrāb of a word, first say what it is: noun, verb or particle.",
+    "See whether its ending can change. If not, it is fixed, and you name only its place.",
+    "Find its governor and its role: doer, object, second noun of an iḍāfa.",
+    "Name the state: rafʿ, naṣb, jarr or jazm.",
+    "Name the sign, and say whether it is heard or assumed."
+  ],
+  "kinds": [
+    {
+      "name": "Heard",
+      "arabic": "الْإِعْرَابُ اللَّفْظِيُّ",
+      "text": "The sign is spoken.",
+      "example": "جَاءَ زَيْدٌ"
+    },
+    {
+      "name": "Assumed",
+      "arabic": "الْإِعْرَابُ التَّقْدِيرِيُّ",
+      "text": "The sign belongs on the last letter, but that letter cannot carry it: “the young man came”.",
+      "example": "جَاءَ الْفَتَى"
+    },
+    {
+      "name": "By place",
+      "arabic": "الْإِعْرَابُ الْمَحَلِّيُّ",
+      "text": "The word has a fixed ending and stands where another would change: “these stood”.",
+      "example": "قَامَ هَؤُلَاءِ"
+    }
   ],
   "examples": [
     {
-      "arabic": "الإِعْرَابُ هُوَ تَغْيِيرُ أَوَاخِرِ الكَلِمِ لِاخْتِلَافِ العَوَامِلِ الدَّاخِلَةِ عَلَيْهَا لَفْظًا أَوْ تَقْدِيرًا",
-      "text": "Iʿrāb is the change of the endings of words because of the different governors that enter on them, in pronunciation or by assumption (al-Ājurrūmiyya)."
+      "arabic": "الْإِعْرَابُ هُوَ تَغْيِيرُ أَوَاخِرِ الْكَلِمِ لِاخْتِلَافِ الْعَوَامِلِ الدَّاخِلَةِ عَلَيْهَا لَفْظًا أَوْ تَقْدِيرًا",
+      "text": "Iʿrāb is the change of the endings of words because of the different governors that enter on them, in pronunciation or by assumption.",
+      "source": "al-Ājurrūmiyya"
     },
     {
-      "arabic": "جَاءَ زَيْدٌ – رَأَيْتُ زَيْدًا",
-      "text": "Zaydun after a verb as its doer, Zaydan as its object."
+      "arabic": "جَاءَنِي زَيْدٌ، وَرَأَيْتُ زَيْدًا، وَمَرَرْتُ بِزَيْدٍ",
+      "text": "Zayd came to me, I saw Zayd, and I passed by Zayd.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "جَاءَنِي", "role": "past verb, fixed on fatḥa; the yāʾ is its object, in the place of naṣb" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "وَرَأَيْتُ", "role": "the wāw joins; past verb with its doer, the tāʾ" },
+        { "word": "زَيْدًا", "role": "direct object, in naṣb with fatḥa" },
+        { "word": "وَمَرَرْتُ", "role": "the wāw joins; past verb with its doer, the tāʾ" },
+        { "word": "بِزَيْدٍ", "role": "bi- and its noun, in jarr with kasra" }
+      ]
+    },
+    {
+      "arabic": "وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ",
+      "text": "And when his Lord tested Abraham: the object comes first, and only the endings show it.",
+      "source": "al-Baqara 2:124",
+      "irab": [
+        { "word": "وَإِذِ", "role": "the wāw joins; idh, “when”, fixed on sukūn: the kasra only joins it to the next word" },
+        { "word": "ابْتَلَى", "role": "past verb, fixed on a fatḥa assumed on the alif" },
+        { "word": "إِبْرَاهِيمَ", "role": "direct object, put first, in naṣb with fatḥa" },
+        { "word": "رَبُّهُ", "role": "its doer (fāʿil), in rafʿ with ḍamma; it is muḍāf, and the hāʾ is in the place of jarr" }
+      ]
     }
   ],
-  "related": [
-    "bina",
-    "anwa-al-irab",
-    "ilm-al-nahw"
+  "compare": [
+    {
+      "slug": "bina",
+      "text": "Iʿrāb is the ending that changes, bināʾ the ending that stays. زَيْدٌ (Zaydun) becomes Zaydan and Zaydin; هَؤُلَاءِ (hāʾulāʾi), “these”, is the same as doer, as object and after bi-."
+    }
   ],
+  "passages": [
+    { "book": "hidaya", "lesson": 4, "text": 2 },
+    { "book": "qatr", "lesson": 1, "text": 1 },
+    { "book": "kafiya", "lesson": 5, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 3 },
+    { "book": "nahwmir", "lesson": 7 },
+    { "book": "hidaya", "lesson": 4 },
+    { "book": "izhar", "lesson": 44 },
+    { "book": "qatr", "lesson": 1 },
+    { "book": "kafiya", "lesson": 4 },
+    { "book": "kafiya", "lesson": 5 },
+    { "book": "jami", "lesson": 14 }
+  ],
+  "quiz": ["ajurrumiyya-3-1", "ajurrumiyya-3-2", "ajurrumiyya-3-7", "kafiya-5-6", "kafiya-4-7"],
+  "related": ["anwa-al-irab", "alamat-al-irab", "bina", "amil", "mahall", "ilm-al-nahw"],
   "term": "irab",
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "kafiya",
-    "alfiyya"
-  ]
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

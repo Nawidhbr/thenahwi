@@ -1,31 +1,199 @@
 {
   "slug": "asl",
   "name": "The underlying form (aṣl)",
-  "arabic": "الأَصْلُ",
+  "arabic": "الْأَصْلُ",
   "transliteration": "al-aṣl",
   "alsoKnownAs": [
     "asl",
     "aṣl",
+    "asal",
+    "usul",
+    "uṣūl",
     "underlying form",
-    "khilaf al-asl"
+    "original form",
+    "base",
+    "default",
+    "root letter",
+    "khilaf al-asl",
+    "khilāf al-aṣl"
   ],
   "category": "root",
-  "definition": "The form a word would have by the rule before the changes of iʿlāl, ibdāl and idghām; also, in grammar at large, the default from which other cases depart.",
+  "definition": "The form a word would have by the rule, before its letters changed: mīzān, “scales”, was miwzān. More widely, what holds unless there is a reason.",
+  "facts": {
+    "english": "Underlying form; base, default",
+    "plural": "أُصُولٌ (uṣūl)",
+    "opposite": "Farʿ, “branch”: what is derived"
+  },
   "body": [
-    "Ṣarf explains a form by its aṣl: mīzān is 'in its aṣl' miwzān, madda is madada. The aṣl is a theoretical form the grammarians reconstruct, not something the Arabs are thought to have said. In naḥw the word has a wider use: 'the aṣl of the noun is to be declinable', 'the aṣl of the mubtadaʾ is to come first', so that what departs from it needs a reason; the commentaries say 'against the aṣl' (khilāf al-aṣl) of such cases."
+    "مِيزَانٌ (mīzānun), “scales”, comes from the root w-z-n. Yet there is no wāw in it. By its pattern it would be مِوْزَانٌ (miwzānun). But a silent wāw after a kasra turns into a yāʾ, the letter that suits the kasra. So the books say: the aṣl of mīzān is miwzān. First they give the form that the rule asks for, then the change, then the form people say.",
+    "Such a form is worked out and not heard. Still, it leaves traces. When the reason for the change is gone, the old letter returns: the plural is مَوَازِينُ (mawāzīnu), with its wāw. For تُكْرِمُ (tukrimu), “you honour”, the aṣl is تُؤَكْرِمُ (tuʾakrimu), with the hamza of akrama, “he honoured”. That hamza is back in the command أَكْرِمْ (akrim), “honour!”, and a poet has even kept it in the present. Al-Shāfiya calls his line irregular.",
+    "In naḥw the word reaches further. There the aṣl is what one expects unless something stands against it. The aṣl of the subject is to come first. The aṣl of the noun is to have iʿrāb, an ending that changes, and that of the verb is to be fixed. What keeps to its aṣl needs no explanation. What leaves it does. So the books explain why the muḍāriʿ has iʿrāb: it resembles a noun. In the words of al-Shāfiya on the vowel between two silent letters: the aṣl is kasra, “and if it is departed from, there is a reason”."
+  ],
+  "recognise": [
+    "When a word does not seem to fit its pattern, find its root and write the pattern out with the root letters.",
+    "See where the two differ. It is mostly at a weak letter, a hamza or two like letters.",
+    "Look for a relative that still shows the lost letter: a plural, a diminutive, a verbal noun. بَابٌ (bābun), “a door”, has the diminutive بُوَيْبٌ (buwaybun).",
+    "If the text speaks of an order, a case or a vowel, and not of the letters of a word, read aṣl as “what holds by default”."
+  ],
+  "kinds": [
+    {
+      "name": "The form before a change",
+      "arabic": "أَصْلُهُ",
+      "text": "What the rule gives before a letter was changed, merged or dropped.",
+      "example": "مِيزَانٍ، أَصْلُهُ مِوْزَانٌ"
+    },
+    {
+      "name": "The root letter",
+      "arabic": "الْحَرْفُ الْأَصْلِيُّ",
+      "text": "A letter that stays through all forms of a word, as against an added one: ḍ, r and b.",
+      "example": "ضَرَبَ"
+    },
+    {
+      "name": "The source of derivation",
+      "arabic": "أَصْلُ الِاشْتِقَاقِ",
+      "text": "The word from which others are taken. For the Basrans that is the verbal noun, for the Kufans the verb.",
+      "example": "ضَرَبَ مِنَ الضَّرْبِ"
+    },
+    {
+      "name": "The default",
+      "arabic": "الْأَصْلُ",
+      "text": "What holds unless there is a reason to leave it: the subject comes first.",
+      "example": "وَأَصْلُ الْمُبْتَدَإِ التَّقْدِيمُ"
+    }
   ],
   "examples": [
     {
       "arabic": "مِوْزَانٌ ← مِيزَانٌ",
-      "text": "The aṣl miwzān and the word mīzān."
+      "text": "The aṣl miwzān, and the word mīzān, “scales”.",
+      "source": "Marāḥ al-arwāḥ",
+      "irab": [
+        {
+          "word": "مِوْزَانٌ",
+          "role": "the aṣl: root w-z-n, with a mīm and an alif added; the wāw is silent after a kasra"
+        },
+        {
+          "word": "مِيزَانٌ",
+          "role": "the word one says: the wāw has become a yāʾ, to suit the kasra"
+        }
+      ]
+    },
+    {
+      "arabic": "فَإِنَّ أَصْلَ تُكْرِمُ تُؤَكْرِمُ",
+      "text": "For the aṣl of tukrimu, “you honour”, is tuʾakrimu.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "فَإِنَّ",
+          "role": "the fāʾ joins; inna"
+        },
+        {
+          "word": "أَصْلَ",
+          "role": "ism of inna, in naṣb with fatḥa; it is muḍāf"
+        },
+        {
+          "word": "تُكْرِمُ",
+          "role": "a verb named as a word, in the place of jarr"
+        },
+        {
+          "word": "تُؤَكْرِمُ",
+          "role": "another word named, the predicate (khabar) of inna: it still has the hamza of akrama"
+        }
+      ]
+    },
+    {
+      "arabic": "يَا أَيُّهَا الْمُدَّثِّرُ",
+      "text": "O you wrapped in your cloak!",
+      "source": "al-Muddaththir 74:1",
+      "irab": [
+        {
+          "word": "يَا",
+          "role": "particle of calling"
+        },
+        {
+          "word": "أَيُّهَا",
+          "role": "the one called, fixed on ḍamma, in the place of naṣb; -hā calls attention"
+        },
+        {
+          "word": "الْمُدَّثِّرُ",
+          "role": "the noun that describes ayy, in rafʿ with ḍamma; the participle of iddaththara, whose aṣl is tadaththara: the tāʾ was merged into the dāl"
+        }
+      ]
     }
+  ],
+  "compare": [
+    {
+      "slug": "ilal",
+      "text": "The aṣl is the form before, iʿlāl is a change that leads away from it. قَالَ (qāla), “he said”, has the aṣl قَوَلَ (qawala). That its wāw became an alif is iʿlāl."
+    }
+  ],
+  "passages": [
+    {
+      "book": "shafiya",
+      "lesson": 61,
+      "text": 0
+    },
+    {
+      "book": "shafiya",
+      "lesson": 37,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 30,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "izzi",
+      "lesson": 9
+    },
+    {
+      "book": "maqsud",
+      "lesson": 20
+    },
+    {
+      "book": "marah",
+      "lesson": 45
+    },
+    {
+      "book": "marah",
+      "lesson": 51
+    },
+    {
+      "book": "shafiya",
+      "lesson": 37
+    },
+    {
+      "book": "shafiya",
+      "lesson": 61
+    },
+    {
+      "book": "kafiya",
+      "lesson": 30
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 84
+    }
+  ],
+  "quiz": [
+    "marah-45-3",
+    "shafiya-61-3",
+    "shafiya-37-1",
+    "kafiya-30-3"
   ],
   "related": [
     "ilal",
+    "ibdal",
+    "idgham",
     "mizan",
+    "ishtiqaq",
     "qiyas"
   ],
   "books": [
-    "shafiya"
+    "izzi",
+    "shafiya",
+    "kafiya"
   ]
 }

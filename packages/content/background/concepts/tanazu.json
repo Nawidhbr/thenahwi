@@ -3,30 +3,106 @@
   "name": "Two governors for one word (tanāzuʿ)",
   "arabic": "التَّنَازُعُ",
   "transliteration": "al-tanāzuʿ",
-  "alsoKnownAs": [
-    "tanazu",
-    "tanāzuʿ",
-    "two governors",
-    "competing governors"
-  ],
+  "alsoKnownAs": ["tanazu", "tanāzuʿ", "tanazu fil amal", "tanāzuʿ fī al-ʿamal", "contention", "conflict of governors", "two governors", "competing governors"],
   "category": "governors",
-  "definition": "Two verbs (or words that govern like verbs) before one noun, each needing it: which of them governs it?",
+  "definition": "Two verbs stand before one noun and each could govern it: “he struck me, and I struck Zayd”. Only one of them gets it.",
+  "facts": {
+    "english": "Two verbs that share one noun",
+    "state": "The case that the winning verb gives",
+    "asks": "Which verb governs the noun?"
+  },
   "body": [
-    "In 'he struck me, and I struck Zayd', both verbs reach for zayd. The Basrans gave the noun to the second governor, the nearer, and let the first take a pronoun; the Kufans gave it to the first, the earlier. Either may govern; the Alfiyya reports that the Basrans prefer the second and others the first, and the question is one of the classic disputes recorded in al-Inṣāf."
+    "In ضَرَبَنِي وَضَرَبْتُ زَيْدًا (ḍarabanī wa-ḍarabtu Zaydan), “he struck me, and I struck Zayd”, the first verb needs Zayd as its doer, the second as its object. They “contend” for him. But a noun has only one case at a time, so only one of them can govern it.",
+    "Basrans and Kufans agree that either verb may. They differ on which is better. The Basrans prefer the second, for it is nearer to the noun. The Kufans prefer the first, for it came earlier. The ending shows which has won: in the example Zaydan is in naṣb, so it belongs to the second verb.",
+    "What does the other verb get? If the second has the noun, the first takes a pronoun only when it needs a doer, since a verb is never without one: ضَرَبُونِي وَأَكْرَمَنِي الزَّيْدُونَ (ḍarabūnī wa-akramanī al-Zaydūna), “they struck me, and the Zayds honoured me”. An object is simply left out: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ (ḍarabtu wa-akramanī Zaydun). If the first has the noun, the second takes a pronoun for what it needs: ضَرَبَنِي وَضَرَبْتُهُ زَيْدٌ (ḍarabanī wa-ḍarabtuhu Zaydun).",
+    "Two grammarians of Kufa went their own way. Al-Kisāʾī left the doer of the first verb out. Al-Farrāʾ did not let the second verb govern where the first needs a doer. With verbs such as “to think”, whose objects may not be dropped, the object is said in full."
+  ],
+  "recognise": [
+    "Look for two verbs, one after the other, with one noun after both.",
+    "Ask of each verb whether it needs that noun. If only one does, there is no contention.",
+    "Read the noun's ending and find the verb that gives it.",
+    "Look at the other verb: a pronoun such as the wāw of ḍarabūnī, or the -hu of ḍarabtuhu, shows that it was left without the noun."
+  ],
+  "kinds": [
+    {
+      "name": "Both want a doer",
+      "arabic": "الْفَاعِلِيَّةُ",
+      "text": "“Zayd struck me and honoured me.”",
+      "example": "ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ"
+    },
+    {
+      "name": "Both want an object",
+      "arabic": "الْمَفْعُولِيَّةُ",
+      "text": "“I struck and honoured Zayd.”",
+      "example": "ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا"
+    },
+    {
+      "name": "They want different things",
+      "arabic": "الْمُتَخَالِفَانِ",
+      "text": "One wants a doer, the other an object, in either order.",
+      "example": "ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "ضَرَبَنِي وَضَرَبْتُ زَيْدًا",
-      "text": "He struck me, and I struck Zayd: zaydan is governed by the second verb, the Basran way."
+      "text": "He struck me, and I struck Zayd: the second verb governs, the Basran way.",
+      "source": "Qaṭr al-nadā",
+      "irab": [
+        { "word": "ضَرَبَنِي", "role": "past verb, fixed on fatḥa; its doer is a hidden “he” that means Zayd; the yāʾ is its object" },
+        { "word": "وَضَرَبْتُ", "role": "the wāw joins; past verb, fixed on sukūn; the tāʾ is its doer" },
+        { "word": "زَيْدًا", "role": "object of the second verb, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "ضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ",
+      "text": "The two Zayds struck me and honoured me.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "ضَرَبَانِي", "role": "past verb, fixed on fatḥa; the alif is its doer and means the two Zayds; the yāʾ is its object" },
+        { "word": "وَأَكْرَمَنِي", "role": "the wāw joins; past verb, fixed on fatḥa; the yāʾ is its object" },
+        { "word": "الزَّيْدَانِ", "role": "the doer (fāʿil) of the second verb, in rafʿ with alif" }
+      ]
+    },
+    {
+      "arabic": "آتُونِي أُفْرِغْ عَلَيْهِ قِطْرًا",
+      "text": "Bring me, that I may pour over it, molten copper.",
+      "source": "al-Kahf 18:96",
+      "irab": [
+        { "word": "آتُونِي", "role": "command, fixed on the dropping of the nūn; the wāw is its doer, the yāʾ its first object; the second is left out" },
+        { "word": "أُفْرِغْ", "role": "muḍāriʿ in jazm with sukūn, as answer to the command; its doer is hidden: “I”" },
+        { "word": "عَلَيْهِ", "role": "particle of jarr and a pronoun in the place of jarr; attached to ufrigh" },
+        { "word": "قِطْرًا", "role": "object of ufrigh, in naṣb with fatḥa" }
+      ]
     }
   ],
-  "related": [
-    "amil",
-    "khilaf",
-    "basriyyun-kufiyyun"
+  "compare": [
+    {
+      "slug": "ishtighal",
+      "text": "In tanāzuʿ two governors stand before one noun. In ishtighāl one verb stands after a noun and holds its pronoun: زَيْدًا ضَرَبْتُهُ (Zaydan ḍarabtuhu), “Zayd, I struck him”."
+    },
+    {
+      "slug": "atf",
+      "text": "In قَامَ زَيْدٌ وَعَمْرٌو (qāma Zaydun wa-ʿAmrun), “Zayd and ʿAmr stood”, one verb has two nouns, and the second follows the first. Tanāzuʿ is the reverse: two verbs, one noun."
+    }
   ],
-  "books": [
-    "alfiyya",
-    "kafiya"
-  ]
+  "passages": [
+    { "book": "qatr", "lesson": 28, "text": 0 },
+    { "book": "kafiya", "lesson": 24, "text": 0 },
+    { "book": "kafiya", "lesson": 25, "text": 0 },
+    { "book": "alfiyya", "lesson": 82, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "hidaya", "lesson": 11 },
+    { "book": "hidaya", "lesson": 12 },
+    { "book": "qatr", "lesson": 28 },
+    { "book": "kafiya", "lesson": 24 },
+    { "book": "kafiya", "lesson": 25 },
+    { "book": "jami", "lesson": 38 },
+    { "book": "alfiyya", "lesson": 82 },
+    { "book": "alfiyya", "lesson": 83 }
+  ],
+  "quiz": ["hidaya-11-1", "hidaya-11-3", "kafiya-24-5", "qatr-28-4", "hidaya-11-5"],
+  "related": ["amil", "khilaf", "basriyyun-kufiyyun", "ishtighal", "fail", "maful-bih"],
+  "books": ["qatr", "kafiya", "alfiyya"]
 }

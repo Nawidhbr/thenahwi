@@ -1,25 +1,155 @@
 {
   "slug": "ijma-al-nuhat",
-  "name": "The agreement of the grammarians (ijmāʿ al-nuḥāt)",
+  "name": "Agreement of the grammarians (ijmāʿ)",
   "arabic": "إِجْمَاعُ النُّحَاةِ",
   "transliteration": "ijmāʿ al-nuḥāt",
   "alsoKnownAs": [
     "ijma",
     "ijmāʿ",
-    "consensus of the grammarians",
-    "ittifaq"
+    "ijmāʿan",
+    "ittifaq",
+    "ittifāq",
+    "bi-al-ittifāq",
+    "ittifāqan",
+    "bi-lā khilāf",
+    "by agreement",
+    "consensus of the grammarians"
   ],
   "category": "jargon",
-  "definition": "The agreement of the grammarians of Basra and Kufa on a rule, which later grammarians take as a proof beside hearing and analogy.",
+  "definition": "What all the grammarians hold. “By agreement” (ijmāʿan, bi-al-ittifāq, ittifāqan) tells you that this point is not in dispute.",
+  "facts": {
+    "english": "Consensus; “by agreement”",
+    "opposite": "Khilāf, disagreement"
+  },
   "body": [
-    "Ibn Jinnī counts the agreement of 'the people of the two cities' as a proof, so long as it does not go against what was heard; al-Suyūṭī's al-Iqtirāḥ treats it as the third source of grammar after samāʿ and qiyās. In the commentaries 'by agreement' (bi-l-ittifāq, ijmāʿan) closes a question, while 'in the view of the majority' (ʿinda al-jumhūr) leaves it open."
+    "Layta, “would that”, and laʿalla, “perhaps”, bar the fāʾ that some predicates take “by agreement”, says al-Kāfiya, “and some add inna to them”. One line, and you know what is settled and where the dispute begins. That is the use of the phrase. It has several forms: ijmāʿan, bi-al-ittifāq, ittifāqan, and bi-lā khilāf, “without disagreement”.",
+    "It often marks off both sides of a question. May one “and” join two words to two others? In ضَرَبَ زَيْدٌ عَمْرًا وَبَكْرٌ خَالِدًا (ḍaraba Zaydun ʿAmran wa-Bakrun Khālidan), “Zayd hit ʿAmr, and Bakr Khālid”, one verb governs both words of the first pair, and all allow it. With more than two governors no one allows it. Only where there are exactly two do they differ.",
+    "Agreement also counts as a proof. Ibn Jinnī accepts the agreement of “the people of the two cities”, Basra and Kufa, so long as it does not go against what was heard, or what is measured by it. Al-Suyūṭī's al-Iqtirāḥ gives it the second of its books, after samāʿ and before qiyās.",
+    "It reaches no further than its words. That the lām puts لِيَضْرِبْ (li-yaḍrib), “let him strike”, in jazm is agreed. Whether the bare command اضْرِبْ (iḍrib), “strike!”, is in jazm too is an old dispute: Kufa says yes, for Basra it is fixed."
   ],
-  "examples": [],
+  "recognise": [
+    "Ijmāʿan, ittifāqan, bi-al-ittifāq, lā khilāfa fī: the point is settled. Learn it as it stands.",
+    "Look at the next clause. “Except”, “as for” or “and some …” mostly opens the part that is disputed.",
+    "See who agrees. It may be all the grammarians, or only the two just named: on one order of words al-Akhfash “agrees with Sībawayh”, on another he does not.",
+    "Do not confuse it with ittifāqī, “by coincidence”, which Jāmī uses of a likeness that means nothing."
+  ],
+  "examples": [
+    {
+      "arabic": "وَلَيْتَ وَلَعَلَّ مَانِعَانِ بِالِاتِّفَاقِ، وَأَلْحَقَ بَعْضُهُمْ إِنَّ بِهِمَا",
+      "text": "“Layta and laʿalla prevent it, by agreement; and some add inna to them.” Agreement on two particles, disagreement on the third.",
+      "source": "al-Kāfiya"
+    },
+    {
+      "arabic": "ضَرَبَ زَيْدٌ عَمْرًا وَبَكْرٌ خَالِدًا",
+      "text": "Zayd hit ʿAmr, and Bakr Khālid: allowed by agreement.",
+      "source": "Iẓhār al-asrār",
+      "irab": [
+        {
+          "word": "ضَرَبَ",
+          "role": "past verb, fixed on fatḥa"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "its doer (fāʿil), in rafʿ with ḍamma"
+        },
+        {
+          "word": "عَمْرًا",
+          "role": "direct object, in naṣb with fatḥa"
+        },
+        {
+          "word": "وَبَكْرٌ",
+          "role": "the wāw joins; Bakr is joined to Zayd, in rafʿ with ḍamma"
+        },
+        {
+          "word": "خَالِدًا",
+          "role": "joined to ʿAmr, in naṣb with fatḥa"
+        }
+      ]
+    },
+    {
+      "arabic": "وَأَمَّا نَحْوُ عَدُوٍّ فَعَدُوِّيٌّ اتِّفَاقًا، وَفِي نَحْوِ عَدُوَّةٍ قَالَ الْمُبَرِّدُ مِثْلَهُ، وَقَالَ سِيبَوَيْهِ: عَدَوِيٌّ",
+      "text": "The relative adjective of ʿaduww, “enemy”, is ʿaduwwī, “by agreement”. From ʿaduwwa, with the feminine tāʾ, al-Mubarrad makes the same, and Sībawayh ʿadawī.",
+      "source": "al-Shāfiya"
+    },
+    {
+      "arabic": "وَالضَّمِيرُ فِي أَنْتَ إِلَى أَنْتُنَّ هُوَ أَنْ إِجْمَاعًا",
+      "text": "“The pronoun in anta, and so on to antunna, is an, by agreement.” The letters after it, as the -tum of antum, only show number and gender.",
+      "source": "Sharḥ Jāmī"
+    }
+  ],
+  "compare": [
+    {
+      "slug": "jumhur",
+      "text": "“By agreement” closes a question. “In the view of most” (ʿinda al-jumhūr) leaves it open: at least one grammarian holds otherwise, and is mostly named in the next words."
+    }
+  ],
+  "passages": [
+    {
+      "book": "shafiya",
+      "lesson": 72,
+      "text": 2
+    },
+    {
+      "book": "jami",
+      "lesson": 129,
+      "text": 0
+    },
+    {
+      "book": "izhar",
+      "lesson": 42,
+      "text": 1
+    },
+    {
+      "book": "marah",
+      "lesson": 20,
+      "text": 2
+    }
+  ],
+  "lessons": [
+    {
+      "book": "marah",
+      "lesson": 20
+    },
+    {
+      "book": "izhar",
+      "lesson": 42
+    },
+    {
+      "book": "kafiya",
+      "lesson": 35
+    },
+    {
+      "book": "kafiya",
+      "lesson": 112
+    },
+    {
+      "book": "shafiya",
+      "lesson": 72
+    },
+    {
+      "book": "jami",
+      "lesson": 122
+    },
+    {
+      "book": "jami",
+      "lesson": 129
+    }
+  ],
+  "quiz": [
+    "kafiya-112-1",
+    "jami-122-5",
+    "shafiya-72-6",
+    "jami-129-3"
+  ],
   "related": [
+    "jumhur",
+    "khilaf",
     "samaa",
     "qiyas",
-    "basriyyun-kufiyyun",
-    "jumhur"
+    "basriyyun-kufiyyun"
   ],
-  "books": []
+  "books": [
+    "kafiya",
+    "shafiya"
+  ]
 }

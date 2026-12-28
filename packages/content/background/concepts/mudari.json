@@ -1,39 +1,120 @@
 {
   "slug": "mudari",
-  "name": "The present–future tense",
-  "arabic": "الفِعْلُ المُضَارِعُ",
+  "name": "The present and future tense (muḍāriʿ)",
+  "arabic": "الْفِعْلُ الْمُضَارِعُ",
   "transliteration": "al-fiʿl al-muḍāriʿ",
-  "alsoKnownAs": [
-    "mudari",
-    "muḍāriʿ",
-    "imperfect",
-    "present tense"
-  ],
+  "alsoKnownAs": ["mudari", "muḍāriʿ", "mudhari", "fiil mudari", "present tense", "imperfect", "imperfect tense", "al-mustaqbal", "anaytu", "letters of the muḍāriʿ"],
   "category": "verb",
-  "definition": "A verb that begins with one of the letters أ ن ي ت and shows an act now or to come. Its ending changes with the sentence.",
+  "definition": "The verb for what happens now or later: yanṣuru, “he helps, he will help”. It begins with a hamza, n, y or t, and its end changes in the sentence.",
+  "facts": {
+    "english": "Present tense, imperfect",
+    "state": "Rafʿ, naṣb or jazm",
+    "opposite": "Al-māḍī, the past"
+  },
   "body": [
-    "يَنْصُرُ (he helps), تَنْصُرُ (you help; she helps), أَنْصُرُ (I help), نَنْصُرُ (we help). Al-Ājurrūmiyya gathers its four letters in the word أَنَيْتُ.",
-    "It is the one verb with iʿrāb: marfūʿ when nothing governs it (يَنْصُرُ), manṣūb after لَنْ (لَنْ يَنْصُرَ) and majzūm after لَمْ (لَمْ يَنْصُرْ)."
+    "يَنْصُرُ (yanṣuru) is “he helps” and also “he will help”. One form serves the present and the future, and the context decides. With sa- or sawfa in front only the future is left: سَوْفَ يَفْعَلُ (sawfa yafʿalu), “he will do”.",
+    "It is made from the past by adding one of four letters in front. The hamza is for “I”: أَنْصُرُ (anṣuru). The nūn is for “we”: نَنْصُرُ (nanṣuru). The yāʾ is for “he” and “they”: يَنْصُرُ (yanṣuru). The tāʾ is for “you”, for “she” and for two women: تَنْصُرُ (tanṣuru). The books gather them in one word, أَنَيْتُ (anaytu) or أَتَيْنَ (atayna). The letter has a fatḥa, but a ḍamma when the past has four letters: أَكْرَمَ (akrama), يُكْرِمُ (yukrimu).",
+    "It is the only verb with iʿrāb, an end that changes with its governor. With nothing to govern it, it is in rafʿ: yanṣuru. After لَنْ (lan) it is in naṣb: لَنْ يَنْصُرَ (lan yanṣura), “he will not help”. After لَمْ (lam) it is in jazm: لَمْ يَنْصُرْ (lam yanṣur), “he did not help”. In يَنْصُرُونَ (yanṣurūna), “they help”, the last nūn is the sign of rafʿ, and it drops in naṣb and jazm.",
+    "The name tells why it has iʿrāb: muḍāriʿ means “resembling”. يَضْرِبُ (yaḍribu) has the same order of vowels and silent letters as the participle ضَارِبٌ (ḍāribun), and like it serves two times. So it was given what belongs to the noun. Two nūns take the iʿrāb away again: the nūn of the women, يَنْصُرْنَ (yanṣurna), and a nūn of emphasis joined to it directly."
+  ],
+  "recognise": [
+    "Put lam before it. A word that can follow lam is a muḍāriʿ: لَمْ يَنْصُرْ (lam yanṣur).",
+    "Look at the first letter: hamza, nūn, yāʾ or tāʾ, and added. In أَكْرَمَ (akrama), “he honoured”, the hamza belongs to the pattern, and in نَصَرَ (naṣara) the nūn is of the root: both are past.",
+    "Read the end. A ḍamma, or a nūn after a long vowel, means rafʿ. A fatḥa means naṣb, a sukūn jazm. If the nūn has gone, look at the word before: lan or lam?",
+    "With the tāʾ ask who is meant. تَنْصُرُ (tanṣuru) is “you help” or “she helps”, and only the sentence tells."
+  ],
+  "kinds": [
+    {
+      "name": "In rafʿ",
+      "arabic": "الْمُضَارِعُ الْمَرْفُوعُ",
+      "text": "When nothing puts it in naṣb or jazm. Its sign is the ḍamma, or the nūn after a pronoun.",
+      "example": "هُوَ يَضْرِبُ"
+    },
+    {
+      "name": "In naṣb",
+      "arabic": "الْمُضَارِعُ الْمَنْصُوبُ",
+      "text": "After lan, “will not”, and the like. Its sign is the fatḥa, or the dropping of that nūn.",
+      "example": "لَنْ يَضْرِبَ"
+    },
+    {
+      "name": "In jazm",
+      "arabic": "الْمُضَارِعُ الْمَجْزُومُ",
+      "text": "After lam, “did not”, and the like. Its sign is the sukūn, the dropping of the nūn, or of a weak last letter.",
+      "example": "لَمْ يَضْرِبْ"
+    },
+    {
+      "name": "Fixed",
+      "arabic": "الْمُضَارِعُ الْمَبْنِيُّ",
+      "text": "With the nūn of the women, on sukūn, whatever stands before it. With a nūn of emphasis joined directly, on fatḥa.",
+      "example": "يَضْرِبْنَ"
+    }
   ],
   "examples": [
     {
       "arabic": "يَنْصُرُ",
-      "text": "yanṣuru, he helps: marfūʿ."
+      "text": "He helps, or he will help.",
+      "source": "al-Amthila",
+      "irab": [
+        { "word": "يَنْصُرُ", "role": "root n-ṣ-r, pattern yafʿulu; the yāʾ is the added letter; muḍāriʿ in rafʿ with ḍamma; its doer is a hidden “he”" }
+      ]
     },
     {
       "arabic": "لَمْ يَنْصُرْ",
-      "text": "lam yanṣur, he did not help: majzūm after lam."
+      "text": "He did not help.",
+      "source": "al-Amthila",
+      "irab": [
+        { "word": "لَمْ", "role": "particle of negation: it puts the verb in jazm and turns its time to the past" },
+        { "word": "يَنْصُرْ", "role": "muḍāriʿ in jazm with sukūn; its doer is a hidden “he”" }
+      ]
+    },
+    {
+      "arabic": "إِيَّاكَ نَعْبُدُ",
+      "text": "You alone we worship.",
+      "source": "al-Fātiḥa 1:5",
+      "irab": [
+        { "word": "إِيَّاكَ", "role": "separate pronoun, the object put first, in the place of naṣb" },
+        { "word": "نَعْبُدُ", "role": "muḍāriʿ in rafʿ with ḍamma; the nūn is for “we”, which is its hidden doer" }
+      ]
+    },
+    {
+      "arabic": "فَلَنْ أَبْرَحَ الْأَرْضَ",
+      "text": "I will not leave the land.",
+      "source": "Yūsuf 12:80",
+      "irab": [
+        { "word": "فَلَنْ", "role": "the fāʾ joins; lan denies the future and puts the verb in naṣb" },
+        { "word": "أَبْرَحَ", "role": "muḍāriʿ in naṣb with fatḥa; a complete verb here, “to leave”; the hamza is for “I”, its hidden doer" },
+        { "word": "الْأَرْضَ", "role": "its object, in naṣb with fatḥa" }
+      ]
     }
   ],
-  "related": [
-    "fil",
-    "madi",
-    "amr",
-    "anwa-al-irab"
+  "compare": [
+    {
+      "slug": "madi",
+      "text": "نَصَرَ (naṣara) is “he helped”, يَنْصُرُ (yanṣuru) “he helps”. The past has nothing added in front, and its end is fixed. The muḍāriʿ has one of the four letters in front, and its end changes."
+    },
+    {
+      "slug": "amr",
+      "text": "اُنْصُرْ (unṣur) is “help!”, لَا تَنْصُرْ (lā tanṣur) is “do not help!”. The second is a muḍāriʿ in jazm after the lā of prohibition, and it still has its tāʾ. The imperative has lost it."
+    }
   ],
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 9, "text": 1 },
+    { "book": "izzi", "lesson": 7, "text": 1 },
+    { "book": "qatr", "lesson": 3, "text": 0 },
+    { "book": "kafiya", "lesson": 184, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "amthila", "lesson": 5 },
+    { "book": "ajurrumiyya", "lesson": 9 },
+    { "book": "izzi", "lesson": 7 },
+    { "book": "hidaya", "lesson": 47 },
+    { "book": "qatr", "lesson": 3 },
+    { "book": "marah", "lesson": 15 },
+    { "book": "kafiya", "lesson": 184 },
+    { "book": "kafiya", "lesson": 185 }
+  ],
+  "quiz": ["amthila-5-2", "qatr-3-1", "ajurrumiyya-9-4", "hidaya-47-3", "qatr-3-5"],
+  "related": ["madi", "amr", "fil", "nawasib-jawazim", "afal-khamsa", "nun-al-tawkid"],
   "term": "mudari",
-  "books": [
-    "izzi",
-    "shafiya"
-  ]
+  "books": ["ajurrumiyya", "izzi", "qatr", "shafiya", "kafiya"]
 }

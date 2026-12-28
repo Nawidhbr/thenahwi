@@ -3,38 +3,108 @@
   "name": "The governor (ʿāmil)",
   "arabic": "الْعَامِلُ",
   "transliteration": "al-ʿāmil",
-  "alsoKnownAs": [
-    "amil",
-    "ʿāmil",
-    "governor",
-    "operator",
-    "awamil",
-    "ʿawāmil"
-  ],
+  "alsoKnownAs": ["amil", "aamil", "ʿāmil", "governor", "operator", "regent", "awamil", "ʿawāmil", "mamul", "maʿmūl"],
   "category": "governors",
-  "definition": "What brings about the iʿrāb of a word: the word (or the meaning) that puts it in rafʿ, naṣb, jarr or jazm.",
+  "definition": "The word, or the idea, that gives another word its ending: in qāma Zaydun, “Zayd stood”, the verb puts Zayd in rafʿ.",
+  "facts": {
+    "english": "Governor, or operator",
+    "asks": "What put this ending here?",
+    "plural": "عَوَامِلُ (ʿawāmil)",
+    "opposite": "maʿmūl, the word that is governed"
+  },
   "body": [
-    "Iʿrāb, in the madrasa's definition, is the change of a word's ending because of the governors that come upon it. The governor is the cause; the word it governs is the maʿmūl; the ending it brings is the ʿamal, the work. In قَامَ زَيْدٌ the verb قَامَ governs زَيْدٌ and gives it rafʿ.",
-    "Most governors are words you can see (lafẓī): verbs, the particles of jarr, inna and its sisters, the particles that put the muḍāriʿ in naṣb or jazm. A few are meanings (maʿnawī): the mubtadaʾ is in rafʿ because it stands at the head free of any governor (al-ibtidāʾ), and the muḍāriʿ is in rafʿ when nothing puts it in naṣb or jazm.",
-    "The idea is old, but two books made it a course of its own: ʿAbd al-Qāhir al-Jurjānī's al-ʿAwāmil al-miʾa, a hundred governors, read in the Indian madrasa, and Imām Birgivī's al-ʿAwāmil al-jadīda, sixty governors with the governed and the states of iʿrāb, the first book of naḥw of the Ottoman madrasa."
+    "In قَامَ زَيْدٌ (qāma Zaydun), “Zayd stood”, the verb qāma is the governor (ʿāmil), Zayd is the governed word (maʿmūl), and his rafʿ is the work done (ʿamal). In the madrasa no ending is left without its governor: of every word one asks what put its ending there.",
+    "How does a verb do that? Ibn al-Ḥājib gives a chain of three. The governor brings about a meaning, and the meaning calls for an ending. Qāma makes Zayd a doer, and being a doer calls for rafʿ.",
+    "Most governors are words (lafẓī): a verb, a particle or a noun. Two are only ideas (maʿnawī). The subject of a sentence such as Zaydun qāʾimun, “Zayd is standing”, has no word before it, and what puts it in rafʿ is its standing at the head (al-ibtidāʾ). The present verb is in rafʿ because no word gives it naṣb or jazm or, as the Basrans say, because it stands where a noun could stand.",
+    "A word can govern and be governed at once. In ضَرَبَ زَيْدٌ غُلَامَ عَمْرٍو (ḍaraba Zaydun ghulāma ʿAmrin), “Zayd hit ʿAmr's servant”, ghulāma has its naṣb from the verb and gives ʿAmr his jarr. Other words, such as hal, “is it that…?”, govern nothing. Two short books teach naḥw as a list of governors: al-Jurjānī's al-ʿAwāmil al-miʾa, a hundred of them, and Birgivī's al-ʿAwāmil, sixty."
+  ],
+  "recognise": [
+    "A noun in jarr: the word just before it governs it, a particle of jarr or the first noun of an iḍāfa.",
+    "Another noun: look for the verb of which it is the doer or the object, or for a word such as inna or kāna.",
+    "No such word? If the noun heads the sentence, its governor is the ibtidāʾ.",
+    "A present verb: look for lan, lam or another particle. If there is none, its freedom from them is the governor.",
+    "A word that follows another, such as an adjective, has the same governor as the word it follows."
+  ],
+  "kinds": [
+    {
+      "name": "The verb",
+      "arabic": "الْفِعْلُ",
+      "text": "Every verb governs. It gives its doer rafʿ and its object naṣb.",
+      "example": "ضَرَبَ زَيْدٌ عَمْرًا"
+    },
+    {
+      "name": "The particle",
+      "arabic": "الْحَرْفُ",
+      "text": "Some govern nouns, as bi- and inna; some the present verb, as lan and lam; some nothing.",
+      "example": "مَرَرْتُ بِزَيْدٍ"
+    },
+    {
+      "name": "The noun",
+      "arabic": "الِاسْمُ",
+      "text": "The first noun of an iḍāfa gives jarr. A participle or a maṣdar can govern as its verb does.",
+      "example": "غُلَامُ زَيْدٍ"
+    },
+    {
+      "name": "The abstract governor",
+      "arabic": "الْعَامِلُ الْمَعْنَوِيُّ",
+      "text": "Not a word but an idea. It gives rafʿ to the subject and to the plain present verb.",
+      "example": "زَيْدٌ قَائِمٌ"
+    }
   ],
   "examples": [
     {
       "arabic": "قَامَ زَيْدٌ",
-      "text": "Zayd stood: the verb is the governor, zaydun the governed, in rafʿ."
+      "text": "Zayd stood.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "قَامَ", "role": "past verb: the governor" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma: governed by qāma" }
+      ]
     },
     {
       "arabic": "مَرَرْتُ بِزَيْدٍ",
-      "text": "I passed by Zayd: the particle bi- governs zaydin and puts it in jarr."
+      "text": "I passed by Zayd.",
+      "source": "Hidāyat al-naḥw",
+      "irab": [
+        { "word": "مَرَرْتُ", "role": "past verb; it governs its doer, the tāʾ, which is in the place of rafʿ" },
+        { "word": "بِزَيْدٍ", "role": "bi- is the governor; Zayd is in jarr with kasra" }
+      ]
+    },
+    {
+      "arabic": "إِذَا جَاءَ نَصْرُ اللَّهِ",
+      "text": "When God's help comes.",
+      "source": "al-Naṣr 110:1",
+      "irab": [
+        { "word": "إِذَا", "role": "“when”, fixed on sukūn, in the place of naṣb as an adverb" },
+        { "word": "جَاءَ", "role": "past verb: the governor of the next word" },
+        { "word": "نَصْرُ", "role": "its doer (fāʿil), in rafʿ with ḍamma; as first noun of an iḍāfa it governs the next word" },
+        { "word": "اللَّهِ", "role": "muḍāf ilayhi, in jarr with kasra, governed by naṣru" }
+      ]
     }
   ],
-  "related": [
-    "irab",
-    "anwa-al-irab",
-    "inna-wa-akhawatuha"
+  "compare": [
+    {
+      "slug": "fail",
+      "text": "The two sound alike, and in English both could be called “what acts”. الْفَاعِلُ (al-fāʿil) is the one of whom the act is said; الْعَامِلُ (al-ʿāmil) is what gives a word its ending. In qāma Zaydun the fāʿil is Zayd and the ʿāmil is the verb."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "kafiya"
-  ]
+  "passages": [
+    { "book": "awamil", "lesson": 1, "text": 2 },
+    { "book": "hidaya", "lesson": 4, "text": 3 },
+    { "book": "izhar", "lesson": 2, "text": 0 },
+    { "book": "kafiya", "lesson": 6, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 3 },
+    { "book": "nahwmir", "lesson": 19 },
+    { "book": "nahwmir", "lesson": 33 },
+    { "book": "awamil", "lesson": 1 },
+    { "book": "izhar", "lesson": 2 },
+    { "book": "izhar", "lesson": 23 },
+    { "book": "kafiya", "lesson": 6 },
+    { "book": "jami", "lesson": 15 }
+  ],
+  "quiz": ["ajurrumiyya-3-2", "kafiya-6-2", "kafiya-6-5", "awamil-1-3", "izhar-2-4"],
+  "related": ["irab", "huruf-al-jarr", "inna-wa-akhawatuha", "kana-wa-akhawatuha", "nawasib-jawazim", "taqdir"],
+  "books": ["ajurrumiyya", "kafiya", "qatr"]
 }

@@ -1,34 +1,74 @@
 {
   "slug": "khafd",
   "name": "Khafḍ, the Kufan name for jarr",
-  "arabic": "الخَفْضُ",
+  "arabic": "الْخَفْضُ",
   "transliteration": "al-khafḍ",
-  "alsoKnownAs": [
-    "khafd",
-    "khafḍ",
-    "makhfud",
-    "makhfūḍ",
-    "jarr",
-    "genitive"
-  ],
+  "alsoKnownAs": ["khafd", "khafdh", "khafḍ", "makhfud", "makhfūḍ", "makhfudat", "huruf al-khafd", "jarr", "genitive"],
   "category": "jargon",
-  "definition": "The Kufan name of the case the Basrans call jarr: the state of the noun after a particle of jarr or as the second term of an iḍāfa.",
+  "definition": "The Kufan name of the case the Basrans call jarr: the state of a noun after a particle such as bi-, or as second noun of an iḍāfa.",
+  "facts": {
+    "english": "Genitive",
+    "state": "Of nouns only",
+    "plural": "مَخْفُوضَاتٌ (makhfūḍāt), the nouns in it"
+  },
   "body": [
-    "The two schools named the cases differently. The Basrans said jarr, 'drawing', since the particle draws the meaning of the verb to the noun; the Kufans said khafḍ, 'lowering', from the lowering of the jaw in saying the kasra. The handbooks of the Basran line use jarr, but al-Ājurrūmiyya uses khafḍ, and its chapter 'the nouns in khafḍ' is one of the Kufan traces in Ibn Ājurrūm's book.",
-    "Other pairs are like it: the Kufans called the particles of jarr 'the particles of attribute' (ḥurūf al-ṣifāt), the adjective naʿt where the Basrans also said ṣifa, and the pronoun of separation ʿimād."
+    "In مَرَرْتُ بِزَيْدٍ (marartu bi-Zaydin), “I passed by Zayd”, Zayd ends in -in. A Basran says that he is in jarr and calls him majrūr. A Kufan says that he is in khafḍ and calls him makhfūḍ. The state is the same, and so are its signs: kasra, yāʾ and fatḥa. Only the name differs.",
+    "Each name has its own picture. Jarr is “drawing”: the particles, says Jāmī, draw the meaning of the verb towards the noun after them. Khafḍ is “lowering”: the grammarians explained it from the lower jaw, which goes down when one says the kasra. In the same way the particles are ḥurūf al-jarr for the one school and ḥurūf al-khafḍ for the other.",
+    "Beginners meet the word early, for al-Ājurrūmiyya uses it throughout, from its first signs of the noun to its last chapter, “the nouns in khafḍ”. It is one of the Kufan traces in Ibn Ājurrūm's book. Two others are that he counts the imperative as a verb in jazm, and that he lists kayfamā, “however”, among the words that give jazm.",
+    "The word alone does not make a writer a Kufan. Ibn Hishām says jarr in his chapter on the four states, and khafḍ in his chapter on these nouns. In most later books the usual word is jarr."
+  ],
+  "recognise": [
+    "Read khafḍ as jarr, makhfūḍ as majrūr, and ḥurūf al-khafḍ as ḥurūf al-jarr. Nothing else changes.",
+    "In a list of four states, rafʿ, naṣb, khafḍ and jazm, it is the third, the one that verbs do not have.",
+    "The verb is yukhfaḍu, “it is put in khafḍ”. The book then names the cause: a particle, an iḍāfa, or the noun it follows."
   ],
   "examples": [
     {
       "arabic": "مَرَرْتُ بِزَيْدٍ",
-      "text": "I passed by Zayd: zaydin is majrūr for a Basran, makhfūḍ for a Kufan and for al-Ājurrūmiyya."
+      "text": "I passed by Zayd: Zaydin is majrūr for a Basran, makhfūḍ for a Kufan and in al-Ājurrūmiyya.",
+      "irab": [
+        { "word": "مَرَرْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ" },
+        { "word": "بِزَيْدٍ", "role": "bi- and its noun, in khafḍ (jarr) with kasra" }
+      ]
+    },
+    {
+      "arabic": "فَالِاسْمُ يُعْرَفُ بِالْخَفْضِ وَالتَّنْوِينِ",
+      "text": "“The noun is known by khafḍ and by tanwīn.” So the book begins its signs of the noun: a word that can end in the -i of khafḍ is a noun.",
+      "source": "al-Ājurrūmiyya"
+    },
+    {
+      "arabic": "وَلِلْخَفْضِ ثَلَاثُ عَلَامَاتٍ: الْكَسْرَةُ وَالْيَاءُ وَالْفَتْحَةُ",
+      "text": "“Khafḍ has three signs: the kasra, the yāʾ and the fatḥa.” They are the three signs that other books give for jarr.",
+      "source": "al-Ājurrūmiyya"
+    },
+    {
+      "arabic": "يُخْفَضُ الِاسْمُ إِمَّا بِحَرْفٍ مُشْتَرَكٍ",
+      "text": "“A noun is put in khafḍ either by a shared particle”: Ibn Hishām opens his chapter with the word. The shared particles are those that take a pronoun as well as a noun.",
+      "source": "Qaṭr al-nadā"
     }
   ],
-  "related": [
-    "anwa-al-irab",
-    "basriyyun-kufiyyun",
-    "imad"
+  "compare": [
+    {
+      "slug": "jarr",
+      "text": "There is nothing to tell apart: one state, two names. The page on jarr has its signs, its causes and more examples."
+    }
   ],
-  "books": [
-    "ajurrumiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 35, "text": 0 },
+    { "book": "ajurrumiyya", "lesson": 3, "text": 1 },
+    { "book": "qatr", "lesson": 37, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 2 },
+    { "book": "ajurrumiyya", "lesson": 3 },
+    { "book": "ajurrumiyya", "lesson": 6 },
+    { "book": "ajurrumiyya", "lesson": 35 },
+    { "book": "qatr", "lesson": 5 },
+    { "book": "qatr", "lesson": 37 },
+    { "book": "jami", "lesson": 197 },
+    { "book": "alfiyya", "lesson": 104 }
+  ],
+  "quiz": ["ajurrumiyya-3-3", "ajurrumiyya-6-2", "ajurrumiyya-35-1", "ajurrumiyya-35-2"],
+  "related": ["jarr", "anwa-al-irab", "huruf-al-jarr", "idafa", "basriyyun-kufiyyun", "imad"],
+  "books": ["ajurrumiyya", "qatr"]
 }

@@ -1,38 +1,199 @@
 {
   "slug": "mahmuz",
   "name": "The hamzated verb (mahmūz)",
-  "arabic": "المَهْمُوزُ",
+  "arabic": "الْمَهْمُوزُ",
   "transliteration": "al-mahmūz",
   "alsoKnownAs": [
     "mahmuz",
-    "mahmūz",
-    "hamzated verb"
+    "mahmooz",
+    "hamzated verb",
+    "verb with hamza",
+    "mahmūz al-fāʾ",
+    "mahmūz al-ʿayn",
+    "mahmūz al-lām",
+    "khudh kul mur"
   ],
   "category": "sound-weak",
-  "definition": "A verb with a hamza among its root letters: first (akhadha), middle (saʾala) or last (qaraʾa).",
+  "definition": "A verb with a hamza among its root letters: first, as akhadha, “to take”, middle, as saʾala, “to ask”, or last, as qaraʾa, “to read”.",
+  "facts": {
+    "english": "Hamzated verb",
+    "opposite": "السَّالِمُ (al-sālim), the plain sound verb"
+  },
   "body": [
-    "The hamza counts as a sound letter but is softened or dropped in some forms. Three verbs with a first hamza lose it in the imperative, by a usage the books take from the Arabs: khudh from akhadha, kul from akala and mur from amara. A middle hamza may drop and give its vowel to the letter before it, as in sal, an imperative of saʾala; a final one makes the verb behave in places like a defective."
+    "The hamza can stand in three places of the root: first in أَخَذَ (akhadha), “he took”, in the middle in سَأَلَ (saʾala), “he asked”, last in قَرَأَ (qaraʾa), “he read”. The verb is named after that place. Fāʾ, ʿayn and lām are the names of the first, second and third root letter, so these are mahmūz al-fāʾ, mahmūz al-ʿayn and mahmūz al-lām.",
+    "The hamza is not a weak letter. Al-ʿIzzī says that the hamzated verb is conjugated like the sound one: أَمَلَ يَأْمُلُ (amala yaʾmulu), “to hope”, goes like naṣara yanṣuru, “to help”. But a hamza is hard to say, for it comes from the farthest part of the throat, and so it is sometimes lightened. For that reason the primers give the verb a class of its own. Al-Shāfiya counts it as sound.",
+    "One lightening is required. When two hamzas meet in a word and the second is silent, it becomes the long vowel of the first: آمَنَ (āmana), “he believed”, from the root ʾ-m-n. Most others are free. In يَرَى (yarā), “he sees”, from رَأَى (raʾā), the Arabs agreed on dropping the hamza.",
+    "Three imperatives lost their hamza against the rule, because they are so much used: خُذْ (khudh), “take!”, كُلْ (kul), “eat!”, and مُرْ (mur), “command!”. After wa- the full form of the last one is better: وَأْمُرْ (wa-ʾmur), “and command”."
+  ],
+  "recognise": [
+    "Leave out the added letters and look for a hamza in what is left. The hamza of akrama, “he honoured”, is added, so that verb is not mahmūz.",
+    "Look past the spelling. The hamza may sit on an alif, a wāw or a yāʾ: سَأَلَ (saʾala), لَؤُمَ (laʾuma), “he was mean”, سُئِلَ (suʾila), “he was asked”.",
+    "A long vowel at the very start of a word, after a hamza, often hides a second hamza: āmana, īmān, “faith”.",
+    "Khudh, kul and mur show no hamza at all. Go back to the past: akhadha, akala, amara."
+  ],
+  "kinds": [
+    {
+      "name": "Hamza first",
+      "arabic": "مَهْمُوزُ الْفَاءِ",
+      "text": "In the imperative two hamzas meet, and the second becomes a long vowel: ūmul, “hope!”.",
+      "example": "أَخَذَ"
+    },
+    {
+      "name": "Hamza in the middle",
+      "arabic": "مَهْمُوزُ الْعَيْنِ",
+      "text": "The hamza may give its vowel to a silent letter before it and drop: sal, “ask!”, for isʾal.",
+      "example": "سَأَلَ"
+    },
+    {
+      "name": "Hamza last",
+      "arabic": "مَهْمُوزُ اللَّامِ",
+      "text": "The past goes like that of a sound verb. With a weak middle as well, it is jāʾa, “he came”.",
+      "example": "قَرَأَ"
+    }
   ],
   "examples": [
     {
-      "arabic": "خُذْ – كُلْ – مُرْ",
-      "text": "khudh, kul, mur: the imperatives of akhadha, akala and amara, without their hamza."
+      "arabic": "خُذْ وَكُلْ وَمُرْ",
+      "text": "khudh, kul, mur, “take!, eat!, command!”: without their hamza.",
+      "source": "al-Maqṣūd",
+      "irab": [
+        {
+          "word": "خُذْ",
+          "role": "imperative of akhadha, root ʾ-kh-dh: the root's hamza has dropped, and no other is needed in front"
+        },
+        {
+          "word": "وَكُلْ",
+          "role": "the wāw joins; imperative of akala, root ʾ-k-l"
+        },
+        {
+          "word": "وَمُرْ",
+          "role": "the wāw joins; imperative of amara, root ʾ-m-r"
+        }
+      ]
     },
     {
-      "arabic": "سَأَلَ – يَسْأَلُ",
-      "text": "saʾala, yasʾalu: middle hamza."
+      "arabic": "سَأَلَ يَسْأَلُ",
+      "text": "saʾala yasʾalu, “to ask”: the hamza stays.",
+      "source": "al-ʿIzzī",
+      "irab": [
+        {
+          "word": "سَأَلَ",
+          "role": "past, root s-ʾ-l, measure faʿala: nothing has changed"
+        },
+        {
+          "word": "يَسْأَلُ",
+          "role": "muḍāriʿ, measure yafʿalu; yasālu is allowed, with the hamza lightened to an alif"
+        }
+      ]
     },
     {
       "arabic": "قَرَأَ",
-      "text": "qaraʾa: final hamza."
+      "text": "qaraʾa, “he read”: the hamza is the last root letter.",
+      "source": "Bināʾ al-afʿāl"
+    },
+    {
+      "arabic": "خُذِ الْعَفْوَ وَأْمُرْ بِالْعُرْفِ",
+      "text": "Take to pardon, and command what is right.",
+      "source": "al-Aʿrāf 7:199",
+      "irab": [
+        {
+          "word": "خُذِ",
+          "role": "imperative of akhadha, its hamza dropped, fixed on sukūn; the kasra only joins it to the next word; its doer is hidden: “you”"
+        },
+        {
+          "word": "الْعَفْوَ",
+          "role": "direct object, in naṣb with fatḥa"
+        },
+        {
+          "word": "وَأْمُرْ",
+          "role": "the wāw joins; imperative of amara, root ʾ-m-r, with its hamza kept, fixed on sukūn; its doer is hidden: “you”"
+        },
+        {
+          "word": "بِالْعُرْفِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; attached to the verb"
+        }
+      ]
     }
   ],
+  "compare": [
+    {
+      "slug": "mutall",
+      "text": "A weak letter often changes, a hamza mostly stays. Add -tu, “I”: سَأَلْتُ (saʾaltu), “I asked”, has kept its hamza, قُلْتُ (qultu), “I said”, has lost the wāw of q-w-l."
+    },
+    {
+      "slug": "hamzat-al-wasl",
+      "text": "The hamza of اُنْصُرْ (unṣur), “help!”, is not a root letter. It is there to begin on, and it goes when a word comes before. The hamza of akhadha belongs to the root and is always said."
+    }
+  ],
+  "passages": [
+    {
+      "book": "bina",
+      "lesson": 16,
+      "text": 0
+    },
+    {
+      "book": "maqsud",
+      "lesson": 29,
+      "text": 2
+    },
+    {
+      "book": "izzi",
+      "lesson": 28,
+      "text": 0
+    },
+    {
+      "book": "marah",
+      "lesson": 36,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "bina",
+      "lesson": 16
+    },
+    {
+      "book": "maqsud",
+      "lesson": 29
+    },
+    {
+      "book": "izzi",
+      "lesson": 28
+    },
+    {
+      "book": "izzi",
+      "lesson": 29
+    },
+    {
+      "book": "marah",
+      "lesson": 36
+    },
+    {
+      "book": "marah",
+      "lesson": 41
+    },
+    {
+      "book": "shafiya",
+      "lesson": 145
+    }
+  ],
+  "quiz": [
+    "bina-16-2",
+    "bina-16-5",
+    "izzi-28-1",
+    "izzi-28-3",
+    "maqsud-29-4"
+  ],
   "related": [
-    "mudaaf",
+    "takhfif-al-hamza",
     "sahih",
-    "ilal"
+    "mudaaf",
+    "mutall",
+    "hamzat-al-wasl"
   ],
   "books": [
-    "izzi"
+    "izzi",
+    "shafiya",
+    "alfiyya"
   ]
 }

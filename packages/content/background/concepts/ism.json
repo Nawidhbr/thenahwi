@@ -1,35 +1,192 @@
 {
   "slug": "ism",
-  "name": "The noun",
-  "arabic": "الاِسْمُ",
+  "term": "ism",
+  "name": "The noun (ism)",
+  "arabic": "الِاسْمُ",
   "transliteration": "al-ism",
   "alsoKnownAs": [
     "ism",
+    "al-ism",
+    "isim",
+    "esm",
     "noun",
-    "name"
+    "name",
+    "signs of the noun",
+    "ʿalāmāt al-ism",
+    "nominal",
+    "substantive"
   ],
   "category": "word",
-  "definition": "A word that shows a meaning in itself without tying it to a time: a person, a thing or a quality.",
+  "definition": "A word that has a meaning by itself and is not tied to a time: a person, a thing or a quality, such as rajul, “a man”, or ʿilm, “knowledge”.",
+  "facts": {
+    "english": "Noun, but also pronoun and adjective",
+    "state": "Rafʿ, naṣb or jarr, never jazm",
+    "asks": "Who? What?",
+    "plural": "أَسْمَاءٌ (asmāʾ)"
+  },
   "body": [
-    "Nouns name: رَجُلٌ (a man), كِتَابٌ (a book), عِلْمٌ (knowledge), زَيْدٌ (Zayd). Unlike a verb, a noun carries no tense.",
-    "Al-Ājurrūmiyya gives the noun four signs: the kasra of khafḍ, tanwīn, the article al-, and the particles of khafḍ before it, as in فِي البَيْتِ (in the house). A word that takes one of them is a noun."
+    "رَجُلٌ (rajulun), “a man”, names someone you can see, عِلْمٌ (ʿilmun), “knowledge”, something you cannot. Both give their meaning on their own, and neither says when. That is how the books define the noun: it shows a meaning in itself, not joined with the past, the present or the future. Even الْيَوْمَ (al-yawma), “today”, is a noun: time is what it names, not something added to an act.",
+    "The ism is wider than the English noun. Pronouns (“he”), pointing words (“this”), relatives (“the one who”), adjectives and participles all belong to it, for they are neither verbs nor particles and something can be said of them.",
+    "The beginner knows a noun by its signs. Al-Ājurrūmiyya gives four: khafḍ (jarr), the ending in -i; tanwīn, the -n after the last vowel; the article al-; and a particle of jarr before it, as in فِي الْبَيْتِ (fī al-bayti), “in the house”. One sign is enough, and some never meet: a noun has al- or tanwīn, not both.",
+    "One more sign reaches further than these: something is said of the word. The -tu of ضَرَبْتُ (ḍarabtu), “I hit”, takes no al- and no tanwīn, but the hitting is said of it, so it is a noun. Only a noun can be what a sentence is about. The Basrans derive the name ism from sumuww, “rising”, because the noun rises above the other two kinds; the Kufans from wasm, “a mark”."
+  ],
+  "recognise": [
+    "Put al- before it: الرَّجُلُ (al-rajulu), “the man”. If that is good Arabic, it is a noun.",
+    "Listen for tanwīn at its end: -un, -an or -in.",
+    "Look before it for a particle of jarr such as min, fī or bi-.",
+    "Ask whether something is said of it. This finds the pronouns and the pointing words, which take neither al- nor tanwīn.",
+    "Look at a tāʾ at its end. With a vowel, as in قَائِمَةٌ (qāʾimatun), “standing”, it belongs to a noun; the silent one in ḍarabat, “she hit”, belongs to a verb."
+  ],
+  "kinds": [
+    {
+      "name": "The inflected noun",
+      "arabic": "الْمُعْرَبُ",
+      "text": "Its end changes with the word that governs it: Zaydun, Zaydan, Zaydin.",
+      "example": "رَأَيْتُ زَيْدًا"
+    },
+    {
+      "name": "The fixed noun",
+      "arabic": "الْمَبْنِيُّ",
+      "text": "Its end stays the same everywhere, as in “these”; its case is only in its place.",
+      "example": "هَؤُلَاءِ"
+    },
+    {
+      "name": "The plain noun",
+      "arabic": "الْجَامِدُ",
+      "text": "Not derived from another word: “your brother” in “Zayd is your brother”.",
+      "example": "زَيْدٌ أَخُوكَ"
+    },
+    {
+      "name": "The derived noun",
+      "arabic": "الْمُشْتَقُّ",
+      "text": "A participle or a word like it: “standing”. It holds a hidden pronoun, as a verb does.",
+      "example": "زَيْدٌ قَائِمٌ"
+    }
   ],
   "examples": [
     {
-      "arabic": "الكِتَابُ",
-      "text": "al-kitābu, the book: the article al- marks a noun."
+      "arabic": "الْكِتَابُ",
+      "text": "The book: the article al- marks a noun."
     },
     {
       "arabic": "كِتَابٌ",
-      "text": "kitābun, a book: tanwīn marks a noun."
+      "text": "A book: tanwīn marks a noun."
+    },
+    {
+      "arabic": "أَنَا قَائِمٌ",
+      "text": "I am standing.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        {
+          "word": "أَنَا",
+          "role": "a noun, for something is said of it: a pronoun, subject (mubtadaʾ), in the place of rafʿ"
+        },
+        {
+          "word": "قَائِمٌ",
+          "role": "a noun, for it takes tanwīn: the predicate (khabar), in rafʿ with ḍamma"
+        }
+      ]
+    },
+    {
+      "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "text": "Praise be to God, Lord of the worlds. Four nouns, each with a sign.",
+      "source": "al-Fātiḥa 1:2",
+      "irab": [
+        {
+          "word": "الْحَمْدُ",
+          "role": "a noun, for it has al-: subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "لِلَّهِ",
+          "role": "the lām of jarr and the name of God, in jarr with kasra; attached to an unsaid “is settled”: the predicate (khabar)"
+        },
+        {
+          "word": "رَبِّ",
+          "role": "a noun, for it is in jarr: adjective of the name of God, in jarr with kasra; it is muḍāf"
+        },
+        {
+          "word": "الْعَالَمِينَ",
+          "role": "a noun, for it has al- and is in jarr: muḍāf ilayhi, in jarr with yāʾ"
+        }
+      ]
     }
   ],
-  "related": [
-    "kalima",
-    "fil",
-    "harf"
+  "compare": [
+    {
+      "slug": "fil",
+      "text": "ضَرْبٌ (ḍarbun), “hitting”, and ضَرَبَ (ḍaraba), “he hit”, name the same act. The verb brings a time with it, the past. The noun does not."
+    },
+    {
+      "slug": "harf",
+      "text": "الِابْتِدَاءُ (al-ibtidāʾ), “beginning”, and مِنْ (min), “from”, have the same meaning at heart. You can speak about the first: “beginning is hard”. The second says nothing until you add from where."
+    }
   ],
-  "term": "ism",
+  "passages": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 2,
+      "text": 0
+    },
+    {
+      "book": "qatr",
+      "lesson": 1,
+      "text": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 3,
+      "text": 0
+    }
+  ],
+  "lessons": [
+    {
+      "book": "ajurrumiyya",
+      "lesson": 2
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 6
+    },
+    {
+      "book": "hidaya",
+      "lesson": 2
+    },
+    {
+      "book": "izhar",
+      "lesson": 1
+    },
+    {
+      "book": "qatr",
+      "lesson": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 3
+    },
+    {
+      "book": "jami",
+      "lesson": 9
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 3
+    }
+  ],
+  "quiz": [
+    "ajurrumiyya-2-1",
+    "ajurrumiyya-2-5",
+    "qatr-1-3",
+    "kafiya-3-4",
+    "kafiya-3-1"
+  ],
+  "related": [
+    "fil",
+    "harf",
+    "kalima",
+    "tanwin",
+    "lam-al-tarif",
+    "huruf-al-jarr"
+  ],
   "books": [
     "ajurrumiyya",
     "qatr",

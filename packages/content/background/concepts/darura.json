@@ -3,28 +3,97 @@
   "name": "Poetic licence (ḍarūra)",
   "arabic": "الضَّرُورَةُ",
   "transliteration": "al-ḍarūra",
-  "alsoKnownAs": [
-    "darura",
-    "ḍarūra",
-    "darurat al-shir",
-    "poetic licence",
-    "licence of verse"
-  ],
+  "alsoKnownAs": ["darura", "darurah", "daroorah", "ḍarūrat al-shiʿr", "darurat al-shir", "al-iḍṭirār", "idtirar", "poetic licence", "poetic license", "necessity of verse", "metrical necessity"],
   "category": "jargon",
-  "definition": "What a poet may do for the sake of metre or rhyme that is not allowed in prose: adding or dropping tanwīn, lengthening or shortening a vowel, changing the order of words.",
+  "definition": "What a poet may do for the sake of metre or rhyme and prose does not allow, such as giving tanwīn to a noun that is barred from it.",
+  "facts": {
+    "english": "Poetic licence, metrical necessity",
+    "plural": "ضَرَائِرُ (ḍarāʾir)",
+    "opposite": "سَعَةُ الْكَلَامِ (saʿat al-kalām), free speech"
+  },
   "body": [
-    "The grammarians kept a list of the licences of verse (ḍarāʾir al-shiʿr); Ibn ʿUṣfūr wrote a book of them. A counterexample from poetry is often answered 'this is a ḍarūra', which saves the rule for prose. The two schools disagreed over how far the licence goes: the Kufans allowed, for instance, a diptote to be made a triptote in verse more freely than the Basrans, and al-Inṣāf records several such questions.",
-    "The best-known example in the books is the line of Imruʾ al-Qays in which the woman's name ʿUnayza, a diptote, takes tanwīn for the metre."
+    "Ḍarūra means “necessity”. A line of verse has its metre, and sometimes a word does not fit in the form the rule gives it. Imruʾ al-Qays wants to say “the litter of ʿUnayza”. The name of a woman takes no tanwīn and has fatḥa in jarr: ʿUnayzata. His metre needs one sound more, and he says عُنَيْزَةٍ (ʿUnayzatin). The grammarians call this a ḍarūra. Ibn Mālik uses another word of the same root, iḍṭirār, “constraint”.",
+    "Jāmī explains it as the need of the metre or the care for a rhyme. He counts it also as a need where the line would stand without the licence, but limp.",
+    "Not every liberty is agreed upon. To give a barred noun its tanwīn is allowed by all, for it takes the noun back to its origin. To take the tanwīn from a noun that has it is disputed: the Kufans, al-Akhfash and al-Fārisī allow it, most Basrans refuse. So too with length: all allow a poet to shorten a noun such as al-ḥidhāʾ, “the shoe”, to al-ḥidhā; only the Kufans allow him to lengthen a short one.",
+    "The word matters most in an argument. When someone proves a rule with a line of verse, the other side may answer “this is a ḍarūra”: the poet was forced, so nothing follows for prose. Ibn ʿUṣfūr wrote a whole book on such licences."
+  ],
+  "kinds": [
+    {
+      "name": "Tanwīn on a barred noun",
+      "arabic": "صَرْفُ مَا لَا يَنْصَرِفُ",
+      "text": "Agreed by all: maṣāʾibun, “misfortunes”. With maṣāʾibu, as in prose, the metre would break.",
+      "example": "صُبَّتْ عَلَيَّ مَصَائِبٌ"
+    },
+    {
+      "name": "Tanwīn on a name that is called",
+      "arabic": "تَنْوِينُ الْمُنَادَى",
+      "text": "The poet may keep the ḍamma or change it to naṣb.",
+      "example": "سَلَامُ اللَّهِ يَا مَطَرٌ عَلَيْهَا"
+    },
+    {
+      "name": "Yā with al-",
+      "arabic": "يَا مَعَ أَلْ",
+      "text": "“O you two boys”. In prose one says yā ayyuhā. The Kufans allow it everywhere.",
+      "example": "فَيَا الْغُلَامَانِ اللَّذَانِ فَرَّا"
+    },
+    {
+      "name": "A name cut short outside the call",
+      "arabic": "التَّرْخِيمُ فِي غَيْرِ النِّدَاءِ",
+      "text": "Māl for Mālik. In prose only a name that is called is shortened.",
+      "example": "طَرِيفُ بْنُ مَالٍ"
+    }
   ],
   "examples": [
     {
-      "arabic": "وَيَوْمَ دَخَلْتُ الخِدْرَ خِدْرَ عُنَيْزَةٍ",
-      "text": "Imruʾ al-Qays: ʿunayzatin with tanwīn, which a woman's name does not take in prose: a ḍarūra of verse."
+      "arabic": "وَيَوْمَ دَخَلْتُ الْخِدْرَ خِدْرَ عُنَيْزَةٍ",
+      "text": "And the day I entered the litter, the litter of ʿUnayza.",
+      "source": "Imruʾ al-Qays, quoted on the Alfiyya",
+      "irab": [
+        { "word": "وَيَوْمَ", "role": "the wāw joins; a noun of time, in naṣb with fatḥa, muḍāf to the sentence after it" },
+        { "word": "دَخَلْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ" },
+        { "word": "الْخِدْرَ", "role": "the place entered, in naṣb with fatḥa" },
+        { "word": "خِدْرَ", "role": "badal of it, in naṣb with fatḥa; it is muḍāf" },
+        { "word": "عُنَيْزَةٍ", "role": "muḍāf ilayhi, in jarr with kasra and tanwīn: the ḍarūra; in prose it is ʿUnayzata, in jarr with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "وَأُجِيبَ عَنْهُ بِأَنَّ هَذَا لِضَرُورَةِ الشِّعْرِ",
+      "text": "“It was answered that this is for the necessity of verse.” So Jāmī reports the reply to those who proved from a line that a pronoun may stand in the doer before the object it refers to. The rule, he adds, speaks of free speech.",
+      "source": "Sharḥ Jāmī"
+    },
+    {
+      "arabic": "وَلِاضْطِرَارٍ أَوْ تَنَاسُبٍ صُرِفْ ذُو الْمَنْعِ",
+      "text": "“And for constraint or for harmony the barred word is declined.” The rule of ʿUnayzatin in Ibn Mālik's verse. Harmony means matching the word beside it, and that happens in prose too.",
+      "source": "al-Alfiyya"
     }
   ],
-  "related": [
-    "shadhdh",
-    "shahid"
+  "compare": [
+    {
+      "slug": "shadhdh",
+      "text": "Shādhdh is any form against the rule, in prose or verse. A ḍarūra belongs to verse alone and has a reason, the metre or the rhyme."
+    },
+    {
+      "slug": "shahid",
+      "text": "A shāhid is a line quoted to prove a rule; ḍarūra is one of the answers by which its proof is refused."
+    }
   ],
-  "books": []
+  "passages": [
+    { "book": "kafiya", "lesson": 11, "text": 0 },
+    { "book": "izhar", "lesson": 46, "text": 4 },
+    { "book": "jami", "lesson": 35, "text": 2 },
+    { "book": "alfiyya", "lesson": 187, "text": 1 }
+  ],
+  "lessons": [
+    { "book": "izhar", "lesson": 46 },
+    { "book": "kafiya", "lesson": 11 },
+    { "book": "kafiya", "lesson": 54 },
+    { "book": "jami", "lesson": 21 },
+    { "book": "jami", "lesson": 35 },
+    { "book": "alfiyya", "lesson": 187 },
+    { "book": "alfiyya", "lesson": 162 },
+    { "book": "alfiyya", "lesson": 214 }
+  ],
+  "quiz": ["kafiya-11-7", "jami-21-2", "alfiyya-187-3", "jami-35-7"],
+  "related": ["shahid", "shadhdh", "ghayr-munsarif", "tanwin", "khilaf", "tarkhim"],
+  "books": ["kafiya", "alfiyya"]
 }

@@ -3,35 +3,115 @@
   "name": "The absolute object (mafʿūl muṭlaq)",
   "arabic": "الْمَفْعُولُ الْمُطْلَقُ",
   "transliteration": "al-mafʿūl al-muṭlaq",
-  "alsoKnownAs": [
-    "maful mutlaq",
-    "mafʿūl muṭlaq",
-    "cognate accusative",
-    "al-maṣdar"
-  ],
+  "alsoKnownAs": ["maful mutlaq", "mafʿūl muṭlaq", "mafool mutlaq", "mafoul mutlaq", "cognate accusative", "unrestricted object", "al-maṣdar", "verbal noun in the accusative"],
   "category": "accusatives",
-  "definition": "The maṣdar in naṣb after its own verb, to confirm it, or to tell its kind or how often it was done.",
+  "definition": "A maṣdar in naṣb that repeats the act of its verb, to stress it or tell its kind or number: ḍarabtu ḍarban, “I really struck”.",
+  "facts": {
+    "english": "Cognate accusative",
+    "state": "Naṣb, always",
+    "asks": "What act? What kind? How often?"
+  },
   "body": [
-    "Al-Ājurrūmiyya teaches it under 'the maṣdar': the manṣūb noun that comes third in the conjugation of the verb (ḍaraba yaḍribu ḍarban). It is 'verbal' when its letters are the verb's (qataltuhu qatlan) and 'of meaning' when only its sense is (jalastu quʿūdan, I sat a sitting).",
-    "It is not an object of the act but the act itself named again: hence 'absolute', not tied by a preposition."
+    "ضَرَبْتُ ضَرْبًا (ḍarabtu ḍarban) is word for word “I struck a striking”, that is, “I really struck”. Ḍarban is the maṣdar, the noun that names the act of the verb. It does not tell whom I struck, but what I did. Al-Ājurrūmiyya calls it simply “the maṣdar”, the noun that comes third when one recites a verb: ḍaraba, yaḍribu, ḍarban.",
+    "The name says what sets it apart. The four other objects carry a particle in their names: done “to it” (bihi), “in it” (fīhi), “for it” (lahu), “with it” (maʿahu). This one has none. It is muṭlaq, “without a tie”, because it is the act itself.",
+    "It must be a maṣdar in naṣb, and what governs it must have the same meaning: a verb, but also a participle or another maṣdar. The letters may differ: جَلَسْتُ قُعُودًا (jalastu quʿūdan), “I sat down”, has two roots with one sense. In كَرِهْتُ قِيَامِي (karihtu qiyāmī), “I disliked my standing”, the verb does not mean “to stand”, so qiyāmī is a direct object.",
+    "Its verb may be left out. That is how شُكْرًا (shukran), “thanks”, and أَيْضًا (ayḍan), “also”, are explained: “I thank you a thanking”, “it returned a returning”."
+  ],
+  "recognise": [
+    "Look for a maṣdar in naṣb beside a verb, mostly with the same root letters.",
+    "Ask whether it names the same act as the verb. If it names another act, it is the reason or an object.",
+    "See what it adds. Alone, it stresses the verb. With an adjective or a muḍāf ilayhi, it tells the kind. On the pattern faʿla, or in the dual, it counts.",
+    "A number, a word such as kull, “all”, or the tool may stand in its place."
+  ],
+  "kinds": [
+    {
+      "name": "For emphasis",
+      "arabic": "التَّوْكِيدُ",
+      "text": "It says no more than the verb and makes it firm. It is always singular.",
+      "example": "ضَرَبْتُ ضَرْبًا"
+    },
+    {
+      "name": "For the kind",
+      "arabic": "النَّوْعُ",
+      "text": "It tells how the act was done: “I sat as the emir sits”.",
+      "example": "جَلَسْتُ جُلُوسَ الْأَمِيرِ"
+    },
+    {
+      "name": "For the number",
+      "arabic": "الْعَدَدُ",
+      "text": "It tells how many times, and may be dual or plural: “I struck two blows”.",
+      "example": "ضَرَبْتُ ضَرْبَتَيْنِ"
+    },
+    {
+      "name": "A word in its place",
+      "arabic": "النِّيَابَةُ عَنِ الْمَصْدَرِ",
+      "text": "Here a number has taken the naṣb of the maṣdar: “flog them eighty lashes” (al-Nūr 24:4).",
+      "example": "فَاجْلِدُوهُمْ ثَمَانِينَ جَلْدَةً"
+    }
   ],
   "examples": [
     {
       "arabic": "قَتَلْتُهُ قَتْلًا",
-      "text": "I killed him outright: a 'verbal' absolute object."
+      "text": "I killed him outright: the maṣdar has the letters of its verb, and the book calls it “verbal” (lafẓī).",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "قَتَلْتُهُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer, the hāʾ its direct object" },
+        { "word": "قَتْلًا", "role": "absolute object, in naṣb with fatḥa, for emphasis" }
+      ]
     },
     {
       "arabic": "جَلَسْتُ قُعُودًا",
-      "text": "I sat down: 'of meaning' (al-Ājurrūmiyya)."
+      "text": "I sat down: the maṣdar has only the meaning of its verb, and is called maʿnawī, “by meaning”.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "جَلَسْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer" },
+        { "word": "قُعُودًا", "role": "absolute object, in naṣb with fatḥa; it is the maṣdar of qaʿada, which also means “to sit”" }
+      ]
+    },
+    {
+      "arabic": "وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا",
+      "text": "And God spoke to Moses indeed.",
+      "source": "al-Nisāʾ 4:164",
+      "irab": [
+        { "word": "وَكَلَّمَ", "role": "the wāw joins; past verb, fixed on fatḥa" },
+        { "word": "اللَّهُ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
+        { "word": "مُوسَى", "role": "direct object, in naṣb with a fatḥa that cannot be heard on the alif" },
+        { "word": "تَكْلِيمًا", "role": "absolute object, in naṣb with fatḥa, for emphasis" }
+      ]
+    },
+    {
+      "arabic": "فَلَا تَمِيلُوا كُلَّ الْمَيْلِ",
+      "text": "So do not incline altogether: kulla stands in the place of the maṣdar.",
+      "source": "al-Nisāʾ 4:129"
     }
   ],
-  "related": [
-    "masdar",
-    "maful-bih"
+  "compare": [
+    {
+      "slug": "maful-lahu",
+      "text": "Both are maṣdars in naṣb. The absolute object repeats the act: ضَرَبْتُهُ ضَرْبًا (ḍarabtuhu ḍarban), “I really struck him”. The mafʿūl lahu gives its reason: ضَرَبْتُهُ تَأْدِيبًا (ḍarabtuhu taʾdīban), “I struck him to teach him manners”."
+    },
+    {
+      "slug": "maful-bih",
+      "text": "The direct object is what the act falls on, something other than the act. The absolute object is the act. In “God spoke to Moses indeed” (al-Nisāʾ 4:164) both stand side by side: Moses is the one spoken to, taklīman the speaking."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 26, "text": 0 },
+    { "book": "hidaya", "lesson": 16, "text": 1 },
+    { "book": "kafiya", "lesson": 40, "text": 0 },
+    { "book": "alfiyya", "lesson": 84, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 26 },
+    { "book": "hidaya", "lesson": 16 },
+    { "book": "izhar", "lesson": 33 },
+    { "book": "qatr", "lesson": 32 },
+    { "book": "kafiya", "lesson": 39 },
+    { "book": "kafiya", "lesson": 40 },
+    { "book": "alfiyya", "lesson": 84 },
+    { "book": "alfiyya", "lesson": 85 }
+  ],
+  "quiz": ["ajurrumiyya-26-1", "ajurrumiyya-26-3", "ajurrumiyya-26-2", "kafiya-39-3", "alfiyya-84-4"],
+  "related": ["masdar", "maful-bih", "maful-lahu", "ism-marra-haya", "tawkid", "zarf"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }
