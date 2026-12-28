@@ -461,6 +461,8 @@ export const CONCEPT_CATEGORIES = ["foundations", "word", "noun", "root", "verb"
 export const BackgroundConcept = z.object({
   slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   name: z.string().min(1),
+  /** The search title where the pattern of the others does not fit ("What is nahw? …"); at most 65 characters. */
+  title: z.string().min(1).max(65).optional(),
   arabic: z.string().min(1),
   transliteration: z.string().min(1),
   alsoKnownAs: z.array(z.string().min(1)).default([]),

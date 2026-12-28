@@ -299,7 +299,7 @@
 @media (max-width: 720px) {
   .gl-cols { display: none; }
   .gl-row, .gl-no-ar .gl-row { grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; padding: 12px 0; }
-  .gl-topic { display: none; }
+  .gl-topic, .gl-tr { display: none; }
   .gl-def { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; }
   .gl-ar { grid-column: 2; grid-row: 1 / span 3; align-self: start; }
   .gl-ar .kufi { font-size: 1.15rem; }
@@ -308,6 +308,11 @@
 .gl-examples > li, .gl-kinds > li, .gl-passages > li { padding: 16px 0; }
 .gl-example-ar { margin: 0 0 4px; font-size: 1.45rem; line-height: 1.9; }
 .kb-body .gl-example-text { margin: 0; color: var(--ink-2); }
+/* The parts of the page, in a row under the definition. */
+.gl-jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 8px; padding: 10px 0; border-block: 1px solid var(--hairline); font-size: 0.95rem; }
+.gl-jump a { padding-block: 4px; font-weight: 600; text-decoration: none; }
+.gl-jump a:hover { text-decoration: underline; }
+.kb-body h2[id] { scroll-margin-top: 72px; }
 /* How to recognise it: numbers, not tiles (house style). */
 .gl-steps { list-style: none; counter-reset: s; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
 .gl-steps > li { counter-increment: s; display: grid; grid-template-columns: 1.75rem minmax(0, 1fr); gap: 8px; padding: 12px 0; border-bottom: 1px solid var(--hairline); }

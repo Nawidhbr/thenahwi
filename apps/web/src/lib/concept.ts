@@ -55,6 +55,7 @@ export const shortTerm = (c: Pick<BackgroundConcept, "transliteration">) => {
  * longest of the forms that fits what a result shows (65 characters).
  */
 export function conceptTitle(c: BackgroundConcept, G: { pageTitle: string; pageTitleShort: string }): string {
+  if (c.title) return c.title;
   const v = { name: c.name, term: shortTerm(c), arabic: bareArabic(c) };
   return [fmt(G.pageTitle, v), fmt(G.pageTitleShort, v)].find((x) => x.length <= 65) ?? (c.name.length <= 65 ? c.name : v.term);
 }

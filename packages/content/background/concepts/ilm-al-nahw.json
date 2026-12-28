@@ -1,9 +1,22 @@
 {
   "slug": "ilm-al-nahw",
   "name": "Syntax (naḥw)",
+  "title": "What is nahw (النحو)? Arabic syntax explained",
   "arabic": "عِلْمُ النَّحْوِ",
   "transliteration": "ʿilm al-naḥw",
-  "alsoKnownAs": ["nahw", "nahu", "nahv", "naho", "what is nahw", "ilm al-nahw", "ilm un nahw", "ilm e nahw", "Arabic syntax", "Arabic grammar", "nahw and sarf"],
+  "alsoKnownAs": [
+    "nahw",
+    "nahu",
+    "nahv",
+    "naho",
+    "what is nahw",
+    "ilm al-nahw",
+    "ilm un nahw",
+    "ilm e nahw",
+    "Arabic syntax",
+    "Arabic grammar",
+    "nahw and sarf"
+  ],
   "category": "foundations",
   "definition": "Naḥw is Arabic syntax: the science of how words join into sentences, and of the endings (iʿrāb) that show the role of each word.",
   "facts": {
@@ -29,9 +42,18 @@
       "text": "Zayd hit ʿAmr.",
       "source": "Hidāyat al-naḥw",
       "irab": [
-        { "word": "ضَرَبَ", "role": "past verb, fixed on fatḥa" },
-        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
-        { "word": "عَمْرًا", "role": "direct object, in naṣb with fatḥa" }
+        {
+          "word": "ضَرَبَ",
+          "role": "past verb, fixed on fatḥa"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "its doer (fāʿil), in rafʿ with ḍamma"
+        },
+        {
+          "word": "عَمْرًا",
+          "role": "direct object, in naṣb with fatḥa"
+        }
       ]
     },
     {
@@ -44,10 +66,22 @@
       "text": "And when his Lord tested Ibrāhīm. The one tested stands first; the endings show who tests.",
       "source": "al-Baqara 2:124",
       "irab": [
-        { "word": "وَإِذِ", "role": "the wāw joins; idh, “when”, a noun of past time, fixed on sukūn, in the place of naṣb; the kasra only joins it to the next word" },
-        { "word": "ابْتَلَى", "role": "past verb, fixed on a fatḥa assumed on the alif" },
-        { "word": "إِبْرَاهِيمَ", "role": "direct object, put before the doer, in naṣb with fatḥa; a diptote, so without tanwīn" },
-        { "word": "رَبُّهُ", "role": "its doer (fāʿil), put last, in rafʿ with ḍamma; the hāʾ, “his”, is muḍāf ilayhi, in the place of jarr, and goes back to Ibrāhīm" }
+        {
+          "word": "وَإِذِ",
+          "role": "the wāw joins; idh, “when”, a noun of past time, fixed on sukūn, in the place of naṣb; the kasra only joins it to the next word"
+        },
+        {
+          "word": "ابْتَلَى",
+          "role": "past verb, fixed on a fatḥa assumed on the alif"
+        },
+        {
+          "word": "إِبْرَاهِيمَ",
+          "role": "direct object, put before the doer, in naṣb with fatḥa; a diptote, so without tanwīn"
+        },
+        {
+          "word": "رَبُّهُ",
+          "role": "its doer (fāʿil), put last, in rafʿ with ḍamma; the hāʾ, “his”, is muḍāf ilayhi, in the place of jarr, and goes back to Ibrāhīm"
+        }
       ]
     }
   ],
@@ -62,21 +96,72 @@
     }
   ],
   "passages": [
-    { "book": "ajurrumiyya", "lesson": 1, "text": 0 },
-    { "book": "hidaya", "lesson": 1, "text": 1 },
-    { "book": "izhar", "lesson": 1, "text": 0 }
+    {
+      "book": "ajurrumiyya",
+      "lesson": 1,
+      "text": 0
+    },
+    {
+      "book": "hidaya",
+      "lesson": 1,
+      "text": 1
+    },
+    {
+      "book": "izhar",
+      "lesson": 1,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "ajurrumiyya", "lesson": 1 },
-    { "book": "ajurrumiyya", "lesson": 3 },
-    { "book": "nahwmir", "lesson": 1 },
-    { "book": "hidaya", "lesson": 1 },
-    { "book": "izhar", "lesson": 1 },
-    { "book": "jami", "lesson": 1 },
-    { "book": "alfiyya", "lesson": 1 }
+    {
+      "book": "ajurrumiyya",
+      "lesson": 1
+    },
+    {
+      "book": "ajurrumiyya",
+      "lesson": 3
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 1
+    },
+    {
+      "book": "hidaya",
+      "lesson": 1
+    },
+    {
+      "book": "izhar",
+      "lesson": 1
+    },
+    {
+      "book": "jami",
+      "lesson": 1
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 1
+    }
   ],
-  "quiz": ["hidaya-1-3", "ajurrumiyya-3-7", "hidaya-1-5", "hidaya-1-4", "alfiyya-1-4"],
-  "related": ["ilm-al-sarf", "irab", "kalam", "amil", "basriyyun-kufiyyun", "matn-sharh-hashiya"],
+  "quiz": [
+    "hidaya-1-3",
+    "ajurrumiyya-3-7",
+    "hidaya-1-5",
+    "hidaya-1-4",
+    "alfiyya-1-4"
+  ],
+  "related": [
+    "ilm-al-sarf",
+    "irab",
+    "kalam",
+    "amil",
+    "basriyyun-kufiyyun",
+    "matn-sharh-hashiya"
+  ],
   "term": "ilm-al-nahw",
-  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+  "books": [
+    "ajurrumiyya",
+    "qatr",
+    "kafiya",
+    "alfiyya"
+  ]
 }

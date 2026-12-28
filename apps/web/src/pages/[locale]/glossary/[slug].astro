@@ -52,6 +52,17 @@ const lower = (s: string) => s.replace(/\p{Lu}/u, (l) => l.toLocaleLowerCase(loc
 const passages = conceptPassages(c, locale);
 const lessons = conceptLessons(c, locale);
 const questions = conceptQuestions(c, locale);
+// A concept of ṣarf takes a word apart; one of naḥw gives the iʿrāb of a sentence.
+const sarf = ["root", "verb", "sound-weak", "derived", "sound"].includes(c.category);
+// The parts of the page, to go straight to one of them: the pages are long on a phone.
+const jumps = [
+  { id: "recognise", label: G.recognise, on: c.recognise.length > 0 },
+  { id: "kinds", label: G.kinds, on: c.kinds.length > 0 },
+  { id: "examples", label: G.examples, on: c.examples.length > 0 },
+  { id: "compare", label: G.jump.compare, on: compare.length > 0 },
+  { id: "books", label: G.jump.books, on: passages.length > 0 },
+  { id: "practice", label: G.jump.practice, on: questions.length > 0 },
+].filter((x) => x.on);
 ---
 
 <BaseLayout image={KB_SECTIONS.glossary.photo} title={title} description={conceptDescription(c, G.descriptionMore)} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[concept(c, locale), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: G.title, path: kbPath.glossary(locale) }, { name: c.name, path }])]}>
@@ -70,6 +81,7 @@ const questions = conceptQuestions(c, locale);
     <div class="kb-layout">
       <article class="kb-body">
         <p class="kb-lead" set:html={gloss(c.definition, locale, c.term, "kb")} />
+        {jumps.length > 3 && <nav class="gl-jump" aria-label={G.jump.label}>{jumps.map((x) => <a href={`#${x.id}`}>{x.label}</a>)}</nav>}
         <h2>{G.explanation}</h2>
         {c.body.map((x) => <p set:html={gloss(x, locale, c.term, "kb")} />)}
         {c.recognise.length > 0 && (
@@ -102,7 +114,7 @@ const questions = conceptQuestions(c, locale);
                   <p class="gl-example-text">{x.text}{x.source && <span class="muted"> · {x.source}</span>}</p>
                   {x.irab && (
                     <table class="gl-irab">
-                      <caption>{G.irab}</caption>
+                      <caption>{sarf ? G.words : G.irab}</caption>
                       <tbody>{x.irab.map((w) => <tr><th scope="row" class="ar" lang="ar">{w.word}</th><td>{w.role}</td></tr>)}</tbody>
                     </table>
                   )}

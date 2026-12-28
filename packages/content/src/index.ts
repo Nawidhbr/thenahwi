@@ -128,6 +128,7 @@ function conceptIn(c: BackgroundConcept, t?: Partial<BackgroundConcept>): Backgr
   return {
     ...c,
     ...t,
+    title: t.title,
     slug: c.slug,
     arabic: c.arabic,
     category: c.category,
