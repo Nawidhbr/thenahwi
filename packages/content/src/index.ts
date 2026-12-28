@@ -9,7 +9,6 @@ import commentaryData from "../generated/commentaries.json" with { type: "json" 
 import backgroundData from "../generated/background.json" with { type: "json" };
 import catalogueData from "../generated/catalogue.json" with { type: "json" };
 import primerData from "../generated/primers.json" with { type: "json" };
-import primerI18n from "../generated/primer-i18n.json" with { type: "json" };
 import newsData from "../generated/news.json" with { type: "json" };
 import libraryData from "../generated/library.json" with { type: "json" };
 import libraryI18n from "../generated/library-i18n.json" with { type: "json" };
@@ -20,6 +19,9 @@ import tabaqatData from "../generated/tabaqat.json" with { type: "json" };
 // in seven languages (some 17 MB) made the build run out of memory before it began (docs/tabaqat-pipeline.md, "The cost
 // of the build"); as one string it costs little more than its size.
 import tabaqatI18nText from "../generated/tabaqat-i18n.json?raw";
+// The translations of the books' lessons likewise: with al-Kāfiya, al-Shāfiya and the Alfiyya whole in every language
+// they are some 68 MB (28 December 2026).
+import primerI18nText from "../generated/primer-i18n.json?raw";
 import { TABAQAT_ORIGINAL, type TabaqatParagraph, type TabaqatTranslation } from "./schema.ts";
 
 export * from "./schema.ts";
@@ -149,13 +151,17 @@ export function getPrimers(): Primer[] {
   return primerData as unknown as Primer[];
 }
 
+let primerTranslations: Record<string, Record<string, PrimerTranslation>> | undefined;
+/** The translations of the books' lessons, by language and book: parsed once, on first use. */
+const primerI18n = () => (primerTranslations ??= JSON.parse(primerI18nText) as Record<string, Record<string, PrimerTranslation>>);
+
 /**
  * A primer course in a language: our own texts (title, summary, part titles, lesson titles, explanations, the meanings
  * of terms and examples, the translations of the quoted passages, the tests) from i18n/<code>/primers/<id>.json laid
  * over the English; whatever is not translated stays in English. The originals, the Arabic and the answers stay as they are.
  */
 export function primerIn(p: Primer, code = "en"): Primer {
-  const t = (primerI18n as unknown as Record<string, Record<string, PrimerTranslation>>)[code]?.[p.id];
+  const t = primerI18n()[code]?.[p.id];
   if (!t) return p;
   return {
     ...p,
@@ -191,7 +197,7 @@ export function primerIn(p: Primer, code = "en"): Primer {
  */
 export function hasPrimerTranslation(code: string, id: string, n?: number): boolean {
   if (code === "en") return true;
-  const t = (primerI18n as unknown as Record<string, Record<string, PrimerTranslation>>)[code]?.[id];
+  const t = primerI18n()[code]?.[id];
   if (!t) return false;
   return n === undefined ? !!t.summary : !!t.lessons?.[String(n)]?.body;
 }
@@ -206,7 +212,7 @@ export const TEXT_LANGUAGES = ["en", "id", "tr", "ur", "fa", "ar"] as const;
 export function primerTextVariants(id: string, n: number): Record<string, string[]> {
   const out: Record<string, string[]> = {};
   for (const code of TEXT_LANGUAGES) {
-    const t = (primerI18n as unknown as Record<string, Record<string, PrimerTranslation>>)[code]?.[id];
+    const t = primerI18n()[code]?.[id];
     const text = t?.lessons[String(n)]?.text;
     if (text?.length) out[code] = text;
   }
