@@ -80,3 +80,12 @@ s11 القسم الثالث في الحروف (p224–p287).
 - p211 (lesson 53): the example of a fāʿil and object that are one person is read ظَنَنْتَكَ فَاضِلًا ("you thought yourself
   virtuous"), corrected from ظَنَنْتُكَ; translations made before the correction may still have the old vowel.
 - Lesson 39: "tisʿun wa-tisʿūna imraʾatan" (feminine counted noun), corrected in the English.
+
+## Read again on 29 December 2026
+
+- p.41 (lesson 27) «وفي هذه المسألة مذهبان آخران»: there is no غير in the print; corrected.
+- p.81 (lesson 58) «لا يبقى أناس فتى»: the print has no vowel on the yāʾ; its gloss takes the people and the young man as what will not
+  remain. Kept as يَبْقَى, and translated so.
+- Seen on the same pages and still to be settled in a comparison of the whole text with the scan: p.82 «قال الذين كفروا» (we give وَقَالَ),
+  «وربه امرأة كذلك» (we add وَكَذَلِكَ الْبَوَاقِي), pp.82–83 the reason for the past after rubba («لأن رب للتقليل المحقق …»), p.81 «بحسبك زيد أي
+  حسبك زيد» (we give دِرْهَمٌ), lesson 27.3 «أو خبرا لأمر», and ك for نحو before some examples.

@@ -153,7 +153,7 @@ pipeline is in `docs/news.md`.
   - what it is easily confused with (`compare`: "Hal or tamyiz?"), told apart in a few sentences;
   - what the books say of it in their own words: passages by reference (`passages`: book, lesson, index), and questions of
     the lessons' tests by id (`quiz`), answered on the page and kept nowhere (`components/ConceptQuiz.astro`). Both come from
-    the primers, so they are there in every language the lessons are in;
+    the primers, so they are there in every language the lessons are in (a passage without a translation is left out);
   - at the side the lessons on it (`lessons`), the lesson of al-Mabādiʾ (`term`), related concepts and handbooks.
   Its search title is the word as it is typed in Latin letters and in Arabic, with what the page gives (`conceptTitle`).
   In another language the parts a translation does not have yet are left out, not shown in English (`conceptIn` in

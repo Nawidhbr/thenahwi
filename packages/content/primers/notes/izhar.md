@@ -41,7 +41,8 @@
 - p.71 verse «اما القتال لا قتال لديكم» — the print gives only this hemistich and without the fāʾ of the usual citation (فَأَمَّا الْقِتَالُ); kept as printed.
 - p.72 «ولا يلزم العامل» (maṣdar): both prints; we vowel وَلَا يَلْزَمُ الْعَامِلَ ("it need not stay next to its ʿāmil"); الْعَامِلُ ("the ʿāmil is not required") is also possible.
 - p.73 «ويجوز تقديمه على عامله وتركه حذف عامله لقرينة»: the Jawāʾib print lacks a wāw; the lithograph (p. 62) has «وتركه وحذف عامله», which we give.
-- p.74 «فلهذا لا يتقدم على فاعله» (tamyīz): as printed; one might expect «على عامله».
+- p.74 «فلهذا لا يتقدم على فاعله» (tamyīz): so the Jawāʾib print; the lithograph (p. 63) has «على عامله», which the rule needs and we give (29 December 2026).
+- p.83–84 «والثاني صوتا متضمنا لمعنى الحرف» (the compounded name): so the Jawāʾib print; the lithograph (p. 69) has «ولا الثاني صوتا ولا متضمنا لمعنى الحرف», which agrees with the book on the fixed compounds and which we give (29 December 2026).
 - p.76 «نحو قوله تعالى وكلا آتيناه» — as printed (the Qur'an has وَكُلًّا آتَيْنَا حُكْمًا وَعِلْمًا, 21:79); kept.
 - p.76 «يريد الآخرة بجر الآخرة على قراءة» (8:67) — vowelled with the jarr the sentence describes.
 - p.76–77 «أو ماضية غير متصرفة أو بمعناه فلا بد حينئذ من قد ظاهرة أو مقدرة» — wording as printed; the clause about qad is parenthetical.

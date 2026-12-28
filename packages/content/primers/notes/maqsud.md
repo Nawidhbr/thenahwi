@@ -20,7 +20,7 @@
 
 ## Readings to note (all kept as printed unless said)
 
-- p. 178 (p1): «الزَّاجِرِ عَنِ الْأَذْنَابِ» (rhyme with الصواب / الثواب / الأصحاب).
+- p. 178 (p1): «الزَّاجِرِ عَنِ الْإِذْنَابِ», "from sinning" (rhyme with الصواب / الثواب / الأصحاب): the print has a clear kasra under the alif; read again on 29 December 2026, before that given as الْأَذْنَاب.
 - p. 180 (p6): «فَمَزِيدُ الثُّلَاثِيِّ أَرْبَعَةَ عَشَرَ بَابًا» (3 + 5 + 6); افْعَنْلَلَ appears both among the six of the
   augmented triliteral and among the three of the augmented quadriliteral, as printed.
 - p. 182 (p9): the list of exceptions in -mafʿil: «الْمَطْلِعِ، وَالْمَنْخِرِ …» — the second word is cramped; read
@@ -46,8 +46,8 @@
 - p. 199 (p54): «رَوِيَ وَشَوَى» for the lafīf maqrūn.
 - p. 199 (p56): «مِثَالُهُمَا مِنَ النَّاقِصِ» (the print may read مثالها).
 - p. 201 (p63): «غَبِيَ، وَالْأَصْلُ غَبِوَ مِنَ الْغَبَاوَةِ».
-- p. 205 (p73): «وَتَقُولُ فِي التَّثْنِيَةِ: قُولَا، لِانْعِقَادِ الْوَاوِ بِحَرَكَةِ اللَّامِ» — **uncertain**: the word after قولا is
-  written «لاعقاد/لاعفاد» at 300 dpi; we read لِانْعِقَادِ. Check against another copy.
+- p. 205 (p73): «وَتَقُولُ فِي التَّثْنِيَةِ: قُولَا فَعَادَ الْوَاوُ بِحَرَكَةِ اللَّامِ»: read so from the scan on 29 December 2026; it had been read
+  as لِانْعِقَادِ الْوَاوِ.
 - p. 208 (p86): «يَاكُلُ وَيُومِنُ وَإِيذَنْ مِنْ أَذِنَ», written without hamza on purpose (the hamza turned into a long
   vowel).
 - p. 208 (p87): the example «وَسَلِ الْقَرْيَةَ، وَالْأَصْلُ وَاسْأَلِ الْقَرْيَةَ» (Q 12:82).

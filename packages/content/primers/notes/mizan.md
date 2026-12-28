@@ -38,6 +38,8 @@
 - p. 3: «و هر چه جز این سه چیز است متفرع است هم ازین سه»; «مگر بعارض».
 - p. 4: the four patterns of the present: «يَفْعَلُ يَفْعِلُ يَفْعُلُ يُفَعْلِلُ» — the order on the cramped line is our
   reading; examples «يَضْرِبُ يَسْمَعُ يَكْرُمُ يُبَعْثِرُ» (past: «ضَرَبَ سَمِعَ كَرُمَ بَعْثَرَ»).
+- p. 12: the weak letters «که مجموعهٔ وی وای باشد» (the wāw raised over the tail of وی; two glosses in the margin speak of وای): read so on 29
+  December 2026; it had been read as آی.
 - p. 5: «كَانَ يَفْعَلُ» (fatḥa on the ʿayn here, as printed).
 - p. 16: «چون لِيَدْعُ لِيَرْمِ لِيَخْشَ» — the first form is cramped; read لِيَدْعُ.
 - pp. 17–18: the amr ghāʾib with the heavy nūn runs over the page break (row kept as the print breaks it).
