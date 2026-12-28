@@ -18,9 +18,13 @@
     const ts = H.terms(input.value);
     const q = ts.length > 0;
     let shown = 0;
+    // A word that stands in no item as it was typed is looked for by its sound, as in the site search: haal, mansoob.
+    const bySound = q && ts.every((x) => /^[a-z]+$/.test(x)) && !items.some((it) => H.matches(it.q, ts));
+    const sounds = bySound ? ts.map(H.sound) : [];
+    const heard = (it) => { it.s ??= [...new Set(H.terms(it.q).filter((w) => /[a-z]/.test(w)).map(H.sound))]; return sounds.every((x) => it.s.some((w) => w === x || (x.length > 3 && w.startsWith(x)))); };
     for (const it of items) {
       H.clear(it.li);
-      const ok = (!q || H.matches(it.q, ts)) && keys.every((k) => !state[k] || it[k].includes(state[k]));
+      const ok = (!q || (bySound ? heard(it) : H.matches(it.q, ts))) && keys.every((k) => !state[k] || it[k].includes(state[k]));
       it.li.hidden = !ok;
       if (ok) { shown++; if (q) H.mark(it.li, ts); }
     }
@@ -30,6 +34,8 @@
     const filtered = q || keys.some((k) => state[k]);
     shownLine.textContent = filtered && shown > 0 ? shownLine.dataset.tpl.replace("{n}", shown).replace("{m}", items.length) : "";
     clear.hidden = !filtered;
+    const letters = document.querySelector(".gl-letters");
+    if (letters) letters.hidden = filtered;
   };
   for (const sel of bars)
     sel.addEventListener("change", () => {

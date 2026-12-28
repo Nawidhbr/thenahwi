@@ -272,6 +272,12 @@
 /* ----- The glossary: one table by letter (term with its definition, topic, Arabic), list items on one grid. ----- */
 .gl-toolbar { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
 @media (max-width: 720px) { .gl-toolbar { grid-template-columns: minmax(0, 1fr); } }
+/* The letters, to go straight to one of them; gone while a search or a topic narrows the list. */
+.gl-letters { display: flex; flex-wrap: wrap; gap: 4px; margin: 16px 0 0; }
+.gl-letters[hidden] { display: none; }
+.gl-letters a { display: grid; place-items: center; min-width: 36px; min-height: 36px; padding: 0 6px; border: 1px solid var(--hairline); font-family: var(--font-head); font-weight: 600; color: var(--ink); text-decoration: none; }
+.gl-letters a:hover { border-color: var(--ink); color: var(--blue); }
+.gl-letter { scroll-margin-top: 72px; }
 .gl-table { margin-top: 20px; }
 .gl-cols, .gl-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 13rem) minmax(0, 12rem); gap: 2px 24px; }
 .gl-no-ar .gl-cols, .gl-no-ar .gl-row { grid-template-columns: minmax(0, 1fr) minmax(0, 13rem); }
@@ -293,7 +299,8 @@
 @media (max-width: 720px) {
   .gl-cols { display: none; }
   .gl-row, .gl-no-ar .gl-row { grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; padding: 12px 0; }
-  .gl-topic { grid-column: 1; grid-row: 3; font-size: 0.8125rem; color: var(--blue); }
+  .gl-topic { display: none; }
+  .gl-def { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; }
   .gl-ar { grid-column: 2; grid-row: 1 / span 3; align-self: start; }
   .gl-ar .kufi { font-size: 1.15rem; }
 }

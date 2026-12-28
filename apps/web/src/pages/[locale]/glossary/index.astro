@@ -47,11 +47,12 @@ const Col = ui.kb.columns;
       </div>
       <p class="muted kb-shown"><span data-kb-shown data-tpl={G.shown} aria-live="polite"></span> <button type="button" class="kb-clear" data-kb-clear hidden>{G.clear}</button></p>
       <p class="muted" data-kb-none hidden>{G.none}</p>
+      <nav class="gl-letters" aria-label={G.letters}>{groups.map((g, i) => <a href={`#l-${i}`} lang={isAr ? "ar" : undefined}>{g.letter}</a>)}</nav>
       <div class:list={["gl-table", { "gl-no-ar": isAr }]}>
         <div class="gl-cols" aria-hidden="true"><span>{Col.term}</span><span>{Col.topic}</span>{!isAr && <span class="end">{Col.arabic}</span>}</div>
-        {groups.map((g) => (
+        {groups.map((g, i) => (
           <section data-kb-group class="gl-group">
-            <h2 class="gl-letter" lang={isAr ? "ar" : undefined}>{g.letter}</h2>
+            <h2 class="gl-letter" id={`l-${i}`} lang={isAr ? "ar" : undefined}>{g.letter}</h2>
             <ul class="gl-list">
               {g.concepts.map((c) => (
                 <li data-q={[c.name, c.transliteration, c.arabic, plainAr(c.arabic), ...c.alsoKnownAs, c.definition].join(" ").toLowerCase()} data-category={c.category}>

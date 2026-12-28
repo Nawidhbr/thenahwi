@@ -21,6 +21,10 @@ const mabadiText = getMatn().sections.some((s) => s.segments.length > 0);
 
 const site = (process.env.SITE_URL ?? "https://thenahwi.com").replace(/\/+$/, "");
 
+// The sitemap in files by section (sitemap-glossary-0.xml, …), so that Search Console shows for each how many of its pages
+// are indexed; whatever is in none of them goes into sitemap-pages-0.xml.
+const section = (name) => (item) => (new RegExp(`^/[a-z]{2}/${name}/`).test(new URL(item.url).pathname) ? item : undefined);
+
 export default defineConfig({
   site,
   trailingSlash: "always",
@@ -41,6 +45,7 @@ export default defineConfig({
         if (newsDate && /^\/[a-z]{2}\/(news\/)?$/.test(path)) item.lastmod = new Date(newsDate).toISOString();
         return item;
       },
+      chunks: { glossary: section("glossary"), study: section("study"), scholars: section("scholars"), tabaqat: section("tabaqat") },
       i18n: { defaultLocale: SITE.defaultLocale, locales: Object.fromEntries(SITE.languages.map((l) => [l.code, l.code])) },
     }),
   ],

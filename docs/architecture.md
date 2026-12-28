@@ -135,7 +135,9 @@ the app; Vercel's trailing-slash redirect leaves `/.well-known/` alone.
   indexing on (every page is noindex without it), so `npm run check` does not see it: build with `INDEXING=on` and run
   `scripts/check-site.mjs` before a change to titles.
 - Search titles: a scholar page adds the year of death in the reader's language ("al-Abharī (d. 663/1265)") when it fits, so that the Latin name alone is not the same title in every language; a lesson's description starts with the lesson's title, then the book, then the first sentence of the explanation, so that no two lessons share one. The glossary titles in Arabic, Urdu and Persian carry no Latin transliteration and follow what people type ("کلی کا معنی").
-- The sitemap gives a lastmod only where it is known (home and news: the newest news date). Untranslated pages put
+- The sitemap is split by section (`chunks` in `astro.config.mjs`: glossary, study, scholars, ṭabaqāt, and the other pages), so
+  that Search Console shows for each how much of it is indexed. It gives a lastmod only where it is known (home and news: the
+  newest news date). Untranslated pages put
   their canonical on the English page and stay out of the sitemap (`docs/i18n.md`).
 - Indexing is on in production (`INDEXING=on` in Vercel). Never add `Disallow` rules to robots.txt; search engines
   must be able to see a `noindex`. The domain is verified in Google Search Console by a TXT record at Yourname: keep

@@ -39,6 +39,7 @@ const term = c.term ? localTerms(locale).find((x) => x.slug === c.term) : undefi
 const books = c.books.map(kbBook).filter((b) => b !== undefined);
 const isAr = locale === "ar";
 const latin = !["ar", "ur", "fa"].includes(locale);
+const on = latin ? "→" : "←";
 const F = G.facts as Record<string, string>;
 const facts = (["english", "state", "asks", "plural", "opposite"] as const).filter((k) => c.facts?.[k]).map((k) => ({ label: F[k], value: c.facts![k]! }));
 const compare = c.compare.flatMap((x) => {
@@ -117,7 +118,7 @@ const questions = conceptQuestions(c, locale);
               <>
                 <h3 class="gl-or">{fmt(G.compareOr, { a: wordOf(c), b: latin ? lower(wordOf(x.other)) : wordOf(x.other) })}</h3>
                 <p set:html={gloss(x.text, locale, c.term, "kb")} />
-                <p class="gl-to"><a href={kbPath.glossary(locale, x.slug)}>{x.other.name} →</a></p>
+                <p class="gl-to"><a href={kbPath.glossary(locale, x.slug)}>{x.other.name} {on}</a></p>
               </>
             ))}
           </>
@@ -131,7 +132,7 @@ const questions = conceptQuestions(c, locale);
                   <p class="gl-passage-book"><strong>{x.book.title}</strong> <span class="kufi" lang="ar">{x.book.arabicTitle}</span></p>
                   <PrimerOriginal text={x.text.original} lang={x.book.textEdition?.language ?? "ar"} />
                   {!isAr && x.text.en && <p class="gl-passage-tr" lang={x.text.lang ?? (locale === "en" ? undefined : "en")} dir={x.text.lang || locale === "en" ? undefined : "ltr"}>{x.text.en}</p>}
-                  <p class="gl-to"><a href={x.href}>{fmt(G.passageLesson, { n: x.lesson.n, title: x.lesson.title })} →</a></p>
+                  <p class="gl-to"><a href={x.href}>{fmt(G.passageLesson, { n: x.lesson.n, title: x.lesson.title })} {on}</a></p>
                 </li>
               ))}
             </ul>
@@ -144,14 +145,14 @@ const questions = conceptQuestions(c, locale);
             <ConceptQuiz items={questions} locale={locale} />
           </>
         )}
-        <p class="kb-back"><a href={kbPath.glossary(locale)}>← {G.all}</a></p>
+        <p class="kb-back"><a href={kbPath.glossary(locale)}>{latin ? "←" : "→"} {G.all}</a></p>
       </article>
       <aside class="kb-aside">
         {term && (
           <div class="link-card kb-lesson-card">
             <p class="kicker">{G.lesson}</p>
             <p class="link-card-sub">{G.lessonText}</p>
-            <p class="kb-lesson-link"><a href={`/${locale}/terms/${term.slug}/`}>{G.lessonLink}: {term.english} →</a></p>
+            <p class="kb-lesson-link"><a href={`/${locale}/terms/${term.slug}/`}>{G.lessonLink}: {term.english} {on}</a></p>
           </div>
         )}
         {lessons.length > 0 && (

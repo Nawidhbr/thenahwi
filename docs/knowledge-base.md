@@ -141,17 +141,26 @@ pipeline is in `docs/news.md`.
     the ṭabaqāt"); a translated page counts as the language's own (`lib/translated.ts`), and the note on the print
     says whose text is shown (`printNote`, `printNoteTranslated`, `printNoteArabic`).
 - **Glossary** `/glossary/` and `/glossary/<slug>/` (`background/concepts/`, schema `BackgroundConcept`): every concept
-  of ṣarf and naḥw, free to read without an account, as the knowledge base's way into search: one page per concept with its
-  vocalised Arabic and transliteration, a one-sentence definition, an explanation, examples, related concepts, the
-  handbooks that treat it and, through `term`, the lesson of the study path that teaches it (which may ask for an
-  account). The A–Z list is a table by letter (the term with its transliteration and definition, its topic, its Arabic;
-  `.gl-…`, list items on one grid as in the library) with a search field and a topic dropdown (`category`, through
-  `scripts/scholars-filter.js`). An entry has the head (topic as kicker, name, Arabic, transliteration, the glossary's
-  photo), the definition as lead, the explanation, the examples under an ink rule (the Arabic in the reader's face), and
-  at the side a card for its lesson and the related concepts and handbooks as lists with their Arabic; the
-  category `jargon` holds the words of the commentaries and of the Baṣran–Kūfan debate (samāʿ, qiyās, ʿilla, taqdīr,
-  maḥall, wa-fīhi naẓar, fa-in qīla … qultu …). A verb form in an example comes from the engine
-  (`scripts/tasrif.ts`) or is found in a transcribed print (`primers/`), never typed by hand.
+  of ṣarf and naḥw, free to read without an account, as the knowledge base's way into search. The A–Z list is a table by
+  letter (the term with its transliteration and definition, its topic, its Arabic; `.gl-…`) with a bar of letters, a search
+  field and a topic dropdown (`category`, through `scripts/scholars-filter.js`; a word it does not have as typed is looked
+  for by its sound, as in the site search). An entry (since 29 December 2026; `pages/[locale]/glossary/[slug].astro`,
+  `lib/concept.ts`) has:
+  - the head: topic as kicker, name, Arabic, transliteration, and the facts at a glance (`facts`: what English grammar calls
+    it, its case or mood, the question it answers, its plural, its opposite); the glossary's photo only on wide screens;
+  - the definition as lead, the explanation (`body`), how to recognise it (`recognise`, numbered), its kinds (`kinds`), and
+    examples, most of them parsed word by word (`examples[].irab`);
+  - what it is easily confused with (`compare`: "Hal or tamyiz?"), told apart in a few sentences;
+  - what the books say of it in their own words: passages by reference (`passages`: book, lesson, index), and questions of
+    the lessons' tests by id (`quiz`), answered on the page and kept nowhere (`components/ConceptQuiz.astro`). Both come from
+    the primers, so they are there in every language the lessons are in;
+  - at the side the lessons on it (`lessons`), the lesson of al-Mabādiʾ (`term`), related concepts and handbooks.
+  Its search title is the word as it is typed in Latin letters and in Arabic, with what the page gives (`conceptTitle`).
+  In another language the parts a translation does not have yet are left out, not shown in English (`conceptIn` in
+  `packages/content/src/index.ts`). `scripts/validate.ts` checks every reference, and that a translation keeps the lists.
+  The category `jargon` holds the words of the commentaries and of the Baṣran–Kūfan debate (samāʿ, qiyās, ʿilla, taqdīr,
+  maḥall, wa-fīhi naẓar, fa-in qīla … qultu …). An Arabic form in an entry is taken from a lesson, a print or the Qurʾān, or
+  comes from the engine (`scripts/tasrif.ts`), never typed by hand.
   Each term lesson links to its free entry. The header has Glossary as a main item; on a phone it takes the place of
   the Home tab (the logo leads home). It is the site's only A–Z list: `/terms/` redirects here, the term lessons are
   `noindex`, and the word pop-ups link here.

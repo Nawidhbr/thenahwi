@@ -37,12 +37,14 @@ export const KEEP: Record<string, string> = {
 };
 
 const LETTER = /[À-ɏḀ-ỿ]/;
-const MARKED = /[À-ɏḀ-ỿ]|[A-Za-z][̀-ͯ]+|[ʻʼʾʿ]/g;
+const MARKED = /[À-ɏḀ-ỿ]|[A-Za-z][̀-ͯ]+|[ʻʼʾʿʹ]/g;
 
 export function plainLatin(text: string, locale = "en"): string {
   const keep = KEEP[locale] ?? "";
   const out = text.replace(MARKED, (m) => {
     if (m.length === 1 && "ʻʼʾʿ".includes(m)) return "'";
+    // The prime that ALA-LC puts between two letters that are not one sound (musʹhab): plain letters go without it.
+    if (m === "ʹ") return "";
     if (keep.includes(m)) return m;
     if (m === "ı") return "i";
     if (LETTER.test(m[0]) && m.length === 1) {
