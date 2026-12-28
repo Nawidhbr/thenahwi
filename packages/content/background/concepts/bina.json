@@ -3,7 +3,17 @@
   "name": "Fixed ending (bināʾ)",
   "arabic": "الْبِنَاءُ",
   "transliteration": "al-bināʾ",
-  "alsoKnownAs": ["bina", "binaa", "bināʾ", "mabni", "mabnee", "mabnī", "indeclinable", "uninflected", "built word"],
+  "alsoKnownAs": [
+    "bina",
+    "binaa",
+    "bināʾ",
+    "mabni",
+    "mabnee",
+    "mabnī",
+    "indeclinable",
+    "uninflected",
+    "built word"
+  ],
   "category": "irab",
   "definition": "The state of a word whose ending stays the same whatever governs it, such as hāʾulāʾi, “these”. Such a word is called mabnī.",
   "facts": {
@@ -14,7 +24,7 @@
     "هَؤُلَاءِ (hāʾulāʾi), “these”, ends in -i in every sentence: jāʾanī hāʾulāʾi, “these came to me”; raʾaytu hāʾulāʾi, “I saw these”; marartu bi-hāʾulāʾi, “I passed by these”. Zayd would change three times. A word that does not is mabnī, and its state is bināʾ, literally “building”.",
     "Three classes are mabnī by origin: all particles, the past verb, and the imperative. (The Kufans count the imperative as a verb in jazm.) The present verb becomes mabnī only when the nūn of the women or the nūn of emphasis is joined directly to it, as in يَضْرِبْنَ (yaḍribna), “they (women) strike”.",
     "Nouns should change. A noun is mabnī only because it is like a particle. Ibn Mālik names four ways: it is as short as one, like the tāʾ of ḍarabtu, “I struck”; it carries a particle's meaning, like matā, “when?”; it stands for a verb and is never governed; or it always needs a sentence after it, like alladhī, “who”. So the pronouns, the demonstratives and most relatives are mabnī. Ibn al-Ḥājib adds the noun said alone, as in a count: nothing governs it yet.",
-    "The endings have names of their own: ḍamm, fatḥ, kasr and sukūn. The names rafʿ, naṣb, jarr and jazm are kept for endings that change. When a mabnī word is the doer, we say that it is “in the place of rafʿ”."
+    "The endings have names of their own: ḍamm, fatḥ, kasr and sukūn. The names rafʿ, naṣb, jarr and jazm are kept for endings that change. When a mabnī word is the doer, we say that it is “in the place of rafʿ”. In the parsing on this site a fixed fatḥ is often simply called fatḥa, as many books do."
   ],
   "recognise": [
     "A particle, a past verb or an imperative: fixed.",
@@ -62,8 +72,14 @@
       "text": "These stood.",
       "source": "Hidāyat al-naḥw",
       "irab": [
-        { "word": "قَامَ", "role": "past verb, fixed on fatḥ" },
-        { "word": "هَؤُلَاءِ", "role": "its doer (fāʿil), fixed on kasr, in the place of rafʿ" }
+        {
+          "word": "قَامَ",
+          "role": "past verb, fixed on fatḥ"
+        },
+        {
+          "word": "هَؤُلَاءِ",
+          "role": "its doer (fāʿil), fixed on kasr, in the place of rafʿ"
+        }
       ]
     },
     {
@@ -71,12 +87,30 @@
       "text": "To God belongs the command, before and after.",
       "source": "al-Rūm 30:4",
       "irab": [
-        { "word": "لِلَّهِ", "role": "li- and its noun, in jarr with kasra; the predicate (khabar), put first" },
-        { "word": "الْأَمْرُ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma" },
-        { "word": "مِنْ", "role": "particle of jarr, fixed on sukūn" },
-        { "word": "قَبْلُ", "role": "fixed on ḍamm, in the place of jarr; “before that” is meant, and “that” is left out" },
-        { "word": "وَمِنْ", "role": "the wāw joins; min again" },
-        { "word": "بَعْدُ", "role": "fixed on ḍamm, in the place of jarr" }
+        {
+          "word": "لِلَّهِ",
+          "role": "li- and its noun, in jarr with kasra; the predicate (khabar), put first"
+        },
+        {
+          "word": "الْأَمْرُ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "مِنْ",
+          "role": "particle of jarr, fixed on sukūn"
+        },
+        {
+          "word": "قَبْلُ",
+          "role": "fixed on ḍamm, in the place of jarr; “before that” is meant, and “that” is left out"
+        },
+        {
+          "word": "وَمِنْ",
+          "role": "the wāw joins; min again"
+        },
+        {
+          "word": "بَعْدُ",
+          "role": "fixed on ḍamm, in the place of jarr"
+        }
       ]
     }
   ],
@@ -87,22 +121,76 @@
     }
   ],
   "passages": [
-    { "book": "qatr", "lesson": 1, "text": 2 },
-    { "book": "kafiya", "lesson": 119, "text": 0 },
-    { "book": "alfiyya", "lesson": 8, "text": 0 }
+    {
+      "book": "qatr",
+      "lesson": 1,
+      "text": 2
+    },
+    {
+      "book": "kafiya",
+      "lesson": 119,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 8,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "nahwmir", "lesson": 7 },
-    { "book": "hidaya", "lesson": 30 },
-    { "book": "izhar", "lesson": 50 },
-    { "book": "qatr", "lesson": 1 },
-    { "book": "kafiya", "lesson": 119 },
-    { "book": "jami", "lesson": 127 },
-    { "book": "alfiyya", "lesson": 6 },
-    { "book": "alfiyya", "lesson": 8 }
+    {
+      "book": "nahwmir",
+      "lesson": 7
+    },
+    {
+      "book": "hidaya",
+      "lesson": 30
+    },
+    {
+      "book": "izhar",
+      "lesson": 50
+    },
+    {
+      "book": "qatr",
+      "lesson": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 119
+    },
+    {
+      "book": "jami",
+      "lesson": 127
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 6
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 8
+    }
   ],
-  "quiz": ["nahwmir-7-3", "qatr-1-6", "kafiya-119-1", "alfiyya-8-7", "alfiyya-6-7"],
-  "related": ["irab", "mahall", "irab-taqdiri", "damir", "ism-ishara", "madi"],
+  "quiz": [
+    "nahwmir-7-3",
+    "qatr-1-6",
+    "kafiya-119-1",
+    "alfiyya-8-7",
+    "alfiyya-6-7"
+  ],
+  "related": [
+    "irab",
+    "mahall",
+    "irab-taqdiri",
+    "damir",
+    "ism-ishara",
+    "madi"
+  ],
   "term": "bina",
-  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+  "books": [
+    "ajurrumiyya",
+    "qatr",
+    "kafiya",
+    "alfiyya"
+  ]
 }

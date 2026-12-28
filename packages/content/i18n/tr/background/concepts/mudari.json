@@ -1,21 +1,110 @@
 {
   "name": "Fiil-i muzari",
   "alsoKnownAs": [
-    "muzari",
     "fiil-i muzari",
-    "şimdiki ve gelecek zaman"
+    "fiili muzari",
+    "muzari",
+    "muzari fiil",
+    "şimdiki zaman",
+    "geniş zaman",
+    "gelecek zaman",
+    "Arapçada şimdiki zaman",
+    "muzaraat harfleri",
+    "eneytü",
+    "muzari çekimi"
   ],
-  "definition": "أ ن ي ت harflerinden biriyle başlayan ve şimdi olan veya olacak bir işi gösteren fiil. Sonu cümleye göre değişir.",
+  "definition": "Şimdi veya sonra olan işi bildiren fiil: yensuru, “yardım eder”. Hemze, nun, ya veya te ile başlar, sonu cümlede değişir.",
+  "facts": {
+    "english": "Şimdiki, geniş ve gelecek zaman",
+    "state": "Ref', nasb veya cezm",
+    "opposite": "Fiil-i mazi, geçmiş zaman"
+  },
   "body": [
-    "يَنْصُرُ (yardım ediyor), تَنْصُرُ (yardım ediyorsun; o kadın yardım ediyor), أَنْصُرُ (yardım ediyorum), نَنْصُرُ (yardım ediyoruz). Acurrumiyye dört harfini أَنَيْتُ kelimesinde toplar.",
-    "İ'rabı olan tek fiildir: onda hiçbir şey amel etmeyince merfu (يَنْصُرُ), لَنْ harfinden sonra mansub (لَنْ يَنْصُرَ) ve لَمْ harfinden sonra meczumdur (لَمْ يَنْصُرْ)."
+    "يَنْصُرُ (yensuru) hem “yardım eder” hem “yardım edecek” demektir. Tek bir siga şimdiki ve gelecek zamanın işini görür, hangisi olduğuna sözün gelişi karar verir. Önünde se- veya sevfe olunca yalnız gelecek kalır: سَوْفَ يَفْعَلُ (sevfe yef'alü), “yapacak”.",
+    "Maziden, önüne dört harften biri eklenerek yapılır. Hemze “ben” içindir: أَنْصُرُ (ensuru). Nun “biz” içindir: نَنْصُرُ (nensuru). Ya “o” ve “onlar” içindir: يَنْصُرُ (yensuru). Te “sen”, “o [kadın]” ve iki kadın içindir: تَنْصُرُ (tensuru). Kitaplar bunları tek bir kelimede toplar: أَنَيْتُ (eneytü) veya أَتَيْنَ (eteyne). Bu harf fethalıdır, ama mazi dört harfli olunca zammelidir: أَكْرَمَ (ekrame), يُكْرِمُ (yukrimü).",
+    "İ'rabı, yani amiliyle değişen bir sonu olan tek fiildir. Onda amel eden bir şey yoksa merfudur: yensuru. لَنْ (len) harfinden sonra mansubdur: لَنْ يَنْصُرَ (len yensura), “yardım etmeyecek”. لَمْ (lem) harfinden sonra meczumdur: لَمْ يَنْصُرْ (lem yensur), “yardım etmedi”. يَنْصُرُونَ (yensurune), “yardım ederler” sigasında son nun ref' alametidir; nasbda ve cezmde düşer.",
+    "Neden i'rabı olduğunu adı söyler: muzari “benzeyen” demektir. يَضْرِبُ (yadribü), ضَارِبٌ (daribün) ism-i faili ile aynı hareke ve sükun sırasına sahiptir ve onun gibi iki zamanın işini görür. Bu yüzden ona isme ait olan şey verilmiştir. İki nun i'rabı yeniden ondan alır: kadınların nunu, يَنْصُرْنَ (yensurne), ve ona doğrudan bitişen te'kid nunu."
+  ],
+  "recognise": [
+    "Önüne lem koyun. Lem'den sonra gelebilen kelime fiil-i muzaridir: لَمْ يَنْصُرْ (lem yensur).",
+    "Birinci harfe bakın: hemze, nun, ya veya te, ve eklenmiş olmalı. أَكْرَمَ (ekrame), “ikram etti” fiilinde hemze vezne, نَصَرَ (nasara) fiilinde nun köke aittir: ikisi de mazidir.",
+    "Sonu okuyun. Bir zamme veya uzun sesten sonra bir nun ref'i gösterir. Fetha nasbı, sükun cezmi gösterir. Nun gitmişse önceki kelimeye bakın: len mı, lem mi?",
+    "Te ile kimin kastedildiğini sorun. تَنْصُرُ (tensuru), “yardım edersin” veya “o [kadın] yardım eder”dir; bunu yalnız cümle söyler."
+  ],
+  "kinds": [
+    {
+      "name": "Merfu",
+      "text": "Onu nasb veya cezm eden bir şey olmadığında. Alameti zamme veya bir zamirden sonra nundur."
+    },
+    {
+      "name": "Mansub",
+      "text": "Len, “-meyecek” ve benzerlerinden sonra. Alameti fetha veya o nunun hazfidir."
+    },
+    {
+      "name": "Meczum",
+      "text": "Lem, “-medi” ve benzerlerinden sonra. Alameti sükun, nunun hazfi veya illetli son harfin hazfidir."
+    },
+    {
+      "name": "Mebni",
+      "text": "Kadınların nunu ile, önünde ne olursa olsun, sükun üzere. Doğrudan bitişen te'kid nunu ile fetha üzere."
+    }
   ],
   "examples": [
     {
-      "text": "yensuru, yardım ediyor: merfu."
+      "text": "Yardım eder veya yardım edecek.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "kökü n-s-r, vezni yef'ulü; ya eklenen harftir; fiil-i muzari, zamme ile merfu; faili müstetir bir “o”dur"
+        }
+      ]
     },
     {
-      "text": "lem yensur, yardım etmedi: lem'den sonra meczum."
+      "text": "Yardım etmedi.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "nefy harfi: fiili cezm eder ve zamanını maziye çevirir"
+        },
+        {
+          "role": "fiil-i muzari, sükun ile meczum; faili müstetir bir “o”dur"
+        }
+      ]
+    },
+    {
+      "text": "Yalnız sana kulluk ederiz.",
+      "source": "Fatiha 1/5",
+      "irab": [
+        {
+          "role": "munfasıl zamir, öne alınmış mef'ul, mahallen mansub"
+        },
+        {
+          "role": "fiil-i muzari, zamme ile merfu; nun “biz” içindir, o da müstetir failidir"
+        }
+      ]
+    },
+    {
+      "text": "Bu yerden ayrılmayacağım.",
+      "source": "Yusuf 12/80",
+      "irab": [
+        {
+          "role": "fe atf harfidir; len geleceği nefy eder ve fiili nasb eder"
+        },
+        {
+          "role": "fiil-i muzari, fetha ile mansub; burada tam fiildir, “ayrılmak”; hemze “ben” içindir, o da müstetir failidir"
+        },
+        {
+          "role": "mef'ulüdür, fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "نَصَرَ (nasara) “yardım etti”, يَنْصُرُ (yensuru) “yardım eder” demektir. Mazinin önüne bir şey eklenmez ve sonu mebnidir. Muzarinin önünde dört harften biri vardır ve sonu değişir."
+    },
+    {
+      "text": "اُنْصُرْ (unsur) “yardım et!”, لَا تَنْصُرْ (la tensur) “yardım etme!” demektir. İkincisi nehy la'sından sonra meczum bir fiil-i muzaridir ve te'si yine yerindedir. Emir onu kaybetmiştir."
     }
   ]
 }

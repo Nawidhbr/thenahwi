@@ -6,20 +6,106 @@
     "tawkîd",
     "ta'kid",
     "ta'kîd",
+    "takid",
     "corroboration",
-    "insistance"
+    "insistance",
+    "mu'akkad",
+    "tawkid lafzi",
+    "tawkid ma'nawi",
+    "nafs et 'ayn"
   ],
-  "definition": "Un suivant qui confirme le mot qui le précède par des mots fixés (nafs, 'ayn, kull, ajma'), et qui s'accorde avec lui dans l'i'râb et la détermination.",
+  "definition": "Un mot qui en suit un autre et lève un doute à son propos, avec le même i'râb : qâma Zaydun nafsuhu, « Zayd lui-même s'est levé ».",
+  "facts": {
+    "english": "Apposition d'insistance : « lui-même », « tous »",
+    "state": "Celui du mot qu'il corrobore",
+    "asks": "Vraiment lui ? Vraiment tous ?"
+  },
   "body": [
-    "Qâma zaydun nafsuhu : « Zayd lui-même s'est levé », non quelqu'un envoyé par lui. Ra'aytu al-qawma kullahum : « j'ai vu les gens, eux tous », non seulement certains.",
-    "Al-Âjurrûmiyya enseigne la corroboration de sens avec ces mots (al-nafs, al-'ayn, kull, ajma' et ses suivants akta', abta', absa') ; répéter le mot lui-même est la corroboration littérale, enseignée dans les livres plus longs."
+    "Quelqu'un dit : « Le prince est venu. » Est-il venu lui-même, ou a-t-il envoyé un messager ou une missive ? Avec نَفْسُهُ (nafsuhu), « lui-même », ce doute disparaît : جَاءَ الْأَمِيرُ نَفْسُهُ (jâ'a al-amîru nafsuhu). Quelqu'un dit : « J'ai vu les gens. » Tous, ou la plupart ? كُلَّهُمْ (kullahum), « eux tous », n'oublie personne. Un mot qui fait cela est le tawkîd, appelé aussi ta'kîd ; le mot qu'il corrobore est le mu'akkad.",
+    "C'est un suivant (tâbi') : il n'ajoute rien de nouveau et prend l'état du mot qui le précède. Dans qâma Zaydun nafsuhu, il est au raf', dans ra'aytu al-qawma kullahum, au nasb.",
+    "La corroboration de sens emploie quelques mots fixés. Nafs, 'ayn, kull, kilâ et kiltâ ont besoin d'un pronom qui renvoie au mot qu'ils corroborent et s'accorde avec lui : nafsuhu, nafsuhâ, kulluhum. Ajma' vient le plus souvent après kull et n'a pas de pronom. Kull et ajma' ne se disent que de ce qui a des parties ou peut être pris en partie : non pas « Zayd est venu, tout entier », mais « j'ai acheté l'esclave, tout entier » est correct, puisqu'on peut acheter une part.",
+    "À cause de ce pronom, les mots de corroboration sont définis. Les Basriens les interdisent donc après un nom indéfini ; les Koufiens et Ibn Mâlik l'admettent là où cela apprend quelque chose, comme « un mois entier ». Si nafs ou 'ayn corrobore un pronom attaché de raf', un pronom isolé vient d'abord : ضَرَبْتَ أَنْتَ نَفْسُكَ (darabta anta nafsuka), « tu as frappé, toi-même »."
+  ],
+  "recognise": [
+    "Cherchez l'un des mots fixés (nafs, 'ayn, kull, kilâ, kiltâ, ajma') après un nom ou un pronom, ou le même mot dit deux fois.",
+    "Vérifiez le pronom : il doit renvoyer au mot qui le précède.",
+    "Comparez l'état : c'est celui du mot qui précède.",
+    "Ôtez-le. La phrase reste entière et dit la même chose, seulement avec moins de fermeté."
+  ],
+  "kinds": [
+    {
+      "name": "Soi-même",
+      "text": "Non quelqu'un d'autre. Avec un duel ou un pluriel, ils prennent la forme du pluriel : anfusuhum, « eux-mêmes »."
+    },
+    {
+      "name": "Tous deux",
+      "text": "Kilâ pour deux au masculin, kiltâ pour deux au féminin : « les deux Zayd sont venus, tous deux »."
+    },
+    {
+      "name": "Tous",
+      "text": "Personne n'est laissé de côté. Akta', abta' et absa' ne font que renforcer ajma' et viennent après lui."
+    },
+    {
+      "name": "La répétition",
+      "text": "La corroboration littérale : c'est le mot lui-même qui est répété. Ce peut être un nom, un verbe, une particule ou une phrase entière."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Un na't dit quelque chose de nouveau de son nom, « Zayd le sensé » ; le tawkîd ne fait qu'assurer ce qui a été dit, « Zayd lui-même ». Des épithètes peuvent être jointes par wa, les mots de corroboration non : on ne dit pas kulluhum wa-ajma'ûna."
+    },
+    {
+      "text": "Celui-là est un nûn à la fin d'un verbe, non un mot à part. Un verset a les deux : لَأُغْوِيَنَّهُمْ أَجْمَعِينَ (la-ughwiyannahum ajma'îna), « je les égarerai assurément tous » (Sâd 38:82). Le nûn redoublé renforce le verbe, ajma'îna corrobore « les »."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd lui-même s'est levé."
+      "text": "Zayd lui-même s'est levé.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "tawkîd de Zayd, au raf' par la damma ; mudâf au pronom qui renvoie à lui"
+        }
+      ]
     },
     {
-      "text": "J'ai vu les gens, eux tous (al-Âjurrûmiyya)."
+      "text": "J'ai vu les gens, eux tous.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        },
+        {
+          "role": "tawkîd de al-qawm, au nasb par la fatha ; mudâf au pronom hum"
+        }
+      ]
+    },
+    {
+      "text": "Les anges se prosternèrent donc, eux tous ensemble.",
+      "source": "al-Hijr 15:30",
+      "irab": [
+        {
+          "role": "le fâ' coordonne ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        },
+        {
+          "role": "tawkîd, au raf' par la damma ; mudâf au pronom hum"
+        },
+        {
+          "role": "second tawkîd, au raf' par le wâw ; il n'a pas de pronom"
+        }
+      ]
     }
   ]
 }

@@ -5,19 +5,109 @@
     "badal",
     "permutatif",
     "substitut",
-    "apposition"
+    "apposition",
+    "apposition en arabe",
+    "mubdal minhu",
+    "badal al-kull",
+    "badal al-ba'd",
+    "badal al-ishtimal",
+    "badal al-ghalat"
   ],
-  "definition": "Un suivant qui tient la place du mot qui le précède et qui est celui que l'on vise vraiment ; il prend tout son i'râb.",
+  "definition": "Un mot placé après un autre pour nommer ce qui est vraiment visé, avec le même i'râb : jâ'anî Zaydun akhûka, « Zayd, ton frère, est venu à moi ».",
+  "facts": {
+    "english": "Apposition",
+    "state": "Celui du mot dont il tient la place",
+    "asks": "Qui ou quoi exactement ?"
+  },
   "body": [
-    "Quatre sortes : la chose pour la chose (jâ'anî zaydun akhûka, « Zayd, ton frère »), la partie pour le tout (akaltu al-raghîfa thuluthahu, « la galette, un tiers de celle-ci »), l'inclusion (nafa'anî zaydun 'ilmuhu, « Zayd, son savoir ») et l'erreur (ra'aytu zaydan al-farasa : on voulait dire « le cheval » et l'on a dit « Zayd » par erreur).",
-    "Dans les sortes de la partie et de l'inclusion, le permutatif porte un pronom qui renvoie au premier mot (-hu)."
+    "Dans جَاءَنِي زَيْدٌ أَخُوكَ (jâ'anî Zaydun akhûka), « Zayd, ton frère, est venu à moi », le locuteur veut dire que ton frère est venu. « Zayd » ne fait que le préparer. Akhûka est le badal ; le mot qui le précède est le mubdal minhu, « celui dont il tient la place ».",
+    "C'est un suivant (tâbi') : il prend l'état du premier mot, ici le raf'. Aucune particule ne se tient entre eux, comme il y en a une dans le 'atf, « Zayd et ton frère ». Dans les autres suivants, c'est le premier mot qui est visé, ou les deux ; dans le badal, c'est le second.",
+    "Le second peut être la même chose que le premier, une partie de lui, ou quelque chose qui lui appartient. Une partie et une appartenance ont besoin d'un pronom qui renvoie au premier mot, dit ou sous-entendu : ثُلُثَهُ (thuluthahu), « un tiers de celui-ci » ; عِلْمُهُ ('ilmuhu), « son savoir ». Une quatrième sorte corrige un lapsus. Al-Âjurrûmiyya et al-Kâfiya s'arrêtent à ces quatre ; Qatr al-nadâ en compte six.",
+    "Les deux n'ont pas besoin de s'accorder dans la détermination. Mais un badal indéfini d'un nom défini est qualifié, sans quoi il en dirait moins que le mot qui le précède : بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ (bi-l-nâsiyati nâsiyatin kâdhibatin), « par le toupet, un toupet menteur » (al-'Alaq 96:15-16). Et en règle générale aucun nom n'est un badal du tout pour « moi » ou « toi », qui sont déjà clairs. Pour « lui », si : ضَرَبْتُهُ زَيْدًا (darabtuhu Zaydan), « je l'ai frappé, Zayd »."
+  ],
+  "recognise": [
+    "Deux mots se suivent au même état, sans particule entre eux.",
+    "Mettez le second à la place du premier. Si la phrase dit alors ce que vise le locuteur, c'est un badal.",
+    "Demandez comment les deux sont liés : la même chose, une partie, une appartenance, ou une erreur corrigée. Une partie et une appartenance ont un pronom : ra'sahu, « sa tête »."
+  ],
+  "kinds": [
+    {
+      "name": "Le tout pour le tout",
+      "text": "Les deux mots nomment la même personne ou la même chose. Ibn Mâlik l'appelle « celui qui correspond »."
+    },
+    {
+      "name": "La partie pour le tout",
+      "text": "Le second est une partie du premier : « j'ai frappé Zayd, sa tête »."
+    },
+    {
+      "name": "L'inclusion",
+      "text": "Le second n'est pas une partie du premier, mais lui appartient, et l'on attend de l'entendre : « Zayd a été dépouillé, son vêtement »."
+    },
+    {
+      "name": "L'erreur",
+      "text": "Le premier mot était un lapsus : « j'ai vu Zayd, le cheval ». Une parole soignée met entre les deux bal, « non, plutôt »."
+    },
+    {
+      "name": "Le revirement et l'oubli",
+      "text": "« Un dirham, un dinar » : le locuteur visait le premier puis s'est tourné vers mieux (idrâb), ou a vu qu'il s'était trompé (nisyân)."
+    },
+    {
+      "name": "Un verbe pour un verbe",
+      "text": "Il prend l'état du premier, ici le jazm : « il rencontrera le châtiment : le tourment lui sera doublé » (al-Furqân 25:68-69)."
+    }
+  ],
+  "compare": [
+    {
+      "text": "« Abû Hafs 'Umar » peut se lire des deux façons. Si le locuteur vise le second mot, c'est un badal ; si le second ne fait qu'expliquer le premier, un 'atf al-bayân. Celui-ci nomme toujours la même chose que le premier mot, jamais une partie de lui."
+    },
+    {
+      "text": "Un na't nomme une qualité, un badal une chose. زَيْدٌ الْعَاقِلُ (Zaydun al-'âqilu), « Zayd le sensé », a un na't ; زَيْدٌ أَخُوكَ (Zaydun akhûka), « Zayd, ton frère », un badal. Le na't doit s'accorder dans la détermination, le badal n'en a pas besoin."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd, ton frère, est venu à moi."
+      "text": "Zayd, ton frère, est venu à moi.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha ; le yâ', « moi », est son complément d'objet"
+        },
+        {
+          "role": "agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "badal du tout pour Zayd, au raf' par le wâw, comme l'un des cinq noms ; mudâf au kâf"
+        }
+      ]
     },
     {
-      "text": "J'ai mangé la galette, un tiers de celle-ci (al-Âjurrûmiyya)."
+      "text": "J'ai mangé la galette, un tiers de celle-ci.",
+      "source": "al-Âjurrûmiyya"
+    },
+    {
+      "text": "Guide-nous sur la voie droite, la voie de ceux que Tu as comblés de bienfaits.",
+      "source": "al-Fâtiha 1:6-7"
+    },
+    {
+      "text": "Ils t'interrogent sur le mois sacré, sur le fait d'y combattre.",
+      "source": "al-Baqara 2:217",
+      "irab": [
+        {
+          "role": "mudâri' au raf' par le maintien du nûn ; le wâw est son agent, le kâf son complément d'objet"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra"
+        },
+        {
+          "role": "na't du mois, au jarr par la kasra"
+        },
+        {
+          "role": "badal d'inclusion pour le mois, au jarr par la kasra"
+        },
+        {
+          "role": "particule du jarr et son pronom, qui renvoie au mois ; rattachée à qitâl"
+        }
+      ]
     }
   ]
 }

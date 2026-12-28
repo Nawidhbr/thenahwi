@@ -4,22 +4,93 @@
   "alsoKnownAs": [
     "idgham",
     "idghâm",
+    "al-idgham",
+    "idgham en sarf",
     "assimilation",
-    "fusion",
+    "assimilation en arabe",
+    "gémination arabe",
+    "shadda",
     "tashdid",
-    "tashdîd"
+    "mudgham",
+    "fakk al-idgham"
   ],
-  "definition": "Joindre deux lettres semblables en une seule lettre redoublée, la première sans voyelle et la seconde voyellée ; en sarf, surtout le verbe géminé, dont la deuxième et la troisième radicale sont identiques.",
+  "definition": "Dire deux lettres semblables comme une seule lettre redoublée, la première quiescente et la seconde voyellée : madada devient madda, « il a étendu ».",
+  "facts": {
+    "english": "Assimilation, gémination",
+    "opposite": "الْإِظْهَارُ (al-izhâr), la séparation"
+  },
   "body": [
-    "Dans le verbe géminé (mudâ'af), la forme d'origine madada devient madda : le premier dâl perd sa voyelle et se fond dans le second. Quand la deuxième lettre doit être sans voyelle, comme au jazm et à l'impératif, l'assimilation peut être défaite (lam yamdud) ou gardée avec une voyelle d'appui (lam yamudda), et les livres exposent les deux usages.",
-    "Les règles de l'idghâm relèvent du sarf et de la récitation du Coran (tajwîd), où des lettres proches par le point d'articulation se fondent aussi ; al-Shâfiya se termine par un long chapitre qui lui est consacré."
+    "Assimiler, c'est dire deux lettres d'un seul mouvement de la langue. La première est rendue quiescente et repliée dans la seconde : مَدَدَ (madada) devient مَدَّ (madda), « il a étendu ». À l'écriture, il reste une seule lettre, avec une shadda, mais elle compte pour deux. La première s'appelle mudgham, « fondue », la seconde mudgham fîhi, « celle dans laquelle on fond ».",
+    "Une seule question règle la plupart des cas : la seconde lettre a-t-elle une voyelle ? Si oui, l'assimilation est obligatoire : madda, يَمُدُّ (yamuddu), « il étend ». Si une terminaison comme -tu ou -na la tient quiescente, l'assimilation est impossible : مَدَدْتُ (madadtu), « j'ai étendu ». Si elle n'est quiescente que par le jazm ou l'impératif, vous pouvez choisir : لَمْ يَمُدَّ (lam yamudda) ou لَمْ يَمْدُدْ (lam yamdud), « il n'a pas étendu ».",
+    "Quand on assimile au jazm, la dernière lettre a besoin d'une voyelle. La fatha est la plus légère, la kasra est la voyelle habituelle d'une lettre quiescente, et la damma est permise s'il y en a une avant elle, comme dans lam yamuddu. La séparation est le parler du Hijâz, l'assimilation celui de Tamîm, et le Coran a les deux.",
+    "Deux lettres formées près l'une de l'autre dans la bouche peuvent se fondre aussi, une fois que l'une a été changée en l'autre : ادَّكَرَ (iddakara), « il s'est souvenu », de dh-k-r. Et certains mots restent séparés pour une raison. قَرْدَدٌ (qardadun), « un terrain élevé et rude », a été construit pour correspondre à un schème de quatre lettres, et l'assimilation gâterait la correspondance."
+  ],
+  "recognise": [
+    "Une shadda montre deux lettres, la première sans voyelle.",
+    "Défaites-la pour trouver la mesure : madda est madada, c'est donc fa'ala.",
+    "Dans un verbe géminé, regardez la dernière lettre. Avec une voyelle, elle se fond ; devant -tu, -na et -nâ, non.",
+    "Après lam et à l'impératif, attendez-vous à l'une ou l'autre forme : mudda et umdud, « étends ! », sont le même ordre."
+  ],
+  "kinds": [
+    {
+      "name": "Obligatoire",
+      "text": "Les deux lettres ont une voyelle, ou seule la seconde en a une."
+    },
+    {
+      "name": "Permise",
+      "text": "La seconde est quiescente pour l'instant, par le jazm ou l'impératif."
+    },
+    {
+      "name": "Impossible",
+      "text": "La seconde y est toujours quiescente, devant une terminaison qui commence par une consonne."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le mudâ'af est un verbe à deux lettres radicales semblables. L'idghâm est ce que l'on en fait. Il se produit aussi là où la racine n'a pas de lettres semblables, comme dans iddakara, et un verbe géminé peut être sans lui, comme dans madadtu."
+    },
+    {
+      "text": "L'ibdâl change une lettre, l'idghâm en replie une dans la suivante. Dans اتَّعَدَ (itta'ada), « il a accepté une promesse », de w-'-d, les deux se produisent : le wâw devient d'abord un tâ', puis il se fond avec le tâ' du schème."
+    }
   ],
   "examples": [
     {
-      "text": "madda, yamuddu : de m-d-d, les deux dâl fondus."
+      "text": "madda yamuddu, « étendre », de m-d-d : les deux dâl fondus.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "passé, de madada : le premier dâl a perdu sa voyelle et s'est replié dans le second"
+        },
+        {
+          "role": "mudâri', de yamdudu : la damma du premier dâl a reculé vers le mîm quiescent, puis les deux se sont fondus"
+        }
+      ]
     },
     {
-      "text": "La forme d'origine madada devient madda."
+      "text": "radada devient radda, « il a renvoyé ».",
+      "source": "al-'Izzî"
+    },
+    {
+      "text": "Et quiconque d'entre vous se détourne de sa religion : les deux séparés.",
+      "source": "al-Baqara 2:217",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; man, « quiconque », met le verbe au jazm ; sujet (mubtada'), en position de raf'"
+        },
+        {
+          "role": "mudâri' de ifta'ala au jazm par le sukûn, racine r-d-d : le second dâl est quiescent et les deux restent séparés ; son agent est caché : « il »"
+        },
+        {
+          "role": "particule du jarr et son pronom, en position de jarr"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; le hâ' est mudâf ilayhi, en position de jarr"
+        }
+      ]
+    },
+    {
+      "text": "Quiconque d'entre vous se détourne de sa religion : le même verbe au jazm, assimilé, avec une fatha.",
+      "source": "al-Mâ'ida 5:54"
     }
   ]
 }

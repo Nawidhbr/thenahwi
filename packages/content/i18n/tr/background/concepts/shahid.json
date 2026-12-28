@@ -2,14 +2,84 @@
   "name": "Şahid (delil beyti)",
   "alsoKnownAs": [
     "şahid",
+    "şahit",
     "şevahid",
-    "delil",
     "şahid beyit",
-    "istişhad"
+    "istişhad",
+    "istişhad nedir",
+    "şiirle istişhad",
+    "nahivde delil",
+    "şevahid kitapları",
+    "misal ve şahid"
   ],
-  "definition": "Bir kuralı ispat etmek için nakledilen bir şiir beyti, bir ayet veya Arapların bir sözü; çoğulu şevahid.",
+  "definition": "Bir nahiv kuralını ispat etmek için nakledilen bir beyit, bir ayet veya Arapların bir sözü; çoğulu şevahid.",
+  "facts": {
+    "english": "Tanık (örnek cümle, tanık beyit)",
+    "plural": "شَوَاهِدُ (şevahid)",
+    "opposite": "مِثَالٌ (misal), uydurulan örnek"
+  },
   "body": [
-    "Nahiv kitapları şahitleri üzerine kuruludur: Sibeveyh'in el-Kitab'ı bin kadar beyit nakleder ve bunlardan ellisinin şairinin bilinmediği sık sık söylenir. Sonraki alimler büyük el kitaplarının şahitleri üzerine bütün kitaplar yazdı: Ayni'nin el-Makasıdü'n-nahviyye'si Elfiyye'nin dört şerhinde nakledilen her beyti açıklar, Süyuti de Mugni'nin şahitlerini şerh etti.",
-    "Şahid, nahivcinin bir kuralı göstermek için uydurduğu örnekten, yani misalden (Zeydün kaimün) farklıdır: misal öğretir, şahid ispat eder."
+    "Şahid “tanık” demektir. Arapçanın kuralları Arapların söylediklerinden çıkarıldı; öyleyse bir kural koyan, ona bir tanık getirebilmelidir. Şahid budur. Nahivcinin kendi yaptığı örnekten, yani misalden farklıdır, زَيْدٌ قَائِمٌ (Zeydün kaimün) gibi: misal bir kuralı gösterir, şahid onu ispat eder.",
+    "Tanıklar birkaç çeşittir: Kur'an ve kıraatleri, eski Arapların şiiri, bedevilerin sözü ve bazı kitaplarda hadis. Bir şerhte “Allah Teala'nın şu sözündeki gibi” veya “şairin dediği gibi” sözlerinden sonra gelirler. Çoğu zaman şairin adı verilmez. Sibeveyh'in el-Kitab'ı bin kadar beyit nakleder ve ellisinin şairinin bilinmediği sık sık söylenir.",
+    "Bir tanık sorgulanabilir. Şarihlerin dört cevabı vardır. Beyit başka bir şekilde de rivayet edilmiştir, o şekilde delil kaybolur. Bu bir şiir ruhsatıdır, kural değildir. Sözler başka türlü i'rab edilebilir. Yahut böyle i'rab edilseydi ma'na bozulurdu.",
+    "Tanıkların kendi kitapları vardır. En bilineni Ayni'nin (ö. 855/1451) el-Makasıdü'n-nahviyye'sidir; Elfiyye'nin dört şerhinde nakledilen her beyti açıklar: onu kimin söylediğini, ne demek olduğunu ve delil olduğu yeri."
+  ],
+  "recognise": [
+    "Giriş sözlerini arayın: Kur'an'dan önce ke-kavlihi teala, şiirden önce ke-kavli'ş-şa'ir veya ve enşedu, “ve şiir okudular”.",
+    "Beytin uğruna nakledildiği tek kelimeyi bulun. Geri kalanı yalnız onu taşımak için oradadır.",
+    "Kural doğru olmasaydı o kelimenin sonu ne olurdu, diye sorun. Bir şey değişmiyorsa delil olan yeri henüz bulmamışsınızdır."
+  ],
+  "kinds": [
+    {
+      "name": "Kur'an",
+      "text": "Allah'ın Kitabı, kıraatleriyle: tek bir kıraat tanık olabilir."
+    },
+    {
+      "name": "Şiir",
+      "text": "Eski şairlerin beyitleri, adları verilsin verilmesin."
+    },
+    {
+      "name": "Hadis",
+      "text": "İbn Malik ona dayanır: “melekler sizin aranızda birbirini izler”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Sema', “işitme”, Araplardan işitilen her şeydir: kuralların üzerinde durduğu zemindir. Şahid onun bir parçasıdır, ihtiyaç duyulan yerde nakledilir."
+    },
+    {
+      "text": "Kıyas, bir kuralı kimsenin işitmediği durumlara taşır. Şahid ise kuralın kendisinin sağlam olduğunu gösterir."
+    }
+  ],
+  "examples": [
+    {
+      "text": "“Bana getirin, onun üzerine dökeyim, erimiş bakırı.” İki fiil de bakırı mef'ul olarak ister. Basralılar onu ikincisinin aldığını söyler ve bu ayet onların şahididir: yoksa ikincisinde bir zamir olurdu, ufriğhü.",
+      "source": "Kehf 18/96"
+    },
+    {
+      "text": "“Gönlü ayrılıktan asla hoş olmadı.” Mazini ve Müberred onu, temyizin fiilinden önce durabileceğini ispat etmek için nakleder. Ötekiler, beytin nefsi, “gönlüm”, ile de rivayet edildiğini, o zaman onda temyiz bulunmadığını söyleyerek cevap verir.",
+      "source": "Kafiye üzerine nakledilen beyit",
+      "irab": [
+        {
+          "role": "vav atf harfi; ma nefy harfi"
+        },
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; ismi müstetir zamir-i şe'ndir: “mesele şuydu ki”"
+        },
+        {
+          "role": "temyiz, fetha ile mansub: beytin delil olduğu yer, çünkü fiili olan tatibü'den önce durur"
+        },
+        {
+          "role": "cer harfi ve mecruru, kesre ile mecrur; tatibü'ye müteallik"
+        },
+        {
+          "role": "fiil-i muzari, zamme ile merfu; faili müstetir hiye zamiridir; cümle kane'nin haberidir, mahallen mansub"
+        }
+      ]
+    },
+    {
+      "text": "“Bunda dayanakları şairin sözüdür.” Cami, zamirin, döndüğü isimden önce gelmesine izin veren iki nahivcinin beytini böyle getirir: “Rabbi Adi'ye karşılığını versin”. Sonra ona verilen cevapları nakleder: bu bir şiir zaruretidir, zamir başka bir şeye de dönebilir.",
+      "source": "Şerh-i Cami"
+    }
   ]
 }

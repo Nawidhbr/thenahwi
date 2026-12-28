@@ -4,20 +4,104 @@
   "alsoKnownAs": [
     "maful bihi",
     "maf'ûl bihi",
+    "maful bih",
+    "maf'oul bih",
+    "maf3oul bih",
+    "al maf'oul bihi",
     "complément d'objet",
-    "objet"
+    "complément d'objet direct",
+    "COD en arabe",
+    "objet direct"
   ],
-  "definition": "Le nom mansûb sur lequel tombe l'acte, comme 'amran dans daraba zaydun 'amran.",
+  "definition": "Le nom au nasb sur lequel tombe l'acte de l'agent : 'Amran dans daraba Zaydun 'Amran, « Zayd a frappé 'Amr ».",
+  "facts": {
+    "english": "Complément d'objet direct (COD)",
+    "state": "Nasb",
+    "asks": "Qui ? Quoi ?",
+    "opposite": "L'agent (fâ'il)"
+  },
   "body": [
-    "Dans ضَرَبَ زَيْدٌ عَمْرًا (« Zayd a frappé 'Amr »), 'amran est le maf'ûl bihi : le coup est tombé sur lui. Seul un verbe transitif (muta'addî) en prend un ; قَامَ (« il s'est levé ») n'en prend pas.",
-    "Al-Âjurrûmiyya le définit comme le nom mansûb sur lequel tombe l'acte. Ce peut être aussi un pronom : نَصَرَنِي (« il m'a aidé »), où le -nî est le complément d'objet."
+    "Dans ضَرَبَ زَيْدٌ عَمْرًا (daraba Zaydun 'Amran), « Zayd a frappé 'Amr », c'est Zayd qui frappe et le coup tombe sur 'Amr. 'Amran est le maf'ûl bihi, « celui à qui l'acte est fait ». C'est le nasb qui le montre, non la place : ضَرَبَ عَمْرًا زَيْدٌ (daraba 'Amran Zaydun) veut toujours dire que Zayd a frappé 'Amr.",
+    "Seul un verbe transitif (muta'addî) a un tel complément. Après un verbe intransitif, l'acte atteint un nom par une particule : مَرَرْتُ بِزَيْدٍ (marartu bi-Zaydin), « je suis passé près de Zayd », avec Zayd au jarr. Certains verbes ont deux compléments d'objet : أَعْطَيْتُ زَيْدًا دِرْهَمًا (a'taytu Zaydan dirhaman), « j'ai donné à Zayd un dirham ».",
+    "Le complément d'objet peut être un pronom, comme le -nî de ضَرَبَنِي (darabanî), « il m'a frappé ». Un pronom ne change pas de finale ; on dit donc qu'il est en position de nasb. Quand l'agent n'est pas nommé, le complément d'objet prend sa place et passe au raf'.",
+    "Le complément d'objet est un ajout (fadla) : la phrase peut se passer de lui. Il peut venir avant son verbe : زَيْدًا ضَرَبْتُ (Zaydan darabtu), « c'est Zayd que j'ai frappé ». Le verbe peut être supprimé quand on le connaît. Après yâ, dans une mise en garde et dans des formules figées comme أَهْلًا وَسَهْلًا (ahlan wa-sahlan), « bienvenue », il doit l'être. Les livres comptent cinq compléments ; celui-ci est le seul qui ait besoin d'un verbe transitif."
+  ],
+  "recognise": [
+    "Trouvez le verbe et son agent, puis demandez « qui ? » ou « quoi ? » : Zayd a frappé qui ? 'Amr.",
+    "Vérifiez la finale : le nasb, où que se tienne le mot, avant l'agent ou même avant le verbe.",
+    "À la fin d'un verbe, -nî, -ka et -hu sont des compléments d'objet, -tu, -ta et -ti des agents. Pour -nâ, regardez ce qui le précède : ضَرَبْنَا (darabnâ), avec un sukûn, est « nous avons frappé » ; ضَرَبَنَا (darabanâ), avec une fatha, « il nous a frappés ».",
+    "Écartez les quatre autres compléments : ils disent l'acte lui-même, quand ou où, pourquoi, ou avec quoi."
+  ],
+  "kinds": [
+    {
+      "name": "Un nom visible",
+      "text": "Un nom qui est prononcé, au nasb."
+    },
+    {
+      "name": "Un pronom attaché",
+      "text": "Joint à la fin du verbe, en position de nasb. Le nûn devant -î ne fait que protéger la voyelle du verbe."
+    },
+    {
+      "name": "Un pronom isolé",
+      "text": "Les formes en iyyâ-, employées quand le pronom ne peut pas être attaché, surtout quand il vient en premier."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd a frappé 'Amr : 'amran est le complément d'objet."
+      "text": "Zayd a frappé 'Amr.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        }
+      ]
     },
     {
-      "text": "L'étudiant a écrit la leçon : al-darsa est le complément d'objet."
+      "text": "L'étudiant a écrit la leçon.",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "C'est Toi seul que nous adorons.",
+      "source": "al-Fâtiha 1:5",
+      "irab": [
+        {
+          "role": "pronom isolé en position de nasb, complément d'objet ; placé en premier, il ajoute « seulement »"
+        },
+        {
+          "role": "mudâri' au raf' par la damma ; son agent est caché : « nous »"
+        }
+      ]
+    },
+    {
+      "text": "Et quand son Seigneur éprouva Abraham : le complément d'objet se tient avant l'agent.",
+      "source": "al-Baqara 2:124"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le maf'ûl bihi est celui qui est frappé, le complément absolu est la frappe elle-même. Dans ضَرَبْتُ زَيْدًا (darabtu Zaydan), « j'ai frappé Zayd », l'acte tombe sur Zayd. Dans ضَرَبْتُ ضَرْبًا (darabtu darban), « j'ai bel et bien frappé », personne du nom de « frappe » n'est frappé."
+    },
+    {
+      "text": "Un jour peut être l'un ou l'autre. Dans يَخَافُونَ يَوْمًا (yakhâfûna yawman), « ils craignent un jour » (al-Nûr 24:37), le jour est ce qu'ils craignent : un complément d'objet. Dans صُمْتُ يَوْمَ الْجُمُعَةِ (sumtu yawma al-jumu'ati), « j'ai jeûné le vendredi », c'est le moment où j'ai jeûné : un zarf."
+    },
+    {
+      "text": "L'agent est au raf', le complément d'objet au nasb. Quand aucune des deux finales ne peut s'entendre, le premier est l'agent : ضَرَبَ مُوسَى عِيسَى (daraba Mûsâ 'Îsâ), « Mûsâ a frappé 'Îsâ », deux hommes."
     }
   ]
 }

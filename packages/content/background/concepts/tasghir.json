@@ -3,7 +3,18 @@
   "name": "The diminutive (taṣghīr)",
   "arabic": "التَّصْغِيرُ",
   "transliteration": "al-taṣghīr",
-  "alsoKnownAs": ["tasghir", "tasgheer", "taṣghīr", "ism al-taṣghīr", "ism al-tasghir", "al-muṣaghghar", "diminutive", "diminutive noun", "fuʿayl", "fuayl"],
+  "alsoKnownAs": [
+    "tasghir",
+    "tasgheer",
+    "taṣghīr",
+    "ism al-taṣghīr",
+    "ism al-tasghir",
+    "al-muṣaghghar",
+    "diminutive",
+    "diminutive noun",
+    "fuʿayl",
+    "fuayl"
+  ],
   "category": "derived",
   "definition": "A change in the shape of a noun that says “little” by itself: rajul, “man”, becomes rujayl, “little man”.",
   "facts": {
@@ -52,9 +63,12 @@
     {
       "arabic": "نُصَيْرٌ",
       "text": "A little help, from naṣr.",
-      "source": "al-Amthila",
+      "source": "al-Amthila al-mukhtalifa",
       "irab": [
-        { "word": "نُصَيْرٌ", "role": "root n-ṣ-r, pattern fuʿayl: ḍamma on the nūn, fatḥa on the ṣād, then the yāʾ of the diminutive" }
+        {
+          "word": "نُصَيْرٌ",
+          "role": "root n-ṣ-r, pattern fuʿayl: ḍamma on the nūn, fatḥa on the ṣād, then the yāʾ of the diminutive"
+        }
       ]
     },
     {
@@ -62,8 +76,14 @@
       "text": "Your little brother came to me.",
       "source": "Sharḥ Jāmī",
       "irab": [
-        { "word": "جَاءَنِي", "role": "past verb, fixed on fatḥa; the nūn protects it, and the yāʾ is its object, in the place of naṣb" },
-        { "word": "أُخَيُّكَ", "role": "its doer (fāʿil), in rafʿ with ḍamma, not with wāw, because it is a diminutive; from akh, whose lost last letter has come back; the kāf is muḍāf ilayhi, in the place of jarr" }
+        {
+          "word": "جَاءَنِي",
+          "role": "past verb, fixed on fatḥa; the nūn protects it, and the yāʾ is its object, in the place of naṣb"
+        },
+        {
+          "word": "أُخَيُّكَ",
+          "role": "its doer (fāʿil), in rafʿ with ḍamma, not with wāw, because it is a diminutive; from akh, whose lost last letter has come back; the kāf is muḍāf ilayhi, in the place of jarr"
+        }
       ]
     },
     {
@@ -71,11 +91,26 @@
       "text": "My dear son, do not set up partners with God. Luqmān speaks to his son with love.",
       "source": "Luqmān 31:13",
       "irab": [
-        { "word": "يَا", "role": "particle of the call" },
-        { "word": "بُنَيَّ", "role": "the one called, in naṣb with a fatḥa assumed, for it is muḍāf to the yāʾ of the speaker; the diminutive of ibn: its first hamza falls and its lost last letter returns" },
-        { "word": "لَا", "role": "lā of prohibition, which puts the verb in jazm" },
-        { "word": "تُشْرِكْ", "role": "muḍāriʿ in jazm with sukūn; its doer is hidden: “you”" },
-        { "word": "بِاللَّهِ", "role": "particle of jarr and its noun, in jarr with kasra; attached to the verb" }
+        {
+          "word": "يَا",
+          "role": "particle of the call"
+        },
+        {
+          "word": "بُنَيَّ",
+          "role": "the one called, in naṣb with a fatḥa assumed, for it is muḍāf to the yāʾ of the speaker; the diminutive of ibn: its first hamza falls and its lost last letter returns"
+        },
+        {
+          "word": "لَا",
+          "role": "lā of prohibition, which puts the verb in jazm"
+        },
+        {
+          "word": "تُشْرِكْ",
+          "role": "muḍāriʿ in jazm with sukūn; its doer is hidden: “you”"
+        },
+        {
+          "word": "بِاللَّهِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; attached to the verb"
+        }
       ]
     }
   ],
@@ -90,20 +125,70 @@
     }
   ],
   "passages": [
-    { "book": "shafiya", "lesson": 59, "text": 0 },
-    { "book": "shafiya", "lesson": 59, "text": 1 },
-    { "book": "shafiya", "lesson": 68, "text": 2 },
-    { "book": "alfiyya", "lesson": 228, "text": 0 }
+    {
+      "book": "shafiya",
+      "lesson": 59,
+      "text": 0
+    },
+    {
+      "book": "shafiya",
+      "lesson": 59,
+      "text": 1
+    },
+    {
+      "book": "shafiya",
+      "lesson": 68,
+      "text": 2
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 228,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "amthila", "lesson": 18 },
-    { "book": "nahwmir", "lesson": 12 },
-    { "book": "shafiya", "lesson": 59 },
-    { "book": "shafiya", "lesson": 61 },
-    { "book": "alfiyya", "lesson": 228 },
-    { "book": "alfiyya", "lesson": 231 }
+    {
+      "book": "amthila",
+      "lesson": 18
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 12
+    },
+    {
+      "book": "shafiya",
+      "lesson": 59
+    },
+    {
+      "book": "shafiya",
+      "lesson": 61
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 228
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 231
+    }
   ],
-  "quiz": ["amthila-18-1", "shafiya-59-2", "shafiya-60-1", "shafiya-61-1", "shafiya-68-6"],
-  "related": ["nisba", "jam-taksir", "asl", "mudhakkar-muannath", "asma-khamsa", "ism-ala"],
-  "books": ["shafiya", "alfiyya"]
+  "quiz": [
+    "amthila-18-1",
+    "shafiya-59-2",
+    "shafiya-60-1",
+    "shafiya-61-1",
+    "shafiya-68-6"
+  ],
+  "related": [
+    "nisba",
+    "jam-taksir",
+    "asl",
+    "mudhakkar-muannath",
+    "asma-khamsa",
+    "ism-ala"
+  ],
+  "books": [
+    "shafiya",
+    "alfiyya"
+  ]
 }

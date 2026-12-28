@@ -5,19 +5,89 @@
     "idgam",
     "şedde",
     "teşdid",
-    "muzaaf"
+    "müdgam",
+    "müdgamün fih",
+    "fekk-i idgam",
+    "idgam-ı vacib",
+    "muzaafta idgam"
   ],
-  "definition": "Biri sakin, ikincisi harekeli iki aynı harfi tek bir şeddeli harfte birleştirmek; sarfta hepsinden önce ikinci ve üçüncü kök harfi aynı olan muzaaf fiil.",
+  "definition": "Aynı iki harfi, birincisi sakin, ikincisi harekeli, tek bir şeddeli harf olarak söylemek: medede, medde, “uzattı” olur.",
+  "facts": {
+    "english": "Karşılığı yok (ünsüz ikizleşmesi)",
+    "opposite": "الْإِظْهَارُ (el-izhar), ayrı tutmak"
+  },
   "body": [
-    "Muzaaf fiilde asıl medede, medde olur: birinci dal harekesini kaybeder ve ikinciye idğam edilir. İkinci harfin sakin olması gerektiğinde, meczumda ve emirde olduğu gibi, idğam çözülebilir (lem yemdüd) veya yardımcı bir hareke ile korunabilir (lem yemüdde); kitaplar iki kullanımı da verir.",
-    "İdğamın kuralları sarfa ve Kur'an kıraatine (tecvid) aittir; tecvidde mahreçleri yakın harfler de idğam edilir. Şafiye onun hakkında uzun bir babla biter."
+    "İdğam etmek, iki harfi dilin tek bir hareketiyle söylemektir. Birincisi sakin yapılır ve ikincisine katılır: مَدَدَ (medede), مَدَّ (medde), “uzattı” olur. Yazıda şeddeli tek bir harf kalır, ama iki sayılır. Birincisine müdğam, “katılan”, ikincisine müdğamün fih, “kendisine katılınan” denir.",
+    "Durumların çoğunu tek bir soru çözer: ikinci harfin harekesi var mı? Varsa idğam vaciptir: medde, يَمُدُّ (yemüddü), “uzatır”. -tü veya -ne gibi bir ek onu sakin tutuyorsa idğam mümteni'dir (mümkün değildir): مَدَدْتُ (mededtü), “uzattım”. Yalnız cezm veya emir yüzünden sakinse seçim sizindir: لَمْ يَمُدَّ (lem yemüdde) veya لَمْ يَمْدُدْ (lem yemdüd), “uzatmadı”.",
+    "Cezmde idğam ederseniz son harfe bir hareke gerekir. Fetha en hafifidir, kesre sakin bir harf için alışılmış harekedir; zamme ise lem yemüddü'de olduğu gibi önünde bir zamme varsa caizdir. Ayrı tutmak Hicaz'ın, idğam etmek Temim'in söyleyişidir; Kur'an'da ikisi de vardır.",
+    "Ağızda birbirine yakın yerlerden çıkan iki harf de, biri öbürüne çevrildikten sonra idğam edilebilir: z-k-r'den [zel ile] ادَّكَرَ (iddekera), “hatırladı”. Bazı kelimeler ise bir sebeple ayrı kalır. قَرْدَدٌ (kardedün), “sert yüksek yer”, dört harfli bir vezne uysun diye kurulmuştur; idğam bu uyumu bozardı."
+  ],
+  "recognise": [
+    "Şedde, birincisi harekesiz iki harfi gösterir.",
+    "Vezni bulmak için onu çözün: medde, medede'dir, öyleyse fe'ale veznindedir.",
+    "Muzaaf fiilde son harfe bakın. Harekeli ise idğam edilir; -tü, -ne ve -na'dan önce edilmez.",
+    "Lem'den sonra ve emirde iki şekli de bekleyin: müdde ve umdüd, “uzat!”, aynı emirdir."
+  ],
+  "kinds": [
+    {
+      "name": "Vacip idğam",
+      "text": "İki harfin ikisi de veya yalnız ikincisi harekelidir."
+    },
+    {
+      "name": "Caiz idğam",
+      "text": "İkincisi cezm veya emir yüzünden şimdilik sakindir."
+    },
+    {
+      "name": "Mümteni' idğam",
+      "text": "İkincisi orada, ünsüzle başlayan bir ekten önce, daima sakindir."
+    }
   ],
   "examples": [
     {
-      "text": "medde, yemüddü: m-d-d kökünden, iki dal idğam edilmiş."
+      "text": "medde yemüddü, “uzatmak”, m-d-d'den: iki dal idğam edilmiştir.",
+      "source": "Binau'l-ef'al",
+      "irab": [
+        {
+          "role": "mazi, medede'den: birinci dal harekesini kaybetti ve ikincisine katıldı"
+        },
+        {
+          "role": "fiil-i muzari, yemdüdü'den: birinci dal'in zammesi geriye, sakin mime geçti, sonra ikisi idğam edildi"
+        }
+      ]
     },
     {
-      "text": "Asıl medede, medde olur."
+      "text": "radede, radde, “geri çevirdi” olur.",
+      "source": "İzzi"
+    },
+    {
+      "text": "İçinizden kim dininden dönerse: ayrı tutulmuş.",
+      "source": "Bakara 2/217",
+      "irab": [
+        {
+          "role": "vav atf harfi; ‘men’, “kim”, fiili cezm eder; mübtedadır, mahallen merfu"
+        },
+        {
+          "role": "ifte'ale'nin muzarisi, sükun ile meczum, kökü r-d-d: ikinci dal sakindir ve ikisi ayrı kalır; faili müstetirdir: “o”"
+        },
+        {
+          "role": "cer harfi ve zamiri, mahallen mecrur"
+        },
+        {
+          "role": "cer harfi ve ismi, kesre ile mecrur; he muzafun ileyhtir, mahallen mecrur"
+        }
+      ]
+    },
+    {
+      "text": "İçinizden kim dininden dönerse: aynı fiil cezmde, idğam edilmiş, fetha ile.",
+      "source": "Maide 5/54"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Muzaaf, iki kök harfi aynı olan fiildir. İdğam ise onlara yapılan şeydir. İddekera'da olduğu gibi kökün aynı iki harfi olmadığı yerde de olur; mededtü'de olduğu gibi muzaaf bir fiil de idğamsız olabilir."
+    },
+    {
+      "text": "İbdal bir harfi değiştirir, idğam birini sonrakine katar. v-'-d'den اتَّعَدَ (itte'ade), “va'di kabul etti” fiilinde ikisi de olur: önce vav te olur, sonra veznin te'siyle idğam edilir."
     }
   ]
 }

@@ -2,22 +2,115 @@
   "name": "De mizan (de weegschaal van de sarf)",
   "alsoKnownAs": [
     "mizan",
+    "al-mizan al-sarfi",
+    "mizan sarfi",
     "wazn",
+    "awzan",
     "patroon",
+    "woordpatroon Arabisch",
+    "maat",
+    "weegschaal van de sarf",
     "fa'ala",
-    "weegschaal"
+    "fa 'ayn lam",
+    "'ayn al-fi'l"
   ],
-  "definition": "Het patroon فَعَلَ, waarvan de letters fa', 'ayn en lam staan voor de eerste, de tweede en de derde stamletter van elk woord.",
+  "definition": "De letters fa', 'ayn en lam in de plaats van de stamletters van een woord, om zijn bouw te tonen: nasara weegt fa'ala, yansuru yaf'ulu.",
+  "facts": {
+    "english": "Woordpatroon (geen eigen term)",
+    "asks": "Welke letters zijn stam, welke toegevoegd?",
+    "plural": "أَوْزَانٌ (awzan), van wazn, “gewicht”"
+  },
   "body": [
-    "Om de vorm van een woord te beschrijven, weegt de sarf het af tegen فعل. نَصَرَ staat op het patroon فَعَلَ: zijn nun is de fa', zijn sad de 'ayn, zijn ra' de lam. يَنْصُرُ staat op het patroon يَفْعُلُ, en نَاصِرٌ op فَاعِلٌ.",
-    "Letters die aan de wortel zijn toegevoegd, verschijnen in het patroon zoals ze zijn: أَكْرَمَ is أَفْعَلَ, en اِسْتَغْفَرَ is اِسْتَفْعَلَ. Zo laat de weegschaal in één oogopslag zien welke letters bij de wortel horen en welke zijn toegevoegd."
+    "Om te zeggen hoe een woord gebouwd is, weegt de sarf het op فَعَلَ (fa'ala), “hij deed”. Tegenover de eerste stamletter staat de fa', tegenover de tweede de 'ayn, tegenover de derde de lam, en de weegschaal neemt de klinkers van het woord over. نَصَرَ (nasara), “hij hielp”, is fa'ala: zijn nun is de fa', zijn sad de 'ayn, zijn ra' de lam. Daarom zeggen de boeken “de 'ayn van het werkwoord” voor zijn middelste stamletter.",
+    "Een toegevoegde letter staat op de weegschaal als zichzelf. أَكْرَمَ (akrama), “hij eerde”, is أَفْعَلَ (af'ala). ضَارِبٌ (daribun), “iemand die slaat”, is فَاعِلٌ (fa'ilun). مَضْرُوبٌ (madrubun), “iemand die geslagen wordt”, is مَفْعُولٌ (maf'ulun). Zo laat de maat, wazn genoemd, in één oogopslag zien welke letters van de wortel zijn en welke erbij gezet zijn.",
+    "De weegschaal toont het patroon, en niet de klank die een woord toevallig heeft. Een paar soorten letters vragen daarom aandacht; de lijst hieronder heeft ze. Partikels en voornaamwoorden worden helemaal niet gewogen. Niemand vraagt naar de wortel van مِنْ (min), “van”, of هُوَ (huwa), “hij”.",
+    "Waarom deze drie letters? De Marah al-arwah antwoordt dat ze uit de drie streken van het spreken komen: de lippen, de keel en het midden van de mond. Anderen voegen toe dat “doen” een betekenis is die alle werkwoorden gemeen hebben."
+  ],
+  "recognise": [
+    "Zoek de wortel. Haal weg wat in verwante woorden wegvalt: مَكْتُوبٌ (maktubun), “geschreven”, naast كَتَبَ (kataba), “hij schreef”, laat k-t-b over.",
+    "Schrijf fa', 'ayn en lam in de plaats van de drie stamletters.",
+    "Zet elke toegevoegde letter onveranderd op haar eigen plaats: hier de mim en de waw.",
+    "Geef elke letter de klinker of de sukun die ze in het woord heeft: maf'ul."
+  ],
+  "kinds": [
+    {
+      "name": "Een toegevoegde letter",
+      "text": "Geschreven als zichzelf."
+    },
+    {
+      "name": "Een vierde of vijfde stamletter",
+      "text": "Geschreven als een tweede en een derde lam."
+    },
+    {
+      "name": "Een herhaalde letter",
+      "text": "Geschreven als de letter die ze herhaalt: de verdubbelde zware ta' als een verdubbelde 'ayn."
+    },
+    {
+      "name": "Een ta' die door haar buur veranderd is",
+      "text": "In ifta'ala kan de ta' een zware ta' of een dal worden. Op de weegschaal blijft ze een ta'."
+    },
+    {
+      "name": "Een weggevallen letter",
+      "text": "Ze valt ook van de weegschaal weg: 'ida, “een belofte”, van w-'-d, is 'ila."
+    },
+    {
+      "name": "Letters die van plaats wisselden",
+      "text": "De weegschaal volgt ze: ayisa, “hij wanhoopte”, uit ya'isa, is 'afila."
+    }
   ],
   "examples": [
     {
-      "text": "nasara staat op het patroon fa'ala."
+      "text": "Hij hielp: op het patroon fa'ala.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "drie letters, alle van de wortel: n de fa', de zware s de 'ayn, r de lam; elk heeft een fatha"
+        },
+        {
+          "role": "zijn maat, met dezelfde drie klinkers"
+        }
+      ]
     },
     {
-      "text": "istaghfara staat op het patroon istaf'ala: de alif, sin en ta' zijn toegevoegd."
+      "text": "Hij vroeg om vergeving: op het patroon istaf'ala.",
+      "source": "de Maqsud",
+      "irab": [
+        {
+          "role": "wortel gh-f-r; de hamza, de sin en de ta' vooraan zijn toegevoegd"
+        },
+        {
+          "role": "zijn maat: de drie toegevoegde letters als zichzelf, dan fa', 'ayn en lam"
+        }
+      ]
+    },
+    {
+      "text": "Voor haar is wat zij verworven heeft, en tegen haar is wat zij begaan heeft.",
+      "source": "al-Baqara 2:286",
+      "irab": [
+        {
+          "role": "een partikel van de jarr met een voornaamwoord: niet gewogen"
+        },
+        {
+          "role": "“wat”, een mabni naamwoord: niet gewogen"
+        },
+        {
+          "role": "wortel k-s-b, maat fa'alat; de ta' van het vrouwelijke als zichzelf"
+        },
+        {
+          "role": "partikels en een voornaamwoord: niet gewogen"
+        },
+        {
+          "role": "zoals hiervoor"
+        },
+        {
+          "role": "dezelfde wortel, maat ifta'alat: een hamza vooraan en een ta' na de fa' zijn toegevoegd"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Een maat is de bouw van één woord: daraba is fa'ala, yadribu is yaf'ilu. Een bab zet twee maten van één werkwoord bij elkaar, de madi en de mudari': fa'ala yaf'ilu."
     }
   ]
 }

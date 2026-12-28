@@ -4,21 +4,105 @@
   "alsoKnownAs": [
     "maful mutlaq",
     "maf'ûl mutlaq",
+    "maf'oul motlaq",
+    "maf3oul motlaq",
+    "al-maful al-mutlaq",
     "complément absolu",
+    "complément d'objet interne",
     "objet interne",
+    "accusatif interne",
     "al-masdar"
   ],
-  "definition": "Le masdar au nasb après son propre verbe, pour le confirmer, ou pour dire sa sorte ou combien de fois l'acte a été fait.",
+  "definition": "Un masdar au nasb qui redit l'acte de son verbe, pour y insister ou en dire la sorte ou le nombre : darabtu darban, « j'ai bel et bien frappé ».",
+  "facts": {
+    "english": "Pas d'équivalent exact ; proche du complément d'objet interne (« vivre sa vie »)",
+    "state": "Nasb, toujours",
+    "asks": "Quel acte ? De quelle sorte ? Combien de fois ?"
+  },
   "body": [
-    "Al-Âjurrûmiyya l'enseigne sous « le masdar » : le nom mansûb qui vient en troisième dans la conjugaison du verbe (daraba yadribu darban). Il est « d'énonciation » quand ses lettres sont celles du verbe (qataltuhu qatlan) et « de sens » quand seul son sens l'est (jalastu qu'ûdan, « je me suis assis d'une assise »).",
-    "Ce n'est pas un objet de l'acte, mais l'acte lui-même nommé une seconde fois : d'où « absolu », non lié par une préposition."
+    "ضَرَبْتُ ضَرْبًا (darabtu darban) est, terme à terme, « j'ai frappé une frappe », c'est-à-dire « j'ai bel et bien frappé ». Darban est le masdar, le nom qui nomme l'acte du verbe. Il ne dit pas qui j'ai frappé, mais ce que j'ai fait. Al-Âjurrûmiyya l'appelle simplement « le masdar », le nom qui vient en troisième quand on récite un verbe : daraba, yadribu, darban.",
+    "Le nom dit ce qui le distingue. Les quatre autres compléments portent une particule dans leur nom : fait « à lui » (bihi), « dans lui » (fîhi), « pour lui » (lahu), « avec lui » (ma'ahu). Celui-ci n'en a pas. Il est mutlaq, « sans lien », parce qu'il est l'acte lui-même.",
+    "Ce doit être un masdar au nasb, et ce qui le régit doit avoir le même sens : un verbe, mais aussi un participe ou un autre masdar. Les lettres peuvent différer : جَلَسْتُ قُعُودًا (jalastu qu'ûdan), « je me suis assis », a deux racines d'un même sens. Dans كَرِهْتُ قِيَامِي (karihtu qiyâmî), « j'ai détesté me tenir debout », le verbe ne veut pas dire « se tenir debout » ; qiyâmî est donc un complément d'objet.",
+    "Son verbe peut être supprimé. C'est ainsi que l'on explique شُكْرًا (shukran), « merci », et أَيْضًا (aydan), « aussi » : « je te remercie d'un remerciement », « cela est revenu d'un retour »."
+  ],
+  "recognise": [
+    "Cherchez un masdar au nasb à côté d'un verbe, le plus souvent avec les mêmes lettres radicales.",
+    "Demandez-vous s'il nomme le même acte que le verbe. S'il nomme un autre acte, c'est la raison ou un complément d'objet.",
+    "Voyez ce qu'il ajoute. Seul, il insiste sur le verbe. Avec une épithète ou un mudâf ilayhi, il dit la sorte. Sur le schème fa'la, ou au duel, il compte.",
+    "Un nombre, un mot comme kull, « tout », ou l'instrument peut tenir sa place."
+  ],
+  "kinds": [
+    {
+      "name": "Pour l'insistance",
+      "text": "Il ne dit rien de plus que le verbe et l'affermit. Il est toujours au singulier."
+    },
+    {
+      "name": "Pour la sorte",
+      "text": "Il dit comment l'acte a été fait : « je me suis assis comme s'assied l'émir »."
+    },
+    {
+      "name": "Pour le nombre",
+      "text": "Il dit combien de fois, et peut être au duel ou au pluriel : « j'ai frappé deux coups »."
+    },
+    {
+      "name": "Un mot à sa place",
+      "text": "Ici un nombre a pris le nasb du masdar : « fouettez-les de quatre-vingts coups de fouet » (al-Nûr 24:4)."
+    }
   ],
   "examples": [
     {
-      "text": "Je l'ai bel et bien tué : un complément absolu « d'énonciation »."
+      "text": "Je l'ai bel et bien tué : le masdar a les lettres de son verbe, et le livre l'appelle « d'énonciation » (lafzî).",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent, le hâ' [ه] son complément d'objet"
+        },
+        {
+          "role": "complément absolu, au nasb par la fatha, pour l'insistance"
+        }
+      ]
     },
     {
-      "text": "Je me suis assis : « de sens » (al-Âjurrûmiyya)."
+      "text": "Je me suis assis : le masdar n'a que le sens de son verbe, et s'appelle ma'nawî, « de sens ».",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent"
+        },
+        {
+          "role": "complément absolu, au nasb par la fatha ; c'est le masdar de qa'ada, qui veut dire aussi « s'asseoir »"
+        }
+      ]
+    },
+    {
+      "text": "Et Dieu a bel et bien parlé à Moïse.",
+      "source": "al-Nisâ' 4:164",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "complément d'objet, au nasb par une fatha qui ne peut pas s'entendre sur l'alif"
+        },
+        {
+          "role": "complément absolu, au nasb par la fatha, pour l'insistance"
+        }
+      ]
+    },
+    {
+      "text": "Ne penchez donc pas tout à fait : kulla tient la place du masdar.",
+      "source": "al-Nisâ' 4:129"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tous deux sont des masdar au nasb. Le complément absolu redit l'acte : ضَرَبْتُهُ ضَرْبًا (darabtuhu darban), « je l'ai bel et bien frappé ». Le maf'ûl lahu en donne la raison : ضَرَبْتُهُ تَأْدِيبًا (darabtuhu ta'dîban), « je l'ai frappé pour le corriger »."
+    },
+    {
+      "text": "Le complément d'objet est ce sur quoi tombe l'acte, autre chose que l'acte. Le complément absolu est l'acte. Dans « et Dieu a bel et bien parlé à Moïse » (al-Nisâ' 4:164), les deux se tiennent côte à côte : Moïse est celui à qui l'on parle, taklîman l'acte de parler."
     }
   ]
 }

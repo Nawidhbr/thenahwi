@@ -2,21 +2,108 @@
   "name": "De nadruk (tawkid)",
   "alsoKnownAs": [
     "tawkid",
+    "taukid",
     "ta'kid",
+    "takid",
     "nadruk",
-    "bekrachtiging"
+    "bekrachtiging",
+    "benadrukking",
+    "mu'akkad",
+    "tawkid ma'nawi",
+    "tawkid lafzi"
   ],
-  "definition": "Een volger die het woord ervoor bevestigt met vaste woorden (nafs, 'ayn, kull, ajma'), en ermee overeenkomt in i'rab en bepaaldheid.",
+  "definition": "Een woord dat een ander woord volgt en er een twijfel over wegneemt, met dezelfde i'rab: qama Zaydun nafsuhu, “Zayd zelf stond op”.",
+  "facts": {
+    "english": "Geen vaste term (“zelf”, “allemaal”)",
+    "state": "Die van het woord dat hij benadrukt",
+    "asks": "Echt hij? Echt allemaal?"
+  },
   "body": [
-    "Qama zaydun nafsuhu: Zayd zelf stond op, niet iemand die hij gestuurd had. Ra'aytu al-qawma kullahum: ik zag de mensen, allemaal, niet slechts sommigen.",
-    "De Ajurrumiyya onderwijst de nadruk “in de betekenis” met deze woorden (al-nafs, al-'ayn, kull, ajma' en zijn volgers akta', abta', absa'); het woord zelf herhalen is de nadruk “in de bewoording”, die in de langere boeken onderwezen wordt."
+    "Iemand zegt: “De vorst kwam.” Kwam hij zelf, of stuurde hij een bode of een brief? Met نَفْسُهُ (nafsuhu), “hijzelf”, is die twijfel weg: جَاءَ الْأَمِيرُ نَفْسُهُ (ja'a al-amiru nafsuhu). Iemand zegt: “Ik zag de mensen.” Allemaal, of de meesten? كُلَّهُمْ (kullahum), “zij allemaal”, laat niemand buiten. Een woord dat dit doet, is de tawkid, ook ta'kid genoemd; het woord dat hij benadrukt, is de mu'akkad.",
+    "Hij is een volger (tabi'): hij voegt niets nieuws toe en neemt de toestand van het woord ervoor aan. In qama Zaydun nafsuhu staat hij in raf', in ra'aytu al-qawma kullahum in nasb.",
+    "De nadruk in de betekenis gebruikt een paar vaste woorden. Nafs, 'ayn, kull, kila en kilta hebben een voornaamwoord nodig dat terugverwijst naar het woord dat ze benadrukken en ermee overeenkomt: nafsuhu, nafsuha, kulluhum. Ajma' komt meestal na kull en heeft geen voornaamwoord. Kull en ajma' worden alleen gezegd van wat delen heeft of voor een deel genomen kan worden: niet “Zayd kwam, helemaal”, maar “ik kocht de slaaf, helemaal” is goed, omdat men een aandeel kan kopen.",
+    "Door dat voornaamwoord zijn de woorden van de nadruk bepaald. De Basrische grammatici verbieden ze daarom na een onbepaald naamwoord; de Kufiërs en Ibn Malik staan het toe waar het iets zegt, zoals “een hele maand”. Als nafs of 'ayn een aangehecht voornaamwoord van de raf' benadrukt, komt er eerst een los voornaamwoord: ضَرَبْتَ أَنْتَ نَفْسُكَ (darabta anta nafsuka), “je sloeg, jij zelf”."
+  ],
+  "recognise": [
+    "Zoek een van de vaste woorden (nafs, 'ayn, kull, kila, kilta, ajma') na een naamwoord of een voornaamwoord, of hetzelfde woord twee keer.",
+    "Controleer het voornaamwoord: het moet terugverwijzen naar het woord ervoor.",
+    "Vergelijk de toestand: die is dezelfde als van het woord ervoor.",
+    "Laat hem weg. De zin blijft heel en zegt hetzelfde, alleen minder stellig."
+  ],
+  "kinds": [
+    {
+      "name": "Zelf",
+      "text": "Niet iemand anders. Bij een tweevoud of een meervoud krijgen ze de meervoudsvorm: anfusuhum, “zij zelf”."
+    },
+    {
+      "name": "Beide",
+      "text": "Kila voor twee mannelijke, kilta voor twee vrouwelijke: “de twee Zayds kwamen, alle twee”."
+    },
+    {
+      "name": "Alle",
+      "text": "Niemand uitgezonderd. Akta', abta' en absa' versterken alleen ajma' en komen erna."
+    },
+    {
+      "name": "Het nog eens zeggen",
+      "text": "De nadruk in de bewoording: het woord zelf wordt herhaald. Dat kan een naamwoord, een werkwoord, een partikel of een hele zin zijn."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd zelf stond op."
+      "text": "Zayd zelf stond op.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "tawkid van Zayd, in raf' met de damma; mudaf aan het voornaamwoord dat naar hem terugverwijst"
+        }
+      ]
     },
     {
-      "text": "Ik zag de mensen, allemaal (de Ajurrumiyya)."
+      "text": "Ik zag de mensen, allemaal.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "madi, mabni op de sukun; de ta' is zijn fa'il"
+        },
+        {
+          "role": "maf'ul bihi, in nasb met de fatha"
+        },
+        {
+          "role": "tawkid van al-qawm, in nasb met de fatha; mudaf aan het voornaamwoord hum"
+        }
+      ]
+    },
+    {
+      "text": "Toen bogen de engelen zich neer, allemaal samen.",
+      "source": "al-Hijr 15:30",
+      "irab": [
+        {
+          "role": "de fa' verbindt; madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "tawkid, in raf' met de damma; mudaf aan het voornaamwoord hum"
+        },
+        {
+          "role": "tweede tawkid, in raf' met de waw; heeft geen voornaamwoord"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Een na't vertelt iets nieuws over zijn naamwoord, “de verstandige Zayd”; de tawkid maakt alleen zeker wat gezegd is, “Zayd zelf”. Bijvoeglijke naamwoorden mogen met wa verbonden worden, woorden van de nadruk niet: men zegt niet kulluhum wa-ajma'una."
+    },
+    {
+      "text": "Dat is een nun aan het eind van een werkwoord, geen woord op zichzelf. Eén vers heeft beide: لَأُغْوِيَنَّهُمْ أَجْمَعِينَ (la-ughwiyannahum ajma'ina), “ik zal hen zeker allemaal laten afdwalen” (Sad 38:82). De dubbele nun benadrukt het werkwoord, ajma'ina benadrukt “hen”."
     }
   ]
 }

@@ -6,15 +6,65 @@
     "hudud",
     "tarif",
     "ta'rif",
-    "cami' mani'"
+    "ta'rîf",
+    "efradını cami ağyarını mani",
+    "cami' mani'",
+    "kayd",
+    "ihtiraz",
+    "kayd-ı ihtirazi",
+    "tanım mantık"
   ],
-  "definition": "Bir nahiv teriminin, mantıkçıların yolunca, adlandırdığı her şeyi içine alan ve başka her şeyi dışarıda bırakan tarifi (cami' mani').",
+  "definition": "Bir terimin, adlandırdığı her şeyi içine alan ve başka her şeyi dışarıda bırakan tarifi: iyi bir hadde her kelimenin bir işi vardır.",
+  "facts": {
+    "english": "Tanım",
+    "asks": "O nedir?",
+    "plural": "حُدُودٌ (hudud)"
+  },
   "body": [
-    "El kitapları bablarını bir hadle açar, şerhler de onu kelime kelime sınar: her kelime bir şeyi dışarıda bırakan bir ‘cins’ veya ‘fasl’dır ve şarih neyi dışarıda bıraktığını sorar. Acurrumiyye'nin ilk satırı klasik örnektir: ‘kelam, vaz' ile mürekkeb ve müfid lafızdır’; şarihleri de dört kelimenin her birinin orada neden bulunduğunu açıklar. Rummani'nin Kitabü'l-Hudud'u nahvin tariflerini toplar."
+    "Acurrumiyye bir hadle açılır: kelam اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ (el-lefzu'l-mürakkebü'l-müfidü bi'l-vad'i), “vaz' ile, müfid, mürekkeb lafızdır”. Bir kelimeyi çıkarın, içeri yanlış bir şey girer. “Lafız” olmasa baş sallamak kelam olurdu. “Mürekkeb” olmasa tek başına “Zeyd” kelimesi kelam olurdu. “Müfid” olmasa إِنْ قَامَ زَيْدٌ (in kame Zeydün), “Zeyd kalkarsa …”, kelam olurdu, oysa dinleyen daha beklemektedir. “Vaz' ile” ise, bir okuyuşa göre, uyuyanın sözlerini dışarıda bırakır. Kendisine ait olanların hepsini toplayan ve ait olmayanların hepsini engelleyen hadde cami' mani' denir.",
+    "Şarihler onu mantıkçılar gibi okur. İlk kelime en geniş olandır: cins. Ondan sonraki her kelime bir şeyi dışarıda bırakan bir kayddır. İsm-i fail “fiilden müştak olan”dır: buraya kadar her müştak isim içeri girer. “İşin kendisiyle kaim olduğu kimse için” sözü ism-i mef'ulü dışarıda bırakır; çünkü dövülenin üzerine iş yalnız düşer. “Hudus ma'nasında” sözü ise حَسَنٌ (hasenün), “güzel”, gibi kalıcı bir özellik bildiren sıfatı dışarıda bırakır.",
+    "Bir had, açıkladığı şeye muhtaç da olmamalıdır. Nahivcilerin çoğu mu'rebi “sonu değişen” diye tarif etti. İbnü'l-Hacib bunu onun haddi değil, hükmü yaptı. Öğrenen, hangi kelimelerin mu'reb olduğunu onların sonunu değiştirmek için bilmek ister; değişmeden başlayamaz.",
+    "Bir had, yazarının neyi içeri almak istediğini de gösterir. Zemahşeri'ye göre meçhul fiilin merfu ismi bir çeşit faildir, İbnü'l-Hacib'e göre değildir. Bu yüzden her birinin kendi fail haddi vardır."
+  ],
+  "recognise": [
+    "Başlangıcı bulun: “o … olandır” (hüve ma), “haddi şudur” (haddühü), “… olan her isim” (küllü ismin). Ardından gelen kelime kelime tartılır.",
+    "İlk kelimeyi cins olarak alın ve neyi içeri aldığını sorun.",
+    "Sonraki her kelimede neyi dışarıda bıraktığını sorun. Şerh bunu harace (“çıktı”), yuhricu (“çıkarır”) veya ihtiraz an (“…den sakınma”) ile söyler.",
+    "Tamamını, içeri giren bir kelimede ve girmeyen bir kelimede deneyin.",
+    "Bir alameti had sanmayın. “Tenvin alır” ismin bir alametidir ve bazı isimler onu hiç almaz."
   ],
   "examples": [
     {
-      "text": "Acurrumiyye'nin kelam tarifi: lafız, mürekkeb, müfid, vaz' ile; her kelime bir şeyi dışarıda bırakır."
+      "text": "Kelam, vaz' ile, müfid, mürekkeb lafızdır. “Kelam … dır” sözünün içinde dört kelime; her biri bir şeyi dışarıda bırakır.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "zamir-i fasl: ardından haberin geldiğini gösterir"
+        },
+        {
+          "role": "haber, zamme ile merfu"
+        },
+        {
+          "role": "sıfatı, zamme ile merfu"
+        },
+        {
+          "role": "ikinci sıfat, zamme ile merfu"
+        },
+        {
+          "role": "cer harfi ve kesre ile mecrur ismi"
+        }
+      ]
+    },
+    {
+      "text": "İsim: “kendisinde olan ve üç zamandan biriyle birleşmemiş bir ma'naya delalet eden kelime.” “Kendisinde” harfi, “bir zamanla birleşmemiş” fiili dışarıda bırakır.",
+      "source": "Hidayetü'n-nahv"
+    },
+    {
+      "text": "“Onun ‘hudus ma'nasında’ sözü sıfat-ı müşebbeheyi çıkarır”, yani kalıcı bir özelliğin sıfatını. Şerh bir haddi böyle sınar: birkaç kelimeyi ele alır ve neyi dışarıda bıraktıklarını söyler.",
+      "source": "Şerh-i Cami"
     }
   ]
 }

@@ -2,24 +2,112 @@
   "name": "Na't (sıfat)",
   "alsoKnownAs": [
     "na't",
+    "naat",
+    "nat",
     "sıfat",
+    "niteleme sıfatı",
+    "sıfat tamlaması",
     "men'ut",
-    "mevsuf"
+    "mevsuf",
+    "sıfat mevsuf",
+    "na't-ı hakiki",
+    "na't-ı sebebi"
   ],
-  "definition": "Kendinden önceki ismi niteleyen ve ona ref', nasb ve cerrde, ma'rife veya nekre oluşta uyan tabi'.",
+  "definition": "Kendinden önceki ismi niteleyen ve ona uyan kelime: raculün alimün, “alim bir adam” sözündeki alimün gibi.",
+  "facts": {
+    "english": "Sıfat (niteleme sıfatı)",
+    "state": "Nitelediği ismin i'rabı",
+    "asks": "Hangisi? Nasıl bir şey?",
+    "plural": "نُعُوتٌ (nu'ut)"
+  },
   "body": [
-    "Na't dört tabi'in (tevabi') birincisidir: kendilerine ait i'rabı olmayan, uydukları kelimenin i'rabını alan kelimeler. Zeydün el-akılü, akıllı Zeyd: el-akılü ref'de ve ma'rife oluşta Zeydün'e uyar.",
-    "Acurrumiyye'nin üç örneği, onun ismin üç i'rabında da uyduğunu gösterir."
+    "رَجُلٌ عَالِمٌ (raculün alimün), “alim bir adam” sözünde alimün, adamda bulunan bir şeyi, onun ilmini bildirir. O na'ttır; birçok kitapta adı sıfattır. Nitelediği isim, yani raculün, men'ut veya mevsuftur. Arapçada daima önce isim, ondan sonra sıfatı gelir.",
+    "Na't bir tabi'dir: kendine ait bir i'rabı yoktur, isminin i'rabını alır. Ona dört şeyde uyar: i'rabda, ma'rife veya nekre oluşta, sayıda ve müzekkerlik ile müenneslikte. Bu yüzden رِجَالٌ عَالِمُونَ (ricalün alimune), “alim adamlar” ve امْرَأَةٌ عَالِمَةٌ (imra'etün alimetün), “alim bir kadın” denir. Özel isim elif-lamsız da ma'rifedir, bu yüzden na'tı elif-lam alır: زَيْدٌ الْعَاقِلُ (Zeydün el-akılü), “akıllı Zeyd”.",
+    "İkinci bir çeşidi ismi, ona ait bir şey yoluyla niteler. رَجُلٌ عَالِمٌ أَبُوهُ (raculün alimün ebuhü), “babası alim olan bir adam” sözünde alim olan babadır. Bu na't raculün'e yalnız i'rabda ve ma'rife veya nekre oluşta uyar. Geri kalanda failinden önceki fiil gibidir: müfreddir ve kendinden sonraki ismin müzekkerliğini veya müennesliğini alır.",
+    "Na't ne işe yarar? Nekre bir ismi daraltır: herhangi bir adam değil, alim bir adam. Ma'rife bir ismi açıklığa kavuşturur: hangi Zeyd'in kastedildiğini gösterir. Ayırt edilecek bir şey olmayan yerde över, yerer veya pekiştirir; نَفْخَةٌ وَاحِدَةٌ (nefhatün vahidetün), “tek bir üfleyiş” (Hakka 69/13) sözünde olduğu gibi."
+  ],
+  "recognise": [
+    "Bir isimden sonra gelen kelimeye bakın. O ismin nasıl olduğunu bildiriyor mu?",
+    "Sonları karşılaştırın: na't isminin i'rabını taşır; ya ikisinde de elif-lam vardır ya da hiçbirinde yoktur. Özel isimden sonra na'tta elif-lam bulunur.",
+    "Müzekkerlik, müenneslik veya sayı uymuyorsa, ondan sonra zamir taşıyan bir isim arayın: alimün ebuhü. O zaman özellik o isimdedir."
+  ],
+  "kinds": [
+    {
+      "name": "Hakiki na't",
+      "text": "İsmin kendisini niteler ve ona dört şeyin hepsinde uyar."
+    },
+    {
+      "name": "Sebebi na't",
+      "text": "İsme bir zamirle bağlı olan bir şeyi niteler: “annesi ayakta duran bir adam”."
+    },
+    {
+      "name": "Cümle",
+      "text": "Haber veren bir cümle, içinde o isme dönen bir zamir varsa nekre bir ismi niteleyebilir. Emir veya soru niteleyemez."
+    },
+    {
+      "name": "Müştak olmayan kelime",
+      "text": "Na'tların çoğu, ism-i fail ve ism-i mef'ul gibi müştak kelimelerdir. “Sahip” ma'nasındaki zu da bu işi görür, masdar da: raculün adlün, “adil bir adam”. İbnü'l-Hacib müştak bir kelimeyi hiç şart koşmaz."
+    },
+    {
+      "name": "Kesilen na't",
+      "text": "İsim o olmadan da biliniyorsa na't i'rabından ayrılabilir: “o …dır” takdiriyle merfu, “överim” veya “yererim” takdiriyle mansub olur; Asım kıraatinde Mesed 111/4'te olduğu gibi."
+    }
   ],
   "examples": [
     {
-      "text": "Akıllı Zeyd kalktı."
+      "text": "Akıllı Zeyd kalktı.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "Zeyd'in na'tıdır, zamme ile merfu; özel isim gibi ma'rifedir"
+        }
+      ]
     },
     {
-      "text": "Akıllı Zeyd'i gördüm."
+      "text": "Akıllı Zeyd'i gördüm: ikisi de mansub.",
+      "source": "Acurrumiyye"
     },
     {
-      "text": "Akıllı Zeyd'e uğradım (Acurrumiyye)."
+      "text": "Akıllı Zeyd'e uğradım: ikisi de mecrur.",
+      "source": "Acurrumiyye"
+    },
+    {
+      "text": "Halkı zalim olan bu şehirden.",
+      "source": "Nisa 4/75",
+      "irab": [
+        {
+          "role": "cer harfi"
+        },
+        {
+          "role": "ism-i işaret, mebni, mahallen mecrur"
+        },
+        {
+          "role": "ism-i işaretin na'tıdır (başkalarına göre bedelidir), kesre ile mecrur"
+        },
+        {
+          "role": "el-karye'nin sebebi na'tıdır, kesre ile mecrur; ehl gibi müzekkerdir, şehir kelimesi gibi müennes değildir"
+        },
+        {
+          "role": "ez-zalim'in failidir, zamme ile merfu ve muzaftır; ha zamiri şehre döner"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Na't ismine ma'rife veya nekre oluşta uyar ve ikisi bir terkip oluşturur: الرَّجُلُ الْعَاقِلُ (er-raculü'l-akılü), “akıllı adam”. Yalnız birincide elif-lam varsa ikisi bir cümle oluşturur ve ikincisi haberdir: الرَّجُلُ عَاقِلٌ (er-raculü akılün), “adam akıllıdır”."
+    },
+    {
+      "text": "Na't hangisinin kastedildiğini söyler ve ismine uyar. Hal ise birinin iş sırasında nasıl olduğunu söyler; nekredir ve daima mansubdur. Nekre isimden sonra gelen cümle na't, ma'rife isimden sonra gelen cümle haldir."
+    },
+    {
+      "text": "Na't bir özelliği, bedel ise şeyin kendisini bir daha adlandırır. جَاءَنِي زَيْدٌ أَخُوكَ (ca'eni Zeydün ahuke), “bana kardeşin Zeyd geldi” sözünde ahuke bir özellik değil, bir kişidir: bedeldir."
     }
   ]
 }

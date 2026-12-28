@@ -2,22 +2,110 @@
   "name": "Bedel",
   "alsoKnownAs": [
     "bedel",
+    "bedel mübdel minh",
+    "mübdelün minh",
     "bedel-i küll",
     "bedel-i ba'z",
     "bedel-i iştimal",
-    "bedel-i galat"
+    "bedel-i galat",
+    "bedel çeşitleri",
+    "Arapçada bedel"
   ],
-  "definition": "Kendinden önceki kelimenin yerine geçen ve asıl kastedilen olan, onun bütün i'rabını alan tabi'.",
+  "definition": "Asıl kastedileni söylemek için bir başkasından sonra aynı i'rabla getirilen kelime: ca'eni Zeydün ahuke, “bana kardeşin Zeyd geldi”.",
+  "facts": {
+    "english": "Açıklayıcı öge",
+    "state": "Yerine geçtiği kelimenin i'rabı",
+    "asks": "Tam olarak kim veya ne?"
+  },
   "body": [
-    "Dört çeşidi vardır: şeyin şeyden bedeli (ca'eni Zeydün ahuke, Zeyd, kardeşin), parçanın bütünden bedeli (ekeltü'r-rağife sülüsehü, ekmeği, üçte birini), iştimal bedeli (nefe'ani Zeydün ilmühü, Zeyd, ilmi) ve yanılma bedeli (ra'eytü Zeyden el-ferase: ‘atı’ demek istediniz ve yanlışlıkla ‘Zeyd'i’ dediniz).",
-    "Parça ve iştimal çeşitlerinde bedel, birinci kelimeye dönen bir zamir taşır (-hü)."
+    "جَاءَنِي زَيْدٌ أَخُوكَ (ca'eni Zeydün ahuke), “bana kardeşin Zeyd geldi” sözünde konuşan, senin kardeşinin geldiğini söylemek ister. “Zeyd” yalnız buna hazırlar. Ahuke bedeldir; ondan önceki kelime mübdelün minh, “yerine bedel getirilen”dir.",
+    "O bir tabi'dir: birinci kelimenin i'rabını alır, burada merfudur. Atfta, “Zeyd ve kardeşin” sözünde olduğu gibi, aralarında bir harf durmaz. Öteki tabi'lerde kastedilen birinci kelime veya ikisidir; bedelde ise ikincisidir.",
+    "İkincisi birinciyle aynı şey, onun bir parçası veya ona ait bir şey olabilir. Parça ve ait olan şey, birinci kelimeye dönen, söylenmiş veya takdir edilmiş bir zamire muhtaçtır: ثُلُثَهُ (sülüsehü), “üçte birini”; عِلْمُهُ (ilmühü), “ilmi”. Dördüncü bir çeşit dil sürçmesini düzeltir. Acurrumiyye ve Kafiye bu dörtte durur; Katrü'n-neda altı sayar.",
+    "İkisinin ma'rife veya nekre oluşta uyması gerekmez. Ama ma'rife bir ismin nekre bedeli nitelenir, yoksa kendinden önceki kelimeden daha az şey söylerdi: بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ (bi'n-nasıyeti nasıyetin kazibetin), “perçeminden, yalancı bir perçemden” (Alak 96/15-16). Yine kural olarak hiçbir isim “ben” veya “sen” için bedel-i küll olmaz; bunlar zaten açıktır. “O” için olur: ضَرَبْتُهُ زَيْدًا (darabtühü Zeyden), “ona, Zeyd'e vurdum”."
+  ],
+  "recognise": [
+    "İki kelime, aralarında harf olmadan, aynı i'rabla birbirini izler.",
+    "İkinciyi birincinin yerine koyun. Cümle o zaman konuşanın peşinde olduğu şeyi söylüyorsa o bedeldir.",
+    "İkisinin nasıl bağlı olduğunu sorun: aynı şey, bir parça, ait olan bir şey veya düzeltilen bir yanlış. Parçanın ve ait olanın bir zamiri vardır: ra'sehü, “başına”."
+  ],
+  "kinds": [
+    {
+      "name": "Bedel-i küll (bütünün bütünden bedeli)",
+      "text": "İki kelime de aynı kişiyi veya şeyi adlandırır. İbn Malik ona “mutabık” (uyan) der."
+    },
+    {
+      "name": "Bedel-i ba'z (parçanın bütünden bedeli)",
+      "text": "İkincisi birincinin bir parçasıdır: “Zeyd'e, başına vurdum”."
+    },
+    {
+      "name": "Bedel-i iştimal",
+      "text": "İkincisi birincinin parçası değildir ama ona aittir ve dinleyen onu duymayı bekler: “Zeyd'den, elbisesi soyuldu”."
+    },
+    {
+      "name": "Bedel-i galat (yanlışlık)",
+      "text": "Birinci kelime bir dil sürçmesidir: “Zeyd'i, atı gördüm”. Özenli konuşma araya ‘bel’, “hayır, aksine” koyar."
+    },
+    {
+      "name": "Bedel-i idrab ve bedel-i nisyan",
+      "text": "“Bir dirhem, bir dinar”: konuşan birinciyi kastetmiş, sonra daha iyisine dönmüştür (idrab) veya yanıldığını görmüştür (nisyan)."
+    },
+    {
+      "name": "Fiilin fiilden bedeli",
+      "text": "Birincinin i'rabını alır, burada cezm: “cezaya uğrar: azabı kat kat artırılır” (Furkan 25/68-69)."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd, kardeşin, bana geldi."
+      "text": "Bana kardeşin Zeyd geldi.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; ya, “bana”, onun mef'ulüdür"
+        },
+        {
+          "role": "faildir, zamme ile merfu"
+        },
+        {
+          "role": "Zeyd'den bedel-i külldür, esma-i hamseden olduğu için vav ile merfu; kef'e muzaftır"
+        }
+      ]
     },
     {
-      "text": "Ekmeği, üçte birini yedim (Acurrumiyye)."
+      "text": "Ekmeği, üçte birini yedim.",
+      "source": "Acurrumiyye"
+    },
+    {
+      "text": "Bizi doğru yola, kendilerine nimet verdiklerinin yoluna ilet.",
+      "source": "Fatiha 1/6-7"
+    },
+    {
+      "text": "Sana haram ayı, onda savaşmayı sorarlar.",
+      "source": "Bakara 2/217",
+      "irab": [
+        {
+          "role": "fiil-i muzari, nunun sabit kalması ile merfu; vav faili, kef mef'ulüdür"
+        },
+        {
+          "role": "cer harfi ve ismi, kesre ile mecrur"
+        },
+        {
+          "role": "eş-şehr'in na'tıdır, kesre ile mecrur"
+        },
+        {
+          "role": "eş-şehr'den bedel-i iştimaldir, kesre ile mecrur"
+        },
+        {
+          "role": "cer harfi ve aya dönen zamiri; kıtal'a mütealliktir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "“Ebu Hafs Ömer” iki şekilde de okunabilir. Konuşan ikinci kelimenin peşindeyse bedeldir; ikincisi yalnız birinciyi açıklıyorsa atf-ı beyandır. Atf-ı beyan daima birinci kelimeyle aynı şeyi adlandırır, hiçbir zaman onun bir parçasını adlandırmaz."
+    },
+    {
+      "text": "Na't bir özelliği, bedel bir şeyi adlandırır. زَيْدٌ الْعَاقِلُ (Zeydün el-akılü), “akıllı Zeyd” sözünde na't; زَيْدٌ أَخُوكَ (Zeydün ahuke), “kardeşin Zeyd” sözünde bedel vardır. Na'tın ma'rife veya nekre oluşta uyması şarttır, bedelin uyması gerekmez."
     }
   ]
 }

@@ -2,21 +2,97 @@
   "name": "Zanentü ve kardeşleri",
   "alsoKnownAs": [
     "zanentü ve kardeşleri",
+    "zanne ve kardeşleri",
     "zanne",
+    "zannetme fiilleri",
     "ef'al-i kulub",
-    "kalp fiilleri"
+    "ef'âl-i kulûb",
+    "kalp fiilleri",
+    "iki mef'ul alan fiiller",
+    "ef'al-i tasyir",
+    "hasibe",
+    "raâ"
   ],
-  "definition": "Mübteda ve haberin üzerine gelen ve ikisini kendi iki mef'ulü olarak mansub yapan sanma, bilme ve yapma fiilleri.",
+  "definition": "Bir cümle-i ismiyyenin iki parçasını iki mef'ul olarak mansub yapan sanma, bilme ve yapma fiilleri: “Zeyd'i gidiyor sandım”.",
+  "facts": {
+    "english": "Karşılığı yok: sanmak, bilmek, yapmak",
+    "state": "İki isim de mansub"
+  },
   "body": [
-    "Zanentü Zeyden muntalikan: Zeyd'i gidiyor sandım. Bir cümle-i ismiyye olan şey (Zeydün muntalikun) fiilin iki mef'ulü olmuştur.",
-    "Acurrumiyye şunları sayar: zanentü, hasibtü, hıltü, zeamtü, ra'eytü, alimtü, vecedtü, ittehaztü, cealtü ve semi'tü."
+    "ظَنَنْتُ زَيْدًا مُنْطَلِقًا (zanentü Zeyden muntalikan), “Zeyd'i gidiyor sandım”. Altında kendi başına bir cümle yatar: Zeydün muntalikun, “Zeyd gidiyor”. Fiilin faili, -tü, vardır; mübtedayı birinci, haberi ikinci mef'ulü olarak alır. Böylece ikisi de mansub olur.",
+    "Bu fiillerin çoğu zihinde olan şeyi adlandırır; onlara ef'al-i kulub denir. Cümlenin neye dayandığını, bilgiye mi yoksa zanna mı, bildirirler. Başkaları çevirme fiilleridir (ef'al-i tasyir): bir şeyi başka bir şey yapmak. Listeler farklıdır. Acurrumiyye'de on tane vardır; bunlardan semi'tü, “işittim”, birçoklarınca sayılmaz. İbnü'l-Hacib yedi kalp fiili verir, İbn Malik daha fazlasını.",
+    "İki mef'ul birbirine aittir; çünkü biri tek başına yarım bir cümledir. “Zeyd'i bildim” onun hakkında ne bildiğinizi söylemez. Bu yüzden karine göstermedikçe hiçbiri hazfedilmez. Aynı şekilde ma'na karar verir: “gözümle gördüm” ma'nasındaki raeytü bir mef'ul, “öyle kabul ettim” ma'nasındaki raeytü iki mef'ul alır.",
+    "Kalp fiili yalnız başta kuvvetlidir. Ortada veya sonda ameli ilga edilebilir: زَيْدٌ ظَنَنْتُ قَائِمٌ (Zeydün zanentü kaimün), “Zeyd, sandım ki, ayaktadır”. Bir istifhamdan, bir nefyden veya ibtida lamından önce ta'lik edilir ve iki isim merfu kalır."
+  ],
+  "recognise": [
+    "Ardında iki mansub isim bulunan bir sanma, bilme veya yapma fiili arayın.",
+    "Fiili failiyle birlikte kaldırın ve iki ismi merfu yapın. “Zeyd gidiyor” gibi bir cümle oluyorlarsa fiil bunlardandır.",
+    "Birinci isim birinci mef'uldür, hakkında konuşulandır. İkincisi onun hakkında bir şey söyler.",
+    "Yalnız bir mef'ul varsa fiilin başka bir ma'nası vardır: “Zeyd'i gördüm”, “kayıp deveyi buldum”."
+  ],
+  "kinds": [
+    {
+      "name": "Sanma",
+      "text": "Sandım, saydım, hayal ettim, iddia ettim: bir zan. “Onu sizin için kötü sanmayın” (Nur 24/11)."
+    },
+    {
+      "name": "Bilme",
+      "text": "Bildim, kabul ettim, buldum: kesin bilgi. “Zeyd'i güvenilir bildim”."
+    },
+    {
+      "name": "Çevirme",
+      "text": "Yaptı, edindi, bıraktı. Zihnin bir işi değildir, ama aynı iki mef'ulü alır: “Zeyd'i dost edindim”."
+    },
+    {
+      "name": "Birine bildirme: üç mef'ul",
+      "text": "Öne bir mef'ul daha gelir, kendisine bildirilen kimse: “Allah Zeyd'e Amr'ın faziletli olduğunu bildirdi”."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd'i gidiyor sandım (Acurrumiyye)."
+      "text": "Zeyd'i gidiyor sandım.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir, mahallen merfu"
+        },
+        {
+          "role": "birinci mef'ul, fetha ile mansub"
+        },
+        {
+          "role": "ikinci mef'ul, fetha ile mansub"
+        }
+      ]
     },
     {
-      "text": "Amr'ı yola çıkıyor sandım (Acurrumiyye)."
+      "text": "Amr'ı yola çıkıyor sandım.",
+      "source": "Acurrumiyye"
+    },
+    {
+      "text": "Allah İbrahim'i dost edindi.",
+      "source": "Nisa 4/125",
+      "irab": [
+        {
+          "role": "vav söz başıdır; tasyir fiili, fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "birinci mef'ul, fetha ile mansub; tenvini yoktur, çünkü yabancı bir addır"
+        },
+        {
+          "role": "ikinci mef'ul, fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Kane mübtedayı merfu bırakır ve başka bir faili yoktur: كَانَ زَيْدٌ قَائِمًا (kane Zeydün kaimen). Zanne'nin ise kendi faili vardır, bu yüzden iki isim de onun mef'ulüdür: ظَنَنْتُ زَيْدًا قَائِمًا (zanentü Zeyden kaimen)."
+    },
+    {
+      "text": "“Vermek” fiilinin de iki mef'ulü vardır: أَعْطَيْتُ زَيْدًا دِرْهَمًا (e'taytü Zeyden dirhemen), “Zeyd'e bir dirhem verdim”. Ama bunlar hiçbir zaman bir cümle değildi: “Zeyd bir dirhemdir” bir şey söylemez. Bu yüzden ikisinden biri anılmayabilir ve fiil hiçbir zaman ilga edilmez."
     }
   ]
 }

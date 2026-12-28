@@ -2,22 +2,102 @@
   "name": "Amil (i'rabı yapan)",
   "alsoKnownAs": [
     "amil",
+    "amil nedir",
     "avamil",
     "amel",
-    "i'rabı yapan"
+    "ma'mul",
+    "mamul",
+    "amil mamul irab",
+    "lafzi amil",
+    "manevi amil",
+    "amil-i ma'nevi",
+    "yüz amil"
   ],
-  "definition": "Bir kelimenin i'rabını meydana getiren şey: onu merfu, mansub, mecrur veya meczum yapan kelime (veya ma'na).",
+  "definition": "Başka bir kelimeye sonunu veren kelime veya ma'na: kame Zeydün, “Zeyd kalktı”, cümlesinde Zeyd'i fiil merfu yapar.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "asks": "Bu sonu buraya ne getirdi?",
+    "plural": "عَوَامِلُ (avamil)",
+    "opposite": "ma'mul, amel edilen kelime"
+  },
   "body": [
-    "Medresenin tarifine göre i'rab, üzerine gelen amiller sebebiyle kelimenin sonunun değişmesidir. Amil sebeptir; onun amel ettiği kelime ma'muldür; getirdiği son da ameldir. قَامَ زَيْدٌ cümlesinde قَامَ fiili زَيْدٌ kelimesinde amel eder ve onu merfu yapar.",
-    "Amillerin çoğu görülebilen kelimelerdir (lafzi): fiiller, cerr harfleri, inne ve kardeşleri, muzariyi nasb veya cezm eden harfler. Birkaçı ma'nadır (ma'nevi): mübteda, başta herhangi bir amilden boş olarak durduğu için merfudur (ibtida); muzari de onu nasb veya cezm eden bir şey olmayınca merfudur.",
-    "Fikir eskidir, ama iki kitap onu başlı başına bir ders yaptı: Abdülkahir el-Cürcani'nin Hint medresesinde okunan yüz amilli el-Avamilü'l-mie'si ve İmam Birgivi'nin, ma'mullerle ve i'rabın çeşitleriyle birlikte altmış amili veren, Osmanlı medresesinin ilk nahiv kitabı el-Avamilü'l-cedide'si."
+    "قَامَ زَيْدٌ (kame Zeydün), “Zeyd kalktı”, cümlesinde kame fiili amil, Zeyd ma'muldür; onun ref'i de yapılan iştir (amel). Medresede hiçbir son amilsiz bırakılmaz: her kelime için onun sonunu oraya neyin getirdiği sorulur.",
+    "Fiil bunu nasıl yapar? İbnü'l-Hacib üç halkalı bir zincir verir. Amil bir ma'na meydana getirir, ma'na da bir son ister. Kame Zeyd'i fail yapar, fail olmak da ref' ister.",
+    "Amillerin çoğu kelimedir (lafzi): bir fiil, bir harf veya bir isim. Yalnız ikisi ma'nadır (ma'nevi). Zeydün kaimün, “Zeyd ayaktadır”, gibi bir cümlenin mübtedasından önce hiçbir kelime yoktur; onu merfu yapan başta durmasıdır (ibtida). Fiil-i muzari de hiçbir kelime onu nasb veya cezm etmediği için yahut Basralıların dediği gibi bir ismin durabileceği yerde durduğu için merfudur.",
+    "Bir kelime aynı anda hem amil hem ma'mul olabilir. ضَرَبَ زَيْدٌ غُلَامَ عَمْرٍو (darabe Zeydün ğulame Amrin), “Zeyd Amr'ın hizmetçisini dövdü”, cümlesinde ğulame nasbını fiilden alır ve Amr'ı cerr eder. Hel, “-mi?”, gibi başka kelimeler hiçbir şeye amel etmez. İki kısa kitap nahvi amillerin listesi olarak öğretir: Cürcani'nin yüz amilli el-Avamilü'l-mie'si ve Birgivi'nin altmış amilli Avamil'i."
+  ],
+  "recognise": [
+    "Mecrur isim: ona hemen önündeki kelime amel eder; bu bir cer harfi veya bir muzaftır.",
+    "Başka bir isim: faili veya mef'ulü olduğu fiili yahut inne veya kane gibi bir kelimeyi arayın.",
+    "Böyle bir kelime yok mu? İsim cümlenin başındaysa amili ibtidadır.",
+    "Fiil-i muzari: len, lem veya başka bir harf arayın. Yoksa amili onlardan boş olmasıdır.",
+    "Sıfat gibi başka bir kelimeye tabi olan kelimenin amili, tabi olduğu kelimenin amilidir."
+  ],
+  "kinds": [
+    {
+      "name": "Fiil",
+      "text": "Her fiil amel eder. Failini ref', mef'ulünü nasb eder."
+    },
+    {
+      "name": "Harf",
+      "text": "Bi- ve inne gibi bazıları isimlere, len ve lem gibi bazıları fiil-i muzariye amel eder; bazıları hiçbir şeye amel etmez."
+    },
+    {
+      "name": "İsim",
+      "text": "Muzaf cerr eder. İsm-i fail, ism-i mef'ul veya masdar, fiili gibi amel edebilir."
+    },
+    {
+      "name": "Ma'nevi amil",
+      "text": "Kelime değil, bir ma'nadır. Mübtedayı ve yalın muzariyi ref' eder."
+    }
+  ],
+  "compare": [
+    {
+      "text": "İki söz birbirine benzer ve Türkçede ikisine de “iş yapan” denebilir. الْفَاعِلُ (el-failü), fiilin kendisi hakkında söylendiği kimsedir; الْعَامِلُ (el-amilü), bir kelimeye sonunu veren şeydir. Kame Zeydün'de fail Zeyd, amil ise fiildir."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd kalktı: fiil amildir, Zeydün ma'muldür, merfudur."
+      "text": "Zeyd kalktı.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "fiil-i mazi: amil"
+        },
+        {
+          "role": "failidir, zamme ile merfu: kame'nin ma'mulü"
+        }
+      ]
     },
     {
-      "text": "Zeyd'e uğradım: bi- harfi Zeydin'de amel eder ve onu mecrur yapar."
+      "text": "Zeyd'e uğradım.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "fiil-i mazi; faili olan te zamirine amel eder, o da mahallen merfudur"
+        },
+        {
+          "role": "amil bi-'dir; Zeyd kesre ile mecrurdur"
+        }
+      ]
+    },
+    {
+      "text": "Allah'ın yardımı geldiğinde.",
+      "source": "Nasr 110/1",
+      "irab": [
+        {
+          "role": "“-dığında”, sükun üzere mebni, zarf olarak mahallen mansub"
+        },
+        {
+          "role": "fiil-i mazi: sonraki kelimenin amili"
+        },
+        {
+          "role": "failidir, zamme ile merfu; muzaf olarak sonraki kelimeye amel eder"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur; amili nasru'dur"
+        }
+      ]
     }
   ]
 }

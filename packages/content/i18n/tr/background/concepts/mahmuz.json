@@ -2,24 +2,102 @@
   "name": "Mehmuz (hemzeli fiil)",
   "alsoKnownAs": [
     "mehmuz",
+    "mehmuz fiil",
     "hemzeli fiil",
     "mehmuzü'l-fa",
     "mehmuzü'l-ayn",
-    "mehmuzü'l-lam"
+    "mehmuzü'l-lam",
+    "mehmuz fiiller",
+    "huz kül mür"
   ],
-  "definition": "Kök harfleri arasında hemze bulunan fiil: başta (ahaze), ortada (se'ele) veya sonda (kara'e).",
+  "definition": "Kök harfleri arasında hemze bulunan fiil: başta ahaze, “aldı”, ortada se'ele, “sordu” veya sonda kara'e, “okudu” gibi.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "opposite": "السَّالِمُ (es-salim), salim"
+  },
   "body": [
-    "Hemze sahih bir harf sayılır, ama bazı şekillerde yumuşatılır veya düşürülür. Başında hemze bulunan üç fiil, kitapların Araplardan aldığı bir kullanımla emirde onu kaybeder: ahaze'den huz, ekele'den kül ve emera'dan mür. Ortadaki hemze düşüp harekesini kendinden önceki harfe verebilir; se'ele'nin bir emri olan sel'de olduğu gibi; sondaki hemze fiili bazı yerlerde nakıs gibi davrandırır."
+    "Hemze kökün üç yerinde bulunabilir: başta, أَخَذَ (ahaze), “aldı”; ortada, سَأَلَ (se'ele), “sordu”; sonda, قَرَأَ (kara'e), “okudu”. Fiil o yere göre adlandırılır. Fe, ayn ve lam birinci, ikinci ve üçüncü kök harfinin adlarıdır; bu yüzden bunlar mehmuzü'l-fa, mehmuzü'l-ayn ve mehmuzü'l-lam'dır.",
+    "Hemze illet harfi değildir. İzzi, mehmuz fiilin sahih fiil gibi çekildiğini söyler: أَمَلَ يَأْمُلُ (emele ye'mülü), “ummak”, nasara yensuru, “yardım etmek” gibi gider. Ama hemzeyi söylemek güçtür, çünkü boğazın en uzak yerinden çıkar; bu yüzden bazen tahfif edilir. Risaleler fiile bu sebeple ayrı bir sınıf verir. Şafiye onu sahih sayar.",
+    "Bir tahfif vaciptir. Bir kelimede iki hemze karşılaşır ve ikincisi sakin olursa, birincinin uzun sesine döner: '-m-n kökünden آمَنَ (amene), “iman etti”. Ötekilerin çoğu serbesttir. رَأَى (ra'a) fiilinden يَرَى (yera), “görür” sigasında Araplar hemzeyi düşürmekte birleşti.",
+    "Üç emir, çok kullanıldıkları için, kurala aykırı olarak hemzelerini kaybetti: خُذْ (huz), “al!”, كُلْ (kül), “ye!” ve مُرْ (mür), “emret!”. ‘Ve’den sonra sonuncusunun tam şekli daha iyidir: وَأْمُرْ (ve'mür), “ve emret”."
+  ],
+  "recognise": [
+    "Eklenen harfleri bırakın ve geriye kalanda hemze arayın. Ekrame, “ikram etti”nin hemzesi eklenmiştir, öyleyse o fiil mehmuz değildir.",
+    "Yazılışın ötesine bakın. Hemze elif, vav veya ya üzerinde durabilir: سَأَلَ (se'ele), لَؤُمَ (le'üme), “alçak oldu”, سُئِلَ (sü'ile), “soruldu”.",
+    "Bir kelimenin en başında, hemzeden sonra gelen uzun bir ses çoğu zaman ikinci bir hemzeyi gizler: amene, iman, “iman”.",
+    "Huz, kül ve mür hiç hemze göstermez. Maziye dönün: ahaze, ekele, emera."
+  ],
+  "kinds": [
+    {
+      "name": "Hemzesi başta (mehmuzü'l-fa)",
+      "text": "Emirde iki hemze karşılaşır ve ikincisi uzun bir ses olur: umül, “um!”."
+    },
+    {
+      "name": "Hemzesi ortada (mehmuzü'l-ayn)",
+      "text": "Hemze harekesini kendinden önceki sakin harfe verip düşebilir: is'el yerine ‘sel’, “sor!”."
+    },
+    {
+      "name": "Hemzesi sonda (mehmuzü'l-lam)",
+      "text": "Mazi sahih fiilinki gibi gider. Ortası da illetli olunca ca'e, “geldi”dir."
+    }
   ],
   "examples": [
     {
-      "text": "huz, kül, mür: ahaze, ekele ve emera'nın hemzesiz emirleri."
+      "text": "huz, kül, mür, “al!, ye!, emret!”: hemzesiz.",
+      "source": "Maksud",
+      "irab": [
+        {
+          "role": "ahaze'nin emri, kökü '-h-z: kökün hemzesi düşmüştür, öne başka bir hemze de gerekmez"
+        },
+        {
+          "role": "vav atf harfi; ekele'nin emri, kökü '-k-l"
+        },
+        {
+          "role": "vav atf harfi; emera'nın emri, kökü '-m-r"
+        }
+      ]
     },
     {
-      "text": "se'ele, yes'elü: ortada hemze."
+      "text": "se'ele yes'elü, “sormak”: hemze kalır.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "mazi, kökü s-'-l, vezni fe'ale: hiçbir şey değişmemiştir"
+        },
+        {
+          "role": "fiil-i muzari, vezni yef'alü; hemzesi elife tahfif edilmiş yesalü da caizdir"
+        }
+      ]
     },
     {
-      "text": "kara'e: sonda hemze."
+      "text": "kara'e, “okudu”: hemze son kök harfidir.",
+      "source": "Binau'l-ef'al"
+    },
+    {
+      "text": "Affı tut ve iyiliği emret.",
+      "source": "A'raf 7/199",
+      "irab": [
+        {
+          "role": "ahaze'nin emri, hemzesi düşmüştür, sükun üzere mebni; kesre onu yalnız sonraki kelimeye bağlar; faili müstetirdir: “sen”"
+        },
+        {
+          "role": "mef'ulün bihtir, fetha ile mansub"
+        },
+        {
+          "role": "vav atf harfi; emera'nın emri, kökü '-m-r, hemzesi korunmuştur, sükun üzere mebni; faili müstetirdir: “sen”"
+        },
+        {
+          "role": "cer harfi ve ismi, kesre ile mecrur; fiile mütealliktir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "İllet harfi çoğu zaman değişir, hemze çoğunlukla kalır. “Ben” için -tü ekleyin: سَأَلْتُ (se'eltü), “sordum” hemzesini korumuştur, قُلْتُ (kultü), “dedim” ise k-v-l'nin vavını kaybetmiştir."
+    },
+    {
+      "text": "اُنْصُرْ (unsur), “yardım et!”in hemzesi kök harfi değildir. Onunla başlansın diye oradadır ve önüne bir kelime gelince gider. Ahaze'nin hemzesi ise köke aittir ve daima söylenir."
     }
   ]
 }

@@ -1,0 +1,104 @@
+{
+  "name": "İştigal (zamiriyle meşgul fiil)",
+  "alsoKnownAs": [
+    "iştigal",
+    "iştigâl",
+    "iştiğal",
+    "meşgulün anh",
+    "meşgul fiil",
+    "iştigal babı",
+    "zeyden darabtühü",
+    "tefsir şartıyla",
+    "arapça iştigal konusu"
+  ],
+  "definition": "Bir isim öndedir ve fiili zaten onun bir zamirinde amel eder: “Zeyd, onu dövdüm”. İsim merfu veya mansub olabilir.",
+  "facts": {
+    "english": "Karşılığı yok: “Zeyd, onu dövdüm”",
+    "state": "Cümleye göre ref' veya nasb",
+    "asks": "Birinci isimde ne amel eder?"
+  },
+  "body": [
+    "زَيْدًا ضَرَبْتُهُ (Zeyden darabtühü), “Zeyd'i, onu dövdüm”, sözünde fiil Zeyd'de amel edebilirdi. Ama Zeyd'in yerini tutan -hu zamiriyle meşguldür (müştagil), dolayısıyla mef'ulünü zaten almıştır. Öyleyse Zeyd'e i'rabını veren nedir?",
+    "İki yol vardır. Ref' ile, زَيْدٌ ضَرَبْتُهُ (Zeydün darabtühü), Zeyd mübtedadır ve ondan sonraki cümle haberidir. Nasb ile, ondan önce takdir edilen bir fiilin mef'ulüdür: “Zeyd'i dövdüm”. O fiil hiçbir zaman söylenmez; çünkü ardından gelen onu açıklar. Bu yüzden eski kitaplar bu baba “tefsir şartıyla amili gizlenen” der. Kufeliler ise söylenen fiili hem isimde hem zamirde amel ettirir.",
+    "Gizli fiilin söylenen fiille aynı olması gerekmez. زَيْدًا مَرَرْتُ بِهِ (Zeyden merartü bihi), “Zeyd'e, ona uğradım”, sözünde merra ona yalnız bi- aracılığıyla ulaşır; bu yüzden caveztü, “geçtim”, takdir edilir. زَيْدًا ضَرَبْتُ غُلَامَهُ (Zeyden darabtü ğulamehü), “Zeyd'in kölesini dövdüm”, sözünde Zeyd dövülmemiştir: “hor gördüm” takdir edilir.",
+    "Hangi yol daha iyidir? İsmin önünde bir şey yoksa ref'; çünkü hiçbir şey takdir etmek gerekmez. Bir fiilin beklendiği yerde nasb. Kitaplar “nasb vacip”ten “ref' vacip”e kadar beş hüküm sayar."
+  ],
+  "recognise": [
+    "Bir isim öndedir, ondan sonra bir fiil veya bir ism-i fail gelir.",
+    "Fiilin yanında o ismin bir zamirini arayın: -hu, bihi veya ğulamehü gibi bir kelimede.",
+    "Zamiri kaldırın. Fiil şimdi isimde amel edebiliyorsa bu iştigaldir.",
+    "İsimden önceki kelimeye bakın: “eğer”, bir istifham, bir nefy veya müfacee iza'sı nasb ile ref' arasında karar verir."
+  ],
+  "kinds": [
+    {
+      "name": "Nasb vacip",
+      "text": "Yalnız fiillerin önünde duran bir kelimeden sonra: إِنْ (in), “eğer”, veya hella, “niçin … değil?”, gibi."
+    },
+    {
+      "name": "Nasb daha iyi",
+      "text": "Bir emrden veya nehyden önce, bir istifhamdan veya nefyden sonra yahut bir cümle-i fi'liyyeye atfedilince."
+    },
+    {
+      "name": "İkisi eşit",
+      "text": "İsimle başlayıp haberinde bir fiil bulunan bir cümleden sonra."
+    },
+    {
+      "name": "Ref' daha iyi",
+      "text": "Nasbı isteyen bir şeyin bulunmadığı her yerde."
+    },
+    {
+      "name": "Ref' vacip",
+      "text": "Ardından yalnız bir cümle-i ismiyye gelen bir kelimeden sonra, “bir de baktım ki” ma'nasındaki müfacee iza'sı gibi; yahut isimle fiil arasında bir istifham kelimesi veya nefy ma'sı durduğunda."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zeyd'i, onu dövdüm.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "hazfedilmiş “dövdüm” fiilinin mef'ulü; onu sonraki kelime açıklar; fetha ile mansub"
+        },
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir, he zamiri mef'ulüdür; cümle yalnız açıklar (tefsiriyye) ve i'rabdan mahalli yoktur"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd, onu dövdüm: aynı ma'na ve daha iyi olan yol.",
+      "source": "Katrü'n-neda",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "failiyle ve mef'ulüyle fiil-i mazi; cümle haberdir, mahallen merfu"
+        }
+      ]
+    },
+    {
+      "text": "Hayvanları da yarattı: bir cümle-i fi'liyye olan “insanı yarattı”ya atfedilmiştir.",
+      "source": "Nahl 16/5",
+      "irab": [
+        {
+          "role": "vav atf harfi; hazfedilmiş “yarattı” fiilinin mef'ulü, fetha ile mansub"
+        },
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; faili müstetir “O” zamiridir; -ha mef'ulüdür"
+        }
+      ]
+    },
+    {
+      "text": "Biz her şeyi bir ölçüyle yarattık: nasb, “yarattık”ın her şey hakkında söylendiğini gösterir.",
+      "source": "Kamer 54/49"
+    }
+  ],
+  "compare": [
+    {
+      "text": "زَيْدًا ضَرَبْتُ (Zeyden darabtü), “Zeyd'i dövdüm”, sözünde fiilin başka bir mef'ulü yoktur ve Zeyden'in kendisinde amel eder: öne alınmış bir mef'ulün bih. -hu'yu ekleyin, fiil meşgul olur: iştigal."
+    },
+    {
+      "text": "Birbirlerinin tersidirler. İştigalde bir amil bir isimden sonra gelir ve onun zamirini tutar. Tenazu'da iki amil bir isimden önce gelir ve ikisi de onu ister."
+    }
+  ]
+}

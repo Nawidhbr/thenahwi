@@ -2,28 +2,108 @@
   "name": "Les quatre états de l'i'râb",
   "transliteration": "anwâ' al-i'râb",
   "alsoKnownAs": [
+    "anwa al-irab",
+    "anwâ' al-i'râb",
+    "raf nasb jarr jazm",
     "raf'",
     "nasb",
     "khafd",
-    "jarr",
     "jazm",
-    "marfû'",
-    "mansûb",
-    "majrûr",
-    "majzûm",
+    "les cas en arabe",
+    "cas et modes en arabe",
+    "nominatif accusatif génitif arabe",
+    "marfû' mansûb majrûr",
     "états de l'i'râb"
   ],
-  "definition": "Le raf', le nasb, le khafd (appelé aussi jarr) et le jazm. Les noms prennent les trois premiers ; les verbes prennent le raf', le nasb et le jazm.",
+  "definition": "Les quatre états que montre la finale d'un mot : raf', nasb, jarr (ou khafd) et jazm. Le nom prend les trois premiers ; le verbe n'a pas de jarr.",
+  "facts": {
+    "english": "Les cas et les modes",
+    "plural": "أَنْوَاعٌ (anwâ'), de naw', « sorte »",
+    "asks": "Dans quel état est ce mot ?"
+  },
   "body": [
-    "Leurs signes de base sont des voyelles : la damma pour le raf' (زَيْدٌ، يَنْصُرُ), la fatha pour le nasb (زَيْدًا، لَنْ يَنْصُرَ), la kasra pour le khafd (بِزَيْدٍ) et le sukûn pour le jazm (لَمْ يَنْصُرْ).",
-    "Certains mots montrent leur état par des lettres au lieu de voyelles : le duel, le pluriel masculin sain, les cinq noms comme أَبُوكَ (ton père), et les cinq verbes comme يَنْصُرُونَ. Al-Âjurrûmiyya donne à chaque état ses signes, l'un après l'autre."
+    "Un nom a trois états : زَيْدٌ (Zaydun), زَيْدًا (Zaydan) et بِزَيْدٍ (bi-Zaydin) sont le raf', le nasb et le jarr. Un verbe au présent (mudâri') en a trois lui aussi : يَضْرِبُ (yadribu), « il frappe », لَنْ يَضْرِبَ (lan yadriba), « il ne frappera pas », et لَمْ يَضْرِبْ (lam yadrib), « il n'a pas frappé », sont le raf', le nasb et le jazm. Cela fait quatre en tout, car deux d'entre eux sont partagés.",
+    "Pourquoi le nom et le verbe ont-ils chacun un état à eux ? Ce qui donne le jarr, une particule comme bi- ou une idâfa, ne vient que sur les noms. Ce qui donne le jazm, comme lam, ne vient que sur les verbes.",
+    "Dans le nom, chaque état marque un sens. Ibn al-Hâjib le dit en une ligne : le raf' est la marque de l'agent, le nasb celle du complément (maf'ûl), le jarr celle de l'idâfa. Le verbe a son i'râb parce qu'il ressemble au nom, et son état dépend de la présence avant lui d'un mot comme lan ou lam.",
+    "Les noms des états ne sont pas les noms des voyelles. On dit que Zaydun est au raf' par une damma, mais que haythu, « là où », un mot à finale fixe, est « fixé sur le damm ». Et un état a deux noms : al-Âjurrûmiyya dit khafd là où la plupart des livres disent jarr."
+  ],
+  "recognise": [
+    "Nom ou verbe ? Un nom n'est jamais au jazm, un verbe jamais au jarr.",
+    "Un nom après une particule du jarr, ou comme second nom d'une idâfa : le jarr.",
+    "Tout autre nom : si le noyau de la phrase a besoin de lui, comme agent, sujet ou prédicat, il est au raf' ; s'il est ajouté, au nasb. Inna et kâna changent chacune l'un des deux.",
+    "Un verbe au présent sans rien avant lui : le raf'. Après lan ou أَنْ (an, « que ») : le nasb. Après lam, « ne fais pas » ou « si » : le jazm."
+  ],
+  "kinds": [
+    {
+      "name": "Le raf'",
+      "text": "L'agent, le sujet et son prédicat ; le verbe au présent ordinaire. Signe de base : la damma."
+    },
+    {
+      "name": "Le nasb",
+      "text": "Le complément d'objet et ce qui s'ajoute d'autre ; le verbe après lan. Signe de base : la fatha."
+    },
+    {
+      "name": "Le jarr",
+      "text": "Le nom après une particule du jarr ou dans une idâfa. Signe de base : la kasra."
+    },
+    {
+      "name": "Le jazm",
+      "text": "Le verbe après lam, « ne fais pas » ou « si ». Signe de base : le sukûn."
+    }
   ],
   "examples": [
     {
-      "text": "Ses sortes sont quatre : le raf', le nasb, le khafd et le jazm (al-Âjurrûmiyya)."
+      "text": "Ses sortes sont quatre : le raf', le nasb, le khafd et le jazm.",
+      "source": "al-Âjurrûmiyya"
     },
     {
-      "text": "lam yansur : le jazm, que seuls les verbes prennent."
+      "text": "Il n'a pas aidé : le jazm, que seuls les verbes prennent.",
+      "irab": [
+        {
+          "role": "particule qui nie le passé et donne le jazm"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn ; son agent est caché : « il »"
+        }
+      ]
+    },
+    {
+      "text": "Zayd se lève : le raf' dans un nom et dans un verbe.",
+      "source": "Qatr al-nadâ",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "mudâri' au raf' par la damma ; avec son agent caché, il est le prédicat (khabar)"
+        }
+      ]
+    },
+    {
+      "text": "Quiconque fait un mal en sera rétribué.",
+      "source": "al-Nisâ' 4:123",
+      "irab": [
+        {
+          "role": "« quiconque », un mot de condition, fixé sur le sukûn, en position de raf' comme sujet (mubtada')"
+        },
+        {
+          "role": "la condition, un mudâri' au jazm par le sukûn ; son agent est caché : « il »"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        },
+        {
+          "role": "la réponse, un mudâri' au passif, au jazm, avec pour signe la suppression de l'alif ; le substitut de son agent est caché : « il »"
+        },
+        {
+          "role": "bi- avec un pronom, en position de jarr"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "L'état est ce dans quoi se trouve le mot ; le signe est ce que vous entendez ou voyez. Al-Zaydûna et Zaydun sont tous deux au raf', mais le signe est un wâw dans l'un et une damma dans l'autre."
     }
   ]
 }

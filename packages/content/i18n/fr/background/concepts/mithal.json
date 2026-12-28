@@ -4,19 +4,103 @@
   "alsoKnownAs": [
     "mithal",
     "mithâl",
-    "première radicale faible",
-    "verbe assimilé"
+    "al-mithal",
+    "fi'l mithal",
+    "verbe assimilé",
+    "verbe assimilé arabe",
+    "verbe à première radicale faible",
+    "verbe commençant par waw",
+    "wa'ada ya'idu",
+    "mu'tall al-fa"
   ],
-  "definition": "Un verbe dont la première lettre radicale est un wâw ou un yâ', comme wa'ada ; appelé mithâl, « semblable », parce que son passé est semblable à celui du verbe sain.",
+  "definition": "Un verbe dont la première lettre radicale est un wâw ou un yâ', comme wa'ada, « promettre ». Le wâw tombe au présent : ya'idu, « il promet ».",
+  "facts": {
+    "english": "Verbe assimilé",
+    "opposite": "الصَّحِيحُ (al-sahîh), le verbe sain"
+  },
   "body": [
-    "Le wâw d'un mithâl tombe au présent et à l'impératif de la classe de daraba (wa'ada, ya'idu, 'id), et dans le masdar sur le schème 'ida ; il reste là où le présent a une fatha ou une damma après lui (wajila, yawjalu). Dans le schème ifta'ala, il devient tâ' (itta'ada). Marâh al-arwâh et al-'Izzî lui consacrent un chapitre propre."
+    "Dans وَعَدَ (wa'ada), « il a promis », la première lettre radicale est un wâw. Au passé, il ne lui arrive rien : il prend sa voyelle comme toute autre lettre. C'est de là que vient le nom. Mithâl veut dire « semblable », car ce verbe est semblable au verbe sain en ce qu'il porte les voyelles. Marâh al-arwâh connaît une seconde raison : son impératif عِدْ ('id), « promets ! », a deux lettres, comme celui d'un verbe concave.",
+    "Au présent, le wâw a disparu : يَعِدُ (ya'idu), « il promet », de يَوْعِدُ (yaw'idu). Un wâw entre le yâ' du préfixe et une kasra est lourd ; il tombe donc. Ta'idu et a'idu suivent, et l'impératif de même. Il tombe aussi du masdar sur la mesure fi'la, où un tâ' à la fin le compense : عِدَةٌ ('idatun), « une promesse ».",
+    "Sans kasra après lui, le wâw reste : وَجِلَ يَوْجَلُ (wajila yawjalu), « avoir peur », et au passif يُوعَدُ (yû'adu), « on lui promet ». Pourtant وَضَعَ يَضَعُ (wada'a yada'u), « poser », a une fatha et pas de wâw. C'était yawdi'u, expliquent les livres : le wâw est tombé devant la kasra, puis la lettre gutturale 'ayn a changé la kasra en fatha.",
+    "Un yâ' à la première place ne tombe pas : يَسَرَ يَيْسِرُ (yasara yaysiru), « jouer aux flèches du sort ». Dans le schème ifta'ala, les deux lettres deviennent un tâ' et se fondent avec le tâ' du schème : اتَّعَدَ (itta'ada), « il a accepté une promesse »."
+  ],
+  "recognise": [
+    "Regardez le passé : un verbe de trois lettres qui commence par un wâw ou un yâ', comme wa'ada ou waritha, « hériter ».",
+    "Regardez le présent. S'il ne reste que deux lettres radicales après le préfixe, comme dans ya'idu, un wâw est tombé au début. Al-'Izzî appelle cela la preuve que la racine a un wâw.",
+    "Un impératif de deux lettres peut en venir : 'id, hab, « donne ! ». Le présent tranche : yahabu, « il donne », n'a pas de voyelle longue, tandis que celui d'un verbe concave en a une."
+  ],
+  "kinds": [
+    {
+      "name": "Avec un wâw",
+      "text": "Le wâw tombe devant une kasra et reste ailleurs."
+    },
+    {
+      "name": "Avec un yâ'",
+      "text": "Le yâ' ne tombe pas. Quiescent après une damma, il devient un wâw : aysara yûsiru, « devenir riche »."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tous deux peuvent avoir un impératif de deux lettres : 'id, « promets ! », et قُلْ (qul), « dis ! ». Dans 'id, c'est la première lettre radicale qui manque, dans qul celle du milieu. Le passé les distingue : wa'ada commence par un wâw, قَالَ (qâla), « il a dit », a un alif au milieu."
+    }
   ],
   "examples": [
     {
-      "text": "wa'ada, ya'idu, 'id : le wâw tombe au présent et à l'impératif."
+      "text": "wa'ada, ya'idu, 'id, « promettre » : le wâw tombe au présent et à l'impératif.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "passé, racine w-'-d, mesure fa'ala : rien n'a changé"
+        },
+        {
+          "role": "mudâri', de yaw'idu sur la mesure yaf'ilu : le wâw est tombé entre le yâ' et la kasra"
+        },
+        {
+          "role": "impératif, de ta'idu sans son préfixe ; le 'ayn a une voyelle, il ne faut donc pas de hamza en tête"
+        }
+      ]
     },
     {
-      "text": "itta'ada : le wâw devient tâ' dans ifta'ala."
+      "text": "itta'ada, « il a accepté une promesse » : le wâw devient un tâ' dans ifta'ala.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "passé de ifta'ala, racine w-'-d : le wâw est devenu un tâ' et s'est fondu avec le tâ' ajouté"
+        }
+      ]
+    },
+    {
+      "text": "Satan vous promet la pauvreté.",
+      "source": "al-Baqara 2:268",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "mudâri' au raf' par la damma, de yaw'idu ; son agent est caché : « il » ; -kum est son premier complément d'objet, en position de nasb ; la phrase est le prédicat (khabar)"
+        },
+        {
+          "role": "second complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Il n'a pas engendré, et Il n'a pas été engendré.",
+      "source": "al-Ikhlâs 112:3",
+      "irab": [
+        {
+          "role": "nie et met le verbe au jazm"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn, racine w-l-d, de yawlidu : le wâw est tombé devant la kasra ; son agent est caché : « Il »"
+        },
+        {
+          "role": "le wâw coordonne ; lam comme plus haut"
+        },
+        {
+          "role": "mudâri' au passif, au jazm par le sukûn : une fatha suit, le wâw reste donc, comme un û long ; son substitut de l'agent est caché : « Il »"
+        }
+      ]
     }
   ]
 }

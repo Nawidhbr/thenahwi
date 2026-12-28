@@ -3,20 +3,92 @@
   "alsoKnownAs": [
     "zarf",
     "mef'ulün fih",
+    "mefulün fih",
+    "mefulun fih",
+    "mef'ûlün fîh",
     "zarf-ı zaman",
-    "zarf-ı mekan"
+    "zarf-ı mekan",
+    "zaman zarfı",
+    "mekan zarfı",
+    "arapça zarflar",
+    "yer ve zaman zarfı"
   ],
-  "definition": "Fi ma'nası takdir edilerek mansub olan bir zaman veya mekan ismi: el-yevme, bugün; emame, önde.",
+  "definition": "Fi (“içinde”) ma'nası takdir edilen mansub zaman veya mekan ismi: sumtü yevme'l-cumü'ati, “cuma günü oruç tuttum”.",
+  "facts": {
+    "english": "Zaman ve yer zarfı (zarf tümleci)",
+    "state": "Fi söylenmedikçe nasb",
+    "asks": "Ne zaman? Nerede?",
+    "plural": "ظُرُوفٌ (zuruf)"
+  },
   "body": [
-    "Acurrumiyye zaman zarfını, ‘fi takdiriyle’ mansub olan zaman ismi diye tarif eder: sumtü'l-yevme, günde (fi) oruç tuttum demektir. Listeleri: el-yevme, el-leylete, gudveten, bükraten, seharan, gaden … ve mekan için emame, halfe, kuddame, verae, fevka, tahte, inde, mea …",
-    "Fi söylenince isim artık zarf değildir, harften sonra mecrurdur."
+    "صُمْتُ يَوْمَ الْجُمُعَةِ (sumtü yevme'l-cumü'ati), “cuma günü oruç tuttum”, sözünde “gün” kelimesi mansubdur. فِي (fi), “içinde”, ma'nasını taşır, ama fi söylenmez. Böyle bir isim zarftır, yani “kaptır”: su testinin içinde nasılsa iş de onun içindedir. Beş mef'ulden biri olarak adı mef'ulün fihtir, yani “işin içinde yapıldığı” şey.",
+    "Fi söylenirse isim mecrur olur; Acurrumiyye buna hafz der: جَلَسْتُ فِي الْمَسْجِدِ (celestü fi'l-mescidi), “mescitte oturdum”. O zamanda bir iş yapılmıyorsa da zarf değildir. يَوْمُ الْجُمُعَةِ يَوْمٌ طَيِّبٌ (yevmü'l-cumü'ati yevmün tayyibün), “cuma günü güzel bir gündür”, sözünde gün, hakkında konuşulan şeydir: merfu bir mübteda.",
+    "Her zaman ismi zarf olabilir. Mekan isimlerinden ise yalnız mübhem olanlar, yani kendilerine ait sınırları olmayanlar olabilir: “arka” ve “üst” gibi altı cihet, عِنْدَ (inde), “yanında”, gibi kelimeler, mil gibi ölçüler ve kendi fiilinin kökünden bir ism-i mekan. Bir evin duvarları vardır, bu yüzden celestü fi'd-dari denir. Kafiye دَخَلْتُ الدَّارَ (dahaltü'd-dara), “eve girdim”, için bir istisna yapar; İbn Malik ona zarf demez.",
+    "Onda, içinde olup biten şey, çoğunlukla bir fiil, amel eder. زَيْدٌ عِنْدَكَ (Zeydün indeke), “Zeyd senin yanındadır”, sözünde zarf haberdir ve “yerleşmiştir” gibi bir kelime takdir edilir. Bir masdar bir zamanın yerini tutabilir: خَرَجْتُ طُلُوعَ الشَّمْسِ (haractü tulu'a'ş-şemsi), “güneş doğarken çıktım”."
+  ],
+  "recognise": [
+    "Mansub bir zaman veya mekan ismi yahut hüna, “burada”, gibi mebni bir kelime arayın.",
+    "Fiile “ne zaman?” veya “nerede?” diye sorun.",
+    "Önüne fi koyun. Ma'na aynı kalıyor ve fi söylenmemişse zarftır.",
+    "Zamanın veya mekanın, hakkında konuşulan şeyin veya işin üzerine düştüğü şeyin kendisi olmadığından emin olun."
+  ],
+  "kinds": [
+    {
+      "name": "Zarf-ı zaman",
+      "text": "“Bir süre” gibi mübhem veya “bir ay” gibi belli sınırları olan: ikisi de mansub olur."
+    },
+    {
+      "name": "Zarf-ı mekan",
+      "text": "Yalnız mübhem bir mekan: “arkanda oturdum”."
+    },
+    {
+      "name": "Mutasarrıf zarf",
+      "text": "Mübteda, fail ve benzeri olarak da kullanılan bir kelime, “gün” gibi."
+    },
+    {
+      "name": "Mutasarrıf olmayan zarf",
+      "text": "Yalnız zarf olan veya min gibi bir harften sonra mecrur gelen bir kelime: “Allah katından”."
+    }
   ],
   "examples": [
     {
-      "text": "bugün (bir zaman zarfı)"
+      "text": "Bugün oturdum.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir"
+        },
+        {
+          "role": "zarf-ı zaman, fetha ile mansub; müteallakı celestü'dür"
+        }
+      ]
     },
     {
-      "text": "önde (bir mekan zarfı)"
+      "text": "Şeyhin önünde oturdum.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir"
+        },
+        {
+          "role": "zarf-ı mekan, fetha ile mansub; müteallakı celestü'dür; muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        }
+      ]
+    },
+    {
+      "text": "Dinlemek için orada oturulacak yerlerde otururduk: ism-i mekan fiilinin kökündendir.",
+      "source": "Cin 72/9"
+    }
+  ],
+  "compare": [
+    {
+      "text": "صُمْتُ يَوْمَ الْجُمُعَةِ (sumtü yevme'l-cumü'ati), “cuma günü oruç tuttum”, sözünde gün, ne zaman oruç tuttuğumdur: zarf. شَهِدْتُ يَوْمَ الْجُمُعَةِ (şehidtü yevme'l-cumü'ati), “cumaya şahit oldum”, sözünde ise gün, şahit olduğum şeyin kendisidir: mef'ulün bih. Fi ile deneyin: buna yalnız birincisi izin verir."
+    },
+    {
+      "text": "İsm-i zaman ve ism-i mekan sarfta bir sigadır: bir vezinle yapılan bir isim, meclis, “oturma yeri”, gibi. Zarf ise cümlede bir görevdir. Böyle bir isim ancak kendi kökünden bir fiilin yanında zarf olur: جَلَسْتُ مَجْلِسَ زَيْدٍ (celestü meclise Zeydin), “Zeyd'in oturduğu yerde oturdum”."
     }
   ]
 }

@@ -1,24 +1,103 @@
 {
   "name": "Fi'il ajwaf",
   "alsoKnownAs": [
-    "ajwaf",
-    "dzuts-tsalatsah",
+    "fi'il ajwaf",
+    "fiil ajwaf",
+    "ajwaf wawi",
+    "ajwaf ya'i",
+    "bina' ajwaf",
+    "bina' ajwaf wawi",
     "mu'tal 'ain",
-    "fi'il berongga"
+    "dzuts-tsalatsah",
+    "qala yaqulu",
+    "contoh fi'il ajwaf"
   ],
-  "definition": "Fi'il yang 'ain fi'ilnya berupa wawu atau ya', seperti qala (q-w-l) dan ba'a (b-y-'); disebut “ajwaf” (berongga) karena bagian tengahnya kosong dari huruf shahih.",
+  "definition": "Fi'il yang huruf asli tengahnya wawu atau ya', seperti qala, “dia telah berkata”, dari q-w-l, dan ba'a, “dia telah menjual”, dari b-y-'.",
+  "facts": {
+    "english": "Tidak ada padanannya",
+    "opposite": "الصَّحِيحُ (ash-shahihu), fi'il shahih"
+  },
   "body": [
-    "Dalam fi'il madhi, huruf 'illat di tengah berubah menjadi alif (qala, ba'a); dalam fi'il mudhari' ia tampak sebagai bunyi panjang (yaqulu, yabi'u); dalam fi'il amar dan fi'il mudhari' yang majzum, ketika huruf terakhirnya mati, ia dibuang (qul). Isim fa'il meletakkan hamzah di tempatnya (qa'ilun). Kitab-kitab juga menyebutnya dzuts-tsalatsah, “yang bertiga”, karena fi'il madhinya untuk mutakallim terdiri dari tiga huruf (qultu)."
+    "Huruf asli yang tengah pada قَالَ (qala), “dia telah berkata”, adalah wawu: q-w-l. Pada بَاعَ (ba'a), “dia telah menjual”, ia ya': b-y-'. Ajwaf adalah “berongga”: bagian dalam fi'il itu kosong dari huruf shahih, sebagaimana dijelaskan Marah al-Arwah. Dalam madhi kedua huruf itu menjadi alif, karena keduanya berharakat sesudah fathah: qala asalnya قَوَلَ (qawala).",
+    "Dalam mudhari' harakat huruf 'illat berpindah ke belakang kepada huruf sebelumnya, yang tadinya mati (tanpa harakat), dan tinggallah bunyi panjang: يَقُولُ (yaqulu) dari yaqwulu, يَبِيعُ (yabi'u) dari yabyi'u. Dalam يَخَافُ (yakhafu), “dia takut”, dari yakhwafu, wawu itu kemudian menjadi alif juga.",
+    "Jika huruf terakhirnya mati, dua huruf mati akan bertemu, dan huruf 'illatnya dibuang: قُلْتُ (qultu), “aku telah berkata”, بِعْتُ (bi'tu), “aku telah menjual”, قُلْ (qul), “katakanlah!”. Huruf pertama menyimpan jejaknya: dhammah untuk wawu, kasrah untuk ya'. خِفْتُ (khiftu), “aku telah takut”, berharakat kasrah meskipun hurufnya wawu, karena asalnya khawifa. Jika huruf terakhirnya berharakat, bunyi panjang itu kembali: قُولَا (qula), “katakanlah!” kepada dua orang.",
+    "Isim fa'ilnya mempunyai hamzah di tempat huruf 'illat: قَائِلٌ (qa'ilun), “yang berkata”. Isim maf'ulnya kehilangan satu huruf: مَقُولٌ (maqulun), “yang dikatakan”, dari maqwul. Sibawaih mengatakan bahwa wawu tambahannya yang dibuang, al-Akhfasy bahwa huruf aslinya."
+  ],
+  "recognise": [
+    "Carilah madhi tiga huruf dengan alif di tengah: qala, ba'a, khafa, “dia telah takut”.",
+    "Lihatlah mudhari'nya: u panjang menunjuk kepada wawu, i panjang kepada ya'. Jika a panjang, seperti dalam yakhafu, tanyakan kepada mashdarnya: khauf, “ketakutan”, mempunyai wawu.",
+    "Tambahkan -tu, “aku”: yang tengah hilang dan tersisa tiga huruf, qultu. Maka kitab-kitab juga menyebutnya dzuts-tsalatsah, “yang bertiga”."
+  ],
+  "kinds": [
+    {
+      "name": "Dengan wawu (ajwaf wawi)",
+      "text": "U panjang dalam mudhari', dan dhammah sebelum -tu: qultu."
+    },
+    {
+      "name": "Dengan ya' (ajwaf ya'i)",
+      "text": "I panjang dalam mudhari', dan kasrah sebelum -tu: bi'tu."
+    },
+    {
+      "name": "Dengan kasrah pada asalnya",
+      "text": "Berwazan fa'ila yaf'alu: a panjang dalam mudhari', dan kasrah sebelum -tu, huruf mana pun itu."
+    }
   ],
   "examples": [
     {
-      "text": "qala, yaqulu, qul: dari q-w-l."
+      "text": "qala yaqulu, “berkata”, dari q-w-l.",
+      "source": "al-Maqshud",
+      "irab": [
+        {
+          "role": "fi'il madhi, dari qawala, mengikuti wazan fa'ala: wawu berharakat sesudah fathah dan menjadi alif"
+        },
+        {
+          "role": "fi'il mudhari', dari yaqwulu, mengikuti wazan yaf'ulu: dhammahnya berpindah ke belakang kepada qaf, dan wawu sekarang menjadi u panjang"
+        }
+      ]
     },
     {
-      "text": "ba'a, yabi'u: dari b-y-'."
+      "text": "ba'a yabi'u, “menjual”, dari b-y-'.",
+      "source": "Marah al-Arwah",
+      "irab": [
+        {
+          "role": "fi'il madhi, dari baya'a, mengikuti wazan fa'ala: ya' menjadi alif"
+        },
+        {
+          "role": "fi'il mudhari', dari yabyi'u, mengikuti wazan yaf'ilu: kasrahnya berpindah ke belakang kepada ba'"
+        }
+      ]
     },
     {
-      "text": "qa'ilun, isim fa'il: hamzah menggantikan wawu."
+      "text": "qa'il, “yang berkata”, isim fa'ilnya.",
+      "source": "al-Maqshud",
+      "irab": [
+        {
+          "role": "akar q-w-l, wazan fa'il (فَاعِل), dari qawil (قَاوِل): alif wazan bertemu dengan alif yang berasal dari wawu, dan yang kedua menjadi hamzah"
+        }
+      ]
+    },
+    {
+      "text": "Katakanlah: Dialah Allah, Yang Maha Esa.",
+      "source": "al-Ikhlash 112:1",
+      "irab": [
+        {
+          "role": "fi'il amar, dari uqwul: dhammahnya berpindah kepada qaf, wawu dibuang sebelum lam yang mati, dan hamzahnya tidak diperlukan lagi; fa'ilnya dhamir mustatir: “engkau”"
+        },
+        {
+          "role": "dhamir sya'n, “perkaranya ialah bahwa”; mubtada', pada tempat rafa'"
+        },
+        {
+          "role": "mubtada' dari jumlah yang menjelaskannya, marfu' dengan dhammah"
+        },
+        {
+          "role": "khabarnya, marfu' dengan dhammah; jumlah ini adalah khabar huwa"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Pada ajwaf huruf 'illat berada di tengah, pada naqish di akhir. Qala dan رَمَى (rama), “dia telah melempar”, sama-sama mempunyai alif dalam madhi, tetapi dalam qala ada huruf sesudahnya. Sebelum -tu ajwaf kehilangan huruf 'illatnya, qultu; naqish menampakkannya, رَمَيْتُ (ramaitu), “aku telah melempar”."
     }
   ]
 }

@@ -4,22 +4,97 @@
   "alsoKnownAs": [
     "bina",
     "binâ'",
+    "binaa",
     "mabni",
     "mabnî",
+    "indéclinable",
+    "mot indéclinable",
+    "invariable",
     "finale fixe",
-    "indéclinable"
+    "mots indéclinables en arabe"
   ],
-  "definition": "L'état d'un mot dont la finale reste la même, quel que soit ce qui le régit ; un tel mot est mabnî.",
+  "definition": "Le fait qu'un mot garde la même finale quel que soit son régissant, comme hâ'ulâ'i, « ceux-ci ». Un tel mot est dit mabnî.",
+  "facts": {
+    "english": "L'invariabilité (mot indéclinable)",
+    "opposite": "i'râb, la finale qui change"
+  },
   "body": [
-    "هٰذَا (« celui-ci ») reste هٰذَا en toute position : جَاءَ هٰذَا، رَأَيْتُ هٰذَا، مَرَرْتُ بِهٰذَا. Toutes les particules sont mabnî, de même que le passé et l'impératif, et certains noms, comme les pronoms et les démonstratifs.",
-    "Quand un mot mabnî se trouve là où un mot mu'rab changerait, le grammairien dit qu'il est en position de raf', de nasb ou de khafd (fî mahall…), puisque son rôle est clair même si sa finale ne le montre pas."
+    "هَؤُلَاءِ (hâ'ulâ'i), « ceux-ci », finit en -i dans toutes les phrases : jâ'anî hâ'ulâ'i, « ceux-ci sont venus à moi » ; ra'aytu hâ'ulâ'i, « j'ai vu ceux-ci » ; marartu bi-hâ'ulâ'i, « je suis passé près de ceux-ci ». Zayd changerait trois fois. Un mot qui ne change pas est mabnî, et ce qui le caractérise est le binâ', littéralement « construction ».",
+    "Trois catégories sont mabnî par origine : toutes les particules, le verbe au passé et l'impératif. (Les Koufiens comptent l'impératif comme un verbe au jazm.) Le verbe au présent ne devient mabnî que lorsque le nûn des femmes ou le nûn d'insistance lui est joint directement, comme dans يَضْرِبْنَ (yadribna), « elles frappent ».",
+    "Les noms devraient changer. Un nom n'est mabnî que parce qu'il ressemble à une particule. Ibn Mâlik nomme quatre manières : il est aussi court qu'elle, comme le tâ' de darabtu, « j'ai frappé » ; il porte le sens d'une particule, comme matâ, « quand ? » ; il tient lieu d'un verbe et n'est jamais régi ; ou il a toujours besoin d'une phrase après lui, comme alladhî, « celui qui ». Ainsi les pronoms, les démonstratifs et la plupart des relatifs sont mabnî. Ibn al-Hâjib ajoute le nom dit isolément, comme lorsqu'on compte : rien ne le régit encore.",
+    "Ces finales ont leurs propres noms : damm, fath, kasr et sukûn. Les noms raf', nasb, jarr et jazm sont réservés aux finales qui changent. Quand un mot mabnî est l'agent, on dit qu'il est « en position de raf' ». Dans les analyses de ce site, un fath fixe est souvent appelé simplement fatha, comme dans beaucoup de livres."
+  ],
+  "recognise": [
+    "Une particule, un verbe au passé ou un impératif : fixe.",
+    "Un verbe au présent : fixe seulement avec le nûn des femmes ou celui d'insistance.",
+    "Un nom : est-ce un pronom, « celui-ci » ou « celui-là », « qui » ou « lequel », un mot interrogatif ? Ceux-là sont presque toujours fixes.",
+    "Essayez le mot comme agent, comme complément d'objet et après bi-. Si la finale reste, regardez la dernière lettre : est-ce un alif, comme dans al-fatâ, « le jeune homme » ? Alors le mot change peut-être selon la règle, et ce sont seulement ses voyelles qui ne s'entendent pas."
+  ],
+  "kinds": [
+    {
+      "name": "Sur le sukûn",
+      "text": "La forme de base du binâ', car la plus légère : « combien ? »"
+    },
+    {
+      "name": "Sur le fath",
+      "text": "« Où ? », et le verbe au passé : nasara, « il a aidé »."
+    },
+    {
+      "name": "Sur le kasr",
+      "text": "« Ceux-ci ». Aucun verbe n'est fixé sur le kasr."
+    },
+    {
+      "name": "Sur le damm",
+      "text": "« Là où », et qablu, « avant », quand le nom qui le suit est omis."
+    }
   ],
   "examples": [
     {
-      "text": "hâdhâ, « celui-ci » : mabnî sur le sukûn."
+      "text": "Celui-ci : un démonstratif, mabnî sur le sukûn."
     },
     {
-      "text": "nasara : le passé est mabnî sur la fatha."
+      "text": "Il a aidé : le verbe au passé est mabnî sur le fath."
+    },
+    {
+      "text": "Ceux-ci se sont levés.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le fath"
+        },
+        {
+          "role": "son agent (fâ'il), fixé sur le kasr, en position de raf'"
+        }
+      ]
+    },
+    {
+      "text": "À Dieu appartient l'ordre, avant et après.",
+      "source": "al-Rûm 30:4",
+      "irab": [
+        {
+          "role": "li- et son nom, au jarr par la kasra ; le prédicat (khabar), placé en premier"
+        },
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "particule du jarr, fixée sur le sukûn"
+        },
+        {
+          "role": "fixé sur le damm, en position de jarr ; on veut dire « avant cela », et « cela » est omis"
+        },
+        {
+          "role": "le wâw coordonne ; min de nouveau"
+        },
+        {
+          "role": "fixé sur le damm, en position de jarr"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "الْفَتَى (al-fatâ), « le jeune homme », a lui aussi le même son partout, mais il n'est pas mabnî. Son alif ne peut pas porter de voyelle ; ses voyelles sont donc sous-entendues. Dans hâ'ulâ'i, la dernière lettre porte une voyelle, et cette voyelle ne change pourtant jamais."
     }
   ]
 }

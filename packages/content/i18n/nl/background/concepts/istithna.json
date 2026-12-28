@@ -3,21 +3,121 @@
   "alsoKnownAs": [
     "istithna'",
     "istithna",
+    "istithnāʾ",
     "uitzondering",
+    "uitzondering in het Arabisch",
     "illa",
-    "mustathna"
+    "mustathna",
+    "mustathna minhu",
+    "ghayr en siwa",
+    "behalve in het Arabisch",
+    "istithna' mufarragh"
   ],
-  "definition": "Een woord uitzonderen van wat over de rest gezegd is, met illa of haar zusters; het uitgezonderde woord is de mustathna.",
+  "definition": "Iets uitzonderen van wat over de rest gezegd is, met illa: “de mensen stonden op, behalve Zayd”. Het uitgezonderde is de mustathna.",
+  "facts": {
+    "english": "Geen aparte term; een bepaling met “behalve”",
+    "state": "Mustathna: nasb, badal, of naar zijn regeerder",
+    "asks": "Allen behalve wie?"
+  },
   "body": [
-    "Na illa in een volledige, bevestigende zin is de mustathna in nasb: qama al-qawmu illa zaydan. In een volledige, ontkennende zin mag hij volgen als badal of in nasb staan: ma qama ahadun illa zaydun / zaydan. In een onvolledige zin neemt hij de toestand aan die de regeerder geeft: ma qama illa zaydun.",
-    "Na ghayr, siwa, suwa en sawa' is hij in jarr; na khala, 'ada en hasha in nasb of in jarr."
+    "In قَامَ الْقَوْمُ إِلَّا زَيْدًا (qama al-qawmu illa Zaydan), “de mensen stonden op, behalve Zayd”, haalt illa Zayd uit wat over de anderen gezegd is. Zayd is de mustathna, “het uitgezonderde”. De mensen zijn de mustathna minhu, “datgene waarvan hij uitgezonderd wordt”.",
+    "De toestand na illa hangt van twee vragen af. Is de groep genoemd? Dan is de zin volledig (tamm). Is hij vrij van ontkenning, verbod en vraag? Dan is hij bevestigend (mujab). In een volledige, bevestigende zin staat de mustathna in nasb, en iets anders is niet toegestaan. In een volledige die niet bevestigend is, volgt hij het liefst de groep als badal: مَا قَامَ أَحَدٌ إِلَّا زَيْدٌ (ma qama ahadun illa Zaydun), “niemand stond op behalve Zayd”. De nasb, illa Zaydan, is ook toegestaan.",
+    "Is de groep niet genoemd, dan heeft illa geen invloed op de toestand. In مَا قَامَ إِلَّا زَيْدٌ (ma qama illa Zaydun), “niemand stond op dan Zayd”, is Zayd de fa'il van het werkwoord. Zo'n zin betekent “alleen”.",
+    "Een mustathna die voor de groep gezet is, staat in nasb, zelfs na een ontkenning. De Kafiya staat alleen dat toe; Ibn Malik bericht ook een raf', maar kiest de nasb. Na ghayr en siwa, die naamwoorden zijn, staat de mustathna in jarr (khafd), en ghayr zelf neemt de toestand die de mustathna na illa zou hebben."
+  ],
+  "recognise": [
+    "Zoek het woord van de uitzondering: illa, ghayr, siwa, khala, 'ada of hasha.",
+    "Zoek ervoor de groep. Is die niet genoemd, dek dan “niet” en illa af en lees verder: het woord heeft zijn gewone plaats in de zin.",
+    "Is de groep genoemd, zoek dan een ontkenning, een verbod of een vraag. Zonder: nasb.",
+    "Met: dezelfde toestand als de groep, of nasb."
+  ],
+  "kinds": [
+    {
+      "name": "Verbonden",
+      "text": "Het uitgezonderde behoorde tot de groep."
+    },
+    {
+      "name": "Onderbroken",
+      "text": "Het heeft nooit tot de groep behoord: “de mensen kwamen bij mij, behalve een ezel”. Het staat in nasb; alleen de stam Tamim staat na een ontkenning ook de badal toe."
+    },
+    {
+      "name": "Leeggemaakt",
+      "text": "De groep is niet genoemd, dus is de regeerder vrij voor het woord na illa: “Muhammad is slechts een gezant” (Al 'Imran 3:144)."
+    },
+    {
+      "name": "Met khala, 'ada, hasha",
+      "text": "Als werkwoorden opgevat geven ze nasb, als partikels jarr. Na ma khala, ma 'ada, laysa en la yakunu is er alleen nasb."
+    }
+  ],
+  "compare": [
+    {
+      "text": "In ma qama ahadun illa Zaydun, “niemand stond op behalve Zayd”, is Zayd naar de betekenis uitgezonderd en naar de toestand een badal van ahadun: raf' na raf'. Na een bevestigende zin kan dat niet: “Zayd” op de plaats van “de mensen” zou zeggen dat Zayd opstond."
+    },
+    {
+      "text": "Ghayr is van oorsprong een bijvoeglijk naamwoord, “ander dan”, en volgt dan zijn naamwoord. In een uitzondering neemt het de toestand van de mustathna: قَامَ الْقَوْمُ غَيْرَ زَيْدٍ (qama al-qawmu ghayra Zaydin). Illa kan op zijn beurt “ander dan” betekenen, zoals in “goden buiten God” (al-Anbiya' 21:22)."
+    }
   ],
   "examples": [
     {
-      "text": "De mensen stonden op, behalve Zayd."
+      "text": "De mensen stonden op, behalve Zayd.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma; de mustathna minhu"
+        },
+        {
+          "role": "partikel van de uitzondering"
+        },
+        {
+          "role": "mustathna, in nasb met de fatha"
+        }
+      ]
     },
     {
-      "text": "Niemand stond op behalve Zayd (de Ajurrumiyya)."
+      "text": "Niemand stond op dan Zayd.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "partikel van de ontkenning"
+        },
+        {
+          "role": "madi, mabni op de fatha"
+        },
+        {
+          "role": "partikel van de uitzondering, zonder invloed op de toestand"
+        },
+        {
+          "role": "de fa'il van qama, in raf' met de damma"
+        }
+      ]
+    },
+    {
+      "text": "Zij dronken ervan, behalve enkelen van hen.",
+      "source": "al-Baqara 2:249",
+      "irab": [
+        {
+          "role": "de fa' verbindt; madi, mabni op de damma; de waw is zijn fa'il, en de mustathna minhu"
+        },
+        {
+          "role": "partikel van de jarr en een voornaamwoord op de plaats van de jarr; verbonden met het werkwoord"
+        },
+        {
+          "role": "partikel van de uitzondering"
+        },
+        {
+          "role": "mustathna, in nasb met de fatha"
+        },
+        {
+          "role": "partikel van de jarr en een voornaamwoord op de plaats van de jarr; samen beschrijven ze qalilan"
+        }
+      ]
+    },
+    {
+      "text": "Zij zouden het niet gedaan hebben, behalve enkelen van hen: na een ontkenning, een badal in raf'. Ibn 'Amir leest qalilan, in nasb.",
+      "source": "al-Nisa' 4:66"
     }
   ]
 }

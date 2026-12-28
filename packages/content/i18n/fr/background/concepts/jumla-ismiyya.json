@@ -3,19 +3,94 @@
   "transliteration": "al-jumla al-ismiyya",
   "alsoKnownAs": [
     "jumla ismiyya",
-    "phrase nominale"
+    "al-jumla al-ismiyya",
+    "jumla ismiya",
+    "joumla ismiya",
+    "phrase nominale",
+    "phrase nominale en arabe",
+    "phrase nominale arabe",
+    "phrase sans verbe",
+    "mubtada et khabar"
   ],
-  "definition": "Une phrase qui commence par un nom. Dans sa forme la plus simple, c'est un mubtada' et son khabar.",
+  "definition": "Une phrase qui commence par un nom, comme Zaydun qâ'imun, « Zayd est debout » : un sujet (mubtada') et ce qu'on en dit (khabar).",
+  "facts": {
+    "english": "Phrase nominale, le nom d'abord",
+    "state": "Les deux parties au raf'",
+    "opposite": "jumla fi'liyya, la phrase verbale"
+  },
   "body": [
-    "زَيْدٌ قَائِمٌ (« Zayd est debout »), العِلْمُ نُورٌ (« le savoir est lumière »). L'arabe n'a besoin d'aucun mot pour « est » : les deux noms côte à côte donnent le sens complet.",
-    "Dans la phrase de base, les deux parties sont marfû'. Des mots comme كَانَ et إِنَّ peuvent venir devant elle et changer la finale de l'une des parties ; les livres les traitent après le mubtada' et le khabar."
+    "زَيْدٌ قَائِمٌ (Zaydun qâ'imun), « Zayd est debout », ce sont deux noms et un énoncé complet. Le premier, le mubtada', nomme ce dont parle la phrase. Le second, le khabar, en dit quelque chose. Là où le français a besoin de « est », l'arabe met les deux côte à côte, et l'auditeur n'attend rien de plus.",
+    "Un khabar d'un seul mot s'accorde en règle générale avec le mubtada' en nombre et en genre. Mais le khabar n'est pas forcément un nom. Ce peut être un groupe de mots, comme dans زَيْدٌ فِي الدَّارِ (Zaydun fî al-dâri), « Zayd est dans la maison », ou une phrase à part entière, comme dans زَيْدٌ قَامَ أَبُوهُ (Zaydun qâma abûhu), « Zayd, son père s'est levé ». Il y a un verbe dans cette dernière, et pourtant la phrase est nominale, car elle commence par Zayd et parle de Zayd.",
+    "Les deux parties sont au raf', l'état à finale en -u, tant qu'aucun régissant ne se tient devant. Kâna, « était », garde la première au raf' et met la seconde au nasb, avec -a : كَانَ زَيْدٌ قَائِمًا (kâna Zaydun qâ'iman). Inna, « certes », fait l'inverse : إِنَّ زَيْدًا قَائِمٌ (inna Zaydan qâ'imun). Avec inna, la phrase reste nominale, comme le dit Birgivî dans al-Izhâr.",
+    "Le mubtada' vient en premier par nature, mais l'ordre peut changer : فِي الدَّارِ زَيْدٌ (fî al-dâri Zaydun), « dans la maison est Zayd ». C'est la même phrase nominale, avec son khabar en tête."
+  ],
+  "recognise": [
+    "Regardez le premier mot qui n'est pas une particule. Si c'est un nom au raf', la phrase est nominale.",
+    "Trouvez le khabar : demandez « qu'en dit-on ? ».",
+    "Si la phrase s'ouvre par un groupe prépositionnel ou un adverbe, cherchez après lui un nom au raf' : son khabar a été placé en premier.",
+    "Si le premier nom est au nasb et qu'un verbe suit, il peut être le complément d'objet de ce verbe, et la phrase est verbale. Après inna et ses sœurs, elle reste nominale."
   ],
   "examples": [
     {
-      "text": "Zayd est debout."
+      "text": "Zayd est debout.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "Le savoir est lumière."
+      "text": "Le savoir est lumière.",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma ; défini par al-"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par la damma ; indéfini"
+        }
+      ]
+    },
+    {
+      "text": "Muhammad est le Messager de Dieu.",
+      "source": "al-Fath 48:29",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par la damma ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        }
+      ]
+    },
+    {
+      "text": "Certes, Zayd est debout.",
+      "source": "Nahw-i Mîr",
+      "irab": [
+        {
+          "role": "une particule qui confirme ; elle met le premier nom au nasb"
+        },
+        {
+          "role": "le nom (ism) de inna, auparavant le sujet (mubtada'), au nasb par la fatha"
+        },
+        {
+          "role": "le prédicat (khabar) de inna, au raf' par la damma"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "C'est la première partie qui décide. قَامَ زَيْدٌ (qâma Zaydun) commence par son verbe : une phrase verbale, et Zayd est l'agent. زَيْدٌ قَامَ (Zaydun qâma) commence par un nom : une phrase nominale, et « il s'est levé » est son khabar. En français, les deux se disent « Zayd s'est levé »."
+    },
+    {
+      "text": "Le kalâm est tout énoncé complet. La phrase nominale est l'une de ses deux formes, la phrase verbale l'autre. « Le serviteur de Zayd » commence aussi par un nom, mais ce n'est pas une phrase : on ne dit rien de lui."
     }
   ]
 }

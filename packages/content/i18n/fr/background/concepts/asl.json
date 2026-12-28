@@ -3,18 +3,101 @@
   "transliteration": "al-asl",
   "alsoKnownAs": [
     "asl",
+    "al-asl",
+    "usul",
+    "usûl",
     "forme d'origine",
-    "forme de base",
+    "forme sous-jacente",
+    "forme de base arabe",
     "khilaf al-asl",
-    "khilâf al-asl"
+    "far'",
+    "lettre radicale"
   ],
-  "definition": "La forme qu'aurait un mot selon la règle avant les changements de l'i'lâl, de l'ibdâl et de l'idghâm ; aussi, dans la grammaire en général, le cas par défaut dont les autres cas s'écartent.",
+  "definition": "La forme qu'aurait un mot selon la règle, avant le changement de ses lettres : mîzân, « balance », était miwzân. Plus largement, ce qui vaut sauf raison.",
+  "facts": {
+    "english": "Forme sous-jacente ; base, cas par défaut",
+    "plural": "أُصُولٌ (usûl)",
+    "opposite": "Far', « branche » : ce qui est dérivé"
+  },
   "body": [
-    "Le sarf explique une forme par son asl : mîzân est « dans son asl » miwzân, madda est madada. L'asl est une forme théorique que reconstruisent les grammairiens, non quelque chose que les Arabes sont censés avoir dit. Dans le nahw, le terme a un usage plus large : « l'asl du nom est d'être déclinable », « l'asl du mubtada' est de venir en premier », de sorte que ce qui s'en écarte a besoin d'une raison ; les commentaires disent de tels cas qu'ils sont « contre l'asl » (khilâf al-asl)."
+    "مِيزَانٌ (mîzânun), « balance », vient de la racine w-z-n. Pourtant, il n'y a pas de wâw en lui. D'après son schème, ce serait مِوْزَانٌ (miwzânun). Mais un wâw quiescent après une kasra se change en yâ', la lettre qui convient à la kasra. Les livres disent donc : l'asl de mîzân est miwzân. Ils donnent d'abord la forme que demande la règle, puis le changement, puis la forme que l'on dit.",
+    "Une telle forme se déduit et ne s'entend pas. Elle laisse pourtant des traces. Quand la raison du changement a disparu, l'ancienne lettre revient : le pluriel est مَوَازِينُ (mawâzînu), avec son wâw. Pour تُكْرِمُ (tukrimu), « tu honores », l'asl est تُؤَكْرِمُ (tu'akrimu), avec la hamza de akrama, « il a honoré ». Cette hamza est de retour dans l'impératif أَكْرِمْ (akrim), « honore ! », et un poète l'a même gardée au présent. Al-Shâfiya appelle son vers irrégulier.",
+    "En nahw, le mot va plus loin. L'asl y est ce que l'on attend, à moins que quelque chose ne s'y oppose. L'asl du sujet est de venir en premier. L'asl du nom est d'avoir l'i'râb, une finale qui change, et celui du verbe est d'être fixe. Ce qui garde son asl n'a pas besoin d'explication. Ce qui le quitte en a besoin. Les livres expliquent donc pourquoi le mudâri' a l'i'râb : il ressemble à un nom. Selon les termes d'al-Shâfiya sur la voyelle entre deux lettres quiescentes : l'asl est la kasra, « et si l'on s'en écarte, il y a une raison »."
+  ],
+  "recognise": [
+    "Quand un mot ne semble pas convenir à son schème, trouvez sa racine et écrivez le schème en entier avec les lettres radicales.",
+    "Voyez où les deux diffèrent. C'est le plus souvent à une lettre faible, à une hamza ou à deux lettres semblables.",
+    "Cherchez un parent qui montre encore la lettre perdue : un pluriel, un diminutif, un nom verbal. بَابٌ (bâbun), « une porte », a le diminutif بُوَيْبٌ (buwaybun).",
+    "Si le texte parle d'un ordre, d'un état ou d'une voyelle, et non des lettres d'un mot, lisez asl comme « ce qui vaut par défaut »."
+  ],
+  "kinds": [
+    {
+      "name": "La forme avant un changement",
+      "text": "Ce que donne la règle avant qu'une lettre ait été changée, fondue ou supprimée."
+    },
+    {
+      "name": "La lettre radicale",
+      "text": "Une lettre qui reste dans toutes les formes d'un mot, par opposition à une lettre ajoutée : d, r et b."
+    },
+    {
+      "name": "La source de la dérivation",
+      "text": "Le mot dont les autres sont tirés. Pour les Basriens, c'est le nom verbal, pour les Koufiens le verbe."
+    },
+    {
+      "name": "Le cas par défaut",
+      "text": "Ce qui vaut à moins qu'il n'y ait une raison de le quitter : le sujet vient en premier."
+    }
+  ],
+  "compare": [
+    {
+      "text": "L'asl est la forme d'avant, l'i'lâl est un changement qui en éloigne. قَالَ (qâla), « il a dit », a pour asl قَوَلَ (qawala). Que son wâw soit devenu un alif, c'est de l'i'lâl."
+    }
   ],
   "examples": [
     {
-      "text": "L'asl miwzân et le mot mîzân."
+      "text": "L'asl miwzân, et le mot mîzân, « balance ».",
+      "source": "Marâh al-arwâh",
+      "irab": [
+        {
+          "role": "l'asl : racine w-z-n, avec un mîm et un alif ajoutés ; le wâw est quiescent après une kasra"
+        },
+        {
+          "role": "le mot que l'on dit : le wâw est devenu un yâ', pour convenir à la kasra"
+        }
+      ]
+    },
+    {
+      "text": "Car l'asl de tukrimu, « tu honores », est tu'akrimu.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "le fâ' coordonne ; inna"
+        },
+        {
+          "role": "nom (ism) de inna, au nasb par la fatha ; il est mudâf"
+        },
+        {
+          "role": "un verbe cité comme mot, en position de jarr"
+        },
+        {
+          "role": "un autre mot cité, le prédicat (khabar) de inna : il a encore la hamza de akrama"
+        }
+      ]
+    },
+    {
+      "text": "Ô toi qui t'es enveloppé de ton manteau !",
+      "source": "al-Muddaththir 74:1",
+      "irab": [
+        {
+          "role": "particule d'appel"
+        },
+        {
+          "role": "l'interpellé, fixé sur la damma, en position de nasb ; -hâ attire l'attention"
+        },
+        {
+          "role": "le nom qui décrit ayy, au raf' par la damma ; le participe de iddaththara, dont l'asl est tadaththara : le tâ' s'est fondu dans le dâl"
+        }
+      ]
     }
   ]
 }

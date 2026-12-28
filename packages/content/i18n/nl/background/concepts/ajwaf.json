@@ -2,22 +2,101 @@
   "name": "Het holle werkwoord (ajwaf)",
   "alsoKnownAs": [
     "ajwaf",
+    "al-ajwaf",
     "hol werkwoord",
-    "werkwoord met zwakke middelste stamletter"
+    "holle werkwoorden Arabisch",
+    "mu'tall al-'ayn",
+    "dhu al-thalatha",
+    "werkwoord met zwakke middelste stamletter",
+    "verba mediae infirmae",
+    "qala yaqulu"
   ],
-  "definition": "Een werkwoord waarvan de middelste stamletter een waw of een ya' is, zoals qala (q-w-l) en ba'a (b-y-'); “hol” genoemd omdat zijn midden leeg is van een gave letter.",
+  "definition": "Een werkwoord met een waw of een ya' als middelste stamletter, zoals qala, “hij zei”, van q-w-l, en ba'a, “hij verkocht”, van b-y-'.",
+  "facts": {
+    "english": "Hol werkwoord",
+    "opposite": "الصَّحِيحُ (al-sahih), het gave werkwoord"
+  },
   "body": [
-    "In de madi wordt de zwakke middelste letter een alif (qala, ba'a); in de mudari' verschijnt hij als een lange klinker (yaqulu, yabi'u); in de gebiedende wijs en de majzum vorm, als de laatste letter zonder klinker is, valt hij weg (qul). Het actief deelwoord zet er een hamza voor in de plaats (qa'il). De boeken noemen het ook dhu al-thalatha, “dat van drie”, omdat de eerste persoon van de madi drie letters heeft (qultu)."
+    "De middelste stamletter van قَالَ (qala), “hij zei”, is een waw: q-w-l. Die van بَاعَ (ba'a), “hij verkocht”, is een ya': b-y-'. Ajwaf is “hol”: de binnenkant van het werkwoord is leeg van een gave letter, zoals de Marah al-arwah uitlegt. In de madi werden beide letters een alif, omdat ze een klinker na een fatha hadden: qala was قَوَلَ (qawala).",
+    "In de mudari' gaat de klinker van de zwakke letter terug naar de letter ervoor, die er geen had, en blijft er een lange klinker over: يَقُولُ (yaqulu) uit yaqwulu, يَبِيعُ (yabi'u) uit yabyi'u. In يَخَافُ (yakhafu), “hij vreest”, uit yakhwafu, wordt de waw daarna ook nog een alif.",
+    "Als de laatste letter zonder klinker is, zouden er twee letters zonder klinker samenkomen, en valt de zwakke weg: قُلْتُ (qultu), “ik zei”, بِعْتُ (bi'tu), “ik verkocht”, قُلْ (qul), “zeg!”. De eerste letter houdt er een spoor van: een damma voor de waw, een kasra voor de ya'. خِفْتُ (khiftu), “ik vreesde”, heeft een kasra, hoewel zijn letter een waw is, omdat de vorm eronder khawifa is. Als de laatste letter een klinker heeft, is de lange klinker terug: قُولَا (qula), “zeg!” tegen twee.",
+    "Het actief deelwoord heeft een hamza op de plaats van de zwakke letter: قَائِلٌ (qa'ilun), “zeggend”. Het passief deelwoord heeft een letter verloren: مَقُولٌ (maqulun), “gezegd”, uit maqwul. Sibawayh zegt dat de toegevoegde waw wegviel, al-Akhfash dat het de stamletter was."
+  ],
+  "recognise": [
+    "Zoek een drieletterige madi met een alif in het midden: qala, ba'a, khafa, “hij vreesde”.",
+    "Kijk naar de mudari': een lange u wijst op een waw, een lange i op een ya'. Vraag het bij een lange a, zoals in yakhafu, aan de masdar: khawf, “vrees”, heeft een waw.",
+    "Voeg -tu, “ik”, toe: het midden verdwijnt en er blijven drie letters over, qultu. Daarom zeggen de boeken ook dhu al-thalatha, “dat van drie”."
+  ],
+  "kinds": [
+    {
+      "name": "Met waw",
+      "text": "Een lange u in de mudari', en een damma voor -tu: qultu."
+    },
+    {
+      "name": "Met ya'",
+      "text": "Een lange i in de mudari', en een kasra voor -tu: bi'tu."
+    },
+    {
+      "name": "Met een kasra in de vorm eronder",
+      "text": "Op de maat fa'ila yaf'alu: een lange a in de mudari', en een kasra voor -tu, welke letter het ook is."
+    }
   ],
   "examples": [
     {
-      "text": "qala, yaqulu, qul: van q-w-l."
+      "text": "qala yaqulu, “zeggen”, van q-w-l.",
+      "source": "de Maqsud",
+      "irab": [
+        {
+          "role": "madi, uit qawala op de maat fa'ala: de waw had een klinker na een fatha en werd een alif"
+        },
+        {
+          "role": "mudari', uit yaqwulu op de maat yaf'ulu: de damma ging terug naar de qaf, en de waw is nu een lange u"
+        }
+      ]
     },
     {
-      "text": "ba'a, yabi'u: van b-y-'."
+      "text": "ba'a yabi'u, “verkopen”, van b-y-'.",
+      "source": "de Marah al-arwah",
+      "irab": [
+        {
+          "role": "madi, uit baya'a op de maat fa'ala: de ya' werd een alif"
+        },
+        {
+          "role": "mudari', uit yabyi'u op de maat yaf'ilu: de kasra ging terug naar de ba'"
+        }
+      ]
     },
     {
-      "text": "qa'il, het actief deelwoord: een hamza in de plaats van de waw."
+      "text": "qa'il, “zeggend”, het actief deelwoord.",
+      "source": "de Maqsud",
+      "irab": [
+        {
+          "role": "wortel q-w-l, maat fa'il, uit qawil: de alif van het patroon trof de alif die uit de waw gemaakt was, en de tweede werd een hamza"
+        }
+      ]
+    },
+    {
+      "text": "Zeg: Hij is God, Eén.",
+      "source": "al-Ikhlas 112:1",
+      "irab": [
+        {
+          "role": "gebiedende wijs, uit uqwul: de damma ging naar de qaf, de waw viel weg voor de lam zonder klinker, en de hamza was niet meer nodig; zijn fa'il is verborgen: “jij”"
+        },
+        {
+          "role": "voornaamwoord van de zaak (damir al-sha'n), “het is zo dat”; mubtada', op de plaats van de raf'"
+        },
+        {
+          "role": "mubtada' van de zin die het verklaart, in raf' met de damma"
+        },
+        {
+          "role": "zijn khabar, in raf' met de damma; deze zin is de khabar van huwa"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Het holle werkwoord is zwak in het midden, het gebrekkige aan het eind. Qala en رَمَى (rama), “hij wierp”, hebben allebei een alif in de madi, maar in qala volgt er een letter op. Voor -tu verliest het holle werkwoord zijn zwakke letter, qultu; het gebrekkige laat hem zien, رَمَيْتُ (ramaytu), “ik wierp”."
     }
   ]
 }

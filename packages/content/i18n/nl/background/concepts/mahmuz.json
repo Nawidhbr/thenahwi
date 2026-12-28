@@ -2,21 +2,104 @@
   "name": "Het werkwoord met hamza (mahmuz)",
   "alsoKnownAs": [
     "mahmuz",
-    "werkwoord met hamza"
+    "al-mahmuz",
+    "fi'l mahmuz",
+    "werkwoord met hamza",
+    "hamza in de wortel",
+    "mahmuz al-fa'",
+    "mahmuz al-'ayn",
+    "mahmuz al-lam",
+    "verba hamzata",
+    "khudh kul mur"
   ],
-  "definition": "Een werkwoord met een hamza onder zijn stamletters: als eerste (akhadha), als middelste (sa'ala) of als laatste (qara'a).",
+  "definition": "Een werkwoord met een hamza onder zijn stamletters: vooraan, zoals akhadha, “nemen”, in het midden, sa'ala, “vragen”, of achteraan, qara'a, “lezen”.",
+  "facts": {
+    "english": "Geen equivalent",
+    "opposite": "السَّالِمُ (al-salim), het volkomen gave werkwoord"
+  },
   "body": [
-    "De hamza telt als een gave letter, maar wordt in sommige vormen verzacht of weggelaten. Drie werkwoorden met een hamza als eerste letter verliezen die in de gebiedende wijs, naar een gebruik dat de boeken van de Arabieren overnemen: khudh van akhadha, kul van akala en mur van amara. Een middelste hamza kan wegvallen en zijn klinker aan de letter ervoor geven, zoals in sal, een gebiedende wijs van sa'ala; een laatste hamza laat het werkwoord zich op sommige plaatsen gedragen als een naqis."
+    "De hamza kan op drie plaatsen van de wortel staan: als eerste in أَخَذَ (akhadha), “hij nam”, in het midden in سَأَلَ (sa'ala), “hij vroeg”, als laatste in قَرَأَ (qara'a), “hij las”. Het werkwoord is naar die plaats genoemd. Fa', 'ayn en lam zijn de namen van de eerste, tweede en derde stamletter, dus zijn dit mahmuz al-fa', mahmuz al-'ayn en mahmuz al-lam.",
+    "De hamza is geen zwakke letter. De 'Izzi zegt dat het werkwoord met hamza vervoegd wordt zoals het gave: أَمَلَ يَأْمُلُ (amala ya'mulu), “hopen”, gaat zoals nasara yansuru, “helpen”. Maar een hamza is moeilijk uit te spreken, want ze komt uit het verste deel van de keel, en daarom wordt ze soms verlicht. Om die reden geven de beginnersboeken het werkwoord een eigen klasse. De Shafiya rekent het tot de gave.",
+    "Eén verlichting is verplicht. Als er in een woord twee hamza's samenkomen en de tweede zonder klinker is, wordt die de lange klinker van de eerste: آمَنَ (amana), “hij geloofde”, van de wortel '-m-n. De meeste andere zijn vrij. Bij يَرَى (yara), “hij ziet”, van رَأَى (ra'a), waren de Arabieren het erover eens de hamza weg te laten.",
+    "Drie gebiedende wijzen verloren hun hamza tegen de regel in, omdat ze zo veel gebruikt worden: خُذْ (khudh), “neem!”, كُلْ (kul), “eet!”, en مُرْ (mur), “gebied!”. Na wa- is van de laatste de volle vorm beter: وَأْمُرْ (wa-'mur), “en gebied”."
+  ],
+  "recognise": [
+    "Laat de toegevoegde letters weg en zoek een hamza in wat overblijft. De hamza van akrama, “hij eerde”, is toegevoegd, dus is dat werkwoord niet mahmuz.",
+    "Kijk door de spelling heen. De hamza kan op een alif, een waw of een ya' staan: سَأَلَ (sa'ala), لَؤُمَ (la'uma), “hij was gemeen”, سُئِلَ (su'ila), “hem werd gevraagd”.",
+    "Een lange klinker helemaal aan het begin van een woord, na een hamza, verbergt vaak een tweede hamza: amana, iman, “geloof”.",
+    "Khudh, kul en mur tonen helemaal geen hamza. Ga terug naar de madi: akhadha, akala, amara."
+  ],
+  "kinds": [
+    {
+      "name": "Hamza als eerste",
+      "text": "In de gebiedende wijs komen er twee hamza's samen, en wordt de tweede een lange klinker: umul, “hoop!”."
+    },
+    {
+      "name": "Hamza in het midden",
+      "text": "De hamza kan haar klinker aan een letter zonder klinker ervoor geven en wegvallen: sal, “vraag!”, voor is'al."
+    },
+    {
+      "name": "Hamza als laatste",
+      "text": "De madi gaat zoals die van een gaaf werkwoord. Met ook een zwakke middelste letter is het ja'a, “hij kwam”."
+    }
   ],
   "examples": [
     {
-      "text": "khudh, kul, mur: de gebiedende wijzen van akhadha, akala en amara, zonder hun hamza."
+      "text": "khudh, kul, mur, “neem!, eet!, gebied!”: zonder hun hamza.",
+      "source": "de Maqsud",
+      "irab": [
+        {
+          "role": "gebiedende wijs van akhadha, wortel '-kh-dh: de hamza van de wortel is weggevallen, en er is vooraan geen andere nodig"
+        },
+        {
+          "role": "de waw verbindt; gebiedende wijs van akala, wortel '-k-l"
+        },
+        {
+          "role": "de waw verbindt; gebiedende wijs van amara, wortel '-m-r"
+        }
+      ]
     },
     {
-      "text": "sa'ala, yas'alu: middelste hamza."
+      "text": "sa'ala yas'alu, “vragen”: de hamza blijft.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "madi, wortel s-'-l, maat fa'ala: er is niets veranderd"
+        },
+        {
+          "role": "mudari', maat yaf'alu; yasalu is toegestaan, met de hamza tot een alif verlicht"
+        }
+      ]
     },
     {
-      "text": "qara'a: laatste hamza."
+      "text": "qara'a, “hij las”: de hamza is de laatste stamletter.",
+      "source": "de Bina' al-af'al"
+    },
+    {
+      "text": "Neem de vergeving aan, en gebied wat goed is.",
+      "source": "al-A'raf 7:199",
+      "irab": [
+        {
+          "role": "gebiedende wijs van akhadha, zonder zijn hamza, mabni op de sukun; de kasra verbindt het alleen met het volgende woord; zijn fa'il is verborgen: “jij”"
+        },
+        {
+          "role": "maf'ul bihi, in nasb met de fatha"
+        },
+        {
+          "role": "de waw verbindt; gebiedende wijs van amara, wortel '-m-r, met behoud van zijn hamza, mabni op de sukun; zijn fa'il is verborgen: “jij”"
+        },
+        {
+          "role": "partikel van de jarr en zijn naamwoord, in jarr met de kasra; verbonden met het werkwoord"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Een zwakke letter verandert vaak, een hamza blijft meestal. Voeg -tu, “ik”, toe: سَأَلْتُ (sa'altu), “ik vroeg”, heeft zijn hamza gehouden, قُلْتُ (qultu), “ik zei”, heeft de waw van q-w-l verloren."
+    },
+    {
+      "text": "De hamza van اُنْصُرْ (unsur), “help!”, is geen stamletter. Ze is er om mee te beginnen, en ze verdwijnt als er een woord voor komt. De hamza van akhadha hoort bij de wortel en wordt altijd uitgesproken."
     }
   ]
 }

@@ -2,20 +2,95 @@
   "name": "De gebiedende wijs",
   "alsoKnownAs": [
     "amr",
+    "al-amr",
+    "fi'l al-amr",
+    "fi'l amr",
+    "fil amr",
+    "gebiedende wijs",
+    "gebiedende wijs Arabisch",
+    "imperatief",
+    "bevelsvorm",
     "gebod",
-    "imperatief"
+    "al-amr bi-l-sigha",
+    "amr al-hadir"
   ],
-  "definition": "Een werkwoord dat de aangesprokene vraagt iets te doen. Het wordt gemaakt van de mudari' van de tweede persoon.",
+  "definition": "Het werkwoord dat de aangesproken persoon vraagt iets te doen: unsur, “help!”. Het wordt gemaakt van de mudari' van “jij” zonder de eerste letter.",
+  "facts": {
+    "english": "Gebiedende wijs, imperatief",
+    "state": "Mabni, op het kenteken van de jazm",
+    "opposite": "Het verbod: la tansur"
+  },
   "body": [
-    "Van تَنْصُرُ (je helpt) laat je de ta' weg en geef je het eind een sukun: نْصُرْ. Een woord kan niet met een sukun beginnen, dus wordt er een hamza voor gezet met de klinker van de 'ayn: اُنْصُرْ. Van تَضْرِبُ komt اِضْرِبْ, van تَفْتَحُ komt اِفْتَحْ.",
-    "De gebiedende wijs is mabni, meestal op sukun (اُنْصُرْ), en heeft zes vormen, voor de aangesprokenen: اُنْصُرْ، اُنْصُرَا، اُنْصُرُوا، اُنْصُرِي، اُنْصُرَا، اُنْصُرْنَ."
+    "Met اُنْصُرْ (unsur), “help!”, vraag je de handeling van de persoon die voor je staat. Dat is de amr, “het gebod”. Hij heeft een vorm voor elk van de aangesprokenen: اُنْصُرْ (unsur) tegen één man, اُنْصُرَا (unsura) tegen twee mensen, اُنْصُرُوا (unsuru) tegen mannen, اُنْصُرِي (unsuri) tegen een vrouw, اُنْصُرْنَ (unsurna) tegen vrouwen.",
+    "Hij wordt van de mudari' gemaakt. Neem تَنْصُرُ (tansuru), “jij helpt”, en laat de ta' weg. Heeft de volgende letter een klinker, dan is het genoeg om het eind zonder klinker te maken: تُدَحْرِجُ (tudahriju) geeft دَحْرِجْ (dahrij), “rol!”. Heeft de volgende letter een sukun, dus geen klinker, dan komt er een verbindingshamza voor, omdat geen woord met een letter zonder klinker kan beginnen. Die hamza heeft een damma als de middelste stamletter er een heeft, zoals in unsur. Anders heeft ze een kasra: اِضْرِبْ (idrib), “sla!”, اِعْلَمْ (i'lam), “weet!”.",
+    "Eén patroon heeft een eigen hamza. أَكْرَمَ (akrama), “hij eerde”, geeft أَكْرِمْ (akrim), “eer!”, met een fatha. Deze hamza wordt altijd uitgesproken. De hamza van unsur valt weg na een ander woord: فَانْصُرْنَا (fa-nsurna), “help ons dan”.",
+    "Het eind is dat van een mudari' in jazm: een sukun; geen nun, zoals in unsuru; of geen zwakke laatste letter, zoals in اِرْمِ (irmi), “werp!”. De Basrische grammatici zeggen dat het alleen op jazm lijkt. Voor hen is de gebiedende wijs mabni, omdat hij de letter verloren heeft waardoor de mudari' op een naamwoord leek. De Kufiërs zeggen dat hij in jazm staat, en de Ajurrumiyya volgt hen. De vormen zijn voor beide dezelfde."
+  ],
+  "recognise": [
+    "Hij vraagt om iets, en hij vraagt het van degene tot wie gesproken wordt.",
+    "Hij krijgt de ya' van de aangesproken vrouw: اِضْرِبْ (idrib), اِضْرِبِي (idribi). Beide kentekens zijn nodig. صَهْ (sah), “stil!”, vraagt iets maar krijgt de ya' niet, dus is het een naamwoord met de betekenis van een werkwoord.",
+    "Hij heeft geen ta' van “jij” vooraan. لَا تَنْصُرْ (la tansur), “help niet!”, heeft er wel een: het is een verbod.",
+    "Ga terug naar de mudari' om zijn werkwoord te vinden. De klinker van de hamza helpt: een damma, zoals in unsur, wijst op een mudari' met u, yansuru."
+  ],
+  "kinds": [
+    {
+      "name": "Tot wie aangesproken wordt",
+      "text": "De eigenlijke gebiedende wijs: een eigen vorm, zonder partikel. “Help!”"
+    },
+    {
+      "name": "Tot iemand die afwezig is",
+      "text": "De lam van het gebod met de mudari' in jazm: “laat hem helpen”. De Kafiya rekent dit niet tot de gebiedende wijs."
+    },
+    {
+      "name": "In het passief",
+      "text": "Het passief heeft geen vorm van de gebiedende wijs, dus wordt de lam zelfs voor de aangesprokene gebruikt: “word geholpen!”."
+    },
+    {
+      "name": "Het verbod",
+      "text": "Geen gebiedende wijs, maar zijn tegenhanger: la met de mudari' in jazm, “help niet!”."
+    }
   ],
   "examples": [
     {
-      "text": "unsur, help! (tegen één man)."
+      "text": "Help! (tegen één man)",
+      "source": "de Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "wortel n-s-r, van tansuru: de ta' weggelaten, een verbindingshamza met damma toegevoegd; mabni op de sukun; zijn fa'il is een verborgen “jij”"
+        }
+      ]
     },
     {
-      "text": "idribi, sla! (tegen één vrouw)."
+      "text": "Sla! (tegen één vrouw)",
+      "source": "de Qatr al-nada",
+      "irab": [
+        {
+          "role": "wortel d-r-b, van tadribina; mabni op het weglaten van de nun; de ya' is zijn fa'il, op de plaats van de raf'"
+        }
+      ]
+    },
+    {
+      "text": "Help ons dan tegen het ongelovige volk.",
+      "source": "al-Baqara 2:286",
+      "irab": [
+        {
+          "role": "de fa' verbindt, en erna wordt de hamza niet uitgesproken; gebiedende wijs, mabni op de sukun, zijn fa'il een verborgen “U”; -na is zijn maf'ul bihi, op de plaats van de nasb"
+        },
+        {
+          "role": "partikel van de jarr en zijn naamwoord, in jarr met de kasra; verbonden met het werkwoord"
+        },
+        {
+          "role": "bijvoeglijk naamwoord bij al-qawm, in jarr met de ya'"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "اُنْصُرْ (unsur), “help!”, en لَمْ تَنْصُرْ (lam tansur), “jij hielp niet”, eindigen hetzelfde. Het tweede heeft zijn ta' en een regeerder, lam, die de sukun veroorzaakt. De gebiedende wijs heeft geen van beide."
+    },
+    {
+      "text": "صَهْ (sah) betekent “stil!”, zoals een gebiedende wijs dat zou doen, maar het is een naamwoord. Het krijgt de ya' van een aangesproken vrouw niet. Een gebiedende wijs verandert met de persoon: idrib, idribi, idribu."
     }
   ]
 }

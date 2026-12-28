@@ -2,22 +2,118 @@
   "name": "Atf (harfle atf)",
   "alsoKnownAs": [
     "atf",
+    "atıf",
     "atf-ı nesak",
+    "atıf harfleri",
     "atf harfleri",
+    "huruf-ı atıfe",
     "ma'tuf",
-    "harfle atf"
+    "matuf",
+    "ma'tufun aleyh",
+    "bağlaç",
+    "Arapçada bağlaçlar"
   ],
-  "definition": "Bir atf harfiyle kendinden önceki kelimeye bağlanan ve onun i'rabını alan tabi': ref'den sonra ref', nasbdan sonra nasb, cerrden sonra cerr, cezmden sonra cezm.",
+  "definition": "Bir kelimeyi “ve” gibi bir harfle öncekine bağlamak; aynı i'rabı alır: kame Zeydün ve Amrun, “Zeyd ve Amr kalktı”.",
+  "facts": {
+    "english": "Bağlama (bağlaçla)",
+    "state": "Bağlandığı kelimenin i'rabı"
+  },
   "body": [
-    "Acurrumiyye'nin on harfi: ve, fe, sümme, ev, em, imma, bel, la, lakin ve bazı yerlerde hatta. Her biri kendi ma'nasıyla bağlar (ve birliktelik, fe hemen ardından sıra, sümme bir süre sonra, ev biri veya öbürü).",
-    "Kame Zeydün ve Amrun: Zeydün merfu olduğu için Amrun da merfudur; ra'eytü Zeyden ve Amran cümlesinde ikisi de mansubdur."
+    "قَامَ زَيْدٌ وَعَمْرٌو (kame Zeydün ve Amrun), “Zeyd ve Amr kalktı” sözünde vav, Amr'ı Zeyd'e bağlar. Harften sonraki kelime ma'tuf, “bağlanan”; ondan önceki kelime ma'tufun aleyh, “kendisine bağlanılan”dır. Zeyd merfu olduğu için Amr da merfudur. Mansubdan sonra mansub, mecrurdan sonra mecrur olur.",
+    "Kalkma işi iki adam için de söylenir. Bu tabi'i ötekilerden ayıran budur. Tam adı atf-ı nesak, “sıralayarak bağlama”dır; çünkü bir başka atf, harfi olmayan atf-ı beyan da vardır.",
+    "Acurrumiyye, Hidayetü'n-nahv ve Kafiye on harf sayar: ‘ve’, fe, sümme, hatta, ‘ev’, imma, em, la, ‘bel’ ve lakin. Elfiyye'de dokuzdur: imma'yı dışarıda bırakır, çünkü ikinci imma'dan önceki vav bağlama işini yapar. Her harfin kendine ait bir ma'nası vardır.",
+    "Fiiller de bağlanır, bu yüzden kural cezm için de geçerlidir: لَمْ يَجْلِسْ وَيَكْتُبْ (lem yeclis ve yektüb), “oturmadı ve yazmadı”. İki zamire dikkat etmek gerekir. Kendisine atf yapılan muttasıl merfu zamir önce munfasıl bir zamirle tekrarlanır: ضَرَبْتُ أَنَا وَزَيْدٌ (darabtü ena ve Zeydün), “ben ve Zeyd vurduk”. Mecrur bir zamirden sonra ise cerri yapan kelime yeniden söylenir: مَرَرْتُ بِكَ وَبِزَيْدٍ (merartü bike ve bi-Zeydin), “sana ve Zeyd'e uğradım”. Kufe nahivcileri ve İbn Malik bu son tekrarı şart koşmaz."
+  ],
+  "recognise": [
+    "Aynı türden iki şeyin, iki ismin, iki fiilin veya iki cümlenin arasında on harften birini bulun.",
+    "Sonları karşılaştırın. Atfta ikinci kelime birincinin i'rabındadır ve onun yerinde durabilir.",
+    "Vav'a dikkat edin: وَاللَّهِ (vallahi), “Allah'a yemin olsun” sözünde o kasem harfidir ve cer eder."
+  ],
+  "kinds": [
+    {
+      "name": "‘Ve’: ve",
+      "text": "İkisini bir araya toplar, sıraları hakkında bir şey söylemez: hangisi olsa önce gelmiş olabilir."
+    },
+    {
+      "name": "Fe ve sümme: sonra",
+      "text": "İkisi de sırayı bildirir. Fe ile ikincisi hemen ardından, sümme ile bir süre sonra gelir."
+    },
+    {
+      "name": "Hatta: bile",
+      "text": "Bağladığı şey, öncekinin bir parçası ve onun en yüksek veya en aşağı noktasıdır: “insanlar öldü, peygamberler bile”."
+    },
+    {
+      "name": "‘Ev’ ve imma: veya",
+      "text": "İkisinden biri, açık bırakılmış: talepten sonra seçme, haberiyye sözden sonra şüphe. Burada: “bir gün veya günün bir kısmı kadar kaldık” (Kehf 18/19)."
+    },
+    {
+      "name": "Em: yoksa, soruda",
+      "text": "Soru hemzesinden sonra ikisinden hangisi olduğunu sorar. Cevap evet veya hayır değil, bir isimdir."
+    },
+    {
+      "name": "La, ‘bel’ ve lakin: değil, ama",
+      "text": "İ'rabı paylaştırırlar, hükmü paylaştırmazlar: işi ikisinden yalnız biri yapmıştır. Burada: “Zeyd kalkmadı, aksine Amr kalktı”."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd ve Amr kalktı."
+      "text": "Zeyd ve Amr kalktı.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "vav atf harfi; Amr, Zeyd'e ma'tuftur, zamme ile merfu"
+        }
+      ]
     },
     {
-      "text": "Zeyd'e ve Amr'a uğradım (Acurrumiyye)."
+      "text": "Zeyd'e ve Amr'a uğradım: mecrurdan sonra mecrur.",
+      "source": "Acurrumiyye"
+    },
+    {
+      "text": "Oturmadı ve yazmadı.",
+      "irab": [
+        {
+          "role": "nefy harfidir, fiili cezm eder"
+        },
+        {
+          "role": "fiil-i muzari, sükun ile meczum; faili müstetirdir: “o”"
+        },
+        {
+          "role": "vav atf harfi; yeclis'e ma'tuf fiildir, sükun ile meczum"
+        }
+      ]
+    },
+    {
+      "text": "Sen ve eşin cennette oturun.",
+      "source": "Bakara 2/35",
+      "irab": [
+        {
+          "role": "emr-i hazır, sükun üzere mebni; faili müstetirdir: “sen”"
+        },
+        {
+          "role": "müstetir zamiri te'kid eden munfasıl zamir; ona bir isim atf edilebilsin diye gelir"
+        },
+        {
+          "role": "vav atf harfi; zevc müstetir zamire ma'tuftur, zamme ile merfu ve kef'e muzaftır"
+        },
+        {
+          "role": "mef'ulün bihtir (başkalarına göre zarf-ı mekandır), fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Atfta iki kelimenin arasında bir harf durur ve ikisi de kastedilir. Bedelde harf yoktur ve yalnız ikincisi kastedilir: جَاءَنِي زَيْدٌ أَخُوكَ (ca'eni Zeydün ahuke), “bana kardeşin Zeyd geldi” sözü tek bir adam hakkındadır."
+    },
+    {
+      "text": "İkisi de bir vavdan sonra gelir. Merfu olursa, جَاءَ الْأَمِيرُ وَالْجَيْشُ (ca'e'l-emiru ve'l-ceyşü), emir de ordu da geldi: atftır. Mansub olursa, جَاءَ الْأَمِيرُ وَالْجَيْشَ (ca'e'l-emiru ve'l-ceyşe), emir ordu “ile birlikte” geldi."
     }
   ]
 }

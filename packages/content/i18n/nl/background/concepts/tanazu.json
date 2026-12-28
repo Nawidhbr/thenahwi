@@ -3,17 +3,101 @@
   "alsoKnownAs": [
     "tanazu'",
     "tanazu",
+    "tanāzuʿ",
+    "tanazu' fi al-'amal",
     "wedijver",
     "twee regeerders",
-    "wedijverende regeerders"
+    "wedijverende regeerders",
+    "twee werkwoorden één naamwoord"
   ],
-  "definition": "Twee werkwoorden (of woorden die als werkwoorden regeren) voor één naamwoord, die het elk nodig hebben: welke van de twee regeert het?",
+  "definition": "Twee werkwoorden staan voor één naamwoord en elk kan het regeren: “hij sloeg mij, en ik sloeg Zayd”. Maar een van de twee krijgt het.",
+  "facts": {
+    "english": "Geen equivalent; twee werkwoorden die één naamwoord delen",
+    "state": "De toestand die het winnende werkwoord geeft",
+    "asks": "Welk werkwoord regeert het naamwoord?"
+  },
   "body": [
-    "In “hij sloeg mij, en ik sloeg Zayd” grijpen beide werkwoorden naar zayd. De Basrische grammatici gaven het naamwoord aan de tweede regeerder, de dichtstbijzijnde, en lieten de eerste een voornaamwoord nemen; de Kufiërs gaven het aan de eerste, de vroegere. Elk van beide mag regeren; de Alfiyya vermeldt dat de Basrische grammatici de tweede verkiezen en anderen de eerste, en de kwestie is een van de klassieke geschillen die de Insaf vastlegt."
+    "In ضَرَبَنِي وَضَرَبْتُ زَيْدًا (darabani wa-darabtu Zaydan), “hij sloeg mij, en ik sloeg Zayd”, heeft het eerste werkwoord Zayd nodig als zijn fa'il, het tweede als zijn voorwerp. Ze “wedijveren” om hem. Maar een naamwoord heeft maar één toestand tegelijk, dus kan maar één van beide het regeren.",
+    "De Basrische grammatici en de Kufiërs zijn het erover eens dat elk van de twee werkwoorden het mag. Ze verschillen over wat beter is. De Basrische grammatici verkiezen het tweede, want dat staat dichter bij het naamwoord. De Kufiërs verkiezen het eerste, want dat kwam eerder. De uitgang laat zien welk gewonnen heeft: in het voorbeeld staat Zaydan in nasb, dus hoort het bij het tweede werkwoord.",
+    "Wat krijgt het andere werkwoord? Heeft het tweede het naamwoord, dan neemt het eerste alleen een voornaamwoord wanneer het een fa'il nodig heeft, want een werkwoord is er nooit zonder: ضَرَبُونِي وَأَكْرَمَنِي الزَّيْدُونَ (darabuni wa-akramani al-Zayduna), “zij sloegen mij, en de Zayds eerden mij”. Een voorwerp wordt gewoon weggelaten: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ (darabtu wa-akramani Zaydun). Heeft het eerste het naamwoord, dan neemt het tweede een voornaamwoord voor wat het nodig heeft: ضَرَبَنِي وَضَرَبْتُهُ زَيْدٌ (darabani wa-darabtuhu Zaydun).",
+    "Twee grammatici van Kufa gingen hun eigen weg. Al-Kisa'i liet de fa'il van het eerste werkwoord weg. Al-Farra' liet het tweede werkwoord niet regeren waar het eerste een fa'il nodig heeft. Bij werkwoorden zoals “denken”, waarvan de voorwerpen niet weggelaten mogen worden, wordt het voorwerp voluit gezegd."
+  ],
+  "recognise": [
+    "Zoek twee werkwoorden, het ene na het andere, met één naamwoord na beide.",
+    "Vraag bij elk werkwoord of het dat naamwoord nodig heeft. Heeft maar één het nodig, dan is er geen wedijver.",
+    "Lees de uitgang van het naamwoord en zoek het werkwoord dat die geeft.",
+    "Kijk naar het andere werkwoord: een voornaamwoord zoals de waw van darabuni, of de -hu van darabtuhu, laat zien dat het zonder het naamwoord bleef."
+  ],
+  "kinds": [
+    {
+      "name": "Beide willen een fa'il",
+      "text": "“Zayd sloeg mij en eerde mij.”"
+    },
+    {
+      "name": "Beide willen een voorwerp",
+      "text": "“Ik sloeg en eerde Zayd.”"
+    },
+    {
+      "name": "Ze willen iets verschillends",
+      "text": "Het ene wil een fa'il, het andere een voorwerp, in welke volgorde ook."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Bij de tanazu' staan twee regeerders voor één naamwoord. Bij de ishtighal staat één werkwoord na een naamwoord en heeft het daarvan het voornaamwoord: زَيْدًا ضَرَبْتُهُ (Zaydan darabtuhu), “Zayd, ik sloeg hem”."
+    },
+    {
+      "text": "In قَامَ زَيْدٌ وَعَمْرٌو (qama Zaydun wa-'Amrun), “Zayd en 'Amr stonden op”, heeft één werkwoord twee naamwoorden, en volgt het tweede het eerste. De tanazu' is het omgekeerde: twee werkwoorden, één naamwoord."
+    }
   ],
   "examples": [
     {
-      "text": "Hij sloeg mij, en ik sloeg Zayd: zaydan wordt door het tweede werkwoord geregeerd, op de Basrische manier."
+      "text": "Hij sloeg mij, en ik sloeg Zayd: het tweede werkwoord regeert, op de Basrische manier.",
+      "source": "de Qatr al-nada",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha; zijn fa'il is een verborgen “hij” waarmee Zayd bedoeld is; de ya' is zijn voorwerp"
+        },
+        {
+          "role": "de waw verbindt; madi, mabni op de sukun; de ta' is zijn fa'il"
+        },
+        {
+          "role": "voorwerp van het tweede werkwoord, in nasb met de fatha"
+        }
+      ]
+    },
+    {
+      "text": "De twee Zayds sloegen mij en eerden mij.",
+      "source": "de Hidaya",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha; de alif is zijn fa'il en verwijst naar de twee Zayds; de ya' is zijn voorwerp"
+        },
+        {
+          "role": "de waw verbindt; madi, mabni op de fatha; de ya' is zijn voorwerp"
+        },
+        {
+          "role": "de fa'il van het tweede werkwoord, in raf' met de alif"
+        }
+      ]
+    },
+    {
+      "text": "Brengt mij gesmolten koper, dat ik het erover giet.",
+      "source": "al-Kahf 18:96",
+      "irab": [
+        {
+          "role": "gebiedende wijs, mabni op het weglaten van de nun; de waw is zijn fa'il, de ya' zijn eerste voorwerp; het tweede is weggelaten"
+        },
+        {
+          "role": "mudari' in jazm met de sukun, als antwoord op het gebod; zijn fa'il is verborgen: “ik”"
+        },
+        {
+          "role": "partikel van de jarr en een voornaamwoord op de plaats van de jarr; verbonden met ufrigh"
+        },
+        {
+          "role": "voorwerp van ufrigh, in nasb met de fatha"
+        }
+      ]
     }
   ]
 }

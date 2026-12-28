@@ -3,16 +3,103 @@
   "alsoKnownAs": [
     "la-yı nefy-i cins",
     "nefy-i cins la'sı",
-    "la"
+    "nefy-i cins",
+    "cinsi nefyeden la",
+    "cinsini nefyeden la",
+    "lâ-yı nefy-i cins",
+    "la ilahe illallah irabı",
+    "la havle ve la kuvvete",
+    "la raybe fih",
+    "la'nın ismi"
   ],
-  "definition": "Nekre bir isimden önce gelen ve onun cinsinden her birini nefyeden la: isim tenvinsiz olarak mansubdur.",
+  "definition": "Nekre bir isimden önce gelip cinsinin tamamını nefyeden la: la racule fi'd-dari, “evde hiçbir adam yoktur”.",
+  "facts": {
+    "english": "Karşılığı yok: “hiçbir … yoktur”",
+    "state": "İsmi mansub veya nasb alameti üzere mebni",
+    "opposite": "Te'kid eden inne"
+  },
   "body": [
-    "La racule fi'd-dari: evde hiçbir adam yoktur. Acurrumiyye'nin şartları: la nekre isimden hemen önce gelir ve tekrarlanmaz.",
-    "Araya bir şey girerse isim merfu olur ve la tekrarlanmalıdır (la fi'd-dari raculün ve la imraetün); la tekrarlanırsa iki yol da caizdir."
+    "لَا رَجُلَ فِي الدَّارِ (la racule fi'd-dari), “evde hiçbir adam yoktur”: bir değil, iki değil, “adam” cinsinden hiçbiri. Bu la, inne gibi amel eder. Ondan sonraki isim onun ismidir ve mansubdur; onun hakkında söylenen haberdir ve merfudur. Burada haber cer ve mecrurdur: fi'd-dari.",
+    "İki şartla amel eder: ismi nekredir ve la'nın hemen ardında durur. İsim ma'rife olursa veya araya bir şey girerse la'nın onda gücü kalmaz. O zaman isim merfu olur ve la iki kez söylenir: لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ (la fi'd-dari raculün ve la imra'etün), “evde ne bir adam ne de bir kadın vardır”; لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو (la Zeydün fi'd-dari ve la Amrun), “evde ne Zeyd vardır ne de Amr”.",
+    "Racule'nin neden tenvini yoktur? Acurrumiyye yalnız “tenvinsiz nasb” der. Sonraki kitaplar, bu la'dan sonraki müfred ismin hiç mansub olmadığını, nasbda alacağı alamet üzere mebni olduğunu söyler. Yalnız muzaf veya muzafa benzeyen isim gerçekten nasb alır.",
+    "La tekrarlanınca daha çok yol açılır. لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ (la havle ve la kuvvete illa billahi), “güç ve kuvvet ancak Allah iledir”, beş vecihle okunabilir. Haber açık olduğunda çoğu zaman hazfedilir: قَالُوا لَا ضَيْرَ (kalu la dayra), “dediler ki: zararı yok” (Şuara 26/50), yani bize. لَا إِلَهَ إِلَّا اللَّهُ (la ilahe illallah), “Allah'tan başka ilah yoktur”, sözünde de böyledir."
+  ],
+  "recognise": [
+    "La'nın ardından gelene bakın. Bir fiilse başka bir la'dır. Hemen ardında nekre bir isim varsa devam edin.",
+    "O ismin sonunu dinleyin. Racule'deki veya raybe'deki gibi tenvinsiz bir fetha en sağlam alamettir.",
+    "“Hiçbir … yoktur” ma'nasını deneyin.",
+    "İsim merfu ise ve la iki kez geliyorsa bu la amel etmiyordur."
+  ],
+  "kinds": [
+    {
+      "name": "Müfred isim: mebni",
+      "text": "“Müfred” burada muzaf olmayan ve muzafa benzemeyen demektir. Tesniye ve cem' de müfreddir: la raculeyni, “hiçbir iki adam yok”, ya üzere mebnidir."
+    },
+    {
+      "name": "Muzaf: mansub",
+      "text": "İsim ikinci bir isme bağlanır: “evde hiçbir adamın kölesi yoktur”."
+    },
+    {
+      "name": "Muzafa benzeyen: tenvinle veya nunla mansub",
+      "text": "İsim ancak amel ettiği bir kelimeyle tamamlanır: “senin yirmi dirhemin yoktur”."
+    }
   ],
   "examples": [
     {
-      "text": "Evde hiçbir adam yoktur (Acurrumiyye)."
+      "text": "Evde hiçbir adam yoktur.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "la-yı nefy-i cins; inne gibi amel eder"
+        },
+        {
+          "role": "la'nın ismi, fetha üzere mebni, mahallen mansub"
+        },
+        {
+          "role": "cer harfi ve kesre ile mecrur ismi; haber yerindedir"
+        }
+      ]
+    },
+    {
+      "text": "Dinde zorlama yoktur.",
+      "source": "Bakara 2/256",
+      "irab": [
+        {
+          "role": "la-yı nefy-i cins"
+        },
+        {
+          "role": "la'nın ismi, fetha üzere mebni, mahallen mansub"
+        },
+        {
+          "role": "cer harfi ve kesre ile mecrur ismi; haber yerindedir"
+        }
+      ]
+    },
+    {
+      "text": "Hiçbir ilim sahibi sevilmeyen biri değildir: burada isim muzaftır, haber de merfu tek bir kelimedir.",
+      "source": "Katrü'n-neda",
+      "irab": [
+        {
+          "role": "la-yı nefy-i cins"
+        },
+        {
+          "role": "la'nın ismi, fetha ile mansub; muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        },
+        {
+          "role": "la'nın haberi, zamme ile merfu"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Leyse gibi amel eden la da nekre bir isim alır, ama merfu olarak, haberi de mansubdur: لَا رَجُلٌ أَفْضَلَ مِنْكَ (la raculün efdale minke), “senden daha faziletli bir adam yoktur”. İkisini ismin sonu ayırır: racule veya raculün."
+    },
+    {
+      "text": "Amel aynıdır, nasb ve sonra ref'; ama inne te'kid eder ve ma'rife isimleri de alır: إِنَّ زَيْدًا قَائِمٌ (inne Zeyden kaimün). La nefyeder ve yalnız nekre isimleri alır."
     }
   ]
 }

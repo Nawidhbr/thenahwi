@@ -1,21 +1,83 @@
 {
   "name": "La syntaxe (nahw)",
+  "title": "Qu'est-ce que le nahw (النحو) ? La syntaxe arabe expliquée",
   "transliteration": "'ilm al-nahw",
   "alsoKnownAs": [
     "nahw",
+    "nahou",
+    "nahv",
     "'ilm al-nahw",
+    "ilm nahw",
+    "ilm an-nahw",
+    "c'est quoi le nahw",
     "grammaire arabe",
     "syntaxe arabe",
-    "i'râb"
+    "nahw et sarf",
+    "nahw sarf"
   ],
-  "definition": "La science de la manière dont les mots se joignent en phrases, et des finales (i'râb) qui montrent le rôle de chaque mot.",
+  "definition": "Le nahw est la syntaxe arabe : la science de la manière dont les mots se joignent en phrases, et des finales (i'râb) qui montrent le rôle de chacun.",
+  "facts": {
+    "english": "Syntaxe ; au sens large, grammaire arabe",
+    "asks": "Que fait ce mot dans la phrase ?",
+    "opposite": "Le sarf, la science du mot isolé"
+  },
   "body": [
-    "Le nahw regarde le mot à l'intérieur d'une phrase : s'il est l'agent ou le complément d'objet, pourquoi sa dernière lettre porte une damma, une fatha ou une kasra, et quels mots en régissent d'autres. Les livres l'appellent la science des situations des finales des mots, dans l'i'râb et le binâ'.",
-    "Son but est de préserver la langue de l'erreur dans l'arabe du Coran et de la Sunna, et de lire les textes en les comprenant. Ses premiers livres, comme al-Âjurrûmiyya, commencent par ce qu'est le discours et comment se divisent les mots."
+    "Dans ضَرَبَ زَيْدٌ عَمْرًا (daraba Zaydun 'Amran), « Zayd a frappé 'Amr », la finale -un montre qui a frappé, et la finale -an qui a été frappé. Inversez les noms, ضَرَبَ عَمْرًا زَيْدٌ (daraba 'Amran Zaydun), et c'est toujours Zayd qui frappe. Le nahw explique ces finales : quel rôle a chaque mot, et quel autre mot amène sa finale.",
+    "La Hidâya donne les trois choses qu'un étudiant doit savoir d'une science avant de commencer. La définition : le nahw est une connaissance de règles par lesquelles on connaît les situations des finales des mots, qu'elles changent (i'râb) ou demeurent (binâ'), et la manière dont les mots se composent entre eux. L'objet : le mot et le discours. Le but : préserver l'esprit de l'erreur dans l'expression en arabe. Son fruit est que l'on peut lire le Coran, la Sunna et les livres des savants en les comprenant.",
+    "La tradition nomme Abû al-Aswad al-Du'alî de Bassora (m. 69/688) comme son fondateur. Dans un récit bien connu, 'Alî ibn Abî Tâlib lui donna la division du mot et lui dit de « suivre cette voie » (unhu hâdhâ al-nahw), ce qui expliquerait le nom. Le premier grand livre est al-Kitâb de Sîbawayh (m. vers 180/796), l'élève d'al-Khalîl.",
+    "Qu'apprend-on d'abord ? Ce qu'est le discours ; le nom, le verbe et la particule ; puis l'i'râb, ses quatre états et leurs signes ; puis les mots qui sont au raf', au nasb et au jarr. Dans le monde arabe, on l'apprend dans al-Âjurrûmiyya, en Inde dans Nahw-i Mîr, dans les pays ottomans dans al-'Awâmil de Birgivî. Al-Kâfiya et l'Alfiyya viennent à la fin. Celui qui ne sait encore rien peut commencer par al-Mabâdi', notre propre premier livre, gratuit (niveau 0), qui explique un par un les premiers termes du sarf et du nahw."
+  ],
+  "recognise": [
+    "La question porte-t-elle sur la dernière lettre d'un mot, et sur la raison pour laquelle elle a cette voyelle ? C'est du nahw.",
+    "Porte-t-elle sur le rôle d'un mot : agent, complément d'objet, épithète, khabar ? C'est aussi du nahw.",
+    "Porte-t-elle sur l'intérieur du mot, sa racine, son schème ou son temps ? C'est alors du sarf. De daraba à yadribu, la forme change : sarf. De yadribu à lam yadrib, la finale change par un régissant : nahw.",
+    "Voyez qui parle. Dans un emploi plus ancien, le nahw est toute la grammaire, sarf compris, comme dans l'ouverture de l'Alfiyya."
   ],
   "examples": [
     {
-      "text": "Zayd a frappé 'Amr : Zayd finit en -un comme agent, 'Amr en -an comme complément d'objet."
+      "text": "Zayd a frappé 'Amr.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Zayd s'est levé ; j'ai vu Zayd ; je suis passé près de Zayd. Un seul nom dans trois rôles, avec trois finales.",
+      "source": "al-Âjurrûmiyya"
+    },
+    {
+      "text": "Et quand son Seigneur éprouva Ibrâhîm. Celui qui est éprouvé se tient en premier ; les finales montrent qui éprouve.",
+      "source": "al-Baqara 2:124",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; idh, « quand », un nom du temps passé, fixé sur le sukûn, en position de nasb ; la kasra ne fait que le relier au mot suivant"
+        },
+        {
+          "role": "verbe au passé, fixé sur une fatha sous-entendue sur l'alif"
+        },
+        {
+          "role": "complément d'objet, placé avant l'agent, au nasb par la fatha ; un diptote, donc sans tanwîn"
+        },
+        {
+          "role": "son agent (fâ'il), placé en dernier, au raf' par la damma ; le hâ', « son », est mudâf ilayhi, en position de jarr, et renvoie à Ibrâhîm"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le sarf façonne le mot, le nahw le met au travail dans une phrase. Que زَيْدٌ (Zaydun) soit l'agent dans ضَرَبَ زَيْدٌ (daraba Zaydun), c'est du nahw. Que daraba soit un verbe au passé de racine d-r-b, et que dârib et madrûb en soient formés, c'est du sarf."
+    },
+    {
+      "text": "L'i'râb est le changement qu'un régissant amène à la fin d'un mot. C'est le cœur du nahw, mais non le tout : le nahw traite aussi des mots dont la fin ne change jamais, et de l'ordre des mots."
     }
   ]
 }

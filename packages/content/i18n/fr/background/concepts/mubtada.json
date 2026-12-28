@@ -4,20 +4,114 @@
   "alsoKnownAs": [
     "mubtada",
     "mubtada'",
-    "sujet",
-    "sujet de la phrase nominale"
+    "al-mubtada",
+    "moubtada",
+    "mobtada",
+    "sujet de la phrase nominale",
+    "sujet en arabe",
+    "inchoatif",
+    "thème",
+    "ibtida",
+    "mubtada et khabar"
   ],
-  "definition": "Le nom par lequel commence une phrase nominale et dont elle parle. Il est marfû', libre de tout régissant exprimé.",
+  "definition": "Le nom dont parle une phrase nominale : « Zayd » dans Zaydun qâ'imun, « Zayd est debout ». Il est au raf', sans mot avant lui qui le régisse.",
+  "facts": {
+    "english": "Sujet de la phrase nominale (thème)",
+    "state": "Le raf', toujours",
+    "asks": "De qui ou de quoi parle-t-on ?",
+    "opposite": "khabar, ce qu'on en dit"
+  },
   "body": [
-    "Dans زَيْدٌ قَائِمٌ, zaydun est le mubtada' : la phrase nous dit quelque chose de Zayd. Il est d'ordinaire déterminé, quelque chose que l'auditeur peut reconnaître.",
-    "Al-Âjurrûmiyya le définit comme le nom marfû' dépourvu de régissants exprimés. Selon l'avis que suivent la plupart des livres, ce qui le rend marfû' est sa place au début (ibtidâ'), un régissant de sens plutôt qu'un mot."
+    "Dans الْكِتَابُ جَدِيدٌ (al-kitâbu jadîdun), « le livre est neuf », vous nommez une chose, le livre, puis vous en dites quelque chose. Le nom par lequel vous commencez est le mubtada'. Ce que vous en dites est le khabar. L'arabe n'a besoin d'aucun mot pour « est » : les deux noms côte à côte font la phrase.",
+    "Qu'est-ce qui met le mubtada' au raf', l'état à finale en -u ? Aucun verbe ni aucune particule ne se tient avant lui ; ce n'est donc pas un mot que l'on puisse entendre. C'est l'ibtidâ', le fait d'être placé en tête pour que l'on dise quelque chose de lui. C'est un régissant abstrait : une idée, non un mot. Pour beaucoup, il met aussi le khabar au raf' ; pour Sîbawayh et Ibn Mâlik, c'est le mubtada' qui met le khabar au raf' ; pour les Koufiens, chacun des deux y met l'autre. Les finales sont les mêmes.",
+    "On parle de ce que l'auditeur connaît. Le mubtada' est donc en règle générale défini : un nom propre, un pronom, un nom avec al-. Un nom indéfini peut en être un quand il est rendu général ou plus restreint : après une négation, مَا رَجُلٌ فِي الدَّارِ (mâ rajulun fî al-dâri), « aucun homme n'est dans la maison » ; avec une épithète ; ou quand un groupe prépositionnel se tient avant lui, comme dans فِي الدَّارِ رَجُلٌ (fî al-dâri rajulun), « dans la maison est un homme ».",
+    "Sa place est la première. Le khabar peut passer avant lui, et le doit quand c'est un mot interrogatif : أَيْنَ زَيْدٌ (ayna Zaydun), « où est Zayd ? ». Un mubtada' connu peut être omis : à la question « comment va Zayd ? », vous répondez « malade »."
+  ],
+  "recognise": [
+    "Cherchez un nom au raf' qui n'a avant lui ni verbe ni particule qui le régisse.",
+    "Demandez « de qui ou de quoi parle-t-on ? ». C'est le mubtada'. Demandez ensuite « qu'en dit-on ? ». C'est le khabar.",
+    "Si l'un de deux noms est défini et l'autre non, le défini est le mubtada'. Si les deux sont définis, prenez le premier : celui qui parle peut choisir duquel des deux il parle, et celui-là vient en premier.",
+    "Si un verbe vient après le nom, le nom est toujours un mubtada' : le verbe a son propre agent, caché en lui.",
+    "Si la phrase s'ouvre par un groupe prépositionnel ou un mot interrogatif, cherchez après lui le nom au raf'."
+  ],
+  "kinds": [
+    {
+      "name": "Un nom visible",
+      "text": "Un nom propre ou tout autre nom. Son raf' se montre à la fin."
+    },
+    {
+      "name": "Un pronom",
+      "text": "L'un des douze pronoms isolés, comme anâ, « je », et huwa, « il ». Sa finale est fixe ; il est donc « en position de raf' »."
+    },
+    {
+      "name": "Une proposition lue comme un nom",
+      "text": "أَنْ (an) ou أَنَّ (anna) avec ce qui suit : « que vous jeûniez est meilleur pour vous », c'est-à-dire votre jeûne (al-Baqara 2:184)."
+    },
+    {
+      "name": "Un adjectif avec un agent, et sans khabar",
+      "text": "Après une négation ou une question : « les deux Zayd ne sont pas debout ». Le nom qui le suit est son agent et occupe la place du khabar."
+    }
   ],
   "examples": [
     {
-      "text": "Le livre est neuf : al-kitâbu est le mubtada'."
+      "text": "Le livre est neuf.",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma ; défini par al-"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "Je suis étudiant : le pronom anâ est le mubtada'."
+      "text": "Je suis étudiant.",
+      "irab": [
+        {
+          "role": "sujet (mubtada') : un pronom isolé à finale fixe, en position de raf'"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Et un esclave croyant vaut mieux qu'un associateur. Un mubtada' indéfini, restreint par son épithète.",
+      "source": "al-Baqara 2:221",
+      "irab": [
+        {
+          "role": "le wâw coordonne, le lâm sert à insister ; 'abdun est le sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "son épithète, au raf' comme lui"
+        },
+        {
+          "role": "le prédicat (khabar), au raf' par la damma"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés à khayrun"
+        }
+      ]
+    },
+    {
+      "text": "Dans la maison est un homme.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés à un « est établi » non dit : le prédicat (khabar), placé en premier"
+        },
+        {
+          "role": "sujet (mubtada'), placé après son prédicat (khabar), au raf' par la damma"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tous deux sont au raf', et c'est l'ordre qui décide. Dans قَامَ زَيْدٌ (qâma Zaydun), le verbe vient en premier et Zayd est son agent. Dans زَيْدٌ قَامَ (Zaydun qâma), Zayd est un mubtada', et l'agent est un « il » caché dans qâma."
+    },
+    {
+      "text": "Le mubtada' est ce dont vous parlez, le khabar ce que vous en dites. Dans زَيْدٌ أَخُوكَ (Zaydun akhûka), « Zayd est ton frère », les deux sont définis ; le premier est donc le mubtada'."
     }
   ]
 }

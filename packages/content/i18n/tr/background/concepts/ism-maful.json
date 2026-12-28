@@ -2,18 +2,116 @@
   "name": "İsm-i mef'ul",
   "alsoKnownAs": [
     "ism-i mef'ul",
-    "mef'ul ismi"
+    "ismi meful",
+    "ism-i meful",
+    "ism-i mef'ûl",
+    "mef'ul ismi",
+    "edilgen sıfat-fiil",
+    "edilgen ortaç",
+    "ism-i mef'ul kalıbı"
   ],
-  "definition": "Bir fiilden türetilen ve işin kendisine yapıldığı kimseyi bildiren isim; nasara'dan mensur (yardım edilen) gibi.",
+  "definition": "İşin kendisine yapıldığı şeyi bildirmek için fiilden yapılan isim: ketebe, “yazdı” fiilinden mektub, “yazılmış”.",
+  "facts": {
+    "english": "Edilgen sıfat-fiil (edilgen ortaç)",
+    "asks": "İş kime veya neye yapılıyor?",
+    "opposite": "İsm-i fail"
+  },
   "body": [
-    "Mücerred fiilden مَفْعُولٌ veznindedir: مَنْصُورٌ، مَضْرُوبٌ، مَكْتُوبٌ (yazılmış). Mezid vezinlerden ism-i fail gibidir, ama son harften önce fetha vardır: مُكْرَمٌ (ikram edilen), مُعَلَّمٌ (öğretilen)."
+    "كَتَبَ (ketebe), “yazdı” fiilinden مَكْتُوبٌ (mektubün), “yazılmış” gelir. Bu ism-i mef'uldür: işin üzerine düştüğü kimseyi veya şeyi adlandırır veya niteler. İsm-i fail ma'lum fiile ait olduğu gibi o da meçhul fiile aittir: mektub “yazıldı” ile, katib “yazdı” ile birlikte gider.",
+    "Sülasi mücerred fiilden mef'ul veznindedir: kökten önce fethalı bir mim, son harften önce uzun bir u. Daha uzun her fiilden, tek bir değişiklikle ism-i faildir: sondan önceki harfte kesre yerine fetha vardır. مُسْتَخْرِجٌ (müstahricun) “çıkaran”, مُسْتَخْرَجٌ (müstahracun) “çıkarılan” demektir. İsim olarak müzekkeri, müennesi ve sayısı vardır: mensurun, mensurani, mensurune ve bir kadın için mensuratün.",
+    "Yalnız mef'ul alan bir fiilin kendine ait bir ism-i mef'ulü vardır. Mef'ulüne bir harfle ulaşan fiil harfi korur: مَمْرُورٌ بِهِ (memrurun bihi), “kendisine uğranılan”. Müennes ve cem' için yalnız zamir değişir: memrurun biha, memrurun bihim.",
+    "Meçhul fiili gibi ve ism-i failin şartlarıyla amel eder: elif-lamsız olunca şimdiki veya gelecek zamanı bildirmeli ve kendinden önceki bir şeye dayanmalıdır. Ondan sonra merfu olan, naib-i faildir: زَيْدٌ مَضْرُوبٌ غُلَامُهُ (Zeydün madrubün ğulamühü), “Zeyd'in kölesi dövülüyor”."
+  ],
+  "recognise": [
+    "Kökten önce me-, son harften önce uzun bir u bulunan bir kelime: mektub, mensur, madrub.",
+    "Veya mü- ile başlayan ve son harfinden önce fetha bulunan bir kelime: mükram, müstahrac.",
+    "“İşe uğrayan kim veya ne?” diye sorun. Kelime işi yapanı adlandırıyorsa ism-i faildir.",
+    "مُخْتَارٌ (muhtarun), “seçen” veya “seçilen” kelimesinde olduğu gibi sondan önceki hareke görünmüyorsa yalnız ma'na karar verir."
+  ],
+  "kinds": [
+    {
+      "name": "Mücerred fiilden",
+      "text": "Her bab için tek vezin."
+    },
+    {
+      "name": "Daha uzun bir fiilden",
+      "text": "Son harften önce fetha ile ism-i fail."
+    },
+    {
+      "name": "Ecvef fiilden",
+      "text": "Bir harf düşer: aslı makvul olan makul, “söylenen”; aslı mebyu' olan mebi', “satılan”. Düşenin hangisi olduğunda Sibeveyh ile Ahfeş ihtilaf eder."
+    },
+    {
+      "name": "Nakıs fiilden",
+      "text": "Uzun u, illet harfiyle birleşir: mermiyy, “atılan”; mağzüvv, “üzerine akın yapılan”."
+    },
+    {
+      "name": "Aynı ma'nada fe'il [ya ile]",
+      "text": "Katil, “öldürülmüş”, cerih, “yaralı”: semaidir, istenildiği gibi yapılmaz. İsminden sonra gelince erkek ve kadın için aynıdır."
+    }
   ],
   "examples": [
     {
-      "text": "mensurun, yardım edilen."
+      "text": "Yardım edilen.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "kökü n-s-r, meçhul nusıra, “ona yardım edildi”den; vezni mef'ul: kökten önce me-, sad'dan sonra uzun bir u"
+        }
+      ]
     },
     {
-      "text": "mükramün, ikram edilen."
+      "text": "İkram edilen.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "kökü k-r-m, ekrame, “ikram etti”den; mü- ve son harften önce bir fetha"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd'in kölesi dövülüyor.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "mübtedadır, zamme ile merfu"
+        },
+        {
+          "role": "ism-i mef'ul: haberdir, zamme ile merfu"
+        },
+        {
+          "role": "madrub'un naib-i failidir, zamme ile merfu; hü zamiri onu Zeyd'e bağlar"
+        }
+      ]
+    },
+    {
+      "text": "O, insanların kendisi için toplanacağı bir gündür.",
+      "source": "Hud 11/103",
+      "irab": [
+        {
+          "role": "ism-i işaret, mebni, mahallen merfu: mübtedadır"
+        },
+        {
+          "role": "haberdir, zamme ile merfu"
+        },
+        {
+          "role": "ceme'a'nın ism-i mef'ulü: yevm'in na'tıdır, zamme ile merfu"
+        },
+        {
+          "role": "cer harfi ve güne dönen zamiri"
+        },
+        {
+          "role": "mecmu' kelimesinin naib-i failidir, zamme ile merfu"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Yapan için kesre, kendisine yapılan için fetha: مُكْرِمٌ (mükrimün), “ikram eden”, مُكْرَمٌ (mükramün), “ikram edilen”. Mücerred fiilde ise vezinler büsbütün ayrıdır: nasır, “yardım eden”, mensur, “yardım edilen”."
+    },
+    {
+      "text": "Mef'ulün bih cümlede bir yerdir, fiilin mef'ulüdür; ism-i mef'ul ise kelimenin bir sigasıdır. رَأَيْتُ زَيْدًا (raeytü Zeyden), “Zeyd'i gördüm” sözünde Zeyd mef'ulün bihtir ama ism-i mef'ul değildir."
     }
   ]
 }

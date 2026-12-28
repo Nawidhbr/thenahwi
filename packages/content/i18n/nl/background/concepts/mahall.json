@@ -2,19 +2,78 @@
   "name": "De plaats in de i'rab (mahall)",
   "alsoKnownAs": [
     "mahall",
+    "mahal",
     "fi mahall",
+    "fi mahalli raf'",
     "op de plaats van",
     "i'rab mahalli",
+    "irab mahalli",
     "plaatselijke i'rab"
   ],
-  "definition": "De toestand die een woord of een zin zou hebben als hij i'rab liet zien: gezegd van mabni woorden en van hele zinnen die staan waar een verbogen woord zou staan.",
+  "definition": "De toestand die een woord of zin zou tonen als dat kon. In “dezen kwamen” verandert ha'ula'i, “dezen”, nooit, en toch staat het “op de plaats van de raf'”.",
+  "facts": {
+    "english": "Geen vast woord; “naamval naar de plaats”",
+    "asks": "Welke toestand zou een ander woord hier hebben?",
+    "opposite": "i'rab lafzi, de uitgang die gehoord wordt"
+  },
   "body": [
-    "Een mabni woord kan zijn uitgang niet veranderen, maar het vult toch een plaats in de zin: in ja'a ha'ula'i is het aanwijzend naamwoord “mabni op de kasra, op de plaats van raf'” (fi mahalli raf'in) als de fa'il. Een zin die als khabar, als bijvoeglijk naamwoord of als hal staat, heeft ook een plaats: in zaydun abuhu karimun staat de zin abuhu karimun “op de plaats van raf'” als de khabar van zaydun. Een zin die zo'n plaats niet inneemt, “heeft geen plaats in de i'rab” (la mahalla laha min al-i'rab), en de Mughni van Ibn Hisham somt de zinnen van beide soorten op.",
-    "Mahall (plaats) en taqdir (veronderstelling) worden uit elkaar gehouden: de veronderstelde i'rab hoort bij een verbogen woord waarvan de uitgang niet uitgesproken kan worden, de plaats bij een woord dat helemaal niet verbogen wordt."
+    "In جَاءَنِي هَؤُلَاءِ (ja'ani ha'ula'i), “dezen kwamen naar mij toe”, is het woord voor “dezen” de fa'il. Een fa'il staat in raf', maar ha'ula'i heeft een vaste uitgang en kan dat niet laten zien. Zet Zayd daar, en hij zou Zaydun zijn. Dus zeggen de grammatici: het is mabni op de kasra, op de plaats van de raf' (fi mahalli raf'in), als de fa'il.",
+    "Ook hele zinnen kunnen een plaats hebben. In زَيْدٌ أَبُوهُ قَائِمٌ (Zaydun abuhu qa'imun), “Zayd, zijn vader staat”, zijn de woorden “zijn vader staat” wat er over Zayd gezegd wordt. Eén woord, “staand”, zou daar in raf' kunnen staan, dus staat de zin op de plaats van de raf'. Een zin die staat waar geen enkel los woord zou kunnen staan, “heeft geen plaats in de i'rab” (la mahalla laha).",
+    "Al-Birgivi voegt een derde geval toe: een woord dat verandert, maar waarvan de uitgang al bezet is. In “ik kwam langs Zayd” staat Zayd in de bewoording in jarr. Naar de betekenis is hij degene langs wie gekomen wordt, een voorwerp, en dus is zijn plaats nasb.",
+    "Verwar dit niet met een ander gebruik van het woord. In de Hidaya is de mahall van de i'rab de laatste letter van het woord, waar het kenteken zit: de dal van Zaydun."
+  ],
+  "recognise": [
+    "Kijk of het woord zelf kan veranderen. Een voornaamwoord, “dit”, “wie” en een madi kunnen dat niet.",
+    "Zet een naam zoals Zayd op die plaats. De toestand die hij zou krijgen, is de plaats van het woord.",
+    "Probeer bij een zin één woord: “staand” voor “zijn vader staat”. Als een woord past, heeft de zin een plaats.",
+    "Zeg het in deze volgorde: de vaste uitgang, de plaats, de rol. “Mabni op de sukun, op de plaats van de nasb, het voorwerp.”"
+  ],
+  "kinds": [
+    {
+      "name": "Een woord met een vaste uitgang",
+      "text": "Voornaamwoorden, aanwijzende en betrekkelijke naamwoorden: “ik sta”, waar “ik” op de plaats van de raf' staat."
+    },
+    {
+      "name": "Een zin",
+      "text": "Als khabar, voorwerp, hal, bijvoeglijk naamwoord of antwoord op een “als”: “Zayd, zijn vader staat”."
+    },
+    {
+      "name": "Een madi na “als”",
+      "text": "Zijn uitgang is vast, maar hij staat waar een mudari' in jazm zou staan: “als jij slaat, sla ik”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "De veronderstelde uitgang hoort bij een woord dat kan veranderen maar waarvan de laatste letter de klinker niet kan dragen: الْفَتَى (al-fata), “de jongeman”, staat in raf' met een veronderstelde damma. De plaats hoort bij een woord dat helemaal niet verandert. Op ha'ula'i wordt geen klinker verondersteld."
+    }
   ],
   "examples": [
     {
-      "text": "Dezen kwamen: ha'ula'i is mabni op de kasra, op de plaats van raf' als de fa'il."
+      "text": "Dezen kwamen naar mij toe.",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha; de ya' is zijn voorwerp, op de plaats van de nasb"
+        },
+        {
+          "role": "zijn fa'il, mabni op de kasra, op de plaats van de raf'"
+        }
+      ]
+    },
+    {
+      "text": "U alleen aanbidden wij.",
+      "source": "al-Fatiha 1:5",
+      "irab": [
+        {
+          "role": "maf'ul bihi (lijdend voorwerp), vooropgeplaatst: een voornaamwoord met een vaste uitgang, op de plaats van de nasb"
+        },
+        {
+          "role": "mudari' in raf' met de damma; zijn fa'il is verborgen: “wij”"
+        }
+      ]
+    },
+    {
+      "text": "“Zayd staat op zijn plaats in raf', als de fa'il.” Al-Birgivi zegt dit van “het slaan van Zayd beviel mij”: Zayd staat in jarr als het tweede naamwoord van de idafa, maar hij is het die sloeg.",
+      "source": "de Izhar"
     }
   ]
 }

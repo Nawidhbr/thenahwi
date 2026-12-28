@@ -2,21 +2,122 @@
   "name": "İstisna",
   "alsoKnownAs": [
     "istisna",
+    "istisnâ",
+    "arapça istisna",
     "müstesna",
+    "müstesnâ",
+    "müstesna minh",
     "illa",
-    "istisna edatları"
+    "istisna edatları",
+    "gayr ve siva",
+    "müferrağ istisna",
+    "munkatı istisna"
   ],
-  "definition": "Bir kelimeyi, geri kalanı hakkında söylenen şeyin dışına illa veya kardeşleriyle çıkarmak; çıkarılan kelime müstesnadır.",
+  "definition": "Birini illa, “hariç”, ile geri kalanlar hakkında söylenenden çıkarmak: “Zeyd hariç topluluk kalktı”. Çıkarılan müstesnadır.",
+  "facts": {
+    "english": "Karşılığı yok (“hariç, dışında”)",
+    "state": "Müstesna: nasb, bedel veya amiline göre",
+    "asks": "Kim hariç? Ne hariç?"
+  },
   "body": [
-    "Tam ve muceb bir cümlede illa'dan sonra müstesna mansubdur: kame'l-kavmü illa Zeyden. Tam ve menfi bir cümlede bedel olarak uyabilir veya mansub olabilir: ma kame ahadün illa Zeydün / Zeyden. Nakıs bir cümlede amilin verdiği i'rabı alır: ma kame illa Zeydün.",
-    "Gayr, siva, süva ve seva'dan sonra mecrurdur; hala, ada ve haşa'dan sonra mansub veya mecrur olur."
+    "قَامَ الْقَوْمُ إِلَّا زَيْدًا (kame'l-kavmü illa Zeyden), “Zeyd hariç topluluk kalktı”, cümlesinde illa Zeyd'i ötekiler hakkında söylenenden çıkarır. Zeyd müstesnadır, yani “istisna edilen”dir. Topluluk müstesna minhtir, yani “kendisinden istisna edilen”dir.",
+    "İlla'dan sonraki i'rab iki soruya bağlıdır. Topluluk anılmış mı? Öyleyse cümle tamdır. Nefyden, nehyden ve istifhamdan uzak mı? Öyleyse mucebtir. Tam ve muceb bir cümlede müstesna mansubdur ve başka bir şey caiz değildir. Tam olup muceb olmayan bir cümlede en iyisi bedel olarak topluluğa uymasıdır: مَا قَامَ أَحَدٌ إِلَّا زَيْدٌ (ma kame ahadün illa Zeydün), “Zeyd'den başka kimse kalkmadı”. Nasb da, illa Zeyden, caizdir.",
+    "Topluluk anılmamışsa illa'nın i'raba bir tesiri yoktur. مَا قَامَ إِلَّا زَيْدٌ (ma kame illa Zeydün), “Zeyd'den başkası kalkmadı”, cümlesinde Zeyd fiilin failidir. Böyle bir cümle “yalnız” ma'nasındadır.",
+    "Topluluktan önce getirilen müstesna, nefyden sonra bile mansubdur. Kafiye yalnız buna cevaz verir; İbn Malik ref'i de nakleder, ama nasbı seçer. İsim olan gayr ve siva'dan sonra müstesna mecrurdur (mahfuzdur); gayr'ın kendisi de müstesnanın illa'dan sonra alacağı i'rabı alır."
+  ],
+  "recognise": [
+    "İstisna kelimesini bulun: illa, gayr, siva, hala, ada veya haşa.",
+    "Ondan öncesinde topluluğu arayın. Anılmamışsa nefyi ve illa'yı kapatıp okuyun: kelimenin cümlede olağan bir yeri vardır.",
+    "Topluluk anılmışsa bir nefy, nehy veya istifham arayın. Yoksa: nasb.",
+    "Varsa: topluluğun i'rabı veya nasb."
+  ],
+  "kinds": [
+    {
+      "name": "Muttasıl",
+      "text": "İstisna edilen, topluluktandı."
+    },
+    {
+      "name": "Munkatı'",
+      "text": "Hiçbir zaman topluluktan değildi: “topluluk bana geldi, bir eşek hariç”. Mansubdur; yalnız Temim kabilesi nefyden sonra bedele de cevaz verir."
+    },
+    {
+      "name": "Müferrağ",
+      "text": "Topluluk anılmamıştır, bu yüzden amil illa'dan sonraki kelime için boşta kalır: “Muhammed ancak bir resuldür” (Al-i İmran 3/144)."
+    },
+    {
+      "name": "Hala, ada, haşa ile",
+      "text": "Fiil sayılınca nasb, harf sayılınca cerr yaparlar. Ma hala, ma ada, leyse ve la yekunü'den sonra yalnız nasb vardır."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd hariç kavim kalktı."
+      "text": "Zeyd hariç topluluk kalktı.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu; müstesna minhtir"
+        },
+        {
+          "role": "istisna harfi"
+        },
+        {
+          "role": "müstesna, fetha ile mansub"
+        }
+      ]
     },
     {
-      "text": "Zeyd'den başka kimse kalkmadı (Acurrumiyye)."
+      "text": "Zeyd'den başkası kalkmadı.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "nefy harfi"
+        },
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "istisna harfi, i'raba tesiri yoktur"
+        },
+        {
+          "role": "kame'nin failidir, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "İçlerinden pek azı hariç ondan içtiler.",
+      "source": "Bakara 2/249",
+      "irab": [
+        {
+          "role": "fe atf harfidir; fiil-i mazi, zamme üzere mebni; vav failidir ve müstesna minhtir"
+        },
+        {
+          "role": "cer harfi ve mahallen mecrur zamir; müteallakı fiildir"
+        },
+        {
+          "role": "istisna harfi"
+        },
+        {
+          "role": "müstesna, fetha ile mansub"
+        },
+        {
+          "role": "cer harfi ve mahallen mecrur zamir; ikisi birlikte kalilen'i vasfeder"
+        }
+      ]
+    },
+    {
+      "text": "İçlerinden pek azı hariç onu yapmazlardı: nefyden sonra merfu bir bedel. İbn Amir nasb ile kalilen okur.",
+      "source": "Nisa 4/66"
+    }
+  ],
+  "compare": [
+    {
+      "text": "ma kame ahadün illa Zeydün, “Zeyd'den başka kimse kalkmadı”, cümlesinde Zeyd ma'nada istisna edilmiştir, i'rabda ise ahadün'ün bedelidir: ref'den sonra ref'. Muceb bir cümleden sonra bu imkansızdır: “topluluk”un yerine geçen “Zeyd”, Zeyd'in kalktığını bildirirdi."
+    },
+    {
+      "text": "Gayr aslında bir sıfattır, “-den başka”, ve o zaman mevsufuna uyar. İstisnada ise müstesnanın i'rabını alır: قَامَ الْقَوْمُ غَيْرَ زَيْدٍ (kame'l-kavmü ğayra Zeydin). İlla da “-den başka” ma'nasına gelebilir; “Allah'tan başka ilahlar” (Enbiya 21/22) sözündeki gibi."
     }
   ]
 }

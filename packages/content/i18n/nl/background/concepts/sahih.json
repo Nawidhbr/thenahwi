@@ -2,20 +2,93 @@
   "name": "Het gave werkwoord (sahih)",
   "alsoKnownAs": [
     "sahih",
+    "al-sahih",
+    "fi'l sahih",
     "gaaf werkwoord",
-    "salim"
+    "gave werkwoord",
+    "sterk werkwoord Arabisch",
+    "regelmatig werkwoord Arabisch",
+    "gezond werkwoord Arabisch",
+    "salim",
+    "al-salim"
   ],
-  "definition": "Een werkwoord waarvan de stamletters geen van de zwakke letters bevatten: waw, ya' en alif.",
+  "definition": "Een werkwoord zonder zwakke letter (waw, ya', alif) in de wortel, zoals nasara. In de meeste beginnersboeken ook zonder hamza en zonder dubbele letter.",
+  "facts": {
+    "english": "Geen equivalent (niet: “sterk werkwoord”)",
+    "opposite": "الْمُعْتَلُّ (al-mu'tall), het zwakke werkwoord"
+  },
   "body": [
-    "نَصَرَ، ضَرَبَ، كَتَبَ zijn gaaf. Hun letters blijven in elke vorm zoals ze zijn, dus hun vervoeging volgt de patronen precies.",
-    "Binnen de gave werkwoorden onderscheiden de boeken het volkomen gave (salim: zonder hamza en zonder verdubbelde letter, zoals نَصَرَ), het mahmuz (met een hamza, zoals أَكَلَ) en het muda'af (met de tweede en de derde stamletter gelijk, zoals مَدَّ). De vervoegingsengine van The Nahwi werkt op het salim."
+    "Elk werkwoord wordt op فَعَلَ (fa'ala) gemeten: zijn eerste stamletter heet de fa', de tweede de 'ayn, de derde de lam. In نَصَرَ (nasara), “hij hielp”, zijn dat nun, sad en ra'. Geen ervan is een waw, een ya' of een alif, de zwakke letters die in elkaar veranderen of wegvallen. Dus worden alle drie in elke vorm gehoord: يَنْصُرُ (yansuru), “hij helpt”, اُنْصُرْ (unsur), “help!”, نَاصِرٌ (nasirun), “helpend”.",
+    "Hoeveel de naam omvat, verschilt van boek tot boek. In de Bina', de Maqsud en de Marah al-arwah heeft een gaaf werkwoord geen zwakke letter, geen hamza en geen verdubbelde letter. Dus zijn أَكَلَ (akala), “hij at”, en مَدَّ (madda), “hij rekte uit”, daar niet gaaf. De Shafiya deelt maar in tweeën: wat een zwakke letter heeft, is zwak, en al het andere is gaaf, akala en madda erbij. De 'Izzi noemt het werkwoord dat vrij is van alle drie السَّالِمُ (al-salim). Dus elk salim werkwoord is sahih in de ruime zin van de Shafiya, maar akala is daar sahih en niet salim.",
+    "De Marah al-arwah geeft de reden voor de strenge betekenis. Een hamza kan tot een zwakke letter verzacht worden, en ook een van twee gelijke letters kan er een worden. Zulke werkwoorden houden hun letters niet altijd.",
+    "Alleen de wortel telt. أَكْرَمَ (akrama), “hij eerde”, begint met een hamza, maar die hamza is toegevoegd. Zijn wortel is k-r-m, en het werkwoord is gaaf. Het gave werkwoord is ook de maat voor alle andere. De Maqsud sluit af met deze raad: maak elke vorm zoals je hem van een gaaf werkwoord zou maken, en verander alleen wat een regel je zegt te veranderen."
+  ],
+  "recognise": [
+    "Neem de madi in de vorm van “hij” en laat de toegevoegde letters weg. Wat overblijft, is de wortel.",
+    "Zoek er een waw, een ya' of een alif in. Een alif is daar altijd een veranderde waw of ya', dus qala, “hij zei”, en rama, “hij wierp”, zijn zwak.",
+    "Zoek een hamza, of twee keer dezelfde letter aan het eind. Met een daarvan noemen de meeste beginnersboeken het werkwoord niet meer gaaf.",
+    "Vind je geen van deze, dan is het werkwoord gaaf, en volgen zijn vormen de patronen precies."
+  ],
+  "kinds": [
+    {
+      "name": "Vrij van alle drie (salim)",
+      "text": "Geen zwakke letter, geen hamza, geen verdubbeling. Voor de strenge boeken is dit het enige gave werkwoord."
+    },
+    {
+      "name": "Met een hamza (mahmuz)",
+      "text": "Gaaf in de Shafiya, een eigen klasse in de beginnersboeken."
+    },
+    {
+      "name": "Verdubbeld (muda'af)",
+      "text": "De tweede en de derde stamletter zijn gelijk. Gaaf in de Shafiya, een eigen klasse in de beginnersboeken."
+    }
   ],
   "examples": [
     {
-      "text": "kataba yaktubu: gaaf; elke letter blijft."
+      "text": "kataba yaktubu, “schrijven”: elke stamletter blijft.",
+      "irab": [
+        {
+          "role": "madi, wortel k-t-b, maat fa'ala: de kaf is de fa', de ta' de 'ayn, de ba' de lam"
+        },
+        {
+          "role": "mudari', maat yaf'ulu: de ya' is een voorvoegsel, en de drie stamletters volgen onveranderd"
+        }
+      ]
     },
     {
-      "text": "akala, hij at: gaaf, met een hamza (mahmuz)."
+      "text": "akala, “hij at”: gaaf voor de Shafiya, een werkwoord met hamza (mahmuz) voor de beginnersboeken."
+    },
+    {
+      "text": "akrama, “hij eerde”: gaaf, hoewel het met een hamza begint.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "madi, wortel k-r-m, maat af'ala: de hamza hoort bij het patroon, niet bij de wortel"
+        }
+      ]
+    },
+    {
+      "text": "Hebben Wij je borst niet voor je geopend?",
+      "source": "al-Sharh 94:1",
+      "irab": [
+        {
+          "role": "de hamza stelt een vraag; lam ontkent en zet het werkwoord in jazm"
+        },
+        {
+          "role": "mudari' in jazm met de sukun; wortel sh-r-h, maat naf'al, alle drie de letters op hun plaats; zijn fa'il is verborgen: “Wij”"
+        },
+        {
+          "role": "partikel van de jarr en zijn voornaamwoord, op de plaats van de jarr; verbonden met het werkwoord"
+        },
+        {
+          "role": "maf'ul bihi, in nasb met de fatha; de kaf is mudaf ilayhi, op de plaats van de jarr"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Het gave werkwoord houdt zijn letters: نَصَرْتُ (nasartu), “ik hielp”, heeft ze alle drie nog. Het zwakke werkwoord kan er een verliezen: قُلْتُ (qultu), “ik zei”, heeft alleen de qaf en de lam van q-w-l. In de nahw kijken de twee woorden alleen naar de laatste letter, omdat de uitgangen daar staan. Dus is يَقُومُ (yaqumu), “hij staat op”, zwak in de sarf en geldt het in de nahw als gaaf (de Kafiya)."
     }
   ]
 }

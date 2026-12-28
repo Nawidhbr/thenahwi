@@ -2,15 +2,94 @@
   "name": "De afleiding (ishtiqaq)",
   "alsoKnownAs": [
     "ishtiqaq",
-    "afleiding"
+    "al-ishtiqaq",
+    "afleiding",
+    "woordafleiding Arabisch",
+    "etymologie",
+    "mushtaqq",
+    "kleine afleiding",
+    "ishtiqaq saghir",
+    "ishtiqaq kabir",
+    "ishtiqaq akbar"
   ],
-  "definition": "Het ene woord uit het andere nemen, met dezelfde stamletters en een verwante betekenis: het werkwoord, de deelwoorden en de andere afgeleide naamwoorden uit één wortel.",
+  "definition": "Een woord uit een ander nemen dat zijn letters en betekenis deelt: uit darb, “het slaan”, komen daraba, “hij sloeg”, en madrub, “geslagen”.",
+  "facts": {
+    "english": "Afleiding",
+    "asks": "Waaruit is dit woord genomen?",
+    "opposite": "Jamid (star), het niet-afgeleide woord"
+  },
   "body": [
-    "Uit de wortel d-r-b komen daraba, yadribu, darib (iemand die slaat), madrub (geslagen) en de andere afgeleide vormen. Wat de oorsprong van de afleiding is, was een bekende kwestie tussen de scholen: de Basrische grammatici zeiden de masdar, omdat die de kale gebeurtenis noemt; de Kufiërs zeiden het werkwoord in de madi, omdat de masdar het werkwoord volgt in het gaaf of zwak zijn. Ibn Jinni voegde er een “grotere afleiding” aan toe (al-ishtiqaq al-akbar): de betekenis die alle volgordes van dezelfde drie letters delen."
+    "ضَرَبَ (daraba), “hij sloeg”, يَضْرِبُ (yadribu), “hij slaat”, ضَارِبٌ (daribun), “iemand die slaat”, مَضْرُوبٌ (madrubun), “iemand die geslagen wordt”: alle hebben d, r en b in dezelfde volgorde, en het slaan zit in alle. De Marah al-arwah zegt dat dit ishtiqaq is: vinden dat twee woorden in bewoording en in betekenis overeenstemmen. Een woord dat uit een ander genomen is, heet mushtaqq, “afgeleid”.",
+    "Welk woord is de bron? De Basrische grammatici zeggen de masdar: الضَّرْبُ (al-darbu), “het slaan”. Hij noemt alleen de handeling. Het werkwoord voegt er een tijd aan toe, en wat enkel is, komt voor wat meer is. De naam masdar zelf betekent “bron”. De Kufiërs zeggen het werkwoord. Waar een werkwoord zijn zwakke letter verandert, zo redeneren ze, verandert zijn masdar mee, zoals in قَامَ قِيَامًا (qama qiyaman), “hij stond op, het opstaan”, dus volgt de masdar het werkwoord. Ibn Malik kiest de Basrische opvatting, en de Marah al-arwah verdedigt haar.",
+    "De afleiding is ook een hulpmiddel. Ze is het eerste bewijs dat een letter in een woord is toegevoegd. عَنْسَلٌ ('ansalun), “een snelle kameelmerrie”, hoort bij 'asalan, “het lopen van een wolf”. Daarin zit geen nun, dus is de nun van 'ansal geen stamletter. De letters alleen bewijzen niets; de betekenissen moeten overeenkomen."
+  ],
+  "recognise": [
+    "Vergelijk de stamletters: zijn het dezelfde, en in dezelfde volgorde?",
+    "Vergelijk de betekenissen. Wat de wortel betekent, moet in beide woorden zitten.",
+    "Kijk wat het afgeleide woord toevoegt: een tijd in het werkwoord, wie het doet in het actief deelwoord, wie het ondergaat in het passief deelwoord.",
+    "Het woord dat alleen de handeling noemt, zonder tijd en zonder doener, is volgens de Basrische grammatici de bron."
+  ],
+  "kinds": [
+    {
+      "name": "De kleine",
+      "text": "Dezelfde letters in dezelfde volgorde. Dit bedoelt de sarf als ze van afleiding spreekt."
+    },
+    {
+      "name": "De grote",
+      "text": "Dezelfde letters in een andere volgorde: jabadha, “hij trok”, uit jadhb, “het trekken”."
+    },
+    {
+      "name": "De grootste",
+      "text": "Letters die op bijna dezelfde plaats in de mond gevormd worden: na'aqa, “hij schreeuwde”, uit nahq, “het balken”. De 'ayn en de ha' zijn beide van de keel."
+    }
   ],
   "examples": [
     {
-      "text": "daraba, yadribu, darib, madrub: één wortel, één betekenis, verschillende vormen."
+      "text": "Eén wortel, d-r-b, in vier woorden.",
+      "source": "de Shafiya",
+      "irab": [
+        {
+          "role": "madi, fa'ala: het slaan en een voorbije tijd"
+        },
+        {
+          "role": "mudari', yaf'ilu: het slaan, nu of later"
+        },
+        {
+          "role": "actief deelwoord, fa'il: wie het doet"
+        },
+        {
+          "role": "passief deelwoord, maf'ul: wie het ondergaat"
+        }
+      ]
+    },
+    {
+      "text": "Ik sloeg, een slaan.",
+      "source": "de Marah al-arwah",
+      "irab": [
+        {
+          "role": "madi van d-r-b, mabni op de sukun; de ta' is zijn fa'il"
+        },
+        {
+          "role": "de masdar van dezelfde wortel; maf'ul mutlaq, in nasb met de fatha: hij benadrukt het werkwoord"
+        }
+      ]
+    },
+    {
+      "text": "Bij hen die zich in rijen opstellen.",
+      "source": "al-Saffat 37:1",
+      "irab": [
+        {
+          "role": "de waw van de eed; actief deelwoord van s-f-f in het gave vrouwelijk meervoud, in jarr met de kasra"
+        },
+        {
+          "role": "de masdar van dezelfde wortel; maf'ul mutlaq, in nasb met de fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Ishtiqaq is het nemen van het ene woord uit het andere. Mushtaqq is het woord dat genomen is, zoals ضَارِبٌ (daribun), “iemand die slaat”. Een woord dat niet uit een handeling genomen is, zoals رَجُلٌ (rajulun), “een man”, is jamid."
     }
   ]
 }

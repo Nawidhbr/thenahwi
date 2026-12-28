@@ -4,22 +4,105 @@
     "te'kid",
     "tekid",
     "tevkid",
-    "nefs",
-    "ayn",
-    "küll",
-    "ecma'"
+    "te'kit",
+    "müekked",
+    "te'kid-i ma'nevi",
+    "te'kid-i lafzi",
+    "nefs ayn küll ecma'",
+    "Arapçada pekiştirme"
   ],
-  "definition": "Kendinden önceki kelimeyi belli kelimelerle (nefs, ayn, küll, ecma') pekiştiren ve ona i'rabda ve ma'rifelikte uyan tabi'.",
+  "definition": "Bir başkasından sonra aynı i'rabla gelip onun hakkındaki şüpheyi gideren kelime: kame Zeydün nefsühü, “Zeyd'in kendisi kalktı”.",
+  "facts": {
+    "english": "Pekiştirme",
+    "state": "Pekiştirdiği kelimenin i'rabı",
+    "asks": "Gerçekten o mu? Gerçekten hepsi mi?"
+  },
   "body": [
-    "Kame Zeydün nefsühü: Zeyd'in kendisi kalktı, onun gönderdiği biri değil. Ra'eytü'l-kavme küllehüm: kavmi, hepsini gördüm, yalnız bazılarını değil.",
-    "Acurrumiyye ‘ma'nevi’ çeşidi bu kelimelerle öğretir (en-nefs, el-ayn, küll, ecma' ve onu izleyen ekta', ebta', ebsa'); kelimenin kendisini tekrarlamak ‘lafzi’ çeşittir ve daha uzun kitaplarda öğretilir."
+    "Biri “Emir geldi” der. Kendisi mi geldi, yoksa bir elçi veya mektup mu gönderdi? نَفْسُهُ (nefsühü), “kendisi” ile bu şüphe kalkar: جَاءَ الْأَمِيرُ نَفْسُهُ (ca'e'l-emiru nefsühü). Biri “Kavmi gördüm” der. Hepsini mi, yoksa çoğunu mu? كُلَّهُمْ (küllehüm), “hepsini” kimseyi dışarıda bırakmaz. Bunu yapan kelime te'kiddir, ona tevkid de denir; pekiştirdiği kelime müekkeddir.",
+    "O bir tabi'dir: yeni bir şey eklemez ve kendinden önceki kelimenin i'rabını alır. Kame Zeydün nefsühü cümlesinde merfu, raeytü'l-kavme küllehüm cümlesinde mansubdur.",
+    "Ma'nevi te'kid belli birkaç kelimeyi kullanır. Nefs, ayn, küll, kila ve kilta, pekiştirdikleri kelimeye dönen ve ona uyan bir zamire muhtaçtır: nefsühü, nefsüha, küllühüm. Ecme' çoğunlukla küll'den sonra gelir ve zamiri yoktur. Küll ve ecme' yalnız parçaları olan veya kısım kısım ele alınabilen şey için söylenir: “Zeyd'in hepsi geldi” denmez, ama “köleyi, hepsini satın aldım” doğrudur; çünkü bir hisse satın alınabilir.",
+    "Bu zamirden dolayı te'kid kelimeleri ma'rifedir. Bu yüzden Basralılar onları nekre bir isimden sonra men eder; Kufeliler ve İbn Malik, “bütün bir ay” sözünde olduğu gibi, bir şey bildirdiği yerde buna izin verir. Nefs veya ayn muttasıl merfu bir zamiri pekiştiriyorsa önce munfasıl bir zamir gelir: ضَرَبْتَ أَنْتَ نَفْسُكَ (darabte ente nefsüke), “sen, sen kendin vurdun”."
+  ],
+  "recognise": [
+    "Bir isimden veya zamirden sonra belli kelimelerden birini (nefs, ayn, küll, kila, kilta, ecme') veya iki kez söylenmiş aynı kelimeyi arayın.",
+    "Zamire bakın: kendinden önceki kelimeye dönmelidir.",
+    "İ'rabı karşılaştırın: önceki kelimenin i'rabıdır.",
+    "Onu çıkarın. Cümle tam kalır ve aynı şeyi söyler, yalnız daha az kuvvetle."
+  ],
+  "kinds": [
+    {
+      "name": "Kendisi",
+      "text": "Başkası değil. Tesniye veya cem' ile cem' sigasını alırlar: enfüsühüm, “kendileri”."
+    },
+    {
+      "name": "İkisi de",
+      "text": "Kila iki müzekker, kilta iki müennes içindir: “iki Zeyd, ikisi de geldi”."
+    },
+    {
+      "name": "Hepsi",
+      "text": "Hiç kimse dışarıda kalmaz. Ekte', ebte' ve ebsa' yalnız ecme' kelimesini kuvvetlendirir ve ondan sonra gelir."
+    },
+    {
+      "name": "Yeniden söylemek",
+      "text": "Lafzi te'kid: kelimenin kendisi tekrarlanır. Bu bir isim, fiil, harf veya bütün bir cümle olabilir."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd'in kendisi kalktı."
+      "text": "Zeyd'in kendisi kalktı.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "Zeyd'in te'kididir, zamme ile merfu; ona dönen zamire muzaftır"
+        }
+      ]
     },
     {
-      "text": "Kavmi, hepsini gördüm (Acurrumiyye)."
+      "text": "Kavmi, hepsini gördüm.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te failidir"
+        },
+        {
+          "role": "mef'ulün bihtir, fetha ile mansub"
+        },
+        {
+          "role": "el-kavm'ın te'kididir, fetha ile mansub; hüm zamirine muzaftır"
+        }
+      ]
+    },
+    {
+      "text": "Meleklerin hepsi, topluca secde etti.",
+      "source": "Hicr 15/30",
+      "irab": [
+        {
+          "role": "fe atf harfidir; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "te'kiddir, zamme ile merfu; hüm zamirine muzaftır"
+        },
+        {
+          "role": "ikinci te'kiddir, vav ile merfu; zamiri yoktur"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Na't ismi hakkında yeni bir şey bildirir, “akıllı Zeyd”; te'kid ise yalnız söyleneni sağlama bağlar, “Zeyd'in kendisi”. Na'tlar ‘ve’ ile birbirine atf edilebilir, te'kid kelimeleri edilemez: küllühüm ve ecme'une denmez."
+    },
+    {
+      "text": "O, fiilin sonundaki bir nundur, başlı başına bir kelime değildir. Bir ayette ikisi de vardır: لَأُغْوِيَنَّهُمْ أَجْمَعِينَ (le-uğviyennehüm ecme'ine), “onların hepsini mutlaka azdıracağım” (Sad 38/82). Şeddeli nun fiili, ecme'ine ise “onları” pekiştirir."
     }
   ]
 }

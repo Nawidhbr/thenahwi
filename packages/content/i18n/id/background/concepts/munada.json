@@ -2,21 +2,118 @@
   "name": "Munada",
   "alsoKnownAs": [
     "munada",
+    "nida",
     "nida'",
-    "ya",
-    "panggilan"
+    "huruf nida",
+    "huruf nida'",
+    "munada mufrad",
+    "munada mudhaf",
+    "nakirah maqsudah",
+    "nakirah ghairu maqsudah",
+    "contoh munada",
+    "ya nida",
+    "kata panggilan bahasa arab"
   ],
-  "definition": "Isim yang dipanggil dengan ya atau saudara-saudaranya: ada lima macam, dua mabni atas dhammah dan tiga manshub.",
+  "definition": "Isim yang dipanggil dengan ya, “wahai”: ya Zaidu, “wahai Zaid!”, mabni atas dhammah, atau ya 'Abdallahi, “wahai 'Abdullah!”, manshub.",
+  "facts": {
+    "english": "Kata sapaan (vokatif)",
+    "state": "Mabni atas tanda rafa'nya, atau nashab",
+    "asks": "Siapa yang dipanggil?"
+  },
   "body": [
-    "Mufrad 'alam (ya Zaidu) dan nakirah maqshudah, yaitu isim nakirah yang memaksudkan orang tertentu (ya rajulu, “wahai laki-laki” kepada seorang laki-laki di hadapan Anda), mabni atas dhammah tanpa tanwin.",
-    "Nakirah ghairu maqshudah, yang tidak memaksudkan orang tertentu, mudhaf (ya 'Abdallahi), dan syabih bil-mudhaf itu manshub."
+    "Dalam يَا زَيْدُ (ya Zaidu), “wahai Zaid!”, ya melakukan tugas sebuah fi'il, أَدْعُو (ad'u), “aku memanggil”, yang tidak pernah diucapkan bersamanya. Maka yang dipanggil itu pada asalnya adalah maf'ul bih. Tempatnya nashab, bahkan di mana orang mendengar dhammah.",
+    "Dhammah itu milik isim yang sekaligus mufrad dan ma'rifah. “Mufrad” di sini berarti: tanpa kata sesudahnya yang menyempurnakannya. Mutsanna dan jamak ketika itu juga mufrad. “Ma'rifah” adalah isim 'alam, atau isim yang dijadikan ma'rifah oleh panggilan itu sendiri: يَا رَجُلُ (ya rajulu), diucapkan kepada satu laki-laki di hadapan Anda. Isim seperti itu mabni, tanpa tanwin, atas tanda yang dimilikinya ketika rafa': dhammah, alif pada يَا زَيْدَانِ (ya Zaidani), “wahai dua Zaid”, atau wawu pada يَا زَيْدُونَ (ya Zaiduna), “wahai para Zaid”.",
+    "Semua yang lain manshub: mudhaf (isim pertama dalam idhafah), isim yang menyerupai mudhaf, dan isim nakirah yang tidak menunjuk kepada seseorang tertentu. Orang buta yang memanggil siapa saja berkata يَا رَجُلًا خُذْ بِيَدِي (ya rajulan khudz bi-yadi), “wahai seorang laki-laki, peganglah tanganku!”.",
+    "Ya tidak berada langsung di depan al. Ada penghubung di antara keduanya: يَا أَيُّهَا الرَّجُلُ (ya ayyuhar-rajulu), “wahai laki-laki!”. Hanya nama Allah yang dipanggil tanpanya: يَا اللَّهُ (ya Allahu). Ya itu sendiri boleh dibuang: يُوسُفُ أَعْرِضْ عَنْ هَذَا (Yusufu a'ridh 'an hadza), “Yusuf, berpalinglah dari ini” (Yusuf 12:29)."
+  ],
+  "recognise": [
+    "Carilah ya, atau saudaranya: aya, haya, ai, atau hamzah untuk yang dekat.",
+    "Apakah ya tidak ada? Nama dengan dhammah dan tanpa tanwin, yang diikuti perintah, kebanyakan adalah panggilan.",
+    "Lihatlah apakah isim itu disempurnakan oleh kata berikutnya. Jika ya, nashablah yang diharapkan.",
+    "Jika ia berdiri sendiri, tanyakan apakah seseorang yang tertentu dimaksud. Jika ya, dhammah tanpa tanwin; jika tidak, nashab dengan tanwin."
+  ],
+  "kinds": [
+    {
+      "name": "Mufrad 'alam",
+      "text": "Mabni atas dhammah, atau atas alif atau wawu."
+    },
+    {
+      "name": "Nakirah maqshudah",
+      "text": "Isim umum untuk satu orang di hadapan Anda: mabni atas dhammah."
+    },
+    {
+      "name": "Nakirah ghairu maqshudah",
+      "text": "Siapa saja: manshub, dengan tanwin."
+    },
+    {
+      "name": "Mudhaf",
+      "text": "Isim pertama dalam idhafah: manshub."
+    },
+    {
+      "name": "Syabih bil-mudhaf",
+      "text": "Isim yang beramal pada kata sesudahnya: “wahai orang yang mendaki gunung!”. Manshub."
+    }
   ],
   "examples": [
     {
-      "text": "Wahai Zaid!"
+      "text": "Wahai Zaid!",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "huruf nida', menggantikan “aku memanggil”"
+        },
+        {
+          "role": "munada, mabni atas dhammah, pada tempat nashab"
+        }
+      ]
     },
     {
-      "text": "Wahai laki-laki! (Jurumiyah)"
+      "text": "Wahai laki-laki! Diucapkan kepada satu laki-laki yang dimaksud.",
+      "source": "al-Ajurrumiyyah"
+    },
+    {
+      "text": "Wahai 'Abdullah!",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "huruf nida'"
+        },
+        {
+          "role": "munada, manshub dengan fathah; ia mudhaf"
+        },
+        {
+          "role": "mudhaf ilaih, majrur dengan kasrah"
+        }
+      ]
+    },
+    {
+      "text": "Wahai manusia, sembahlah Tuhan kalian.",
+      "source": "al-Baqarah 2:21",
+      "irab": [
+        {
+          "role": "huruf nida'"
+        },
+        {
+          "role": "ayyu adalah munada, mabni atas dhammah, pada tempat nashab; ha adalah ha tanbih"
+        },
+        {
+          "role": "na'at bagi ayyu, marfu' dengan dhammah"
+        },
+        {
+          "role": "fi'il amar, mabni atas dibuangnya nun; wawu adalah fa'ilnya"
+        },
+        {
+          "role": "maf'ul bih, manshub dengan fathah; -kum adalah mudhaf ilaihnya"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Keduanya bisa memakai ayyuha. Munada memanggil orang lain dan boleh didahului ya. Isim ikhtishash tidak memanggil siapa pun: sesudah “aku” atau “kami” ia menerangkan siapa yang berbicara, dan ya tidak pernah datang sebelumnya."
+    },
+    {
+      "text": "Panggilan biasa meminta seseorang menghadap kepada Anda. Seruan minta tolong meletakkan lam sebelum nama itu, ya la-Zaidin, dan ratapan memakai wa (وَا), wa Zaidah, “aduhai Zaid!”."
     }
   ]
 }

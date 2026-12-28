@@ -2,20 +2,120 @@
   "name": "Haber",
   "alsoKnownAs": [
     "haber",
+    "haber nedir arapça",
     "mübtedanın haberi",
-    "haber-i müfred"
+    "mübteda haber",
+    "isim cümlesinin yüklemi",
+    "arapça yüklem",
+    "haber-i müfred",
+    "cümle olan haber",
+    "şibh-i cümle haber",
+    "rabıt",
+    "aid zamiri"
   ],
-  "definition": "Mübteda hakkında söylenen ve cümle-i ismiyyenin ma'nasını tamamlayan şey. Merfudur.",
+  "definition": "Cümle-i ismiyyenin mübteda hakkında söylediği şey: Zeydün kaimün'de “ayaktadır”. Merfudur ve ma'nayı tamamlar.",
+  "facts": {
+    "english": "İsim cümlesinin yüklemi",
+    "state": "Ref'",
+    "asks": "Ona ne olmuş? O nedir?",
+    "plural": "أَخْبَارٌ (ahbar)",
+    "opposite": "mübteda, hakkında söylenen"
+  },
   "body": [
-    "زَيْدٌ قَائِمٌ cümlesinde kaimün haberdir: Zeyd'in ne olduğunu bildirir. Haber tek bir kelime, bir cümle (زَيْدٌ قَامَ أَبُوهُ, Zeyd'in babası kalktı) veya bir şibh-i cümle (زَيْدٌ فِي الدَّارِ, Zeyd evdedir) olabilir.",
-    "Tek kelimelik haber çoğunlukla nekredir ve sayıda ve cinsiyette mübtedaya uyar: الطَّالِبَانِ مُجْتَهِدَانِ (iki talebe çalışkandır)."
+    "زَيْدٌ قَائِمٌ (Zeydün kaimün), “Zeyd ayaktadır”, cümlesinde Zeyd'i, yani mübtedayı anar, sonra yeni olanı bildirirsiniz: ayaktadır. Kaimün haberdir. Mübteda gibi o da merfudur, zamme ile biter. Elfiyye ona “ma'nayı tamamlayan parça” der: o eksik oldukça dinleyen bekler.",
+    "Tek kelimelik haber kural olarak mübtedasına sayıda ve müzekkerlik müenneslikte uyar: الزَّيْدَانِ قَائِمَانِ (ez-Zeydani kaimani), “iki Zeyd ayaktadır”. Kural olarak nekredir, çünkü bildirdiğiniz şey yenidir. Ma'rife de olabilir: اللَّهُ رَبُّنَا (Allahü rabbüna), “Allah Rabbimizdir”.",
+    "Bütün bir cümle haber olabilir; o zaman kural olarak onu mübtedaya bağlayan bir bağ gerekir. زَيْدٌ قَامَ أَبُوهُ (Zeydün kame ebuhü), “Zeyd'in babası kalktı”, cümlesinde bağ -hü, “onun”, zamiridir. Onu kaldırın, cümle Zeyd hakkında bir şey söylemez olur. Bağ (rabıt) çoğunlukla zamirdir. Geriye işaret eden bir kelime de olabilir; “takva elbisesi, işte o daha hayırlıdır” (A'raf 7/26) ayetindeki “o” gibi.",
+    "Haberin yeri mübtedadan sonradır. Hiçbir şeyin karışmadığı yerde önce gelebilir; أَيْنَ زَيْدٌ (eyne Zeydün), “Zeyd nerede?”, cümlesindeki gibi soru kelimesi olduğunda ise önce gelmesi vaciptir. Bir mübtedanın birkaç haberi olabilir: “Zeyd alimdir, faziletlidir, akıllıdır”. Levla'dan, “olmasaydı”, sonra haber söylenmez."
+  ],
+  "recognise": [
+    "Mübtedayı, cümlenin hakkında olduğu ismi bulun ve “ona ne olmuş?” diye sorun. Cevap haberdir.",
+    "Cevap tek kelimeyse merfu olduğuna ve mübtedaya sayıda ve müzekkerlik müenneslikte uyduğuna bakın.",
+    "Arkasından bir fiil veya kendi haberi olan ikinci bir isim geliyorsa o cümlenin tamamını haber alın ve geriye dönen zamiri arayın.",
+    "Arkasından yalnız “evde” veya “yanında” gibi bir şibh-i cümle geliyorsa “-dır”ı takdir edin: şibh-i cümle haberin yerini tutar."
+  ],
+  "kinds": [
+    {
+      "name": "Tek kelime (müfred haber)",
+      "text": "“Müfred” burada cümle de şibh-i cümle de olmayan demektir. Tesniye ve cem' de müfred haberdir."
+    },
+    {
+      "name": "Cümle-i fi'liyye",
+      "text": "Fiil ve onun faili. Hepsi birden ref' mahallindedir."
+    },
+    {
+      "name": "Cümle-i ismiyye",
+      "text": "Kendi haberi olan ikinci bir mübteda: “Zeyd'in babası ayaktadır”."
+    },
+    {
+      "name": "Cer harfi ve mecruru",
+      "text": "Söylenmeyen bir kelimeye bağlıdır. Çoğu bir fiil takdir eder: istakarra, “yerleşti”; başkaları bir isim: müstakırrun."
+    },
+    {
+      "name": "Zarf",
+      "text": "Aynı söylenmeyen kelimeye bağlıdır. Zarf-ı zaman bir kişi hakkında söylenmez: “Zeyd bugündür” değil, “savaş bugündür”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dinleyen mübtedayı bilir, haber ise yeni bilgidir. Öyleyse ma'rife isim mübteda, nekre olan haberdir. İkisi de ma'rife ise bunu yalnız sıra bildirir: زَيْدٌ أَخُوكَ (Zeydün ahuke), “Zeyd senin kardeşindir” demektir."
+    },
+    {
+      "text": "Sıfat, ismine ma'rifelikte ve nekrelikte de uyar, onunla cümle tamamlanmaz. زَيْدٌ الْقَائِمُ (Zeydün el-kaimü), “ayakta olan Zeyd”, sözünde haberi yine de bekliyor olabilirsiniz. زَيْدٌ قَائِمٌ (Zeydün kaimün) cümlesinde ise ikinci kelime bir özel isimden sonra nekredir, öyleyse haberdir."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd evdedir: haber olarak bir şibh-i cümle."
+      "text": "Zeyd evdedir.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "cer harfi ve mecruru, kesre ile mecrur; söylenmeyen “yerleşti”ye müteallik: haber"
+        }
+      ]
     },
     {
-      "text": "İki talebe çalışkandır: haber sayıda uyar."
+      "text": "İki talebe çalışkandır.",
+      "irab": [
+        {
+          "role": "mübteda, tesniye olduğu için elif ile merfu"
+        },
+        {
+          "role": "haber, elif ile merfu; mübtedası gibi tesniye"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd'in babası kalktı.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, vav ile merfu; he zamiri muzafun ileyhtir ve Zeyd'e döner. “Babası kalktı” cümlesi haberdir, mahallen merfu"
+        }
+      ]
+    },
+    {
+      "text": "Kervan sizden daha aşağıdaydı.",
+      "source": "Enfal 8/42",
+      "irab": [
+        {
+          "role": "vav atf harfi; er-rakbü mübtedadır, zamme ile merfu"
+        },
+        {
+          "role": "zarf-ı mekan, fetha ile mansub; söylenmeyen “yerleşti”ye müteallik: haber"
+        },
+        {
+          "role": "cer harfi ve zamir, mahallen mecrur; esfele'ye müteallik"
+        }
+      ]
     }
   ]
 }

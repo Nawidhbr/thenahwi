@@ -2,24 +2,94 @@
   "name": "Zharaf (maf'ul fih)",
   "alsoKnownAs": [
     "zharaf",
+    "dharaf",
+    "dzaraf",
+    "zharf",
+    "dhorof",
+    "dhorof zaman",
+    "dhorof makan",
     "zharaf zaman",
     "zharaf makan",
     "maf'ul fih",
-    "zarf",
-    "keterangan waktu",
-    "keterangan tempat"
+    "maful fih",
+    "keterangan waktu dan tempat bahasa arab"
   ],
-  "definition": "Isim zaman atau isim makan yang manshub, dengan mengira-ngirakan makna “fi”: al-yauma, hari ini; amama, di depan.",
+  "definition": "Isim waktu atau tempat yang manshub dengan makna “pada” atau “di”: shumtu yaumal-jumu'ati, “aku telah berpuasa pada hari Jumat”.",
+  "facts": {
+    "english": "Keterangan waktu dan keterangan tempat",
+    "state": "Nashab, selama “di” tidak diucapkan",
+    "asks": "Kapan? Di mana?",
+    "plural": "ظُرُوفٌ (zhuruf)"
+  },
   "body": [
-    "Jurumiyah mendefinisikan zharaf zaman sebagai isim zaman yang manshub “dengan mengira-ngirakan fi”: shumtul-yauma berarti aku telah berpuasa pada (fi) hari itu. Daftarnya: al-yauma, al-lailata, ghudwatan, bukratan, saharan, ghadan … dan untuk tempat amama, khalfa, quddama, wara'a, fauqa, tahta, 'inda, ma'a …",
-    "Jika fi diucapkan, isim itu bukan lagi zharaf, tetapi jar sesudah huruf itu."
+    "Dalam صُمْتُ يَوْمَ الْجُمُعَةِ (shumtu yaumal-jumu'ati), “aku telah berpuasa pada hari Jumat”, kata untuk “hari” itu manshub. Ia mengandung makna فِي (fi), “pada, di”, tetapi fi tidak diucapkan. Isim seperti ini adalah zharaf, “wadah”: perbuatan itu berada di dalamnya seperti air di dalam tempayan. Sebagai salah satu dari lima maf'ul, namanya maf'ul fih, “yang di dalamnya perbuatan dilakukan”.",
+    "Jika fi diucapkan, isim itu menjadi majrur, yang oleh Jurumiyah disebut khafadh: جَلَسْتُ فِي الْمَسْجِدِ (jalastu fil-masjidi), “aku telah duduk di masjid”. Dan jika tidak ada yang dilakukan pada waktu itu, ia bukan zharaf. Dalam يَوْمُ الْجُمُعَةِ يَوْمٌ طَيِّبٌ (yaumul-jumu'ati yaumun thayyibun), “hari Jumat adalah hari yang baik”, hari itulah yang dibicarakan: mubtada', marfu'.",
+    "Setiap isim zaman dapat menjadi zharaf. Dari isim-isim tempat hanya yang mubham yang dapat, yaitu yang tidak mempunyai batas sendiri: enam arah, seperti “belakang” dan “atas”, kata-kata seperti عِنْدَ ('inda), “di sisi”, ukuran seperti satu mil, dan isim makan dari akar kata fi'ilnya sendiri. Rumah mempunyai dinding, maka orang berkata jalastu fid-dari. Al-Kafiyah mengecualikan دَخَلْتُ الدَّارَ (dakhaltud-dara), “aku telah memasuki rumah itu”; Ibnu Malik tidak menamakannya zharaf.",
+    "'Amilnya adalah apa yang terjadi di dalamnya, kebanyakan fi'il. Dalam زَيْدٌ عِنْدَكَ (Zaidun 'indaka), “Zaid ada di sisimu”, di mana zharaf itu menjadi khabar, orang mengira-ngirakan kata seperti “menetap”. Mashdar boleh menggantikan waktu: خَرَجْتُ طُلُوعَ الشَّمْسِ (kharajtu thulu'asy-syamsi), “aku telah keluar pada waktu matahari terbit”."
+  ],
+  "recognise": [
+    "Carilah isim waktu atau tempat yang manshub, atau kata yang mabni seperti huna, “di sini”.",
+    "Tanyakan “kapan?” atau “di mana?” kepada fi'ilnya.",
+    "Letakkan “di” atau “pada” di depannya. Jika maknanya tetap, dan fi tidak diucapkan, ia zharaf.",
+    "Pastikan bahwa waktu atau tempat itu bukan yang dibicarakan, dan bukan pula yang dikenai perbuatan."
+  ],
+  "kinds": [
+    {
+      "name": "Zharaf zaman",
+      "text": "Mubham, seperti “beberapa waktu”, atau dengan batas tertentu, seperti “sebulan”: keduanya manshub."
+    },
+    {
+      "name": "Zharaf makan",
+      "text": "Hanya tempat yang mubham: “aku telah duduk di belakangmu”."
+    },
+    {
+      "name": "Zharaf mutasharrif",
+      "text": "Kata yang juga dipakai sebagai mubtada', fa'il, dan sebagainya, seperti “hari”."
+    },
+    {
+      "name": "Zharaf ghairu mutasharrif",
+      "text": "Kata yang hanya menjadi zharaf, atau majrur sesudah huruf seperti min: “dari sisi Allah”."
+    }
   ],
   "examples": [
     {
-      "text": "hari ini (zharaf zaman)"
+      "text": "Aku telah duduk hari ini.",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas sukun; ta' adalah fa'ilnya"
+        },
+        {
+          "role": "zharaf zaman, manshub dengan fathah; muta'alliq dengan jalastu"
+        }
+      ]
     },
     {
-      "text": "di depan (zharaf makan)"
+      "text": "Aku telah duduk di depan syaikh itu.",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas sukun; ta' adalah fa'ilnya"
+        },
+        {
+          "role": "zharaf makan, manshub dengan fathah; muta'alliq dengan jalastu; ia mudhaf"
+        },
+        {
+          "role": "mudhaf ilaih, majrur dengan kasrah"
+        }
+      ]
+    },
+    {
+      "text": "Kami dahulu duduk di beberapa tempat di sana untuk mendengarkan: isim makan itu mempunyai akar kata fi'ilnya.",
+      "source": "al-Jinn 72:9"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dalam صُمْتُ يَوْمَ الْجُمُعَةِ (shumtu yaumal-jumu'ati), “aku telah berpuasa pada hari Jumat”, hari itu adalah waktu aku berpuasa: zharaf. Dalam شَهِدْتُ يَوْمَ الْجُمُعَةِ (syahidtu yaumal-jumu'ati), “aku telah menyaksikan hari Jumat”, hari itu sendirilah yang aku saksikan: maf'ul bih. Cobalah “pada”: hanya yang pertama yang menerimanya."
+    },
+    {
+      "text": "Isim zaman dan isim makan adalah bentuk dalam ilmu sharaf: isim yang dibuat menurut suatu wazan, seperti majlis, “tempat duduk”. Zharaf adalah kedudukan dalam jumlah. Isim seperti itu menjadi zharaf hanya di samping fi'il dari akar katanya sendiri: جَلَسْتُ مَجْلِسَ زَيْدٍ (jalastu majlisa Zaidin), “aku telah duduk di tempat duduk Zaid”."
     }
   ]
 }

@@ -3,28 +3,85 @@
   "transliteration": "'alâ al-asahh",
   "alsoKnownAs": [
     "asahh",
+    "al-asahh",
+    "'ala al-asahh",
     "al-sahih",
-    "al-sahîh",
     "rajih",
     "râjih",
     "marjuh",
     "mukhtar",
-    "mukhtâr",
     "qila",
-    "qîla",
-    "avis le plus correct"
+    "avis le plus correct",
+    "avis le plus juste",
+    "avis prépondérant en grammaire"
   ],
-  "definition": "Une formule de préférence : de deux avis ou plus, chacun ayant quelque appui, l'auteur prend celui qu'il tient pour le plus correct.",
+  "definition": "« Selon l'avis le plus correct » : les grammairiens diffèrent, et voici l'avis que l'auteur préfère. Il y en a donc un autre à connaître.",
+  "facts": {
+    "english": "« Selon l'avis le plus correct », « le plus juste »"
+  },
   "body": [
-    "Les manuels pèsent les avis avec un ensemble fixe de termes. Al-asahh, « le plus correct », préfère un avis valable à un autre ; al-sahîh, « le correct », oppose un avis à un autre que l'auteur tient pour non valable ; al-râjih et al-marjûh sont le plus solide et le moins solide ; al-mukhtâr est le choix propre de l'auteur. « Il a été dit » (qîla) devant un avis le marque d'ordinaire comme moins solide, et « il a prétendu » (za'ama) comme un avis que l'auteur rejette.",
-    "Le Ham' al-hawâmi' d'al-Suyûtî et al-Tashîl d'Ibn Mâlik emploient ces termes avec soin, et les commentateurs débattent de celui qu'un auteur donné avait en vue."
+    "Al-asahh est un comparatif : « le plus correct, le plus juste ». L'expression dit deux choses à la fois : ce que tient l'auteur, et que quelqu'un tient autre chose. Dans دَخَلْتُ الدَّارَ (dakhaltu al-dâra), « je suis entré dans la maison », al-Kâfiya prend « la maison » pour le lieu de l'acte, un maf'ûl fîhi, et ajoute 'alâ al-asahh. Selon l'autre avis, c'est le complément d'objet, un maf'ûl bihi.",
+    "Le texte ne nomme pas les autres. C'est le travail du commentaire. Al-Kâfiya dit que تَمْرٌ (tamrun), « des dattes », et رَكْبٌ (rakbun), « des cavaliers », ne sont pas des pluriels selon l'avis le plus correct : le premier est un nom d'espèce, le second le nom d'une troupe. Jâmî complète les noms. C'est l'avis de Sîbawayh ; al-Akhfash appelait rakb un pluriel, et al-Farrâ' tamr aussi.",
+    "C'est une préférence, non une preuve. À « je suis entré dans la maison », Jâmî s'arrête, pèse les raisons et trouve l'autre avis plus clair. L'expression n'engage que son auteur.",
+    "Un avis peut aussi être rapporté sans appui, avec qîla ou yuqâlu, « il est dit ». Al-Kâfiya écrit : « Il est dit que dhâ est pour le proche, dhâlika pour le lointain et dhâka pour ce qui est entre les deux. » Jâmî explique pourquoi : l'auteur voyait combien souvent chacun s'emploie pour les autres, et n'a pas fait sienne la distinction. « Il a prétendu » (za'ama) va plus loin. Il marque le plus souvent un avis que l'auteur rejette."
+  ],
+  "recognise": [
+    "Notez ce qui est exactement en discussion : ici, le nom après dakhaltu, non tout nom de lieu.",
+    "Cherchez l'autre avis, et qui le tient, dans le commentaire.",
+    "Quand vous analysez, donnez d'abord l'avis de l'auteur et nommez le second.",
+    "Ne lisez pas l'expression comme « d'un commun accord ». Elle dit le contraire."
+  ],
+  "kinds": [
+    {
+      "name": "Le correct",
+      "text": "L'autre avis n'est pas valable, aux yeux de l'auteur."
+    },
+    {
+      "name": "Le choix préféré",
+      "text": "De deux façons permises toutes deux, celle que prendrait l'auteur."
+    },
+    {
+      "name": "Le plus solide",
+      "text": "Ses raisons pèsent davantage. Le côté moins solide est al-marjûh."
+    },
+    {
+      "name": "Le plus éloquent",
+      "text": "Non un avis, mais une forme : les deux ont été entendues, et celle-ci est d'un meilleur arabe."
+    },
+    {
+      "name": "Il est dit",
+      "text": "Un avis que l'auteur rapporte et ne fait pas sien."
+    }
   ],
   "examples": [
     {
-      "text": "« Selon l'avis le plus correct. »"
+      "text": "Je suis entré dans la maison : une seule phrase, deux analyses.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent, en position de raf'"
+        },
+        {
+          "role": "au nasb par la fatha : selon l'avis le plus correct, le lieu de l'acte (maf'ûl fîhi) ; selon l'autre, son complément d'objet (maf'ûl bihi)"
+        }
+      ]
     },
     {
-      "text": "« Et il a été dit » : un avis moins solide suit."
+      "text": "« Ce qui est comme tamr et rakb n'est donc pas un pluriel, selon l'avis le plus correct. »",
+      "source": "al-Kâfiya"
+    },
+    {
+      "text": "« Il a dit “selon l'avis le plus correct”, et c'est la parole de Sîbawayh, parce que … », et Jâmî nomme ceux qui ont dit autre chose. Il déplie ainsi l'expression : de qui est l'avis, et contre qui.",
+      "source": "Sharh Jâmî"
+    },
+    {
+      "text": "« Quand la négation vient sur kâda, il est comme les autres verbes, selon l'avis le plus correct. Et il est dit : sa négation est une affirmation. » Mâ kâda yaf'alu veut donc dire « il n'a pas été près de le faire ». Ce n'est que selon l'avis qui suit qîla qu'il veut dire qu'il l'a fait.",
+      "source": "al-Kâfiya"
+    }
+  ],
+  "compare": [
+    {
+      "text": "« Selon la majorité » compte ceux qui tiennent un avis, « selon l'avis le plus correct » donne le choix propre de l'auteur. Un auteur peut rapporter la majorité et préférer l'autre côté."
     }
   ]
 }

@@ -4,24 +4,110 @@
   "alsoKnownAs": [
     "idafa",
     "idâfa",
+    "idhafa",
     "annexion",
     "état construit",
+    "annexion arabe",
+    "complément du nom en arabe",
     "mudaf",
     "mudâf",
     "mudaf ilayh",
-    "mudâf ilayh"
+    "mudâf ilayhi"
   ],
-  "definition": "Joindre un nom au nom qui le suit, qui est mis au jarr : ghulâmu zaydin, « le garçon de Zayd ».",
+  "definition": "Joindre un nom au nom qui le suit, comme « le serviteur de Zayd », ghulâmu Zaydin : le premier perd son tanwîn, le second est au jarr.",
+  "facts": {
+    "english": "Complément du nom (annexion, état construit)",
+    "state": "Le premier : tout état. Le second : le jarr, toujours",
+    "asks": "De qui ? De quoi ?"
+  },
   "body": [
-    "Le premier nom est le mudâf : il perd son tanwîn et son article et prend le cas que lui donne la phrase. Le second, le mudâf ilayh, est toujours au jarr.",
-    "Les deux sortes d'al-Âjurrûmiyya : celle qui se comprend avec li- (ghulâmu zaydin, « le garçon qui appartient à Zayd ») et celle qui se comprend avec min (thawbu khazzin, « un vêtement de soie » ; khâtamu hadîdin, « une bague de fer »)."
+    "غُلَامُ زَيْدٍ (ghulâmu Zaydin), c'est « le serviteur de Zayd ». Deux noms se tiennent côte à côte, et le second dit à qui est le premier. L'arabe n'a pas besoin d'un mot pour « de ». Le premier nom est le mudâf, « le joint », le second le mudâf ilayhi, « celui auquel il est joint ».",
+    "Le second est toujours au jarr. Le premier prend l'état que demande sa place dans la phrase : ghulâmu comme agent, ghulâma comme complément d'objet, ghulâmi après une particule du jarr. Mais il n'a pas de tanwîn, et un duel ou un pluriel masculin sain perd son nûn : مُسْلِمُو مِصْرَ (muslimû Misra), « les musulmans d'Égypte », de muslimûna. Il ne prend pas non plus al- : on ne dit pas al-ghulâmu Zaydin.",
+    "Que gagne le premier nom ? Joint à un nom défini, il devient lui-même défini, sans article : « le serviteur de Zayd ». Joint à un nom indéfini, il devient seulement plus particulier : غُلَامُ رَجُلٍ (ghulâmu rajulin), « un serviteur d'homme ». Des mots comme ghayr, « autre que », et mithl, « semblable à », restent malgré tout indéfinis.",
+    "Une sorte ne donne rien de cela. Dans ضَارِبُ زَيْدٍ (dâribu Zaydin), « frappant Zayd », un participe ou un adjectif est joint au mot qu'il régit. Il tient lieu de dâribun Zaydan et ne fait que rendre le groupe plus léger à dire. Il reste donc indéfini, et dans certains cas son premier mot peut même avoir al- : الْحَسَنُ الْوَجْهِ (al-hasanu al-wajhi), « le beau de visage »."
+  ],
+  "recognise": [
+    "Deux noms se tiennent l'un à côté de l'autre, et le second est au jarr bien qu'aucune particule ne soit devant lui.",
+    "Le premier n'a ni tanwîn ni al- ; un duel ou un pluriel masculin sain a perdu son nûn.",
+    "Essayez « de » entre les deux : le serviteur de Zayd, une bague de fer.",
+    "Le premier est-il un participe ou un adjectif qui régit le second, comme dans « frappant Zayd » ou « beau de visage » ? C'est alors une idâfa d'énonciation.",
+    "Un pronom à la fin d'un nom est lui aussi un second nom : ghulâmuka, « ton serviteur »."
+  ],
+  "kinds": [
+    {
+      "name": "Au sens de li- : qui appartient à",
+      "text": "La sorte courante, employée partout où les deux autres ne conviennent pas."
+    },
+    {
+      "name": "Au sens de min : fait de",
+      "text": "Le second est la matière du premier et peut se dire de lui : la bague est du fer."
+    },
+    {
+      "name": "Au sens de fî : dans",
+      "text": "Le second est le temps ou le lieu du premier : « la ruse de la nuit et du jour » (Saba' 34:33). Beaucoup de grammairiens la comptent avec li-."
+    },
+    {
+      "name": "L'idâfa d'énonciation",
+      "text": "« Une offrande qui parvienne à la Ka'ba » (al-Mâ'ida 5:95) : bâligha décrit un nom indéfini, il est donc lui-même indéfini. Les trois sortes ci-dessus sont l'idâfa de sens (ma'nawiyya)."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Un nom et son épithète nomment une seule chose et partagent un seul état : رَجُلٌ عَالِمٌ (rajulun 'âlimun), « un homme savant ». Une idâfa lie deux choses : le second est au jarr quel que soit l'état du premier, et le premier n'a pas de tanwîn, comme dans غُلَامُ رَجُلٍ (ghulâmu rajulin), « un serviteur d'homme ». Une épithète du premier nom attend que le second soit passé : ghulâmu Zaydin al-'âqilu, « le serviteur sensé de Zayd »."
+    },
+    {
+      "text": "« Une bague de fer » peut se dire de deux façons : خَاتَمُ حَدِيدٍ (khâtamu hadîdin), une idâfa et le plus courant, ou خَاتَمٌ حَدِيدًا (khâtamun hadîdan), avec un tanwîn sur le premier et un tamyîz au nasb après lui."
+    }
   ],
   "examples": [
     {
-      "text": "Le garçon de Zayd."
+      "text": "Le serviteur de Zayd.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "mudâf, sans tanwîn ; ici au raf', mais son état dépend de la phrase"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        }
+      ]
     },
     {
-      "text": "une bague de fer (al-Âjurrûmiyya)."
+      "text": "Une bague de fer.",
+      "source": "al-Âjurrûmiyya"
+    },
+    {
+      "text": "Muhammad est le Messager de Dieu.",
+      "source": "al-Fath 48:29",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par la damma ; il est mudâf, il n'a donc pas de tanwîn, et il est défini"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        }
+      ]
+    },
+    {
+      "text": "Ceci est la ville du Messager de Dieu : une chaîne, où le nom du milieu est à la fois second et premier.",
+      "source": "l'Alfiyya, commentaire",
+      "irab": [
+        {
+          "role": "démonstratif, fixe, en position de raf' : le sujet (mubtada')"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par la damma, et mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra, et lui-même mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        }
+      ]
     }
   ]
 }

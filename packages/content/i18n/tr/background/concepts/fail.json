@@ -2,20 +2,115 @@
   "name": "Fail",
   "alsoKnownAs": [
     "fail",
-    "fail (işi yapan)",
-    "fiilin faili"
+    "fail nedir",
+    "fâil",
+    "fail arapça",
+    "fiilin faili",
+    "arapça fail",
+    "fiil cümlesinin öznesi",
+    "arapçada özne",
+    "fail çeşitleri",
+    "ism-i zahir zamir fail"
   ],
-  "definition": "Fiilinden sonra gelen ve işi yapanı veya işin kendisi hakkında söylendiği kimseyi bildiren merfu isim.",
+  "definition": "Fiilin hakkında söylendiği isim: kame Zeydün'de (“Zeyd kalktı”) Zeyd. Fiilden sonra gelir, merfudur; işi yapan veya iş kendisinde olandır.",
+  "facts": {
+    "english": "Fiil cümlesinin öznesi",
+    "state": "Ref', her zaman",
+    "asks": "Kim yaptı? Kimin hakkında söyleniyor?",
+    "opposite": "mef'ulün bih"
+  },
   "body": [
-    "قَامَ زَيْدٌ cümlesinde Zeydün faildir. مَاتَ زَيْدٌ (Zeyd öldü) cümlesinde de faildir, gerçi ölmek onun yaptığı bir şey değildir: terim nahve aittir, işi yapmaya değil.",
-    "Acurrumiyye onu, fiili kendisinden önce zikredilen merfu isim diye tarif eder. Görülen bir isim (قَامَ زَيْدٌ) veya bir zamir olabilir (قُمْتُ, kalktım; burada -tü faildir)."
+    "قَامَ زَيْدٌ (kame Zeydün), “Zeyd kalktı”, cümlesinde fiil “kalktı” der, Zeyd de kendisi hakkında bunun söylendiği kimsedir. O faildir; fiil onu merfu yapar, yani zammeyi verir. “Fail” dilbilgisinin bir sözüdür, dünyanın değil. مَاتَ زَيْدٌ (mate Zeydün), “Zeyd öldü”, cümlesinde o bir şey yapmamıştır. مَا ضَرَبَ زَيْدٌ عَمْرًا (ma darabe Zeydün Amran), “Zeyd Amr'ı dövmedi”, cümlesinde ise hiçbir şey yapılmamıştır. İkisinde de faildir.",
+    "Fiil ondan önce gelmelidir: bu tarifin bir parçasıdır. زَيْدٌ قَامَ (Zeydün kame) cümlesinde Zeyd mübtedadır, fail de fiilde müstetir olan “o”dur. Basralılar böyle öğretir; Kufeliler failin fiilinden önce durmasına izin verir. Failsiz fiil yoktur. Orada bir isim yoksa fail, bitişik veya müstetir bir zamirdir.",
+    "İsim olan bir failden önce fiil müfred kalır: قَامَ الزَّيْدَانِ (kame'z-Zeydani), “iki Zeyd kalktı”. Müennes bir fail için fiil te alır. Fiilden hemen sonra anılan bir dişi için bu vaciptir: قَامَتْ هِنْدٌ (kamet Hindün), “Hind kalktı”. Yalnız lafızda müennes olan bir kelime için serbesttir: “güneş doğdu” hem طَلَعَتِ الشَّمْسُ (tala'ati'ş-şemsü) hem طَلَعَ الشَّمْسُ (tala'a'ş-şemsü) diye söylenir.",
+    "Yeri fiilden hemen sonra, mef'ulden öncedir. Mef'ul aralarına girebilir, çünkü sonlar kimin kim olduğunu gösterir. Onların işitilemediği ve başka bir şeyin de belirtmediği yerde ilk isim faildir: ضَرَبَ مُوسَى عِيسَى (darabe Musa İsa), “Musa İsa'yı dövdü”."
+  ],
+  "recognise": [
+    "Fiili veya ism-i fail gibi fiil gibi amel eden bir kelimeyi bulun.",
+    "Ondan sonra merfu bir isim arayın: zamme ile, tesniyede elif ile, cem'-i müzekker-i salimde veya ahuke'de (“kardeşin”) vav ile.",
+    "Fiile “kim?” diye sorun: kim kalktı? kim öldü? Cevap faildir.",
+    "Hiçbir isim cevap vermiyorsa zamiri alın: ضَرَبْتُ (darabtü), “vurdum”, kelimesindeki te, ضَرَبُوا (darabu), “vurdular”, kelimesindeki vav veya müstetir bir “o”, “ben” veya “sen”. “(O kadın) vurdu”daki sakin te ise yalnız te'nis alametidir.",
+    "Fiilin harekelerine bakın. Meçhulse merfu isim fail değil, naib-i faildir."
+  ],
+  "kinds": [
+    {
+      "name": "Görülen isim (ism-i zahir)",
+      "text": "Ondan önceki fiil her zaman müfreddir."
+    },
+    {
+      "name": "Bitişik zamir (muttasıl)",
+      "text": "Fiilin sonunda bir iki harf, mahallen merfu: -tü, “ben”; vav, “onlar”."
+    },
+    {
+      "name": "Müstetir zamir",
+      "text": "Kastedilir, ama hiçbir harf onu göstermez: “Zeyd vurdu”."
+    },
+    {
+      "name": "İsim diye te'vil edilen cümle",
+      "text": "أَنْ (en) veya أَنَّ (enne) ile ondan sonra gelen: “ayakta olduğun bana ulaştı”, yani senin ayakta olman."
+    }
+  ],
+  "compare": [
+    {
+      "text": "İsimden önceki fiil faili, fiilden önceki isim mübtedayı verir. Bir tesniye deneyin: ضَرَبَ الزَّيْدَانِ (darabe'z-Zeydani) cümlesinde fail isimdir; الزَّيْدَانِ ضَرَبَا (ez-Zeydani daraba) cümlesinde ise fail eliftir, “o ikisi”."
+    },
+    {
+      "text": "ضَرَبَ زَيْدٌ (darabe Zeydün) cümlesinde Zeyd dövmüştür. ضُرِبَ زَيْدٌ (duribe Zeydün) cümlesinde ise dövülmüştür: iş onun üzerine düşmüştür ve o yalnız failin yerinde durur."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd kalktı: Zeydün faildir."
+      "text": "Zeyd kalktı.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        }
+      ]
     },
     {
-      "text": "Kalktım: -tü faildir."
+      "text": "Kalktım.",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; -tü failidir, mahallen merfu bir zamir"
+        }
+      ]
+    },
+    {
+      "text": "Mü'minler kurtuluşa erdi.",
+      "source": "Mü'minun 23/1",
+      "irab": [
+        {
+          "role": "fiili pekiştiren harf"
+        },
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; faili cem' olsa da müfreddir"
+        },
+        {
+          "role": "failidir, vav ile merfu: cem'-i müzekker-i salim"
+        }
+      ]
+    },
+    {
+      "text": "Hani Rabbi İbrahim'i sınamıştı. Fail sonda gelir, çünkü ondaki “onun” zamiri İbrahim'e döner.",
+      "source": "Bakara 2/124",
+      "irab": [
+        {
+          "role": "vav atf harfi; iz, “-dığı zaman”, geçmiş zaman zarfıdır, sükun üzere mebni (kesre onu yalnız sonraki kelimeye bağlar), söylenmeyen “an” ile mahallen mansub"
+        },
+        {
+          "role": "fiil-i mazi, elifin gösteremediği bir fetha üzere mebni"
+        },
+        {
+          "role": "mef'ulün bih, öne alınmış, fetha ile mansub"
+        },
+        {
+          "role": "failidir, zamme ile merfu; he zamiri muzafun ileyh, mahallen mecrur"
+        }
+      ]
     }
   ]
 }

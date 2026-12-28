@@ -1,25 +1,121 @@
 {
   "name": "Fi'il ruba'i",
   "alsoKnownAs": [
-    "ruba'i",
-    "rubai",
+    "fi'il ruba'i",
+    "fiil rubai",
     "ruba'i mujarrad",
     "ruba'i mazid",
-    "dahraja"
+    "fi'il ruba'i mujarrad",
+    "wazan fa'lala",
+    "dahraja yudahriju",
+    "fi'il empat huruf"
   ],
-  "definition": "Fi'il dengan empat huruf akar, seperti dahraja, “dia telah menggelindingkan”; mujarradnya berwazan fa'lala, dengan wazan-wazan mazidnya sendiri.",
+  "definition": "Fi'il dengan empat huruf asli, seperti dahraja, “dia telah menggelindingkan”. Mujarradnya satu wazan, fa'lala; dengan huruf tambahan ada tiga.",
+  "facts": {
+    "english": "Tidak ada padanannya; kata kerja berakar empat huruf",
+    "opposite": "Tsulatsi, fi'il tiga huruf"
+  },
   "body": [
-    "Ruba'i mujarrad hanya mempunyai satu wazan, fa'lala (dahraja, yudahriju); bentuk-bentuk mazidnya adalah tafa'lala (tadahraja, muthawi'), if'anlala, dan if'alalla (iqsya'arra, “merinding”). Sebagian fi'il tsulatsi dibentuk agar sesuai dengannya dengan tambahan sebuah huruf: itulah fi'il-fi'il mulhaq."
+    "Dalam دَحْرَجَ زَيْدٌ الْحَجَرَ (dahraja Zaidunil-hajara), “Zaid telah menggelindingkan batu itu”, fi'ilnya mempunyai empat huruf, d, h, r, dan j, dan tidak satu pun yang ditambahkan. Karena itu ia ruba'i, “yang empat”. Dalam timbangan sharaf huruf keempatnya ditulis sebagai lam kedua: fa'lala.",
+    "Fi'il mujarradnya hanya mempunyai satu wazan ini. Empat harakat berturut-turut terlalu berat, maka huruf keduanya mati (sukun) dan yang lain berharakat fathah. Mudhari'nya berharakat dhammah pada huruf mudhara'ahnya: يُدَحْرِجُ (yudahriju). Mashdarnya ada dua, دَحْرَجَةٌ (dahrajatun) dan دِحْرَاجٌ (dihrajun), “menggelindingkan”. Setiap fi'il ruba'i mempunyai yang pertama. Yang kedua dipakai jika memang pernah didengar.",
+    "Fi'il mujarradnya boleh mempunyai maf'ul bih atau tidak. Wazan-wazan mazidnya tidak pernah mempunyainya. Wazan-wazan itu ada tiga, dan daftar di bawah menunjukkannya.",
+    "Ada satu macam khusus yang menyebut dua huruf dua kali: زَلْزَلَ (zalzala), “dia telah mengguncangkan”, وَسْوَسَ (waswasa), “dia telah berbisik”. Menurut Ibnul Hajib keempatnya huruf asli. Ulama Kufah mengambil zalzala dari زَلَّ (zalla), karena maknanya sesuai. Perhatikan kata ruba'i itu sendiri. Pada sebagian tempat ia menghitung huruf fi'il madhi, bukan huruf akarnya. Maka bahkan أَكْرَمَ (akrama), “dia telah memuliakan”, menjadi “empat huruf”."
+  ],
+  "recognise": [
+    "Lihatlah madhinya, “dia”. Empat huruf yang berbunyi a, sukun, a, a: da-h-ra-ja.",
+    "Lihatlah apakah satu huruf dapat dilepaskan. Dalam akrama hamzah dapat dilepaskan: tinggal karuma. Dalam حَوْقَلَ (hauqala), “dia telah menjadi tua dan lemah”, wawu ditambahkan pada h-q-l. Keduanya bukan fi'il ruba'i.",
+    "Dua huruf yang sama dua kali, seperti dalam waswasa: anggaplah keempatnya sebagai akar, karena tanpanya tidak ada makna yang tersisa.",
+    "Jika ta- berada di depannya, atau hamzah dengan nun atau dengan akhir yang bertasydid, hitunglah yang tersisa. Empat huruf asli: ia salah satu wazan mazid."
+  ],
+  "kinds": [
+    {
+      "name": "Mujarrad",
+      "text": "“Dia telah menggelindingkan”. Mashdarnya dahrajah, berwazan fa'lalah."
+    },
+    {
+      "name": "Dengan ta' di depan",
+      "text": "“Ia telah menggelinding”. Ia menjawab mujarradnya: aku telah menggelindingkannya, maka ia menggelinding."
+    },
+    {
+      "name": "Dengan hamzah dan nun",
+      "text": "“Mereka telah berdesak-desakan”."
+    },
+    {
+      "name": "Dengan hamzah dan huruf terakhir yang bertasydid",
+      "text": "“Ia telah merinding”. Kadar yang kuat, seperti dalam wazan IX fi'il tsulatsi."
+    }
   ],
   "examples": [
     {
-      "text": "dahraja, yudahriju: fi'il ruba'i mujarrad."
+      "text": "Dia telah menggelindingkan, dia menggelindingkan.",
+      "source": "al-'Izzi",
+      "irab": [
+        {
+          "role": "akar d-h-r-j, wazan fa'lala: mujarrad, empat huruf asli"
+        },
+        {
+          "role": "mudhari'nya, yufa'lilu: dhammah pada huruf mudhara'ah, kasrah sebelum huruf terakhir"
+        }
+      ]
     },
     {
-      "text": "tadahraja: mazid, muthawi'."
+      "text": "Aku telah menggelindingkan batu itu, maka batu itu menggelinding.",
+      "source": "Bina' al-Af'al",
+      "irab": [
+        {
+          "role": "fi'il mujarradnya; madhi, mabni atas sukun; ta' adalah fa'ilnya"
+        },
+        {
+          "role": "maf'ul bihnya, manshub dengan fathah"
+        },
+        {
+          "role": "fa' 'athaf; akar yang sama dengan tambahan ta', tafa'lala; fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "isim isyarah, fa'ilnya, pada tempat rafa'"
+        },
+        {
+          "role": "isim yang ditunjuk; ia mengikuti dzalika dan marfu' dengan dhammah"
+        }
+      ]
     },
     {
-      "text": "iqsya'arra: mazid dengan dua huruf."
+      "text": "Kulit laki-laki itu telah merinding.",
+      "source": "Bina' al-Af'al",
+      "irab": [
+        {
+          "role": "akar q-sy-'-r, wazan if'alalla: hamzah di depan dan huruf terakhir yang bertasydid; fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "fa'ilnya, marfu' dengan dhammah; ia mudhaf"
+        },
+        {
+          "role": "mudhaf ilaih, majrur dengan kasrah"
+        }
+      ]
+    },
+    {
+      "text": "Apabila bumi diguncangkan dengan guncangannya.",
+      "source": "az-Zalzalah 99:1",
+      "irab": [
+        {
+          "role": "“apabila”, zharaf untuk waktu yang akan datang, mudhaf kepada jumlah sesudahnya"
+        },
+        {
+          "role": "akar z-l-z-l; fi'il madhi majhul, fu'lila; ta' menandai muannats, dan kasrahnya hanya menyambungkannya dengan kata berikutnya"
+        },
+        {
+          "role": "naibul fa'il, marfu' dengan dhammah"
+        },
+        {
+          "role": "mashdar berwazan fi'lal; maf'ul muthlaq, manshub dengan fathah; -ha adalah mudhaf ilaih"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "جَلْبَبَ (jalbaba), “dia telah memakaikan jilbab”, berbunyi persis seperti dahraja. Tetapi akarnya tiga huruf, j-l-b, dan ba' kedua mengulang huruf terakhirnya. Dalam dahraja keempat hurufnya termasuk akar. Yang satu disambungkan kepada fi'il ruba'i (mulhaq), yang lain memang fi'il ruba'i."
     }
   ]
 }

@@ -3,19 +3,90 @@
   "alsoKnownAs": [
     "sahih",
     "sahih fiil",
-    "salim"
+    "sahih fiiller",
+    "salim",
+    "salim fiil",
+    "sahih ve mu'tel",
+    "aksam-ı seb'a sahih",
+    "kurallı fiil"
   ],
-  "definition": "Kök harfleri arasında illet harflerinden hiçbiri, yani vav, ya ve elif bulunmayan fiil.",
+  "definition": "Kökünde illet harfi (vav, ya, elif) bulunmayan fiil; nasara, “yardım etti” gibi. Risalelerin çoğunda hemzesi ve aynı iki harfi de yoktur.",
+  "facts": {
+    "english": "Karşılığı yok (kurallı kök)",
+    "opposite": "الْمُعْتَلُّ (el-mu'tell), mu'tel"
+  },
   "body": [
-    "نَصَرَ، ضَرَبَ، كَتَبَ sahihtir. Harfleri her şekilde oldukları gibi kalır; bu yüzden tasrifleri vezinlere tam olarak uyar.",
-    "Sahih fiiller içinde kitaplar salimi (hemzesi ve aynı harfi olmayan, نَصَرَ gibi), mehmuzu (hemzeli, أَكَلَ gibi) ve muzaafı (ikinci ve üçüncü kök harfi aynı olan, مَدَّ gibi) ayırır. The Nahwi'nin tasrif aracı salim fiil üzerinde çalışır."
+    "Her fiil فَعَلَ (fe'ale) ile tartılır: birinci kök harfine fe, ikincisine ayn, üçüncüsüne lam denir. نَصَرَ (nasara), “yardım etti” fiilinde bunlar nun, sad ve ra'dır. Hiçbiri vav, ya veya elif değildir; yani birbirine dönen veya düşen illet harflerinden değildir. Bu yüzden üçü de her sigada işitilir: يَنْصُرُ (yensuru), “yardım eder”, اُنْصُرْ (unsur), “yardım et!”, نَاصِرٌ (nasırun), “yardım eden”.",
+    "Adın ne kadarını kapsadığı kitaptan kitaba değişir. Bina, Maksud ve Merahu'l-ervah'ta sahih fiilin illet harfi, hemzesi ve aynı iki harfi yoktur. Öyleyse أَكَلَ (ekele), “yedi” ve مَدَّ (medde), “uzattı” orada sahih değildir. Şafiye yalnız ikiye ayırır: illet harfi olan mu'teldir, geri kalan her şey, ekele ve medde ile birlikte, sahihtir. İzzi üçünden de uzak olan fiile السَّالِمُ (es-salim) der. Demek ki her salim fiil Şafiye'nin geniş ma'nasında sahihtir, ama ekele orada sahihtir, salim değildir.",
+    "Merahu'l-ervah dar ma'nanın sebebini verir. Hemze yumuşatılıp bir illet harfine dönebilir, aynı iki harfin biri de öyle. Böyle fiiller harflerini her zaman korumaz.",
+    "Yalnız kök sayılır. أَكْرَمَ (ekrame), “ikram etti” hemzeyle başlar, ama o hemze eklenmiştir. Kökü k-r-m'dir ve fiil sahihtir. Sahih fiil bütün ötekiler için ölçüdür de. Maksud şu öğütle biter: her sigayı sahih bir fiilden yapar gibi yapın ve yalnız bir kuralın değiştirmenizi söylediği şeyi değiştirin."
+  ],
+  "recognise": [
+    "Mazinin “o” sigasını alın ve eklenen harfleri bırakın. Geriye kalan köktür.",
+    "Onda bir vav, ya veya elif arayın. Oradaki elif daima değişmiş bir vav veya ya'dır; öyleyse kale, “dedi” ve rama, “attı” mu'teldir.",
+    "Bir hemze veya sonda iki kez aynı harfi arayın. Bunlardan biri varsa risalelerin çoğu fiile artık sahih demez.",
+    "Bunların hiçbirini bulmazsanız fiil sahihtir ve sigaları vezinlere tam olarak uyar."
+  ],
+  "kinds": [
+    {
+      "name": "Üçünden de uzak (salim)",
+      "text": "İllet harfi yok, hemze yok, aynı iki harf yok. Dar ma'nayı alan kitaplara göre tek sahih fiil budur."
+    },
+    {
+      "name": "Hemzeli (mehmuz)",
+      "text": "Şafiye'de sahih, risalelerde ayrı bir sınıf."
+    },
+    {
+      "name": "İki harfi aynı (muzaaf)",
+      "text": "İkinci ve üçüncü kök harfi aynıdır. Şafiye'de sahih, risalelerde ayrı bir sınıf."
+    }
   ],
   "examples": [
     {
-      "text": "ketebe yektübü: sahih; her harf kalır."
+      "text": "ketebe yektübü, “yazmak”: her kök harfi kalır.",
+      "irab": [
+        {
+          "role": "mazi, kökü k-t-b, vezni fe'ale: kef fe, te ayn, be lamdır"
+        },
+        {
+          "role": "fiil-i muzari, vezni yef'ulü: ya muzaraat harfidir, üç kök harfi değişmeden onu izler"
+        }
+      ]
     },
     {
-      "text": "ekele, yedi: sahih, hemzeli (mehmuz)."
+      "text": "ekele, “yedi”: Şafiye'ye göre sahih, risalelere göre mehmuz."
+    },
+    {
+      "text": "ekrame, “ikram etti”: hemzeyle başlamasına rağmen sahihtir.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "mazi, kökü k-r-m, vezni ef'ale: hemze köke değil vezne aittir"
+        }
+      ]
+    },
+    {
+      "text": "Senin göğsünü açmadık mı?",
+      "source": "İnşirah 94/1",
+      "irab": [
+        {
+          "role": "hemze soru sorar; lem nefy eder ve fiili cezm eder"
+        },
+        {
+          "role": "fiil-i muzari, sükun ile meczum; kökü ş-r-h, vezni nef'al, üç harf de yerindedir; faili müstetirdir: “biz”"
+        },
+        {
+          "role": "cer harfi ve zamiri, mahallen mecrur; fiile mütealliktir"
+        },
+        {
+          "role": "mef'ulün bihtir, fetha ile mansub; kef muzafun ileyhtir, mahallen mecrur"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Sahih fiil harflerini korur: نَصَرْتُ (nasartü), “yardım ettim” üçünü de taşır. Mu'tel fiil birini kaybedebilir: قُلْتُ (kultü), “dedim”, k-v-l'nin yalnız kaf'ını ve lamını taşır. Nahivde bu iki kelime yalnız son harfe bakar, çünkü i'rab oradadır. Bu yüzden يَقُومُ (yakumü), “kalkar”, sarfta mu'tel, nahivde sahih sayılır (Kafiye)."
     }
   ]
 }

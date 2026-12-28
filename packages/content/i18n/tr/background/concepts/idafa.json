@@ -2,21 +2,110 @@
   "name": "İzafet",
   "alsoKnownAs": [
     "izafet",
+    "izafe",
     "idafe",
     "muzaf",
-    "muzafun ileyh"
+    "muzafun ileyh",
+    "muzaf muzafun ileyh",
+    "isim tamlaması",
+    "izafet terkibi",
+    "lafzi izafet",
+    "ma'nevi izafet"
   ],
-  "definition": "Bir ismi, mecrur yapılan kendinden sonraki isme bağlamak: gulamü Zeydin, Zeyd'in kölesi.",
+  "definition": "Bir ismi kendinden sonraki isme bağlamak: ğulamü Zeydin, “Zeyd'in kölesi”; birincisi tenvinini kaybeder, ikincisi mecrur olur.",
+  "facts": {
+    "english": "İsim tamlaması",
+    "state": "Birincisi: her i'rab. İkincisi: daima cer",
+    "asks": "Kimin? Neyin?"
+  },
   "body": [
-    "Birinci isim muzaftır: tenvinini ve elif-lamını kaybeder ve cümlenin ona verdiği i'rabı alır. İkincisi, muzafun ileyh, daima mecrurdur.",
-    "Acurrumiyye'nin iki çeşidi: li- ile anlaşılan (gulamü Zeydin, Zeyd'e ait köle) ve min ile anlaşılan (sevbü hazzin, ipekten bir elbise; hatemü hadidin, demirden bir yüzük)."
+    "غُلَامُ زَيْدٍ (ğulamü Zeydin), “Zeyd'in kölesi” demektir. İki isim yan yana durur ve ikincisi birincinin kime ait olduğunu söyler. Arapça bunun için ayrı bir kelimeye muhtaç değildir. Birinci isim muzaf, “bağlanan”; ikincisi muzafun ileyh, “kendisine bağlanılan”dır.",
+    "İkincisi daima mecrurdur. Birincisi cümledeki yerinin istediği i'rabı alır: fail olunca ğulamü, mef'ul olunca ğulame, cer harfinden sonra ğulami. Ama tenvini yoktur; tesniye veya cem'-i müzekker-i salim de nununu kaybeder: müslimune'den مُسْلِمُو مِصْرَ (müslimu Misra), “Mısır'ın müslümanları”. Elif-lam da almaz: el-ğulamü Zeydin denmez.",
+    "Birinci isim ne kazanır? Ma'rife bir isme bağlanınca elif-lamsız olarak kendisi de ma'rife olur: “Zeyd'in kölesi”. Nekre bir isme bağlanınca yalnız daha hususi olur: غُلَامُ رَجُلٍ (ğulamü raculin), “bir adamın kölesi”. “Başka” demek olan ğayr ve “gibi” demek olan misl gibi kelimeler ise yine de nekre kalır.",
+    "Bir çeşidi bunların hiçbirini vermez. ضَارِبُ زَيْدٍ (daribü Zeydin), “Zeyd'e vuran” sözünde bir ism-i fail, ism-i mef'ul veya sıfat, amel ettiği kelimeye bağlanır. Daribün Zeyden yerinde durur ve yalnız sözü söylemeyi hafifletir. Bu yüzden nekre kalır, hatta bazı durumlarda birinci kelimesi elif-lam da alabilir: الْحَسَنُ الْوَجْهِ (el-hasenü'l-vechi), “yüzü güzel olan”."
+  ],
+  "recognise": [
+    "İki isim yan yana durur ve ikincisi, önünde bir harf olmamasına rağmen mecrurdur.",
+    "Birincisinde tenvin ve elif-lam yoktur; tesniye veya cem'-i müzekker-i salim nununu kaybetmiştir.",
+    "Aralarına “-in” eki koymayı deneyin: Zeyd'in kölesi, demirin yüzüğü (demir yüzük).",
+    "Birincisi, “Zeyd'e vuran” veya “yüzü güzel olan” sözünde olduğu gibi, ikincide amel eden bir ism-i fail, ism-i mef'ul veya sıfat mı? O zaman lafzi izafettir.",
+    "İsmin sonundaki zamir de ikinci bir isimdir: ğulamüke, “senin kölen”."
+  ],
+  "kinds": [
+    {
+      "name": "Li- ma'nasında: ait olmak",
+      "text": "Yaygın çeşittir, öteki ikisinin uymadığı her yerde kullanılır."
+    },
+    {
+      "name": "Min ma'nasında: …den yapılmış",
+      "text": "İkincisi birincinin maddesidir ve onun hakkında söylenebilir: yüzük demirdir."
+    },
+    {
+      "name": "Fi ma'nasında: içinde",
+      "text": "İkincisi birincinin zamanı veya yeridir: “gece gündüz tuzak kurmak” (Sebe' 34/33). Birçok nahivci onu li- ile birlikte sayar."
+    },
+    {
+      "name": "Lafzi izafet",
+      "text": "“Ka'be'ye ulaşan bir kurbanlık” (Maide 5/95): baliğa nekre bir ismi niteler, öyleyse kendisi de nekredir. Yukarıdaki üç çeşit ma'nevi izafettir."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd'in kölesi."
+      "text": "Zeyd'in kölesi.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "muzaftır, tenvinsizdir; burada merfudur, ama i'rabı cümleye bağlıdır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        }
+      ]
     },
     {
-      "text": "demirden bir yüzük (Acurrumiyye)."
+      "text": "Demirden bir yüzük.",
+      "source": "Acurrumiyye"
+    },
+    {
+      "text": "Muhammed Allah'ın Resulüdür.",
+      "source": "Fetih 48/29",
+      "irab": [
+        {
+          "role": "mübtedadır, zamme ile merfu"
+        },
+        {
+          "role": "haberdir, zamme ile merfu; muzaf olduğu için tenvini yoktur ve ma'rifedir"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        }
+      ]
+    },
+    {
+      "text": "Bu, Allah'ın Resulünün şehridir: bir zincir; ortadaki isim hem ikinci hem birincidir.",
+      "source": "Elfiyye şerhi",
+      "irab": [
+        {
+          "role": "ism-i işaret, mebni, mahallen merfu: mübtedadır"
+        },
+        {
+          "role": "haberdir, zamme ile merfu ve muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur, kendisi de muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Bir isimle na'tı tek bir şeyi adlandırır ve aynı i'rabı paylaşır: رَجُلٌ عَالِمٌ (raculün alimün), “alim bir adam”. İzafet ise iki şeyi birbirine bağlar: birincinin i'rabı ne olursa olsun ikincisi mecrurdur ve birincinin tenvini yoktur; غُلَامُ رَجُلٍ (ğulamü raculin), “bir adamın kölesi” sözünde olduğu gibi. Birinci ismin na'tı ikincinin ardına kadar bekler: ğulamü Zeydin el-akılü, “Zeyd'in akıllı kölesi”."
+    },
+    {
+      "text": "“Demirden bir yüzük” iki şekilde söylenebilir: izafet olan ve daha yaygın olan خَاتَمُ حَدِيدٍ (hatemü hadidin) veya birincisinde tenvin, ardından mansub bir temyiz bulunan خَاتَمٌ حَدِيدًا (hatemün hadiden)."
     }
   ]
 }

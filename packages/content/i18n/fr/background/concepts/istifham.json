@@ -1,0 +1,116 @@
+{
+  "name": "L'interrogation (istifhâm)",
+  "transliteration": "al-istifhâm",
+  "alsoKnownAs": [
+    "istifham",
+    "al-istifham",
+    "istifhâm",
+    "adawat al-istifham",
+    "asma al-istifham",
+    "interrogation en arabe",
+    "mots interrogatifs arabes",
+    "question en arabe",
+    "hal",
+    "hamzat al-istifhâm",
+    "man ma ayna kayfa mata"
+  ],
+  "definition": "Comment l'arabe interroge : a- ou hal fait d'une phrase une question par oui ou non ; man, mâ, ayna et d'autres demandent « qui ? », « quoi ? », « où ? ».",
+  "facts": {
+    "english": "Phrase interrogative ; mots interrogatifs",
+    "state": "Les mots interrogatifs sont fixes, sauf ayy"
+  },
+  "body": [
+    "هَلْ قَامَ زَيْدٌ (hal qâma Zaydun), « Zayd s'est-il levé ? ». La phrase elle-même, « Zayd s'est levé », n'a pas du tout changé : on a seulement placé hal devant elle. La hamza fait de même : أَزَيْدٌ قَائِمٌ (a-Zaydun qâ'imun), « Zayd est-il debout ? ». Ces deux-là sont les particules de l'interrogation. On y répond par oui ou par non.",
+    "La hamza a un emploi plus large que hal. Seule la hamza se tient devant un complément d'objet placé en premier, أَزَيْدًا ضَرَبْتَ (a-Zaydan darabta), « est-ce Zayd que tu as frappé ? ». Seule la hamza va avec أَمْ (am), « ou », quand on demande lequel des deux. Et elle se tient avant « et » et « alors », tandis que hal se tient après eux.",
+    "Tous les autres mots interrogatifs sont des noms. Chacun a donc une place dans la phrase. Dans « où est Zayd ? », ayna est le khabar ; dans « quand voyageras-tu ? », matâ est un temps ; dans « qu'as-tu fait ? », mâdhâ peut être le complément d'objet. Ils sont fixes, parce que chacun porte en lui le sens de la hamza. Seul ayy change de finale.",
+    "Une interrogation occupe la tête de sa phrase : rien de la phrase ne vient avant elle, et aucun verbe placé devant n'agit au-delà d'elle. C'est pourquoi « j'ai su » perd sa prise dans عَلِمْتُ أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو ('alimtu a-Zaydun 'indaka am 'Amrun), « j'ai su si c'est Zayd qui est auprès de toi, ou 'Amr ». Et toute question ne veut pas une réponse : elle peut blâmer ou nier, comme dans « la récompense du bien est-elle autre chose que le bien ? » (al-Rahmân 55:60)."
+  ],
+  "recognise": [
+    "Regardez le premier mot. Est-ce a-, hal, ou un mot comme مَنْ (man), مَا (mâ), أَيْنَ (ayna) ?",
+    "Si c'est a- ou hal, enlevez-le : il doit rester un énoncé complet.",
+    "Si c'est un mot interrogatif, répondez à la question par une phrase complète. Le mot qui y répond a le même rôle que le mot interrogatif.",
+    "Regardez le verbe. Après une interrogation, un mudâri' reste au raf' ; deux verbes au jazm veulent dire « quiconque, où que », une condition."
+  ],
+  "kinds": [
+    {
+      "name": "Oui ou non ?",
+      "text": "Les deux particules. « Zayd est-il debout ? », et avec hal, « Zayd s'est-il levé ? »."
+    },
+    {
+      "name": "Qui ? Quoi ?",
+      "text": "Man pour les personnes, mâ le plus souvent pour les choses : « qu'as-tu auprès de toi ? »."
+    },
+    {
+      "name": "Où ?",
+      "text": "Ayna demande le lieu, annâ « d'où ? » : « d'où cela te vient-il ? » (Âl 'Imrân 3:37)."
+    },
+    {
+      "name": "Quand ?",
+      "text": "Matâ pour n'importe quel temps ; ayyâna pour de grandes choses à venir. « Quand voyageras-tu ? »."
+    },
+    {
+      "name": "Comment ?",
+      "text": "Il interroge sur la manière d'être : « comment vas-tu ? », dans quelle condition es-tu ?"
+    },
+    {
+      "name": "Lequel ? Combien ?",
+      "text": "Ayy est mudâf et prend les finales : « lequel d'entre eux est ton frère ? ». Après kam, le nom est au singulier et au nasb : kam rajulan, « combien d'hommes ? »."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zayd s'est-il levé ?",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "particule d'interrogation ; elle ne régit rien"
+        },
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Comment va Zayd ?",
+      "source": "Sharh Jâmî",
+      "irab": [
+        {
+          "role": "mot interrogatif, fixé sur la fatha : prédicat (khabar) placé en premier, en position de raf'"
+        },
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Serez-vous donc musulmans ? Hal se tient après le fâ'.",
+      "source": "Hûd 11:14",
+      "irab": [
+        {
+          "role": "le fâ' coordonne ; hal, particule d'interrogation"
+        },
+        {
+          "role": "sujet (mubtada'), pronom en position de raf'"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par le wâw"
+        }
+      ]
+    },
+    {
+      "text": "N'avons-Nous pas ouvert pour toi ta poitrine ? La hamza se tient en tête, même avant lam.",
+      "source": "al-Sharh 94:1"
+    }
+  ],
+  "compare": [
+    {
+      "text": "مَنْ (man) et مَا (mâ) veulent dire aussi « celui qui » et « ce qui ». أَكْرَمْتُ مَنْ أَكْرَمَنِي (akramtu man akramanî), « j'ai honoré celui qui m'a honoré », ne demande rien : man est le complément d'objet du verbe qui le précède. Un mot interrogatif devrait se tenir en tête."
+    },
+    {
+      "text": "Dans مَتَى تُسَافِرُ (matâ tusâfiru), « quand voyageras-tu ? », il y a un seul verbe, au raf'. Dans مَتَى تَصُمْ أَصُمْ (matâ tasum asum), « chaque fois que tu jeûnes, je jeûne », il y en a deux, au jazm, et l'on ne demande rien."
+    }
+  ]
+}

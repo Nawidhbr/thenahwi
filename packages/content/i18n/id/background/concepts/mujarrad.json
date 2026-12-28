@@ -2,21 +2,110 @@
   "name": "Mujarrad",
   "alsoKnownAs": [
     "mujarrad",
+    "fi'il mujarrad",
     "tsulatsi mujarrad",
+    "fi'il tsulatsi mujarrad",
     "ruba'i mujarrad",
-    "fi'il mujarrad"
+    "mujarrad dan mazid",
+    "contoh tsulatsi mujarrad",
+    "kata dasar bahasa arab"
   ],
-  "definition": "Fi'il atau isim yang hanya terdiri dari huruf-huruf akarnya, tanpa huruf tambahan.",
+  "definition": "Fi'il atau isim yang hanya terdiri dari huruf aslinya: karuma, “dia telah mulia”, mujarrad; akrama, “dia telah memuliakan”, ditambah hamzah.",
+  "facts": {
+    "english": "Bentuk dasar, tanpa imbuhan",
+    "opposite": "Mazid, yang mendapat huruf tambahan"
+  },
   "body": [
-    "Kebanyakan fi'il mempunyai tiga huruf akar (tsulatsi): نَصَرَ، ضَرَبَ، فَتَحَ. Sebagian kecil mempunyai empat (ruba'i), seperti دَحْرَجَ (dia telah menggelindingkan). Dalam bentuk mujarrad, fi'il madhi untuk ghaib hanya terdiri dari huruf-huruf ini.",
-    "Fi'il tsulatsi mujarrad datang dalam enam wazan (abwab), yang dinamai dengan harakat 'ain fi'il dalam madhi dan dalam mudhari': نَصَرَ يَنْصُرُ، ضَرَبَ يَضْرِبُ، فَتَحَ يَفْتَحُ، سَمِعَ يَسْمَعُ، كَرُمَ يَكْرُمُ، حَسِبَ يَحْسِبُ. Wazan mana yang dimiliki sebuah fi'il diketahui dengan mendengarnya, bukan dengan kaidah."
+    "كَرُمَ (karuma), “dia telah mulia”, mempunyai tiga huruf, k, r, dan m, dan ketiganya termasuk akar. Tidak ada yang ditambahkan, maka fi'il itu disebut mujarrad, “polos”. Letakkan hamzah di depannya, maka jadilah أَكْرَمَ (akrama), “dia telah memuliakan”, yang tidak lagi mujarrad. Setiap fi'il adalah salah satu dari keduanya. Al-Maqshud menyebut fi'il mujarrad ashli, “asli”.",
+    "Ukurannya adalah fi'il madhi, dalam bentuk untuk “dia”. يَكْرُمُ (yakrumu), “dia mulia”, mempunyai satu huruf lebih, tetapi huruf itu milik mudhari', bukan milik wazan fi'ilnya.",
+    "Fi'il mujarrad mempunyai tiga atau empat huruf asli, dan tidak pernah lebih: نَصَرَ (nashara), “dia telah menolong”, دَحْرَجَ (dahraja), “dia telah menggelindingkan”. Isim mujarrad dapat mempunyai lima: سَفَرْجَلٌ (safarjalun), “buah kuins”. Jika isim atau fi'il mempunyai kurang dari tiga, ada huruf yang hilang, seperti dalam يَدٌ (yadun), “tangan”.",
+    "Fi'il tsulatsi mujarrad berharakat fathah pada huruf pertamanya; yang berbeda-beda adalah harakat tengahnya. Harakat itu, bersama harakat tengah dalam mudhari'nya, menghasilkan enam bab. Bab mana yang dimiliki sebuah fi'il diketahui dengan mendengarnya dan dari kamus. Begitu pula mashdarnya. Fi'il mazid lebih mudah di sini: ia membentuk mashdarnya menurut kaidah."
+  ],
+  "recognise": [
+    "Kembalilah ke fi'il madhi, “dia”: dari يَعْلَمُ (ya'lamu), “dia mengetahui”, ke عَلِمَ ('alima), “dia telah mengetahui”.",
+    "Hitunglah hurufnya. Tiga: fi'il itu mujarrad.",
+    "Empat: lihatlah apakah satu huruf dapat dilepaskan. Lepaskan hamzah dari akrama, maka tinggal karuma, jadi akrama bukan mujarrad. Dalam dahraja keempat hurufnya termasuk akar, jadi ia mujarrad.",
+    "Lima atau enam: fi'il itu mazid."
+  ],
+  "kinds": [
+    {
+      "name": "Fi'il tsulatsi mujarrad",
+      "text": "Tiga wazan dalam madhi, menurut harakat tengahnya: fa'ala, fa'ila, fa'ula."
+    },
+    {
+      "name": "Fi'il ruba'i mujarrad",
+      "text": "Hanya satu wazan, fa'lala."
+    },
+    {
+      "name": "Isim mujarrad",
+      "text": "Tiga, empat, atau lima huruf, dengan banyak wazan: “kuda”, “sungai kecil”, “buah kuins”."
+    }
   ],
   "examples": [
     {
-      "text": "nashara yanshuru: a pada madhi, u pada mudhari'."
+      "text": "Dia telah menolong, dia menolong.",
+      "source": "al-'Izzi",
+      "irab": [
+        {
+          "role": "akar n-sh-r, wazan fa'ala: tiga huruf, semuanya termasuk akar, maka fi'il itu mujarrad"
+        },
+        {
+          "role": "mudhari'nya: ya' milik mudhari', dan fi'il itu tetap mujarrad"
+        }
+      ]
     },
     {
-      "text": "sami'a yasma'u: i pada madhi, a pada mudhari'."
+      "text": "Dia telah mendengar, dia mendengar.",
+      "source": "Mizan ash-Sharf",
+      "irab": [
+        {
+          "role": "akar s-m-', wazan fa'ila; mujarrad"
+        },
+        {
+          "role": "mudhari'nya, wazan yaf'alu"
+        }
+      ]
+    },
+    {
+      "text": "Zaid telah menggelindingkan batu itu.",
+      "source": "Bina' al-Af'al",
+      "irab": [
+        {
+          "role": "akar d-h-r-j, wazan fa'lala: empat huruf, semuanya termasuk akar, maka fi'il itu mujarrad; fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "fa'ilnya, marfu' dengan dhammah"
+        },
+        {
+          "role": "maf'ul bihnya, manshub dengan fathah"
+        }
+      ]
+    },
+    {
+      "text": "Dan mereka, sesudah dikalahkan, akan mengalahkan.",
+      "source": "ar-Rum 30:3",
+      "irab": [
+        {
+          "role": "wawu 'athaf; dhamir munfashil, mubtada', pada tempat rafa'"
+        },
+        {
+          "role": "huruf jar dan isimnya, majrur dengan kasrah; ia mudhaf"
+        },
+        {
+          "role": "mudhaf ilaih, majrur dengan kasrah; mashdar dari akar gh-l-b, tanpa huruf tambahan; -him adalah dhamirnya"
+        },
+        {
+          "role": "sa- untuk waktu yang akan datang; fi'il mudhari', marfu', tandanya nun; wawu adalah fa'ilnya, dan jumlah itu adalah khabar. Madhinya ghalaba, fi'il mujarrad"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Fi'il mujarrad hanya mempunyai huruf-huruf aslinya, fi'il mazid mempunyai satu, dua, atau tiga huruf lebih. عَلِمَ ('alima), “dia telah mengetahui”, adalah mujarrad. عَلَّمَ ('allama), “dia telah mengajar”, bertasydid pada huruf tengahnya, dan تَعَلَّمَ (ta'allama), “dia telah belajar”, mendapat ta' pula."
+    },
+    {
+      "text": "Mujarrad menanyakan apakah ada huruf yang ditambahkan; shahih menanyakan apa huruf-huruf aslinya. وَعَدَ (wa'ada), “dia telah berjanji”, mujarrad tetapi tidak shahih, karena akarnya mengandung wawu. أَكْرَمَ (akrama) shahih tetapi tidak mujarrad."
     }
   ]
 }

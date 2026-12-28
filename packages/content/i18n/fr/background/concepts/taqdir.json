@@ -4,23 +4,98 @@
   "alsoKnownAs": [
     "taqdir",
     "taqdîr",
+    "takdir",
     "muqaddar",
     "muqaddara",
-    "i'rab taqdiri",
-    "i'râb taqdîrî",
-    "sous-entendu"
+    "taqdiruhu",
+    "taqdîruhu",
+    "sous-entendu",
+    "sous-entendu en grammaire arabe",
+    "forme sous-jacente",
+    "restitution"
   ],
-  "definition": "Supposer un mot, une voyelle ou un régissant qui n'est pas prononcé mais dont on a besoin pour expliquer l'i'râb : la voyelle « sous-entendue » sur un mot qui finit par un alif, l'agent caché d'un verbe, le régissant d'un groupe prépositionnel.",
+  "definition": "Supposer ce qui n'est pas dit mais dont on a besoin : la voyelle qu'al-fatâ ne peut pas porter, le « tu » de idrib, « frappe ! », ou un mot omis.",
+  "facts": {
+    "english": "Sous-entendu, ellipse restituée",
+    "asks": "Qu'entend-on ici sans le dire ?",
+    "opposite": "lafz, ce qui est dit"
+  },
   "body": [
-    "Le taqdîr agit à deux niveaux. Sur la finale d'un mot, il donne l'i'râb sous-entendu (i'râb taqdîrî) : dans jâ'a al-fatâ, la damma ne peut pas être prononcée sur l'alif final, et l'on dit qu'elle est muqaddara. Dans la phrase, il fournit ce qui est sous-entendu : dans zaydun fî al-dâri, le groupe fî al-dâri se rattache à un mot non dit comme « se trouvant » (kâ'inun ou istaqarra), et un verbe a un pronom caché pour agent quand aucun n'est exprimé.",
-    "Les commentaires en sont pleins (« son taqdîr est… », « selon le taqdîr de… »), et son abus était l'un des griefs d'Ibn Madâ' contre les grammairiens."
+    "Le taqdîr est la manière dont le grammairien nomme ce qu'une phrase contient sans le dire. Il commence à la fin du mot. Dans جَاءَ الْفَتَى (jâ'a al-fatâ), « le jeune homme est venu », l'agent devrait finir par une damma, mais un alif ne peut pas en porter. La damma est donc là par taqdîr : elle est sous-entendue (muqaddara).",
+    "Il continue dans la phrase. Un verbe a besoin d'un agent, et dans idrib, « frappe ! », on n'en entend aucun ; on suppose donc « tu ». Dans زَيْدٌ فِي الدَّارِ (Zaydun fî al-dâri), « Zayd est dans la maison », le groupe doit se rattacher à quelque chose. La plupart des grammairiens, les Basriens, fournissent un verbe, istaqarra, « il est établi ». Les Koufiens fournissent un participe, « établi ».",
+    "On ne peut omettre un mot que lorsque quelque chose l'indique : un autre mot, ou la situation. À quelqu'un qui arrive, on dit خَيْرَ مَقْدَمٍ (khayra maqdamin), « la meilleure des arrivées ». Le nom est au nasb sans régissant visible, et la situation montre lequel est visé : « tu es arrivé ».",
+    "Dans les commentaires, le terme signifie « sa forme sous-jacente est ». L'auteur cite un groupe de mots, dit taqdîruhu, et le donne en entier. La forme entière explique la finale ou le sens. Ce n'est pas une meilleure façon de dire la phrase."
+  ],
+  "recognise": [
+    "Il manque quelque chose que la règle demande : un agent, un régissant, une voyelle, quelque chose à quoi un groupe puisse s'accrocher.",
+    "Demandez ce que l'auditeur comprend sans qu'on le lui dise. C'est cela que l'on fournit.",
+    "Dans un commentaire, cherchez taqdîruhu, muqaddar ou ay, « c'est-à-dire », avant une version plus longue du même groupe de mots."
+  ],
+  "kinds": [
+    {
+      "name": "Une voyelle",
+      "text": "Sur une dernière lettre qui ne peut pas la porter, ou qui la trouve lourde : « le jeune homme est venu »."
+    },
+    {
+      "name": "Un pronom",
+      "text": "L'agent caché d'un verbe : « frappe ! » contient « tu »."
+    },
+    {
+      "name": "Une particule",
+      "text": "Un an, « que », non prononcé met le verbe au nasb après le li- du but : « Zayd s'est levé pour partir »."
+    },
+    {
+      "name": "Ce à quoi se rattache un groupe",
+      "text": "« Il est établi », pour un groupe qui sert de prédicat."
+    }
   ],
   "examples": [
     {
-      "text": "Le jeune homme est venu : al-fatâ est au raf' par une damma sous-entendue (muqaddara) sur l'alif."
+      "text": "Le jeune homme est venu.",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par une damma sous-entendue sur l'alif"
+        }
+      ]
     },
     {
-      "text": "Zayd est dans la maison : le prédicat est le groupe fî al-dâri, rattaché à un mot sous-entendu (« se trouvant »)."
+      "text": "Zayd est dans la maison.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés à un « il est établi » sous-entendu, et donc le prédicat (khabar)"
+        }
+      ]
+    },
+    {
+      "text": "« Interroge la cité » : c'est-à-dire les gens de la cité.",
+      "source": "Yûsuf 12:82",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; impératif, fixé sur le sukûn : la kasra ne fait que le relier au mot suivant. Son agent est caché : « tu »"
+        },
+        {
+          "role": "complément d'objet dans l'énonciation, au nasb par la fatha ; « les gens de » est sous-entendu avant lui, et son nasb est passé à ce mot"
+        }
+      ]
+    },
+    {
+      "text": "« Le serviteur de Zayd : sa forme sous-jacente est “un serviteur appartenant à Zayd”. » C'est ainsi que les livres emploient le terme : le li- explique pourquoi Zayd est au jarr.",
+      "source": "Hidâyat al-nahw"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le hadhf est la suppression : celui qui parle omet un mot. Le taqdîr y répond : le grammairien dit de quel mot il s'agissait. Dans « Interroge la cité », le hadhf est le mot manquant « gens » ; le taqdîr consiste à le remettre."
+    },
+    {
+      "text": "Le taqdîr fournit une voyelle dont la place est sur le mot. Le mahall ne fournit rien : il dit seulement quel état un autre mot aurait à cet endroit."
     }
   ]
 }

@@ -1,22 +1,97 @@
 {
   "name": "Fi'il lafif",
   "alsoKnownAs": [
-    "lafif",
+    "fi'il lafif",
+    "fiil lafif",
     "lafif mafruq",
     "lafif maqrun",
-    "mafruq",
-    "maqrun"
+    "bina' lafif",
+    "bina' lafif mafruq",
+    "bina' lafif maqrun",
+    "waqa yaqi",
+    "contoh fi'il lafif",
+    "lafif mafruq dan maqrun"
   ],
-  "definition": "Fi'il dengan dua huruf 'illat pada akarnya: lafif mafruq (terpisah) jika keduanya adalah fa' fi'il dan lam fi'il, seperti waqa; lafif maqrun (bergandeng) jika keduanya adalah 'ain fi'il dan lam fi'il, seperti thawa.",
+  "definition": "Fi'il dengan dua huruf asli yang berupa huruf 'illat: berdampingan, seperti thawa, “melipat”, atau diselingi huruf shahih, seperti waqa, “menjaga”.",
+  "facts": {
+    "english": "Tidak ada padanannya",
+    "opposite": "الصَّحِيحُ (ash-shahihu), fi'il shahih"
+  },
   "body": [
-    "Lafif mafruq menerima perubahan mitsal dan naqish sekaligus, sehingga fi'il amarnya dapat menyusut menjadi satu huruf: dari waqa, “menjaga”, fi'il amarnya qi. Lafif maqrun mempertahankan huruf tengahnya dan memperlakukan huruf terakhirnya seperti pada naqish (thawa, yathwi). Kitab-kitab sharaf menutup pembahasan fi'il mu'tal dengan bab ini."
+    "Akar وَقَى (waqa), “dia telah menjaga”, adalah w-q-y: wawu di awal dan ya' di akhir. Akar طَوَى (thawa), “dia telah melipat”, adalah th-w-y: kedua huruf 'illatnya berdampingan. Fi'il seperti itu disebut lafif, “terbungkus”. Marah al-Arwah menjelaskan bahwa kedua huruf 'illat terbungkus bersama di dalamnya.",
+    "Macam yang terpisah (mafruq) mengikuti dua kaidah sekaligus. Huruf pertamanya berjalan seperti huruf pertama wa'ada, “berjanji”, dan dibuang dalam mudhari': يَقِي (yaqi), “dia menjaga”. Huruf terakhirnya berjalan seperti huruf terakhir rama, “melempar”, dan dibuang dalam jazem dan dalam fi'il amar. Maka fi'il amar waqa tinggal satu huruf: قِ (qi), “jagalah!”. Ketika waqaf padanya, ha' ditambahkan: قِهْ (qih).",
+    "Macam yang bergandeng (maqrun) lebih sederhana. Huruf tengahnya tetap seakan-akan huruf shahih, dan hanya yang terakhir berubah: thawa yathwi berjalan seperti rama yarmi. Menurut kaidah bagi wawu yang berharakat sesudah fathah, huruf tengahnya pun semestinya menjadi alif. Ia tetap, agar dua perubahan tidak bertemu dalam satu kata.",
+    "Dua perkara yang lebih halus. Huruf pertama macam yang terpisah tetap ada jika tidak ada kasrah sesudahnya: وَجِيَ يَوْجَى (wajiya yauja), “kukunya aus”. Dan asy-Syafiyah juga menyebut maqrun kata yang dua huruf pertamanya huruf 'illat, seperti يَوْمٌ (yaumun), “hari”. Al-'Izzi memberi kata-kata seperti itu macam tersendiri dan menambahkan bahwa tidak ada fi'il yang dibentuk darinya."
+  ],
+  "recognise": [
+    "Temukan akarnya dan hitunglah huruf 'illatnya. Dua huruf menjadikannya lafif.",
+    "Lihatlah di mana keduanya berada: pertama dan ketiga berarti mafruq, kedua dan ketiga berarti maqrun.",
+    "Mudhari' dengan satu huruf saja di antara huruf mudhara'ah dan i panjang di akhir, seperti yaqi, adalah mafruq.",
+    "Wawu yang tetap kokoh sebelum bunyi panjang di akhir, seperti dalam yathwi, menunjuk kepada maqrun."
+  ],
+  "kinds": [
+    {
+      "name": "Lafif mafruq (terpisah)",
+      "text": "Huruf pertama dan ketiganya huruf 'illat. Ia menggabungkan kaidah mitsal dan naqish."
+    },
+    {
+      "name": "Lafif maqrun (bergandeng)",
+      "text": "Huruf kedua dan ketiganya huruf 'illat. Ia berjalan seperti naqish, dan huruf tengahnya tetap."
+    }
   ],
   "examples": [
     {
-      "text": "waqa, fi'il amarnya qi: tinggal satu huruf."
+      "text": "waqa, yaqi, qi, “menjaga”: fi'il amarnya tinggal satu huruf.",
+      "source": "al-Maqshud",
+      "irab": [
+        {
+          "role": "fi'il madhi, akar w-q-y, dari waqaya: ya' menjadi alif, wawu tetap"
+        },
+        {
+          "role": "fi'il mudhari', dari yauqiyu, mengikuti wazan yaf'ilu: wawu dibuang sebelum kasrah, dan dhammah ya' tidak diucapkan"
+        },
+        {
+          "role": "fi'il amar, dari taqi: huruf mudhara'ahnya hilang, dan ya' dibuang sebagaimana dalam jazem"
+        }
+      ]
     },
     {
-      "text": "thawa, yathwi: wawu di tengah tetap."
+      "text": "thawa yathwi, “melipat”: wawu di tengah tetap.",
+      "source": "Marah al-Arwah",
+      "irab": [
+        {
+          "role": "fi'il madhi, akar th-w-y, dari thawaya: hanya ya' yang menjadi alif"
+        },
+        {
+          "role": "fi'il mudhari', dari yathwiyu, mengikuti wazan yaf'ilu: wawu mempertahankan kasrahnya, ya' mati"
+        }
+      ]
+    },
+    {
+      "text": "Jagalah diri kalian dan keluarga kalian dari api neraka.",
+      "source": "at-Tahrim 66:6",
+      "irab": [
+        {
+          "role": "fi'il amar kepada para laki-laki, mabni atas dibuangnya nun; akar w-q-y: huruf asli pertama dan terakhir dibuang, hanya qaf yang tersisa; wawu adalah fa'ilnya, pada tempat rafa'"
+        },
+        {
+          "role": "maf'ul bih pertama, manshub dengan fathah; -kum adalah mudhaf ilaih, pada tempat jar"
+        },
+        {
+          "role": "ma'thuf kepadanya dengan wawu, manshub dengan ya', karena di-i'rab seperti jamak mudzakkar salim; -kum adalah mudhaf ilaih, pada tempat jar"
+        },
+        {
+          "role": "maf'ul bih kedua, manshub dengan fathah"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Setiap lafif yang berupa fi'il mempunyai huruf 'illat di akhirnya, seperti naqish, dan huruf terakhirnya mengikuti kaidah yang sama. Sisa akarnya yang menentukan. رَمَى (rama), dari r-m-y, mempunyai satu huruf 'illat, thawa mempunyai dua."
+    },
+    {
+      "text": "Mitsal mempunyai huruf 'illat hanya di awal, maka fi'il amarnya mempertahankan dua huruf: عِدْ ('id), “berjanjilah!”. Waqa mempunyai huruf 'illat di akhir juga, maka qi mempertahankan satu."
     }
   ]
 }

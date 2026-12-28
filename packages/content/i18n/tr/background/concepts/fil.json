@@ -2,20 +2,100 @@
   "name": "Fiil",
   "alsoKnownAs": [
     "fiil",
+    "fiil nedir arapça",
     "fi'l",
-    "fiiller"
+    "arapça fiiller",
+    "fiilin alametleri",
+    "fiil çeşitleri",
+    "ef'al",
+    "mazi muzari emir",
+    "arapçada eylem"
   ],
-  "definition": "Kendi başına bir ma'nayı üç zamandan biriyle birlikte gösteren kelime: geçmiş, şimdiki zaman veya gelecek.",
+  "definition": "Bir işi veya durumu zamanıyla birlikte bildiren kelime: nasara, “yardım etti”. Mazi, muzari veya emir olur.",
+  "facts": {
+    "english": "Fiil (eylem)",
+    "state": "Yalnız muzaride: ref', nasb veya cezm",
+    "asks": "Ne yapılıyor ve ne zaman?",
+    "plural": "أَفْعَالٌ (ef'al)"
+  },
   "body": [
-    "نَصَرَ (yardım etti) bir iş ve geçmiş bir zaman verir; يَنْصُرُ (yardım ediyor, yardım edecek) işi şimdiki zamanda veya gelecekte; اُنْصُرْ (yardım et!) gelecek zaman için bir emir.",
-    "Acurrumiyye fiile alametlerini verir: önünde kad (قَدْ نَصَرَ), istikbalin sin'i ve sevfe'si (سَيَنْصُرُ) ve sakin te'nis tası (نَصَرَتْ)."
+    "نَصَرَ (nasara), “yardım etti”, bir defada iki şey bildirir: kökünden gelen bir iş ve vezninden gelen bir zaman, yani geçmiş. يَنْصُرُ (yensuru) aynı işin şimdiki veya gelecek zamandaki şeklidir: “yardım eder” veya “yardım edecek”. Emir o işi ister. Kitaplar fiili böyle tarif eder: kendi içinde, üç zamandan biriyle birleşmiş bir ma'na gösterir.",
+    "Fiil her zaman söylenen şeydir, hakkında bir şey söylenen değil. Bu yüzden bir isme muhtaçtır: her fiilin bir faili vardır ve fiil onu merfu yapar. قَامَ زَيْدٌ (kame Zeydün), “Zeyd kalktı”, cümlesinde faili görürsünüz. زَيْدٌ قَامَ (Zeydün kame) cümlesinde ise fail, fiilin içinde müstetir olan “o”dur. İşi bir şeyin üzerine düşen fiilin mansub bir mef'ulü de vardır.",
+    "Üç şekilden yalnız muzari, yani şimdiki ve gelecek zaman, sonunu değiştirir. Onu nasb veya cezm eden bir harf gelinceye kadar merfudur; لَمْ يَضْرِبْ (lem yadrib), “vurmadı”, sözünde lem onu cezm eder. Mazi mebnidir. Basralılara göre emir de mebnidir; Kufeliler, onlarla birlikte Acurrumiyye, ona meczum der.",
+    "Bazı fiiller fiile benzemez. لَيْسَ (leyse), “değildir”, ve ni'me, “ne güzel”, fiillerinin muzarisi ve emri yoktur, ama mazinin te'sini alırlar; bu yüzden en sahih görüşe göre fiildirler."
+  ],
+  "recognise": [
+    "Önüne kad koyun: mazi ve muzari ile gelir, hiçbir isimle gelmez.",
+    "Önüne se-, sevfe veya lem koyun. Biri uyuyorsa muzaridir.",
+    "Sonunda sakin te'nis tasını arayın, ضَرَبَتْ (darabet), “(o kadın) vurdu”, gibi; veya failin te'sini, ضَرَبْتُ (darabtü), “vurdum”, gibi. Bu mazidir.",
+    "Bir şey istiyorsa ve idrib ile idribi, “vur!”, gibi kadın muhatabın ya'sını alabiliyorsa emirdir.",
+    "Elif-lam veya tenvin alıyorsa, ma'nası ne olursa olsun fiil değildir."
+  ],
+  "kinds": [
+    {
+      "name": "Mazi",
+      "text": "Sakin te ile bilinir. Sonu mebnidir; ona bir şey bitişmediğinde fetha üzeredir."
+    },
+    {
+      "name": "Muzari",
+      "text": "Zaid bir hemze, nun, ya veya te ile başlar ve önünde lem durabilir."
+    },
+    {
+      "name": "Emir",
+      "text": "Bir iş ister ve faili olan “sen”i içinde müstetir olarak taşır."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Masdar işi adlandırır, zamanı dışarıda bırakır: ضَرْبٌ (darbün), “vurma”. Fiil onun olduğunu, olduğu veya olması gerektiğini söyler: ضَرَبَ (darabe), “vurdu”. Masdar isimdir ve tenvin alır."
+    },
+    {
+      "text": "صَهْ (sah), “sus!”, emir gibi bir şey ister. Ama kadın muhatabın ya'sını almaz, öyleyse fiil ma'nasında bir isimdir."
+    }
   ],
   "examples": [
     {
-      "text": "kad nasara, yardım etti: kad fiili gösterir."
+      "text": "Yardım etmiştir: kad fiili gösterir.",
+      "irab": [
+        {
+          "role": "yalnız fiillerle gelen bir harf"
+        },
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; faili müstetir hüve zamiridir"
+        }
+      ]
     },
     {
-      "text": "se-yensuru, yardım edecek: se- fiili gösterir."
+      "text": "Yardım edecek: se- muzariyi gösterir.",
+      "irab": [
+        {
+          "role": "se-, istikbal harfi; sonra fiil-i muzari, zamme ile merfu; faili müstetir hüve zamiridir"
+        }
+      ]
+    },
+    {
+      "text": "Bedeviler dedi.",
+      "source": "Hucurat 49/14",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; te'nis tası aslında sakindir, sonraki kelimeye bağlanmak için kesre almıştır"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Vurmadı.",
+      "source": "Nahv-i Mir",
+      "irab": [
+        {
+          "role": "nefy harfi, muzariyi cezm eder"
+        },
+        {
+          "role": "fiil-i muzari, sükun ile meczum; faili müstetir hüve zamiridir"
+        }
+      ]
     }
   ]
 }

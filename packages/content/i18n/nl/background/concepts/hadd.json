@@ -2,18 +2,67 @@
   "name": "De definitie (hadd)",
   "alsoKnownAs": [
     "hadd",
+    "ḥadd",
     "hudud",
     "ta'rif",
     "definitie",
-    "jami' mani'"
+    "definitie in de Arabische grammatica",
+    "jami' mani'",
+    "jami mani",
+    "qayd",
+    "ihtiraz"
   ],
-  "definition": "Een definitie van een term van de grammatica die alles omvat wat hij benoemt en al het andere buitensluit (jami' mani'), op de manier van de logici.",
+  "definition": "Een definitie van een term die alles omvat wat hij benoemt en al het andere buitensluit: in een goede heeft elk woord een taak.",
+  "facts": {
+    "english": "Definitie",
+    "asks": "Wat is het?",
+    "plural": "حُدُودٌ (hudud)"
+  },
   "body": [
-    "Handboeken openen hun hoofdstukken met een hadd, en de commentaren toetsen die woord voor woord: elk woord is een “genus” (jins) of een “onderscheid” (fasl) dat iets uitsluit, en de commentator vraagt wat het buitensluit. De eerste regel van de Ajurrumiyya is het klassieke geval: “de kalam is de uiting, samengesteld, met een volledige betekenis, volgens afspraak”, en de commentatoren leggen uit waarom elk van de vier woorden er staat. De Kitab al-Hudud van al-Rummani verzamelt de definities van de grammatica."
+    "De Ajurrumiyya begint met een definitie: de kalam is اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ (al-lafzu al-murakkabu al-mufidu bi-al-wad'i), “een uiting, samengesteld, met een volledige betekenis, volgens afspraak”. Haal één woord weg en er sluipt iets verkeerds in. Zonder “uiting” zou een knik kalam zijn. Zonder “samengesteld” zou het ene woord “Zayd” dat zijn. Zonder “met een volledige betekenis” zou إِنْ قَامَ زَيْدٌ (in qama Zaydun), “als Zayd opstond …”, dat zijn, hoewel de hoorder nog wacht. “Volgens afspraak” houdt, volgens één lezing, de woorden van een slaper buiten. Een definitie die alles bijeenbrengt wat erbij hoort en alles tegenhoudt wat er niet bij hoort, heet jami' mani'.",
+    "De commentatoren lezen haar zoals de logici dat doen. Het eerste woord is het ruimste, het genus (jins). Elk woord erna is een beperking (qayd) die iets uitsluit. Het actief deelwoord is “wat van een werkwoord afgeleid is”: tot zover komt elk afgeleid naamwoord binnen. “Voor degene in wie de handeling bestaat” sluit het passief deelwoord uit, want op wie geslagen wordt valt de handeling alleen. “Met de betekenis van het gebeuren” sluit een bijvoeglijk naamwoord voor een blijvende eigenschap uit, zoals حَسَنٌ (hasanun), “mooi”.",
+    "Een definitie mag ook het ding dat ze uitlegt niet nodig hebben. De meeste grammatici definieerden het mu'rab woord als “wat zijn uitgang verandert”. Ibn al-Hajib maakte dat tot zijn regel (hukm), niet tot zijn hadd. De leerling wil weten welke woorden mu'rab zijn om hun uitgang te kunnen veranderen, en kan niet bij de verandering beginnen.",
+    "Een hadd laat ook zien wat zijn schrijver erbij wil hebben. Voor al-Zamakhshari is de na'ib al-fa'il van een passief werkwoord een soort fa'il, voor Ibn al-Hajib niet. Dus heeft elk zijn eigen hadd van de fa'il."
+  ],
+  "recognise": [
+    "Zoek het begin: “het is wat …” (huwa ma), “zijn definitie is” (hadduhu), “elk naamwoord dat …” (kullu ismin). Wat volgt, wordt woord voor woord gewogen.",
+    "Neem het eerste woord als het genus en vraag wat het binnenlaat.",
+    "Vraag bij elk volgend woord wat het buitenhoudt. Het commentaar zegt dat met kharaja (“het viel erbuiten”), yukhriju (“het sluit uit”) of ihtiraz 'an (“ter afscherming van”).",
+    "Probeer het geheel op één woord dat erbij hoort en op één dat er niet bij hoort.",
+    "Houd een kenteken ('alama) niet voor een definitie. “Het neemt tanwin” is een kenteken van het naamwoord, en sommige naamwoorden nemen die nooit."
   ],
   "examples": [
     {
-      "text": "De definitie van de kalam in de Ajurrumiyya: de uiting, samengesteld, met een volledige betekenis, volgens afspraak; elk woord sluit iets uit."
+      "text": "De kalam is een uiting, samengesteld, met een volledige betekenis, volgens afspraak. Vier woorden na “de kalam is”, en elk houdt iets buiten.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma"
+        },
+        {
+          "role": "voornaamwoord van de scheiding: het laat zien dat de khabar volgt"
+        },
+        {
+          "role": "khabar, in raf' met de damma"
+        },
+        {
+          "role": "zijn bijvoeglijk naamwoord, in raf' met de damma"
+        },
+        {
+          "role": "een tweede bijvoeglijk naamwoord, in raf' met de damma"
+        },
+        {
+          "role": "partikel van de jarr en zijn naamwoord, in jarr met de kasra"
+        }
+      ]
+    },
+    {
+      "text": "Het naamwoord: “een woord dat in zichzelf op een betekenis duidt, niet verbonden met een van de drie tijden.” “In zichzelf” houdt het partikel buiten, “niet verbonden met een tijd” het werkwoord.",
+      "source": "de Hidaya"
+    },
+    {
+      "text": "“En zijn woorden ‘met de betekenis van het gebeuren’ sluiten de sifa mushabbaha uit”, het bijvoeglijk naamwoord van een blijvende eigenschap. Zo toetst een commentaar een hadd: het neemt een paar woorden en noemt wat ze buitenhouden.",
+      "source": "Sharh Jami"
     }
   ]
 }

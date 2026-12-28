@@ -2,19 +2,92 @@
   "name": "Het partikel",
   "alsoKnownAs": [
     "harf",
-    "partikel"
+    "al-harf",
+    "huruf",
+    "partikel Arabisch",
+    "partikels Arabisch",
+    "voorzetsel Arabisch",
+    "voegwoord Arabisch",
+    "harf al-ma'na"
   ],
-  "definition": "Een woord waarvan de betekenis alleen samen met een ander woord blijkt; het is geen naamwoord en geen werkwoord.",
+  "definition": "Een woord waarvan de betekenis alleen samen met een ander woord blijkt, zoals fi, “in”, of lam, “niet”. Het is geen naamwoord en geen werkwoord.",
+  "facts": {
+    "english": "Partikel: voorzetsel, voegwoord …",
+    "state": "Geen: zijn uitgang is vast",
+    "asks": "“In” wat? “Niet” wat?",
+    "plural": "حُرُوفٌ (huruf)"
+  },
   "body": [
-    "فِي (in), مِنْ (van), لَمْ (deed niet) en هَلْ (is het?) zijn partikels. فِي op zichzelf zegt weinig; فِي البَيْتِ (in het huis) is duidelijk.",
-    "De Ajurrumiyya definieert het partikel door wat het mist: het neemt geen van de kentekens van het naamwoord of van het werkwoord aan. Veel partikels regeren: ze zetten een naamwoord in khafd, of een werkwoord in nasb of jazm."
+    "مِنْ (min), “van”, betekent dat iets ergens begint. Maar waar? Dat zegt pas het volgende woord: سِرْتُ مِنَ الْبَصْرَةِ إِلَى الْكُوفَةِ (sirtu mina al-Basrati ila al-Kufati), “ik reisde van Basra naar Kufa”. Daarom zeggen de boeken dat een partikel een betekenis aangeeft die niet in het woord zelf ligt maar in een ander woord.",
+    "De naam harf betekent “rand”. Het partikel staat aan de rand van de kalam: het is nooit een van de twee kanten van een zin. Het wordt over niets gezegd, en er wordt niets over gezegd. Het dient de andere. Het verbindt twee naamwoorden, zoals in زَيْدٌ فِي الدَّارِ (Zaydun fi al-dari), “Zayd is in het huis”, een werkwoord en een naamwoord, of twee hele zinnen, zoals “als” doet.",
+    "Het heeft geen eigen kenteken. Zijn kenteken is dat geen kenteken van het naamwoord en geen van het werkwoord erop past. Leraren vergelijken het met de zware ha', die je tussen de jim en de kha' herkent doordat hij geen punt heeft.",
+    "Veel partikels regeren: fi zet een naamwoord in jarr, inna zet er een in nasb, lam zet een werkwoord in jazm. Andere, zoals hal, “is het zo?”, en qad, veranderen geen uitgang. Geen partikel wordt ooit zelf geregeerd, en alle hebben ze een vaste uitgang. Let op de naam: een harf is ook een letter van het alfabet. Daarom spreekt de Ajurrumiyya van “het harf dat voor een betekenis komt”."
+  ],
+  "recognise": [
+    "Probeer de kentekens van het naamwoord. Het neemt geen al- en geen tanwin aan.",
+    "Probeer de kentekens van het werkwoord. Het neemt geen qad, geen lam en geen ta' aan.",
+    "Vraag of het een kant van een zin kan zijn. Als er niets over gezegd kan worden en het over niets gezegd kan worden, is het een partikel.",
+    "Ga na of het een betekenis heeft zodra het volgende woord er is. De z van Zayd heeft die nooit: dat is een letter."
+  ],
+  "kinds": [
+    {
+      "name": "Alleen voor naamwoorden",
+      "text": "Zoals de partikels van de jarr: “in het huis”."
+    },
+    {
+      "name": "Alleen voor werkwoorden",
+      "text": "Zoals lam, qad, sa- en sawfa: “hij sloeg niet”."
+    },
+    {
+      "name": "Voor beide",
+      "text": "Zoals hal: “sloeg Zayd?”, “staat Zayd?”. Het regeert geen van beide."
+    }
+  ],
+  "compare": [
+    {
+      "text": "الِابْتِدَاءُ (al-ibtida'), “het beginnen”, is een naamwoord: je kunt ervan zeggen dat het moeilijk is. مِنْ (min), “van”, heeft in de kern dezelfde betekenis, maar er kan niets over gezegd worden."
+    },
+    {
+      "text": "لَيْسَ (laysa) en مَا (ma) zeggen allebei “is niet”. Laysa neemt de ta' van de fa'il aan, لَسْتُ (lastu), “ik ben niet”, dus is het een werkwoord. Ma neemt helemaal geen kenteken aan, dus is het een partikel."
+    }
   ],
   "examples": [
     {
-      "text": "fi l-bayti, in het huis: fi zet al-bayt in khafd."
+      "text": "In het huis.",
+      "irab": [
+        {
+          "role": "partikel van de jarr, met een vaste uitgang"
+        },
+        {
+          "role": "een naamwoord, door fi in jarr gezet, met de kasra"
+        }
+      ]
     },
     {
-      "text": "lam yadhhab, hij ging niet: lam zet het werkwoord in jazm."
+      "text": "Hij ging niet.",
+      "irab": [
+        {
+          "role": "partikel van ontkenning; het zet de mudari' in jazm"
+        },
+        {
+          "role": "mudari' in jazm met de sukun; zijn fa'il is verborgen: “hij”"
+        }
+      ]
+    },
+    {
+      "text": "En over hun ogen ligt een bedekking.",
+      "source": "al-Baqara 2:7",
+      "irab": [
+        {
+          "role": "twee partikels: de waw, “en”, die verbindt, en 'ala, “over”, een partikel van de jarr"
+        },
+        {
+          "role": "een naamwoord in jarr met de kasra; -him is zijn mudaf ilayhi, op de plaats van de jarr. Met 'ala is het de khabar, vooropgeplaatst"
+        },
+        {
+          "role": "mubtada', na zijn khabar geplaatst, in raf' met de damma"
+        }
+      ]
     }
   ]
 }

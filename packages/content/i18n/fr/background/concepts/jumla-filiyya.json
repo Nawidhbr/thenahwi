@@ -4,19 +4,93 @@
   "alsoKnownAs": [
     "jumla filiyya",
     "jumla fi'liyya",
-    "phrase verbale"
+    "al-jumla al-fi'liyya",
+    "joumla filiya",
+    "phrase verbale",
+    "phrase verbale en arabe",
+    "phrase verbale arabe",
+    "ordre verbe sujet objet",
+    "phrase VSO"
   ],
-  "definition": "Une phrase qui commence par un verbe. Dans sa forme la plus simple, c'est un verbe et son agent (fâ'il).",
+  "definition": "Une phrase qui commence par un verbe, comme qâma Zaydun, « Zayd s'est levé » : un verbe, son agent (fâ'il), et un objet si le verbe en prend un.",
+  "facts": {
+    "english": "Phrase verbale, le verbe d'abord",
+    "state": "L'agent au raf', les compléments au nasb",
+    "opposite": "jumla ismiyya, la phrase nominale"
+  },
   "body": [
-    "قَامَ زَيْدٌ (« Zayd s'est levé »), كَتَبَ الطَّالِبُ الدَّرْسَ (« l'étudiant a écrit la leçon »). Le verbe vient d'abord, puis l'agent, puis, pour un verbe qui en prend un, le complément d'objet.",
-    "Quand l'agent est un nom placé après le verbe, le verbe reste au singulier dans l'usage que suivent les livres : قَامَ الرِّجَالُ (« les hommes se sont levés »)."
+    "قَامَ زَيْدٌ (qâma Zaydun), « Zayd s'est levé », c'est un verbe et un nom, et rien ne manque. Le verbe est ce que l'on dit, et le nom qui le suit, son agent (fâ'il), est celui dont on le dit. Un verbe qui va plus loin a aussi un complément d'objet : كَتَبَ زَيْدٌ الدَّرْسَ (kataba Zaydun al-darsa), « Zayd a écrit la leçon ».",
+    "Verbe, agent, complément d'objet : c'est l'ordre naturel. Le complément d'objet peut se déplacer : avant l'agent, ou même en tête, الدَّرْسَ كَتَبَ زَيْدٌ (al-darsa kataba Zaydun). L'agent ne peut pas se tenir devant son verbe. Mettez Zayd en premier, et il devient un mubtada', et la phrase une phrase nominale. Ainsi disent les Basriens ; les Koufiens admettent l'agent en tête.",
+    "Devant un agent qui est un nom, le verbe reste au singulier : قَامَ الرِّجَالُ (qâma al-rijâlu), « les hommes se sont levés ». Si vous ne voyez pas d'agent, c'est un pronom, attaché au verbe ou caché en lui. Un seul mot écrit peut donc être une phrase verbale entière : اضْرِبْ (idrib), « frappe ! », contient « tu ».",
+    "Si le verbe est au passif, le substitut de l'agent prend sa place. Une condition avec sa réponse compte elle aussi comme une phrase verbale, et de même « ô Zayd ! », car le mot yâ tient lieu de « j'appelle ». Al-Izhâr de Birgivî donne la règle en termes généraux : ce qui rend une phrase verbale, c'est un verbe, ou un mot qui agit comme un verbe, avec son agent, et non l'apparence du premier mot."
+  ],
+  "recognise": [
+    "Regardez le premier mot qui n'est pas une particule. Si c'est un verbe, la phrase est verbale.",
+    "Trouvez l'agent : le nom au raf' après le verbe, ou un pronom dans le verbe.",
+    "Voyez si des noms au nasb suivent : des compléments d'objet, un temps, un lieu, une manière d'être.",
+    "Si la phrase s'ouvre par un nom au nasb et qu'un verbe suit, voyez si le verbe le régit. C'est alors un complément d'objet placé en premier, et la phrase est tout de même verbale."
+  ],
+  "kinds": [
+    {
+      "name": "Un verbe et un agent visible",
+      "text": "Le verbe reste au singulier, quel que soit le nombre de l'agent."
+    },
+    {
+      "name": "Un verbe avec un pronom comme agent",
+      "text": "Attaché, comme ici le -tu, « je », ou caché, comme « il » dans daraba, « il a frappé »."
+    },
+    {
+      "name": "Un verbe au passif et son substitut",
+      "text": "L'agent n'est pas nommé, et le complément d'objet se tient à sa place."
+    },
+    {
+      "name": "Une condition et sa réponse",
+      "text": "Deux verbes au jazm liés par إِنْ (in), « si » : « si tu m'honores, je t'honorerai »."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd s'est levé."
+      "text": "Zayd s'est levé.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "L'étudiant a écrit la leçon."
+      "text": "L'étudiant a écrit la leçon.",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "C'est Toi seul que nous adorons. Le complément d'objet se tient en premier, et la phrase reste verbale.",
+      "source": "al-Fâtiha 1:5",
+      "irab": [
+        {
+          "role": "complément d'objet, placé en premier : un pronom isolé, en position de nasb"
+        },
+        {
+          "role": "mudâri' au raf' par la damma ; son agent est caché : « nous »"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Retournez قَامَ زَيْدٌ (qâma Zaydun), et vous avez زَيْدٌ قَامَ (Zaydun qâma), une phrase nominale dont le khabar est une petite phrase verbale. Avec un duel, vous l'entendez dans le verbe : ضَرَبَ الزَّيْدَانِ (daraba al-Zaydâni), mais الزَّيْدَانِ ضَرَبَا (al-Zaydâni darabâ)."
     }
   ]
 }

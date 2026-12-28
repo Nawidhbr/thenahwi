@@ -1,22 +1,96 @@
 {
   "name": "Huruf (harf)",
   "alsoKnownAs": [
-    "harf",
     "huruf",
+    "harf",
+    "al-harf",
+    "huruf dalam nahwu",
+    "kalimah huruf",
+    "pengertian huruf",
     "harf ma'na",
-    "huruf ma'ani"
+    "huruf ma'ani",
+    "tanda huruf",
+    "contoh huruf bahasa Arab",
+    "huruf jar"
   ],
-  "definition": "Kalimah yang maknanya hanya tampak bersama kata lain; ia bukan isim dan bukan fi'il.",
+  "definition": "Kata yang maknanya hanya tampak bersama kata lain, seperti fi, “di dalam”, atau lam, “tidak”. Ia bukan isim dan bukan fi'il.",
+  "facts": {
+    "english": "Kata tugas: kata depan, kata hubung …",
+    "state": "Tidak ada: akhirnya tetap (mabni)",
+    "asks": "“Di dalam” apa? “Tidak” apa?",
+    "plural": "حُرُوفٌ (huruf)"
+  },
   "body": [
-    "فِي (di dalam), مِنْ (dari), لَمْ (tidak) dan هَلْ (apakah?) adalah huruf. فِي sendirian hanya sedikit maknanya; فِي البَيْتِ (di dalam rumah) jelas.",
-    "Jurumiyah mendefinisikan huruf dengan apa yang tidak dimilikinya: ia tidak menerima satu pun tanda isim maupun tanda fi'il. Banyak huruf menjadi 'amil: ia menjadikan isim khafadh, atau menjadikan fi'il nashab atau jazem."
+    "مِنْ (min), “dari”, berarti bahwa sesuatu bermula di suatu tempat. Tetapi di mana? Hanya kata berikutnya yang memberitahukan: سِرْتُ مِنَ الْبَصْرَةِ إِلَى الْكُوفَةِ (sirtu minal-Bashrati ilal-Kufati), “aku telah berjalan dari Bashrah ke Kufah”. Maka kitab-kitab mengatakan bahwa huruf menunjukkan makna bukan pada dirinya sendiri, melainkan pada kata lain.",
+    "Nama harf berarti “tepi”. Huruf berada di tepi pembicaraan: ia tidak pernah menjadi salah satu dari kedua sisi sebuah jumlah. Ia tidak dikatakan tentang apa pun, dan tidak ada yang dikatakan tentangnya. Ia melayani yang lain. Ia menghubungkan dua isim, seperti dalam زَيْدٌ فِي الدَّارِ (Zaidun fid-dari), “Zaid berada di dalam rumah”, fi'il dengan isim, atau dua jumlah yang utuh, seperti “jika”.",
+    "Ia tidak mempunyai tanda sendiri. Tandanya adalah bahwa tidak ada tanda isim dan tidak ada tanda fi'il yang cocok dengannya. Para guru membandingkannya dengan ha' (ح), yang dikenali di antara jim dan kha' karena tidak mempunyai titik.",
+    "Banyak huruf menjadi 'amil: fi menjarkan isim, inna menashabkan isim, lam menjazemkan fi'il. Yang lain, seperti hal (هَلْ), “apakah?”, dan qad, tidak mengubah akhir kata apa pun. Tidak ada huruf yang menjadi ma'mul, dan semuanya mabni. Berhati-hatilah dengan namanya: harf juga berarti huruf hijaiyah. Itulah sebabnya Jurumiyah berbicara tentang “huruf yang datang untuk suatu makna”."
+  ],
+  "recognise": [
+    "Cobalah tanda-tanda isim. Ia tidak menerima al- dan tidak menerima tanwin.",
+    "Cobalah tanda-tanda fi'il. Ia tidak menerima qad, tidak menerima lam, dan tidak menerima ta'.",
+    "Tanyakan apakah ia dapat menjadi salah satu sisi jumlah. Jika tidak ada yang dapat dikatakan tentangnya dan ia tidak dapat dikatakan tentang apa pun, ia huruf.",
+    "Periksalah apakah ia bermakna begitu kata berikutnya ada. Huruf z pada Zaid tidak pernah bermakna: itu huruf hijaiyah."
+  ],
+  "kinds": [
+    {
+      "name": "Hanya sebelum isim",
+      "text": "Seperti huruf jar: “di dalam rumah”."
+    },
+    {
+      "name": "Hanya sebelum fi'il",
+      "text": "Seperti lam, qad, sa-, dan saufa: “dia tidak memukul”."
+    },
+    {
+      "name": "Sebelum keduanya",
+      "text": "Seperti hal (هَلْ): “apakah Zaid telah memukul?”, “apakah Zaid sedang berdiri?”. Ia tidak menjadi 'amil bagi keduanya."
+    }
+  ],
+  "compare": [
+    {
+      "text": "الِابْتِدَاءُ (al-ibtida'u), “permulaan”, adalah isim: Anda dapat mengatakan tentangnya bahwa ia sulit. مِنْ (min), “dari”, pada dasarnya mempunyai makna yang sama, tetapi tidak ada yang dapat dikatakan tentangnya."
+    },
+    {
+      "text": "لَيْسَ (laisa) dan مَا (ma) keduanya berarti “bukan, tidak”. Laisa menerima ta' fa'il, لَسْتُ (lastu), “aku bukan”, maka ia fi'il. Ma tidak menerima tanda apa pun, maka ia huruf."
+    }
   ],
   "examples": [
     {
-      "text": "fil-baiti, di dalam rumah: fi menjadikan al-baitu khafadh."
+      "text": "Di dalam rumah.",
+      "irab": [
+        {
+          "role": "huruf jar, mabni"
+        },
+        {
+          "role": "isim, dijarkan oleh fi, dengan kasrah"
+        }
+      ]
     },
     {
-      "text": "lam yadzhab, dia tidak pergi: lam menjadikan fi'il itu jazem."
+      "text": "Dia tidak pergi.",
+      "irab": [
+        {
+          "role": "huruf nafi; ia menjazemkan fi'il mudhari'"
+        },
+        {
+          "role": "fi'il mudhari', majzum dengan sukun; fa'ilnya dhamir mustatir: “dia”"
+        }
+      ]
+    },
+    {
+      "text": "Dan di atas penglihatan mereka ada penutup.",
+      "source": "al-Baqarah 2:7",
+      "irab": [
+        {
+          "role": "dua huruf: wawu, “dan”, yang meng-'athaf-kan, dan 'ala, “di atas”, huruf jar"
+        },
+        {
+          "role": "isim, majrur dengan kasrah; -him mudhaf ilaihnya, pada tempat jar. Bersama 'ala ia menjadi khabar yang didahulukan"
+        },
+        {
+          "role": "mubtada' yang diakhirkan sesudah khabarnya, marfu' dengan dhammah"
+        }
+      ]
     }
   ]
 }

@@ -4,24 +4,122 @@
   "alsoKnownAs": [
     "istithna",
     "istithnâ'",
-    "exception",
+    "istisna",
+    "al istithna",
+    "exception en arabe",
     "illa",
     "illâ",
     "excepté",
     "mustathna",
-    "mustathnâ"
+    "al-mustathnâ",
+    "mustathnâ minhu",
+    "ghayr et siwâ"
   ],
-  "definition": "Retirer un mot de ce qui a été dit du reste, avec illâ ou ses sœurs ; le mot retiré est le mustathnâ.",
+  "definition": "Retirer quelqu'un de ce qui est dit des autres, avec illâ, « sauf » : « les gens se sont levés, sauf Zayd ». Celui qu'on retire est le mustathnâ.",
+  "facts": {
+    "english": "L'exception (sauf, excepté) ; pas de terme propre",
+    "state": "Mustathnâ : nasb, badal, ou selon son régissant",
+    "asks": "Tous sauf qui ?"
+  },
   "body": [
-    "Après illâ, dans une phrase complète et affirmative, le mustathnâ est au nasb : qâma al-qawmu illâ zaydan. Dans une phrase complète et négative, il peut suivre comme badal ou être au nasb : mâ qâma ahadun illâ zaydun / zaydan. Dans une phrase incomplète, il prend le cas que lui donne le régissant : mâ qâma illâ zaydun.",
-    "Après ghayr, siwâ, suwâ et sawâ', il est au jarr ; après khalâ, 'adâ et hâshâ, au nasb ou au jarr."
+    "Dans قَامَ الْقَوْمُ إِلَّا زَيْدًا (qâma al-qawmu illâ Zaydan), « les gens se sont levés, sauf Zayd », illâ retire Zayd de ce qui est dit des autres. Zayd est le mustathnâ, « l'excepté ». Les gens sont le mustathnâ minhu, « ce dont on l'excepte ».",
+    "L'i'râb après illâ dépend de deux questions. Le groupe est-il nommé ? La phrase est alors complète (tâmm). Est-elle sans négation, interdiction ni interrogation ? Elle est alors affirmative (mûjab). Dans une phrase complète et affirmative, le mustathnâ est au nasb, et rien d'autre n'est permis. Dans une phrase complète qui n'est pas affirmative, le mieux est qu'il suive le groupe comme badal : مَا قَامَ أَحَدٌ إِلَّا زَيْدٌ (mâ qâma ahadun illâ Zaydun), « personne ne s'est levé, sauf Zayd ». Le nasb, illâ Zaydan, est permis aussi.",
+    "Si le groupe n'est pas nommé, illâ n'a pas d'effet sur l'i'râb. Dans مَا قَامَ إِلَّا زَيْدٌ (mâ qâma illâ Zaydun), « nul ne s'est levé que Zayd », Zayd est l'agent du verbe. Une telle phrase veut dire « seulement ».",
+    "Un mustathnâ placé avant le groupe est au nasb, même après une négation. Al-Kâfiya ne permet que cela ; Ibn Mâlik rapporte aussi un raf', mais choisit le nasb. Après ghayr et siwâ, qui sont des noms, le mustathnâ est au jarr (khafd), et ghayr lui-même prend l'état que le mustathnâ aurait après illâ."
+  ],
+  "recognise": [
+    "Trouvez le mot de l'exception : illâ, ghayr, siwâ, khalâ, 'adâ ou hâshâ.",
+    "Cherchez le groupe avant lui. S'il n'est pas nommé, couvrez la négation et illâ et continuez à lire : le mot a sa place ordinaire dans la phrase.",
+    "Si le groupe est nommé, cherchez une négation, une interdiction ou une interrogation. S'il n'y en a pas : le nasb.",
+    "S'il y en a une : le même état que le groupe, ou le nasb."
+  ],
+  "kinds": [
+    {
+      "name": "Jointe",
+      "text": "L'excepté faisait partie du groupe."
+    },
+    {
+      "name": "Disjointe",
+      "text": "Il n'a jamais fait partie du groupe : « les gens sont venus à moi, sauf un âne ». Il est au nasb ; seule la tribu de Tamîm permet aussi le badal après une négation."
+    },
+    {
+      "name": "Vidée",
+      "text": "Le groupe n'est pas nommé ; le régissant est donc libre pour le mot qui suit illâ : « Muhammad n'est qu'un messager » (Âl 'Imrân 3:144)."
+    },
+    {
+      "name": "Avec khalâ, 'adâ, hâshâ",
+      "text": "Pris comme verbes, ils donnent le nasb ; pris comme particules, le jarr. Après mâ khalâ, mâ 'adâ, laysa et lâ yakûnu, il n'y a que le nasb."
+    }
   ],
   "examples": [
     {
-      "text": "Les gens se sont levés, sauf Zayd."
+      "text": "Les gens se sont levés, sauf Zayd.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma ; le mustathnâ minhu"
+        },
+        {
+          "role": "particule d'exception"
+        },
+        {
+          "role": "mustathnâ, au nasb par la fatha"
+        }
+      ]
     },
     {
-      "text": "Personne ne s'est levé, sinon Zayd (al-Âjurrûmiyya)."
+      "text": "Nul ne s'est levé que Zayd.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "particule de négation"
+        },
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "particule d'exception, sans effet sur l'i'râb"
+        },
+        {
+          "role": "l'agent (fâ'il) de qâma, au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Ils en burent, sauf un petit nombre d'entre eux.",
+      "source": "al-Baqara 2:249",
+      "irab": [
+        {
+          "role": "le fâ' coordonne ; verbe au passé, fixé sur la damma ; le wâw est son agent, et le mustathnâ minhu"
+        },
+        {
+          "role": "particule du jarr et pronom en position de jarr ; rattachés au verbe"
+        },
+        {
+          "role": "particule d'exception"
+        },
+        {
+          "role": "mustathnâ, au nasb par la fatha"
+        },
+        {
+          "role": "particule du jarr et pronom en position de jarr ; ensemble, ils qualifient qalîlan"
+        }
+      ]
+    },
+    {
+      "text": "Ils ne l'auraient pas fait, sauf un petit nombre d'entre eux : après une négation, un badal au raf'. Ibn 'Âmir lit qalîlan, au nasb.",
+      "source": "al-Nisâ' 4:66"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dans mâ qâma ahadun illâ Zaydun, « personne ne s'est levé, sauf Zayd », Zayd est excepté par le sens et badal de ahadun par l'i'râb : raf' après raf'. Après une phrase affirmative, c'est impossible : « Zayd » à la place de « les gens » dirait que Zayd s'est levé."
+    },
+    {
+      "text": "Ghayr est à l'origine un adjectif, « autre que », et suit alors son nom. Dans une exception, il prend l'état du mustathnâ : قَامَ الْقَوْمُ غَيْرَ زَيْدٍ (qâma al-qawmu ghayra Zaydin). Illâ, à son tour, peut vouloir dire « autre que », comme dans « des dieux autres que Dieu » (al-Anbiyâ' 21:22)."
     }
   ]
 }

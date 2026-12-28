@@ -1,20 +1,83 @@
 {
   "name": "Nahiv ilmi",
+  "title": "Nahiv (النحو) nedir? Arapça nahiv ilmi ve konusu",
   "alsoKnownAs": [
     "nahiv",
+    "nahiv nedir",
     "nahv",
+    "nahiv ilmi",
     "ilm-i nahiv",
-    "Arapça dil bilgisi",
-    "i'rab"
+    "arapça nahiv",
+    "arapça gramer",
+    "arapça dil bilgisi",
+    "arapça söz dizimi",
+    "sarf ve nahiv",
+    "nahiv dersleri",
+    "nahiv kitapları"
   ],
-  "definition": "Kelimelerin nasıl birleşip cümle olduğunu ve her kelimenin görevini gösteren sonları (i'rab) bildiren ilim.",
+  "definition": "Nahiv, kelimelerin nasıl birleşip cümle olduğunun ve her kelimenin görevini gösteren sonların (i'rab) ilmidir.",
+  "facts": {
+    "english": "Söz dizimi; geniş ma'nada Arapça dil bilgisi",
+    "asks": "Bu kelime cümlede ne yapar?",
+    "opposite": "sarf, tek kelimenin ilmi"
+  },
   "body": [
-    "Nahiv kelimeye cümlenin içinde bakar: fail mi, mef'ul mü olduğuna, son harfinin neden zamme, fetha veya kesre taşıdığına ve hangi kelimelerin başkalarında amel ettiğine. Kitaplar ona kelimelerin sonlarının i'rab ve bina bakımından durumlarını bildiren ilim der.",
-    "Gayesi, Kur'an'ın ve Sünnet'in Arapçasında dili hatadan korumak ve metinleri anlayarak okumaktır. Acurrumiyye gibi ilk kitapları kelamın ne olduğuyla ve kelimelerin nasıl ayrıldığıyla başlar."
+    "ضَرَبَ زَيْدٌ عَمْرًا (darabe Zeydün Amran), “Zeyd Amr'ı dövdü”, cümlesinde -ün sonu kimin dövdüğünü, -en sonu kimin dövüldüğünü gösterir. İsimlerin yerini değiştirin, ضَرَبَ عَمْرًا زَيْدٌ (darabe Amran Zeydün), döven yine Zeyd'dir. Nahiv böyle sonları açıklar: her kelimenin hangi görevde olduğunu ve onun sonunu hangi kelimenin getirdiğini.",
+    "Hidayetü'n-nahv, talebenin bir ilme başlamadan önce bilmesi gereken üç şeyi verir. Tarifi: nahiv, kelimelerin sonlarının değişme (i'rab) veya sabit kalma (bina) bakımından durumlarının ve kelimelerin nasıl birleştirildiğinin kendisiyle bilindiği kaidelerin ilmidir. Konusu: kelime ve kelam. Gayesi: zihni Arapçanın lafzında hatadan korumak. Meyvesi Kur'an'ı, Sünnet'i ve alimlerin kitaplarını anlayarak okuyabilmektir.",
+    "Gelenek, kurucusu olarak Basralı Ebu'l-Esved ed-Düeli'yi (ö. 69/688) anar. Bilinen bir rivayette Ali b. Ebu Talib ona kelimenin kısımlarını vermiş ve “bu yolu tut” (unhu haze'n-nahve) demiştir; bu da adı açıklardı. İlk büyük kitap, Halil'in talebesi Sibeveyh'in (ö. yaklaşık 180/796) el-Kitab'ıdır.",
+    "Önce ne öğrenilir? Kelamın ne olduğu; isim, fiil ve harf; sonra i'rab, dört çeşidi ve onların alametleri; sonra merfu, mansub ve mecrur kelimeler. Bu, Arap dünyasında Acurrumiyye'den, Hindistan'da Nahv-i Mir'den, Osmanlı ülkelerinde Birgivi'nin Avamil'inden öğrenilir. Kafiye ve Elfiyye sonda gelir. Henüz hiçbir şey bilmeyen kimse, sarf ve nahvin ilk terimlerini tek tek açıklayan ücretsiz ilk kitabımız Mebadi (0. seviye) ile başlayabilir."
+  ],
+  "recognise": [
+    "Soru bir kelimenin son harfi ve onun niçin bu harekeyi aldığı hakkında mı? Bu nahivdir.",
+    "Bir kelimenin görevi hakkında mı: fail, mef'ul, sıfat, haber? Bu da nahivdir.",
+    "Kelimenin içi, kökü, vezni veya zamanı hakkında mı? Öyleyse sarftır. Darabe'den yadribü'ye şekil değişir: sarf. Yadribü'den lem yadrib'e son, bir amil sebebiyle değişir: nahiv.",
+    "Kimin konuştuğuna bakın. Eski kullanımda nahiv, sarf da içinde olmak üzere dil bilgisinin tamamıdır; Elfiyye'nin başında olduğu gibi."
+  ],
+  "compare": [
+    {
+      "text": "Sarf kelimeyi şekillendirir, nahiv onu cümlede işe koyar. ضَرَبَ زَيْدٌ (darabe Zeydün) cümlesinde زَيْدٌ (Zeydün) kelimesinin fail olması nahivdir. Darabe'nin d-r-b kökünden bir fiil-i mazi olması ve darib ile madrub'un ondan yapılması ise sarftır."
+    },
+    {
+      "text": "İ'rab, bir amilin kelimenin sonunda meydana getirdiği değişikliktir. Nahvin kalbidir, ama tamamı değildir: nahiv sonu hiç değişmeyen kelimeleri ve kelimelerin sırasını da ele alır."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd Amr'ı dövdü: Zeyd fail olarak -ün ile, Amr mef'ul olarak -en ile biter."
+      "text": "Zeyd Amr'ı dövdü.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd kalktı; Zeyd'i gördüm; Zeyd'e uğradım. Üç görevde bir isim, üç sonla.",
+      "source": "Acurrumiyye"
+    },
+    {
+      "text": "Hani Rabbi İbrahim'i sınamıştı. Sınanan önce durur; sınayanın kim olduğunu sonlar gösterir.",
+      "source": "Bakara 2/124",
+      "irab": [
+        {
+          "role": "vav atf harfi; iz, “-dığı zaman”, geçmiş zaman ismi, sükun üzere mebni, mahallen mansub; kesre onu yalnız sonraki kelimeye bağlar"
+        },
+        {
+          "role": "fiil-i mazi, elif üzerinde takdir edilen fetha üzere mebni"
+        },
+        {
+          "role": "mef'ulün bih, failden öne alınmış, fetha ile mansub; gayr-i munsarif, bu yüzden tenvinsiz"
+        },
+        {
+          "role": "failidir, sona bırakılmış, zamme ile merfu; he zamiri (“onun”) muzafun ileyh, mahallen mecrur, İbrahim'e döner"
+        }
+      ]
     }
   ]
 }

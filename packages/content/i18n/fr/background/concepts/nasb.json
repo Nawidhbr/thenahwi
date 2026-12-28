@@ -1,0 +1,111 @@
+{
+  "name": "Le nasb (l'état en -a)",
+  "transliteration": "al-nasb",
+  "alsoKnownAs": [
+    "nasb",
+    "nasab",
+    "mansub",
+    "mansoub",
+    "mansûb",
+    "accusatif",
+    "accusatif arabe",
+    "subjonctif",
+    "cas direct",
+    "fatha"
+  ],
+  "definition": "Le cas du complément d'objet, et le mode du verbe au présent après lan. Son signe de base est -a : ra'aytu Zaydan, « j'ai vu Zayd ».",
+  "facts": {
+    "english": "Accusatif (nom), subjonctif (verbe)",
+    "state": "Des noms et des verbes au présent",
+    "asks": "Qui ? Quoi ? Quand ? Où ? Comment ? Pourquoi ?"
+  },
+  "body": [
+    "Dans رَأَيْتُ زَيْدًا (ra'aytu Zaydan), « j'ai vu Zayd », le nom finit en -an. Zayd ne voit pas : c'est lui qui est vu. L'état qui le montre est le nasb, et un mot dans cet état est mansûb. Les verbes l'ont aussi : لَنْ يَضْرِبَ (lan yadriba), « il ne frappera pas ».",
+    "La plupart des noms au nasb sont des surplus (fadla). La phrase est complète sans eux, et ils ajoutent qui, quand, où, comment ou pourquoi. Hidâyat al-nahw et al-Kâfiya en comptent douze : les cinq compléments, le hâl, le tamyîz, le nom après « sauf », et quatre qu'un mot particulier met au nasb, parmi lesquels le nom de inna et le prédicat de kâna. Ibn al-Hâjib les résume : le nasb est la marque du fait d'être complément (maf'ûl).",
+    "Un verbe au présent (mudâri') est au nasb après quatre particules : أَنْ (an, « que »), lan (« ne pas », au futur), kay (« afin que ») et idhan (« alors »). Il est aussi au nasb après quelques autres, comme hattâ (« jusqu'à ce que ») et le li- du but.",
+    "Le nasb emprunte souvent sa forme. Au duel et dans les deux pluriels sains, il ressemble au jarr, et dans les cinq verbes au jazm. Le piège le plus connu est رَأَيْتُ الْمُسْلِمَاتِ (ra'aytu al-muslimâti), « j'ai vu les musulmanes » : le mot finit en -i, et c'est pourtant le complément d'objet, au nasb."
+  ],
+  "recognise": [
+    "Un verbe au présent : cherchez avant lui l'une des particules du nasb.",
+    "Un nom : trouvez d'abord le noyau, un verbe avec son agent ou un sujet avec son prédicat. Ce qui reste, sans particule du jarr devant lui, est en règle générale au nasb.",
+    "Demandez ce qu'il ajoute : qui ou quoi (le complément d'objet), quand ou où, comment (le hâl), sous quel rapport (le tamyîz), pourquoi.",
+    "Cherchez inna ou kâna. Inna met au nasb le premier de ses deux noms, kâna le second.",
+    "Vérifiez le signe qui appartient à cette sorte de mot, et pas seulement le -a."
+  ],
+  "kinds": [
+    {
+      "name": "La fatha",
+      "text": "Le signe de base : au singulier, au pluriel brisé, et dans un verbe au présent à la fin duquel rien n'est attaché."
+    },
+    {
+      "name": "L'alif",
+      "text": "Dans les cinq noms : « j'ai vu ton père »."
+    },
+    {
+      "name": "La kasra",
+      "text": "Au pluriel féminin sain, à la place de la fatha."
+    },
+    {
+      "name": "Le yâ'",
+      "text": "Au duel (-ayni) et au pluriel masculin sain (-îna) : « j'ai vu les deux hommes »."
+    },
+    {
+      "name": "La suppression du nûn",
+      "text": "Dans les cinq verbes : yadribûna devient lan yadribû, « ils ne frapperont pas »."
+    }
+  ],
+  "examples": [
+    {
+      "text": "J'ai vu Zayd.",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent, en position de raf'"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Zayd ne se lèvera pas : le nasb dans un nom et dans un verbe.",
+      "source": "Qatr al-nadâ",
+      "irab": [
+        {
+          "role": "particule qui met son nom au nasb et son prédicat au raf'"
+        },
+        {
+          "role": "le nom de inna, au nasb par la fatha"
+        },
+        {
+          "role": "particule qui nie le futur et donne le nasb"
+        },
+        {
+          "role": "mudâri' au nasb par la fatha ; son agent est caché : « il ». « Ne se lèvera pas » est le prédicat de inna"
+        }
+      ]
+    },
+    {
+      "text": "Dieu a créé les cieux.",
+      "source": "al-'Ankabût 29:44",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "complément d'objet, au nasb par la kasra, comme pluriel féminin sain"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Au duel et dans les pluriels sains, les deux ont une seule forme : رَأَيْتُ مُسْلِمِينَ (ra'aytu muslimîna), « j'ai vu des musulmans », et مَرَرْتُ بِمُسْلِمِينَ (marartu bi-muslimîna), « je suis passé près de musulmans ». C'est le mot qui précède qui décide : un verbe qui veut un complément d'objet donne le nasb, une particule du jarr ou un annexé (mudâf) donne le jarr."
+    },
+    {
+      "text": "Les cinq verbes perdent leur nûn dans les deux. Regardez la particule : لَنْ يَضْرِبُوا (lan yadribû), « ils ne frapperont pas », est au nasb ; لَمْ يَضْرِبُوا (lam yadribû), « ils n'ont pas frappé », est au jazm."
+    }
+  ]
+}

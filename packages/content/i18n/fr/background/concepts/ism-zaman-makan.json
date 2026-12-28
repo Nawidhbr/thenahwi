@@ -3,22 +3,116 @@
   "transliteration": "ism al-zamân wa-l-makân",
   "alsoKnownAs": [
     "ism al-zaman wal-makan",
+    "ism zaman",
+    "ism makan",
+    "ism al-makan",
     "nom de lieu",
+    "nom de lieu en arabe",
     "nom de temps",
+    "nom de temps et de lieu",
+    "ism al-zarf",
     "maf'al",
-    "masdar mimi",
-    "masdar mîmî"
+    "maf'il"
   ],
-  "definition": "Un nom sur le schème maf'al ou maf'il pour le temps ou le lieu d'une action : mansar, « le lieu ou le temps où l'on aide ».",
+  "definition": "Un nom tiré d'un verbe pour le lieu ou le temps de l'acte, avec ma- devant : majlis, « lieu où l'on s'assied », de yajlisu, « il s'assied ».",
+  "facts": {
+    "english": "Nom de lieu et de temps",
+    "asks": "Où ? Quand ?",
+    "plural": "مَفَاعِلُ (mafâ'il), comme manâsir"
+  },
   "body": [
-    "À partir d'un verbe trilitère, il est maf'al quand le présent a un a ou un u au milieu (mansar, de yansuru) et maf'il quand il a un i (majlis, de yajlisu) ; à partir des verbes augmentés, il prend la forme du participe passif. Le même schème maf'al forme aussi le « masdar en mîm » (masdar mîmî), le nom verbal précédé d'un mîm : le contexte dit lequel est visé."
+    "De يَجْلِسُ (yajlisu), « il s'assied », l'arabe tire الْمَجْلِسُ (al-majlisu), « le lieu où l'on s'assied ». La marque est un mîm avec fatha devant la racine. Une seule forme sert pour le lieu et pour le temps, et la phrase décide : مَقْتَلُ الْحُسَيْنِ (maqtalu al-Husayni), c'est le lieu où al-Husayn a été tué, ou le moment où il a été tué.",
+    "Quelle voyelle vient au milieu ? Regardez le présent, non le passé. Si sa deuxième radicale a une fatha ou une damma, le nom est maf'al : yaqtulu donne maqtal, « lieu où l'on tue ». Si elle a une kasra, le nom est maf'il, comme majlis. Il n'y a pas de maf'ul, car l'arabe n'a pas ce schème pour un nom singulier.",
+    "Les lettres faibles passent avant cette règle. Un verbe qui commence par un wâw a toujours la kasra : مَوْعِدٌ (maw'idun), « temps ou lieu d'une promesse ». Un verbe qui finit par une lettre faible a toujours la fatha : مَرْمًى (marman), « lieu où l'on jette », bien que yarmî ait une kasra. Si les deux bouts sont faibles, les livres divergent : al-Maqsûd donne la kasra, Lâmiyyat al-af'âl la fatha.",
+    "Quelques mots très courants rompent la règle. Yasjudu a une damma, on attend donc masjad, et pourtant tout le monde dit الْمَسْجِدُ (al-masjidu), « la mosquée ». Al-Shâfiya énumère douze mots de ce genre. Sîbawayh explique que masjid est devenu le nom d'un édifice et n'est plus lié à son verbe."
+  ],
+  "recognise": [
+    "Cherchez un mîm ajouté avec fatha devant trois lettres radicales : ma-. Avec kasra, mi-, le mot est un outil.",
+    "Demandez « où cela a-t-il lieu ? » ou « quand ? ». Si le mot lui-même répond, c'est ce nom.",
+    "Vérifiez la voyelle d'après le présent : une fatha ou une damma donne maf'al, une kasra donne maf'il.",
+    "S'il commence par mu-, comme al-mudkhal, seule la phrase montre si c'est un lieu, un temps, l'acte, ou celui à qui il a été fait."
+  ],
+  "kinds": [
+    {
+      "name": "Avec fatha : maf'al",
+      "text": "Le présent a une fatha ou une damma, ou le verbe finit par une lettre faible : le lieu où l'on va, le lieu où l'on boit."
+    },
+    {
+      "name": "Avec kasra : maf'il",
+      "text": "Le présent a une kasra, ou le verbe commence par un wâw : le lieu où l'on s'assied, le lieu où l'on passe la nuit."
+    },
+    {
+      "name": "Kasra contre la règle",
+      "text": "À apprendre par cœur : la mosquée, l'orient, l'occident."
+    },
+    {
+      "name": "À partir de verbes plus longs",
+      "text": "Une seule forme, celle du participe passif : l'entrée, de adkhala."
+    },
+    {
+      "name": "Le lieu plein de quelque chose",
+      "text": "Formé à partir d'un nom, non d'un verbe : une terre pleine de bêtes féroces."
+    }
   ],
   "examples": [
     {
-      "text": "mansar, le lieu ou le temps où l'on aide, dans al-Amthila."
+      "text": "Le lieu ou le temps où l'on aide.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "racine n-s-r, schème maf'al : un mîm ajouté avec fatha ; le sâd a une fatha parce que le présent, yansuru, a une damma"
+        }
+      ]
     },
     {
-      "text": "madrab, le lieu ou le temps où l'on frappe."
+      "text": "Le lieu ou le temps où l'on frappe.",
+      "source": "al-Shâfiya",
+      "irab": [
+        {
+          "role": "racine d-r-b, schème maf'il : le râ' a une kasra parce que le présent, yadribu, a une kasra"
+        }
+      ]
+    },
+    {
+      "text": "Leur rendez-vous est le matin. Ici, maw'id est un temps.",
+      "source": "Hûd 11:81",
+      "irab": [
+        {
+          "role": "particule qui met son nom (ism) au nasb"
+        },
+        {
+          "role": "son nom (ism), au nasb par la fatha : un nom de temps de wa'ada ; hum est mudâf ilayhi, en position de jarr"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "À Dieu appartiennent l'orient et l'occident : les lieux où le soleil se lève et se couche.",
+      "source": "al-Baqara 2:115",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; le lâm est une particule du jarr avec son nom : le prédicat (khabar), placé en premier"
+        },
+        {
+          "role": "sujet (mubtada'), placé après son prédicat (khabar), au raf' par la damma : un nom de lieu, avec kasra contre la règle"
+        },
+        {
+          "role": "coordonné à lui par le wâw, au raf' par la damma"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Seule la voyelle du mîm diffère : مَنْصَرٌ (mansarun) est un lieu ou un temps où l'on aide, مِنْصَرٌ (minsarun) un instrument pour aider. Leur pluriel est le même, manâsir."
+    },
+    {
+      "text": "Le masdar à mîm nomme l'acte et a la fatha : مَضْرَبٌ (madrabun), c'est « le fait de frapper », مَضْرِبٌ (madribun) son lieu ou son temps. Là où le présent a une fatha ou une damma, une seule forme, comme maqtal, est les deux."
+    },
+    {
+      "text": "Le zarf est un rôle dans la phrase, un mot au nasb qui dit quand ou où. Ce nom-ci est une forme du mot et peut avoir n'importe quel rôle. Dans جَلَسْتُ مَجْلِسَ زَيْدٍ (jalastu majlisa Zaydin), « je me suis assis à la place de Zayd », majlis est les deux."
     }
   ]
 }

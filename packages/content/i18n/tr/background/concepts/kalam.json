@@ -2,20 +2,108 @@
   "name": "Kelam",
   "alsoKnownAs": [
     "kelam",
+    "kelam nedir nahiv",
+    "nahivde kelam",
+    "arapça cümle",
     "tam cümle",
-    "müfid söz"
+    "müfid söz",
+    "cümle-i müfide",
+    "lafız",
+    "kelim",
+    "kavl",
+    "mürekkeb-i tam"
   ],
-  "definition": "Tam bir ma'na verecek şekilde birleşen ve dinleyeni daha fazlasını beklemeye bırakmayan sözler.",
+  "definition": "Nahivde, dinleyenin artık bir şey beklemeyeceği tam bir ma'na veren iki veya daha çok kelime: “Zeyd kalktı”, ama “Zeyd kalkarsa” değil.",
+  "facts": {
+    "english": "Tam cümle (yargı bildiren söz)",
+    "asks": "Dinleyen bekletiliyor mu?",
+    "opposite": "gayr-i müfid, tam olmayan"
+  },
   "body": [
-    "Acurrumiyye kelamı, vaz' ile müfid olan mürekkeb lafız diye tarif eder. En az iki kelimeye ihtiyaç duyar; isimle isim veya fiille isim gibi.",
-    "زَيْدٌ قَائِمٌ (Zeyd ayaktadır) ve قَامَ زَيْدٌ (Zeyd kalktı) kelamdır. إِنْ قَامَ زَيْدٌ (Zeyd kalkarsa) değildir: dinleyen geri kalanını bekler."
+    "Günlük Arapçada kelam konuşma demektir. Nahiv kitaplarında ise bir ıstılahtır: tam bir söz. قَامَ زَيْدٌ (kame Zeydün), “Zeyd kalktı”, kelamdır, çünkü dinleyen bir şey öğrenmiştir. إِنْ قَامَ زَيْدٌ (in kame Zeydün), “Zeyd kalkarsa”, bir kelime daha fazladır, ama kelam değildir: insan gerisini bekler.",
+    "Acurrumiyye onu dört şartla tarif eder. Lafızdır, yani harflerden oluşan bir sestir; bu yüzden baş sallamak kelam değildir. Mürekkebdir, yani iki veya daha çok kelimeden oluşur. Üzerinde durulabilecek bir ma'na verir (müfid). Bir de vaz' iledir (bi'l-vaz'); bunu bazı şarihler “Arapların koyduğu kelimelerle”, bazıları “kasıtla söylenmiş” diye anlar.",
+    "İbnü'l-Hacib bunu bir kelimeyle söyler: iki kelime isnad ile, yani söylenen şey ile onun kendisi hakkında söylendiği şey arasındaki bağ ile birleşmelidir. İsim bu bağın iki tarafında da durabilir, fiil yalnız söylenen tarafında, harf hiçbirinde. Öyleyse kelam ya iki isimden ya da bir fiille bir isimden oluşur, daha azından oluşmaz.",
+    "Yazıda tek bir kelime yetebilir: اسْتَقِمْ (istakim), “dosdoğru ol!”, failini, yani “sen”i içinde taşır. İbn Malik iki komşu kelimeyi de ayırır. Kelim, tam olsun olmasın, üç veya daha çok kelimedir. Kavl, ister kelime ister cümle olsun, ma'nası olan her sözdür. Cümle ise birçoklarına göre kelam ile aynıdır. Başkalarına göre daha geniştir ve yalnız başka bir cümlenin parçası olan cümleyi de içine alır."
+  ],
+  "recognise": [
+    "Kelimeleri sayın. Söylenmiş veya kastedilmiş en az iki kelime olmalıdır. Emir “sen”i içinde taşır.",
+    "İki tarafı arayın: söylenen bir şey ve onun kendisi hakkında söylendiği şey. “Zeyd'in hizmetçisi” iki kelimedir, ama bir şey söylemez.",
+    "Sözün durduğu yerde durun. Dinleyen “sonra?” diye sormak zorundaysa henüz kelam değildir."
+  ],
+  "kinds": [
+    {
+      "name": "Cümle-i ismiyye",
+      "text": "İsimle başlar: bir mübteda ve onun haberi."
+    },
+    {
+      "name": "Cümle-i fi'liyye",
+      "text": "Fiille başlar: fiil ve onun faili."
+    },
+    {
+      "name": "Cümle-i haberiyye",
+      "text": "Doğru veya yanlış denebilir."
+    },
+    {
+      "name": "Cümle-i inşaiyye",
+      "text": "Emir, soru, dilek, yemin: ne doğrudur ne yanlış."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Kelime, رَجُلٌ (raculün), “bir adam”, gibi tek ma'nalı tek bir sözdür. Kelam ise قَامَ رَجُلٌ (kame raculün), “bir adam kalktı”, gibi kelimelerden oluşan tam bir sözdür. Ama kelime bazen bütün bir söz için söylenir; Kur'an'da bir kimsenin bütün yakarışı için söylendiği gibi (Mü'minun 23/100)."
+    }
   ],
   "examples": [
     {
-      "text": "Kelam, vaz' ile müfid olan mürekkeb lafızdır (Acurrumiyye'nin başı)."
+      "text": "Kelam, vaz' ile mürekkeb ve müfid olan lafızdır. Tarifin kendisi de bir kelamdır.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "ikisinin arasında zamir-i fasl, i'rabdan mahalli yoktur"
+        },
+        {
+          "role": "haber, zamme ile merfu"
+        },
+        {
+          "role": "onun sıfatı, zamme ile merfu"
+        },
+        {
+          "role": "ikinci sıfat, zamme ile merfu"
+        },
+        {
+          "role": "cer harfi ve mecruru, kesre ile mecrur; el-müfidü'ye müteallik"
+        }
+      ]
     },
     {
-      "text": "Zeyd ayaktadır: iki isim, ve ma'na tamdır."
+      "text": "Zeyd ayaktadır: iki isim, ve ma'na tamdır.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu: hakkında söylenen"
+        },
+        {
+          "role": "haber, zamme ile merfu: söylenen şey"
+        }
+      ]
+    },
+    {
+      "text": "Allah'ın yardımı ne zaman? Soru da kelamdır: ondan sonra durulabilir.",
+      "source": "Bakara 2/214",
+      "irab": [
+        {
+          "role": "zaman soran istifham ismi, sükun üzere mebni, zarf olarak mahallen mansub; söylenmeyen “-dir”e müteallik: öne alınmış haber"
+        },
+        {
+          "role": "mübteda, zamme ile merfu; muzaf"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        }
+      ]
     }
   ]
 }

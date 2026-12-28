@@ -4,20 +4,104 @@
   "alsoKnownAs": [
     "ism al-ala",
     "ism al-âla",
+    "ism ala",
     "nom d'instrument",
+    "nom d'instrument en arabe",
+    "nom d'outil",
     "mif'al",
-    "mif'âl"
+    "mif'âl",
+    "mif'ala",
+    "miftah"
   ],
-  "definition": "Un nom désignant l'outil avec lequel se fait une action, sur les schèmes mif'al, mif'âl et mif'ala : miftâh, « clé », de fataha.",
+  "definition": "Un nom pour l'outil avec lequel se fait un acte, formé avec mi- devant : miftâh, « clé », ce avec quoi l'on ouvre, de yaftahu, « il ouvre ».",
+  "facts": {
+    "english": "Nom d'instrument",
+    "asks": "Avec quoi le fait-on ?",
+    "plural": "مَفَاعِلُ (mafâ'il), مَفَاعِيلُ (mafâ'îl)"
+  },
   "body": [
-    "Il se forme à partir d'un verbe trilitère transitif, avec une kasra sur le mîm : minsar (un instrument pour aider, l'exemple des manuels ottomans), miftâh (« clé »), et d'autres entendus sur d'autres schèmes. Al-Amthila et al-'Izzî le comptent parmi les formes dérivées de chaque verbe."
+    "De يَفْتَحُ (yaftahu), « il ouvre », vient مِفْتَاحٌ (miftâhun), « une clé » : la chose avec laquelle il ouvre. Al-'Izzî définit le nom d'instrument comme ce avec quoi l'agent travaille sur l'objet, pour que l'effet atteigne celui-ci. Sa marque est un mîm ajouté avec kasra. Avec une fatha, le mîm voudrait dire le lieu : miqass, ce sont des ciseaux, maqass un lieu où l'on coupe.",
+    "Il a trois schèmes : مِفْعَلٌ (mif'al), مِفْعَالٌ (mif'âl) et مِفْعَلَةٌ (mif'ala). Ils ne diffèrent pas par le sens. On apprend par l'usage entendu lequel a un verbe, et certains verbes en ont deux : une clé se dit miftâh ou, sans l'alif, miftah. La voyelle du présent ne joue aucun rôle, à la différence du nom de lieu.",
+    "Le nom d'instrument se forme à partir d'un verbe nu de trois lettres et, en règle générale, d'un verbe transitif, puisqu'un outil s'emploie sur quelque chose. Là où aucun mot n'a été entendu, on peut en former un nouveau sur ces schèmes.",
+    "Quelques noms de vases et d'outils ont une damma sur le mîm et sur la lettre du milieu : الْمُنْخُلُ (al-munkhulu), « le tamis », et الْمُكْحُلَةُ (al-mukhulatu), « le pot à khôl ». Ils ne sont pas formés selon la règle. Sîbawayh dit que ce sont des noms donnés à certains vases : un pot à khôl s'appelle mukhula même quand il est vide. La Lâmiyya permet aussi d'y mettre la kasra, si l'on veut dire l'outil."
+  ],
+  "recognise": [
+    "Cherchez à l'avant un mîm ajouté avec kasra : mi-.",
+    "Enlevez-le et cherchez trois lettres radicales. Un alif peut se tenir avant la dernière (miftâh), ou un tâ' après elle (miksaha).",
+    "Demandez « avec quoi l'acte se fait-il ? ». Si le mot nomme l'outil, c'est un nom d'instrument.",
+    "Dans un texte sans voyelles, et au pluriel, le nom de lieu a la même apparence : manâsir est le pluriel de mansar et de minsar. Laissez la phrase décider."
+  ],
+  "kinds": [
+    {
+      "name": "mif'al",
+      "text": "Kasra sur le mîm, fatha sur la lettre du milieu : le vase à traire, de yahlubu, « il trait »."
+    },
+    {
+      "name": "mif'âl",
+      "text": "Le même avec un alif avant la dernière lettre : la clé. Le pluriel a lui aussi une voyelle longue avant la dernière lettre, mafâ'îl."
+    },
+    {
+      "name": "mif'ala",
+      "text": "Le même avec un tâ' à la fin : le balai, de yaksahu, « il balaie »."
+    },
+    {
+      "name": "Des noms avec damma, hors règle",
+      "text": "Six mots dans al-Shâfiya, parmi lesquels le vase pour les gouttes nasales, le tamis et le pilon."
+    }
   ],
   "examples": [
     {
-      "text": "miftâh, « une clé », de f-t-h."
+      "text": "Une clé : la chose avec laquelle on ouvre.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "racine f-t-h, schème mif'âl : un mîm ajouté avec kasra devant, et un alif ajouté avant la dernière lettre radicale"
+        }
+      ]
     },
     {
-      "text": "minsar, l'instrument de nasara dans al-Amthila."
+      "text": "Un instrument pour aider, le mot modèle d'al-Amthila.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "racine n-s-r, schème mif'al : un mîm ajouté avec kasra, un sukûn sur la première radicale, une fatha sur la deuxième"
+        }
+      ]
+    },
+    {
+      "text": "La lampe est dans un verre.",
+      "source": "al-Nûr 24:35",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma : racine s-b-h, schème mif'âl"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; ensemble, ils tiennent lieu de prédicat (khabar)"
+        }
+      ]
+    },
+    {
+      "text": "Et ne faussez pas la balance.",
+      "source": "al-Rahmân 55:9",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; le lâ de l'interdiction, qui met le verbe au jazm"
+        },
+        {
+          "role": "mudâri' au jazm, avec pour signe la suppression du nûn ; le wâw est son agent, en position de raf'"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha : racine w-z-n, schème mif'âl ; miwzân est devenu mîzân, car un wâw avec sukûn après une kasra se change en yâ'"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "C'est le mîm qui les distingue : la kasra pour l'outil, la fatha pour le lieu. De مِرْقَاةٌ (mirqâtun), « une échelle », al-'Izzî dit que celui qui donne la fatha à son mîm veut dire le lieu où l'on monte, non la chose avec laquelle on monte."
+    },
+    {
+      "text": "Mif'âl est aussi un schème pour quelqu'un qui fait beaucoup une chose : مِهْذَارٌ (mihdhârun) est un bavard, non un outil. Le nom d'instrument nomme une chose ; la forme intensive décrit celui qui agit."
     }
   ]
 }

@@ -4,23 +4,95 @@
   "alsoKnownAs": [
     "lafif",
     "lafîf",
-    "mafruq",
+    "al-lafif",
+    "lafif mafruq",
+    "lafif maqrun",
     "mafrûq",
-    "maqrun",
     "maqrûn",
-    "doublement faible",
-    "enroulé"
+    "verbe doublement faible",
+    "verbe doublement défectueux",
+    "verbe à deux lettres faibles"
   ],
-  "definition": "Un verbe à deux lettres radicales faibles : « séparé » (mafrûq) quand ce sont la première et la troisième, comme dans waqâ ; « joint » (maqrûn) quand ce sont la deuxième et la troisième, comme dans tawâ.",
+  "definition": "Un verbe à deux lettres radicales faibles : côte à côte, comme tawâ, « plier », ou avec une lettre saine entre elles, comme waqâ, « protéger ».",
+  "facts": {
+    "english": "Verbe doublement faible (ou malade)",
+    "opposite": "الصَّحِيحُ (al-sahîh), le verbe sain"
+  },
   "body": [
-    "Le lafîf mafrûq prend à la fois les changements du mithâl et du nâqis, de sorte que son impératif peut se réduire à une seule lettre : de waqâ, « protéger », l'impératif est qi. Le lafîf maqrûn garde sa lettre du milieu et traite sa dernière comme dans le nâqis (tawâ, yatwî). Les livres de sarf terminent les verbes faibles par ce chapitre."
+    "La racine de وَقَى (waqâ), « il a protégé », est w-q-y : un wâw au début et un yâ' à la fin. La racine de طَوَى (tawâ), « il a plié », est t-w-y : les deux lettres faibles se tiennent côte à côte. Un tel verbe s'appelle lafîf, « enroulé ». Marâh al-arwâh explique que les deux lettres faibles y sont enroulées ensemble.",
+    "La sorte séparée (mafrûq) suit deux règles à la fois. Sa première lettre va comme celle de wa'ada, « promettre », et tombe au présent : يَقِي (yaqî), « il protège ». Sa dernière lettre va comme celle de ramâ, « lancer », et tombe au jazm et à l'impératif. L'impératif de waqâ est donc une seule lettre : قِ (qi), « protège ! ». Quand on s'y arrête, on ajoute un hâ' : قِهْ (qih).",
+    "La sorte jointe (maqrûn) est plus simple. Sa lettre du milieu reste comme si elle était saine, et seule la dernière change : tawâ yatwî va comme ramâ yarmî. D'après la règle d'un wâw voyellé après une fatha, la lettre du milieu devrait elle aussi devenir un alif. Elle reste, pour que deux changements ne se rencontrent pas dans un même mot.",
+    "Deux points plus fins. La première lettre de la sorte séparée reste là où aucune kasra ne la suit : وَجِيَ يَوْجَى (wajiya yawjâ), « avoir les sabots usés ». Et al-Shâfiya appelle aussi joint un mot dont les deux premières lettres sont faibles, comme يَوْمٌ (yawmun), « un jour ». Al-'Izzî donne à de tels mots une sorte à part et ajoute qu'aucun verbe n'en est construit."
+  ],
+  "recognise": [
+    "Trouvez la racine et comptez ses lettres faibles. Deux font un lafîf.",
+    "Voyez où elles se tiennent : la première et la troisième, il est séparé, la deuxième et la troisième, il est joint.",
+    "Un présent avec une seule lettre entre le préfixe et un î final, comme yaqî, est un séparé.",
+    "Un wâw qui tient bon devant une voyelle longue finale, comme dans yatwî, indique un joint."
+  ],
+  "kinds": [
+    {
+      "name": "Séparé (mafrûq)",
+      "text": "Première et troisième lettres faibles. Il réunit les règles du mithâl et du nâqis."
+    },
+    {
+      "name": "Joint (maqrûn)",
+      "text": "Deuxième et troisième lettres faibles. Il va comme le nâqis, et sa lettre du milieu reste."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tout lafîf qui est un verbe est faible à sa fin, comme le nâqis, et sa dernière lettre suit les mêmes règles. C'est le reste de la racine qui tranche. رَمَى (ramâ), de r-m-y, a une seule lettre faible, tawâ en a deux."
+    },
+    {
+      "text": "Le mithâl n'est faible qu'au début ; son impératif garde donc deux lettres : عِدْ ('id), « promets ! ». Waqâ est faible aussi à la fin ; qi en garde donc une."
+    }
   ],
   "examples": [
     {
-      "text": "waqâ, impératif qi : il reste une seule lettre."
+      "text": "waqâ, yaqî, qi, « protéger » : il reste une seule lettre à l'impératif.",
+      "source": "al-Maqsûd",
+      "irab": [
+        {
+          "role": "passé, racine w-q-y, de waqaya : le yâ' est devenu un alif, le wâw reste"
+        },
+        {
+          "role": "mudâri', de yawqiyu sur la mesure yaf'ilu : le wâw est tombé devant la kasra, et la damma du yâ' ne se dit pas"
+        },
+        {
+          "role": "impératif, de taqî : le préfixe a disparu, et le yâ' est tombé comme au jazm"
+        }
+      ]
     },
     {
-      "text": "tawâ, yatwî : le wâw du milieu reste."
+      "text": "tawâ yatwî, « plier » : le wâw du milieu reste.",
+      "source": "Marâh al-arwâh",
+      "irab": [
+        {
+          "role": "passé, racine t-w-y, de tawaya : seul le yâ' est devenu un alif"
+        },
+        {
+          "role": "mudâri', de yatwiyu sur la mesure yaf'ilu : le wâw garde sa kasra, le yâ' est quiescent"
+        }
+      ]
+    },
+    {
+      "text": "Protégez vos personnes et vos familles d'un Feu.",
+      "source": "al-Tahrîm 66:6",
+      "irab": [
+        {
+          "role": "impératif adressé à des hommes, fixé sur la suppression du nûn ; racine w-q-y : la première et la dernière lettre radicale sont tombées, il ne reste que le qâf ; le wâw est son agent, en position de raf'"
+        },
+        {
+          "role": "premier complément d'objet, au nasb par la fatha ; -kum est mudâf ilayhi, en position de jarr"
+        },
+        {
+          "role": "coordonné à lui par le wâw, au nasb par le yâ', car il se décline comme le pluriel masculin sain ; -kum est mudâf ilayhi, en position de jarr"
+        },
+        {
+          "role": "second complément d'objet, au nasb par la fatha"
+        }
+      ]
     }
   ]
 }

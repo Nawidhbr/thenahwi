@@ -2,18 +2,92 @@
   "name": "Şaz",
   "alsoKnownAs": [
     "şaz",
+    "şâz",
+    "şazz",
+    "şaz ne demek",
+    "şüzuz",
     "nadir",
+    "kural dışı",
+    "kıyasa aykırı",
     "muttarid",
-    "şaz kıraat"
+    "şaz fiil",
+    "şevaz"
   ],
-  "definition": "Kuraldan (kıyastan) veya Arapların çoğunun söylediğinden ayrılan bir kullanım veya şekil; işitildiği yerde korunur ama örnek alınmaz.",
+  "definition": "Arapların söylediği, ama kurala aykırı olan şekil: işitildiği yerde doğrudur, örnek alınmaz. Eba ye'ba, “kabul etmemek”, böyledir.",
+  "facts": {
+    "english": "Kural dışı, istisna",
+    "plural": "شَوَاذُّ (şevazz)",
+    "opposite": "Muttarid, kurala uyan"
+  },
   "body": [
-    "Şerhler kullanımı derecelendirir: muttarid (kurala uyan), kesir (sık), kalil (az), nadir (çok az) ve şaz (kurala aykırı). İbn Cinni dört durumu ayırdı: kuralda ve kullanımda muttarid olan (failin merfu olması), kuralda muttarid ama kullanımda az olan, kuralda az ama kullanımda muttarid olan ve ikisinde de şaz olan.",
-    "Bir şekil kurala göre şaz olup yine de mükemmel bir Arapça olabilir: şarihlerin örneği, i'lal kuralının elife çevireceği yerde vavını koruyan Kur'an'daki istahveze'dir. Böyle bir şekil işitildiği yerde korunur ve başkalarını kurmak için kullanılmaz. Kur'an'ın şaz bir kıraati ise başka bir şeydir: mütevatir kıraatlerin dışında kalan bir kıraat."
+    "Bir fiilin ikinci veya üçüncü kök harfi bir boğaz harfiyse hem mazisinde hem muzarisinde fetha bulunabilir; سَأَلَ يَسْأَلُ (se'ele yes'elü), “sormak”, gibi. أَبَى يَأْبَى (eba ye'ba), “kabul etmemek”, fiilinde böyle bir harf yoktur, ama yine de iki fetha vardır. İzzi “şaz” der. “Yanlış” demez. Herkes eba ye'ba der, Kur'an da öyle der (Tevbe 9/32).",
+    "Kelime bir şekil hakkında kullanıma göre değil, kurala göre hüküm verir. Kural ile kullanım iki ayrı terazidir. Şafiye مَاءٌ (ma'ün), “su”, için شَاذٌّ لَازِمٌ (şazzün lazimün), “şaz ama lazım”, der: kelimeye hemzesini hiçbir kural vermez ve kimse onu başka türlü söylemez. İbn Cinni dört durum sayar: ikisinde de muttarid, yalnız kuralda, yalnız kullanımda ve hiçbirinde.",
+    "Şaz bir şekil kullanılır, ama örnek alınmaz. Secede'nin ism-i mekanı kurala göre mesced olmalıydı. Siz el-mescid dersiniz, ama ona benzer başkalarını yapmazsınız. İbn Malik böyle şeyler hakkında şöyle der: وَلَا تَقِسْ عَلَى الَّذِي مِنْهُ أُثِرْ (ve la takıs ale'llezi minhü üsir), “ondan nakledilmiş olana kıyas yapma”.",
+    "İki uyarı. Kelime “nadir”den pek fazlasını bildirmeyebilir: Kafiye onu leyse, “değildir”, gibi amel eden la için böyle kullanır ve Cami “az” diye ekler. Kuralı neyin bozduğu da kimin kuralı olduğuna bağlıdır: bir şekil Sibeveyh'e göre şaz, Ahfeş'e göre muttarid olabilir. Kur'an'ın şaz bir kıraati ise başka bir konudur: mütevatir kıraatlerin dışında kalan bir kıraat."
+  ],
+  "recognise": [
+    "Şaz, şezze, ale'ş-şüzuz veya eşezz, “daha da şaz”: şekil bir kuralı bozar.",
+    "O kuralı bulun. Çoğunlukla bir önceki cümlede durur. Neyin bozulduğunu söyleyemiyorsanız yeniden okuyun.",
+    "Şekli, yanında anılan birkaç başkasıyla birlikte ezberleyin.",
+    "Onu bir metinde düzeltmeyin ve üzerine bir şey kurmayın."
+  ],
+  "kinds": [
+    {
+      "name": "Muttarid",
+      "text": "Kural baştan başa geçerlidir: üç harfli her fiilin mef'al vezninde bir masdarı vardır."
+    },
+    {
+      "name": "Nadir",
+      "text": "İşitilmiştir, ama hemen hemen hiç. Şafiye mef'ul [kısa u ile] vezninde iki masdar bilir."
+    },
+    {
+      "name": "Zayıf",
+      "text": "İşitilmiştir, ama azdan ve yaygın yola aykırı olarak."
+    }
   ],
   "examples": [
     {
-      "text": "Mücadele 58/19: istahveze, i'lal kuralına rağmen vavını korur; kıyasa göre şaz, kullanımda fasih."
+      "text": "Şeytan onları hakimiyeti altına aldı. Kurala göre vavın elif olması gerekirdi. Merahu'l-ervah'ın dediğine göre, ma akvelehü, “ne güzel konuşuyor!”, sözündeki gibi, asla işaret etmek için kalır.",
+      "source": "Mücadele 58/19",
+      "irab": [
+        {
+          "role": "istef'ale vezninde fiil-i mazi, kökü h-v-z, fetha üzere mebni"
+        },
+        {
+          "role": "cer harfi ve zamiri, mahallen mecrur"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Kabul etmemek: İzzi'nin şaz fiil için verdiği ilk örnek.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "fe'ale vezninde mazi, kökü hemze-b-y; son harfi elif olmuştur"
+        },
+        {
+          "role": "yef'alü vezninde muzari; ikinci kök harfi be, üçüncüsü ya'dır, hiçbiri boğaz harfi değildir: şaz"
+        }
+      ]
+    },
+    {
+      "text": "“El-mescid, el-meşrık ve el-mağrib şazdır”: mescit, doğu ve batı. Fiillerinin muzarisi zammelidir ve ism-i mekanın fethalı olması gerekirdi; oysa kesrelidir.",
+      "source": "İzzi"
+    },
+    {
+      "text": "Sakif'e mensub, Kureyş'e mensub. Kurala göre ya yalnız bir te ile birlikte düşer; Hanife'den hanefi gibi. Bu iki adda te yoktur, ama yine de ya'larını kaybederler: şaz.",
+      "source": "Şafiye"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Şiir zarureti şaire, aruz onu gerektirdiği için tanınır. Şaz bir şekil ise düz nesirde de söylenir."
+    },
+    {
+      "text": "Her şaz şekil sema' ile bilinir, ama sema' ile bilinen her şey şaz değildir. Üç harfli bir fiilin masdarı işitilmelidir ve hiçbir kuralı bozmaz; çünkü kural yoktur."
     }
   ]
 }

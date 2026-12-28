@@ -2,19 +2,120 @@
   "name": "Het gebrekkige werkwoord (naqis)",
   "alsoKnownAs": [
     "naqis",
+    "al-naqis",
+    "fi'l naqis",
     "gebrekkig werkwoord",
-    "werkwoord met zwakke laatste stamletter"
+    "defectief werkwoord Arabisch",
+    "mu'tall al-lam",
+    "dhu al-arba'a",
+    "werkwoord met zwakke laatste stamletter",
+    "verba tertiae infirmae",
+    "rama yarmi"
   ],
-  "definition": "Een werkwoord waarvan de laatste stamletter een waw of een ya' is, zoals ghaza (gh-z-w) en rama (r-m-y); “gebrekkig” omdat het in sommige vormen de laatste klinker of letter mist.",
+  "definition": "Een werkwoord met een waw of een ya' als laatste stamletter, zoals rama, “hij wierp”, van r-m-y. In de jazm valt die letter weg: lam yarmi.",
+  "facts": {
+    "english": "Defectief (gebrekkig) werkwoord",
+    "opposite": "الصَّحِيحُ (al-sahih), het gave werkwoord"
+  },
   "body": [
-    "De zwakke laatste letter wordt een alif in de madi (ghaza, rama), blijft een lange klinker in de mudari' (yaghzu, yarmi), en valt weg in de majzum vorm en de gebiedende wijs (lam yarmi, irmi). In de mudari' in raf' is de damma verondersteld, niet uitgesproken, dus spreken de boeken ook hier van taqdir. In de nahw noemt hetzelfde woord naqis iets anders: kana en haar zusters, de “onvolledige” werkwoorden die een khabar nodig hebben."
+    "De laatste stamletter van رَمَى (rama), “hij wierp”, is een ya': r-m-y. Die van غَزَا (ghaza), “hij deed een inval”, is een waw: gh-z-w. Beide hadden een klinker na een fatha en werden een alif. Naqis is “gebrekkig”: het werkwoord schiet aan zijn eind tekort, want de laatste letter gaat in veel vormen verloren. Met “ik” heeft het vier letters, رَمَيْتُ (ramaytu), “ik wierp”, dus noemen de boeken het ook dhu al-arba'a, “dat van vier”.",
+    "De mudari' laat zien wat een zwakke letter kan dragen. In raf' is de damma te zwaar en wordt ze alleen verondersteld: يَرْمِي (yarmi), يَغْزُو (yaghzu), يَخْشَى (yakhsha), “hij vreest”. In nasb wordt de lichte fatha op de waw en de ya' uitgesproken, لَنْ يَرْمِيَ (lan yarmiya), “hij zal niet werpen”. Een alif krijgt helemaal geen klinker, dus yakhsha blijft zoals het is. In jazm valt de letter weg: لَمْ يَرْمِ (lam yarmi), “hij wierp niet”.",
+    "In de madi valt hij weg voor de waw van de mannen, رَمَوْا (ramaw), “zij wierpen”, en voor de ta' van het vrouwelijke, رَمَتْ (ramat), “zij wierp”. Maar na een kasra blijft de ya' voor die ta': رَضِيَتْ (radiyat), “zij was tevreden”. Het actief deelwoord verliest zijn ya' voor de tanwin, رَامٍ (ramin), “werpend”, en heeft hem weer bij het lidwoord, الرَّامِي (al-rami)."
+  ],
+  "recognise": [
+    "Zoek een madi die op een lange a of op -iya eindigt: rama, ghaza, radiya, “hij was tevreden”.",
+    "Voeg -tu, “ik”, toe aan een drieletterig werkwoord: ramaytu toont een ya', ghazawtu een waw.",
+    "Zoek een mudari' die op een lange i, u of a eindigt, zonder andere letter erna.",
+    "Na lam en in de gebiedende wijs is de laatste letter weg, en blijft alleen zijn korte klinker over: lam yarmi, اُدْعُ (ud'u), “roep!”."
+  ],
+  "kinds": [
+    {
+      "name": "Mudari' op u",
+      "text": "De wortel heeft een waw. Nasb: lan yaghzuwa. Jazm: lam yaghzu."
+    },
+    {
+      "name": "Mudari' op i",
+      "text": "De wortel heeft een ya'. Nasb: lan yarmiya. Jazm: lam yarmi."
+    },
+    {
+      "name": "Mudari' op a",
+      "text": "De madi heeft meestal een kasra voor zijn ya'. Raf' en nasb klinken hetzelfde, yarda. Jazm: lam yarda [met korte a]."
+    }
   ],
   "examples": [
     {
-      "text": "rama, yarmi: van r-m-y."
+      "text": "rama yarmi, “werpen”, van r-m-y.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "madi, uit ramaya op de maat fa'ala: de ya' had een klinker na een fatha en werd een alif"
+        },
+        {
+          "role": "mudari' in raf', uit yarmiyu op de maat yaf'ilu: de damma wordt op de ya' verondersteld"
+        }
+      ]
     },
     {
-      "text": "ghaza, yaghzu: van gh-z-w."
+      "text": "ghaza yaghzu, “een inval doen”, van gh-z-w.",
+      "source": "de Maqsud",
+      "irab": [
+        {
+          "role": "madi, uit ghazawa op de maat fa'ala: de waw werd een alif"
+        },
+        {
+          "role": "mudari' in raf', uit yaghzuwu op de maat yaf'ulu: de damma wordt op de waw verondersteld"
+        }
+      ]
+    },
+    {
+      "text": "Wij zullen buiten Hem geen god aanroepen.",
+      "source": "al-Kahf 18:14",
+      "irab": [
+        {
+          "role": "ontkent de toekomst en zet het werkwoord in nasb"
+        },
+        {
+          "role": "mudari' in nasb, de fatha op de waw uitgesproken; wortel d-'-w; zijn fa'il is verborgen: “wij”"
+        },
+        {
+          "role": "partikel van de jarr en zijn naamwoord, in jarr met de kasra; de ha' is mudaf ilayhi, op de plaats van de jarr"
+        },
+        {
+          "role": "maf'ul bihi, in nasb met de fatha"
+        }
+      ]
+    },
+    {
+      "text": "En roep naast God geen andere god aan.",
+      "source": "al-Qasas 28:88",
+      "irab": [
+        {
+          "role": "de waw verbindt; la van het verbod, die het werkwoord in jazm zet"
+        },
+        {
+          "role": "mudari' in jazm, met als kenteken het weglaten van de waw; wortel d-'-w; zijn fa'il is verborgen: “jij”"
+        },
+        {
+          "role": "zarf, in nasb met de fatha; het is mudaf"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra"
+        },
+        {
+          "role": "maf'ul bihi, in nasb met de fatha"
+        },
+        {
+          "role": "het bijvoeglijk naamwoord erbij, in nasb met de fatha; een diptoot, dus zonder tanwin"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "In de nahw is hetzelfde woord naqis de naam van kana en haar zusters: ze zijn “onvolledig” omdat ze een khabar nodig hebben, zoals in كَانَ زَيْدٌ قَائِمًا (kana Zaydun qa'iman), “Zayd stond”. In de sarf zijn het de letters die tekortschieten, zoals in rama. Kana zelf is daar een hol werkwoord, van k-w-n."
+    },
+    {
+      "text": "Manqus is in de nahw een naamwoord dat op -i eindigt, zoals الْقَاضِي (al-qadi), “de rechter”. De Shafiya gebruikt dat woord voor elke wortel met een zwak eind, ook voor het werkwoord rama."
     }
   ]
 }

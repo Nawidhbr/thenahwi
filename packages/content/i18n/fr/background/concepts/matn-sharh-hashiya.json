@@ -3,20 +3,64 @@
   "transliteration": "al-matn wa-l-sharh wa-l-hâshiya",
   "alsoKnownAs": [
     "matn",
+    "mutun",
+    "moutoun",
     "sharh",
+    "charh",
+    "shuruh",
     "hashiya",
     "hâshiya",
+    "hachiya",
     "taqrir",
-    "taqrîr",
     "ta'liq",
-    "ta'lîq",
-    "commentaire",
-    "glose",
-    "texte"
+    "commentaire et glose"
   ],
-  "definition": "Les couches d'un livre de madrasa : le texte court appris par cœur (matn), le commentaire qui l'explique (sharh), et la glose écrite sur le commentaire (hâshiya), parfois avec des notes sur la glose (taqrîr).",
+  "definition": "Les couches d'un livre de madrasa : le texte court appris par cœur (matn), son commentaire (sharh) et la glose sur le commentaire (hâshiya).",
+  "facts": {
+    "english": "Texte de base, commentaire, glose",
+    "plural": "مُتُونٌ، شُرُوحٌ، حَوَاشٍ (mutûn, shurûh, hawâshin)"
+  },
   "body": [
-    "La plupart des livres de grammaire que lisent les madrasas se présentent en couches. Al-Kâfiya d'Ibn al-Hâjib est le matn ; al-Fawâ'id al-Diyâ'iyya de Jâmî en est un sharh ; celles de 'Abd al-Ghafûr al-Lârî et de 'Isâm al-Dîn sont des hâshiya sur Jâmî. L'Alfiyya a la même forme : les sharh d'Ibn 'Aqîl et d'al-Ushmûnî, et les hâshiya d'al-Khudarî et d'al-Sabbân sur eux.",
-    "Un sharh peut être mêlé (mamzûj), tissant les termes du matn dans ses propres phrases, ou procéder passage par passage (« ses paroles…, je dis… »). Un ta'lîq est un ensemble de notes plus libre. Lire un livre avec son sharh et sa hâshiya, c'est ainsi que la madrasa apprend à l'étudiant à argumenter."
+    "Un matn est un texte court qui dit le plus possible en aussi peu de mots que possible. Il est fait pour être appris par cœur, en prose, comme al-Âjurrûmiyya et al-Kâfiya, ou en vers, comme l'Alfiyya. Al-Kâfiya consacre une ligne à une règle qui demande une page d'explication. L'étudiant porte la ligne dans sa mémoire ; le maître ou un livre donne la page.",
+    "Ce livre est le sharh. Il parcourt le matn mot à mot : ce que le mot veut dire, pourquoi il a été choisi, ce qu'il exclut, quelles objections on peut soulever et comment on y répond. Sur al-Kâfiya, les madrasas de l'Inde et des pays ottomans lisent al-Fawâ'id al-Diyâ'iyya, que Jâmî (m. 898/1492) écrivit pour son fils Diyâ' al-Dîn Yûsuf. Sur l'Alfiyya, on lit Ibn 'Aqîl ou al-Ushmûnî.",
+    "Un sharh a des lecteurs qui y trouvent des difficultés, et ils écrivent à leur tour sur lui. C'est la hâshiya, la « marge », et c'est souvent là qu'elle se tient dans l'édition. 'Abd al-Ghafûr al-Lârî et 'Isâm al-Dîn ont écrit des hâshiya sur Jâmî, al-Sabbân une sur al-Ushmûnî. Les notes sur une hâshiya s'appellent taqrîr, et un ensemble de notes plus libre ta'lîq.",
+    "Rien, dans les couches supérieures, ne doit forcément changer une règle. Elles enseignent à lire avec exactitude et à argumenter. C'est pourquoi une madrasa reste si longtemps sur un seul matn."
+  ],
+  "recognise": [
+    "Trouvez d'abord les termes du matn. Une édition les marque par des ornements ou des crochets ; dans nos leçons, ils se tiennent entre « ».",
+    "Lisez-les seuls, et voyez ce qu'ils disent. Relisez-les ensuite avec les termes que le commentateur a mis entre eux.",
+    "Cherchez les petits mots qui portent l'explication : ay, « c'est-à-dire » ; fa-in qulta, « si tu dis », pour une objection ; qultu, « je dis », pour sa réponse."
+  ],
+  "kinds": [
+    {
+      "name": "Le matn en prose",
+      "text": "Un manuel en aussi peu de mots que possible, souvent appelé mukhtasar, « abrégé », ou muqaddima, « introduction »."
+    },
+    {
+      "name": "Le matn en vers",
+      "text": "Un poème d'enseignement, facile à garder en mémoire, comme l'Alfiyya et la Lâmiyya."
+    },
+    {
+      "name": "Le commentaire mêlé",
+      "text": "Le commentateur tisse le matn dans ses propres phrases, si bien que les deux se lisent comme un seul texte. Ainsi Jâmî."
+    },
+    {
+      "name": "Le commentaire par passages",
+      "text": "On cite un morceau du matn, « sa parole… », puis on l'explique, « je dis… »."
+    }
+  ],
+  "examples": [
+    {
+      "text": "« Sa pleine déclinaison est permise par nécessité ou par harmonie. » Le matn : une ligne sur le diptote, à apprendre telle quelle.",
+      "source": "al-Kâfiya"
+    },
+    {
+      "text": "« “Et il est permis”, c'est-à-dire que ce n'est pas impossible. » Le sharh sur le premier mot de cette ligne. Jâmî continue de la même manière avec chaque mot qui le suit.",
+      "source": "Sharh Jâmî"
+    },
+    {
+      "text": "« Voici des profits qui suffisent à résoudre les difficultés d'al-Kâfiya. » Un commentateur dit à quoi sert son livre. Les profits, fawâ'id, lui ont donné son nom.",
+      "source": "Sharh Jâmî"
+    }
   ]
 }

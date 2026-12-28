@@ -1,18 +1,88 @@
 {
-  "name": "Le vers de preuve (shâhid)",
+  "name": "Le texte de preuve (shâhid)",
   "transliteration": "al-shâhid",
   "alsoKnownAs": [
     "shahid",
     "shâhid",
+    "chahid en grammaire arabe",
     "shawahid",
     "shawâhid",
-    "preuve",
+    "chawahid",
+    "texte de preuve",
     "vers de preuve",
-    "témoin"
+    "vers-témoin",
+    "citation probante",
+    "istishhad",
+    "istishhâd"
   ],
-  "definition": "Un vers de poésie, un verset du Coran ou une parole des Arabes cité pour prouver une règle ; au pluriel shawâhid.",
+  "definition": "Un vers de poésie, un verset du Coran ou une parole des Arabes que l'on cite pour prouver une règle de grammaire ; au pluriel shawâhid.",
+  "facts": {
+    "english": "Citation probante, preuve",
+    "plural": "شَوَاهِدُ (shawâhid)",
+    "opposite": "مِثَالٌ (mithâl), un exemple forgé"
+  },
   "body": [
-    "Les livres de grammaire sont bâtis sur leurs preuves : al-Kitâb de Sîbawayh cite environ mille vers, et l'on dit souvent que cinquante d'entre eux n'ont pas de poète connu. Des savants plus tardifs ont écrit des livres entiers sur les preuves des grands manuels : al-Maqâsid al-nahwiyya d'al-'Aynî explique chaque vers cité dans quatre commentaires de l'Alfiyya, et al-Suyûtî a commenté les preuves du Mughnî.",
-    "Un shâhid est différent d'un mithâl, un exemple que le grammairien forge pour montrer une règle (zaydun qâ'imun) : l'exemple enseigne, le shâhid prouve."
+    "Shâhid signifie « témoin ». Les règles de l'arabe ont été tirées de ce que disaient les Arabes ; quiconque énonce une règle doit donc pouvoir appeler un témoin pour elle. C'est le shâhid. Il diffère du mithâl, un exemple que le grammairien forge lui-même, comme زَيْدٌ قَائِمٌ (Zaydun qâ'imun) : le mithâl montre une règle, le shâhid la prouve.",
+    "Les témoins sont de quelques sortes : le Coran et ses lectures, la poésie des anciens Arabes, la parole des Bédouins et, dans certains livres, le hadîth. Dans un commentaire, ils viennent après « comme dans Sa parole, qu'Il soit exalté » ou « comme dit le poète ». Souvent, le poète n'est pas nommé. Al-Kitâb de Sîbawayh cite environ mille vers, et l'on dit souvent que les poètes de cinquante d'entre eux sont inconnus.",
+    "On peut mettre un témoin en question. Les commentateurs ont quatre réponses. Le vers est transmis aussi sous une autre forme, dans laquelle la preuve disparaît. C'est une licence du vers et non une règle. Les mots peuvent s'analyser autrement. Ou bien le sens serait ruiné si on les analysait ainsi.",
+    "Les témoins ont leurs propres livres. Le plus connu est al-Maqâsid al-nahwiyya d'al-'Aynî (m. 855/1451), qui explique chaque vers cité dans quatre commentaires de l'Alfiyya : qui l'a dit, ce qu'il signifie et ce qui, en lui, fait preuve."
+  ],
+  "recognise": [
+    "Cherchez les termes d'introduction : ka-qawlihi ta'âlâ avant le Coran, ka-qawli al-shâ'ir ou wa-anshadû, « et ils récitent », avant un vers.",
+    "Trouvez le seul mot pour lequel le vers est cité. Le reste n'est là que pour le porter.",
+    "Demandez quelle serait la finale de ce mot si la règle n'était pas vraie. Si rien ne change, vous n'avez pas encore trouvé ce qui fait preuve."
+  ],
+  "kinds": [
+    {
+      "name": "Le Coran",
+      "text": "Le Livre de Dieu, avec ses lectures : une seule lecture peut être le témoin."
+    },
+    {
+      "name": "La poésie",
+      "text": "Des vers des anciens poètes, nommés ou non."
+    },
+    {
+      "name": "Le hadîth",
+      "text": "Ibn Mâlik s'appuie sur lui : « des anges se succèdent parmi vous »."
+    }
+  ],
+  "examples": [
+    {
+      "text": "« Apportez-moi, que je le verse dessus, du cuivre fondu. » Les deux verbes veulent le cuivre pour complément d'objet. Les Basriens disent que c'est le second qui l'obtient, et ce verset est leur témoin : sinon, le second aurait un pronom, ufrighhu.",
+      "source": "al-Kahf 18:96"
+    },
+    {
+      "text": "« Et jamais elle ne fut contente de cœur de la séparation. » Al-Mâzinî et al-Mubarrad le citent pour prouver qu'un tamyîz peut se tenir avant son verbe. Les autres répondent qu'il est transmis aussi avec nafsî, « mon cœur », et qu'alors il n'y a pas de tamyîz.",
+      "source": "cité à propos d'al-Kâfiya",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; le mâ de négation"
+        },
+        {
+          "role": "verbe au passé, fixé sur la fatha ; son nom (ism) est caché : le pronom de l'affaire (damîr al-sha'n), « il en était ainsi que »"
+        },
+        {
+          "role": "tamyîz, au nasb par la fatha : ce pour quoi le vers est cité, car il se tient avant son verbe, tatîbu"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés à tatîbu"
+        },
+        {
+          "role": "mudâri' au raf' par la damma ; son agent est caché : « elle » ; la phrase est le prédicat (khabar) de kâna, en position de nasb"
+        }
+      ]
+    },
+    {
+      "text": "« Leur appui en cela est la parole du poète. » C'est ainsi que Jâmî introduit le vers de deux grammairiens qui permettent un pronom avant le nom auquel il renvoie : « Que son Seigneur rétribue 'Adî ». Il donne ensuite les réponses : c'est une nécessité du vers, et le pronom peut renvoyer à autre chose.",
+      "source": "Sharh Jâmî"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le samâ', « l'audition », est tout ce qui a été entendu des Arabes : le sol sur lequel reposent les règles. Un shâhid en est un morceau, cité là où l'on en a besoin."
+    },
+    {
+      "text": "Le qiyâs, « l'analogie », étend une règle à des cas que personne n'a entendus. Le shâhid montre que la règle elle-même est solide."
+    }
   ]
 }

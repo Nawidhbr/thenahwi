@@ -2,22 +2,82 @@
   "name": "Şerhlerin başlıkları (tenbih, faide, tetimme)",
   "alsoKnownAs": [
     "tenbih",
+    "tenbîh",
     "faide",
+    "fâide",
     "fayda",
     "tetimme",
     "tekmile",
-    "hatime"
+    "hatime",
+    "fasıl",
+    "tenbihen ala",
+    "i'lem enne",
+    "tenbih ne demek"
   ],
-  "definition": "Bir şerhin, metninde olmayanı eklediği küçük başlıklar: bir uyarı (tenbih), faydalı bir nokta (faide), bir tamamlama (tetimme), kapanış bölümü (hatime).",
+  "definition": "Şerhin metnine ek yaptığı başlıklar: tenbih, dikkat edilecek bir nokta; faide, yararlı bir şey; tetimme, dışarıda kalan.",
+  "facts": {
+    "english": "“Not”, “yararlı bilgi”, “ek”"
+  },
   "body": [
-    "Tenbih, okuyucunun gözden kaçırabileceği veya yanlış anlayabileceği bir noktaya dikkat çeker; faide meselenin yanında faydalı bir şey ekler; tetimme veya tekmile bir babı metnin bıraktığı şeyle tamamlar; hatime bir kitabı veya bir kısmı kapatır. Süyuti'nin kitapları ve Ezher haşiyeleri bunları serbestçe kullanır; Şerhu İbn Akil'de de bir ‘tenbih’ çoğu zaman Elfiyye'nin ifadesiyle ilgili bir noktayı çözer."
+    "Bir şerh metnini kelime kelime izler. Buna sığmayan şey, aşağıdakilerden biri olan, kendine ait küçük bir başlık alır. Süyuti'nin kitapları ve Ezher haşiyeleri bunları serbestçe kullanır.",
+    "Aynı kelimelere cümle içinde de rastlarsınız. تَنْبِيهًا عَلَى (tenbihen ala), “… dikkat çekmek için”, Cami'nin bir söz seçimini açıklama yollarından biridir. Kafiye, Sibeveyh'in Ahfeş'ten ayrıldığını söyler; oysa talebe olan Ahfeş'tir. Bir üstat hakkında böyle konuşulmaz. Cami cevap verir: burada talebenin görüşü daha açıktır, bu yüzden yazar onu esas aldı ve “buna dikkat çekmek için” böyle ifade etti. Demek ki bir tenbih ifadenin içinde gizli olabilir ve şerh onu ortaya çıkarır.",
+    "İki nahiv terimi aynı duyulur. Tenbih harfi, هَذَا (haza), “bu”, kelimesindeki ha gibi dikkat çeken bir harftir: Hidayetü'n-nahv'in dediğine göre, dinleyen söylenenden hiçbir şeyi kaçırmasın diye oradadır. Cümlenin faidesi ise verdiği ma'nadır: kelam olmak için bir faide-i tammeye, tam bir faideye muhtaçtır; ondan sonra dinleyen artık beklemez.",
+    "El kitapları daha sadedir. Hidayetü'n-nahv, her biri fasıl ile açılan kısımlara bölünmüştür. Aklınızda tutmanız gerekeni وَاعْلَمْ أَنَّ (ve i'lem enne), “ve bil ki”, ile işaretler."
+  ],
+  "recognise": [
+    "Tenbih'te yavaşlayın: bir yanlışın önü kesiliyordur. Onu kuralın yanına yazın.",
+    "Faide'yi bir ilave olarak alın. Kural onsuz da ayakta durur.",
+    "Tetimme'de metinle karşılaştırın: neyi dışarıda bırakmıştı?",
+    "“Ve bil ki” sözünde cümleyi olduğu gibi öğrenin."
+  ],
+  "kinds": [
+    {
+      "name": "Tenbih",
+      "text": "“Dikkat çekmek”: kaçırabileceğiniz veya yanlış anlayabileceğiniz bir nokta."
+    },
+    {
+      "name": "Faide",
+      "text": "“Fayda”: meselenin yanında yararlı bir şey. Cem'i bir kitap adı olur: Cami şerhine, oğlu Ziyaeddin için, el-Fevaidü'z-Ziyaiyye adını verdi."
+    },
+    {
+      "name": "Tetimme",
+      "text": "“Tamamlama”: metnin bir babda dışarıda bıraktığı şey. Tekmile de denir."
+    },
+    {
+      "name": "Hatime",
+      "text": "Bir kitabın veya bir kısmın “sonu”. Kısa olması gerekmez: Hidayetü'n-nahv'de birinci kısmın hatimesi bütün tevabi'i içine alır."
+    },
+    {
+      "name": "Fasıl",
+      "text": "“Bölüm”: iki mesele arasındaki sade kesinti."
+    }
   ],
   "examples": [
     {
-      "text": "Bir uyarı."
+      "text": "“İki örnek vermesi yalnız şuna dikkat çekmek içindir: haberin yerine gelen isim nekre ve ma'rife kısımlarına ayrılır.” Kısa bir metin iki örnek verince ikincisinin ne için olduğunu sorun.",
+      "source": "Şerh-i Cami"
     },
     {
-      "text": "Faydalı bir nokta."
+      "text": "“Ve bil ki tesniyenin nunu daima kesreli, cem'-i salimin nunu daima fethalıdır.” Ezberlenecek cümlelerden biri.",
+      "source": "Hidayetü'n-nahv"
+    },
+    {
+      "text": "Bak, Zeyd ayaktadır. Bu, nahiv terimi olarak tenbihtir.",
+      "source": "Şerh-i Cami",
+      "irab": [
+        {
+          "role": "tenbih harfi; hiçbir şeyde amel etmez"
+        },
+        {
+          "role": "ismini mansub, haberini merfu yapan harf"
+        },
+        {
+          "role": "inne'nin ismi, fetha ile mansub"
+        },
+        {
+          "role": "haberi, zamme ile merfu"
+        }
+      ]
     }
   ]
 }

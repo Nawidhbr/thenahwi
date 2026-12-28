@@ -3,21 +3,106 @@
   "alsoKnownAs": [
     "ilhak",
     "mülhak",
-    "mülhak bi-dahrace"
+    "mülhak bih",
+    "mülhak bi'r-rubai",
+    "mülhak bi-dahrace",
+    "rubaiye mülhak",
+    "ilhak babları",
+    "mülhak fiiller"
   ],
-  "definition": "Bir kelimeye, daha uzun bir vezne uysun ve onun gibi muamele görsün diye bir harf eklemek: rubai dahrace'ye uydurulan sülasi fiiller.",
+  "definition": "Üç harfli köke, yalnız daha uzun bir kelimenin şeklini versin diye harf eklemek: c-l-b'den celbebe, dahrace gibi çekilir.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "opposite": "Ma'na getiren ekleme"
+  },
   "body": [
-    "Celbebe, ‘cilbab giymek’, c-l-b'ye ikinci bir be ekler; havkale bir vav ekler; beytara bir ya ekler: her biri artık tam olarak dahrace gibi çekilir (yudahricu gibi yucelbibü) ve ona mülhak bi-dahrace denir. Eklenen harf yeni bir ma'na vermez; ilhakı, harfleri ma'na veren mezid vezinlerden ayıran da budur. İzzi ve Merahu'l-ervah ilhak vezinlerini rubai fiilden sonra sayar."
+    "جَلْبَبَ (celbebe), “cilbab giydirdi” fiilinin kökü c-l-b'dir. İkinci be eklenmiştir. Yeni bir şey söylemez; yalnız kelimeyi دَحْرَجَ (dahrace), “yuvarladı” kadar uzun yapar. Artık kelimeye dahrace gibi muamele edilir: يُدَحْرِجُ (yudahricu) gibi يُجَلْبِبُ (yucelbibü). İlhak, “katma” budur. Celbebe mülhak, yani katılan kelime; dahrace mülhakun bih, yani kendisine katılınan kelimedir.",
+    "Ölçü masdardır. Mülhak fiilin masdarı örneğininkiyle aynıdır: دَحْرَجَةً (dahraceten) gibi جَلْبَبَةً (celbebeten). أَكْرَمَ (ekrame), “ikram etti” fiilinin de dört harfi vardır, ama masdarı إِكْرَامٌ (ikramün)'dür ve hemzesinin bir ma'nası vardır. Öyleyse ekrame mülhak değil, mezid bir fiildir.",
+    "İlhak eden harf kelimenin ortasında veya sonunda durur, hiçbir zaman başında durmaz. تَجَلْبَبَ (tecelbebe), “cilbab giydi” fiilinde de bu yine ikinci be'dir. Öndeki te'nin başka bir görevi vardır: tedahrace'de olduğu gibi işin kabul edildiğini söyler.",
+    "İsimler de ilhak edilir. قَرْدَدٌ (kardedün), “sert yer”, k-r-d kökündendir ve جَعْفَرٌ (ce'ferun) kelimesine mülhaktır. İki aynı harf normalde idğam edilir, ama burada iki dal ayrı kalır, çünkü kelime o şekli korumak zorundadır. مَقْتَلٌ (maktelün) ise yalnız ce'fer'e benzer. Miminin bir ma'nası vardır, bir yer veya zaman; öyleyse mülhak değildir."
+  ],
+  "recognise": [
+    "Kökü bulun. Kelimenin dört harfi varsa ve yalnız üçü köktense biri eklenmiştir.",
+    "Eklenen harfin ne ma'naya geldiğini sorun. Yalnız kelimeyi uzatıyorsa ilhakı düşünün.",
+    "Masdarı yapın. Dahrace gibi gidiyorsa fiil ona mülhaktır.",
+    "Kelimeyi tartın. Tekrarlanan harf, tekrarladığı harf gibi, öteki her harf kendisi gibi yazılır: celbebe fe'lele, havkale fev'ale veznindedir."
+  ],
+  "kinds": [
+    {
+      "name": "Birinci harften sonra bir vav",
+      "text": "h-k-l'den “yaşlanıp zayıfladı”."
+    },
+    {
+      "name": "Birinci harften sonra bir ya",
+      "text": "b-t-r'den “yardı” veya “hayvan tedavi etti”."
+    },
+    {
+      "name": "İkinci harften sonra bir vav",
+      "text": "c-h-r'den “yüksek sesle söyledi”."
+    },
+    {
+      "name": "Tekrarlanan son harf",
+      "text": "c-l-b'den “cilbab giydirdi”."
+    },
+    {
+      "name": "Tedahrace'ye mülhak",
+      "text": "Aynısı, önünde bir te ile: “cilbab giydi”."
+    },
+    {
+      "name": "İhranceme'ye mülhak",
+      "text": "Bir hemze ve bir nun ile: k-'-s'den “göğsünü çıkardı”. Onu ilhak eden ikinci sin'dir."
+    }
   ],
   "examples": [
     {
-      "text": "celbebe, ikinci bir be ile c-l-b'den."
+      "text": "Zeyd birine cilbab giydirdi.",
+      "source": "Binau'l-ef'al",
+      "irab": [
+        {
+          "role": "kökü c-l-b, vezni fe'lele: ikinci be son kök harfini tekrarlar ve fiili dahrace'ye ilhak eder; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulüdür, fetha ile mansub"
+        }
+      ]
     },
     {
-      "text": "havkale, eklenmiş bir vav ile."
+      "text": "Zeyd yaşlanıp zayıfladı.",
+      "source": "Binau'l-ef'al",
+      "irab": [
+        {
+          "role": "kökü h-k-l, vezni fev'ale: vav eklenmiştir; fiil-i mazi, fetha üzere mebni; hiçbir zaman mef'ul almaz"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        }
+      ]
     },
     {
-      "text": "beytara, eklenmiş bir ya ile."
+      "text": "Zeyd kalemi yardı.",
+      "source": "Binau'l-ef'al",
+      "irab": [
+        {
+          "role": "kökü b-t-r, vezni fey'ale: ya eklenmiştir; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulüdür, fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Mizan dahrace'yi de celbebe'yi de fe'lele olarak yazar. Onları yalnız kök ayırır. Dahrace'nin dört kök harfi vardır. Celbebe'nin üç kök harfi vardır, dördüncü harfi üçüncüyü tekrarlar."
+    },
+    {
+      "text": "Mezid fiilde eklenen harf bir iş yapar: ekrame'nin hemzesi fiile bir mef'ul verir, istef'ale'nin sin'i ve te'si istemeyi bildirir. İlhakta ise yalnız şekle hizmet eder."
     }
   ]
 }

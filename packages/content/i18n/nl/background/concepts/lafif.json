@@ -2,20 +2,96 @@
   "name": "Het dubbel zwakke werkwoord (lafif)",
   "alsoKnownAs": [
     "lafif",
+    "al-lafif",
+    "dubbel zwak werkwoord",
+    "dubbel zwakke werkwoorden Arabisch",
+    "lafif mafruq",
+    "lafif maqrun",
     "mafruq",
     "maqrun",
-    "dubbel zwak"
+    "waqa yaqi",
+    "werkwoord met twee zwakke letters"
   ],
-  "definition": "Een werkwoord met twee zwakke stamletters: “gescheiden” (mafruq) als het de eerste en de derde zijn, zoals in waqa; “verbonden” (maqrun) als het de tweede en de derde zijn, zoals in tawa.",
+  "definition": "Een werkwoord met twee zwakke stamletters: naast elkaar, zoals tawa, “vouwen”, of met een gave letter ertussen, zoals waqa, “beschermen”.",
+  "facts": {
+    "english": "Dubbel zwak werkwoord",
+    "opposite": "الصَّحِيحُ (al-sahih), het gave werkwoord"
+  },
   "body": [
-    "De lafif mafruq ondergaat de veranderingen van de mithal en de naqis tegelijk, zodat zijn gebiedende wijs tot één letter kan krimpen: van waqa, “behoeden”, is de gebiedende wijs qi. De lafif maqrun houdt zijn middelste letter en behandelt zijn laatste zoals bij de naqis (tawa, yatwi). De boeken van de sarf sluiten de zwakke werkwoorden met dit hoofdstuk af."
+    "De wortel van وَقَى (waqa), “hij beschermde”, is w-q-y: een waw aan het begin en een ya' aan het eind. De wortel van طَوَى (tawa), “hij vouwde”, is t-w-y: de twee zwakke letters staan naast elkaar. Zo'n werkwoord heet lafif, “omwikkeld”. De Marah al-arwah legt uit dat de twee zwakke letters erin samengewikkeld zijn.",
+    "De gescheiden soort (mafruq) volgt twee regels tegelijk. Zijn eerste letter gaat zoals die van wa'ada, “beloven”, en valt weg in de mudari': يَقِي (yaqi), “hij beschermt”. Zijn laatste letter gaat zoals die van rama, “werpen”, en valt weg in de jazm en in de gebiedende wijs. Dus is de gebiedende wijs van waqa één letter: قِ (qi), “bescherm!”. Als men erop pauzeert, komt er een ha' bij: قِهْ (qih).",
+    "De verbonden soort (maqrun) is eenvoudiger. Zijn middelste letter blijft alsof hij gaaf was, en alleen de laatste verandert: tawa yatwi gaat zoals rama yarmi. Volgens de regel voor een waw met een klinker na een fatha zou de middelste letter ook een alif moeten worden. Hij blijft, zodat er in één woord geen twee veranderingen samenkomen.",
+    "Twee fijnere punten. De eerste letter van de gescheiden soort blijft waar er geen kasra op volgt: وَجِيَ يَوْجَى (wajiya yawja), “versleten hoeven hebben”. En de Shafiya noemt een woord ook verbonden als zijn eerste twee letters zwak zijn, zoals يَوْمٌ (yawmun), “een dag”. De 'Izzi geeft zulke woorden een eigen soort en voegt toe dat er geen werkwoord van gevormd wordt."
+  ],
+  "recognise": [
+    "Zoek de wortel en tel zijn zwakke letters. Twee ervan maken een lafif.",
+    "Kijk waar ze staan: de eerste en de derde is gescheiden, de tweede en de derde is verbonden.",
+    "Een mudari' met één letter tussen het voorvoegsel en een i aan het eind, zoals yaqi, is een gescheiden lafif.",
+    "Een waw die stevig blijft staan voor een lange klinker aan het eind, zoals in yatwi, wijst op een verbonden lafif."
+  ],
+  "kinds": [
+    {
+      "name": "Gescheiden (mafruq)",
+      "text": "De eerste en de derde letter zijn zwak. Hij verenigt de regels van de mithal en de naqis."
+    },
+    {
+      "name": "Verbonden (maqrun)",
+      "text": "De tweede en de derde letter zijn zwak. Hij gaat zoals de naqis, en zijn middelste letter blijft."
+    }
   ],
   "examples": [
     {
-      "text": "waqa, gebiedende wijs qi: één letter over."
+      "text": "waqa, yaqi, qi, “beschermen”: de gebiedende wijs heeft één letter over.",
+      "source": "de Maqsud",
+      "irab": [
+        {
+          "role": "madi, wortel w-q-y, uit waqaya: de ya' werd een alif, de waw blijft"
+        },
+        {
+          "role": "mudari', uit yawqiyu op de maat yaf'ilu: de waw viel weg voor de kasra, en de damma van de ya' wordt niet uitgesproken"
+        },
+        {
+          "role": "gebiedende wijs, uit taqi: het voorvoegsel is weg, en de ya' is weggevallen zoals in de jazm"
+        }
+      ]
     },
     {
-      "text": "tawa, yatwi: de middelste waw blijft."
+      "text": "tawa yatwi, “vouwen”: de middelste waw blijft.",
+      "source": "de Marah al-arwah",
+      "irab": [
+        {
+          "role": "madi, wortel t-w-y, uit tawaya: alleen de ya' werd een alif"
+        },
+        {
+          "role": "mudari', uit yatwiyu op de maat yaf'ilu: de waw houdt zijn kasra, de ya' is zonder klinker"
+        }
+      ]
+    },
+    {
+      "text": "Bescherm jullie zelf en jullie families tegen een Vuur.",
+      "source": "al-Tahrim 66:6",
+      "irab": [
+        {
+          "role": "gebiedende wijs tegen mannen, mabni op het weglaten van de nun; wortel w-q-y: de eerste en de laatste stamletter zijn weggevallen, alleen de qaf is over; de waw is zijn fa'il, op de plaats van de raf'"
+        },
+        {
+          "role": "eerste maf'ul bihi, in nasb met de fatha; -kum is mudaf ilayhi, op de plaats van de jarr"
+        },
+        {
+          "role": "ermee verbonden door de waw, in nasb met de ya', want het wordt verbogen zoals het gave mannelijk meervoud; -kum is mudaf ilayhi, op de plaats van de jarr"
+        },
+        {
+          "role": "tweede maf'ul bihi, in nasb met de fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Elke lafif die een werkwoord is, is zwak aan het eind, zoals de naqis, en zijn laatste letter volgt dezelfde regels. De rest van de wortel beslist. رَمَى (rama), van r-m-y, heeft één zwakke letter, tawa heeft er twee."
+    },
+    {
+      "text": "De mithal is alleen aan het begin zwak, dus houdt zijn gebiedende wijs twee letters: عِدْ ('id), “beloof!”. Waqa is ook aan het eind zwak, dus houdt qi er een."
     }
   ]
 }

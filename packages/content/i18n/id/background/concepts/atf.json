@@ -3,22 +3,116 @@
   "alsoKnownAs": [
     "athaf",
     "'athaf",
-    "'athaf nasaq",
-    "huruf 'athaf",
-    "ma'thuf",
-    "kata sambung"
+    "huruf athaf",
+    "athaf nasaq",
+    "athof",
+    "huruf athof",
+    "athaf ma'thuf",
+    "ma'thuf 'alaih",
+    "kata sambung bahasa arab",
+    "kata hubung bahasa arab"
   ],
-  "definition": "Tabi' yang disambungkan dengan kata sebelumnya oleh huruf 'athaf, dan mengikuti i'rabnya: rafa' setelah rafa', nashab setelah nashab, jar setelah jar, jazem setelah jazem.",
+  "definition": "Menyambung kata dengan kata sebelumnya memakai huruf seperti wa, “dan”; i'rabnya sama: qama Zaidun wa 'Amrun, “Zaid dan 'Amr telah berdiri”.",
+  "facts": {
+    "english": "Kata hubung koordinatif (konjungsi)",
+    "state": "Keadaan kata yang disambungi"
+  },
   "body": [
-    "Sepuluh huruf 'athaf dalam Jurumiyah: wa, fa, tsumma, au, am, imma, bal, la, lakin, dan hatta pada sebagian tempat. Masing-masing menyambung dengan maknanya sendiri (wa: bersama-sama, fa: berurutan dan langsung, tsumma: berurutan dengan jeda, au: salah satu dari keduanya).",
-    "Qama Zaidun wa 'Amrun: 'Amrun rafa' karena Zaidun rafa'; dalam ra'aitu Zaidan wa 'Amran keduanya nashab."
+    "Dalam قَامَ زَيْدٌ وَعَمْرٌو (qama Zaidun wa 'Amrun), “Zaid dan 'Amr telah berdiri”, wawu menyambung 'Amr dengan Zaid. Kata sesudah huruf itu adalah ma'thuf, “yang disambung”; kata sebelumnya adalah ma'thuf 'alaih, “yang disambungi”. 'Amr marfu' karena Zaid marfu'. Sesudah nashab ia manshub, sesudah jar ia majrur.",
+    "Berdirinya itu dikatakan tentang kedua laki-laki itu. Inilah yang membedakan tabi' ini dari yang lain. Nama lengkapnya 'athaf nasaq, “menyambung secara berurutan”, karena ada 'athaf yang lain, 'athaf bayan, yang tidak memakai huruf.",
+    "Jurumiyah, Hidayatun Nahwi, dan al-Kafiyah menghitung sepuluh huruf: wa, fa, tsumma, hatta, au, imma, am, la, bal, dan lakin. Alfiyah menyebut sembilan: ia tidak memasukkan imma, karena wawu sebelum imma yang kedualah yang menyambung. Setiap huruf mempunyai maknanya sendiri.",
+    "Fi'il pun disambung, maka kaidah ini berlaku juga untuk jazem: لَمْ يَجْلِسْ وَيَكْتُبْ (lam yajlis wa yaktub), “dia tidak duduk dan menulis”. Dua dhamir perlu diperhatikan. Dhamir rafa' yang muttashil lebih dahulu diulang sebagai kata tersendiri: ضَرَبْتُ أَنَا وَزَيْدٌ (dharabtu ana wa Zaidun), “aku dan Zaid telah memukul”. Sesudah dhamir yang majrur, kata yang menjarkannya diucapkan sekali lagi: مَرَرْتُ بِكَ وَبِزَيْدٍ (marartu bika wa bi-Zaidin), “aku telah melewatimu dan Zaid”. Ulama Kufah dan Ibnu Malik tidak mewajibkan pengulangan yang terakhir ini."
+  ],
+  "recognise": [
+    "Carilah salah satu dari sepuluh huruf itu di antara dua kata yang sejenis: dua isim, dua fi'il, dua jumlah.",
+    "Bandingkan akhirnya. Dalam 'athaf, kata kedua berkeadaan sama dengan kata pertama, dan dapat menempati tempatnya.",
+    "Berhati-hatilah dengan wawu: dalam وَاللَّهِ (wallahi), “demi Allah”, ia wawu qasam dan menjarkan."
+  ],
+  "kinds": [
+    {
+      "name": "wa: dan",
+      "text": "Mengumpulkan keduanya dan tidak mengatakan apa-apa tentang urutannya: yang mana pun boleh jadi datang lebih dahulu."
+    },
+    {
+      "name": "fa dan tsumma: lalu, kemudian",
+      "text": "Keduanya menunjukkan urutan. Dengan fa yang kedua menyusul seketika, dengan tsumma sesudah beberapa waktu."
+    },
+    {
+      "name": "hatta: bahkan",
+      "text": "Yang disambungnya adalah bagian dari yang sebelumnya, dan merupakan puncaknya yang tertinggi atau yang terendah: “manusia telah mati, bahkan para nabi”."
+    },
+    {
+      "name": "au dan imma: atau",
+      "text": "Salah satu dari dua, dibiarkan terbuka: pilihan sesudah permintaan, keraguan sesudah pernyataan. Di sini: “kami tinggal sehari atau sebagian hari” (al-Kahf 18:19)."
+    },
+    {
+      "name": "am: ataukah, dalam pertanyaan",
+      "text": "Menanyakan yang mana dari keduanya, sesudah hamzah istifham. Jawabannya sebuah nama, bukan ya atau tidak."
+    },
+    {
+      "name": "la, bal, dan lakin: bukan, tetapi",
+      "text": "Huruf-huruf ini membagikan i'rab tetapi tidak membagikan hukumnya: hanya satu dari keduanya yang melakukannya. Di sini: “Zaid tidak berdiri, melainkan 'Amr”."
+    }
   ],
   "examples": [
     {
-      "text": "Zaid dan 'Amr telah berdiri."
+      "text": "Zaid dan 'Amr telah berdiri.",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "fa'ilnya, marfu' dengan dhammah"
+        },
+        {
+          "role": "wawu 'athaf; 'Amr ma'thuf kepada Zaid, marfu' dengan dhammah"
+        }
+      ]
     },
     {
-      "text": "Aku telah melewati Zaid dan 'Amr (Jurumiyah)."
+      "text": "Aku telah melewati Zaid dan 'Amr: jar sesudah jar.",
+      "source": "al-Ajurrumiyyah"
+    },
+    {
+      "text": "Dia tidak duduk dan menulis.",
+      "irab": [
+        {
+          "role": "huruf nafi yang menjazemkan fi'il"
+        },
+        {
+          "role": "fi'il mudhari', majzum dengan sukun; fa'ilnya dhamir mustatir: “dia”"
+        },
+        {
+          "role": "wawu 'athaf; fi'il yang ma'thuf kepada yajlis, majzum dengan sukun"
+        }
+      ]
+    },
+    {
+      "text": "Tinggallah engkau dan istrimu di dalam surga.",
+      "source": "al-Baqarah 2:35",
+      "irab": [
+        {
+          "role": "fi'il amar, mabni atas sukun; fa'ilnya dhamir mustatir: “engkau”"
+        },
+        {
+          "role": "dhamir munfashil yang menguatkan dhamir mustatir itu, agar isim dapat di-'athafkan kepadanya"
+        },
+        {
+          "role": "wawu 'athaf; zauj ma'thuf kepada dhamir mustatir, marfu' dengan dhammah, dan mudhaf kepada kaf"
+        },
+        {
+          "role": "maf'ul bih (menurut yang lain: zharaf makan), manshub dengan fathah"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dalam 'athaf ada huruf di antara kedua kata dan keduanya dimaksud. Badal tidak memakai huruf, dan hanya kata kedua yang dimaksud: جَاءَنِي زَيْدٌ أَخُوكَ (ja'ani Zaidun akhuka), “Zaid, saudaramu, telah datang kepadaku”, berbicara tentang satu orang."
+    },
+    {
+      "text": "Keduanya datang sesudah wawu. Dengan rafa', جَاءَ الْأَمِيرُ وَالْجَيْشُ (ja'al-amiru wal-jaisyu), pasukan datang sebagaimana amir itu datang: 'athaf. Dengan nashab, جَاءَ الْأَمِيرُ وَالْجَيْشَ (ja'al-amiru wal-jaisya), amir itu datang “bersama” pasukan."
     }
   ]
 }

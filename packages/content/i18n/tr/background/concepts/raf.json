@@ -1,0 +1,101 @@
+{
+  "name": "Ref'",
+  "alsoKnownAs": [
+    "ref",
+    "ref'",
+    "raf",
+    "merfu",
+    "merfu nedir",
+    "ref hali",
+    "yalın hal",
+    "ötre",
+    "zamme",
+    "merfuat"
+  ],
+  "definition": "Failin, mübtedanın ve yalın muzarinin i'rabı. Asli alameti zammedir (-ü, -u): kame Zeydün, “Zeyd kalktı”.",
+  "facts": {
+    "english": "İsimde yalın durum; fiilde karşılığı yok",
+    "state": "İsimlerde ve fiil-i muzaride",
+    "asks": "Kim yaptı? Söz kimin veya neyin hakkında?"
+  },
+  "body": [
+    "قَامَ زَيْدٌ (kame Zeydün), “Zeyd kalktı”, cümlesinde isim -ün ile biter. Bu son, kalkanın Zeyd olduğunu gösterir. Gösterdiği i'raba ref', bu i'rabı alan kelimeye de merfu denir. Fiillerde de ref' vardır: يَقُومُ زَيْدٌ (yakumü Zeydün), “Zeyd kalkar”, cümlesinde iki kelime de merfudur.",
+    "İsim, cümledeki görevi sebebiyle merfu olur. Acurrumiyye böyle yedi görev sayar: fail, faili zikredilmeyen mef'ul, mübteda, onun haberi, kane'nin ismi, inne'nin haberi ve merfu bir isme tabi olan her şey, mesela onun sıfatı. İbnü'l-Hacib hepsini özetler: ref' fail olmanın alametidir. Ötekiler faile benzer ve onun alametini alır.",
+    "Fiil-i muzari, önünde onu nasb veya cezm eden bir kelime bulunmadıkça merfudur. Öyleyse onu merfu yapan nedir? Kufeliler, bu boşluğun kendisidir, der. Basralılar, bir ismin durabileceği yerde durmasıdır, der. Sonraki kitapların çoğu burada Kufelilere uyar.",
+    "Ref' i'rabın adıdır, harekenin değil. الزَّيْدَانِ (ez-Zeydani), “iki Zeyd”, kelimesinin sonunda zamme yoktur, ama kelime yine de merfudur: bazı kelime çeşitlerinde bir harf zammenin yerini tutar."
+  ],
+  "recognise": [
+    "Önce bunun hangi çeşit kelime olduğunu sorun, çünkü alamet buna bağlıdır.",
+    "Müfred isimde, cem'-i mükesserde ve -at ile biten müennes cem'de: -ü (-u) veya -ün (-un) arayın.",
+    "Tesniye -ani, cem'-i müzekker-i salim -une ile biter; esma-i hamseden birinde ise uzun bir u bulunur, ebuke, “baban”, gibi.",
+    "Fiil-i muzaride: sonunda zamme veya yerinde duran bir nun, تَضْرِبِينَ (tadribine), “sen (kadın) vurursun”, gibi.",
+    "Sonra görevini söyleyin: fail, mübteda, haber. Sebep görevdir; son onu yalnız gösterir."
+  ],
+  "kinds": [
+    {
+      "name": "Zamme",
+      "text": "Asli alamet: müfred isimde, cem'-i mükesserde, cem'-i müennes-i salimde ve sonuna bir şey bitişmemiş fiil-i muzaride."
+    },
+    {
+      "name": "Vav",
+      "text": "Cem'-i müzekker-i salimde ve esma-i hamsede: “kardeşin kalktı”."
+    },
+    {
+      "name": "Elif",
+      "text": "Yalnız isimlerin tesniyesinde: “iki Zeyd kalktı”. Yadribani gibi bir fiilde elif zamirdir, yani faildir."
+    },
+    {
+      "name": "Nun",
+      "text": "Ef'al-i hamsede: sonda kalan nun. “O ikisi vurur.”"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Onları görev ayırır. ضَرَبَ زَيْدٌ عَمْرًا (darabe Zeydün Amran), “Zeyd Amr'ı dövdü”, cümlesinde fail merfu, mef'ul mansubdur. ضَرَبَ زَيْدًا عَمْرٌو (darabe Zeyden Amrun) cümlesinde sıra aynıdır, ama bu defa döven Amr'dır."
+    },
+    {
+      "text": "Mebni bir kelimenin sonundaki zamme ref' değildir. حَيْثُ (haysü), “-dığı yer”, her yerde -ü ile biter: “zamm üzere mebnidir”. Ref' yalnız bir amilin getirdiği son için söylenir."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zeyd kalkar.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i muzari, zamme ile merfu: önünde nasb veya cezm eden bir kelime yoktur"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "İki Zeyd ayaktadır.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "mübteda, tesniye olduğu için elif ile merfu"
+        },
+        {
+          "role": "haberidir, elif ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Ve Rabbin kudret sahibidir.",
+      "source": "Furkan 25/54",
+      "irab": [
+        {
+          "role": "vav atf harfi; kane fiil-i mazi, fetha üzere mebni; ismini ref', haberini nasb eder"
+        },
+        {
+          "role": "kane'nin ismi, zamme ile merfu; muzaf, kef zamiri mahallen mecrur"
+        },
+        {
+          "role": "kane'nin haberi, fetha ile mansub"
+        }
+      ]
+    }
+  ]
+}

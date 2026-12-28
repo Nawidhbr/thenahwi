@@ -2,17 +2,64 @@
   "name": "Metin, şerh ve haşiye",
   "alsoKnownAs": [
     "metin",
-    "matn",
     "şerh",
     "haşiye",
+    "metin şerh haşiye",
+    "haşiye nedir",
+    "şerh nedir",
+    "muhtasar",
     "takrir",
     "ta'lik",
-    "şerhler",
-    "haşiyeler"
+    "ta'likat",
+    "medrese kitapları",
+    "matn"
   ],
-  "definition": "Bir medrese kitabının katmanları: ezberlenen kısa metin (matn), onu açıklayan şerh ve şerhin üzerine yazılan haşiye; bazen haşiyenin üzerine notlarla (takrir).",
+  "definition": "Bir medrese kitabının katmanları: ezberlenen kısa metin (matn), onun şerhi ve şerhin üzerine yazılan haşiye.",
+  "facts": {
+    "english": "Ana metin, açıklama, dipnot",
+    "plural": "مُتُونٌ، شُرُوحٌ، حَوَاشٍ (mütun, şüruh, havaşi)"
+  },
   "body": [
-    "Medreselerin okuduğu nahiv kitaplarının çoğu katman katmandır. İbnü'l-Hacib'in Kafiye'si metindir; Cami'nin el-Fevaidü'z-Ziyaiyye'si onun bir şerhidir; Abdülgafur-i Lari'ninki ve İsamüddin'inki Cami üzerine haşiyelerdir. Elfiyye de aynı yapıdadır: İbn Akil'in ve Üşmuni'nin şerhleri ve onlar üzerine Hudari'nin ve Sabban'ın haşiyeleri.",
-    "Bir şerh, metnin sözlerini kendi cümlelerine örerek karışık (memzuc) olabilir veya parça parça ilerleyebilir (‘kavlühü…, kultü…’). Ta'lik daha serbest bir notlar dizisidir. Bir kitabı şerhi ve haşiyesiyle okumak, medresenin talebeye tartışmayı öğretme yoludur."
+    "Metin, mümkün olduğu kadar az sözle mümkün olduğu kadar çok şey söyleyen kısa bir yazıdır. Ezberlenmek için yapılır; Acurrumiyye ve Kafiye gibi nesir, Elfiyye gibi nazım olabilir. Kafiye, açıklaması bir sayfa isteyen bir kurala bir satır ayırır. Talebe satırı hafızasında taşır; sayfayı hoca veya bir kitap verir.",
+    "O kitap şerhtir. Metni söz söz ele alır: sözün ne demek olduğunu, niçin seçildiğini, neyi dışarıda bıraktığını, hangi itirazların yapılabileceğini ve bunlara nasıl cevap verildiğini. Hindistan ve Osmanlı medreseleri Kafiye üzerine, Cami'nin (ö. 898/1492) oğlu Ziyaeddin Yusuf için yazdığı el-Fevaidü'z-Ziyaiyye'yi okur. Elfiyye üzerine İbn Akil veya Üşmuni okunur.",
+    "Şerhin, onda güçlükler bulan okuyucuları vardır; onlar da sıra kendilerine gelince onun üzerine yazar. Bu haşiyedir, “kenar”dır; basılı kitapta da çoğu zaman orada durur. Abdülgafur-i Lari ve İsamüddin Cami üzerine, Sabban da Üşmuni üzerine haşiye yazdı. Bir haşiye üzerindeki notlara takrir, daha serbest bir not dizisine ta'lik denir.",
+    "Üst katmanlardaki hiçbir şeyin bir kuralı değiştirmesi gerekmez. Onlar dikkatle okumayı ve tartışmayı öğretir. Bir medresenin tek bir metinde bu kadar uzun kalmasının sebebi budur."
+  ],
+  "recognise": [
+    "Önce metnin sözlerini bulun. Basılı kitap onları süslerle veya parantezlerle gösterir; derslerimizde « » arasında dururlar.",
+    "Onları tek başına okuyun ve ne söylediklerine bakın. Sonra onları, şarihin aralarına koyduğu sözlerle birlikte yeniden okuyun.",
+    "Açıklamayı taşıyan küçük sözleri arayın: ey, “yani”; itiraz için fe-in kulte, “dersen ki”; ona cevap için kultü, “derim ki”."
+  ],
+  "kinds": [
+    {
+      "name": "Nesir metin",
+      "text": "En az sözle bir el kitabı; çoğu zaman ona muhtasar, “kısaltma”, veya mukaddime, “giriş”, denir."
+    },
+    {
+      "name": "Nazım metin",
+      "text": "Akılda tutması kolay bir öğretici şiir, Elfiyye ve Lamiyye gibi."
+    },
+    {
+      "name": "Karışık şerh (memzuc)",
+      "text": "Şarih metni kendi cümlelerine örer, öyle ki ikisi tek bir metin gibi okunur. Cami böyledir."
+    },
+    {
+      "name": "Parça parça şerh",
+      "text": "Metinden bir parça nakledilir, “onun sözü…”, sonra açıklanır, “derim ki…”."
+    }
+  ],
+  "examples": [
+    {
+      "text": "“Zaruret veya tenasüb için munsarif yapılması caizdir.” Metin: gayr-i munsarif hakkında, olduğu gibi ezberlenecek bir satır.",
+      "source": "Kafiye"
+    },
+    {
+      "text": "“‘Caizdir’, yani mümteni' değildir.” O satırın ilk sözünün şerhi. Cami arkasından gelen her sözde aynı şekilde devam eder.",
+      "source": "Şerh-i Cami"
+    },
+    {
+      "text": "“Bunlar, Kafiye'nin müşkillerini çözmeye yeten faydalardır.” Bir şarih kitabının ne için olduğunu söyler. Faydalar, fevaid, ona adını vermiştir.",
+      "source": "Şerh-i Cami"
+    }
   ]
 }

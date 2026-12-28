@@ -2,20 +2,95 @@
   "name": "Jumlah ismiyyah",
   "alsoKnownAs": [
     "jumlah ismiyyah",
+    "jumlah ismiyah",
     "jumla ismiyya",
-    "kalimat nominal"
+    "jumlah ismiyyah adalah",
+    "contoh jumlah ismiyyah",
+    "pengertian jumlah ismiyyah",
+    "mubtada' khabar",
+    "mubtada khobar",
+    "kalimat nominal",
+    "kalimat nominal bahasa Arab"
   ],
-  "definition": "Jumlah yang dimulai dengan isim. Bentuknya yang paling sederhana adalah mubtada' dan khabarnya.",
+  "definition": "Jumlah yang diawali isim, seperti Zaidun qa'imun, “Zaid sedang berdiri”: mubtada' dan apa yang dikatakan tentangnya, yaitu khabar.",
+  "facts": {
+    "english": "Kalimat nominal",
+    "state": "Kedua bagiannya rafa'",
+    "opposite": "jumlah fi'liyyah, jumlah yang diawali fi'il"
+  },
   "body": [
-    "زَيْدٌ قَائِمٌ (Zaid berdiri), العِلْمُ نُورٌ (ilmu adalah cahaya). Bahasa Arab tidak memerlukan kata untuk “adalah”: dua isim yang berdampingan sudah memberi makna yang sempurna.",
-    "Dalam jumlah dasar, kedua bagiannya marfu'. Kata-kata seperti كَانَ dan إِنَّ dapat masuk sebelumnya dan mengubah akhir salah satu bagiannya; kitab-kitab membahasnya sesudah mubtada' dan khabar."
+    "زَيْدٌ قَائِمٌ (Zaidun qa'imun), “Zaid sedang berdiri”, adalah dua isim dan sebuah pernyataan yang sempurna. Yang pertama, mubtada', menyebut apa yang dibicarakan jumlah itu. Yang kedua, khabar, mengatakan sesuatu tentangnya. Bahasa Arab tidak memerlukan kata untuk “adalah”: ia meletakkan keduanya berdampingan, dan pendengar tidak menunggu apa-apa lagi.",
+    "Khabar yang berupa satu kata pada umumnya sesuai dengan mubtada' dalam bilangan dan jenisnya. Tetapi khabar tidak harus berupa isim. Ia bisa berupa syibhul jumlah, seperti dalam زَيْدٌ فِي الدَّارِ (Zaidun fid-dari), “Zaid berada di dalam rumah”, atau jumlah tersendiri, seperti dalam زَيْدٌ قَامَ أَبُوهُ (Zaidun qama abuhu), “Zaid, ayahnya telah berdiri”. Dalam contoh terakhir itu ada fi'il, namun jumlahnya tetap ismiyyah, karena ia diawali Zaid dan berbicara tentang Zaid.",
+    "Kedua bagiannya rafa', yaitu keadaan dengan akhiran -u, selama tidak ada 'amil di depannya. Kana, “dahulu”, membiarkan yang pertama rafa' dan menashabkan yang kedua, dengan -a: كَانَ زَيْدٌ قَائِمًا (kana Zaidun qa'iman). Inna, “sesungguhnya”, melakukan yang sebaliknya: إِنَّ زَيْدًا قَائِمٌ (inna Zaidan qa'imun). Dengan inna jumlah itu tetap ismiyyah, sebagaimana dikatakan Imam Birgivi dalam Izhar al-Asrar.",
+    "Menurut tabiatnya mubtada' datang lebih dahulu, tetapi urutannya boleh berubah: فِي الدَّارِ زَيْدٌ (fid-dari Zaidun), “di dalam rumah ada Zaid”. Ini jumlah ismiyyah yang sama dengan khabarnya di depan."
+  ],
+  "recognise": [
+    "Lihatlah kata pertama yang bukan huruf. Jika ia isim yang rafa', jumlah itu ismiyyah.",
+    "Temukan khabarnya: tanyakan “bagaimana tentangnya?”.",
+    "Jika jumlah itu diawali jar-majrur atau zharaf, carilah sesudahnya isim yang rafa': khabarnya didahulukan.",
+    "Jika isim pertama nashab dan sesudahnya ada fi'il, mungkin ia maf'ul bagi fi'il itu, dan jumlahnya fi'liyyah. Sesudah inna dan saudara-saudaranya, jumlah itu tetap ismiyyah."
+  ],
+  "compare": [
+    {
+      "text": "Bagian pertamalah yang menentukan. قَامَ زَيْدٌ (qama Zaidun) diawali fi'ilnya: jumlah fi'liyyah, dan Zaid adalah fa'il. زَيْدٌ قَامَ (Zaidun qama) diawali isim: jumlah ismiyyah, dan “dia telah berdiri” adalah khabarnya. Dalam terjemahan keduanya “Zaid telah berdiri”."
+    },
+    {
+      "text": "Kalam adalah pernyataan apa saja yang sempurna. Jumlah ismiyyah adalah salah satu dari kedua bentuknya, jumlah fi'liyyah yang lain. “Budak Zaid” juga diawali isim, tetapi ia bukan jumlah: tidak ada yang dikatakan tentangnya."
+    }
   ],
   "examples": [
     {
-      "text": "Zaid berdiri."
+      "text": "Zaid sedang berdiri.",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "mubtada', marfu' dengan dhammah"
+        },
+        {
+          "role": "khabarnya, marfu' dengan dhammah"
+        }
+      ]
     },
     {
-      "text": "Ilmu adalah cahaya."
+      "text": "Ilmu adalah cahaya.",
+      "irab": [
+        {
+          "role": "mubtada', marfu' dengan dhammah; ma'rifah karena al-"
+        },
+        {
+          "role": "khabarnya, marfu' dengan dhammah; nakirah"
+        }
+      ]
+    },
+    {
+      "text": "Muhammad adalah utusan Allah.",
+      "source": "al-Fath 48:29",
+      "irab": [
+        {
+          "role": "mubtada', marfu' dengan dhammah"
+        },
+        {
+          "role": "khabarnya, marfu' dengan dhammah; ia mudhaf"
+        },
+        {
+          "role": "mudhaf ilaih, majrur dengan kasrah"
+        }
+      ]
+    },
+    {
+      "text": "Sesungguhnya Zaid sedang berdiri.",
+      "source": "Nahw-i Mir",
+      "irab": [
+        {
+          "role": "huruf taukid; ia menashabkan isim yang pertama"
+        },
+        {
+          "role": "isim inna, yang tadinya mubtada', manshub dengan fathah"
+        },
+        {
+          "role": "khabar inna, marfu' dengan dhammah"
+        }
+      ]
     }
   ]
 }

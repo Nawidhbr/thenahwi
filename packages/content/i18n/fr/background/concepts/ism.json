@@ -3,19 +3,98 @@
   "transliteration": "al-ism",
   "alsoKnownAs": [
     "ism",
-    "nom"
+    "al-ism",
+    "isim",
+    "nom",
+    "nom en arabe",
+    "nom en grammaire arabe",
+    "substantif",
+    "signes du nom",
+    "'alâmât al-ism",
+    "asma"
   ],
-  "definition": "Un mot qui indique un sens en lui-même sans le lier à un temps : une personne, une chose ou une qualité.",
+  "definition": "Un mot qui a un sens par lui-même sans être lié à un temps : une personne, une chose ou une qualité, comme rajul, « un homme », ou 'ilm, « le savoir ».",
+  "facts": {
+    "english": "Le nom, mais aussi le pronom et l'adjectif",
+    "state": "Raf', nasb ou jarr, jamais jazm",
+    "asks": "Qui ? Quoi ?",
+    "plural": "أَسْمَاءٌ (asmâ')"
+  },
   "body": [
-    "Les noms nomment : رَجُلٌ (« un homme »), كِتَابٌ (« un livre »), عِلْمٌ (« le savoir »), زَيْدٌ (« Zayd »). À la différence du verbe, le nom ne porte aucun temps.",
-    "Al-Âjurrûmiyya donne au nom quatre signes : la kasra du khafd, le tanwîn, l'article al-, et les particules du khafd devant lui, comme dans فِي البَيْتِ (« dans la maison »). Un mot qui prend l'un d'eux est un nom."
+    "رَجُلٌ (rajulun), « un homme », nomme quelqu'un que l'on peut voir, عِلْمٌ ('ilmun), « le savoir », quelque chose que l'on ne peut pas voir. Tous deux donnent leur sens à eux seuls, et aucun ne dit quand. C'est ainsi que les livres définissent le nom : il montre un sens en lui-même, sans être joint au passé, au présent ou au futur. Même الْيَوْمَ (al-yawma), « aujourd'hui », est un nom : le temps est ce qu'il nomme, non quelque chose qui s'ajoute à un acte.",
+    "L'ism est plus large que le nom du français. Les pronoms (« il »), les démonstratifs (« celui-ci »), les relatifs (« celui qui »), les adjectifs et les participes en font tous partie, car ce ne sont ni des verbes ni des particules, et l'on peut dire quelque chose d'eux.",
+    "Le débutant reconnaît un nom à ses signes. Al-Âjurrûmiyya en donne quatre : le khafd (jarr), la finale en -i ; le tanwîn, le -n après la dernière voyelle ; l'article al- ; et une particule du jarr avant lui, comme dans فِي الْبَيْتِ (fî al-bayti), « dans la maison ». Un seul signe suffit, et certains ne se rencontrent jamais : un nom a al- ou le tanwîn, non les deux.",
+    "Un autre signe va plus loin que ceux-là : on dit quelque chose du mot. Le -tu de ضَرَبْتُ (darabtu), « j'ai frappé », ne prend ni al- ni tanwîn, mais c'est de lui que l'on dit qu'il a frappé ; c'est donc un nom. Seul un nom peut être ce dont parle une phrase. Les Basriens tirent le nom ism de sumuww, « élévation », parce que le nom s'élève au-dessus des deux autres sortes ; les Koufiens, de wasm, « une marque »."
+  ],
+  "recognise": [
+    "Mettez al- devant lui : الرَّجُلُ (al-rajulu), « l'homme ». Si c'est de l'arabe correct, c'est un nom.",
+    "Écoutez s'il y a un tanwîn à la fin : -un, -an ou -in.",
+    "Cherchez avant lui une particule du jarr comme min, fî ou bi-.",
+    "Demandez si l'on dit quelque chose de lui. On trouve ainsi les pronoms et les démonstratifs, qui ne prennent ni al- ni tanwîn.",
+    "Regardez un tâ' à la fin. Avec une voyelle, comme dans قَائِمَةٌ (qâ'imatun), « debout », il appartient à un nom ; le tâ' quiescent de darabat, « elle a frappé », appartient à un verbe."
+  ],
+  "kinds": [
+    {
+      "name": "Le nom décliné",
+      "text": "Sa finale change avec le mot qui le régit : Zaydun, Zaydan, Zaydin."
+    },
+    {
+      "name": "Le nom fixe",
+      "text": "Sa finale reste la même partout, comme dans « ceux-ci » ; son état n'est que dans sa position."
+    },
+    {
+      "name": "Le nom non dérivé",
+      "text": "Il n'est pas dérivé d'un autre mot : « ton frère » dans « Zayd est ton frère »."
+    },
+    {
+      "name": "Le nom dérivé",
+      "text": "Un participe ou un mot qui lui ressemble : « debout ». Il contient un pronom caché, comme un verbe."
+    }
   ],
   "examples": [
     {
-      "text": "al-kitâbu, « le livre » : l'article al- marque un nom."
+      "text": "Le livre : l'article al- marque un nom."
     },
     {
-      "text": "kitâbun, « un livre » : le tanwîn marque un nom."
+      "text": "Un livre : le tanwîn marque un nom."
+    },
+    {
+      "text": "Je suis debout.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "un nom, car on dit quelque chose de lui : un pronom, sujet (mubtada'), en position de raf'"
+        },
+        {
+          "role": "un nom, car il prend le tanwîn : le prédicat (khabar), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Louange à Dieu, Seigneur des mondes. Quatre noms, chacun avec un signe.",
+      "source": "al-Fâtiha 1:2",
+      "irab": [
+        {
+          "role": "un nom, car il a al- : sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "le lâm du jarr et le nom de Dieu, au jarr par la kasra ; rattachés à un « est établi » non dit : le prédicat (khabar)"
+        },
+        {
+          "role": "un nom, car il est au jarr : épithète du nom de Dieu, au jarr par la kasra ; il est mudâf"
+        },
+        {
+          "role": "un nom, car il a al- et il est au jarr : mudâf ilayhi, au jarr par le yâ'"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "ضَرْبٌ (darbun), « le fait de frapper », et ضَرَبَ (daraba), « il a frappé », nomment le même acte. Le verbe apporte un temps avec lui, le passé. Le nom, non."
+    },
+    {
+      "text": "الِابْتِدَاءُ (al-ibtidâ'), « le commencement », et مِنْ (min), « de, à partir de », ont au fond le même sens. Du premier, on peut parler : « le commencement est difficile ». Le second ne dit rien tant que vous n'ajoutez pas à partir d'où."
     }
   ]
 }

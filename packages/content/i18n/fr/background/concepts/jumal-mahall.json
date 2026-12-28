@@ -1,0 +1,118 @@
+{
+  "name": "Les phrases qui ont une position dans l'i'râb (mahall)",
+  "transliteration": "al-jumal allatî lahâ mahall min al-i'râb",
+  "alsoKnownAs": [
+    "jumal laha mahall",
+    "jumal lahâ mahall",
+    "i'rab al-jumal",
+    "i'râb al-jumal",
+    "la mahalla laha min al-i'rab",
+    "lâ mahalla lahâ",
+    "fi mahall raf'",
+    "fonction des phrases en arabe",
+    "propositions subordonnées en arabe",
+    "maqul al-qawl",
+    "mahall al-jumla"
+  ],
+  "definition": "Les phrases qui tiennent la place d'un mot et en prennent l'état : « son père s'est levé » dans « Zayd, son père s'est levé ». D'autres n'en ont pas.",
+  "facts": {
+    "english": "Propositions ayant une fonction",
+    "state": "Celui du mot dont elle tient la place",
+    "asks": "Un seul mot pourrait-il se tenir ici ?",
+    "opposite": "lâ mahalla lahâ, sans position"
+  },
+  "body": [
+    "Un état se montre à la fin d'un mot, et une phrase n'a pas de finale à elle. Pourtant, dans زَيْدٌ أَبُوهُ قَائِمٌ (Zaydun abûhu qâ'imun), « Zayd, son père est debout », la petite phrase « son père est debout » occupe la place d'un khabar, là où un seul mot serait au raf'. Elle est donc « en position de raf' » (fî mahall raf').",
+    "Une phrase n'a une telle position que là où un seul mot pourrait se tenir, et elle prend l'état de ce mot. La liste habituelle en compte sept : le khabar, le complément d'objet, le hâl, le mudâf ilayhi, la réponse, après fa- ou idhâ, d'une condition qui donne le jazm, le suivant d'un mot, et le suivant d'une phrase qui a une position.",
+    "Birgivî les divise autrement dans al-Izhâr : cinq positions et, à côté d'elles, des phrases lues comme un seul nom, qui se tiennent partout où un nom le peut. Une sorte est citée pour ses termes, après un verbe de parole : وَإِذَا قِيلَ لَهُمْ آمِنُوا (wa-idhâ qîla lahum âminû), « et quand on leur dit : croyez » (al-Baqara 2:13). L'autre se lit comme un nom verbal : « que vous jeûniez », votre jeûne.",
+    "Sept autres n'ont pas de position : celle par laquelle vous commencez à parler ; l'incise ; celle qui ne fait qu'expliquer ; la sila après « celui qui », comme abûhu 'âlimun dans جَاءَنِي الَّذِي أَبُوهُ عَالِمٌ (jâ'anî alladhî abûhu 'âlimun), « celui dont le père est savant est venu à moi » ; la réponse d'un serment ; la réponse d'une condition qui ne donne pas le jazm, ou à laquelle manquent fa- et idhâ ; et le suivant de l'une d'elles."
+  ],
+  "recognise": [
+    "Trouvez la petite phrase à l'intérieur de la grande : un verbe avec son agent, ou un mubtada' avec son khabar.",
+    "Mettez un seul mot à sa place, comme « debout » pour « son père est debout ». L'état de ce mot est la position de la phrase.",
+    "Après un nom indéfini, c'est le plus souvent une épithète ; après un nom défini, un hâl.",
+    "Cherchez le lien qui la joint au nom placé avant elle : un pronom, ou le wâw qui signifie « alors que ».",
+    "Si aucun mot ne pouvait se tenir là, la phrase n'a pas de position."
+  ],
+  "kinds": [
+    {
+      "name": "Comme khabar",
+      "text": "En position de raf' après un mubtada' et après inna, de nasb après kâna et kâda."
+    },
+    {
+      "name": "Comme complément d'objet",
+      "text": "En position de nasb : « je sais si Zayd est debout »."
+    },
+    {
+      "name": "Comme hâl",
+      "text": "En position de nasb : « Zayd est venu à moi alors qu'il était à cheval »."
+    },
+    {
+      "name": "Comme réponse d'une condition",
+      "text": "En position de jazm, si elle vient après fa- ou idhâ : « si tu m'honores, tu es honoré »."
+    },
+    {
+      "name": "Comme suivant",
+      "text": "Dans l'état du mot ou de la phrase qu'elle suit : ici, elle décrit « un homme », au raf'."
+    },
+    {
+      "name": "Après un nom qui lui est mudâf",
+      "text": "En position de jarr, lue comme un nom verbal : « voici le jour où leur véracité profite aux véridiques » (al-Mâ'ida 5:119)."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zayd, son père est debout.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "un second sujet (mubtada'), au raf' par le wâw ; -hu est mudâf ilayhi et renvoie à Zayd"
+        },
+        {
+          "role": "prédicat (khabar) du second. La phrase « son père est debout » est le prédicat (khabar) de Zayd, en position de raf'"
+        }
+      ]
+    },
+    {
+      "text": "Ils sortirent de leurs demeures alors qu'ils étaient des milliers.",
+      "source": "al-Baqara 2:243",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la damma ; le wâw, « ils », est son agent"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; -him est mudâf ilayhi"
+        },
+        {
+          "role": "le wâw du hâl, « alors que » ; hum est un sujet (mubtada'), en position de raf'"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par la damma. La phrase « ils étaient des milliers » est un hâl, en position de nasb"
+        }
+      ]
+    },
+    {
+      "text": "Zayd, je l'ai frappé. Avec Zaydun, au raf', « je l'ai frappé » serait son khabar et aurait une position.",
+      "source": "Qatr al-nadâ",
+      "irab": [
+        {
+          "role": "complément d'objet d'un verbe omis, « j'ai frappé » ; au nasb par la fatha"
+        },
+        {
+          "role": "verbe au passé ; -tu est son agent, -hu son complément d'objet. La phrase ne fait qu'expliquer ce verbe : elle n'a pas de position"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dans جَاءَنِي رَجُلٌ أَبُوهُ قَائِمٌ (jâ'anî rajulun abûhu qâ'imun), « un homme dont le père est debout est venu à moi », la phrase décrit un nom indéfini : une épithète. Après un nom propre, dans جَاءَنِي زَيْدٌ وَهُوَ رَاكِبٌ (jâ'anî Zaydun wa-huwa râkibun), elle dit sa manière d'être : un hâl, en position de nasb."
+    },
+    {
+      "text": "Mahall est le terme général. Un mot fixe, comme anâ, « je », n'a lui aussi son état que dans sa position."
+    }
+  ]
+}

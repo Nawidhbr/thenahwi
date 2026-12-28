@@ -4,17 +4,103 @@
   "alsoKnownAs": [
     "tanazu",
     "tanâzu'",
+    "tanazou",
+    "tanazu fil amal",
+    "tanâzu' fî al-'amal",
     "rivalité",
+    "rivalité des régissants",
     "deux régissants",
-    "régissants concurrents"
+    "régissants concurrents",
+    "double rection"
   ],
-  "definition": "Deux verbes (ou mots qui régissent comme des verbes) devant un seul nom, chacun en ayant besoin : lequel des deux le régit ?",
+  "definition": "Deux verbes se tiennent devant un seul nom et chacun pourrait le régir : « il m'a frappé, et j'ai frappé Zayd ». Un seul l'obtient.",
+  "facts": {
+    "english": "Pas de terme propre ; deux verbes qui partagent un seul nom",
+    "state": "L'état que donne le verbe qui l'emporte",
+    "asks": "Quel verbe régit le nom ?"
+  },
   "body": [
-    "Dans « il m'a frappé, et j'ai frappé Zayd », les deux verbes cherchent à atteindre zayd. Les Basriens donnaient le nom au second régissant, le plus proche, et laissaient le premier prendre un pronom ; les Koufiens le donnaient au premier, le plus ancien. L'un ou l'autre peut régir ; l'Alfiyya rapporte que les Basriens préfèrent le second et d'autres le premier, et la question est l'une des disputes classiques que rapporte al-Insâf."
+    "Dans ضَرَبَنِي وَضَرَبْتُ زَيْدًا (darabanî wa-darabtu Zaydan), « il m'a frappé, et j'ai frappé Zayd », le premier verbe a besoin de Zayd comme agent, le second comme complément d'objet. Ils sont « rivaux » pour lui. Mais un nom n'a qu'un seul état à la fois ; un seul des deux peut donc le régir.",
+    "Basriens et Koufiens s'accordent à dire que l'un ou l'autre verbe le peut. Ils diffèrent sur le meilleur choix. Les Basriens préfèrent le second, car il est plus près du nom. Les Koufiens préfèrent le premier, car il est venu plus tôt. La finale montre lequel l'a emporté : dans l'exemple, Zaydan est au nasb, il appartient donc au second verbe.",
+    "Que reçoit l'autre verbe ? Si le second a le nom, le premier ne prend un pronom que lorsqu'il a besoin d'un agent, puisqu'un verbe n'en est jamais privé : ضَرَبُونِي وَأَكْرَمَنِي الزَّيْدُونَ (darabûnî wa-akramanî al-Zaydûna), « ils m'ont frappé, et les Zayd m'ont honoré ». Un complément d'objet est simplement supprimé : ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ (darabtu wa-akramanî Zaydun). Si le premier a le nom, le second prend un pronom pour ce dont il a besoin : ضَرَبَنِي وَضَرَبْتُهُ زَيْدٌ (darabanî wa-darabtuhu Zaydun).",
+    "Deux grammairiens de Koufa ont suivi leur propre voie. Al-Kisâ'î supprimait l'agent du premier verbe. Al-Farrâ' ne laissait pas le second verbe régir là où le premier a besoin d'un agent. Avec des verbes comme « penser », dont les compléments d'objet ne peuvent pas être supprimés, le complément est dit en entier."
+  ],
+  "recognise": [
+    "Cherchez deux verbes, l'un après l'autre, avec un seul nom après les deux.",
+    "Demandez pour chaque verbe s'il a besoin de ce nom. Si un seul en a besoin, il n'y a pas de rivalité.",
+    "Lisez la finale du nom et trouvez le verbe qui la donne.",
+    "Regardez l'autre verbe : un pronom comme le wâw de darabûnî, ou le -hu de darabtuhu, montre qu'il est resté sans le nom."
+  ],
+  "kinds": [
+    {
+      "name": "Tous deux veulent un agent",
+      "text": "« Zayd m'a frappé et m'a honoré. »"
+    },
+    {
+      "name": "Tous deux veulent un complément d'objet",
+      "text": "« J'ai frappé et honoré Zayd. »"
+    },
+    {
+      "name": "Ils veulent des choses différentes",
+      "text": "L'un veut un agent, l'autre un complément d'objet, dans n'importe quel ordre."
+    }
   ],
   "examples": [
     {
-      "text": "Il m'a frappé, et j'ai frappé Zayd : zaydan est régi par le second verbe, selon la manière basrienne."
+      "text": "Il m'a frappé, et j'ai frappé Zayd : le second verbe régit, à la manière basrienne.",
+      "source": "Qatr al-nadâ",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha ; son agent est un « il » caché qui désigne Zayd ; le yâ' est son complément d'objet"
+        },
+        {
+          "role": "le wâw coordonne ; verbe au passé, fixé sur le sukûn ; le tâ' est son agent"
+        },
+        {
+          "role": "complément d'objet du second verbe, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Les deux Zayd m'ont frappé et m'ont honoré.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha ; l'alif est son agent et désigne les deux Zayd ; le yâ' est son complément d'objet"
+        },
+        {
+          "role": "le wâw coordonne ; verbe au passé, fixé sur la fatha ; le yâ' est son complément d'objet"
+        },
+        {
+          "role": "l'agent (fâ'il) du second verbe, au raf' par l'alif"
+        }
+      ]
+    },
+    {
+      "text": "Apportez-moi, que je le verse dessus, du cuivre fondu.",
+      "source": "al-Kahf 18:96",
+      "irab": [
+        {
+          "role": "impératif, fixé sur la suppression du nûn ; le wâw est son agent, le yâ' son premier complément d'objet ; le second est supprimé"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn, comme réponse à l'ordre ; son agent est caché : « je »"
+        },
+        {
+          "role": "particule du jarr et pronom en position de jarr ; rattachés à ufrigh"
+        },
+        {
+          "role": "complément d'objet de ufrigh, au nasb par la fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dans le tanâzu', deux régissants se tiennent devant un seul nom. Dans l'ishtighâl, un seul verbe se tient après un nom et en porte le pronom : زَيْدًا ضَرَبْتُهُ (Zaydan darabtuhu), « Zayd, je l'ai frappé »."
+    },
+    {
+      "text": "Dans قَامَ زَيْدٌ وَعَمْرٌو (qâma Zaydun wa-'Amrun), « Zayd et 'Amr se sont levés », un seul verbe a deux noms, et le second suit le premier. Le tanâzu' est l'inverse : deux verbes, un seul nom."
     }
   ]
 }

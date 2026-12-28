@@ -3,7 +3,16 @@
   "name": "Accusative and subjunctive (naṣb)",
   "arabic": "النَّصْبُ",
   "transliteration": "al-naṣb",
-  "alsoKnownAs": ["nasb", "nasab", "mansub", "mansoob", "manṣūb", "accusative", "subjunctive", "fatha"],
+  "alsoKnownAs": [
+    "nasb",
+    "nasab",
+    "mansub",
+    "mansoob",
+    "manṣūb",
+    "accusative",
+    "subjunctive",
+    "fatha"
+  ],
   "category": "irab",
   "definition": "The case of the object, and the mood of a present verb after lan, “will not”. Its basic sign is -a: raʾaytu Zaydan, “I saw Zayd”.",
   "facts": {
@@ -52,7 +61,7 @@
     {
       "name": "The dropping of the nūn",
       "arabic": "حَذْفُ النُّونِ",
-      "text": "In the five verbs: yaḍribūna becomes “they will not strike”.",
+      "text": "In the five verbs: yaḍribūna becomes lan yaḍribū, “they will not strike”.",
       "example": "لَنْ يَضْرِبُوا"
     }
   ],
@@ -61,8 +70,14 @@
       "arabic": "رَأَيْتُ زَيْدًا",
       "text": "I saw Zayd.",
       "irab": [
-        { "word": "رَأَيْتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ" },
-        { "word": "زَيْدًا", "role": "direct object, in naṣb with fatḥa" }
+        {
+          "word": "رَأَيْتُ",
+          "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ"
+        },
+        {
+          "word": "زَيْدًا",
+          "role": "direct object, in naṣb with fatḥa"
+        }
       ]
     },
     {
@@ -70,10 +85,22 @@
       "text": "Zayd will not stand: naṣb in a noun and in a verb.",
       "source": "Qaṭr al-nadā",
       "irab": [
-        { "word": "إِنَّ", "role": "particle that puts its noun in naṣb and its predicate in rafʿ" },
-        { "word": "زَيْدًا", "role": "the noun of inna, in naṣb with fatḥa" },
-        { "word": "لَنْ", "role": "particle that denies the future and gives naṣb" },
-        { "word": "يَقُومَ", "role": "muḍāriʿ in naṣb with fatḥa; its doer is hidden: “he”. “Will not stand” is the predicate of inna" }
+        {
+          "word": "إِنَّ",
+          "role": "particle that puts its noun in naṣb and its predicate in rafʿ"
+        },
+        {
+          "word": "زَيْدًا",
+          "role": "the noun of inna, in naṣb with fatḥa"
+        },
+        {
+          "word": "لَنْ",
+          "role": "particle that denies the future and gives naṣb"
+        },
+        {
+          "word": "يَقُومَ",
+          "role": "muḍāriʿ in naṣb with fatḥa; its doer is hidden: “he”. “Will not stand” is the predicate of inna"
+        }
       ]
     },
     {
@@ -81,9 +108,18 @@
       "text": "God created the heavens.",
       "source": "al-ʿAnkabūt 29:44",
       "irab": [
-        { "word": "خَلَقَ", "role": "past verb, fixed on fatḥa" },
-        { "word": "اللَّهُ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
-        { "word": "السَّمَاوَاتِ", "role": "direct object, in naṣb with kasra, as a sound feminine plural" }
+        {
+          "word": "خَلَقَ",
+          "role": "past verb, fixed on fatḥa"
+        },
+        {
+          "word": "اللَّهُ",
+          "role": "its doer (fāʿil), in rafʿ with ḍamma"
+        },
+        {
+          "word": "السَّمَاوَاتِ",
+          "role": "direct object, in naṣb with kasra, as a sound feminine plural"
+        }
       ]
     }
   ],
@@ -98,21 +134,75 @@
     }
   ],
   "passages": [
-    { "book": "ajurrumiyya", "lesson": 5, "text": 0 },
-    { "book": "ajurrumiyya", "lesson": 24, "text": 0 },
-    { "book": "kafiya", "lesson": 186, "text": 0 }
+    {
+      "book": "ajurrumiyya",
+      "lesson": 5,
+      "text": 0
+    },
+    {
+      "book": "ajurrumiyya",
+      "lesson": 24,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 186,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "ajurrumiyya", "lesson": 5 },
-    { "book": "ajurrumiyya", "lesson": 24 },
-    { "book": "hidaya", "lesson": 16 },
-    { "book": "hidaya", "lesson": 49 },
-    { "book": "qatr", "lesson": 8 },
-    { "book": "kafiya", "lesson": 39 },
-    { "book": "kafiya", "lesson": 186 },
-    { "book": "alfiyya", "lesson": 188 }
+    {
+      "book": "ajurrumiyya",
+      "lesson": 5
+    },
+    {
+      "book": "ajurrumiyya",
+      "lesson": 24
+    },
+    {
+      "book": "hidaya",
+      "lesson": 16
+    },
+    {
+      "book": "hidaya",
+      "lesson": 49
+    },
+    {
+      "book": "qatr",
+      "lesson": 8
+    },
+    {
+      "book": "kafiya",
+      "lesson": 39
+    },
+    {
+      "book": "kafiya",
+      "lesson": 186
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 188
+    }
   ],
-  "quiz": ["ajurrumiyya-5-2", "ajurrumiyya-5-3", "ajurrumiyya-5-4", "ajurrumiyya-24-3", "kafiya-5-3"],
-  "related": ["raf", "jarr", "jazm", "maful-bih", "hal", "nawasib-jawazim"],
-  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+  "quiz": [
+    "ajurrumiyya-5-2",
+    "ajurrumiyya-5-3",
+    "ajurrumiyya-5-4",
+    "ajurrumiyya-24-3",
+    "kafiya-5-3"
+  ],
+  "related": [
+    "raf",
+    "jarr",
+    "jazm",
+    "maful-bih",
+    "hal",
+    "nawasib-jawazim"
+  ],
+  "books": [
+    "ajurrumiyya",
+    "qatr",
+    "kafiya",
+    "alfiyya"
+  ]
 }

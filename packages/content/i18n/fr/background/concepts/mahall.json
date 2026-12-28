@@ -3,20 +3,81 @@
   "transliteration": "al-mahall",
   "alsoKnownAs": [
     "mahall",
+    "mahal",
     "fi mahall",
     "fî mahall",
+    "fi mahalli raf",
     "en position de",
+    "à la place de",
     "i'rab mahalli",
-    "i'râb mahallî"
+    "i'râb mahallî",
+    "cas virtuel",
+    "lâ mahalla lahâ"
   ],
-  "definition": "Le cas qu'aurait un mot ou une phrase s'il montrait l'i'râb : se dit des mots mabnî et des phrases entières qui se tiennent là où se tiendrait un mot déclinable.",
+  "definition": "L'état qu'un mot ou une phrase montrerait s'il le pouvait. Hâ'ulâ'i, « ceux-ci », ne change jamais ; comme agent, il est « en position de raf' ».",
+  "facts": {
+    "english": "Le cas selon la position (fonction)",
+    "asks": "Quel état un autre mot aurait-il ici ?",
+    "opposite": "i'râb lafzî, la finale qui s'entend"
+  },
   "body": [
-    "Un mot mabnî ne peut pas changer sa finale, mais il occupe quand même une place dans la phrase : dans jâ'a hâ'ulâ'i, le démonstratif est « mabnî sur la kasra, en position de raf' » (fî mahalli raf'in) comme agent. Une phrase qui tient lieu de prédicat, d'épithète ou de hâl a aussi une position : dans zaydun abûhu karîmun, la phrase abûhu karîmun est « en position de raf' » comme prédicat de zaydun. Une phrase qui n'occupe aucune position de ce genre « n'a pas de position dans l'i'râb » (lâ mahalla lahâ min al-i'râb), et le Mughnî d'Ibn Hishâm énumère les phrases des deux sortes.",
-    "La position (mahall) et la supposition (taqdîr) sont tenues à part : l'i'râb sous-entendu appartient à un mot déclinable dont la finale ne peut pas être prononcée, la position à un mot qui ne se décline pas du tout."
+    "Dans جَاءَنِي هَؤُلَاءِ (jâ'anî hâ'ulâ'i), « ceux-ci sont venus à moi », le mot pour « ceux-ci » est l'agent. Un agent est au raf', mais hâ'ulâ'i a une finale fixe et ne peut pas le montrer. Mettez Zayd à cet endroit, et il serait Zaydun. Les grammairiens disent donc : il est fixé sur la kasra, en position de raf' (fî mahalli raf'in), comme agent.",
+    "Des phrases entières peuvent elles aussi avoir une position. Dans زَيْدٌ أَبُوهُ قَائِمٌ (Zaydun abûhu qâ'imun), « Zayd, son père est debout », les mots « son père est debout » sont ce qu'on dit de Zayd. Un seul mot, « debout », pourrait être là au raf' ; la phrase est donc en position de raf'. Une phrase qui se tient là où aucun mot seul ne le pourrait « n'a pas de position dans l'i'râb » (lâ mahalla lahâ).",
+    "Al-Birgivî ajoute un troisième cas : un mot qui change, mais dont la finale est déjà prise. Dans « je suis passé près de Zayd », Zayd est au jarr dans l'énonciation. Par le sens, il est celui près de qui l'on est passé, un complément d'objet, et sa position est donc le nasb.",
+    "Ne confondez pas cela avec un autre emploi du terme. Dans Hidâyat al-nahw, le mahall de l'i'râb est la dernière lettre du mot, là où se pose le signe : le dâl de Zaydun."
+  ],
+  "recognise": [
+    "Voyez si le mot lui-même peut changer. Un pronom, « celui-ci », « qui » et un verbe au passé ne le peuvent pas.",
+    "Mettez un nom comme Zayd à sa place. L'état qu'il prendrait est sa position.",
+    "Avec une phrase, essayez un seul mot : « debout » pour « son père est debout ». Si un mot convient, la phrase a une position.",
+    "Dites-le dans cet ordre : la finale fixe, la position, le rôle. « Fixé sur le sukûn, en position de nasb, complément d'objet. »"
+  ],
+  "kinds": [
+    {
+      "name": "Un mot à finale fixe",
+      "text": "Les pronoms, les démonstratifs, les relatifs : « je suis debout », où « je » est en position de raf'."
+    },
+    {
+      "name": "Une phrase",
+      "text": "Comme prédicat, complément d'objet, hâl, épithète ou réponse à un « si » : « Zayd, son père est debout »."
+    },
+    {
+      "name": "Un verbe au passé après « si »",
+      "text": "Sa finale est fixe, mais il se tient là où un verbe au présent (mudâri') serait au jazm : « si tu frappes, je frappe »."
+    }
   ],
   "examples": [
     {
-      "text": "Ceux-ci sont venus : hâ'ulâ'i est mabnî sur la kasra, en position de raf' comme agent."
+      "text": "Ceux-ci sont venus à moi.",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha ; le yâ' est son complément d'objet, en position de nasb"
+        },
+        {
+          "role": "son agent (fâ'il), fixé sur la kasra, en position de raf'"
+        }
+      ]
+    },
+    {
+      "text": "C'est Toi seul que nous adorons.",
+      "source": "al-Fâtiha 1:5",
+      "irab": [
+        {
+          "role": "complément d'objet, placé en premier : un pronom à finale fixe, en position de nasb"
+        },
+        {
+          "role": "mudâri' au raf' par la damma ; son agent est caché : « nous »"
+        }
+      ]
+    },
+    {
+      "text": "« Zayd est au raf' par sa position, en tant qu'agent. » Al-Birgivî le dit de « l'acte de frapper de Zayd m'a plu » : Zayd est au jarr comme second nom de l'idâfa, mais c'est lui qui a frappé.",
+      "source": "Izhâr al-asrâr"
+    }
+  ],
+  "compare": [
+    {
+      "text": "La finale sous-entendue appartient à un mot qui peut changer mais dont la dernière lettre ne peut pas porter la voyelle : الْفَتَى (al-fatâ), « le jeune homme », est au raf' par une damma sous-entendue. La position appartient à un mot qui ne change pas du tout. Aucune voyelle n'est sous-entendue sur hâ'ulâ'i."
     }
   ]
 }

@@ -2,21 +2,111 @@
   "name": "De idafa",
   "alsoKnownAs": [
     "idafa",
+    "idhafa",
+    "de idafa",
     "genitiefverbinding",
+    "genitiefconstructie Arabisch",
+    "status constructus",
+    "bezitsconstructie Arabisch",
     "mudaf",
-    "mudaf ilayhi"
+    "mudaf ilayh",
+    "mudaf ilayhi",
+    "mudaf en mudaf ilayhi"
   ],
-  "definition": "Een naamwoord verbinden met het naamwoord erna, dat in jarr gezet wordt: ghulamu zaydin, “de jongen van Zayd”.",
+  "definition": "Een naamwoord verbinden met het naamwoord erna: ghulamu Zaydin, “de knecht van Zayd”. Het eerste verliest zijn tanwin, het tweede staat in jarr.",
+  "facts": {
+    "english": "Genitiefverbinding; bepaling met “van”",
+    "state": "Eerste: elke toestand. Tweede: altijd jarr",
+    "asks": "Van wie? Van wat?"
+  },
   "body": [
-    "Het eerste naamwoord is de mudaf: het verliest zijn tanwin en zijn lidwoord en neemt de toestand aan die de zin het geeft. Het tweede, de mudaf ilayhi, is altijd in jarr.",
-    "De twee soorten van de Ajurrumiyya: wat met li- begrepen wordt (ghulamu zaydin, “de jongen die van Zayd is”) en wat met min begrepen wordt (thawbu khazzin, “een kleed van zijde”; khatamu hadidin, “een ring van ijzer”)."
+    "غُلَامُ زَيْدٍ (ghulamu Zaydin) is “de knecht van Zayd”. Twee naamwoorden staan naast elkaar, en het tweede vertelt van wie het eerste is. Het Arabisch heeft geen woord voor “van” nodig. Het eerste naamwoord is de mudaf, “het verbondene”, het tweede de mudaf ilayhi, “dat waarmee het verbonden is”.",
+    "Het tweede staat altijd in jarr. Het eerste neemt elke toestand aan die zijn plaats in de zin vraagt: ghulamu als fa'il, ghulama als maf'ul bihi, ghulami na een partikel van de jarr. Maar het heeft geen tanwin, en een tweevoud of een gaaf mannelijk meervoud verliest zijn nun: مُسْلِمُو مِصْرَ (muslimu Misra), “de moslims van Egypte”, van muslimuna. Ook krijgt het geen al-: men zegt niet al-ghulamu Zaydin.",
+    "Wat wint het eerste naamwoord erbij? Verbonden met een bepaald naamwoord wordt het zelf bepaald, zonder lidwoord: “de knecht van Zayd”. Verbonden met een onbepaald naamwoord wordt het alleen meer toegespitst: غُلَامُ رَجُلٍ (ghulamu rajulin), “een knecht van een man”. Woorden zoals ghayr, “een ander dan”, en mithl, “zoals”, blijven toch onbepaald.",
+    "Eén soort geeft niets van dit alles. In ضَارِبُ زَيْدٍ (daribu Zaydin), “Zayd slaand”, is een deelwoord of een bijvoeglijk naamwoord verbonden met het woord dat het regeert. Het staat voor daribun Zaydan en maakt de woordgroep alleen lichter om te zeggen. Dus blijft het onbepaald, en in sommige gevallen mag het eerste woord zelfs al- hebben: الْحَسَنُ الْوَجْهِ (al-hasanu al-wajhi), “de knappe van gezicht”."
+  ],
+  "recognise": [
+    "Twee naamwoorden staan naast elkaar, en het tweede staat in jarr, hoewel er geen partikel voor staat.",
+    "Het eerste heeft geen tanwin en geen al-; een tweevoud of een gaaf mannelijk meervoud heeft zijn nun verloren.",
+    "Probeer “van” ertussen: knecht van Zayd, ring van ijzer.",
+    "Is het eerste een deelwoord of een bijvoeglijk naamwoord dat het tweede regeert, zoals in “Zayd slaand” of “knap van gezicht”? Dan is het een idafa van de bewoording.",
+    "Een voornaamwoord aan het eind van een naamwoord is ook een tweede naamwoord: ghulamuka, “jouw knecht”."
+  ],
+  "kinds": [
+    {
+      "name": "Met de betekenis van li-: toebehorend aan",
+      "text": "De gewone soort, gebruikt waar de andere twee niet passen."
+    },
+    {
+      "name": "Met de betekenis van min: gemaakt van",
+      "text": "Het tweede is de stof van het eerste, en kan ervan gezegd worden: de ring is ijzer."
+    },
+    {
+      "name": "Met de betekenis van fi: in",
+      "text": "Het tweede is de tijd of de plaats van het eerste: “listen in de nacht en overdag” (Saba' 34:33). Veel grammatici rekenen deze soort bij li-."
+    },
+    {
+      "name": "De idafa van de bewoording",
+      "text": "“Een offerdier dat de Ka'ba bereikt” (al-Ma'ida 5:95): baligha beschrijft een onbepaald naamwoord, dus is het zelf onbepaald. De drie soorten hierboven zijn de idafa van de betekenis (ma'nawiyya)."
+    }
   ],
   "examples": [
     {
-      "text": "De jongen van Zayd."
+      "text": "De knecht van Zayd.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "mudaf, zonder tanwin; hier in raf', maar zijn toestand hangt af van de zin"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra"
+        }
+      ]
     },
     {
-      "text": "Een ring van ijzer (de Ajurrumiyya)."
+      "text": "Een ring van ijzer.",
+      "source": "de Ajurrumiyya"
+    },
+    {
+      "text": "Muhammad is de Gezant van God.",
+      "source": "al-Fath 48:29",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma"
+        },
+        {
+          "role": "khabar, in raf' met de damma; hij is mudaf, dus hij heeft geen tanwin, en hij is bepaald"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra"
+        }
+      ]
+    },
+    {
+      "text": "Dit is de stad van de Gezant van God: een keten, waarin het middelste naamwoord zowel tweede als eerste is.",
+      "source": "de Alfiyya, commentaar",
+      "irab": [
+        {
+          "role": "aanwijzend naamwoord, mabni, op de plaats van de raf': de mubtada'"
+        },
+        {
+          "role": "khabar, in raf' met de damma, en mudaf"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra, en zelf mudaf"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Een naamwoord en zijn bijvoeglijk naamwoord noemen één ding en delen één toestand: رَجُلٌ عَالِمٌ (rajulun 'alimun), “een geleerde man”. Een idafa bindt twee dingen aan elkaar: het tweede staat in jarr, welke toestand het eerste ook heeft, en het eerste heeft geen tanwin, zoals in غُلَامُ رَجُلٍ (ghulamu rajulin), “een knecht van een man”. Een bijvoeglijk naamwoord bij het eerste naamwoord wacht tot na het tweede: ghulamu Zaydin al-'aqilu, “de verstandige knecht van Zayd”."
+    },
+    {
+      "text": "“Een ring van ijzer” kan op twee manieren gezegd worden: خَاتَمُ حَدِيدٍ (khatamu hadidin), een idafa en het gebruikelijkst, of خَاتَمٌ حَدِيدًا (khatamun hadidan), met tanwin op het eerste en een tamyiz in nasb erna."
     }
   ]
 }

@@ -2,19 +2,80 @@
   "name": "Mahall (tempat dalam i'rab)",
   "alsoKnownAs": [
     "mahall",
+    "mahal",
     "fi mahalli",
+    "fi mahalli raf'in",
+    "fi mahalli nashbin",
     "i'rab mahalli",
+    "irab mahalli",
     "pada tempat rafa'",
-    "la mahalla laha"
+    "menempati tempat rafa'",
+    "la mahalla laha minal i'rab"
   ],
-  "definition": "I'rab yang semestinya dimiliki sebuah kata atau jumlah seandainya ia menampakkan i'rab: dikatakan tentang kata-kata mabni dan jumlah-jumlah utuh yang berada di tempat kata yang mu'rab.",
+  "definition": "Keadaan yang akan tampak pada kata atau jumlah seandainya bisa. Dalam “mereka ini telah datang”, ha'ula'i tidak berubah, namun ia “pada tempat rafa'”.",
+  "facts": {
+    "english": "Tidak ada padanannya",
+    "asks": "Keadaan apa yang akan dimiliki kata lain di sini?",
+    "opposite": "i'rab lafzhi, i'rab yang terdengar"
+  },
   "body": [
-    "Kata yang mabni tidak dapat mengubah akhirnya, tetapi ia tetap mengisi suatu tempat dalam jumlah: dalam ja'a ha'ula'i, isim isyarah itu “mabni atas kasrah, pada tempat rafa'” (fi mahalli raf'in) sebagai fa'il. Jumlah yang menjadi khabar, na'at, atau hal juga mempunyai tempat: dalam Zaidun abuhu karimun, jumlah abuhu karimun berada “pada tempat rafa'” sebagai khabar bagi Zaidun. Jumlah yang tidak menempati tempat seperti itu “tidak mempunyai tempat dalam i'rab” (la mahalla laha minal-i'rab), dan Mughni karya Ibnu Hisyam menyebutkan jumlah-jumlah dari kedua macam itu.",
-    "Mahall (tempat) dan taqdir (perkiraan) dibedakan: i'rab taqdiri dimiliki kata mu'rab yang akhirnya tidak dapat diucapkan, sedangkan i'rab mahalli dimiliki kata yang sama sekali tidak berubah akhirnya."
+    "Dalam جَاءَنِي هَؤُلَاءِ (ja'ani ha'ula'i), “mereka ini telah datang kepadaku”, kata “mereka ini” adalah fa'il. Fa'il itu rafa', tetapi ha'ula'i akhirnya tetap dan tidak dapat menampakkannya. Letakkan Zaid di sana, dan ia akan menjadi Zaidun. Maka ahli nahwu mengatakan: ia mabni atas kasrah, pada tempat rafa' (fi mahalli raf'in), sebagai fa'il.",
+    "Jumlah yang utuh pun dapat mempunyai tempat. Dalam زَيْدٌ أَبُوهُ قَائِمٌ (Zaidun abuhu qa'imun), “Zaid, ayahnya sedang berdiri”, kata-kata “ayahnya sedang berdiri” adalah apa yang dikatakan tentang Zaid. Satu kata, “berdiri”, dapat berada di sana dalam keadaan rafa', maka jumlah itu pada tempat rafa'. Jumlah yang berada di tempat yang tidak dapat diisi satu kata “tidak mempunyai tempat dalam i'rab” (la mahalla laha).",
+    "Imam Birgivi menambahkan yang ketiga: kata yang dapat berubah, tetapi akhirannya sudah terpakai. Dalam “aku telah melewati Zaid”, Zaid itu jar secara lafazh. Menurut maknanya, dialah yang dilewati, yaitu maf'ul, maka tempatnya adalah nashab.",
+    "Jangan mencampurkannya dengan penggunaan lain dari kata ini. Dalam Hidayatun Nahwi, mahall i'rab adalah huruf terakhir sebuah kata, tempat tanda itu berada: dal pada Zaidun."
+  ],
+  "recognise": [
+    "Lihatlah apakah kata itu sendiri dapat berubah. Dhamir, “ini”, “siapa”, dan fi'il madhi tidak dapat.",
+    "Letakkan nama seperti Zaid di tempatnya. Keadaan yang akan diambil Zaid itulah tempatnya.",
+    "Pada jumlah, cobalah satu kata: “berdiri” sebagai ganti “ayahnya sedang berdiri”. Jika satu kata cocok, jumlah itu mempunyai tempat.",
+    "Sebutkan dengan urutan ini: akhir yang tetap, tempatnya, kedudukannya. “Mabni atas sukun, pada tempat nashab, maf'ul bih.”"
+  ],
+  "kinds": [
+    {
+      "name": "Kata yang mabni",
+      "text": "Isim dhamir, isim isyarah, isim maushul: “aku sedang berdiri”, dan “aku” di situ pada tempat rafa'."
+    },
+    {
+      "name": "Jumlah",
+      "text": "Sebagai khabar, maf'ul, hal, na'at, atau jawab bagi “jika”: “Zaid, ayahnya sedang berdiri”."
+    },
+    {
+      "name": "Fi'il madhi sesudah “jika”",
+      "text": "Akhirnya tetap, tetapi ia berada di tempat yang akan menjazemkan fi'il mudhari': “jika engkau memukul, aku memukul”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "I'rab taqdiri dimiliki kata yang dapat berubah tetapi huruf terakhirnya tidak dapat memikul harakat: الْفَتَى (al-fata), “pemuda itu”, marfu' dengan dhammah yang dikira-kirakan. Tempat (mahall) dimiliki kata yang sama sekali tidak berubah. Tidak ada harakat yang dikira-kirakan pada ha'ula'i."
+    }
   ],
   "examples": [
     {
-      "text": "Mereka ini telah datang: ha'ula'i mabni atas kasrah, pada tempat rafa' sebagai fa'il."
+      "text": "Mereka ini telah datang kepadaku.",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas fathah; ya' adalah maf'ulnya, pada tempat nashab"
+        },
+        {
+          "role": "fa'ilnya, mabni atas kasrah, pada tempat rafa'"
+        }
+      ]
+    },
+    {
+      "text": "Hanya kepada-Mu kami menyembah.",
+      "source": "al-Fatihah 1:5",
+      "irab": [
+        {
+          "role": "maf'ul bih yang didahulukan: dhamir munfashil, mabni, pada tempat nashab"
+        },
+        {
+          "role": "fi'il mudhari', marfu' dengan dhammah; fa'ilnya dhamir mustatir: “kami”"
+        }
+      ]
+    },
+    {
+      "text": "“Zaid itu marfu' tempatnya, karena menjadi fa'il.” Imam Birgivi mengatakan ini tentang “pukulan Zaid menyenangkanku”: Zaid itu jar sebagai isim kedua dalam idhafah, tetapi dialah yang memukul.",
+      "source": "Izhar al-Asrar"
     }
   ]
 }

@@ -2,20 +2,93 @@
   "name": "De naamwoordzin (jumla ismiyya)",
   "alsoKnownAs": [
     "jumla ismiyya",
+    "jumlah ismiyyah",
+    "jumla ismiya",
+    "al-jumla al-ismiyya",
     "naamwoordzin",
-    "nominale zin"
+    "nominale zin",
+    "nominale zin Arabisch",
+    "zin zonder werkwoord Arabisch"
   ],
-  "definition": "Een zin die met een naamwoord begint. In zijn eenvoudigste vorm is hij een mubtada' met zijn khabar.",
+  "definition": "Een zin die met een naamwoord begint, zoals Zaydun qa'imun, “Zayd staat”: een mubtada' (onderwerp) en wat erover gezegd wordt (khabar).",
+  "facts": {
+    "english": "Nominale zin, het naamwoord eerst",
+    "state": "Beide delen in raf'",
+    "opposite": "jumla fi'liyya, de werkwoordzin"
+  },
   "body": [
-    "زَيْدٌ قَائِمٌ (Zayd staat), العِلْمُ نُورٌ (kennis is licht). Het Arabisch heeft geen woord voor “is” nodig: de twee naamwoorden naast elkaar geven de volledige betekenis.",
-    "In de basiszin zijn beide delen marfu'. Woorden als كَانَ en إِنَّ kunnen ervoor komen en de uitgang van een van de delen veranderen; de boeken behandelen ze na de mubtada' en de khabar."
+    "زَيْدٌ قَائِمٌ (Zaydun qa'imun), “Zayd staat”, is twee naamwoorden en een volledige uitspraak. Het eerste, de mubtada', noemt waarover de zin gaat. Het tweede, de khabar, zegt er iets over. Waar het Nederlands een werkwoord zoals “is” nodig heeft, zet het Arabisch de twee naast elkaar, en de luisteraar wacht op niets meer.",
+    "Een khabar van één woord komt in de regel in getal en geslacht overeen met de mubtada'. Maar de khabar hoeft geen naamwoord te zijn. Hij kan een woordgroep zijn, zoals in زَيْدٌ فِي الدَّارِ (Zaydun fi al-dari), “Zayd is in het huis”, of een eigen zin, zoals in زَيْدٌ قَامَ أَبُوهُ (Zaydun qama abuhu), “Zayd, zijn vader stond op”. In die laatste zit een werkwoord, en toch is het een naamwoordzin, want hij begint met Zayd en gaat over Zayd.",
+    "Beide delen staan in raf', de toestand met de uitgang -u, zolang er geen regeerder voor staat. Kana, “was”, houdt het eerste in raf' en zet het tweede in nasb, met -a: كَانَ زَيْدٌ قَائِمًا (kana Zaydun qa'iman). Inna, “voorwaar”, doet het omgekeerde: إِنَّ زَيْدًا قَائِمٌ (inna Zaydan qa'imun). Met inna is de zin nog steeds een naamwoordzin, zoals Birgivi in de Izhar zegt.",
+    "De mubtada' komt van nature eerst, maar de volgorde kan veranderen: فِي الدَّارِ زَيْدٌ (fi al-dari Zaydun), “in het huis is Zayd”. Dit is dezelfde naamwoordzin met zijn khabar vooraan."
+  ],
+  "recognise": [
+    "Kijk naar het eerste woord dat geen partikel is. Als het een naamwoord in raf' is, is het een naamwoordzin.",
+    "Zoek de khabar: vraag “wat is daarmee?”.",
+    "Als de zin met een woordgroep of een zarf opent, zoek dan erna een naamwoord in raf': zijn khabar is vooropgeplaatst.",
+    "Als het eerste naamwoord in nasb staat en er een werkwoord volgt, kan het het voorwerp van dat werkwoord zijn, en dan is het een werkwoordzin. Na inna en haar zusters is het nog steeds een naamwoordzin."
+  ],
+  "compare": [
+    {
+      "text": "Het eerste deel beslist. قَامَ زَيْدٌ (qama Zaydun) begint met zijn werkwoord: een werkwoordzin, en Zayd is de fa'il. زَيْدٌ قَامَ (Zaydun qama) begint met een naamwoord: een naamwoordzin, en “hij stond op” is zijn khabar. In het Nederlands zijn beide “Zayd stond op”."
+    },
+    {
+      "text": "De kalam is elke volledige uitspraak. De naamwoordzin is een van zijn twee vormen, de werkwoordzin de andere. “De knecht van Zayd” begint ook met een naamwoord, maar is geen zin: er wordt niets over hem gezegd."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd staat."
+      "text": "Zayd staat.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma"
+        },
+        {
+          "role": "zijn khabar, in raf' met de damma"
+        }
+      ]
     },
     {
-      "text": "Kennis is licht."
+      "text": "Kennis is licht.",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma; bepaald door al-"
+        },
+        {
+          "role": "zijn khabar, in raf' met de damma; onbepaald"
+        }
+      ]
+    },
+    {
+      "text": "Muhammad is de Gezant van God.",
+      "source": "al-Fath 48:29",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma"
+        },
+        {
+          "role": "zijn khabar, in raf' met de damma; het is mudaf"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra"
+        }
+      ]
+    },
+    {
+      "text": "Voorwaar, Zayd staat.",
+      "source": "de Nahw-i Mir",
+      "irab": [
+        {
+          "role": "een partikel dat bevestigt; het zet het eerste naamwoord in nasb"
+        },
+        {
+          "role": "het ism van inna, eerst de mubtada', in nasb met de fatha"
+        },
+        {
+          "role": "de khabar van inna, in raf' met de damma"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,109 @@
+{
+  "name": "Le jazm (l'état du verbe avec sukûn)",
+  "transliteration": "al-jazm",
+  "alsoKnownAs": [
+    "jazm",
+    "djazm",
+    "jazim",
+    "majzum",
+    "majzoum",
+    "majzûm",
+    "jussif",
+    "apocopé",
+    "mode apocopé",
+    "sukun",
+    "soukoun"
+  ],
+  "definition": "Le mode du présent après lam, après « ne fais pas ! » et « si ». Le verbe perd sa finale : lam yadrib, « il n'a pas frappé ».",
+  "facts": {
+    "english": "Apocopé (jussif)",
+    "state": "Des verbes au présent seulement"
+  },
+  "body": [
+    "يَضْرِبُ (yadribu), « il frappe », finit en -u. Après لَمْ (lam), « ne … pas » au passé, cette voyelle s'en va : لَمْ يَضْرِبْ (lam yadrib), « il n'a pas frappé ». L'état s'appelle le jazm, et un verbe dans cet état est majzûm. Seul le verbe au présent (mudâri') l'a. Les noms ne l'ont jamais, tout comme les verbes n'ont jamais le jarr.",
+    "Le jazm est une perte, et ce qui se perd dépend de la fin du verbe : une voyelle, une lettre faible ou un nûn. Les livres comptent cela de deux manières. Al-Âjurrûmiyya a deux signes, le sukûn et la suppression. Al-Birgivî en a trois, qui sont tous des suppressions, et pour lui le sukûn de lam yadrib est « la suppression de la voyelle ».",
+    "Quatre mots donnent le jazm à un seul verbe : lam, lammâ (« pas encore »), le li- de l'ordre (« qu'il fasse ») et le lâ de « ne fais pas ». Les mots de condition, comme إِنْ (in, « si ») et مَنْ (man, « quiconque »), le donnent à deux : إِنْ تَضْرِبْ أَضْرِبْ (in tadrib adrib), « si tu frappes, je frappe ». Un verbe qui répond à un ordre est lui aussi au jazm, par un « si » sous-entendu : زُرْنِي أُكْرِمْكَ (zurnî ukrimka), « rends-moi visite, je t'honorerai ».",
+    "Sur l'impératif, les écoles divergent. Idrib, « frappe ! », est au jazm pour les Koufiens, et al-Âjurrûmiyya le dit. Pour les Basriens, son sukûn est une finale fixe."
+  ],
+  "recognise": [
+    "Cherchez avant le verbe lam, lammâ, li-, lâ ou un mot de condition.",
+    "Avec lâ, demandez ce qu'il fait. لَا تَكْتُبْ (lâ taktub), « n'écris pas », demande et donne le jazm ; لَا تَكْتُبُ (lâ taktubu), « tu n'écris pas », ne fait qu'informer et laisse le raf'.",
+    "Regardez la fin : pas de voyelle, une voyelle brève là où il en faudrait une longue, ou pas de nûn.",
+    "Après un mot de condition, cherchez le second verbe, la réponse. Il est au jazm lui aussi."
+  ],
+  "kinds": [
+    {
+      "name": "Le sukûn",
+      "text": "Dans un verbe dont la dernière lettre est saine : sa voyelle s'en va."
+    },
+    {
+      "name": "La suppression de la lettre faible",
+      "text": "Dans un verbe qui finit par wâw, yâ' ou alif : yaghzû, « il part en expédition », perd son wâw."
+    },
+    {
+      "name": "La suppression du nûn",
+      "text": "Dans les cinq verbes : yadribûna perd son nûn."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Il n'a pas engendré et n'a pas été engendré.",
+      "source": "al-Ikhlâs 112:3",
+      "irab": [
+        {
+          "role": "particule qui nie le passé et donne le jazm"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn ; son agent est caché : « Il »"
+        },
+        {
+          "role": "le wâw coordonne ; lam de nouveau"
+        },
+        {
+          "role": "mudâri' au passif, au jazm par le sukûn ; le substitut de son agent est caché : « Il »"
+        }
+      ]
+    },
+    {
+      "text": "Et il n'a craint que Dieu.",
+      "source": "al-Tawba 9:18",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; lam donne le jazm"
+        },
+        {
+          "role": "mudâri' au jazm, avec pour signe la suppression de l'alif de yakhshâ ; son agent est caché : « il »"
+        },
+        {
+          "role": "« sinon », ici sans effet sur la finale"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Si tu m'honores, je t'honore.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "« si » : donne le jazm à deux verbes"
+        },
+        {
+          "role": "la condition, au jazm par le sukûn ; le yâ' est son complément d'objet, en position de nasb"
+        },
+        {
+          "role": "la réponse, au jazm par le sukûn ; le kâf est son complément d'objet, en position de nasb"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Une seule lettre les sépare : lam regarde en arrière et donne le jazm, lan regarde en avant et donne le nasb. لَمْ يَضْرِبْ (lam yadrib), c'est « il n'a pas frappé » ; لَنْ يَضْرِبَ (lan yadriba), c'est « il ne frappera pas »."
+    },
+    {
+      "text": "Un verbe qui finit en -i n'est pas au jarr. Dans أَسْلِمْ تَدْخُلِ الْجَنَّةَ (aslim tadkhuli al-jannata), « embrasse l'islam et tu entreras au Paradis », le second verbe est au jazm comme réponse à un ordre ; la kasra ne fait que le relier au mot suivant."
+    }
+  ]
+}

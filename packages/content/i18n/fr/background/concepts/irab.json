@@ -5,21 +5,100 @@
     "irab",
     "i'râb",
     "i'rab",
+    "iraab",
     "flexion",
     "déclinaison",
-    "finales casuelles"
+    "déclinaison arabe",
+    "désinences casuelles",
+    "finales casuelles",
+    "mu'rab",
+    "mu'rab et mabni",
+    "analyse grammaticale arabe"
   ],
-  "definition": "Le changement à la fin d'un mot causé par les régissants ('awâmil) qui entrent sur lui, que le changement soit entendu ou seulement supposé.",
+  "definition": "Le changement à la fin d'un mot qu'amène le mot qui le régit : Zaydun, Zaydan, Zaydin pour un seul et même Zayd.",
+  "facts": {
+    "english": "Flexion (cas et modes)",
+    "asks": "Quelle finale a ce mot, et pourquoi ?",
+    "opposite": "binâ', la finale fixe"
+  },
   "body": [
-    "Dans جَاءَ زَيْدٌ (« Zayd est venu »), رَأَيْتُ زَيْدًا (« j'ai vu Zayd ») et مَرَرْتُ بِزَيْدٍ (« je suis passé près de Zayd »), le même mot finit en -un, -an et -in. Chaque fois, un autre mot le régit : le verbe, dont il est l'agent ; le verbe, dont il est le complément d'objet ; la particule bi-.",
-    "Al-Âjurrûmiyya définit l'i'râb comme le changement des finales des mots à cause des différents régissants qui entrent sur eux, de façon apparente ou de façon sous-entendue. Un mot qui change ainsi est mu'rab."
+    "Dans جَاءَ زَيْدٌ (jâ'a Zaydun), « Zayd est venu », رَأَيْتُ زَيْدًا (ra'aytu Zaydan), « j'ai vu Zayd », et مَرَرْتُ بِزَيْدٍ (marartu bi-Zaydin), « je suis passé près de Zayd », le même nom finit en -un, -an et -in. Chaque fois, autre chose le régit : le verbe, dont il est l'agent ; le verbe, dont il est le complément d'objet ; la particule bi-. Ce changement est l'i'râb, et un mot qui l'a est mu'rab.",
+    "Les livres le définissent de deux manières. Pour al-Âjurrûmiyya, l'i'râb est le changement lui-même. Pour Ibn al-Hâjib, c'est ce par quoi la finale change, la voyelle ou la lettre. Tous deux ne parlent que de la fin. Quand daraba, « il a frappé », devient yadribu, « il frappe », c'est un changement de forme, et cela relève du sarf.",
+    "L'i'râb montre qui fait quoi, quel que soit l'ordre des mots. Dans ضَرَبَ زَيْدًا عَمْرٌو (daraba Zaydan 'Amrun), c'est 'Amr qui a frappé Zayd, bien que Zayd soit nommé en premier. C'est par là que Jâmî explique d'abord le nom : a'raba, c'est « rendre clair ».",
+    "Deux sortes de mots seulement sont mu'rab : le nom, sauf s'il ressemble à une particule, et le verbe au présent (mudâri'), sauf si le nûn des femmes ou celui d'insistance lui est joint. Tous les autres ont une finale fixe. Dans la madrasa, « l'i'râb d'une phrase » veut dire aussi son analyse : dire de chaque mot sa sorte, son état, son signe et ce qui le régit."
+  ],
+  "recognise": [
+    "Pour donner l'i'râb d'un mot, dites d'abord ce qu'il est : nom, verbe ou particule.",
+    "Voyez si sa finale peut changer. Sinon, elle est fixe, et vous ne nommez que sa position.",
+    "Trouvez son régissant et son rôle : agent, complément d'objet, second nom d'une idâfa.",
+    "Nommez l'état : raf', nasb, jarr ou jazm.",
+    "Nommez le signe, et dites s'il s'entend ou s'il est sous-entendu."
+  ],
+  "kinds": [
+    {
+      "name": "Apparent",
+      "text": "Le signe est prononcé."
+    },
+    {
+      "name": "Sous-entendu",
+      "text": "La place du signe est sur la dernière lettre, mais cette lettre ne peut pas le porter : « le jeune homme est venu »."
+    },
+    {
+      "name": "De position",
+      "text": "Le mot a une finale fixe et se tient là où un autre changerait : « ceux-ci se sont levés »."
+    }
   ],
   "examples": [
     {
-      "text": "L'i'râb est le changement des finales des mots à cause des différents régissants qui entrent sur eux, de façon apparente ou de façon sous-entendue (al-Âjurrûmiyya)."
+      "text": "L'i'râb est le changement des finales des mots à cause des différents régissants qui entrent sur eux, de façon apparente ou de façon sous-entendue.",
+      "source": "al-Âjurrûmiyya"
     },
     {
-      "text": "Zaydun après un verbe comme son agent, Zaydan comme son complément d'objet."
+      "text": "Zayd est venu à moi, j'ai vu Zayd, et je suis passé près de Zayd.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha ; le yâ' est son complément d'objet, en position de nasb"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "le wâw coordonne ; verbe au passé avec son agent, le tâ'"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        },
+        {
+          "role": "le wâw coordonne ; verbe au passé avec son agent, le tâ'"
+        },
+        {
+          "role": "bi- et son nom, au jarr par la kasra"
+        }
+      ]
+    },
+    {
+      "text": "Et quand son Seigneur éprouva Abraham : le complément d'objet vient en premier, et seules les finales le montrent.",
+      "source": "al-Baqara 2:124",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; idh, « quand », fixé sur le sukûn, en position de nasb par un « rappelle-toi » sous-entendu ; la kasra ne fait que le relier au mot suivant"
+        },
+        {
+          "role": "verbe au passé, fixé sur une fatha sous-entendue sur l'alif"
+        },
+        {
+          "role": "complément d'objet, placé en premier, au nasb par la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma ; il est mudâf, et le hâ' est en position de jarr"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "L'i'râb est la finale qui change, le binâ' la finale qui reste. زَيْدٌ (Zaydun) devient Zaydan et Zaydin ; هَؤُلَاءِ (hâ'ulâ'i), « ceux-ci », est le même comme agent, comme complément d'objet et après bi-."
     }
   ]
 }

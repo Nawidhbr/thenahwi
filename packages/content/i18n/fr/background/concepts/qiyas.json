@@ -4,16 +4,92 @@
   "alsoKnownAs": [
     "qiyas",
     "qiyâs",
-    "analogie"
+    "al-qiyas",
+    "kiyas",
+    "analogie",
+    "analogie en grammaire arabe",
+    "qiyasi",
+    "qiyâsî",
+    "par règle",
+    "muttarid",
+    "régulier",
+    "qiyâs ma'a al-fâriq"
   ],
-  "definition": "Porter une règle de ce qui a été entendu à ce qui ne l'a pas été, parce que les deux partagent la raison de la règle : la deuxième source de la grammaire, après le samâ'.",
+  "definition": "Appliquer une règle tirée du parler des Arabes à des mots que nul ne les a entendus dire ; d'où « par qiyâs » : par règle, non par l'audition.",
+  "facts": {
+    "english": "Analogie ; « par règle », « régulier »",
+    "opposite": "Samâ', ce que l'on connaît par l'audition"
+  },
   "body": [
-    "L'analogie des grammairiens a quatre parties, telles qu'Ibn al-Anbârî les expose sur le modèle de l'analogie juridique : la base (asl), le cas auquel elle est étendue (far'), la cause qu'ils partagent ('illa) et le jugement (hukm). Parce qu'on a entendu les Arabes mettre l'agent au raf', on met tout agent au raf', y compris dans des mots que les Arabes n'ont jamais dits.",
-    "Ibn Abî Ishâq, rapporte al-Zubaydî, fut le premier à étendre l'analogie, et les Basriens la tenaient plus strictement que les Koufiens : ce qui allait contre elle, ils l'appelaient shâdhdh, l'expliquaient par interprétation (ta'wîl) ou le rapportaient aux besoins du vers (darûra). Le dicton « la grammaire est une analogie que l'on suit » (al-nahw qiyâs yuttaba') est cité dans beaucoup de livres."
+    "Le qiyâs, c'est mesurer une chose par une autre. On a entendu les Arabes dire أَخْرَجَ إِخْرَاجًا (akhraja ikhrâjan), « il a fait sortir, un fait de faire sortir », et ainsi verbe après verbe de cette forme. De là, les grammairiens ont tiré une règle. Quand vous rencontrez un tel verbe pour la première fois, vous formez son nom verbal de la même façon, bien que personne ne vous ait dit qu'on l'ait jamais employé. Ibn Mâlik le dit en un demi-vers, à propos d'une autre règle : وَلْيُقَسْ مَا لَمْ يُقَلْ (wa-l-yuqas mâ lam yuqal), « et que l'on mesure d'après cela ce qui n'a pas été dit ».",
+    "Dans les livres, le terme désigne le plus souvent le résultat : la règle elle-même. Qiyâsan est « par règle », qiyâsî « régulier ». Al-Izhâr donne le critère : une chose va par qiyâs si l'on peut énoncer pour elle une règle générale dont les cas n'ont pas de limite, comme « tout verbe donne le raf' ».",
+    "Une analogie a quatre parties, qu'Ibn al-Anbârî expose sur le modèle des juristes : la base, le cas nouveau, la cause ('illa) qu'ils partagent, et le jugement. Elle tient ou tombe avec la troisième. Al-Farrâ' permettait الضَّارِبُ زَيْدٍ (al-dâribu Zaydin), « celui qui frappe Zayd », peut-être, suppose Jâmî, parce que l'on dit الضَّارِبُ الرَّجُلِ (al-dâribu al-rajuli), « celui qui frappe l'homme ». Mais celui-là est permis parce que ses deux mots ont l'article. Zayd n'en a pas ; l'analogie échoue donc au point même qui compte.",
+    "Deux choses la limitent. Ce qui a été entendu passe avant la règle : خُذْ (khudh), « prends ! », la rompt et est correct malgré tout. Et les maîtres peuvent différer sur ce qu'est la règle, si bien qu'une forme est irrégulière pour Sîbawayh et régulière pour al-Akhfash."
+  ],
+  "recognise": [
+    "Qiyâsan, qiyâsî, muttarid (« sans exception ») : voici une règle. Apprenez sa condition, puis faites vos propres exemples.",
+    "'Alâ ghayr al-qiyâs, 'alâ khilâf al-qiyâs, « son qiyâs serait … » : la forme est du bon arabe, mais contre la règle. Apprenez-la, et ne la copiez pas.",
+    "« Le qiyâs de Sîbawayh », « le qiyâs d'al-Mâzinî » : ce qui découle des principes propres à ce savant. Gardez le nom à côté de la règle.",
+    "Là où quelqu'un argumente par qiyâs, demandez ce que demande Jâmî : les deux cas partagent-ils la raison de la règle ?"
+  ],
+  "kinds": [
+    {
+      "name": "Par règle",
+      "text": "La forme découle du schème de sa sorte. Vous pouvez la former vous-même."
+    },
+    {
+      "name": "Contre la règle",
+      "text": "Les Arabes l'ont dite autrement que ne le voudrait la règle, ici parce que ces mots s'emploient tellement."
+    },
+    {
+      "name": "Une fausse analogie",
+      "text": "« Une analogie malgré une différence » : les deux cas sont dissemblables sur le point où repose la règle."
+    }
   ],
   "examples": [
     {
-      "text": "Tout agent est au raf' : une règle entendue dans le discours des Arabes et étendue par analogie à tout agent."
+      "text": "Tout agent est au raf'. La règle a été tirée de ce qui a été entendu, et par qiyâs elle vaut pour tout agent, même dans des phrases qu'aucun Arabe n'a jamais dites.",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "« Du trilitère, c'est par l'audition, et de tout autre, par règle. » Cela est dit du nom verbal (masdar). Cherchez donc le masdar de daraba, et formez vous-même celui de akrama.",
+      "source": "al-Kâfiya"
+    },
+    {
+      "text": "Tu ne fais que marcher. Le verbe est supprimé par règle (qiyâsan).",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "mâ de négation ; il ne régit rien ici"
+        },
+        {
+          "role": "sujet (mubtada'), pronom en position de raf'"
+        },
+        {
+          "role": "particule qui restreint : « rien que »"
+        },
+        {
+          "role": "complément absolu au nasb par la fatha, d'un verbe qui doit être supprimé : tasîru, « tu marches », qui est le prédicat"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le qiyâs vous donne une règle, le samâ' une liste. سَقْيًا (saqyan), « que Dieu te donne à boire ! », se tient sans son verbe parce qu'on l'a entendu ainsi, et vous ne pouvez pas en faire d'autres pareils. مَا أَنْتَ إِلَّا سَيْرًا (mâ anta illâ sayran), « tu ne fais que marcher », se tient sans son verbe par règle : mettez n'importe quel acte à la place de la marche."
+    },
+    {
+      "text": "La 'illa est la raison, le qiyâs le pas que vous faites avec elle. Qu'un mot soit au raf' parce qu'il est l'agent est une 'illa. Qu'un agent que vous n'avez jamais rencontré soit donc au raf' lui aussi est un qiyâs."
     }
   ]
 }

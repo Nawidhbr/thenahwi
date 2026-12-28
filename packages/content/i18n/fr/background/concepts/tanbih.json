@@ -4,23 +4,81 @@
   "alsoKnownAs": [
     "tanbih",
     "tanbîh",
+    "tanbihan 'ala",
     "faida",
-    "fâ'ida",
+    "fa'ida",
     "tatimma",
+    "takmila",
     "khatima",
     "khâtima",
+    "fasl",
+    "i'lam anna",
     "avertissement"
   ],
-  "definition": "Les petits intertitres sous lesquels un commentaire ajoute ce qui n'est pas dans son texte : un avertissement (tanbîh), un point utile (fâ'ida), un complément (tatimma), une section de clôture (khâtima).",
+  "definition": "Les intertitres sous lesquels un commentaire ajoute à son texte : tanbîh, un point à surveiller ; fâ'ida, un point utile ; tatimma, ce qui manquait.",
+  "facts": {
+    "english": "« Remarque », « point utile », « complément »"
+  },
   "body": [
-    "Un tanbîh attire l'attention sur un point que le lecteur pourrait manquer ou mal comprendre ; une fâ'ida ajoute quelque chose d'utile à côté de la question ; une tatimma ou une takmila complète un chapitre avec ce que le texte a laissé de côté ; une khâtima clôt un livre ou une partie. Les livres d'al-Suyûtî et les gloses de l'Azhar les emploient librement, et dans le Sharh Ibn 'Aqîl un « tanbîh » règle souvent un point de la formulation de l'Alfiyya."
+    "Un commentaire suit son texte terme à terme. Ce qui n'y entre pas reçoit un petit intertitre à lui, l'un de ceux qui sont donnés ci-dessous. Les livres d'al-Suyûtî et les gloses de l'Azhar les emploient librement.",
+    "Vous rencontrez les mêmes termes à l'intérieur d'une phrase. تَنْبِيهًا عَلَى (tanbîhan 'alâ), « pour attirer l'attention sur », est l'une des façons qu'a Jâmî d'expliquer un choix de mots. Al-Kâfiya dit que Sîbawayh différait d'al-Akhfash, alors que c'est al-Akhfash qui était l'élève. Ce n'est pas ainsi que l'on parle d'un maître. Jâmî répond : l'avis de l'élève est ici le plus clair ; l'auteur en a donc fait la base, et l'a dit de cette façon « pour attirer l'attention là-dessus ». Un tanbîh peut ainsi être caché dans la formulation, et le commentaire le fait ressortir.",
+    "Deux termes de grammaire sonnent de même. Harf al-tanbîh est une particule qui attire l'attention, comme le hâ de هَذَا (hâdhâ), « celui-ci » : elle est là, dit Hidâyat al-nahw, afin que l'auditeur ne manque rien de ce qui est dit. Et la fâ'ida d'une phrase est le sens qu'elle donne : pour être un discours, il lui faut une fâ'ida tâmma, complète, après laquelle l'auditeur ne reste pas dans l'attente.",
+    "Les manuels sont plus sobres. Hidâyat al-nahw est découpée en sections, chacune ouverte par fasl. Elle marque ce que vous devez retenir par وَاعْلَمْ أَنَّ (wa-i'lam anna), « et sache que »."
+  ],
+  "recognise": [
+    "À un tanbîh, ralentissez : on prévient une erreur. Écrivez-le à côté de la règle.",
+    "À une fâ'ida, prenez-la comme un ajout. La règle tient sans elle.",
+    "À une tatimma, comparez avec le texte : qu'avait-il laissé de côté ?",
+    "À « et sache que », apprenez la phrase telle quelle."
+  ],
+  "kinds": [
+    {
+      "name": "Tanbîh",
+      "text": "« Attirer l'attention » : un point que vous pourriez manquer ou mal comprendre."
+    },
+    {
+      "name": "Fâ'ida",
+      "text": "« Profit » : quelque chose d'utile à côté de la question. Au pluriel, il fait un titre : Jâmî a nommé son commentaire al-Fawâ'id al-Diyâ'iyya, pour son fils Diyâ' al-Dîn."
+    },
+    {
+      "name": "Tatimma",
+      "text": "« Achèvement » : ce que le texte a laissé de côté dans un chapitre. On dit aussi takmila."
+    },
+    {
+      "name": "Khâtima",
+      "text": "« Conclusion » d'un livre ou d'une partie. Elle n'est pas forcément courte : dans Hidâyat al-nahw, la khâtima du premier chapitre contient tous les suivants (tawâbi')."
+    },
+    {
+      "name": "Fasl",
+      "text": "« Section » : la simple coupure entre deux questions."
+    }
   ],
   "examples": [
     {
-      "text": "Un avertissement."
+      "text": "« Il n'a donné deux exemples que pour attirer l'attention sur ceci : le nom qui se tient à la place du prédicat peut être indéfini ou défini. » Quand un texte court donne deux exemples, demandez-vous à quoi sert le second.",
+      "source": "Sharh Jâmî"
     },
     {
-      "text": "Un point utile."
+      "text": "« Et sache que le nûn du duel a toujours une kasra, et le nûn du pluriel sain toujours une fatha. » L'une des phrases à apprendre par cœur.",
+      "source": "Hidâyat al-nahw"
+    },
+    {
+      "text": "Attention, Zayd est debout. C'est ici le tanbîh comme terme de grammaire.",
+      "source": "Sharh Jâmî",
+      "irab": [
+        {
+          "role": "particule qui attire l'attention (harf al-tanbîh) ; elle ne régit rien"
+        },
+        {
+          "role": "particule qui met son nom au nasb et son prédicat au raf'"
+        },
+        {
+          "role": "le nom de inna, au nasb par la fatha"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par la damma"
+        }
+      ]
     }
   ]
 }

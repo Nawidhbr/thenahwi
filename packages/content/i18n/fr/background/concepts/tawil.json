@@ -3,13 +3,89 @@
   "transliteration": "al-ta'wîl",
   "alsoKnownAs": [
     "tawil",
+    "ta'wil",
     "ta'wîl",
-    "muawwal",
+    "at-ta'wil",
+    "ta'ouil",
     "mu'awwal",
-    "interprétation"
+    "muta'awwal",
+    "interprétation",
+    "réinterprétation",
+    "interprétation grammaticale"
   ],
-  "definition": "Lire un usage qui semble enfreindre une règle d'une manière qui le ramène sous la règle : en suppléant un mot caché, par un autre i'râb, ou par un autre sens.",
+  "definition": "Lire une expression qui semble rompre une règle de façon qu'elle la respecte : on sous-entend un mot, ou on l'analyse ou la comprend autrement.",
+  "facts": {
+    "english": "Réinterprétation",
+    "asks": "Comment cela s'accorde-t-il avec la règle ?"
+  },
   "body": [
-    "Quand un vers ou une parole va contre une règle, le grammairien a trois réponses : l'appeler shâdhdh, l'appeler une licence du vers (darûra), ou l'interpréter (ta'wîl). Les Basriens recouraient au ta'wîl bien plus que les Koufiens, qui préféraient tirer de l'usage une règle nouvelle ; dans al-Insâf, la plupart des réponses d'Ibn al-Anbârî en faveur de Bassora sont des ta'wîl des preuves des Koufiens. Les commentaires le signalent par « il faut l'interpréter comme… » (mu'awwal bi-…) ou « en supposant… » ('alâ taqdîr…)."
+    "Un hâl doit être indéfini, dit al-Kâfiya, puis il cite مَرَرْتُ بِهِ وَحْدَهُ (marartu bihi wahdahu), « je suis passé près de lui seul ». Wahdahu est un hâl et un pronom lui est joint ; il est donc défini. Un seul terme répond : muta'awwal, « interprété ». Prenez-le au sens de munfaridan, « étant seul », qui est indéfini, et la règle tient. Voilà le ta'wîl.",
+    "Quand une parole va contre une règle, le grammairien a trois issues : l'appeler irrégulière (shâdhdh), l'appeler une licence poétique (darûra), ou la lire de telle sorte qu'elle s'accorde malgré tout. Les Basriens emploient la troisième voie bien plus que les Koufiens, car une règle qui repose sur une raison ne s'abandonne pas pour une poignée d'expressions. Les Koufiens prennent plus souvent l'expression telle quelle. Pour eux, مَسْجِدُ الْجَامِعِ (masjidu al-jâmi'i) est simplement « la mosquée qui rassemble » ; les Basriens lisent « la mosquée du temps qui rassemble », puisqu'aucun nom n'est annexé à son propre adjectif.",
+    "Un ta'wîl doit avoir un sens, et on peut le juger. Cette sorte de lecture, dit Jâmî, ne convient pas aisément à جَانِبُ الْغَرْبِيِّ (jânibu al-gharbiyyi), « le côté occidental » : c'est le côté lui-même qui est occidental, non un lieu dont il serait le côté. Là où la formulation elle-même appuie une lecture, il le dit. De trois lectures qui écartent le sens apparent d'un verset (Saba' 34:28), il dit que tout cela est « forcé et tiré de loin »."
+  ],
+  "recognise": [
+    "Muta'awwal, mu'awwal bi-, 'alâ taqdîri (« en supposant ») : on quitte le sens apparent, et une autre lecture suit.",
+    "Trouvez la règle que l'expression semble rompre. Elle se trouve le plus souvent juste au-dessus.",
+    "Regardez après ay, « c'est-à-dire », ou après bi- : voilà la nouvelle lecture. Mettez-la dans la phrase et voyez si le sens reste.",
+    "Fî ta'wîl al-mufrad, « comptant comme un nom simple », est plus doux : une phrase entière se tient là où pourrait se tenir un nom, et aucune règle n'est en danger."
+  ],
+  "kinds": [
+    {
+      "name": "On sous-entend un mot",
+      "text": "« La mosquée du temps qui rassemble » : l'adjectif qualifie désormais « temps »."
+    },
+    {
+      "name": "Une autre analyse",
+      "text": "Dans « il les envoya se bousculant », le défini al-'irâka n'est pas le hâl lui-même, mais le masdar d'un verbe supprimé."
+    },
+    {
+      "name": "Un autre sens",
+      "text": "Le nom d'un juge célèbre est pris pour sa qualité : « pas de vrai juge pour elle »."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Je suis passé près de lui seul.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent, en position de raf'"
+        },
+        {
+          "role": "le bâ' donne le jarr ; le pronom est en position de jarr"
+        },
+        {
+          "role": "hâl, au nasb par la fatha et mudâf au pronom ; lu comme munfaridan, « étant seul »"
+        }
+      ]
+    },
+    {
+      "text": "Ce soir est la nouvelle lune. On ne donne pas un temps comme prédicat d'une chose, mais seulement d'un événement. On interprète donc : l'apparition de la nouvelle lune est ce soir.",
+      "source": "Qatr al-nadâ",
+      "irab": [
+        {
+          "role": "zarf de temps, au nasb par la fatha ; c'est le prédicat, placé en premier"
+        },
+        {
+          "role": "sujet (mubtada'), au raf' par la damma, pour « l'apparition de la nouvelle lune »"
+        }
+      ]
+    },
+    {
+      "text": "« Quant à leur parole “il y a eu de la pluie”, et à ce qui y ressemble, elle s'interprète. » Un min additionnel a besoin d'une négation ou d'une interrogation. Ici, il n'y en a pas ; on lit donc « un peu de pluie ». Les Koufiens y voient un min additionnel et s'en tiennent là.",
+      "source": "Hidâyat al-nahw"
+    },
+    {
+      "text": "Une affaire, et pas d'Abû Hasan pour elle ! Le lâ de négation générique ne régit pas un nom propre, et Abû Hasan est 'Alî. On lit donc le nom comme « personne de semblable à Abû Hasan ».",
+      "source": "al-Kâfiya"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le taqdîr supplée ce que l'on n'entend pas, même là où aucune règle n'est en danger, comme l'agent caché d'un verbe. Le ta'wîl répond à une expression qui semble rompre une règle, et suppléer un mot n'est que l'un de ses moyens."
+    },
+    {
+      "text": "Appeler une forme shâdhdh, c'est admettre qu'elle rompt la règle, et la mettre à part. Le ta'wîl nie que la règle soit rompue."
+    }
   ]
 }

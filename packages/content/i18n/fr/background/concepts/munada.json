@@ -4,22 +4,117 @@
   "alsoKnownAs": [
     "munada",
     "munâdâ",
-    "interpellé",
+    "al mounada",
+    "mounada",
+    "nida",
+    "nidâ'",
     "vocatif",
+    "vocatif arabe",
+    "interpellé",
+    "apostrophe",
     "ya",
-    "yâ"
+    "harf al-nidâ'"
   ],
-  "definition": "Le nom appelé avec yâ ou ses sœurs : de cinq sortes, deux fixées sur la damma et trois au nasb.",
+  "definition": "Le nom appelé avec yâ, « ô » : yâ Zaydu, « ô Zayd ! », avec une damma fixe, ou yâ 'Abda Allâhi, « ô 'Abd Allâh ! », au nasb.",
+  "facts": {
+    "english": "Mot mis en apostrophe (vocatif)",
+    "state": "Fixé sur son signe de raf', ou nasb",
+    "asks": "Qui est appelé ?"
+  },
   "body": [
-    "Le nom propre simple (yâ zaydu) et le nom indéterminé qui vise quelqu'un en particulier (yâ rajulu, « ô homme », à un homme devant soi) sont fixés sur la damma, sans tanwîn.",
-    "Le nom indéterminé qui ne vise personne en particulier, l'annexé (yâ 'abda llâhi) et ce qui ressemble à l'annexé sont au nasb."
+    "Dans يَا زَيْدُ (yâ Zaydu), « ô Zayd ! », yâ fait le travail d'un verbe, أَدْعُو (ad'û), « j'appelle », qui ne se dit jamais avec lui. Celui qu'on appelle est donc à l'origine un complément d'objet. Sa position est le nasb, même là où l'on entend une damma.",
+    "La damma revient à un nom à la fois simple et défini. « Simple » (mufrad) veut dire ici : sans un mot après lui qui le complète. Un duel et un pluriel sont alors simples aussi. « Défini », c'est un nom propre, ou un nom que l'appel lui-même rend défini : يَا رَجُلُ (yâ rajulu), dit à un homme devant vous. Un tel nom est fixé, sans tanwîn, sur le signe qu'il a au raf' : la damma, l'alif de يَا زَيْدَانِ (yâ Zaydâni), « ô les deux Zayd », ou le wâw de يَا زَيْدُونَ (yâ Zaydûna), « ô les Zayd ».",
+    "Tous les autres sont au nasb : un mudâf (le premier nom d'une idâfa), un nom semblable au mudâf, et un nom indéfini qui ne vise personne en particulier. Un aveugle qui appelle n'importe qui dit يَا رَجُلًا خُذْ بِيَدِي (yâ rajulan khudh bi-yadî), « ô [quelque] homme, prends ma main ! ».",
+    "Yâ ne se tient pas directement devant al-. Un pont vient entre les deux : يَا أَيُّهَا الرَّجُلُ (yâ ayyuhâ al-rajulu), « ô homme ! ». Seul le nom de Dieu est appelé sans lui : يَا اللَّهُ (yâ Allâhu). Yâ lui-même peut être supprimé : يُوسُفُ أَعْرِضْ عَنْ هَذَا (Yûsufu a'rid 'an hâdhâ), « Joseph, détourne-toi de cela » (Yûsuf 12:29)."
+  ],
+  "recognise": [
+    "Cherchez yâ, ou une de ses sœurs : ayâ, hayâ, ay, ou une hamza pour celui qui est proche.",
+    "Yâ manque ? Un nom propre avec une damma et sans tanwîn, suivi d'un ordre, est le plus souvent un appel.",
+    "Voyez si le nom est complété par le mot suivant. Si oui, attendez-vous au nasb.",
+    "S'il est seul, demandez-vous si l'on vise quelqu'un en particulier. Si oui, la damma sans tanwîn ; sinon, le nasb avec tanwîn."
+  ],
+  "kinds": [
+    {
+      "name": "Un nom propre simple",
+      "text": "Fixé sur la damma, ou sur l'alif ou le wâw."
+    },
+    {
+      "name": "L'indéfini visé",
+      "text": "Un nom commun pour une personne devant vous : fixé sur la damma."
+    },
+    {
+      "name": "L'indéfini non visé",
+      "text": "N'importe qui : au nasb, avec tanwîn."
+    },
+    {
+      "name": "Le mudâf",
+      "text": "Le premier nom d'une idâfa : au nasb."
+    },
+    {
+      "name": "Semblable au mudâf",
+      "text": "Un nom qui régit un mot après lui : « ô toi qui gravis une montagne ! ». Au nasb."
+    }
   ],
   "examples": [
     {
-      "text": "Ô Zayd !"
+      "text": "Ô Zayd !",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "particule d'interpellation, à la place de « j'appelle »"
+        },
+        {
+          "role": "munâdâ, fixé sur la damma, en position de nasb"
+        }
+      ]
     },
     {
-      "text": "Ô homme ! (al-Âjurrûmiyya)"
+      "text": "Ô homme ! Dit à un seul homme, qui est visé.",
+      "source": "al-Âjurrûmiyya"
+    },
+    {
+      "text": "Ô 'Abd Allâh !",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "particule d'interpellation"
+        },
+        {
+          "role": "munâdâ, au nasb par la fatha ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        }
+      ]
+    },
+    {
+      "text": "Ô vous les gens, adorez votre Seigneur.",
+      "source": "al-Baqara 2:21",
+      "irab": [
+        {
+          "role": "particule d'interpellation"
+        },
+        {
+          "role": "ayyu est le munâdâ, fixé sur la damma, en position de nasb ; hâ attire l'attention"
+        },
+        {
+          "role": "épithète de ayyu, au raf' par la damma"
+        },
+        {
+          "role": "impératif, fixé sur la suppression du nûn ; le wâw est son agent"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha ; -kum est son mudâf ilayhi"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tous deux peuvent employer ayyuhâ. Le munâdâ appelle quelqu'un d'autre et peut avoir yâ devant lui. Le nom de l'ikhtisâs n'appelle personne : après « je » ou « nous », il dit qui est celui qui parle, et yâ ne vient jamais devant lui."
+    },
+    {
+      "text": "Un simple appel demande à quelqu'un de se tourner vers vous. L'appel au secours met un lâm devant le nom, yâ la-Zaydin, et la lamentation emploie wâ, wâ Zaydâh, « hélas, Zayd ! »."
     }
   ]
 }

@@ -1,24 +1,101 @@
 {
   "name": "De regeerder ('amil)",
   "alsoKnownAs": [
-    "amil",
     "'amil",
+    "amil",
+    "aamil",
     "regeerder",
+    "'awamil",
     "awamil",
-    "'awamil"
+    "ma'mul",
+    "mamul",
+    "rectie Arabisch"
   ],
-  "definition": "Wat de i'rab van een woord teweegbrengt: het woord (of de betekenis) dat het in raf', nasb, jarr of jazm zet.",
+  "definition": "Het woord, of het idee, dat een ander woord zijn uitgang geeft: in qama Zaydun, “Zayd stond op”, zet het werkwoord Zayd in raf'.",
+  "facts": {
+    "english": "Geen vast woord; “regeerder”, zoals een voorzetsel een naamval regeert",
+    "asks": "Wat heeft deze uitgang hier gezet?",
+    "plural": "عَوَامِلُ ('awamil)",
+    "opposite": "ma'mul, het woord dat geregeerd wordt"
+  },
   "body": [
-    "De i'rab is, in de definitie van de madrasa, de verandering van de uitgang van een woord door de regeerders die erop komen. De regeerder is de oorzaak; het woord dat hij regeert, is de ma'mul; de uitgang die hij brengt, is de 'amal, de werking. In قَامَ زَيْدٌ regeert het werkwoord قَامَ het woord زَيْدٌ en geeft het raf'.",
-    "De meeste regeerders zijn uitgesproken woorden die je kunt zien (lafzi): werkwoorden, de partikels van de jarr, inna en haar zusters, de partikels die de mudari' in nasb of jazm zetten. Een paar zijn abstract, betekenissen (ma'nawi): de mubtada' is in raf' omdat hij vooraan staat, vrij van elke regeerder (al-ibtida'), en de mudari' is in raf' wanneer niets hem in nasb of jazm zet.",
-    "Het idee is oud, maar twee boeken maakten er een eigen leergang van: de 'Awamil al-mi'a van 'Abd al-Qahir al-Jurjani, honderd regeerders, gelezen in de Indiase madrasa, en de 'Awamil al-jadida van imam Birgivi, zestig regeerders met de geregeerde woorden en de toestanden van de i'rab, het eerste boek van de nahw in de Osmaanse madrasa."
+    "In قَامَ زَيْدٌ (qama Zaydun), “Zayd stond op”, is het werkwoord qama de regeerder ('amil), Zayd het geregeerde woord (ma'mul), en zijn raf' de werking ('amal). In de madrasa blijft geen uitgang zonder regeerder: van elk woord vraagt men wat zijn uitgang daar heeft gezet.",
+    "Hoe doet een werkwoord dat? Ibn al-Hajib geeft een keten van drie. De regeerder brengt een betekenis teweeg, en de betekenis vraagt om een uitgang. Qama maakt van Zayd een doener, en het doener zijn vraagt om raf'.",
+    "De meeste regeerders zijn woorden (lafzi): een werkwoord, een partikel of een naamwoord. Twee zijn alleen ideeën (ma'nawi). De mubtada' van een zin zoals Zaydun qa'imun, “Zayd staat”, heeft geen woord voor zich, en wat hem in raf' zet, is dat hij vooraan staat (al-ibtida'). De mudari' staat in raf' omdat geen woord hem nasb of jazm geeft of, zoals de Basrische grammatici zeggen, omdat hij staat waar een naamwoord zou kunnen staan.",
+    "Een woord kan tegelijk regeren en geregeerd worden. In ضَرَبَ زَيْدٌ غُلَامَ عَمْرٍو (daraba Zaydun ghulama 'Amrin), “Zayd sloeg de knecht van 'Amr”, heeft ghulama zijn nasb van het werkwoord en geeft het 'Amr zijn jarr. Andere woorden, zoals hal, “is het zo dat…?”, regeren niets. Twee korte boeken onderwijzen de nahw als een lijst van regeerders: de 'Awamil al-mi'a van al-Jurjani, honderd, en de 'Awamil van Birgivi, zestig."
+  ],
+  "recognise": [
+    "Een naamwoord in jarr: het woord er vlak voor regeert het, een partikel van de jarr of het eerste naamwoord van een idafa.",
+    "Een ander naamwoord: zoek het werkwoord waarvan het de fa'il of het voorwerp is, of een woord zoals inna of kana.",
+    "Geen woord van dien aard? Als het naamwoord vooraan in de zin staat, is de ibtida' zijn regeerder.",
+    "Een mudari': zoek lan, lam of een ander partikel. Is er geen, dan is de vrijheid daarvan de regeerder.",
+    "Een woord dat een ander volgt, zoals een bijvoeglijk naamwoord, heeft dezelfde regeerder als het woord dat het volgt."
+  ],
+  "kinds": [
+    {
+      "name": "Het werkwoord",
+      "text": "Elk werkwoord regeert. Het geeft zijn fa'il raf' en zijn voorwerp nasb."
+    },
+    {
+      "name": "Het partikel",
+      "text": "Sommige regeren naamwoorden, zoals bi- en inna; sommige de mudari', zoals lan en lam; sommige niets."
+    },
+    {
+      "name": "Het naamwoord",
+      "text": "Het eerste naamwoord van een idafa geeft jarr. Een deelwoord of een masdar kan regeren zoals zijn werkwoord."
+    },
+    {
+      "name": "De abstracte regeerder",
+      "text": "Geen woord maar een idee. Hij geeft raf' aan de mubtada' en aan de mudari' waar niets op komt."
+    }
+  ],
+  "compare": [
+    {
+      "text": "De twee klinken eender, en beide zou je “wat werkt” kunnen noemen. الْفَاعِلُ (al-fa'il) is degene van wie de handeling gezegd wordt; الْعَامِلُ (al-'amil) is wat een woord zijn uitgang geeft. In qama Zaydun is Zayd de fa'il en het werkwoord de 'amil."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd stond op: het werkwoord is de regeerder, zaydun het geregeerde woord, in raf'."
+      "text": "Zayd stond op.",
+      "source": "de Hidaya",
+      "irab": [
+        {
+          "role": "madi: de regeerder"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma: geregeerd door qama"
+        }
+      ]
     },
     {
-      "text": "Ik kwam langs Zayd: het partikel bi- regeert zaydin en zet het in jarr."
+      "text": "Ik kwam langs Zayd.",
+      "source": "de Hidaya",
+      "irab": [
+        {
+          "role": "madi; hij regeert zijn fa'il, de ta', die op de plaats van de raf' staat"
+        },
+        {
+          "role": "bi- is de regeerder; Zayd staat in jarr met de kasra"
+        }
+      ]
+    },
+    {
+      "text": "Wanneer de hulp van God komt.",
+      "source": "al-Nasr 110:1",
+      "irab": [
+        {
+          "role": "“wanneer”, mabni op de sukun, op de plaats van de nasb als zarf"
+        },
+        {
+          "role": "madi: de regeerder van het volgende woord"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma; als eerste naamwoord van een idafa regeert het het volgende woord"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra, geregeerd door nasru"
+        }
+      ]
     }
   ]
 }

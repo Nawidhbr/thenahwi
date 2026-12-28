@@ -1,0 +1,119 @@
+{
+  "name": "Tesniye (müsenna)",
+  "alsoKnownAs": [
+    "tesniye",
+    "müsenna",
+    "müsennâ",
+    "tesniye nedir",
+    "arapça ikil",
+    "arapça ikil isim",
+    "tesniye elifi",
+    "kila ve kilta",
+    "mülhak bi'l-müsenna",
+    "isnani",
+    "tensiye"
+  ],
+  "definition": "Müfrede -ani veya -eyni eklenerek yapılan ve tam iki kişi veya şey bildiren isim: racul, “adam”, raculani, “iki adam”.",
+  "facts": {
+    "english": "Karşılığı yok (ikil)",
+    "state": "Ref'de elif, nasb ve cerde ya",
+    "asks": "Kaç? İki",
+    "opposite": "Müfred ve cem'"
+  },
+  "body": [
+    "Arapça رَجُلٌ (raculün), “bir adam”, kelimesinden رَجُلَانِ (raculani), “iki adam”, kelimesini yapar ve “iki” için bir kelimeye muhtaç olmaz. Son, bir elif ile bir nun veya bir ya ile bir nundur. Kafiye'nin dediği gibi, birinin yanında onun cinsinden, onun gibi bir tane daha bulunduğunu gösterir.",
+    "İ'rabın alameti nundan önceki harftir. Elif ref' içindir: جَاءَ الزَّيْدَانِ (ca'e'z-Zeydani), “iki Zeyd geldi”. Ya nasb ve cerr içindir: رَأَيْتُ الزَّيْدَيْنِ (raeytü'z-Zeydeyni), “iki Zeyd'i gördüm”. Nun her durumda kesrelidir ve i'rab göstermez. Müfredin tenvininin yerindedir, bu yüzden izafette düşer: غُلَامَا زَيْدٍ (ğulama Zeydin), “Zeyd'in iki kölesi”.",
+    "Maksur elifle biten bir isim önce o elifi çevirmelidir. Elif bir vavdan geliyorsa ve kelime üç harfliyse vav olur: عَصًا (asan), “değnek”, عَصَوَانِ (asavani). Değilse ya olur: فَتًى (feten), “delikanlı”, فَتَيَانِ (feteyani). حَمْرَاءُ (hamra'ü), “kırmızı”, kelimesinde ise hemze te'nis alametidir ve vav olur: حَمْرَاوَانِ (hamravani).",
+    "Bir tesniye başka bir tesniyeye izafetle bağlanıp onun bir parçasını adlandırınca cem' olarak söylenir: قُلُوبُكُمَا (kulubüküma), “ikinizin kalpleri” (Tahrim 66/4). İkisinden her birinin tek kalbi vardır, bu yüzden kimse yanılmaz."
+  ],
+  "recognise": [
+    "-ani veya -eyni ile biten bir isim arayın. Sonu kaldırın: geriye tam bir müfred kalır.",
+    "Ya varsa çevresindeki harekeleri okuyun. Ondan önceki fetha ile nundaki kesre tesniyeyi yapar, الزَّيْدَيْنِ (ez-Zeydeyni). Ondan önceki kesre ile nundaki fetha cem'i yapar, الزَّيْدِينَ (ez-Zeydine).",
+    "Nun yoksa sonraki kelimeye bakın: onu mecrur bir isim veya muttasıl bir zamir düşürmüştür.",
+    "يَضْرِبَانِ (yadribani), “ikisi dövüyor”, gibi bir fiil tesniye isim değildir: elifi bir zamirdir, iki faildir; nunu da ref' alametidir."
+  ],
+  "kinds": [
+    {
+      "name": "Hakiki tesniye",
+      "text": "Kullanılan bir müfredi vardır ve son ona eklenir."
+    },
+    {
+      "name": "İsnani ve isnetani",
+      "text": "“İki”, müzekker ve müennes. Kullanılan bir müfredleri yoktur. Her zaman tesniye gibi i'rab alırlar."
+    },
+    {
+      "name": "Kila ve kilta",
+      "text": "“Her ikisi”. Yalnız zamirden önce tesniye gibi i'rab alırlar. İsimden önce her durumda eliflerini korurlar."
+    }
+  ],
+  "examples": [
+    {
+      "text": "İki Zeyd ayaktadır.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "mübteda, tesniye olduğu için elif ile merfu"
+        },
+        {
+          "role": "haberi, tesniye olduğu için elif ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Onunla birlikte zindana iki delikanlı girdi.",
+      "source": "Yusuf 12/36",
+      "irab": [
+        {
+          "role": "vav atf harfi; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "mea, “birlikte”, zarftır, fetha ile mansub, muzaftır; he onun muzafun ileyhidir, mahallen mecrur"
+        },
+        {
+          "role": "girilen yer: kitaplar ayrıldığı için zarf-ı mekan veya mef'ulün bih; fetha ile mansub"
+        },
+        {
+          "role": "sona bırakılmış fail; elif ile merfu. Müfredi feten'dir"
+        }
+      ]
+    },
+    {
+      "text": "İki adamın ikisini de gördüm.",
+      "source": "Elfiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir, mahallen merfu"
+        },
+        {
+          "role": "mef'ulün bih, elif üzerinde takdir edilen fetha ile mansub; muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, tesniye olduğu için ya ile mecrur"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd'in iki kölesi bana geldi.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "fiil-i mazi; nun onun sonunu korur (vikaye nunu), “beni” ma'nasındaki ya mef'ulün bihtir, mahallen mansub"
+        },
+        {
+          "role": "faildir, elif ile merfu; muzaftır, bu yüzden tesniyenin nunu düşmüştür"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Nasb ve cerde ikisi de bir ya ve bir nun ile biter ve harekesiz yazılınca birbirinin aynıdır. مُسْلِمَيْنِ (müslimeyni) “iki Müslüman”dır: önce fetha, sonra kesre. مُسْلِمِينَ (müslimine) “Müslümanlar”dır, üç veya daha çok: önce kesre, sonra fetha."
+    },
+    {
+      "text": "Tesniye sayısını kendi içinde taşır: raculani zaten “iki adam”dır. Üçten itibaren sayı ayrı bir kelimedir ve sayılan isim ardından gelir: ثَلَاثَةُ رِجَالٍ (selasetü ricalin), “üç adam”."
+    }
+  ]
+}

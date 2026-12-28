@@ -52,6 +52,8 @@ const lower = (s: string) => s.replace(/\p{Lu}/u, (l) => l.toLocaleLowerCase(loc
 const passages = conceptPassages(c, locale);
 const lessons = conceptLessons(c, locale);
 const questions = conceptQuestions(c, locale);
+// On an Arabic page a name is often its Arabic itself: not shown twice.
+const bare = (x: string) => x.replace(/[\u064b-\u0652\u0670«»]/g, "").trim();
 // A concept of ṣarf takes a word apart; one of naḥw gives the iʿrāb of a sentence.
 const sarf = ["root", "verb", "sound-weak", "derived", "sound"].includes(c.category);
 // The parts of the page, to go straight to one of them: the pages are long on a phone.
@@ -71,8 +73,8 @@ const jumps = [
     photo={KB_SECTIONS.glossary.photo}
     crumbs={[{ label: ui.nav.home, href: kbPath.home(locale) }, { label: G.title, href: kbPath.glossary(locale) }]}
     kicker={cats[c.category]}
-    arabic={c.arabic}
-    title={isAr ? c.transliteration : c.name}
+    arabic={isAr && bare(c.arabic) === bare(c.name) ? undefined : c.arabic}
+    title={c.name}
     sub={isAr ? undefined : c.transliteration}
     facts={facts}
     photoWide
@@ -96,7 +98,7 @@ const jumps = [
             <ul class="rule-list gl-kinds">
               {c.kinds.map((x) => (
                 <li>
-                  <p class="gl-kind-name"><strong>{x.name}</strong>{x.arabic && <span class="kufi" lang="ar">{x.arabic}</span>}</p>
+                  <p class="gl-kind-name"><strong>{x.name}</strong>{x.arabic && !(isAr && bare(x.arabic) === bare(x.name)) && <span class="kufi" lang="ar">{x.arabic}</span>}</p>
                   <p set:html={gloss(x.text, locale, c.term, "kb")} />
                   {x.example && <p class="ar gl-kind-ar" lang="ar">{x.example}</p>}
                 </li>
@@ -141,9 +143,9 @@ const jumps = [
             <ul class="rule-list gl-passages">
               {passages.map((x) => (
                 <li>
-                  <p class="gl-passage-book"><strong>{x.book.title}</strong> <span class="kufi" lang="ar">{x.book.arabicTitle}</span></p>
+                  <p class="gl-passage-book"><strong>{x.book.title}</strong>{!isAr && <> <span class="kufi" lang="ar">{x.book.arabicTitle}</span></>}</p>
                   <PrimerOriginal text={x.text.original} lang={x.book.textEdition?.language ?? "ar"} />
-                  {!isAr && x.text.en && <p class="gl-passage-tr" lang={x.text.lang ?? (locale === "en" ? undefined : "en")} dir={x.text.lang || locale === "en" ? undefined : "ltr"}>{x.text.en}</p>}
+                  {!isAr && (x.book.textEdition?.language ?? "ar") !== locale && <p class="gl-passage-tr">{x.text.en}</p>}
                   <p class="gl-to"><a href={x.href}>{fmt(G.passageLesson, { n: x.lesson.n, title: x.lesson.title })} {on}</a></p>
                 </li>
               ))}
@@ -179,7 +181,7 @@ const jumps = [
           <div class="kb-aside-block">
             <p class="kicker kb-aside-label">{G.related}</p>
             <ul class="rule-list kb-link-list">
-              {related.map((x) => <li><a href={kbPath.glossary(locale, x.slug)}><span class="k">{x.name}</span><span class="kufi" lang="ar">{x.arabic}</span></a></li>)}
+              {related.map((x) => <li><a href={kbPath.glossary(locale, x.slug)}><span class="k">{x.name}</span>{!isAr && <span class="kufi" lang="ar">{x.arabic}</span>}</a></li>)}
             </ul>
           </div>
         )}
@@ -187,7 +189,7 @@ const jumps = [
           <div class="kb-aside-block">
             <p class="kicker kb-aside-label">{G.books}</p>
             <ul class="rule-list kb-link-list">
-              {books.map((b) => <li><a href={kbPath.book(locale, b.id)}><span class="k">{b.title}</span><span class="kufi" lang="ar">{b.arabic}</span></a></li>)}
+              {books.map((b) => <li><a href={kbPath.book(locale, b.id)}>{latin && <span class="k">{b.title}</span>}<span class="kufi" lang="ar">{b.arabic}</span></a></li>)}
             </ul>
           </div>
         )}

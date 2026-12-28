@@ -2,13 +2,83 @@
   "name": "Het bewijsvers (shahid)",
   "alsoKnownAs": [
     "shahid",
+    "shaahid",
     "shawahid",
-    "bewijs",
-    "bewijsvers"
+    "bewijsvers",
+    "bewijsplaats",
+    "bewijsplaatsen",
+    "istishhad",
+    "bewijs in de Arabische grammatica",
+    "locus probans"
   ],
-  "definition": "Een vers uit de poëzie, een vers uit de Koran of een uitspraak van de Arabieren, geciteerd om een regel te bewijzen; meervoud shawahid.",
+  "definition": "Een versregel, een Koranvers of een uitspraak van de Arabieren, aangehaald om een regel van de grammatica te bewijzen; meervoud shawahid.",
+  "facts": {
+    "english": "Bewijsplaats, bewijs",
+    "plural": "شَوَاهِدُ (shawahid)",
+    "opposite": "مِثَالٌ (mithal), een zelfgemaakt voorbeeld"
+  },
   "body": [
-    "De boeken van de grammatica zijn op hun bewijsplaatsen gebouwd: de Kitab van Sibawayh citeert ongeveer duizend verzen, en er wordt vaak gezegd dat van vijftig ervan de dichter onbekend is. Latere geleerden schreven hele boeken over de bewijsverzen van de grote handboeken: de Maqasid al-nahwiyya van al-'Ayni verklaart elk vers dat in vier commentaren op de Alfiyya wordt geciteerd, en al-Suyuti becommentarieerde de bewijsverzen van de Mughni.",
-    "Een shahid is iets anders dan een mithal, een voorbeeld dat de grammaticus zelf maakt om een regel te tonen (zaydun qa'imun): het voorbeeld onderwijst, de shahid bewijst."
+    "Shahid betekent “getuige”. De regels van het Arabisch zijn gehaald uit wat de Arabieren zeiden, dus wie een regel stelt, moet er een getuige voor kunnen oproepen. Dat is de shahid. Hij verschilt van de mithal, een voorbeeld dat de grammaticus zelf maakt, zoals زَيْدٌ قَائِمٌ (Zaydun qa'imun): de mithal laat een regel zien, de shahid bewijst hem.",
+    "De getuigen zijn van een paar soorten: de Koran en zijn leeswijzen, de poëzie van de oude Arabieren, de taal van de bedoeïenen, en in sommige boeken de hadith. In een commentaar komen ze na “zoals in Zijn woord, verheven is Hij” of “zoals de dichter zegt”. Vaak wordt de dichter niet genoemd. De Kitab van Sibawayh haalt ongeveer duizend versregels aan, en er wordt vaak gezegd dat van vijftig de dichter onbekend is.",
+    "Een getuige kan betwist worden. De commentatoren hebben vier antwoorden. De versregel is ook in een andere vorm overgeleverd, waarin het bewijs verdwenen is. Het is een vrijheid van het vers en geen regel. De woorden kunnen anders ontleed worden. Of de betekenis zou bedorven zijn als men ze zo ontleedde.",
+    "De getuigen hebben eigen boeken. Het bekendste is de Maqasid al-nahwiyya van al-'Ayni (gest. 855/1451), dat elke versregel verklaart die in vier commentaren op de Alfiyya aangehaald wordt: wie hem zei, wat hij betekent en waar het om gaat."
+  ],
+  "recognise": [
+    "Zoek de openingswoorden: ka-qawlihi ta'ala voor de Koran, ka-qawli al-sha'ir of wa-anshadu, “en zij dragen voor”, voor een vers.",
+    "Zoek het ene woord waarvoor de versregel aangehaald is. De rest is er alleen om het te dragen.",
+    "Vraag wat de uitgang van dat woord zou zijn als de regel niet waar was. Als er niets verandert, heb je nog niet gevonden waar het om gaat."
+  ],
+  "kinds": [
+    {
+      "name": "De Koran",
+      "text": "Het Boek van God, met zijn leeswijzen: één enkele leeswijze kan de getuige zijn."
+    },
+    {
+      "name": "Poëzie",
+      "text": "Versregels van de oude dichters, met of zonder naam."
+    },
+    {
+      "name": "Hadith",
+      "text": "Ibn Malik bouwt erop: “engelen volgen elkaar onder jullie op”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Sama', “het horen”, is alles wat van de Arabieren gehoord is: de grond waarop de regels staan. Een shahid is er één stuk van, aangehaald op de plaats waar het nodig is."
+    },
+    {
+      "text": "Qiyas, “de analogie”, brengt een regel over op gevallen die niemand gehoord heeft. De shahid laat zien dat de regel zelf deugt."
+    }
+  ],
+  "examples": [
+    {
+      "text": "“Breng mij, dan giet ik eroverheen, gesmolten koper.” Beide werkwoorden willen het koper als hun voorwerp. De Basrische grammatici zeggen dat het tweede het krijgt, en dit vers is hun getuige: anders zou het tweede een voornaamwoord hebben, ufrighhu.",
+      "source": "al-Kahf 18:96"
+    },
+    {
+      "text": "“En zij was bij het afscheid nooit blij van hart.” Al-Mazini en al-Mubarrad halen het aan om te bewijzen dat een tamyiz voor zijn werkwoord mag staan. De anderen antwoorden dat het ook overgeleverd is met nafsi, “mijn hart”, en dan is er geen tamyiz in.",
+      "source": "aangehaald bij de Kafiya",
+      "irab": [
+        {
+          "role": "de waw verbindt; ma van ontkenning"
+        },
+        {
+          "role": "madi, mabni op de fatha; haar ism is verborgen: het voornaamwoord van de zaak (damir al-sha'n), “het was zo dat”"
+        },
+        {
+          "role": "tamyiz, in nasb met de fatha: waar het in de versregel om gaat, want hij staat voor zijn werkwoord, tatibu"
+        },
+        {
+          "role": "partikel van de jarr en zijn naamwoord, in jarr met de kasra; verbonden aan tatibu"
+        },
+        {
+          "role": "mudari' in raf' met de damma; zijn fa'il is verborgen: “zij”; de zin is de khabar van kana, op de plaats van de nasb"
+        }
+      ]
+    },
+    {
+      "text": "“Hun steun hierin is het woord van de dichter.” Zo voert Jami de versregel in van twee grammatici die een voornaamwoord toestaan voor het naamwoord waarnaar het verwijst: “Moge zijn Heer 'Adi vergelden”. Daarna geeft hij de antwoorden erop: het is een noodzaak van het vers, en het voornaamwoord kan naar iets anders verwijzen.",
+      "source": "Sharh Jami"
+    }
   ]
 }

@@ -2,18 +2,100 @@
   "name": "Bentuk asal (ashl)",
   "alsoKnownAs": [
     "ashl",
-    "asal",
+    "asal kata sharaf",
     "asalnya",
-    "khilaf al-ashl",
-    "bentuk asal"
+    "bentuk asal",
+    "huruf asli",
+    "khilaful ashl",
+    "ashal dan far'u",
+    "asal kata bahasa arab",
+    "i'lal asalnya"
   ],
-  "definition": "Bentuk yang semestinya dimiliki sebuah kata menurut kaidah sebelum perubahan i'lal, ibdal, dan idgham; juga, dalam tata bahasa secara umum, ketentuan dasar yang darinya perkara-perkara lain menyimpang.",
+  "definition": "Bentuk yang semestinya menurut kaidah sebelum hurufnya berubah: mizan, “timbangan”, asalnya miwzan. Juga: apa yang berlaku selama tidak ada sebab lain.",
+  "facts": {
+    "english": "Bentuk asal; ketentuan dasar",
+    "plural": "أُصُولٌ (ushul)",
+    "opposite": "Far', “cabang”: apa yang diturunkan darinya"
+  },
   "body": [
-    "Sharaf menjelaskan sebuah bentuk dengan asalnya: mizan “asalnya” miwzan, madda asalnya madada. Ashl adalah bentuk teoretis yang direkonstruksi para ahli nahwu, bukan sesuatu yang dianggap pernah diucapkan orang Arab. Dalam nahwu kata ini dipakai lebih luas: “asal isim adalah mu'rab”, “asal mubtada' adalah didahulukan”, sehingga apa yang menyimpang darinya memerlukan alasan; kitab-kitab syarah menyebut perkara-perkara seperti itu “menyelisihi asal” (khilaf al-ashl)."
+    "مِيزَانٌ (mizanun), “timbangan”, berasal dari akar w-z-n. Namun tidak ada wawu di dalamnya. Menurut wazannya ia semestinya مِوْزَانٌ (miwzanun). Tetapi wawu yang mati sesudah kasrah berubah menjadi ya', huruf yang cocok dengan kasrah. Maka kitab-kitab berkata: mizan asalnya miwzan. Mula-mula disebutkan bentuk yang diminta kaidah, lalu perubahannya, lalu bentuk yang diucapkan orang.",
+    "Bentuk seperti itu dihasilkan dengan perhitungan, bukan didengar. Meskipun begitu ia meninggalkan jejak. Jika sebab perubahannya hilang, huruf yang lama kembali: jamaknya مَوَازِينُ (mawazinu), dengan wawunya. تُكْرِمُ (tukrimu), “engkau memuliakan”, asalnya تُؤَكْرِمُ (tu'akrimu), dengan hamzah dari akrama, “dia telah memuliakan”. Hamzah itu kembali dalam fi'il amar أَكْرِمْ (akrim), “muliakanlah!”, dan seorang penyair bahkan mempertahankannya dalam mudhari'. Asy-Syafiyah menyebut baitnya syadz.",
+    "Dalam nahwu kata ini lebih luas. Di sana asal adalah apa yang diharapkan selama tidak ada sesuatu yang menghalanginya. Asal mubtada' adalah didahulukan. Asal isim adalah mempunyai i'rab, yaitu akhir yang berubah, dan asal fi'il adalah mabni. Apa yang tetap pada asalnya tidak memerlukan penjelasan. Apa yang meninggalkannya memerlukannya. Maka kitab-kitab menjelaskan mengapa fi'il mudhari' mempunyai i'rab: ia menyerupai isim. Dengan kata-kata asy-Syafiyah tentang harakat di antara dua huruf mati: asalnya kasrah, “dan jika ditinggalkan, ada sebabnya”."
+  ],
+  "recognise": [
+    "Jika sebuah kata tampak tidak cocok dengan wazannya, temukan akarnya dan tuliskan wazannya lengkap dengan huruf-huruf asli.",
+    "Lihatlah di mana keduanya berbeda. Kebanyakan pada huruf 'illat, hamzah, atau dua huruf sejenis.",
+    "Carilah kata seakar yang masih menampakkan huruf yang hilang: jamak, isim tashghir, mashdar. بَابٌ (babun), “pintu”, mempunyai isim tashghir بُوَيْبٌ (buwaibun).",
+    "Jika teksnya berbicara tentang urutan, i'rab, atau harakat, bukan tentang huruf-huruf sebuah kata, bacalah asal sebagai “yang berlaku sebagai ketentuan dasar”."
+  ],
+  "kinds": [
+    {
+      "name": "Bentuk sebelum perubahan",
+      "text": "Apa yang diberikan kaidah sebelum sebuah huruf diubah, diidghamkan, atau dibuang."
+    },
+    {
+      "name": "Huruf asli",
+      "text": "Huruf yang tetap ada dalam semua bentuk kata, sebagai lawan huruf tambahan: dh, r, dan b."
+    },
+    {
+      "name": "Asal isytiqaq",
+      "text": "Kata yang darinya kata-kata lain diambil. Menurut ulama Bashrah itu mashdar, menurut ulama Kufah fi'il."
+    },
+    {
+      "name": "Ketentuan dasar",
+      "text": "Apa yang berlaku selama tidak ada sebab untuk meninggalkannya: mubtada' didahulukan."
+    }
   ],
   "examples": [
     {
-      "text": "Asalnya miwzanun, katanya mizanun."
+      "text": "Asalnya miwzan, dan katanya mizan, “timbangan”.",
+      "source": "Marah al-Arwah",
+      "irab": [
+        {
+          "role": "asalnya: akar w-z-n, dengan tambahan mim dan alif; wawu mati sesudah kasrah"
+        },
+        {
+          "role": "kata yang diucapkan orang: wawu telah menjadi ya', agar cocok dengan kasrah"
+        }
+      ]
+    },
+    {
+      "text": "Karena tukrimu, “engkau memuliakan”, asalnya tu'akrimu.",
+      "source": "al-'Izzi",
+      "irab": [
+        {
+          "role": "fa' 'athaf; inna"
+        },
+        {
+          "role": "isim inna, manshub dengan fathah; ia mudhaf"
+        },
+        {
+          "role": "fi'il yang disebut sebagai kata, pada tempat jar"
+        },
+        {
+          "role": "kata lain yang disebut, khabar inna: ia masih mempunyai hamzah akrama"
+        }
+      ]
+    },
+    {
+      "text": "Wahai orang yang berselimut!",
+      "source": "al-Muddatstsir 74:1",
+      "irab": [
+        {
+          "role": "huruf nida'"
+        },
+        {
+          "role": "yang dipanggil (munada), mabni atas dhammah, pada tempat nashab; -ha menarik perhatian"
+        },
+        {
+          "role": "isim yang menyifati ayy, marfu' dengan dhammah; isim fa'il dari iddatstsara, yang asalnya tadatstsara: ta' telah diidghamkan ke dalam dal"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Asal adalah bentuk sebelumnya, i'lal adalah perubahan yang menjauhkan darinya. قَالَ (qala), “dia telah berkata”, asalnya قَوَلَ (qawala). Bahwa wawunya menjadi alif, itulah i'lal."
     }
   ]
 }

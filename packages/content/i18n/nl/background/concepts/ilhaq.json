@@ -2,23 +2,108 @@
   "name": "De aanhechting aan een patroon (ilhaq)",
   "alsoKnownAs": [
     "ilhaq",
+    "al-ilhaq",
     "mulhaq",
     "aanhechting",
-    "aangehechte vorm"
+    "aangehechte vorm",
+    "aangehecht werkwoord",
+    "mulhaq bi-dahraja",
+    "mulhaq bi-l-ruba'i",
+    "quasi-vierletterig werkwoord"
   ],
-  "definition": "Een letter aan een woord toevoegen zodat het met een langer patroon overeenkomt en als dat patroon behandeld wordt: drieletterige werkwoorden die gelijk gemaakt worden aan het vierletterige dahraja.",
+  "definition": "Een letter bij een drieletterige wortel, alleen om hem de vorm van een langer woord te geven: jalbaba, van j-l-b, gaat zoals dahraja.",
+  "facts": {
+    "english": "Geen equivalent",
+    "opposite": "Een toevoeging die een betekenis brengt"
+  },
   "body": [
-    "Jalbaba, “een mantel omdoen”, voegt een tweede ba' toe aan j-l-b; hawqala voegt een waw toe; baytara een ya': elk wordt nu precies vervoegd als dahraja (yujalbibu zoals yudahriju), en heet mulhaq bi-dahraja. De toegevoegde letter geeft geen nieuwe betekenis, en dat onderscheidt de ilhaq van de vermeerderde patronen, waarvan de letters dat wel doen. De 'Izzi en de Marah al-arwah noemen de patronen van de ilhaq na het vierletterige werkwoord."
+    "جَلْبَبَ (jalbaba), “hij kleedde in een jilbab”, heeft de wortel j-l-b. De tweede ba' is toegevoegd. Ze zegt niets nieuws; ze maakt het woord alleen even lang als دَحْرَجَ (dahraja), “hij rolde”. Vanaf dan wordt het woord behandeld zoals dahraja: يُجَلْبِبُ (yujalbibu) zoals يُدَحْرِجُ (yudahriju). Dat is ilhaq, “aanhechting”. Jalbaba is de mulhaq, het aangehechte woord, en dahraja de mulhaq bihi, het woord waaraan het is aangehecht.",
+    "De toets is de masdar. Een aangehecht werkwoord heeft dezelfde als zijn voorbeeld: جَلْبَبَةً (jalbabatan) zoals دَحْرَجَةً (dahrajatan). أَكْرَمَ (akrama), “hij eerde”, heeft ook vier letters, maar zijn masdar is إِكْرَامٌ (ikramun), en zijn hamza heeft een betekenis. Dus is akrama een vermeerderd werkwoord en geen aangehecht.",
+    "De letter die aanhecht, staat in het midden van het woord of aan het eind, nooit aan het begin. In تَجَلْبَبَ (tajalbaba), “hij trok een jilbab aan”, is het weer de tweede ba'. De ta' vooraan heeft een andere taak: ze zegt dat de handeling werd aangenomen, zoals in tadahraja.",
+    "Ook naamwoorden worden aangehecht. قَرْدَدٌ (qardadun), “harde grond”, van q-r-d, is aangehecht aan جَعْفَرٌ (ja'farun). Twee gelijke letters smelten normaal samen, maar hier blijven de twee dals los, omdat het woord die vorm moet houden. مَقْتَلٌ (maqtalun) lijkt alleen op ja'far. Zijn mim heeft een betekenis, een plaats of een tijd, dus is het niet aangehecht."
+  ],
+  "recognise": [
+    "Zoek de wortel. Heeft het woord vier letters en zijn er maar drie van de wortel, dan is er een toegevoegd.",
+    "Vraag wat de toegevoegde letter betekent. Maakt ze het woord alleen langer, denk dan aan ilhaq.",
+    "Maak de masdar. Loopt hij zoals dahraja, dan is het werkwoord eraan aangehecht.",
+    "Weeg het woord. Een herhaalde letter wordt geschreven als de letter die ze herhaalt, elke andere als zichzelf: jalbaba is fa'lala, hawqala is faw'ala."
+  ],
+  "kinds": [
+    {
+      "name": "Een waw na de eerste letter",
+      "text": "“Hij werd oud en krachteloos”, van h-q-l."
+    },
+    {
+      "name": "Een ya' na de eerste letter",
+      "text": "“Hij spleet”, of “hij behandelde dieren”, van b-t-r."
+    },
+    {
+      "name": "Een waw na de tweede letter",
+      "text": "“Hij zei hardop”, van j-h-r."
+    },
+    {
+      "name": "De laatste letter herhaald",
+      "text": "“Hij kleedde in een jilbab”, van j-l-b."
+    },
+    {
+      "name": "Aangehecht aan tadahraja",
+      "text": "Hetzelfde met een ta' vooraan: “hij trok een jilbab aan”."
+    },
+    {
+      "name": "Aangehecht aan ihranjama",
+      "text": "Met een hamza en een nun: “hij stak zijn borst vooruit”, van q-'-s. De tweede sin is wat het aanhecht."
+    }
   ],
   "examples": [
     {
-      "text": "jalbaba, van j-l-b met een tweede ba'."
+      "text": "Zayd deed iemand de jilbab aan.",
+      "source": "de Bina' al-af'al",
+      "irab": [
+        {
+          "role": "wortel j-l-b, patroon fa'lala: de tweede ba' herhaalt de laatste stamletter en hecht het werkwoord aan dahraja; madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "zijn maf'ul bihi, in nasb met de fatha"
+        }
+      ]
     },
     {
-      "text": "hawqala, met een toegevoegde waw."
+      "text": "Zayd werd oud en krachteloos.",
+      "source": "de Bina' al-af'al",
+      "irab": [
+        {
+          "role": "wortel h-q-l, patroon faw'ala: de waw is toegevoegd; madi, mabni op de fatha; het heeft nooit een lijdend voorwerp"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        }
+      ]
     },
     {
-      "text": "baytara, met een toegevoegde ya'."
+      "text": "Zayd spleet de pen.",
+      "source": "de Bina' al-af'al",
+      "irab": [
+        {
+          "role": "wortel b-t-r, patroon fay'ala: de ya' is toegevoegd; madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "zijn maf'ul bihi, in nasb met de fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "De weegschaal schrijft dahraja en jalbaba allebei als fa'lala. Alleen de wortel houdt ze uit elkaar. Dahraja heeft vier stamletters. Jalbaba heeft er drie, en zijn vierde letter herhaalt de derde."
+    },
+    {
+      "text": "In het vermeerderde werkwoord doet de toegevoegde letter iets: de hamza van akrama geeft het werkwoord een lijdend voorwerp, de sin en ta' van istaf'ala betekenen vragen om. Bij de ilhaq dient ze alleen de vorm."
     }
   ]
 }

@@ -1,0 +1,95 @@
+{
+  "name": "Ce à quoi se rattache un groupe de mots (muta'allaq)",
+  "transliteration": "al-muta'allaq",
+  "alsoKnownAs": [
+    "mutaalliq",
+    "muta'alliq",
+    "muta'allaq",
+    "mutaallaq",
+    "ta'alluq",
+    "shibh al-jumla",
+    "shibh jumla",
+    "jar wa majrur",
+    "zarf mustaqarr",
+    "zarf laghw",
+    "groupe prépositionnel en arabe",
+    "rattachement du complément"
+  ],
+  "definition": "Le verbe, ou un mot semblable, dont dépend un groupe ou un adverbe : « j'écris » dans « j'écris au calame » ; non dit dans « Zayd est dans la maison ».",
+  "facts": {
+    "english": "Ce dont dépend un groupe prépositionnel",
+    "asks": "Que se passe-t-il avec, dans ou vers cela ?",
+    "plural": "مُتَعَلَّقَاتٌ (muta'allaqât)"
+  },
+  "body": [
+    "Une particule du jarr fait passer un acte à un nom. Dans كَتَبْتُ بِالْقَلَمِ (katabtu bi-l-qalami), « j'ai écrit avec le calame », le groupe « avec le calame » appartient à l'acte d'écrire. Les livres disent qu'il se rattache à katabtu, et katabtu est son muta'allaq. Le rattachement lui-même s'appelle ta'alluq. Un adverbe de temps ou de lieu dépend d'un verbe de la même manière : جَلَسْتُ عِنْدَكَ (jalastu 'indaka), « je me suis assis chez toi ».",
+    "Ce dont dépend un groupe est un verbe, un mot qui agit comme un verbe, tel qu'un participe ou un nom verbal, ou un mot dans lequel on sent le sens d'un verbe. Dans أَنَا خَارِجٌ مِنَ الْبَلَدِ (anâ khârijun mina al-baladi), « je sors de la ville », c'est le participe khârijun, « sortant ».",
+    "Dans زَيْدٌ فِي الدَّارِ (Zaydun fî al-dâri), « Zayd est dans la maison », il n'y a pas de mot de ce genre. On en sous-entend donc un qui ne dit rien de plus que « se trouve là ». La plupart des grammairiens, les Basriens, fournissent un verbe, istaqarra, « il est établi » ; le khabar est alors une phrase. D'autres fournissent un nom, mustaqirrun, « établi » ; c'est alors un seul mot. Ibn Mâlik laisse les deux ouverts. Ce mot est toujours omis quand le groupe est le khabar, ou quand il suit « celui qui ». Un groupe prépositionnel et un adverbe sont appelés ensemble « ce qui ressemble à une phrase » (shibh al-jumla).",
+    "Quelques particules du jarr ne se rattachent à rien : la particule ajoutée, comme dans كَفَى بِاللَّهِ (kafâ bi-llâhi), « Dieu suffit » ; rubba, « plus d'un » ; et lawlâ, la'alla, hâshâ, khalâ et 'adâ là où elles mettent un nom au jarr."
+  ],
+  "recognise": [
+    "Prenez ensemble la particule et son nom, comme un seul morceau.",
+    "Posez la question à laquelle ce morceau répond : avec quoi ? où ? d'où ? Le mot qui fait naître la question est son muta'allaq.",
+    "Essayez chaque verbe, participe et nom verbal à proximité. Celui avec lequel le groupe a un sens est le bon, même si le groupe se tient avant lui.",
+    "Si aucun ne convient et que le groupe est lui-même la nouvelle, ajoutez « est » ou « est établi »."
+  ],
+  "kinds": [
+    {
+      "name": "L'adverbe vide (zarf laghw)",
+      "text": "« Adverbe » désigne ici aussi le groupe prépositionnel. Ce dont il dépend est dit, comme ici « je suis passé », ou bien c'est un acte particulier que l'on sous-entend."
+    },
+    {
+      "name": "L'adverbe établi (zarf mustaqarr)",
+      "text": "Ce dont il dépend est un « est » général, omis et contenu dans le groupe."
+    }
+  ],
+  "examples": [
+    {
+      "text": "J'ai écrit avec le calame.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; -tu est son agent"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés à katabtu"
+        }
+      ]
+    },
+    {
+      "text": "Je sors de la ville.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), un pronom en position de raf'"
+        },
+        {
+          "role": "son prédicat (khabar), un participe, au raf' par la damma"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés au participe khârijun"
+        }
+      ]
+    },
+    {
+      "text": "Louange à Dieu.",
+      "source": "al-Fâtiha 1:2",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "le lâm du jarr et le nom de Dieu, au jarr par la kasra ; rattachés à un « est établi » non dit, qui est le prédicat (khabar)"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dans une analyse rapide, on dit que « dans la maison » est le khabar. Plus exactement, le khabar est le mot dont il dépend, « est établi », et le groupe en tient lieu."
+    },
+    {
+      "text": "Dans ضَرَبْتُ زَيْدًا (darabtu Zaydan), « j'ai frappé Zayd », l'acte atteint Zayd par lui-même : il est le complément d'objet, au nasb. Dans مَرَرْتُ بِزَيْدٍ (marartu bi-Zaydin), « je suis passé près de Zayd », le bâ' doit le lui apporter. Il est au jarr, et n'est complément d'objet que par sa position."
+    }
+  ]
+}

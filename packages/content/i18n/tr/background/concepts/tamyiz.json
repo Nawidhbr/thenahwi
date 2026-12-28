@@ -2,20 +2,109 @@
   "name": "Temyiz",
   "alsoKnownAs": [
     "temyiz",
+    "temyiz nedir",
+    "arapça temyiz",
+    "temyîz",
     "mümeyyez",
-    "temyiz mansubu"
+    "mümeyyiz",
+    "temyiz mansubu",
+    "nisbet temyizi",
+    "müfred temyizi",
+    "tamyiz"
   ],
-  "definition": "Bir şeyde veya bir miktarda kapalı olanı açıklayan mansub nekre isim.",
+  "definition": "Neyin veya ne bakımdan olduğunu bildiren mansub nekre isim: “yirmi dirhem”, “Zeyd'in gönlü hoş oldu”.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "state": "Nasb; bazı sayılardan sonra cerr",
+    "asks": "Ne? Ne bakımdan?"
+  },
   "body": [
-    "Tasabbebe Zeydün arakan: Zeyd damladı; neyle? Terle. İşteraytü işrine gulamen: yirmi; ne? Köle. Hal bir durumu açıklarken temyiz bir şeyi açıklar.",
-    "Acurrumiyye: daima nekredir ve ancak cümle tamamlandıktan sonra gelir."
+    "عِنْدِي عِشْرُونَ دِرْهَمًا (indi işrune dirhemen), “yirmi dirhemim var”, cümlesinde “yirmi” kelimesi tek başına kapalıdır: yirmi ne? Dirhemen buna cevap verir. Bu kelime temyizdir: kendisinden önceki kelimenin kapalılığını giderir.",
+    "Kapalılık cümlenin bütününde de olabilir. طَابَ زَيْدٌ نَفْسًا (tabe Zeydün nefsen), “Zeyd'in gönlü hoş oldu”, cümlesinde her kelime açıktır, ama insan sorar: ne bakımdan hoş oldu? Bunu nefsen, “gönülce”, bildirir. Böyle bir temyiz çoğu zaman ma'nada faildir; çünkü hoş olan Zeyd'in gönlüdür.",
+    "İki şartı vardır: daima nekredir ve zaten tamam olan bir cümleden sonra gelir. Kural olarak camid bir isimdir, yani bir şeyin adıdır. Sıfat da geldiği olur: لِلَّهِ دَرُّهُ فَارِسًا (lillahi derruhü farisen), “ne mükemmel bir süvaridir o!”.",
+    "Bir sayıdan veya ölçüden sonra temyizde amel eden, o kelimenin kendisidir; cümlede ise fiildir. Temyiz, kendisinde amel eden bir ismin önüne geçmez. Nahivcilerin çoğu fiil için de aynı şeyi söyler; ama Kisai, Mazini ve Müberred orada buna cevaz verir."
+  ],
+  "recognise": [
+    "Bir sayıdan, bir ölçüden veya zaten tamam olan bir cümleden sonra mansub nekre bir isim arayın.",
+    "“Ne?” veya “ne bakımdan?” diye sorun. Kelime buna cevap veriyorsa temyizdir.",
+    "Bir ölçüden sonra onun önünde “-den” ma'nasını deneyin: “yağdan bir rıtl”. İbn Malik, temyizin مِنْ (min), “-den”, ma'nasını taşıdığını söyler.",
+    "Bir şeyin adı olup olmadığına bakın. “Binmiş olarak” gibi birini vasfeden bir kelime çoğunlukla haldir."
+  ],
+  "kinds": [
+    {
+      "name": "Sayıdan sonra",
+      "text": "On birden doksan dokuza kadar sayılan şey müfred ve mansub bir isimdir. Üçten ona kadar olanlardan sonra mecrur bir cem', yüzden ve binden sonra mecrur bir müfreddir."
+    },
+    {
+      "name": "Ölçüden sonra",
+      "text": "Bir tartı, ölçek veya uzunluk ne kadar olduğunu, temyiz de neyin olduğunu bildirir: “bir rıtl yağ”."
+    },
+    {
+      "name": "Nisbet temyizi",
+      "text": "Bir cümlede veya bir karşılaştırmada söylenen şeyi açıklar: “Zeyd babaca senden daha şereflidir”."
+    },
+    {
+      "name": "Soru kem'inden sonra",
+      "text": "“Kaç?” müfred ve mansub bir isim alır. “Nice …!” ma'nasındaki kem ise cerr ister."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd'den ter damladı."
+      "text": "Zeyd'den ter boşandı.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "nisbet temyizi, fetha ile mansub; ma'nası “Zeyd'in teri boşandı”dır"
+        }
+      ]
     },
     {
-      "text": "Yirmi köle satın aldım (Acurrumiyye)."
+      "text": "Yirmi köle satın aldım.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir, mahallen merfu"
+        },
+        {
+          "role": "mef'ulün bih, ya ile mansub"
+        },
+        {
+          "role": "sayının temyizi, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Baş, ak saçla tutuştu.",
+      "source": "Meryem 19/4",
+      "irab": [
+        {
+          "role": "vav atf harfi; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "temyiz, fetha ile mansub; failden çevrilmiştir (muhavvel): “başın ak saçı tutuştu”"
+        }
+      ]
+    },
+    {
+      "text": "Malca senden daha çoğum: bir karşılaştırmadan sonra temyiz.",
+      "source": "Kehf 18/34"
+    }
+  ],
+  "compare": [
+    {
+      "text": "İkisi de tam bir cümleden sonra gelen mansub nekre isimlerdir. Hal “nasıl?” sorusuna cevap verir: جَاءَ زَيْدٌ رَاكِبًا (ca'e Zeydün rakiben), “Zeyd binmiş olarak geldi”. Temyiz “ne bakımdan?” sorusuna cevap verir: طَابَ زَيْدٌ نَفْسًا (tabe Zeydün nefsen), “Zeyd'in gönlü hoş oldu”."
+    },
+    {
+      "text": "“Bir rıtl yağ” iki yolla da söylenebilir. رِطْلٌ زَيْتًا (ritlün zeyten) sözünde tenvin kalır ve zeyt mansub bir temyizdir. رِطْلُ زَيْتٍ (ritlü zeytin) sözünde tenvin gitmiştir ve zeyt mecrur bir muzafun ileyhtir."
     }
   ]
 }

@@ -2,23 +2,97 @@
   "name": "Het veronderstellen van wat begrepen wordt (taqdir)",
   "alsoKnownAs": [
     "taqdir",
+    "taqdeer",
     "muqaddar",
     "muqaddara",
-    "i'rab taqdiri",
-    "veronderstelde i'rab",
-    "verondersteld"
+    "taqdiruhu",
+    "verondersteld",
+    "veronderstelde vorm",
+    "onderliggende vorm Arabisch",
+    "weggelaten woord Arabisch"
   ],
-  "definition": "Een woord, een klinker of een regeerder veronderstellen die niet uitgesproken wordt maar nodig is om de i'rab te verklaren: de klinker die “verondersteld” wordt op een woord dat op alif eindigt, de verborgen fa'il van een werkwoord, de regeerder van een bijwoordelijke woordgroep.",
+  "definition": "Veronderstellen wat niet gezegd wordt maar wel nodig is: de klinker die al-fata niet kan dragen, de “jij” in idrib, “sla!”, of een weggelaten woord.",
+  "facts": {
+    "english": "Geen vast woord; veronderstelling, onderliggende vorm",
+    "asks": "Wat is hier bedoeld maar niet gezegd?",
+    "opposite": "lafz, wat gezegd wordt"
+  },
   "body": [
-    "De taqdir werkt op twee niveaus. Aan het eind van een woord geeft hij de veronderstelde i'rab (i'rab taqdiri): in ja'a al-fata kan de damma niet op de laatste alif worden uitgesproken en heet hij muqaddara. In de zin vult hij aan wat begrepen wordt: in zaydun fi al-dari hangt de woordgroep fi al-dari aan een onuitgesproken woord zoals “bevindt zich” (ka'inun of istaqarra), en een werkwoord heeft een verborgen voornaamwoord als fa'il wanneer er geen is uitgedrukt.",
-    "De commentaren staan er vol van (“zijn taqdir is…”, “in de taqdir van…”), en het overmatige gebruik ervan was een van de verwijten van Ibn Mada' aan de grammatici."
+    "Met taqdir noemt de grammaticus wat een zin bevat zonder het te zeggen. Het begint aan het eind van het woord. In جَاءَ الْفَتَى (ja'a al-fata), “de jongeman kwam”, zou de fa'il op een damma moeten eindigen, maar een alif kan er geen dragen. Dus is de damma er door taqdir: ze is verondersteld (muqaddar).",
+    "Het gaat verder in de zin. Een werkwoord heeft een fa'il nodig, en in idrib, “sla!”, is er geen te horen, dus wordt “jij” verondersteld. In زَيْدٌ فِي الدَّارِ (Zaydun fi al-dari), “Zayd is in het huis”, moet de woordgroep aan iets verbonden zijn. De meeste grammatici, de Basrische, vullen een werkwoord aan, istaqarra, “bevindt zich”. De Kufiërs vullen een deelwoord aan, “zich bevindend”.",
+    "Je mag een woord alleen weglaten wanneer iets ernaar verwijst: een ander woord, of de situatie. Tegen iemand die aankomt zeg je خَيْرَ مَقْدَمٍ (khayra maqdamin), “de beste van de aankomsten”. Het naamwoord staat in nasb zonder dat er een regeerder te zien is, en de situatie laat zien welke bedoeld is: “je bent aangekomen”.",
+    "In de commentaren betekent het woord “zijn onderliggende vorm is”. De schrijver haalt een woordgroep aan, zegt taqdiruhu, en geeft haar voluit. De volledige vorm verklaart de uitgang of de betekenis. Het is geen betere manier om de zin te zeggen."
+  ],
+  "recognise": [
+    "Er ontbreekt iets waar de regel om vraagt: een fa'il, een regeerder, een klinker, iets waar een woordgroep van afhangt.",
+    "Vraag wat de luisteraar begrijpt zonder dat het hem gezegd wordt. Dat is wat aangevuld wordt.",
+    "Zoek in een commentaar naar taqdiruhu, naar muqaddar, of naar ay, “dat wil zeggen”, voor een langere versie van dezelfde woordgroep."
+  ],
+  "kinds": [
+    {
+      "name": "Een klinker",
+      "text": "Op een laatste letter die hem niet kan dragen, of voor wie hij te zwaar is: “de jongeman kwam”."
+    },
+    {
+      "name": "Een voornaamwoord",
+      "text": "De verborgen fa'il van een werkwoord: “sla!” bevat “jij”."
+    },
+    {
+      "name": "Een partikel",
+      "text": "Een onuitgesproken an, “dat”, zet het werkwoord in nasb na de li- van het doel: “Zayd stond op om te gaan”."
+    },
+    {
+      "name": "Waaraan een woordgroep verbonden is",
+      "text": "“Bevindt zich”, voor een woordgroep die als khabar dient."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Hadhf is het weglaten: de spreker laat een woord weg. Taqdir is het antwoord daarop: de grammaticus zegt welk woord het was. In “Vraag de stad” is de hadhf het ontbrekende woord “mensen”; de taqdir is het terugzetten ervan."
+    },
+    {
+      "text": "Taqdir vult een klinker aan die op het woord hoort. Mahall vult niets aan: het zegt alleen welke toestand een ander woord op deze plaats zou hebben."
+    }
   ],
   "examples": [
     {
-      "text": "De jongeman kwam: al-fata is in raf' door een veronderstelde damma (muqaddara) op de alif."
+      "text": "De jongeman kwam.",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met een veronderstelde damma op de alif"
+        }
+      ]
     },
     {
-      "text": "Zayd is in het huis: de khabar is de woordgroep fi al-dari, verbonden met een begrepen woord (“bevindt zich”)."
+      "text": "Zayd is in het huis.",
+      "source": "de Hidaya",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma"
+        },
+        {
+          "role": "partikel van de jarr en zijn naamwoord, in jarr met de kasra; verbonden aan een verondersteld “bevindt zich”, en zo de khabar"
+        }
+      ]
+    },
+    {
+      "text": "“Vraag de stad”: dat wil zeggen, de mensen van de stad.",
+      "source": "Yusuf 12:82",
+      "irab": [
+        {
+          "role": "de waw verbindt; gebiedende wijs, mabni op de sukun: de kasra verbindt hem alleen met het volgende woord. Zijn fa'il is verborgen: “jij”"
+        },
+        {
+          "role": "voorwerp in de bewoording, in nasb met de fatha; “mensen van” is ervoor verondersteld, en de nasb daarvan is op dit woord overgegaan"
+        }
+      ]
+    },
+    {
+      "text": "“De knecht van Zayd: de onderliggende vorm is ‘een knecht die van Zayd is’.” Zo gebruiken de boeken het woord: de li- verklaart waarom Zayd in jarr staat.",
+      "source": "de Hidaya"
     }
   ]
 }

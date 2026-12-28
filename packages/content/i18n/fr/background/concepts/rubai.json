@@ -3,22 +3,122 @@
   "transliteration": "al-rubâ'î",
   "alsoKnownAs": [
     "rubai",
+    "ruba'i",
     "rubâ'î",
-    "quadrilitère"
+    "roubai",
+    "quadrilitère",
+    "verbe quadrilitère",
+    "verbe à quatre lettres arabe",
+    "racine quadrilitère",
+    "dahraja",
+    "ruba'i mujarrad"
   ],
-  "definition": "Un verbe à quatre lettres radicales, comme dahraja, « il a roulé » ; nu sur le schème fa'lala, avec ses propres schèmes augmentés.",
+  "definition": "Un verbe à quatre lettres radicales, comme dahraja, « il a fait rouler ». Nu, il a un seul schème, fa'lala ; avec des lettres ajoutées, il en a trois.",
+  "facts": {
+    "english": "Verbe quadrilitère",
+    "opposite": "Al-thulâthî, le verbe de trois lettres"
+  },
   "body": [
-    "Le rubâ'î nu a un seul schème, fa'lala (dahraja, yudahriju) ; ses formes augmentées sont tafa'lala (tadahraja, d'acceptation de l'effet), if'anlala et if'alalla (iqsha'arra, « frissonner »). Certains verbes trilitères sont construits pour lui correspondre par une lettre ajoutée : ce sont les verbes mulhaq."
+    "Dans دَحْرَجَ زَيْدٌ الْحَجَرَ (dahraja Zaydun al-hajara), « Zayd a fait rouler la pierre », le verbe a quatre lettres, d, h, r et j, et aucune n'a été ajoutée. C'est ce qui en fait un rubâ'î, « de quatre ». Sur la balance du sarf, la quatrième lettre s'écrit comme un second lâm : fa'lala.",
+    "Le verbe nu n'a que ce schème. Quatre voyelles de suite seraient trop lourdes ; la deuxième lettre est donc quiescente (elle a un sukûn) et les autres ont une fatha. Le présent prend une damma sur son préfixe : يُدَحْرِجُ (yudahriju). Il y a deux noms verbaux, دَحْرَجَةٌ (dahrajatun) et دِحْرَاجٌ (dihrâjun), « le fait de rouler ». Tout verbe quadrilitère a le premier. Le second s'emploie là où on l'a entendu.",
+    "Le verbe nu peut avoir un complément d'objet ou non. Ses schèmes augmentés n'en ont jamais. Il y en a trois, et la liste ci-dessous les montre.",
+    "Une sorte particulière dit deux fois deux lettres : زَلْزَلَ (zalzala), « il a secoué », وَسْوَسَ (waswasa), « il a chuchoté ». Pour Ibn al-Hâjib, toutes quatre sont des lettres radicales. Les Koufiens tiraient zalzala de زَلَّ (zalla), parce que les sens s'accordent. Prenez garde au mot rubâ'î lui-même. Dans certains passages, il compte les lettres du passé et non celles de la racine. Alors même أَكْرَمَ (akrama), « il a honoré », est « de quatre lettres »."
+  ],
+  "recognise": [
+    "Allez au passé, « il ». Quatre lettres qui sonnent a, silence, a, a : da-h-ra-ja.",
+    "Voyez si l'on peut ôter une lettre. Dans akrama, on peut ôter la hamza : il reste karuma. Dans حَوْقَلَ (hawqala), « il a vieilli et perdu ses forces », le wâw a été ajouté à h-q-l. Aucun des deux n'est un verbe quadrilitère.",
+    "Les deux mêmes lettres deux fois, comme dans waswasa : prenez les quatre pour la racine, car sans elles il ne reste pas de sens.",
+    "Si ta- se tient en tête, ou une hamza avec un nûn ou une fin redoublée, comptez ce qui reste. Quatre lettres radicales : c'est l'un des schèmes augmentés."
+  ],
+  "kinds": [
+    {
+      "name": "Nu",
+      "text": "« Il a fait rouler ». Son nom verbal est dahraja, sur fa'lala."
+    },
+    {
+      "name": "Avec un tâ' en tête",
+      "text": "« Il a roulé ». Il répond au verbe nu : je l'ai fait rouler, et il a roulé."
+    },
+    {
+      "name": "Avec une hamza et un nûn",
+      "text": "« Ils se sont rassemblés en foule »."
+    },
+    {
+      "name": "Avec une hamza et la dernière lettre redoublée",
+      "text": "« Il a frissonné ». Un fort degré, comme dans la forme IX du verbe de trois lettres."
+    }
+  ],
+  "compare": [
+    {
+      "text": "جَلْبَبَ (jalbaba), « il a revêtu d'un jilbâb », sonne tout comme dahraja. Mais sa racine a trois lettres, j-l-b, et le second bâ' répète la dernière d'entre elles. Dans dahraja, les quatre lettres sont toutes de la racine. L'un est rattaché au verbe quadrilitère, l'autre est un verbe quadrilitère."
+    }
   ],
   "examples": [
     {
-      "text": "dahraja, yudahriju : le verbe quadrilitère nu."
+      "text": "Il a fait rouler, il fait rouler.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "racine d-h-r-j, schème fa'lala : nu, quatre lettres radicales"
+        },
+        {
+          "role": "son mudâri', yufa'lilu : une damma sur le préfixe, une kasra avant la dernière lettre"
+        }
+      ]
     },
     {
-      "text": "tadahraja : augmenté, d'acceptation de l'effet."
+      "text": "J'ai fait rouler la pierre, et la pierre a roulé.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "le verbe nu ; au passé, fixé sur le sukûn ; le tâ' est son agent"
+        },
+        {
+          "role": "son complément d'objet, au nasb par la fatha"
+        },
+        {
+          "role": "le fâ' coordonne ; la même racine avec un tâ' ajouté, tafa'lala ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "démonstratif, son agent, en position de raf'"
+        },
+        {
+          "role": "le nom que l'on montre ; il suit dhâlika et est au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "iqsha'arra : augmenté de deux lettres."
+      "text": "La peau de l'homme a frissonné.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "racine q-sh-'-r, schème if'alalla : une hamza en tête et la dernière lettre redoublée ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent, au raf' par la damma ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        }
+      ]
+    },
+    {
+      "text": "Quand la terre sera secouée de sa secousse.",
+      "source": "al-Zalzala 99:1",
+      "irab": [
+        {
+          "role": "« quand », nom de temps pour le futur, mudâf à la phrase qui le suit"
+        },
+        {
+          "role": "racine z-l-z-l ; verbe au passé, au passif, fu'lila ; le tâ' marque le féminin, et sa kasra ne fait que le lier au mot suivant"
+        },
+        {
+          "role": "substitut de l'agent, au raf' par la damma"
+        },
+        {
+          "role": "nom verbal sur fi'lâl ; complément absolu, au nasb par la fatha ; -hâ est mudâf ilayhi"
+        }
+      ]
     }
   ]
 }

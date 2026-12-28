@@ -3,16 +3,99 @@
   "alsoKnownAs": [
     "asl",
     "asıl",
+    "aslı",
     "asli şekil",
-    "hilaf-ı asl"
+    "usul",
+    "asli harf",
+    "hilaf-ı asl",
+    "asl ve fer'",
+    "kelimenin aslı"
   ],
-  "definition": "Bir kelimenin i'lal, ibdal ve idğam değişikliklerinden önce kurala göre alacağı şekil; ayrıca nahivde genel olarak, başka durumların ondan ayrıldığı esas.",
+  "definition": "Bir kelimenin, harfleri değişmeden önce kurala göre alacağı şekil: mizan, “terazi”nin aslı mivzan'dır. Geniş ma'nada, sebepsiz terk edilmeyen esas.",
+  "facts": {
+    "english": "Karşılığı yok (kelimenin ilk biçimi; temel kural)",
+    "plural": "أُصُولٌ (usul)",
+    "opposite": "Fer', “dal”: türetilmiş olan"
+  },
   "body": [
-    "Sarf bir şekli aslıyla açıklar: mizan ‘aslında’ mivzandır, medde de mededdir. Asıl, nahivcilerin yeniden kurduğu nazari bir şekildir; Arapların onu söylediği düşünülmez. Nahivde kelimenin daha geniş bir kullanımı vardır: ‘ismin aslı mu'reb olmaktır’, ‘mübtedanın aslı önce gelmektir’; öyle ki ondan ayrılan bir sebebe muhtaçtır; şerhler bu gibi durumlar için ‘asla aykırı’ (hilaf-ı asl) der."
+    "مِيزَانٌ (mizanün), “terazi”, v-z-n kökünden gelir. Ama içinde vav yoktur. Veznine göre مِوْزَانٌ (mivzanün) olurdu. Fakat kesreden sonraki sakin vav, kesreye uygun harf olan ya'ya döner. Bu yüzden kitaplar mizan'ın aslı mivzan'dır der. Önce kuralın istediği şekli, sonra değişikliği, sonra da insanların söylediği şekli verirler.",
+    "Böyle bir şekil işitilmez, hesapla bulunur. Yine de iz bırakır. Değişikliğin sebebi kalkınca eski harf geri gelir: cem'i, vavıyla مَوَازِينُ (mevazinü)'dür. تُكْرِمُ (tükrimü), “ikram edersin” fiilinin aslı, ekrame, “ikram etti”nin hemzesiyle تُؤَكْرِمُ (tü'ekrimü)'dür. O hemze أَكْرِمْ (ekrim), “ikram et!” emrinde geri gelmiştir; bir şair onu muzaride bile korumuştur. Şafiye onun beytine şaz der.",
+    "Nahivde bu kelime daha ileri gider. Orada asıl, karşısında duran bir şey olmadıkça beklenendir. Mübtedanın aslı önce gelmektir. İsmin aslı i'rablı, yani sonu değişen olmak, fiilinki ise mebni olmaktır. Aslında kalan açıklama istemez. Ondan ayrılan ister. Bu yüzden kitaplar fiil-i muzarinin neden i'rabı olduğunu açıklar: isme benzer. Şafiye'nin iki sakin harf arasındaki hareke hakkındaki sözüyle: asıl olan kesredir, “ondan ayrılınırsa bir sebebi vardır”."
+  ],
+  "recognise": [
+    "Bir kelime veznine uymuyor gibi görünüyorsa kökünü bulun ve vezni kök harfleriyle yazın.",
+    "İkisinin nerede ayrıldığına bakın. Bu çoğunlukla bir illet harfinde, bir hemzede veya iki aynı harfte olur.",
+    "Kaybolan harfi gösteren bir akraba arayın: bir cem', bir ism-i tasgir, bir masdar. بَابٌ (babün), “kapı” kelimesinin ism-i tasgiri بُوَيْبٌ (büveybün)'dür.",
+    "Metin bir kelimenin harflerinden değil de bir sıradan, bir i'rabdan veya bir harekeden söz ediyorsa aslı “bir sebep yokken geçerli olan” diye okuyun."
+  ],
+  "kinds": [
+    {
+      "name": "Değişiklikten önceki şekil",
+      "text": "Bir harf değişmeden, idğam edilmeden veya düşmeden önce kuralın verdiği."
+    },
+    {
+      "name": "Kök harfi",
+      "text": "Eklenen harfin karşısında, kelimenin bütün sigalarında kalan harf: dad, ra ve be."
+    },
+    {
+      "name": "İştikakın kaynağı",
+      "text": "Ötekilerin kendisinden alındığı kelime. Basralılara göre bu masdar, Kufelilere göre fiildir."
+    },
+    {
+      "name": "Esas olan",
+      "text": "Terk etmek için bir sebep olmadıkça geçerli olan: mübteda önce gelir."
+    }
   ],
   "examples": [
     {
-      "text": "Asıl mivzan ve kelime mizan."
+      "text": "Asıl mivzan ve mizan, “terazi” kelimesi.",
+      "source": "Merahu'l-ervah",
+      "irab": [
+        {
+          "role": "asıldır: kökü v-z-n, bir mim ve bir elif eklenmiştir; vav kesreden sonra sakindir"
+        },
+        {
+          "role": "söylenen kelimedir: vav kesreye uysun diye ya olmuştur"
+        }
+      ]
+    },
+    {
+      "text": "Çünkü tükrimü, “ikram edersin” fiilinin aslı tü'ekrimü'dür.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "fe atf harfidir; inne"
+        },
+        {
+          "role": "inne'nin ismidir, fetha ile mansub; muzaftır"
+        },
+        {
+          "role": "kelime olarak anılan bir fiil, mahallen mecrur"
+        },
+        {
+          "role": "anılan başka bir kelime, inne'nin haberidir: ekrame'nin hemzesi yine ondadır"
+        }
+      ]
+    },
+    {
+      "text": "Ey örtüsüne bürünen!",
+      "source": "Müddessir 74/1",
+      "irab": [
+        {
+          "role": "nida harfi"
+        },
+        {
+          "role": "münada, zamme üzere mebni, mahallen mansub; -ha dikkat çeker (tenbih harfi)"
+        },
+        {
+          "role": "eyy'i niteleyen isim, zamme ile merfu; aslı tedessera olan iddessera'nın ism-i failidir: te dal'e idğam edilmiştir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Asıl önceki şekildir, i'lal ise ondan uzaklaştıran bir değişikliktir. قَالَ (kale), “dedi”nin aslı قَوَلَ (kavele)'dir. Vavının elif olması i'laldir."
     }
   ]
 }

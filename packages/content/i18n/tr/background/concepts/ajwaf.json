@@ -3,22 +3,100 @@
   "alsoKnownAs": [
     "ecvef",
     "ecvef fiil",
+    "ecvef-i vavi",
+    "ecvef-i yai",
+    "mu'tellü'l-ayn",
+    "zü's-selase",
     "orta harfi illetli fiil",
-    "ajwaf"
+    "kale yekulü",
+    "ecvef fiiller"
   ],
-  "definition": "Orta kök harfi vav veya ya olan fiil; kale (k-v-l) ve ba'a (b-y-') gibi. ‘Ecvef’ (içi boş) denir, çünkü ortası sahih bir harften boştur.",
+  "definition": "Orta kök harfi vav veya ya olan fiil; k-v-l'den kale, “dedi” ve b-y-'den ba'a, “sattı” gibi.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "opposite": "الصَّحِيحُ (es-sahih), sahih"
+  },
   "body": [
-    "Mazide illetli orta harf elife döner (kale, ba'a); muzaride uzun bir sesli olarak görünür (yakulü, yebi'u); emirde ve meczumda son harf sakin olunca düşer (kul). İsm-i fail onun yerine bir hemze koyar (kail). Kitaplar ona zu's-selase, ‘üç harfli’ de der, çünkü mazisinin mütekellim sigası üç harflidir (kultü)."
+    "قَالَ (kale), “dedi”nin orta kök harfi vavdır: k-v-l. بَاعَ (ba'a), “sattı”nınki ya'dır: b-y-'. Ecvef “içi boş” demektir: Merahu'l-ervah'ın açıkladığı gibi fiilin içi sahih bir harften boştur. Mazide iki harf de elif olmuştur, çünkü fethadan sonra harekeliydi: kale'nin aslı قَوَلَ (kavele)'dir.",
+    "Muzaride illet harfinin harekesi kendinden önceki sakin (harekesiz) harfe geçer ve uzun bir ses kalır: yakvulü'den يَقُولُ (yakulü), yebyi'u'dan يَبِيعُ (yebi'u). Yahvefü'den gelen يَخَافُ (yahafü), “korkar” sigasında ise vav bundan sonra bir de elif olur.",
+    "Son harf sakin olunca iki sakin harf karşılaşırdı, bu yüzden illet harfi düşer: قُلْتُ (kultü), “dedim”, بِعْتُ (bi'tü), “sattım”, قُلْ (kul), “de!”. Birinci harf ondan bir iz taşır: vav için zamme, ya için kesre. خِفْتُ (hıftü), “korktum”, harfi vav olmasına rağmen kesrelidir, çünkü aslı havife'dir. Son harf harekeli olunca uzun ses geri gelir: iki kişiye قُولَا (kula), “deyin!”.",
+    "İsm-i failde illet harfinin yerinde hemze vardır: قَائِلٌ (kailün), “diyen”. İsm-i mef'ul bir harf kaybetmiştir: makvul'dan مَقُولٌ (makulün), “söylenen”. Sibeveyh eklenen vavın, Ahfeş kök harfinin düştüğünü söyler."
+  ],
+  "recognise": [
+    "Ortasında elif bulunan üç harfli bir mazi arayın: kale, ba'a, hafe, “korktu”.",
+    "Muzariye bakın: uzun u vavı, uzun i ya'yı gösterir. Yahafü'de olduğu gibi uzun a varsa masdara sorun: havf, “korku”da vav vardır.",
+    "“Ben” için -tü ekleyin: ortası kaybolur ve üç harf kalır, kultü. Kitaplar bu yüzden ona zü's-selase, “üç sahibi” de der."
+  ],
+  "kinds": [
+    {
+      "name": "Vav ile (ecvef-i vavi)",
+      "text": "Muzaride uzun u, -tü'den önce zamme: kultü."
+    },
+    {
+      "name": "Ya ile (ecvef-i yai)",
+      "text": "Muzaride uzun i, -tü'den önce kesre: bi'tü."
+    },
+    {
+      "name": "Aslında kesre bulunan",
+      "text": "Fe'ile yef'alü vezninde: harfi hangisi olursa olsun muzaride uzun a, -tü'den önce kesre."
+    }
   ],
   "examples": [
     {
-      "text": "kale, yakulü, kul: k-v-l kökünden."
+      "text": "kale yakulü, “demek”, k-v-l'den.",
+      "source": "Maksud",
+      "irab": [
+        {
+          "role": "mazi, fe'ale vezninde kavele'den: vav fethadan sonra harekeliydi ve elif oldu"
+        },
+        {
+          "role": "fiil-i muzari, yef'ulü vezninde yakvulü'den: zamme geriye, kaf'a geçti, vav artık uzun bir u'dur"
+        }
+      ]
     },
     {
-      "text": "ba'a, yebi'u: b-y-' kökünden."
+      "text": "ba'a yebi'u, “satmak”, b-y-'den.",
+      "source": "Merahu'l-ervah",
+      "irab": [
+        {
+          "role": "mazi, fe'ale vezninde beye'a'dan: ya elif oldu"
+        },
+        {
+          "role": "fiil-i muzari, yef'ilü vezninde yebyi'u'dan: kesre geriye, be'ye geçti"
+        }
+      ]
     },
     {
-      "text": "kail, ism-i fail: vavın yerinde hemze."
+      "text": "kail, “diyen”, ism-i fail.",
+      "source": "Maksud",
+      "irab": [
+        {
+          "role": "kökü k-v-l, vezni fa'il, kavil'den: veznin elifi vavdan dönen elifle karşılaştı ve ikincisi hemze oldu"
+        }
+      ]
+    },
+    {
+      "text": "De ki: O Allah birdir.",
+      "source": "İhlas 112/1",
+      "irab": [
+        {
+          "role": "emir, ukvul'dan: zamme kaf'a geçti, vav sakin lamdan önce düştü, hemzeye de artık gerek kalmadı; faili müstetirdir: “sen”"
+        },
+        {
+          "role": "şe'n zamiri, “mesele şudur ki”; mübtedadır, mahallen merfu"
+        },
+        {
+          "role": "onu açıklayan cümlenin mübtedasıdır, zamme ile merfu"
+        },
+        {
+          "role": "onun haberidir, zamme ile merfu; bu cümle hüve'nin haberidir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Ecvefin ortası, nakısın sonu illetlidir. Kale'de de رَمَى (rama), “attı”da da mazide elif vardır, ama kale'de ardından bir harf gelir. -tü'den önce ecvef illet harfini kaybeder, kultü; nakıs ise onu gösterir, رَمَيْتُ (rameytü), “attım”."
     }
   ]
 }

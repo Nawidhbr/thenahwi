@@ -3,20 +3,107 @@
   "alsoKnownAs": [
     "kalam",
     "kalaam",
+    "al-kalam",
     "volledige uitspraak",
-    "volledige zin"
+    "volledige zin Arabisch",
+    "jumla",
+    "jumla mufida",
+    "kalim",
+    "qawl",
+    "lafz",
+    "mufid"
   ],
-  "definition": "Woorden die zo verbonden zijn dat ze een volledige betekenis geven, en de luisteraar niet op meer blijft wachten.",
+  "definition": "In de grammatica: twee woorden of meer met een volledige betekenis, zodat de luisteraar op niets wacht: “Zayd stond op”, maar niet “als Zayd opstond”.",
+  "facts": {
+    "english": "Volledige zin, volledige uitspraak",
+    "asks": "Blijft de luisteraar wachten?",
+    "opposite": "ghayr mufid, niet volledig"
+  },
   "body": [
-    "De Ajurrumiyya definieert de kalam als de samengestelde uiting met een volledige betekenis, volgens afspraak. Hij heeft minstens twee woorden nodig, zoals een naamwoord met een naamwoord of een werkwoord met een naamwoord.",
-    "زَيْدٌ قَائِمٌ (Zayd staat) en قَامَ زَيْدٌ (Zayd stond op) zijn kalam. إِنْ قَامَ زَيْدٌ (als Zayd opstond) is het niet: de luisteraar wacht op de rest."
+    "In het gewone Arabisch is kalam gewoon praten. In de grammaticaboeken is het een vakterm: een volledige uitspraak. قَامَ زَيْدٌ (qama Zaydun), “Zayd stond op”, is kalam, want de luisteraar is iets te weten gekomen. إِنْ قَامَ زَيْدٌ (in qama Zaydun), “als Zayd opstond”, heeft één woord meer en is het niet: men wacht op de rest.",
+    "De Ajurrumiyya definieert hem met vier voorwaarden. Hij is een uiting (lafz), een klank die uit letters bestaat, dus een knik met het hoofd is geen kalam. Hij is samengesteld (murakkab), uit twee woorden of meer. Hij geeft een betekenis (mufid) waarbij men kan ophouden. En hij doet dat volgens afspraak (bi-l-wad'), wat sommige commentatoren lezen als “in woorden die de Arabieren hebben vastgelegd” en andere als “met opzet gezegd”.",
+    "Ibn al-Hajib zegt het in één woord: de twee woorden moeten verbonden zijn door isnad, de band tussen wat gezegd wordt en waarover het gezegd wordt. Een naamwoord kan aan beide kanten ervan staan, een werkwoord alleen aan de kant van wat gezegd wordt, een partikel aan geen van beide. Dus bestaat de kalam uit twee naamwoorden, of uit een werkwoord en een naamwoord, en uit niets minder.",
+    "Eén geschreven woord kan genoeg zijn: اسْتَقِمْ (istaqim), “wees oprecht!”, bevat zijn fa'il, “jij”. Ibn Malik houdt ook twee buren uit elkaar. Kalim is drie woorden of meer, volledig of niet. Qawl is alles wat gezegd wordt en een betekenis heeft, een woord of een zin. En jumla, “zin”, is voor velen hetzelfde als kalam. Voor anderen is het ruimer, en omvat het ook een zin die maar een deel van een andere is."
+  ],
+  "recognise": [
+    "Tel de woorden. Het moeten er minstens twee zijn, gezegd of bedoeld. Een bevel bevat “jij”.",
+    "Zoek de twee kanten: iets wat gezegd wordt, en waarover het gezegd wordt. “De knecht van Zayd” is twee woorden en zegt niets.",
+    "Stop waar de woorden stoppen. Als de luisteraar moet vragen “en toen?”, is het nog geen kalam."
+  ],
+  "kinds": [
+    {
+      "name": "Een naamwoordzin",
+      "text": "Hij begint met een naamwoord: een mubtada' en zijn khabar."
+    },
+    {
+      "name": "Een werkwoordzin",
+      "text": "Hij begint met een werkwoord: het werkwoord en zijn fa'il."
+    },
+    {
+      "name": "Een mededelende zin",
+      "text": "Hij kan waar of onwaar genoemd worden."
+    },
+    {
+      "name": "Een niet-mededelende zin",
+      "text": "Een zin die iets doet: een bevel, een vraag, een wens, een eed; niet waar en niet onwaar."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Een kalima is één woord met één betekenis, zoals رَجُلٌ (rajulun), “een man”. De kalam is een uitspraak die uit woorden bestaat, zoals قَامَ رَجُلٌ (qama rajulun), “een man stond op”. Maar kalima wordt soms van een hele toespraak gezegd, zoals in de Koran van de hele smeekbede van een mens (al-Mu'minun 23:100)."
+    }
   ],
   "examples": [
     {
-      "text": "De kalam is de samengestelde uiting met een volledige betekenis, volgens afspraak (het begin van de Ajurrumiyya)."
+      "text": "De kalam is de samengestelde uiting met een volledige betekenis, volgens afspraak. De definitie is zelf een kalam.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma"
+        },
+        {
+          "role": "voornaamwoord van de scheiding tussen de twee, zonder plaats in de i'rab"
+        },
+        {
+          "role": "khabar, in raf' met de damma"
+        },
+        {
+          "role": "zijn bijvoeglijk naamwoord, in raf' met de damma"
+        },
+        {
+          "role": "een tweede bijvoeglijk naamwoord, in raf' met de damma"
+        },
+        {
+          "role": "partikel van de jarr en zijn naamwoord, in jarr met de kasra; verbonden aan al-mufidu"
+        }
+      ]
     },
     {
-      "text": "Zayd staat: twee naamwoorden, en de betekenis is volledig."
+      "text": "Zayd staat: twee naamwoorden, en de betekenis is volledig.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma: over wie het gezegd wordt"
+        },
+        {
+          "role": "khabar, in raf' met de damma: wat er gezegd wordt"
+        }
+      ]
+    },
+    {
+      "text": "Wanneer komt de hulp van God? Ook een vraag is kalam: men kan erna ophouden.",
+      "source": "al-Baqara 2:214",
+      "irab": [
+        {
+          "role": "een vraagwoord voor tijd, mabni op de sukun, op de plaats van de nasb als zarf; verbonden aan een onuitgesproken “is”: de khabar, vooropgeplaatst"
+        },
+        {
+          "role": "mubtada', in raf' met de damma; het is mudaf"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra"
+        }
+      ]
     }
   ]
 }

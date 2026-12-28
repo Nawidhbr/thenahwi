@@ -1,0 +1,126 @@
+{
+  "name": "Le défini et l'indéfini (ma'rifa, nakira)",
+  "transliteration": "al-ma'rifa wa-l-nakira",
+  "alsoKnownAs": [
+    "marifa",
+    "ma'rifa",
+    "al-ma'rifa",
+    "nakira",
+    "al-nakira",
+    "ma'rifa et nakira",
+    "défini et indéfini en arabe",
+    "nom défini",
+    "nom indéfini",
+    "détermination en arabe",
+    "nom déterminé",
+    "a'raf al-ma'ârif"
+  ],
+  "definition": "Un nom défini vise une chose certaine : « l'homme », « Zayd », « il ». Un nom indéfini vise n'importe lequel de son espèce : « un homme ».",
+  "facts": {
+    "english": "Défini et indéfini (déterminé et indéterminé)",
+    "asks": "Lequel ? Un certain, ou n'importe lequel ?",
+    "plural": "مَعَارِفُ (ma'ârif), pour le défini"
+  },
+  "body": [
+    "رَجُلٌ (rajulun) est « un homme », n'importe quel homme. الرَّجُلُ (al-rajulu) est « l'homme », celui que connaissent à la fois le locuteur et l'auditeur. Le premier est une nakira, un nom indéfini, le second une ma'rifa, un nom défini. Al-Kâfiya le dit ainsi : le défini est établi « pour une chose en elle-même », celle-là et nulle autre, l'indéfini pour une chose « non en elle-même », n'importe laquelle.",
+    "L'article n'est pas la seule façon d'être défini. Les pronoms, les noms propres, les démonstratifs et les noms relatifs sont définis sans lui. Un nom devient aussi défini en étant annexé à un nom défini, غُلَامُ زَيْدٍ (ghulâmu Zaydin), « le serviteur de Zayd », ou en étant appelé, يَا رَجُلُ (yâ rajulu), « ô homme ». Les livres comptent de façons différentes : al-Âjurrûmiyya nomme cinq sortes, Qatr al-nadâ six, Nahw-i Mîr sept.",
+    "Bien des choses en dépendent dans la phrase. Une épithète prend la détermination de son nom : الرَّجُلُ الْعَاقِلُ (al-rajulu al-'âqilu) est « l'homme sensé », un groupe. Si le second mot n'a pas d'article, c'est un prédicat et vous avez une phrase : الرَّجُلُ عَاقِلٌ (al-rajulu 'âqilun), « l'homme est sensé ».",
+    "Certains noms définis le sont plus que d'autres. Le pronom du locuteur, « je », vient en tête, puis « tu », puis « il » ; après eux viennent le nom propre, les démonstratifs et les relatifs, et le nom avec l'article. Un nom annexé à un autre prend le rang de celui-ci. Qatr al-nadâ fait une exception : annexé à un pronom, il a le rang du nom propre."
+  ],
+  "recognise": [
+    "Est-ce un pronom, un nom propre, un démonstratif ou un nom relatif ? Il est alors défini par lui-même.",
+    "A-t-il al- ? Il est alors défini.",
+    "Est-ce le premier mot d'une idâfa ? Regardez le second. Kitâbu Zaydin, « le livre de Zayd », est défini ; kitâbu rajulin, « un livre d'homme », ne l'est pas.",
+    "Si rien de tout cela ne convient, mettez al- devant lui. Un mot qui prend al- et devient défini par lui était indéfini."
+  ],
+  "kinds": [
+    {
+      "name": "Le pronom",
+      "text": "Il désigne celui qui parle, celui à qui l'on parle, ou celui qui a été mentionné."
+    },
+    {
+      "name": "Le nom propre",
+      "text": "Il appartient à une seule personne, un seul lieu ou un seul animal."
+    },
+    {
+      "name": "Les noms vagues",
+      "text": "Les démonstratifs et les relatifs. Seuls, ils sont vagues ; le geste, ou la phrase qui suit, dit lequel est visé."
+    },
+    {
+      "name": "Le nom avec al-",
+      "text": "Un nom indéfini que l'article a rendu défini."
+    },
+    {
+      "name": "Annexé à un nom défini",
+      "text": "Il tire sa détermination de son mudâf ilayhi. Un participe devant son complément, non : dâribu Zaydin, « frappant Zayd », reste indéfini."
+    },
+    {
+      "name": "Celui qu'on appelle",
+      "text": "Un nom indéfini dit à un seul homme, qui est visé."
+    }
+  ],
+  "examples": [
+    {
+      "text": "L'homme est sensé.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma ; défini par al-"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par la damma ; indéfini, ce n'est donc pas ici une épithète"
+        }
+      ]
+    },
+    {
+      "text": "Un homme est venu à moi, et j'ai honoré l'homme.",
+      "source": "Izhâr al-asrâr",
+      "irab": [
+        {
+          "role": "verbe au passé ; le yâ', « moi », est son complément d'objet, en position de nasb"
+        },
+        {
+          "role": "agent, au raf' par la damma ; indéfini, car il est nouveau pour l'auditeur"
+        },
+        {
+          "role": "le fâ' coordonne ; verbe au passé avec son agent, le tâ'"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha ; défini, car il vient d'être mentionné"
+        }
+      ]
+    },
+    {
+      "text": "C'est mon livre.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "démonstratif, sujet, en position de raf' ; défini par lui-même"
+        },
+        {
+          "role": "prédicat, au raf' par une damma sous-entendue devant le yâ' ; il est mudâf au yâ', « mon », et donc défini"
+        }
+      ]
+    },
+    {
+      "text": "Et l'homme a été créé sans force.",
+      "source": "al-Nisâ' 4:28",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; verbe au passé au passif"
+        },
+        {
+          "role": "substitut de l'agent (nâ'ib al-fâ'il), au raf' par la damma ; défini : tout être humain"
+        },
+        {
+          "role": "hâl, au nasb par la fatha ; indéfini, comme l'est un hâl"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le tanwîn n'est pas le signe de l'indéfini. Dans قَامَ زَيْدٌ (qâma Zaydun), « Zayd s'est levé », Zayd a un tanwîn et il est défini, car c'est un nom propre. Ce qui est vrai, c'est que al- et le tanwîn ne se trouvent jamais sur un même mot : rajulun ou al-rajulu."
+    }
+  ]
+}

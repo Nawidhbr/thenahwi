@@ -1,0 +1,112 @@
+{
+  "name": "L'annulation et la suspension (ilghâ', ta'lîq)",
+  "transliteration": "al-ilghâ' wa-l-ta'lîq",
+  "alsoKnownAs": [
+    "ilgha",
+    "ilghâ'",
+    "taliq",
+    "ta'liq",
+    "ta'lîq",
+    "al-ilgha wa at-ta'liq",
+    "annulation du verbe",
+    "suspension du verbe",
+    "verbe suspendu",
+    "mu'allaq",
+    "rection annulée"
+  ],
+  "definition": "Deux façons dont « j'ai pensé » lâche ses deux compléments : par choix, « Zayd, ai-je pensé, est debout », ou parce qu'une question suit.",
+  "facts": {
+    "english": "Pas d'équivalent",
+    "state": "Les deux noms reviennent au raf'",
+    "opposite": "I'mâl, laisser le verbe régir"
+  },
+  "body": [
+    "Des verbes comme zanantu, « j'ai pensé », et 'alimtu, « j'ai su », mettent un sujet et son prédicat au nasb, comme deux compléments d'objet. Dans deux cas, le nasb ne vient pas et les deux noms sont de nouveau au raf'. Le premier est l'ilghâ', l'annulation. Le second est le ta'lîq, la suspension.",
+    "L'annulation a lieu quand le verbe se tient au milieu ou à la fin : زَيْدٌ ظَنَنْتُ قَائِمٌ (Zaydun zanantu qâ'imun), « Zayd, ai-je pensé, est debout ». Là, le verbe est sans force, et les deux noms sont une phrase complète sans lui. Il peut donc se retirer et n'être qu'une simple remarque. C'est un choix. Au milieu, les deux voies se valent à peu près ; à la fin, l'annulation est meilleure. Un verbe en tête doit régir. Ainsi les Basriens ; les Koufiens permettent de l'annuler là aussi.",
+    "La suspension a lieu quand le mot placé après le verbe réclame la tête de sa propre phrase : une interrogation, une négation, ou le lâm du début. لِنَعْلَمَ أَيُّ الْحِزْبَيْنِ أَحْصَى (li-na'lama ayyu al-hizbayni ahsâ), « afin que Nous sachions lequel des deux partis a le mieux compté » (al-Kahf 18:12). Rien de ce qui précède « lequel » ne peut le régir ; ayyu est donc au raf'. Ce n'est pas un choix : il doit en être ainsi.",
+    "Les deux diffèrent aussi par ce qui reste. Un verbe annulé ne régit plus rien du tout. Un verbe suspendu ne perd que le nasb audible : toute la phrase qui le suit est à la place de ses deux compléments. Une seconde paire coordonnée peut le montrer : عَلِمْتُ لَزَيْدٌ قَائِمٌ وَبَكْرًا قَاعِدًا ('alimtu la-Zaydun qâ'imun wa-Bakran qâ'idan), « j'ai su que Zayd est debout et Bakr assis ». Jâmî explique le nom par la mu'allaqa, une femme dont le mari a disparu : elle n'est ni avec un mari, ni libre."
+  ],
+  "recognise": [
+    "Trouvez un verbe de pensée ou de savoir dont les deux noms sont au raf'.",
+    "Regardez où il se tient. Au milieu ou à la fin : il est annulé.",
+    "S'il se tient en tête, regardez le mot suivant. Un mot interrogatif, un مَا (mâ), un لَا (lâ) ou un إِنْ (in) qui nie, ou un lâm avec une fatha : il est suspendu.",
+    "Pour vérifier, enlevez le verbe. Après l'annulation, la phrase dit la même chose. Après la suspension, il reste une question ou un démenti."
+  ],
+  "kinds": [
+    {
+      "name": "Annulé au milieu",
+      "text": "« Zayd, ai-je su, part ». Le nasb serait aussi bon."
+    },
+    {
+      "name": "Annulé à la fin",
+      "text": "« Les gens sont sur ma trace, ai-je pensé ». Ici, l'annulation est préférée."
+    },
+    {
+      "name": "Suspendu par une interrogation",
+      "text": "« J'ai su si c'est Zayd qui est auprès de toi, ou 'Amr »."
+    },
+    {
+      "name": "Suspendu par une négation",
+      "text": "« J'ai su que Zayd n'est pas debout »."
+    },
+    {
+      "name": "Suspendu par le lâm du début",
+      "text": "« J'ai su que Zayd est bien debout ». Le lâm d'un serment fait de même."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zayd, ai-je pensé, est debout : annulé.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "verbe au passé avec son agent, le tâ' ; sa rection est annulée"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "J'ai su que Zayd s'en va bel et bien : suspendu.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "verbe au passé avec son agent, le tâ' ; suspendu par le lâm"
+        },
+        {
+          "role": "le lâm du début ; sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par la damma ; toute la phrase est à la place des deux compléments d'objet"
+        }
+      ]
+    },
+    {
+      "text": "Afin que Nous sachions lequel des deux partis a le mieux compté : suspendu par une interrogation.",
+      "source": "al-Kahf 18:12",
+      "irab": [
+        {
+          "role": "le lâm de kay ; mudâri' au nasb par la fatha, son agent caché : « Nous »"
+        },
+        {
+          "role": "mot interrogatif : sujet (mubtada'), au raf' par la damma ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par le yâ' : un duel"
+        },
+        {
+          "role": "le prédicat (khabar) ; toute la phrase est à la place des deux compléments d'objet"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "C'est le même verbe avec toute sa force. ظَنَنْتُ زَيْدًا قَائِمًا (zanantu Zaydan qâ'iman) a le verbe en tête et rien entre les deux ; les deux noms sont donc au nasb. Déplacez le verbe, ou mettez une question après lui, et le nasb peut disparaître."
+    }
+  ]
+}

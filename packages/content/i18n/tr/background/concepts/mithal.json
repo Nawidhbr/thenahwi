@@ -2,20 +2,102 @@
   "name": "Misal (birinci harfi illetli fiil)",
   "alsoKnownAs": [
     "misal",
+    "misal fiil",
     "misal-i vavi",
     "misal-i yai",
-    "birinci harfi illetli fiil"
+    "mu'tellü'l-fa",
+    "birinci harfi illetli fiil",
+    "misal fiiller",
+    "vaade"
   ],
-  "definition": "Birinci kök harfi vav veya ya olan fiil; vaade gibi. Mazisi sahih fiilinkine benzediği için ‘benzer’ anlamında misal denir.",
+  "definition": "Birinci kök harfi vav veya ya olan fiil; ve'ade, “va'detti” gibi. Vav muzaride düşer: ye'idü, “va'deder”.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "opposite": "الصَّحِيحُ (es-sahih), sahih"
+  },
   "body": [
-    "Misalin vavı darabe babının muzarisinde ve emrinde (vaade, ye'idü, 'id) ve 'ide veznindeki masdarda düşer; muzaride ardından fetha veya zamme gelince kalır (vecile, yevcelü). İfte'ale vezninde te olur (itte'ade). Merahu'l-ervah ve İzzi ona ayrı bir bab ayırır."
+    "وَعَدَ (ve'ade), “va'detti” fiilinin birinci kök harfi vavdır. Mazide ona bir şey olmaz: başka her harf gibi harekesini alır. Ad da buradan gelir. Misal “benzer” demektir, çünkü fiil harekeleri taşımakta sahih fiile benzer. Merahu'l-ervah ikinci bir sebep bilir: emri olan عِدْ (id), “va'det!”, ecvefin emri gibi iki harflidir.",
+    "Muzaride vav gitmiştir: يَوْعِدُ (yev'idü)'den يَعِدُ (ye'idü), “va'deder”. Muzaraat ya'sı ile kesre arasındaki vav ağırdır, bu yüzden düşer. Te'idü ve e'idü ona uyar, emir de. Fi'le veznindeki masdardan da düşer; orada sondaki bir te onun yerini tutar: عِدَةٌ (idetün), “va'd”.",
+    "Ardında kesre yoksa vav kalır: وَجِلَ يَوْجَلُ (vecile yevcelü), “korkmak”; meçhulde de يُوعَدُ (yu'adü), “ona va'dedilir”. Ama وَضَعَ يَضَعُ (vada'a yada'u), “koymak” fiilinde fetha vardır, vav yoktur. Kitaplar aslının yevdı'u olduğunu açıklar: vav kesreden önce düştü, sonra boğaz harfi ayn kesreyi fethaya çevirdi.",
+    "Birinci yerdeki ya düşmez: يَسَرَ يَيْسِرُ (yesera yeysiru), “kumar oklarıyla oynamak”. İfte'ale vezninde ikisi de te olur ve veznin te'siyle idğam edilir: اتَّعَدَ (itte'ade), “va'di kabul etti”."
+  ],
+  "recognise": [
+    "Maziye bakın: vav veya ya ile başlayan üç harfli bir fiil; ve'ade veya verise, “miras almak” gibi.",
+    "Muzariye bakın. Ye'idü'de olduğu gibi muzaraat harfinden sonra yalnız iki kök harfi kalmışsa başta bir vav düşmüştür. İzzi buna kökte vav bulunduğunun delili der.",
+    "İki harfli bir emir ondan gelebilir: id, heb, “ver!”. Muzari karar verir: yehebü, “verir”de uzun bir ses yoktur, ecvefinkinde ise vardır."
+  ],
+  "kinds": [
+    {
+      "name": "Vav ile (misal-i vavi)",
+      "text": "Vav kesreden önce düşer, başka yerde kalır."
+    },
+    {
+      "name": "Ya ile (misal-i yai)",
+      "text": "Ya düşmez. Zammeden sonra sakin olunca vav olur: eysera yusiru, “zengin olmak”."
+    }
   ],
   "examples": [
     {
-      "text": "vaade, ye'idü, 'id: vav muzaride ve emirde düşer."
+      "text": "ve'ade, ye'idü, id (emri), “va'detmek”: vav muzaride ve emirde düşer.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "mazi, kökü v-'-d, vezni fe'ale: hiçbir şey değişmemiştir"
+        },
+        {
+          "role": "fiil-i muzari, yef'ilü vezninde yev'idü'den: vav, ya ile kesre arasında düşmüştür"
+        },
+        {
+          "role": "emir, muzaraat harfi atılmış te'idü'den; ayn harekelidir, bu yüzden öne hemze gerekmez"
+        }
+      ]
     },
     {
-      "text": "itte'ade: vav ifte'ale'de te olur."
+      "text": "itte'ade, “va'di kabul etti”: ifte'ale vezninde vav te olur.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "ifte'ale'nin mazisi, kökü v-'-d: vav te olmuş ve eklenen te ile idğam edilmiştir"
+        }
+      ]
+    },
+    {
+      "text": "Şeytan size fakirlik va'deder.",
+      "source": "Bakara 2/268",
+      "irab": [
+        {
+          "role": "mübtedadır, zamme ile merfu"
+        },
+        {
+          "role": "fiil-i muzari, zamme ile merfu, yev'idü'den; faili müstetirdir: “o”; -küm birinci mef'ulüdür, mahallen mansub; cümle haberdir"
+        },
+        {
+          "role": "ikinci mef'uldür, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "O doğurmadı ve doğurulmadı.",
+      "source": "İhlas 112/3",
+      "irab": [
+        {
+          "role": "nefy eder ve fiili cezm eder"
+        },
+        {
+          "role": "fiil-i muzari, sükun ile meczum, kökü v-l-d, yevlidü'den: vav kesreden önce düşmüştür; faili müstetirdir: “O”"
+        },
+        {
+          "role": "vav atf harfi; lem yukarıdaki gibi"
+        },
+        {
+          "role": "meçhul fiil-i muzari, sükun ile meczum: ardından fetha geldiği için vav uzun bir u olarak kalır; naib-i faili müstetirdir: “O”"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "İkisinin de iki harfli bir emri olabilir: id, “va'det!” ve قُلْ (kul), “de!”. Birincisinde ilk kök harfi, ‘kul’da ortadaki eksiktir. Onları mazi ayırır: ve'ade vavla başlar, قَالَ (kale), “dedi”nin ortasında elif vardır."
     }
   ]
 }

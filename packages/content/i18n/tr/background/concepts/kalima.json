@@ -2,23 +2,98 @@
   "name": "Kelime",
   "alsoKnownAs": [
     "kelime",
+    "kelime nedir arapça",
+    "kelimenin kısımları",
+    "kelime çeşitleri",
+    "isim fiil harf",
+    "kelimat",
     "kelim",
-    "isim, fiil, harf"
+    "aksamü'l-kelime",
+    "arapçada kelime türleri"
   ],
-  "definition": "Tek bir ma'na için konmuş tek bir lafız. Her kelime ya isim, ya fiil, ya da harftir.",
+  "definition": "Tek ma'nalı tek lafız; racul, “adam”, gibi. Arapçada her kelime üç çeşitten biridir: isim, fiil veya harf.",
+  "facts": {
+    "english": "Sözcük",
+    "asks": "İsim mi, fiil mi, harf mi?",
+    "plural": "كَلِمَاتٌ، كَلِمٌ (kelimat, kelim)",
+    "opposite": "kelam, tam bir söz"
+  },
   "body": [
-    "Kelime, رَجُلٌ (bir adam) veya ذَهَبَ (gitti) gibi tek ma'nalı tek bir sözdür. Nahivciler her kelimeyi üç çeşide ayırır ve hiçbir şey bunların dışında kalmaz: isim, fiil ve harf.",
-    "Tek başına bir kelime henüz tam bir şey söylemez. Kelimeler, dinleyen tam bir ma'na edinecek şekilde birleşince ortaya çıkan kelamdır."
+    "رَجُلٌ (raculün), “bir adam”, ضَرَبَ (darabe), “vurdu”, ve فِي (fi), “içinde”, her biri bir kelimedir. Kitaplar onu tek bir ma'na için konmuş lafız diye tarif eder. Lafız harflerden oluşan bir sestir, öyleyse bir işaret kelime değildir. Konmuş olması, Arapların ona bir ma'na vermesidir: Zeyd'in tersten okunuşu olan deyz hiçbir ma'na almamıştır. Ma'nası da tektir: غُلَامُ زَيْدٍ (ğulamü Zeydin), “Zeyd'in hizmetçisi”, iki ma'na için iki kelimedir.",
+    "Üç çeşit kelime vardır, dördüncüsü yoktur. Kafiye bunu iki soruyla ispat eder. Kelime kendi başına bir ma'na veriyor mu? Vermiyorsa harftir. Veriyorsa, bu ma'na ile birlikte geçmiş, şimdiki veya gelecek bir zaman geliyor mu? Geliyorsa fiildir, gelmiyorsa isimdir. Her sorunun cevabı evet veya hayırdır, bu yüzden dışarıda hiçbir şey kalmaz.",
+    "Her i'rab çözümlemesi burada başlar. Nahv-i Mir der ki, bir cümlenin kelimeleri çok olunca önce ismi, fiili ve harfi birbirinden ayır. Sonra her birinin sonunu değiştirip değiştiremediğini ve neyin neye amel ettiğini sor.",
+    "Kelimenin yazıda tek başına durması gerekmez. قُمْتُ (kumtü), “kalktım”, sözündeki -tü bir kelimedir, bir harflik bir isimdir, çünkü kalkmak onun hakkında söylenir. Bir kelime de tek başına henüz kimseye bir şey bildirmez. Ma'na tamamlanacak şekilde başkasına bağlanınca kelamın bir parçası olur."
+  ],
+  "recognise": [
+    "Kendine ait tek bir ma'nası olan bir parça alın. Zeyd'in ze'sinin ma'nası yoktur: o bir harftir (hece harfi), kelime değildir.",
+    "İsmin alametlerini deneyin: elif-lam, tenvin, önünde bir cer harfi. Biri yeter.",
+    "Fiilin alametlerini deneyin: önünde kad, se-, sevfe veya lem; sonunda sakin te veya “ben” ma'nasındaki -tü.",
+    "İkisinden de hiçbir alamet uymuyorsa harftir."
+  ],
+  "kinds": [
+    {
+      "name": "İsim",
+      "text": "Kendi başına bir ma'nası vardır ve onunla birlikte bir zaman gelmez: “bir adam”."
+    },
+    {
+      "name": "Fiil",
+      "text": "Kendi başına, bir zamanla birlikte bir ma'nası vardır: “vurdu”."
+    },
+    {
+      "name": "Harf",
+      "text": "Ma'nası ancak başka bir kelimede ortaya çıkar: “Basra'dan”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Kelime tek bir sözdür, kelam ise tam bir sözdür. زَيْدٌ (Zeydün) tek başına dinleyeni bekletir; زَيْدٌ قَائِمٌ (Zeydün kaimün), “Zeyd ayaktadır”, bekletmez. Bununla birlikte kelime bazen bütün bir söz için söylenir: kelime-i tevhid, “Allah'tan başka ilah yoktur” cümlesidir."
+    }
   ],
   "examples": [
     {
-      "text": "raculün, bir adam: isim."
+      "text": "Bir adam: isim. Tenvin alır."
     },
     {
-      "text": "zehebe, gitti: fiil."
+      "text": "Gitti: fiil. Bir iş ve geçmiş zaman."
     },
     {
-      "text": "fi, içinde: harf."
+      "text": "İçinde: harf. Neyin içinde? Bir isim bekler."
+    },
+    {
+      "text": "Mü'minler kurtuluşa erdi: üç kelimede üç çeşidin hepsi.",
+      "source": "Mü'minun 23/1",
+      "irab": [
+        {
+          "role": "harf: ismin ve fiilin hiçbir alametini almaz, fiili pekiştirir"
+        },
+        {
+          "role": "fiil: önünde kad vardır; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "isim: elif-lamı vardır; failidir, vav ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Basra'dan Kufe'ye yolculuk ettim.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "iki kelime: fiil-i mazi ve faili olan -tü zamiri; bu bir isimdir, mahallen merfu"
+        },
+        {
+          "role": "cer harfi; yolculuğun başladığı yeri gösterir"
+        },
+        {
+          "role": "isim, kesre ile mecrur"
+        },
+        {
+          "role": "cer harfi; yolculuğun bittiği yeri gösterir"
+        },
+        {
+          "role": "isim, kesre ile mecrur"
+        }
+      ]
     }
   ]
 }

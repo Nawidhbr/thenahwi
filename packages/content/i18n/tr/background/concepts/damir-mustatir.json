@@ -1,0 +1,115 @@
+{
+  "name": "Müstetir zamir (gizli zamir)",
+  "alsoKnownAs": [
+    "müstetir zamir",
+    "gizli zamir",
+    "zamir-i müstetir",
+    "müstetir",
+    "mustetir zamir",
+    "vücuben müstetir",
+    "cevazen müstetir",
+    "gizli özne arapça",
+    "bariz zamir"
+  ],
+  "definition": "Fiilde kastedilen ama duyulmayan fail: Zeydün kame, “Zeyd kalktı”, sözünde fiil gizli bir “o” taşır.",
+  "facts": {
+    "english": "Gizli özne",
+    "state": "Daima mahallen merfu",
+    "asks": "Kimse anılmadıysa işi kim yapıyor?",
+    "opposite": "Bariz zamir (duyulan zamir)"
+  },
+  "body": [
+    "Her fiilin bir faili vardır ve fail ondan sonra gelir. زَيْدٌ قَامَ (Zeydün kame), “Zeyd kalktı”, sözünde Zeyd önce gelir; bu yüzden cümlenin mübtedasıdır, kame'nin faili değildir. Fail bir zamirdir: kastedilen ama söylenmeyen hüve, “o”. اِضْرِبْ (idrib), “vur!”, da böyledir: kağıtta tek kelimedir, ama tam bir cümledir; çünkü içinde “sen” gizlidir.",
+    "Yalnız ref'in muttasıl zamiri gizlenebilir. Fail fiilinin neredeyse bir parçasıdır, bu yüzden onu fiil tek başına gösterebilir. Söylenmeyen bir mef'ule veya mecrur bir zamire müstetir değil, mahzuf (hazfedilmiş) denir.",
+    "Mazide “o” (hüve ve hiye) için gizlenir: ضَرَبَ (darabe) ve ضَرَبَتْ (darabet). Muzaride “ben”, “biz”, “sen” (tek erkek) ve “o” (hüve ve hiye) için, emrde “sen” (tek erkek) için gizlenir. Öbür bütün sigalarda bir harf duyulur ve o harf zamirdir: ضَرَبَا (daraba) [tesniye] kelimesinin elifi, darabu'nun vavı, tadribine'nin ya'sı. Bu ya hakkında Ahfeş ayrılır: ona göre yalnız bir alamettir ve fail orada da gizlidir.",
+    "Darabet'in te'si zamir değil, te'nis alametidir. Delili, fail anıldığında da kalmasıdır: ضَرَبَتْ هِنْدٌ (darabet Hindün), “Hind vurdu”. Zamir olsaydı fiilin iki faili olurdu."
+  ],
+  "recognise": [
+    "Fiili bulun ve onu kimin yaptığını sorun.",
+    "Ondan sonra buna cevap veren merfu bir isim var mı? Öyleyse fail odur ve gizli bir şey yoktur.",
+    "Sonunda -tü, -na veya -u gibi duyabildiğiniz bir zamir var mı? Öyleyse yine gizli bir şey yoktur.",
+    "Yoksa hangi zamir olduğunu siga söyler: adribü ena'yı, nadribü nahnü'yü, yadribü hüve'yi, tadribü ise ente'yi veya hiye'yi gizler.",
+    "Sonra yerine bir isim koymayı deneyin. Yakumü Zeydün denebiliyorsa gizlenmek yalnız caizdir; akumü'de olduğu gibi hiçbir isim uymuyorsa vaciptir."
+  ],
+  "kinds": [
+    {
+      "name": "Vücuben müstetir",
+      "text": "Yerini hiçbir zaman bir isim alamaz: muzaride “ben”, “biz” ve “sen” (tek erkek), emrde “sen”."
+    },
+    {
+      "name": "Cevazen müstetir",
+      "text": "“O” (hüve ve hiye). Yerinde bir isim durabilir: “Zeyd'in babası kalktı”."
+    },
+    {
+      "name": "Sıfatta müstetir",
+      "text": "İsm-i faillerde ve öbür sıfatlarda. Daribani'nin elifi zamir değildir; çünkü değişir: daribeyni. Demek ki arkasında gizli bir “o ikisi” vardır."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zeyd kalktı.",
+      "source": "Elfiyye",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; faili Zeyd'e dönen müstetir hüve zamiridir; cümle haberdir"
+        }
+      ]
+    },
+    {
+      "text": "Hind vurdu.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "fiil-i mazi; te te'nis alametidir; faili müstetir hiye, “o”, zamiridir; cümle haberdir"
+        }
+      ]
+    },
+    {
+      "text": "Yap, sana uyayım; şükrettiğinde seviniriz: İbn Malik'in tek beyitteki dört müstetir zamiri.",
+      "source": "Elfiyye",
+      "irab": [
+        {
+          "role": "emr, sükun üzere mebni; müstetir zamir: ente, “sen”"
+        },
+        {
+          "role": "emrin cevabı olarak sükun ile meczum fiil-i muzari; müstetir zamir: ena, “ben”"
+        },
+        {
+          "role": "uvafik'in bedeli olarak sükun ile meczum fiil-i muzari; müstetir zamir: nahnü, “biz”"
+        },
+        {
+          "role": "“-dığı zaman”, zarf-ı zaman, sükun üzere mebni; ondan sonraki cümleye muzaftır"
+        },
+        {
+          "role": "fiil-i muzari, zamme ile merfu; müstetir zamir: ente, “sen”"
+        }
+      ]
+    },
+    {
+      "text": "Daha fazlasını isteyerek verme.",
+      "source": "Müddessir 74/6",
+      "irab": [
+        {
+          "role": "vav atf harfi; fiili meczum yapan nehy la'sı"
+        },
+        {
+          "role": "fiil-i muzari, sükun ile meczum; müstetir zamir: ente, vücuben"
+        },
+        {
+          "role": "fiil-i muzari, zamme ile merfu; müstetir zamir: ente; cümle haldir, mahallen mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Müstetir, mahzuf ile aynı şey değildir. زَيْدٌ قَامَ (Zeydün kame) sözünde fail müstetirdir: onu fiil gösterir ve o faildir. قَامَ الَّذِي ضَرَبْتُ (kame'llezi darabtü), “dövdüğüm kimse kalktı”, sözünde ise bir mef'ul, -hu, hazfedilmiştir ve yeniden söylenebilir."
+    }
+  ]
+}

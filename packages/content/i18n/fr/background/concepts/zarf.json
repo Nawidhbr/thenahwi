@@ -3,23 +3,94 @@
   "transliteration": "al-zarf",
   "alsoKnownAs": [
     "zarf",
+    "dharf",
+    "darf",
+    "zarf zaman",
+    "zarf makan",
     "maf'ul fih",
-    "maf'ûl fîh",
-    "complément de temps",
-    "complément de lieu",
-    "adverbe"
+    "maf'ûl fîhi",
+    "maf'oul fih",
+    "complément circonstanciel de temps",
+    "complément circonstanciel de lieu",
+    "adverbe de temps",
+    "adverbe de lieu"
   ],
-  "definition": "Un nom de temps ou de lieu au nasb, avec le sens de « dans » sous-entendu : al-yawma, « aujourd'hui » ; amâma, « devant ».",
+  "definition": "Un nom de temps ou de lieu au nasb, avec « dans » sous-entendu : sumtu yawma al-jumu'ati, « j'ai jeûné le vendredi ».",
+  "facts": {
+    "english": "Complément circonstanciel de temps et de lieu",
+    "state": "Nasb, tant que « dans » n'est pas dit",
+    "asks": "Quand ? Où ?",
+    "plural": "ظُرُوفٌ (zurûf)"
+  },
   "body": [
-    "Al-Âjurrûmiyya définit le zarf de temps comme le nom de temps au nasb « en supposant fî » : sumtu al-yawma signifie « j'ai jeûné en (fî) ce jour ». Ses listes : al-yawma, al-laylata, ghudwatan, bukratan, saharan, ghadan … et, pour le lieu, amâma, khalfa, quddâma, warâ'a, fawqa, tahta, 'inda, ma'a …",
-    "Quand fî est dit, le nom n'est plus un zarf, mais il est au jarr après la particule."
+    "Dans صُمْتُ يَوْمَ الْجُمُعَةِ (sumtu yawma al-jumu'ati), « j'ai jeûné le vendredi », le mot qui signifie « jour » est au nasb. Il porte le sens de فِي (fî), « dans », mais fî n'est pas dit. Un tel nom est un zarf, « un récipient » : l'acte est en lui comme l'eau est dans une jarre. Comme l'un des cinq compléments, il s'appelle maf'ûl fîhi, « ce dans quoi l'acte est fait ».",
+    "Si fî est dit, le nom passe au jarr, qu'al-Âjurrûmiyya appelle khafd : جَلَسْتُ فِي الْمَسْجِدِ (jalastu fî al-masjidi), « je me suis assis dans la mosquée ». Et si rien n'est fait dans ce temps, ce n'est pas un zarf. Dans يَوْمُ الْجُمُعَةِ يَوْمٌ طَيِّبٌ (yawmu al-jumu'ati yawmun tayyibun), « le vendredi est un bon jour », le jour est ce dont on parle : un mubtada', au raf'.",
+    "Tout nom de temps peut être un zarf. Parmi les noms de lieu, seuls le peuvent les noms vagues, ceux qui n'ont pas de limites propres : les six directions, comme « derrière » et « au-dessus », des mots comme عِنْدَ ('inda), « auprès de », des mesures comme le mille, et un nom de lieu tiré de la racine de son propre verbe. Une maison a des murs ; on dit donc jalastu fî al-dâri. Al-Kâfiya fait une exception pour دَخَلْتُ الدَّارَ (dakhaltu al-dâra), « je suis entré dans la maison » ; Ibn Mâlik n'appelle pas cela un zarf.",
+    "Il est régi par ce qui a lieu en lui, le plus souvent un verbe. Dans زَيْدٌ عِنْدَكَ (Zaydun 'indaka), « Zayd est auprès de toi », où le zarf est le prédicat, on sous-entend un mot comme « est établi ». Un masdar peut tenir lieu d'un temps : خَرَجْتُ طُلُوعَ الشَّمْسِ (kharajtu tulû'a al-shamsi), « je suis sorti au lever du soleil »."
+  ],
+  "recognise": [
+    "Cherchez un nom de temps ou de lieu au nasb, ou un mot fixe comme hunâ, « ici ».",
+    "Demandez « quand ? » ou « où ? » à propos du verbe.",
+    "Mettez « dans » devant lui. Si le sens reste, et que fî n'est pas dit, c'est un zarf.",
+    "Assurez-vous que le temps ou le lieu n'est pas lui-même ce dont on parle, ou ce sur quoi tombe l'acte."
+  ],
+  "kinds": [
+    {
+      "name": "Le zarf de temps",
+      "text": "Vague, comme « un moment », ou à limites fixes, comme « un mois » : les deux prennent le nasb."
+    },
+    {
+      "name": "Le zarf de lieu",
+      "text": "Seulement un lieu vague : « je me suis assis derrière toi »."
+    },
+    {
+      "name": "Le zarf libre",
+      "text": "Un mot employé aussi comme sujet, comme agent et ainsi de suite, tel que « jour »."
+    },
+    {
+      "name": "Le zarf lié",
+      "text": "Un mot qui n'est que zarf, ou au jarr après une particule comme min : « d'auprès de Dieu »."
+    }
   ],
   "examples": [
     {
-      "text": "aujourd'hui (un zarf de temps)"
+      "text": "Je me suis assis aujourd'hui.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent"
+        },
+        {
+          "role": "zarf de temps, au nasb par la fatha ; rattaché à jalastu"
+        }
+      ]
     },
     {
-      "text": "devant (un zarf de lieu)"
+      "text": "Je me suis assis devant le shaykh.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent"
+        },
+        {
+          "role": "zarf de lieu, au nasb par la fatha ; rattaché à jalastu ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        }
+      ]
+    },
+    {
+      "text": "Nous nous y asseyions à des places d'écoute : le nom de lieu a la racine de son verbe.",
+      "source": "al-Jinn 72:9"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dans صُمْتُ يَوْمَ الْجُمُعَةِ (sumtu yawma al-jumu'ati), « j'ai jeûné le vendredi », le jour est le moment où j'ai jeûné : un zarf. Dans شَهِدْتُ يَوْمَ الْجُمُعَةِ (shahidtu yawma al-jumu'ati), « j'ai été témoin du vendredi », le jour est la chose même dont j'ai été témoin : un maf'ûl bihi. Essayez « dans » : seul le premier l'admet."
+    },
+    {
+      "text": "Le nom de temps et de lieu est une forme du sarf : un nom bâti sur un schème, comme majlis, « lieu où l'on s'assied ». Le zarf est un rôle dans la phrase. Un tel nom n'est un zarf qu'à côté d'un verbe de sa propre racine : جَلَسْتُ مَجْلِسَ زَيْدٍ (jalastu majlisa Zaydin), « je me suis assis là où s'assied Zayd »."
     }
   ]
 }

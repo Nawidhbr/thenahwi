@@ -3,19 +3,92 @@
   "alsoKnownAs": [
     "jumla fi'liyya",
     "jumla filiyya",
-    "werkwoordzin"
+    "jumlah fi'liyyah",
+    "al-jumla al-fi'liyya",
+    "werkwoordzin",
+    "verbale zin",
+    "verbale zin Arabisch",
+    "woordvolgorde Arabisch"
   ],
-  "definition": "Een zin die met een werkwoord begint. In zijn eenvoudigste vorm is hij een werkwoord met zijn fa'il.",
+  "definition": "Een zin die met een werkwoord begint, zoals qama Zaydun, “Zayd stond op”: een werkwoord met zijn fa'il (doener), en eventueel een voorwerp.",
+  "facts": {
+    "english": "Verbale zin, het werkwoord eerst",
+    "state": "De fa'il in raf', voorwerpen in nasb",
+    "opposite": "jumla ismiyya, de naamwoordzin"
+  },
   "body": [
-    "قَامَ زَيْدٌ (Zayd stond op), كَتَبَ الطَّالِبُ الدَّرْسَ (de student schreef de les). Het werkwoord komt eerst, dan de fa'il, dan, bij een werkwoord dat er een neemt, het lijdend voorwerp.",
-    "Als de fa'il een naamwoord na het werkwoord is, blijft het werkwoord enkelvoud in het taalgebruik dat de boeken volgen: قَامَ الرِّجَالُ (de mannen stonden op)."
+    "قَامَ زَيْدٌ (qama Zaydun), “Zayd stond op”, is een werkwoord en een naamwoord, en er ontbreekt niets. Het werkwoord is wat er gezegd wordt, en het naamwoord erna, zijn fa'il (de doener), is over wie het gezegd wordt. Een werkwoord dat verder reikt, heeft ook een voorwerp: كَتَبَ زَيْدٌ الدَّرْسَ (kataba Zaydun al-darsa), “Zayd schreef de les”.",
+    "Werkwoord, fa'il, voorwerp is de natuurlijke volgorde. Het voorwerp mag verschuiven: voor de fa'il, of zelfs helemaal naar voren, الدَّرْسَ كَتَبَ زَيْدٌ (al-darsa kataba Zaydun). De fa'il mag niet voor zijn werkwoord staan. Zet Zayd eerst, en hij wordt een mubtada' en de zin een naamwoordzin. Zo zeggen de Basrische grammatici het; de Kufiërs staan de fa'il vooraan toe.",
+    "Voor een fa'il die een naamwoord is, blijft het werkwoord enkelvoud: قَامَ الرِّجَالُ (qama al-rijalu), “de mannen stonden op”. Als je geen fa'il ziet, is hij een voornaamwoord, aan het werkwoord vastgehecht of erin verborgen. Zo kan één geschreven woord een hele werkwoordzin zijn: اضْرِبْ (idrib), “sla!”, bevat “jij”.",
+    "Als het werkwoord passief is, neemt de na'ib al-fa'il de plaats van de fa'il in. Een voorwaarde met haar antwoord telt ook als werkwoordzin, en “O Zayd!” ook, want het woord ya staat voor “ik roep”. De Izhar van Birgivi geeft de regel in algemene termen: wat een zin tot werkwoordzin maakt, is een werkwoord, of een woord dat zo werkt, met zijn fa'il, en niet hoe het eerste woord eruitziet."
+  ],
+  "recognise": [
+    "Kijk naar het eerste woord dat geen partikel is. Als het een werkwoord is, is het een werkwoordzin.",
+    "Zoek de fa'il: het naamwoord in raf' na het werkwoord, of een voornaamwoord in het werkwoord.",
+    "Kijk of er naamwoorden in nasb volgen: voorwerpen, een tijd, een plaats, een toestand.",
+    "Als de zin met een naamwoord in nasb opent en er een werkwoord volgt, kijk dan of het werkwoord het regeert. Dan is het een vooropgeplaatst voorwerp, en is het toch een werkwoordzin."
+  ],
+  "kinds": [
+    {
+      "name": "Een werkwoord en een fa'il die je ziet",
+      "text": "Het werkwoord blijft enkelvoud, wat het getal van de fa'il ook is."
+    },
+    {
+      "name": "Een werkwoord met een voornaamwoord als fa'il",
+      "text": "Vastgehecht, zoals hier de -tu, “ik”, of verborgen, zoals “hij” in daraba, “hij sloeg”."
+    },
+    {
+      "name": "Een passief werkwoord en zijn na'ib al-fa'il",
+      "text": "De fa'il wordt niet genoemd, en het voorwerp staat op zijn plaats."
+    },
+    {
+      "name": "Een voorwaarde en haar antwoord",
+      "text": "Twee werkwoorden in jazm, verbonden door إِنْ (in), “als”: “als jij mij eert, zal ik jou eren”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Draai قَامَ زَيْدٌ (qama Zaydun) om en je hebt زَيْدٌ قَامَ (Zaydun qama), een naamwoordzin waarvan de khabar een kleine werkwoordzin is. Bij een tweevoud hoor je het aan het werkwoord: ضَرَبَ الزَّيْدَانِ (daraba al-Zaydani), maar الزَّيْدَانِ ضَرَبَا (al-Zaydani daraba [tweevoud])."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd stond op."
+      "text": "Zayd stond op.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        }
+      ]
     },
     {
-      "text": "De student schreef de les."
+      "text": "De student schreef de les.",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "maf'ul bihi (lijdend voorwerp), in nasb met de fatha"
+        }
+      ]
+    },
+    {
+      "text": "U alleen aanbidden wij. Het voorwerp staat eerst, en het is nog steeds een werkwoordzin.",
+      "source": "al-Fatiha 1:5",
+      "irab": [
+        {
+          "role": "maf'ul bihi (lijdend voorwerp), vooropgeplaatst: een los voornaamwoord op de plaats van de nasb"
+        },
+        {
+          "role": "mudari' in raf' met de damma; zijn fa'il is verborgen: “wij”"
+        }
+      ]
     }
   ]
 }

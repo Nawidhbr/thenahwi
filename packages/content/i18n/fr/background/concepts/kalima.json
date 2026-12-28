@@ -4,22 +4,99 @@
   "alsoKnownAs": [
     "kalima",
     "kalimah",
-    "mot"
+    "kalimat",
+    "al-kalima",
+    "mot en arabe",
+    "parties du discours",
+    "parties du discours en arabe",
+    "nom verbe particule",
+    "ism fi'l harf",
+    "kalim",
+    "aqsam al-kalima"
   ],
-  "definition": "Une énonciation unique établie pour un sens unique. Tout mot est un nom, un verbe ou une particule.",
+  "definition": "Une énonciation unique au sens unique, comme rajul, « un homme ». Tout mot arabe est de l'une de trois sortes : un nom, un verbe ou une particule.",
+  "facts": {
+    "english": "Le mot",
+    "asks": "Nom, verbe ou particule ?",
+    "plural": "كَلِمَاتٌ، كَلِمٌ (kalimât, kalim)",
+    "opposite": "kalâm, un énoncé entier"
+  },
   "body": [
-    "Une kalima est un seul mot avec un seul sens, comme رَجُلٌ (« un homme ») ou ذَهَبَ (« il est parti »). Les grammairiens divisent tout mot en trois sortes, et rien ne tombe en dehors : le nom (ism), le verbe (fi'l) et la particule (harf).",
-    "Un mot seul ne dit encore rien de complet. Quand des mots sont joints de sorte que l'auditeur a un sens complet, le résultat est le kalâm."
+    "رَجُلٌ (rajulun), « un homme », ضَرَبَ (daraba), « il a frappé », et فِي (fî), « dans », sont chacun une kalima. Les livres la définissent comme une énonciation établie pour un sens unique. Une énonciation est un son fait de lettres ; un geste n'est donc pas un mot. Établie veut dire que les Arabes lui ont donné un sens : dayz, qui est Zayd lu à l'envers, n'en a jamais reçu. Et le sens est unique : غُلَامُ زَيْدٍ (ghulâmu Zaydin), « le serviteur de Zayd », ce sont deux mots pour deux sens.",
+    "Il y a trois sortes de mots, et pas de quatrième. Al-Kâfiya le prouve par deux questions. Le mot donne-t-il un sens par lui-même ? Sinon, c'est une particule. Si oui, un temps vient-il avec ce sens, passé, présent ou futur ? Dans ce cas, c'est un verbe ; sinon, un nom. À chaque question on répond par oui ou par non, si bien que rien ne reste en dehors.",
+    "C'est ici que commence toute analyse. Quand les mots d'une phrase sont nombreux, dit Nahw-i Mîr, distinguez d'abord le nom, le verbe et la particule. Demandez ensuite si chacun peut changer sa finale, et ce qui régit quoi.",
+    "Une kalima n'est pas forcément écrite à part. Le -tu de قُمْتُ (qumtu), « je me suis levé », est un mot, un nom d'une seule lettre, car c'est de lui que l'on dit qu'il s'est levé. Et un mot seul n'apprend encore rien à personne. Joint à un autre de sorte que le sens soit complet, il devient une partie du kalâm."
+  ],
+  "recognise": [
+    "Prenez un morceau qui a un sens à lui. Le z de Zayd n'en a pas : c'est une lettre, non un mot.",
+    "Essayez les signes du nom : al-, le tanwîn, une particule du jarr avant lui. Un seul suffit.",
+    "Essayez les signes du verbe : qad, sa-, sawfa ou lam avant lui, le tâ' quiescent ou le -tu de « je » à la fin.",
+    "Si aucun signe de l'un ni de l'autre ne convient, c'est une particule."
+  ],
+  "kinds": [
+    {
+      "name": "Le nom",
+      "text": "Il a un sens par lui-même, et aucun temps ne vient avec lui : « un homme »."
+    },
+    {
+      "name": "Le verbe",
+      "text": "Il a un sens par lui-même, avec un temps : « il a frappé »."
+    },
+    {
+      "name": "La particule",
+      "text": "Son sens n'apparaît que dans un autre mot : « de Bassora »."
+    }
   ],
   "examples": [
     {
-      "text": "rajulun, « un homme » : un nom."
+      "text": "Un homme : un nom. Il prend le tanwîn."
     },
     {
-      "text": "dhahaba, « il est parti » : un verbe."
+      "text": "Il est parti : un verbe. Un acte, et le passé."
     },
     {
-      "text": "fî, « dans » : une particule."
+      "text": "Dans : une particule. Dans quoi ? Elle attend un nom."
+    },
+    {
+      "text": "Les croyants ont réussi : les trois sortes en trois mots.",
+      "source": "al-Mu'minûn 23:1",
+      "irab": [
+        {
+          "role": "particule : elle ne prend aucun signe du nom ni du verbe, et confirme le verbe"
+        },
+        {
+          "role": "verbe : qad se tient avant lui ; un passé, fixé sur la fatha"
+        },
+        {
+          "role": "nom : il a al- ; son agent (fâ'il), au raf' par le wâw"
+        }
+      ]
+    },
+    {
+      "text": "J'ai voyagé de Bassora à Koufa.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "deux mots : un verbe au passé, et le pronom -tu, un nom, son agent en position de raf'"
+        },
+        {
+          "role": "particule du jarr ; elle marque où commence le voyage"
+        },
+        {
+          "role": "nom, au jarr par la kasra"
+        },
+        {
+          "role": "particule du jarr ; elle marque où il finit"
+        },
+        {
+          "role": "nom, au jarr par la kasra"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Une kalima est un seul mot, le kalâm un énoncé complet. زَيْدٌ (Zaydun) seul laisse l'auditeur dans l'attente ; زَيْدٌ قَائِمٌ (Zaydun qâ'imun), « Zayd est debout », non. Pourtant, kalima se dit parfois de tout un propos : kalimat al-tawhîd, « la parole de l'unicité de Dieu », est la phrase « il n'y a de dieu que Dieu »."
     }
   ]
 }

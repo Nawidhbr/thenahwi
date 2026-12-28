@@ -2,17 +2,82 @@
   "name": "Een dialectgebruik (lugha)",
   "alsoKnownAs": [
     "lugha",
+    "lughah",
     "lughat",
     "dialect",
-    "akaluni al-baraghith"
+    "Arabische dialecten",
+    "stamdialect Arabisch",
+    "akaluni al-baraghith",
+    "ma al-hijaziyya",
+    "lughat Tamim"
   ],
-  "definition": "In de boeken van de grammatica: een manier van spreken van één stam of groep Arabieren die afwijkt van het gewone gebruik: “er zijn twee lugha's in”.",
+  "definition": "In de boeken van de grammatica: de manier van spreken van één stam of streek van de Arabieren, waar die van de gewone afwijkt. Meervoud lughat.",
+  "facts": {
+    "english": "Dialect, afwijkend taalgebruik",
+    "plural": "لُغَاتٌ (lughat), tweevoud لُغَتَانِ (lughatani)",
+    "opposite": "لَحْنٌ (lahn), een fout"
+  },
   "body": [
-    "De grammatici verzamelden de gebruiken van de stammen, Tamim, Hijaz, Tayyi' en andere, en bewaarden ze als lughat naast de regel. De mensen van de Hijaz geven ma de werking van laysa (ma zaydun qa'iman), de Banu Tamim niet; en sommige Arabieren zetten een kenteken van het meervoud op een werkwoord voor zijn meervoudige fa'il, het gebruik dat de boeken “het dialect van akaluni al-baraghith” noemen, naar het voorbeeld “de vlooien aten mij”. Al-Zubaydi bericht dat 'Isa ibn 'Umar de eerste was die een boek bouwde op het gebruik van de meeste Arabieren en de rest lughat noemde."
+    "In een woordenboek is lugha “taal”. Wanneer een grammaticus schrijft وَهَذِهِ لُغَةُ أَهْلِ الْحِجَازِ (wa-hadhihi lughatu ahli al-Hijazi), “dit is de lugha van de mensen van de Hijaz”, bedoelt hij hun manier om één ding te zeggen. Het bekendste geval is ma, “niet”. De mensen van de Hijaz laten het werken zoals laysa en zetten de khabar in nasb: مَا زَيْدٌ قَائِمًا (ma Zaydun qa'iman). Tamim laat de zin zoals hij is: مَا زَيْدٌ قَائِمٌ (ma Zaydun qa'imun). Beide betekenen “Zayd staat niet”.",
+    "Een lugha is geen fout. Het is het goede Arabisch van wie het zeggen, en de grammatici schreven het op naast de regel. De Koran zelf kwam hier in het gebruik van de Hijaz: “dit is geen mens” (Yusuf 12:31) heeft basharan, in nasb.",
+    "Het woord wordt ook gebruikt voor de vormen van één enkel woord. De Hidaya zegt dat er lughat zijn in la'alla, “misschien”, zoals 'alla en la'anna, en de Marah al-arwah telt er drie voor qila, “er werd gezegd”. Een boek kan ze rangschikken: de zuiverste, de zeldzame, de minder goede.",
+    "Al-Zubaydi bericht dat 'Isa ibn 'Umar van Basra (gest. 149/766) de eerste was die een boek bouwde op wat de meeste Arabieren zeggen en de rest lughat noemde."
+  ],
+  "recognise": [
+    "Zie je lugha met de naam van een volk erachter: lees “in het gebruik van”.",
+    "Zie je “er zijn twee lugha's in” (fihi lughatani): lees “het wordt op twee manieren gezegd, en beide zijn juist”.",
+    "Vraag welk gebruik het boek als zijn regel neemt. Het andere staat er zodat je een vers of een leeswijze begrijpt, niet zodat je het navolgt."
+  ],
+  "kinds": [
+    {
+      "name": "De Hijaz",
+      "text": "Ma werkt zoals laysa. Na een onderbroken uitzondering altijd nasb."
+    },
+    {
+      "name": "Tamim",
+      "text": "Ma heeft geen werking. Zij, en de meeste mensen van Najd, laten de lange a naar de lange i neigen (imala)."
+    },
+    {
+      "name": "Tayyi'",
+      "text": "Dhu in de betekenis van alladhi: “mijn put is die ik groef”."
+    },
+    {
+      "name": "Een minder goed gebruik",
+      "text": "Gehoord, maar zwaar of zeldzaam: qula voor qila, “er werd gezegd”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Shadhdh, “onregelmatig”, wordt gezegd van een vorm die tegen de regel ingaat. Een lugha is regelmatig bij wie haar spreken. De twee kunnen samenkomen: “engelen volgen elkaar onder jullie op”, met een werkwoord in het meervoud voor zijn fa'il, is voor Ibn Hisham onregelmatig, en voor Ibn Malik een gebruik van sommige Arabieren."
+    }
   ],
   "examples": [
     {
-      "text": "“De vlooien aten mij”: het dialect dat het meervoud op het werkwoord aangeeft voor een meervoudige fa'il."
+      "text": "“De vlooien hebben mij opgegeten”. De naam van een lugha: sommige Arabieren zetten het kenteken van het meervoud op een werkwoord, hoewel zijn meervoudige fa'il volgt. In het gewone gebruik heeft het werkwoord hier geen waw.",
+      "source": "de Qatr al-nada"
+    },
+    {
+      "text": "Dit is geen mens: de ma van de Hijaz in de Koran.",
+      "source": "Yusuf 12:31",
+      "irab": [
+        {
+          "role": "partikel van ontkenning, dat werkt zoals laysa"
+        },
+        {
+          "role": "zijn ism: een aanwijzend naamwoord, mabni op de sukun, op de plaats van de raf'"
+        },
+        {
+          "role": "zijn khabar, in nasb met de fatha; in het gebruik van Tamim zou hij in raf' staan"
+        }
+      ]
+    },
+    {
+      "text": "“Hij antwoordde: de minnaar doden is niet verboden.” De dichter heeft iemand met een slanke gestalte naar zijn afkomst gevraagd. Door na ma haramu in raf' te zeggen, laat die zien dat hij van Tamim is.",
+      "source": "de Hidaya"
+    },
+    {
+      "text": "“En dhu is in de betekenis van alladhi in de lugha van de Banu Tayyi'”: hoe een boek een gebruik bericht voor het er een vers voor aanhaalt.",
+      "source": "de Hidaya"
     }
   ]
 }

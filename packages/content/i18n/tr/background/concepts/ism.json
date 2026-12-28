@@ -2,21 +2,97 @@
   "name": "İsim",
   "alsoKnownAs": [
     "isim",
+    "isim nedir arapça",
     "ism",
+    "arapçada isim",
+    "ismin alametleri",
+    "isim çeşitleri",
     "esma",
-    "isimler"
+    "arapça ad",
+    "ismin özellikleri"
   ],
-  "definition": "Kendi başına bir ma'nayı bir zamana bağlamadan gösteren kelime: bir kişi, bir şey veya bir özellik.",
+  "definition": "Kendi başına ma'nası olan ve bir zamana bağlı olmayan kelime: bir kişi, bir şey veya bir özellik; racul, “adam”, veya ilm, “ilim”, gibi.",
+  "facts": {
+    "english": "Ad (isim); ama zamir ve sıfat da",
+    "state": "Ref', nasb veya cerr, asla cezm değil",
+    "asks": "Kim? Ne?",
+    "plural": "أَسْمَاءٌ (esma)"
+  },
   "body": [
-    "İsimler adlandırır: رَجُلٌ (bir adam), كِتَابٌ (bir kitap), عِلْمٌ (ilim), زَيْدٌ (Zeyd). Fiilin aksine isim zaman taşımaz.",
-    "Acurrumiyye isme dört alamet verir: hafz kesresi, tenvin, elif-lam ve önünde hafz harfleri; فِي البَيْتِ (evde) örneğinde olduğu gibi. Bunlardan birini alan kelime isimdir."
+    "رَجُلٌ (raculün), “bir adam”, görebildiğiniz birini, عِلْمٌ (ilmün), “ilim”, göremediğiniz bir şeyi adlandırır. İkisi de ma'nasını kendi başına verir ve hiçbiri ne zaman olduğunu söylemez. Kitaplar ismi böyle tarif eder: kendi içinde bir ma'na gösterir, bu ma'na geçmiş, şimdiki veya gelecek zamanla birleşmez. الْيَوْمَ (el-yevme), “bugün”, bile isimdir: zaman onun adlandırdığı şeydir, bir işe eklenmiş bir şey değildir.",
+    "İsim, Türkçedeki addan daha geniştir. Zamirler (“o”), ism-i işaretler (“bu”), ism-i mevsuller (“-en kimse”), sıfatlar, ism-i failler ve ism-i mef'uller hep ona girer; çünkü ne fiildirler ne harf, ve haklarında bir şey söylenebilir.",
+    "Yeni başlayan ismi alametlerinden tanır. Acurrumiyye dört alamet verir: hafz (cerr), yani sondaki -i; tenvin, yani son harekeden sonraki -n; elif-lam; ve önünde bir cer harfi, فِي الْبَيْتِ (fi'l-beyti), “evde”, sözündeki gibi. Bir alamet yeter; bazıları ise hiç bir araya gelmez: isim ya elif-lam ya tenvin alır, ikisini birden almaz.",
+    "Bir alamet daha vardır ki bunlardan ileri uzanır: kelimenin hakkında bir şey söylenmesi. ضَرَبْتُ (darabtü), “vurdum”, kelimesindeki -tü elif-lam da tenvin de almaz, ama vurmak onun hakkında söylenir, öyleyse isimdir. Bir cümlenin kendisi hakkında konuştuğu şey yalnız isim olabilir. Basralılar isim adını sümüvden, “yükselmek”ten türetir, çünkü isim öteki iki çeşidin üstüne yükselir; Kufeliler vesmden, “damga”dan türetir."
+  ],
+  "recognise": [
+    "Önüne elif-lam koyun: الرَّجُلُ (er-raculü), “adam”. Bu doğru Arapça ise kelime isimdir.",
+    "Sonunda tenvin işitip işitmediğinize bakın: -ün, -en veya -in.",
+    "Önünde min, fi veya bi- gibi bir cer harfi arayın.",
+    "Onun hakkında bir şey söylenip söylenmediğini sorun. Elif-lam da tenvin de almayan zamirler ve ism-i işaretler böyle bulunur.",
+    "Sonundaki te'ye bakın. قَائِمَةٌ (kaimetün), “ayakta olan (kadın)”, kelimesindeki gibi harekeliyse isme aittir; darabet, “(o kadın) vurdu”, kelimesindeki sakin te ise fiile aittir."
+  ],
+  "kinds": [
+    {
+      "name": "Mu'reb isim",
+      "text": "Sonu, ona amel eden kelimeyle değişir: Zeydün, Zeyden, Zeydin."
+    },
+    {
+      "name": "Mebni isim",
+      "text": "Sonu her yerde aynı kalır, “bunlar”da olduğu gibi; i'rabı yalnız mahallindedir."
+    },
+    {
+      "name": "Camid isim",
+      "text": "Başka bir kelimeden türemiş değildir: “Zeyd senin kardeşindir” cümlesindeki “kardeşin”."
+    },
+    {
+      "name": "Müştak isim",
+      "text": "İsm-i fail, ism-i mef'ul veya ona benzer bir kelime: “ayakta”. Fiil gibi müstetir bir zamir taşır."
+    }
+  ],
+  "compare": [
+    {
+      "text": "ضَرْبٌ (darbün), “vurma”, ve ضَرَبَ (darabe), “vurdu”, aynı işi adlandırır. Fiil onunla birlikte bir zaman, geçmişi getirir. İsim getirmez."
+    },
+    {
+      "text": "الِابْتِدَاءُ (el-ibtidaü), “başlama”, ile مِنْ (min), “-den”, özünde aynı ma'nayı taşır. Birincisi hakkında konuşabilirsiniz: “başlamak zordur”. İkincisi ise nereden olduğunu eklemedikçe bir şey söylemez."
+    }
   ],
   "examples": [
     {
-      "text": "el-kitabü, kitap: elif-lam ismi gösterir."
+      "text": "Kitap: elif-lam ismi gösterir."
     },
     {
-      "text": "kitabün, bir kitap: tenvin ismi gösterir."
+      "text": "Bir kitap: tenvin ismi gösterir."
+    },
+    {
+      "text": "Ben ayaktayım.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "isim, çünkü onun hakkında bir şey söylenir: zamir, mübteda, mahallen merfu"
+        },
+        {
+          "role": "isim, çünkü tenvin alır: haber, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Hamd, alemlerin Rabbi olan Allah'a mahsustur. Her biri bir alamet taşıyan dört isim.",
+      "source": "Fatiha 1/2",
+      "irab": [
+        {
+          "role": "isim, çünkü elif-lamı vardır: mübteda, zamme ile merfu"
+        },
+        {
+          "role": "cerr lamı ve Allah lafzı, kesre ile mecrur; söylenmeyen “yerleşti”ye müteallik: haber"
+        },
+        {
+          "role": "isim, çünkü mecrurdur: Allah lafzının sıfatı, kesre ile mecrur; muzaf"
+        },
+        {
+          "role": "isim, çünkü elif-lamı vardır ve mecrurdur: muzafun ileyh, ya ile mecrur"
+        }
+      ]
     }
   ]
 }

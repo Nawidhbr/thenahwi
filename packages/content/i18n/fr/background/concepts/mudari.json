@@ -4,21 +4,108 @@
   "alsoKnownAs": [
     "mudari",
     "mudâri'",
+    "moudari",
+    "fi'l mudari",
+    "al-fi'l al-mudari",
+    "présent en arabe",
+    "futur en arabe",
+    "inaccompli",
     "présent-futur",
-    "présent",
-    "inaccompli"
+    "anaytu",
+    "verbe au présent arabe"
   ],
-  "definition": "Un verbe qui commence par l'une des lettres أ ن ي ت et indique un acte présent ou à venir. Sa finale change avec la phrase.",
+  "definition": "Le verbe de ce qui a lieu maintenant ou plus tard : yansuru, « il aide, il aidera ». Il commence par hamza, n, y ou t, et sa finale change dans la phrase.",
+  "facts": {
+    "english": "Présent et futur, inaccompli",
+    "state": "Raf', nasb ou jazm",
+    "opposite": "Al-mâdî, le passé"
+  },
   "body": [
-    "يَنْصُرُ (« il aide »), تَنْصُرُ (« tu aides ; elle aide »), أَنْصُرُ (« j'aide »), نَنْصُرُ (« nous aidons »). Al-Âjurrûmiyya réunit ses quatre lettres dans le mot أَنَيْتُ.",
-    "C'est le seul verbe qui ait l'i'râb : marfû' quand rien ne le régit (يَنْصُرُ), mansûb après لَنْ (لَنْ يَنْصُرَ) et majzûm après لَمْ (لَمْ يَنْصُرْ)."
+    "يَنْصُرُ (yansuru), c'est « il aide » et aussi « il aidera ». Une seule forme sert pour le présent et pour le futur, et c'est le contexte qui tranche. Avec sa- ou sawfa en tête, il ne reste que le futur : سَوْفَ يَفْعَلُ (sawfa yaf'alu), « il fera ».",
+    "Il se forme du passé en ajoutant en tête l'une de quatre lettres. La hamza est pour « je » : أَنْصُرُ (ansuru). Le nûn est pour « nous » : نَنْصُرُ (nansuru). Le yâ' est pour « il » et « ils » : يَنْصُرُ (yansuru). Le tâ' est pour « tu », pour « elle » et pour deux femmes : تَنْصُرُ (tansuru). Les livres les réunissent en un seul mot, أَنَيْتُ (anaytu) ou أَتَيْنَ (atayna). La lettre a une fatha, mais une damma quand le passé a quatre lettres : أَكْرَمَ (akrama), يُكْرِمُ (yukrimu).",
+    "C'est le seul verbe qui ait l'i'râb, une finale qui change avec son régissant. Quand rien ne le régit, il est au raf' : yansuru. Après لَنْ (lan), il est au nasb : لَنْ يَنْصُرَ (lan yansura), « il n'aidera pas ». Après لَمْ (lam), il est au jazm : لَمْ يَنْصُرْ (lam yansur), « il n'a pas aidé ». Dans يَنْصُرُونَ (yansurûna), « ils aident », le dernier nûn est le signe du raf', et il tombe au nasb et au jazm.",
+    "Son nom dit pourquoi il a l'i'râb : mudâri' veut dire « ressemblant ». يَضْرِبُ (yadribu) a le même ordre de voyelles et de lettres quiescentes que le participe ضَارِبٌ (dâribun), et sert comme lui pour deux temps. On lui a donc donné ce qui appartient au nom. Deux nûn lui ôtent de nouveau l'i'râb : le nûn des femmes, يَنْصُرْنَ (yansurna), et un nûn d'insistance qui lui est directement joint."
+  ],
+  "recognise": [
+    "Mettez lam devant lui. Un mot qui peut suivre lam est un mudâri' : لَمْ يَنْصُرْ (lam yansur).",
+    "Regardez la première lettre : hamza, nûn, yâ' ou tâ', et ajoutée. Dans أَكْرَمَ (akrama), « il a honoré », la hamza appartient au schème, et dans نَصَرَ (nasara) le nûn est de la racine : tous deux sont au passé.",
+    "Lisez la fin. Une damma, ou un nûn après une voyelle longue, veut dire raf'. Une fatha veut dire nasb, un sukûn jazm. Si le nûn a disparu, regardez le mot qui précède : lan ou lam ?",
+    "Avec le tâ', demandez qui est visé. تَنْصُرُ (tansuru), c'est « tu aides » ou « elle aide », et seule la phrase le dit."
+  ],
+  "kinds": [
+    {
+      "name": "Au raf'",
+      "text": "Quand rien ne le met au nasb ni au jazm. Son signe est la damma, ou le nûn après un pronom."
+    },
+    {
+      "name": "Au nasb",
+      "text": "Après lan, « ne… pas » au futur, et ses semblables. Son signe est la fatha, ou la suppression de ce nûn."
+    },
+    {
+      "name": "Au jazm",
+      "text": "Après lam, « ne… pas » au passé, et ses semblables. Son signe est le sukûn, la suppression du nûn, ou celle d'une dernière lettre faible."
+    },
+    {
+      "name": "Fixe",
+      "text": "Avec le nûn des femmes, sur le sukûn, quoi qu'il y ait devant lui. Avec un nûn d'insistance directement joint, sur la fatha."
+    }
+  ],
+  "compare": [
+    {
+      "text": "نَصَرَ (nasara), c'est « il a aidé », يَنْصُرُ (yansuru) « il aide ». Le passé n'a rien d'ajouté en tête, et sa finale est fixe. Le mudâri' a l'une des quatre lettres en tête, et sa finale change."
+    },
+    {
+      "text": "اُنْصُرْ (unsur), c'est « aide ! », لَا تَنْصُرْ (lâ tansur) « n'aide pas ! ». Le second est un mudâri' au jazm après le lâ de l'interdiction, et il a encore son tâ'. L'impératif l'a perdu."
+    }
   ],
   "examples": [
     {
-      "text": "yansuru, « il aide » : marfû'."
+      "text": "Il aide, ou il aidera.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "racine n-s-r, schème yaf'ulu ; le yâ' est la lettre ajoutée ; mudâri' au raf' par la damma ; son agent est un « il » caché"
+        }
+      ]
     },
     {
-      "text": "lam yansur, « il n'a pas aidé » : majzûm après lam."
+      "text": "Il n'a pas aidé.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "particule de négation : elle met le verbe au jazm et tourne son temps vers le passé"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn ; son agent est un « il » caché"
+        }
+      ]
+    },
+    {
+      "text": "C'est Toi seul que nous adorons.",
+      "source": "al-Fâtiha 1:5",
+      "irab": [
+        {
+          "role": "pronom isolé, complément d'objet placé en tête, en position de nasb"
+        },
+        {
+          "role": "mudâri' au raf' par la damma ; le nûn est pour « nous », qui est son agent caché"
+        }
+      ]
+    },
+    {
+      "text": "Je ne quitterai pas le pays.",
+      "source": "Yûsuf 12:80",
+      "irab": [
+        {
+          "role": "le fâ' coordonne ; lan nie le futur et met le verbe au nasb"
+        },
+        {
+          "role": "mudâri' au nasb par la fatha ; ici un verbe complet, « quitter » ; la hamza est pour « je », son agent caché"
+        },
+        {
+          "role": "son complément d'objet, au nasb par la fatha"
+        }
+      ]
     }
   ]
 }

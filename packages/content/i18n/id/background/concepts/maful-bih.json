@@ -1,22 +1,105 @@
 {
   "name": "Maf'ul bih",
   "alsoKnownAs": [
+    "maful bih",
     "maf'ul bih",
+    "maf'ul bihi",
     "maful bihi",
-    "maf'ul",
-    "yang dikenai perbuatan"
+    "maf'ul bih adalah",
+    "contoh maful bih",
+    "pengertian maf'ul bih",
+    "objek dalam bahasa arab",
+    "isim maf'ul bih"
   ],
-  "definition": "Isim manshub yang dikenai perbuatan, seperti 'Amran dalam dharaba Zaidun 'Amran.",
+  "definition": "Isim manshub yang dikenai perbuatan fa'il: 'Amran dalam dharaba Zaidun 'Amran, “Zaid telah memukul 'Amr”.",
+  "facts": {
+    "english": "Objek (penderita)",
+    "state": "Nashab",
+    "asks": "Siapa? Apa?",
+    "opposite": "Fa'il"
+  },
   "body": [
-    "Dalam ضَرَبَ زَيْدٌ عَمْرًا (Zaid telah memukul 'Amr), 'Amran adalah maf'ul bih: pukulan itu mengenainya. Hanya fi'il muta'addi yang membutuhkannya; قَامَ (dia telah berdiri) tidak membutuhkannya.",
-    "Jurumiyah mendefinisikannya sebagai isim manshub yang dikenai perbuatan. Ia juga bisa berupa dhamir: نَصَرَنِي (dia telah menolongku), dengan -ni sebagai maf'ul bih."
+    "Dalam ضَرَبَ زَيْدٌ عَمْرًا (dharaba Zaidun 'Amran), “Zaid telah memukul 'Amr”, Zaid melakukan pemukulan dan perbuatan itu jatuh pada 'Amr. 'Amran adalah maf'ul bih, “yang dikenai perbuatan”. Yang menunjukkannya adalah nashab, bukan tempatnya: ضَرَبَ عَمْرًا زَيْدٌ (dharaba 'Amran Zaidun) tetap berarti bahwa Zaid memukul 'Amr.",
+    "Hanya fi'il muta'addi yang mempunyai maf'ul bih seperti ini. Sesudah fi'il lazim, perbuatan itu sampai kepada isim melalui huruf: مَرَرْتُ بِزَيْدٍ (marartu bi-Zaidin), “aku telah melewati Zaid”, dengan Zaid yang majrur. Sebagian fi'il mempunyai dua maf'ul: أَعْطَيْتُ زَيْدًا دِرْهَمًا (a'thaitu Zaidan dirhaman), “aku telah memberi Zaid satu dirham”.",
+    "Maf'ul bih bisa berupa dhamir, seperti -ni dalam ضَرَبَنِي (dharabani), “ia telah memukulku”. Dhamir tidak berubah akhirnya, maka dikatakan bahwa ia pada tempat nashab. Ketika fa'il tidak disebut, maf'ul bih menggantikan tempatnya dan menjadi marfu'.",
+    "Maf'ul bih adalah tambahan (fadhlah): jumlah dapat berdiri tanpanya. Ia boleh datang sebelum fi'ilnya: زَيْدًا ضَرَبْتُ (Zaidan dharabtu), “Zaid-lah yang aku pukul”. Fi'ilnya boleh dibuang apabila sudah diketahui. Sesudah ya, dalam tahdzir, dan dalam ungkapan tetap seperti أَهْلًا وَسَهْلًا (ahlan wa sahlan), “selamat datang”, fi'ilnya wajib dibuang. Kitab-kitab menghitung lima maf'ul; hanya yang satu ini yang membutuhkan fi'il muta'addi."
+  ],
+  "recognise": [
+    "Temukan fi'il dan fa'ilnya, lalu tanyakan “siapa?” atau “apa?”: Zaid memukul siapa? 'Amr.",
+    "Periksalah akhirnya: nashab, di mana pun kata itu berada, sebelum fa'il atau bahkan sebelum fi'il.",
+    "Pada akhir fi'il, -ni, -ka, dan -hu adalah maf'ul bih, sedangkan -tu, -ta, dan -ti adalah fa'il. Untuk -na lihatlah huruf sebelumnya: ضَرَبْنَا (dharabna), dengan sukun, berarti “kami telah memukul”; ضَرَبَنَا (dharabana), dengan fathah, “ia telah memukul kami”.",
+    "Singkirkan empat maf'ul yang lain: mereka menerangkan perbuatan itu sendiri, kapan atau di mana, mengapa, atau bersama apa."
+  ],
+  "kinds": [
+    {
+      "name": "Isim zhahir",
+      "text": "Isim yang diucapkan, manshub."
+    },
+    {
+      "name": "Dhamir muttashil",
+      "text": "Bersambung pada akhir fi'il, pada tempat nashab. Nun sebelum -i hanya melindungi harakat fi'il."
+    },
+    {
+      "name": "Dhamir munfashil",
+      "text": "Bentuk-bentuk dengan iyya-, dipakai apabila dhamir tidak dapat disambungkan, terutama ketika ia datang di depan."
+    }
   ],
   "examples": [
     {
-      "text": "Zaid telah memukul 'Amr: 'Amran adalah maf'ul bih."
+      "text": "Zaid telah memukul 'Amr.",
+      "source": "Hidayatun Nahwi",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "fa'ilnya, marfu' dengan dhammah"
+        },
+        {
+          "role": "maf'ul bih, manshub dengan fathah"
+        }
+      ]
     },
     {
-      "text": "Pelajar itu telah menulis pelajaran: ad-darsa adalah maf'ul bih."
+      "text": "Pelajar itu telah menulis pelajaran.",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "fa'ilnya, marfu' dengan dhammah"
+        },
+        {
+          "role": "maf'ul bih, manshub dengan fathah"
+        }
+      ]
+    },
+    {
+      "text": "Hanya kepada-Mu kami menyembah.",
+      "source": "al-Fatihah 1:5",
+      "irab": [
+        {
+          "role": "dhamir munfashil pada tempat nashab, maf'ul bih; karena didahulukan, ia menambahkan makna “hanya”"
+        },
+        {
+          "role": "fi'il mudhari', marfu' dengan dhammah; fa'ilnya dhamir mustatir: “kami”"
+        }
+      ]
+    },
+    {
+      "text": "Dan ketika Tuhannya menguji Ibrahim: maf'ul bih berada sebelum fa'il.",
+      "source": "al-Baqarah 2:124"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Maf'ul bih adalah yang dipukul, maf'ul muthlaq adalah pemukulan itu sendiri. Dalam ضَرَبْتُ زَيْدًا (dharabtu Zaidan), “aku telah memukul Zaid”, perbuatan itu jatuh pada Zaid. Dalam ضَرَبْتُ ضَرْبًا (dharabtu dharban), “aku benar-benar telah memukul”, tidak ada orang bernama “pemukulan” yang dipukul."
+    },
+    {
+      "text": "Suatu hari bisa menjadi salah satunya. Dalam يَخَافُونَ يَوْمًا (yakhafuna yauman), “mereka takut akan suatu hari” (an-Nur 24:37), hari itulah yang mereka takuti: maf'ul bih. Dalam صُمْتُ يَوْمَ الْجُمُعَةِ (shumtu yaumal-jumu'ati), “aku telah berpuasa pada hari Jumat”, itulah waktu aku berpuasa: zharaf."
+    },
+    {
+      "text": "Fa'il itu marfu', maf'ul bih manshub. Apabila akhir keduanya tidak dapat didengar, yang pertama adalah fa'il: ضَرَبَ مُوسَى عِيسَى (dharaba Musa 'Isa), “Musa telah memukul 'Isa”, dua orang laki-laki."
     }
   ]
 }

@@ -1,22 +1,101 @@
 {
   "name": "Fi'il mu'tal",
   "alsoKnownAs": [
-    "mu'tal",
-    "mutall",
     "fi'il mu'tal",
-    "huruf 'illat"
+    "fiil mu'tal",
+    "fi'il mu'tall",
+    "bina' mu'tal",
+    "fi'il yang ada huruf illat",
+    "mu'tal fa' 'ain lam",
+    "pembagian fi'il mu'tal",
+    "mitsal ajwaf naqish lafif",
+    "contoh fi'il mu'tal"
   ],
-  "definition": "Fi'il yang salah satu huruf akarnya huruf 'illat (wawu, ya', atau alif). Huruf-huruf ini sering berubah atau dibuang ketika fi'il itu ditashrif.",
+  "definition": "Fi'il yang akarnya mengandung huruf 'illat (wawu, ya', atau alif), yang sering berubah atau dibuang: qala, “dia telah berkata”, dari akar q-w-l.",
+  "facts": {
+    "english": "Tidak ada padanannya",
+    "opposite": "الصَّحِيحُ (ash-shahihu), fi'il shahih"
+  },
   "body": [
-    "قَالَ (dia telah berkata) berakar ق و ل: wawu-nya tampak dalam يَقُولُ tetapi berubah menjadi alif dalam قَالَ. رَمَى (dia telah melempar) berakar ر م ي. وَعَدَ (dia telah berjanji) kehilangan wawu-nya dalam يَعِدُ.",
-    "Kitab-kitab menamai fi'il mu'tal menurut tempat huruf 'illatnya: mitsal di awal (وَعَدَ), ajwaf di tengah (قَالَ), naqish di akhir (رَمَى). Kaidah-kaidah perubahan ini, i'lal, merupakan bagian besar dari ilmu sharaf."
+    "Akar قَالَ (qala), “dia telah berkata”, adalah q-w-l. Wawunya terdengar dalam يَقُولُ (yaqulu), “dia berkata”. Dalam qala ia telah menjadi alif, dan dalam قُلْ (qul), “katakanlah!”, ia dibuang. Fi'il yang akarnya mengandung huruf seperti itu disebut mu'tal. Hurufnya tiga, wawu, ya', dan alif: huruf 'illat, “huruf penyakit”.",
+    "Alif tidak pernah menjadi huruf asli dalam fi'il. Al-'Izzi dan asy-Syafiyah sama-sama mengatakannya: di mana sebuah akar tampak mempunyainya, ia berasal dari wawu atau ya'. Fi'il mudhari' atau mashdarnya menunjukkan yang mana. Yaqulu dan قَوْلٌ (qaulun), “perkataan”, menunjukkan wawu qala; يَرْمِي (yarmi), “dia melempar”, menunjukkan ya' رَمَى (rama), “dia telah melempar”.",
+    "Fi'il mu'tal dinamai menurut tempat huruf 'illatnya: di awal (mitsal), di tengah (ajwaf), di akhir (naqish), atau dua sekaligus (lafif). Al-'Izzi menghitung tujuh macam seluruhnya, tetapi dua di antaranya hanya ditemukan pada isim, seperti يَوْمٌ (yaumun), “hari”.",
+    "Fi'il mu'tal bukan daftar pengecualian. Al-Maqshud mengajarkan satu cara untuk semuanya: bentuklah sebagaimana dari fi'il shahih, lalu terapkan kaidah yang cocok. Maka yaqulu bermula sebagai يَقْوُلُ (yaqwulu), dengan wazan yanshuru, “dia menolong”. Harakat wawu berpindah ke belakang kepada qaf, dan tinggallah yaqulu. Perubahan-perubahan seperti itu disebut i'lal."
+  ],
+  "recognise": [
+    "Lihatlah huruf kedua dan ketiga dari madhi yang tiga huruf. Alif di sana, seperti dalam qala atau rama, adalah wawu atau ya' yang menyamar.",
+    "Lihatlah mudhari'nya. Jika satu huruf tampak hilang sesudah huruf mudhara'ah, seperti dalam ya'idu, “dia berjanji”, ada wawu yang dibuang.",
+    "Ambillah mashdar atau bentuk “aku” untuk menemukan huruf itu sendiri: qaul, ramaitu, “aku telah melempar”.",
+    "Fi'il amar yang terdiri dari dua huruf, seperti qul, atau satu huruf, seperti qi, “jagalah!”, kebanyakan menunjuk kepada akar yang mu'tal. Tetapi khudz, kul, dan mur, “ambillah!, makanlah!, perintahkanlah!”, berasal dari akar yang mengandung hamzah."
+  ],
+  "kinds": [
+    {
+      "name": "Huruf 'illat di awal (mitsal)",
+      "text": "Wawunya dibuang dalam mudhari' jika sesudahnya ada kasrah."
+    },
+    {
+      "name": "Huruf 'illat di tengah (ajwaf)",
+      "text": "Fi'il yang “berongga”: alif dalam madhi, bunyi panjang dalam mudhari'."
+    },
+    {
+      "name": "Huruf 'illat di akhir (naqish)",
+      "text": "Fi'il yang “kurang”: ia kehilangan huruf terakhirnya dalam jazem, lam yarmi, “dia tidak melempar”."
+    },
+    {
+      "name": "Huruf 'illat di dua tempat (lafif)",
+      "text": "Kedua huruf 'illat itu berdampingan, seperti dalam thawa, “melipat”, atau terpisah, seperti dalam waqa, “menjaga”."
+    }
   ],
   "examples": [
     {
-      "text": "qala, yaqulu: ajwaf."
+      "text": "qala yaqulu, “berkata”: ajwaf.",
+      "source": "al-Maqshud",
+      "irab": [
+        {
+          "role": "fi'il madhi, akar q-w-l, dari qawala, mengikuti wazan fa'ala: wawu berharakat sesudah fathah dan menjadi alif"
+        },
+        {
+          "role": "fi'il mudhari', dari yaqwulu, mengikuti wazan yaf'ulu: dhammah wawu berpindah ke belakang kepada qaf"
+        }
+      ]
     },
     {
-      "text": "rama, yarmi: naqish."
+      "text": "rama yarmi, “melempar”: naqish.",
+      "source": "al-'Izzi",
+      "irab": [
+        {
+          "role": "fi'il madhi, akar r-m-y, dari ramaya: ya' berharakat sesudah fathah dan menjadi alif"
+        },
+        {
+          "role": "fi'il mudhari', dari yarmiyu, mengikuti wazan yaf'ilu: dhammah terlalu berat pada ya' dan tidak diucapkan"
+        }
+      ]
+    },
+    {
+      "text": "Dan dia tidak takut kecuali kepada Allah.",
+      "source": "at-Taubah 9:18",
+      "irab": [
+        {
+          "role": "wawu 'athaf; lam menafikan dan menjazemkan fi'il"
+        },
+        {
+          "role": "fi'il mudhari', majzum, tandanya dibuangnya alif yakhsya; akar kh-sy-y; fa'ilnya dhamir mustatir: “dia”"
+        },
+        {
+          "role": "huruf istitsna', di sini tidak beramal"
+        },
+        {
+          "role": "maf'ul bih, manshub dengan fathah: jumlah sebelum illa belum mempunyai maf'ul bih"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Letakkan نَصَرَ يَنْصُرُ (nashara yanshuru), “menolong”, di samping qala yaqulu. Pada yang pertama huruf tengahnya sama dalam kedua bentuk, pada yang kedua ia alif lalu u panjang. Dalam nahwu yang ditanyakan hanya huruf terakhir: di sana yarmi mu'tal, tetapi yaqulu tidak."
+    },
+    {
+      "text": "Hamzah bukan huruf 'illat: سَأَلَ (sa'ala), “dia telah bertanya”, berjalan seperti fi'il shahih. Tetapi sebuah fi'il dapat mempunyai keduanya. جَاءَ (ja'a), “dia telah datang”, mempunyai huruf 'illat di tengah dan hamzah di akhir."
     }
   ]
 }

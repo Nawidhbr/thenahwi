@@ -1,23 +1,93 @@
 {
   "name": "Fi'il shahih",
   "alsoKnownAs": [
-    "shahih",
-    "sahih",
-    "salim",
     "fi'il shahih",
-    "fi'il salim"
+    "fiil shahih",
+    "fi'il shohih",
+    "fi'il sahih",
+    "bina' shahih",
+    "fi'il salim",
+    "fi'il shahih salim",
+    "shahih dan mu'tal",
+    "contoh fi'il shahih"
   ],
-  "definition": "Fi'il yang huruf-huruf akarnya tidak mengandung satu pun huruf 'illat: wawu, ya', dan alif.",
+  "definition": "Fi'il yang akarnya tanpa huruf 'illat (wawu, ya', alif), seperti nashara, “menolong”. Dalam kebanyakan kitab dasar juga tanpa hamzah dan huruf ganda.",
+  "facts": {
+    "english": "Tidak ada padanannya; kata kerja beraturan",
+    "opposite": "الْمُعْتَلُّ (al-mu'tallu), fi'il mu'tal"
+  },
   "body": [
-    "نَصَرَ، ضَرَبَ، كَتَبَ adalah fi'il shahih. Huruf-hurufnya tetap apa adanya dalam setiap bentuk, sehingga tashrifnya mengikuti wazan-wazan dengan tepat.",
-    "Di dalam fi'il shahih, kitab-kitab membedakan salim (tanpa hamzah dan tanpa huruf yang ditasydid, seperti نَصَرَ), mahmuz (dengan hamzah, seperti أَكَلَ), dan mudha'af ('ain fi'il dan lam fi'ilnya sama, seperti مَدَّ). Alat tashrif The Nahwi bekerja pada fi'il salim."
+    "Setiap fi'il ditimbang dengan فَعَلَ (fa'ala): huruf asli pertamanya disebut fa', yang kedua 'ain, yang ketiga lam. Dalam نَصَرَ (nashara), “dia telah menolong”, huruf-huruf itu nun, shad, dan ra'. Tidak satu pun berupa wawu, ya', atau alif, yaitu huruf 'illat yang berubah satu menjadi yang lain atau dibuang. Maka ketiganya terdengar dalam setiap bentuk: يَنْصُرُ (yanshuru), “dia menolong”, اُنْصُرْ (unshur), “tolonglah!”, نَاصِرٌ (nashirun), “yang menolong”.",
+    "Seberapa luas cakupan nama ini berbeda dari kitab ke kitab. Dalam Bina' al-Af'al, al-Maqshud, dan Marah al-Arwah, fi'il shahih tidak mempunyai huruf 'illat, hamzah, atau huruf ganda. Maka أَكَلَ (akala), “dia telah makan”, dan مَدَّ (madda), “dia telah memanjangkan”, di sana tidak shahih. Asy-Syafiyah hanya membagi dua: yang mempunyai huruf 'illat adalah mu'tal, dan semua selebihnya shahih, termasuk akala dan madda. Al-'Izzi menamai fi'il yang bebas dari ketiganya السَّالِمُ (as-salim). Maka setiap fi'il salim adalah shahih dalam arti luas menurut asy-Syafiyah, tetapi akala di sana shahih dan bukan salim.",
+    "Marah al-Arwah memberi alasan bagi arti yang sempit. Hamzah dapat diringankan menjadi huruf 'illat, dan salah satu dari dua huruf sejenis pun dapat berubah menjadi huruf 'illat. Fi'il-fi'il seperti itu tidak selalu mempertahankan hurufnya.",
+    "Hanya akarnya yang dihitung. أَكْرَمَ (akrama), “dia telah memuliakan”, diawali hamzah, tetapi hamzah itu tambahan. Akarnya k-r-m, dan fi'il itu shahih. Fi'il shahih juga menjadi ukuran bagi semua yang lain. Al-Maqshud ditutup dengan nasihat ini: bentuklah setiap bentuk sebagaimana dari fi'il shahih, dan ubahlah hanya apa yang diperintahkan kaidah."
+  ],
+  "recognise": [
+    "Ambillah fi'il madhi dalam bentuk “dia” dan tinggalkan huruf-huruf tambahannya. Yang tersisa adalah akarnya.",
+    "Carilah di dalamnya wawu, ya', atau alif. Alif di sana selalu berasal dari wawu atau ya' yang berubah, maka qala, “dia telah berkata”, dan rama, “dia telah melempar”, adalah mu'tal.",
+    "Carilah hamzah, atau huruf yang sama dua kali di akhirnya. Dengan salah satunya, kebanyakan kitab dasar tidak lagi menyebut fi'il itu shahih.",
+    "Jika Anda tidak menemukan satu pun, fi'il itu shahih, dan bentuk-bentuknya mengikuti wazan dengan tepat."
+  ],
+  "kinds": [
+    {
+      "name": "Bebas dari ketiganya (salim)",
+      "text": "Tanpa huruf 'illat, tanpa hamzah, tanpa huruf ganda. Bagi kitab-kitab yang memakai arti sempit, inilah satu-satunya fi'il shahih."
+    },
+    {
+      "name": "Dengan hamzah (mahmuz)",
+      "text": "Shahih dalam asy-Syafiyah, golongan tersendiri dalam kitab-kitab dasar."
+    },
+    {
+      "name": "Dengan huruf ganda (mudha'af)",
+      "text": "Huruf asli kedua dan ketiganya sama. Shahih dalam asy-Syafiyah, golongan tersendiri dalam kitab-kitab dasar."
+    }
   ],
   "examples": [
     {
-      "text": "kataba yaktubu: shahih; setiap huruf tetap."
+      "text": "kataba yaktubu, “menulis”: setiap huruf asli tetap.",
+      "irab": [
+        {
+          "role": "fi'il madhi, akar k-t-b, wazan fa'ala: kaf adalah fa', ta' 'ain, ba' lam"
+        },
+        {
+          "role": "fi'il mudhari', wazan yaf'ulu: ya' adalah huruf mudhara'ah, dan ketiga huruf asli mengikuti tanpa berubah"
+        }
+      ]
     },
     {
-      "text": "akala, dia telah makan: shahih, dengan hamzah (mahmuz)."
+      "text": "akala, “dia telah makan”: shahih menurut asy-Syafiyah, mahmuz menurut kitab-kitab dasar."
+    },
+    {
+      "text": "akrama, “dia telah memuliakan”: shahih, meskipun diawali hamzah.",
+      "source": "al-'Izzi",
+      "irab": [
+        {
+          "role": "fi'il madhi, akar k-r-m, wazan af'ala: hamzah termasuk wazan, bukan akar"
+        }
+      ]
+    },
+    {
+      "text": "Bukankah Kami telah melapangkan dadamu untukmu?",
+      "source": "asy-Syarh 94:1",
+      "irab": [
+        {
+          "role": "hamzah istifham; lam menafikan dan menjazemkan fi'il"
+        },
+        {
+          "role": "fi'il mudhari', majzum dengan sukun; akar sy-r-h, wazan naf'al, ketiga hurufnya tetap di tempatnya; fa'ilnya dhamir mustatir: “Kami”"
+        },
+        {
+          "role": "huruf jar dan dhamirnya, pada tempat jar; muta'alliq dengan fi'ilnya"
+        },
+        {
+          "role": "maf'ul bih, manshub dengan fathah; kaf adalah mudhaf ilaih, pada tempat jar"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Fi'il shahih mempertahankan hurufnya: نَصَرْتُ (nashartu), “aku telah menolong”, masih mempunyai ketiganya. Fi'il mu'tal dapat kehilangan satu: قُلْتُ (qultu), “aku telah berkata”, hanya mempunyai qaf dan lam dari q-w-l. Dalam nahwu kedua kata itu hanya melihat huruf terakhir, karena tanda-tanda i'rab berada di sana. Maka يَقُومُ (yaqumu), “dia berdiri”, mu'tal dalam sharaf dan dihitung shahih dalam nahwu (al-Kafiyah)."
     }
   ]
 }

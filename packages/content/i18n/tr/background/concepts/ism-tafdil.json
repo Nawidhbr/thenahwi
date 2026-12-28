@@ -2,17 +2,107 @@
   "name": "İsm-i tafdil",
   "alsoKnownAs": [
     "ism-i tafdil",
-    "ef'al",
+    "ismi tafdil",
+    "ism-i tafdîl",
+    "ef'al-i tafdil",
     "ef'alü't-tafdil",
-    "üstünlük ismi"
+    "üstünlük derecesi",
+    "en üstünlük derecesi",
+    "karşılaştırma sıfatı",
+    "Arapçada daha ve en"
   ],
-  "definition": "Bir şeyin bir özelliğe başka bir şeyden daha fazla sahip olduğunu söyleyen ef'al vezninde bir isim: ekber, ‘daha büyük’.",
+  "definition": "Bir şeyin bir özelliğe başkasından daha çok sahip olduğunu söyleyen ef'al vezninde isim: ekber, “daha büyük, en büyük”.",
+  "facts": {
+    "english": "Üstünlük ve en üstünlük derecesi (daha, en)",
+    "asks": "Kim daha çok, kim en çok?",
+    "state": "Gayr-i munsarif: tenvinsiz, cerri fetha ile"
+  },
   "body": [
-    "Kıyaslamaya elverişli sülasi bir fiilden, müzekker için ef'al, müennes için fu'la vezninde yapılır. Üç şekilde kullanılır: ardından min ile (ekberu min…), elif-lam ile (el-ekberu) veya izafetle (ekberu'l-kavmi). Bir fiil bu vezne elverişli olmadığında kitaplar masdardan önce eşeddü veya ekser getirir. Elfiyye ve Katrü'n-neda onun ismine ne zaman uyduğunu, ne zaman uymadığını ortaya koyar."
+    "زَيْدٌ أَفْضَلُ مِنْ عَمْرٍو (Zeydün efdalü min Amrin), “Zeyd Amr'dan daha faziletlidir” sözünde iki kişi bir özelliği paylaşır ve birinde o daha çoktur. Bunu söyleyen efdalü kelimesi ism-i tafdildir. Arapça “daha” ve “en” için aynı kelimeyi kullanır. Müzekkeri ef'al, müennesi fu'la veznindedir: أَكْبَرُ (ekberu), الْكُبْرَى (el-kübra).",
+    "Yalnız özelliği az veya çok olabilen sülasi mücerred bir fiilden yapılır; bir renkten veya kusurdan yapılmaz, çünkü orada ef'al zaten düz sıfattır: ahmer “kırmızı”dır, “daha kırmızı” değil. Böyle fiiller için “daha şiddetli” veya “daha çok” demek olan bir kelime alınır ve ardına masdar temyiz olarak konur: هُوَ أَشَدُّ حُمْرَةً مِنْهُ (hüve eşeddü humraten minhü), “o, bundan daha kırmızıdır”. Üç kelime çok kullanıldığı için hemzesini kaybetmiştir: hayr, “daha iyi”, şerr, “daha kötü” ve şiirde habb, “daha sevgili”.",
+    "Üç şekilden biriyle kullanılır, hiçbir zaman ikisiyle birden değil: min ile, elif-lam ile veya izafetle. Nitelediği isme göre değişip değişmeyeceğine bu şekil karar verir. Üstün gelinen biliniyorsa min hazfedilebilir: اللَّهُ أَكْبَرُ (Allahü ekberu), “Allah daha büyüktür”, her şeyden.",
+    "Ameli zayıftır. Faili, içinde müstetir olan bir zamirdir; hiçbir mef'ulü de mansub yapmaz. Zeyd'in gözündeki sürme hakkındaki meşhur bir cümle, onun bir ismi merfu yaptığı istisnadır."
+  ],
+  "recognise": [
+    "Tenvinsiz ef'al vezninde veya müennes için fu'la vezninde bir kelime.",
+    "Ardından min'i, önünde elif-lamı veya muzaf olduğu mecrur bir ismi arayın.",
+    "Kıyaslayıp kıyaslamadığını sorun. Sonu fethalı ekrame bir fiildir, “ikram etti”; ahmer bir renktir. İkisi de kıyaslamaz.",
+    "Sonra uyumuna bakın: min gelince müfred müzekker olmalıdır."
+  ],
+  "kinds": [
+    {
+      "name": "Min ile: “…den daha”",
+      "text": "Nitelenen kim olursa olsun, iki Zeyd de olsa Hind de olsa, daima müfred müzekkerdir."
+    },
+    {
+      "name": "Elif-lam ile",
+      "text": "Her na't gibi uyar ve min almaz: “Hind en faziletli olandır”."
+    },
+    {
+      "name": "Ma'rife bir isme muzaf",
+      "text": "Bilinen bir topluluğun en iyisi. Olduğu gibi kalabilir veya uyabilir."
+    },
+    {
+      "name": "Nekre bir isme muzaf",
+      "text": "Müfred müzekker kalır; sayıyı ondan sonraki isim gösterir: efdalü raculin, “en iyi adam”, efdalü raculeyni, “en iyi iki adam”."
+    }
   ],
   "examples": [
     {
-      "text": "ekberu, ‘daha büyük’, k-b-r kökünden."
+      "text": "Daha büyük, en büyük.",
+      "irab": [
+        {
+          "role": "kökü k-b-r, vezni ef'al: kökten önce bir hemze, tenvin yok; müennesi kübra'dır"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd Amr'dan daha faziletlidir.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "mübtedadır, zamme ile merfu"
+        },
+        {
+          "role": "ism-i tafdil: haberdir, zamme ile merfu, tenvinsiz; faili müstetirdir: “o”"
+        },
+        {
+          "role": "cer harfi ve ismi, kesre ile mecrur: üstün gelinen"
+        }
+      ]
+    },
+    {
+      "text": "Yusuf ve kardeşi babamıza bizden daha sevgilidir: iki kişi için söylenmesine rağmen müfreddir.",
+      "source": "Yusuf 12/8",
+      "irab": [
+        {
+          "role": "ibtida lamı; mübtedadır, zamme ile merfu, gayr-i munsarif"
+        },
+        {
+          "role": "Yusuf'a ma'tuftur, vav ile merfu; zamire muzaftır"
+        },
+        {
+          "role": "ism-i tafdil: haberdir, zamme ile merfu"
+        },
+        {
+          "role": "cer harfi ve ismi, esma-i hamseden olduğu için ya ile mecrur; na zamirine muzaftır"
+        },
+        {
+          "role": "min ve zamiri: üstün gelinenler"
+        }
+      ]
+    },
+    {
+      "text": "En güzel isimler Allah'ındır: elif-lam ile uyar, burada müennestir.",
+      "source": "A'raf 7/180"
+    }
+  ],
+  "compare": [
+    {
+      "text": "أَحْمَرُ (ahmeru), “kırmızı” ile أَفْضَلُ (efdalü), “daha faziletli” aynı vezindedir. Birincisi bir özelliği yalnız bir şeye verir ve müennesi fe'la' veznindedir; ikincisi iki tarafa bakar ve müennesi fu'la veznindedir."
+    },
+    {
+      "text": "Nassar [elifle], “çok yardım eden” gibi bir mübalağa sigası “çok” der. İsm-i tafdil olan ensar, “daha çok yardım eden” ise “başkasından daha çok” der."
     }
   ]
 }

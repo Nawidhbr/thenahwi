@@ -1,0 +1,110 @@
+{
+  "name": "İlga ve ta'lik (amelin iptali ve askıya alınması)",
+  "alsoKnownAs": [
+    "ilga",
+    "ilgâ",
+    "ta'lik",
+    "talik",
+    "ta'lîk",
+    "ilga ve talik",
+    "muallak fiil",
+    "amelin ilgası",
+    "amelden ta'lik",
+    "ibtida lamı"
+  ],
+  "definition": "“Sandım”ın iki mef'ulünü bırakmasının iki yolu: isteğe bağlı, “Zeyd, sandım, ayaktadır”, veya ardından bir soru geldiği için.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "state": "İki isim yeniden merfu olur",
+    "opposite": "İ'mal: fiili amel ettirmek"
+  },
+  "body": [
+    "Zanentü, “sandım”, ve alimtü, “bildim”, gibi fiiller bir mübteda ile haberini iki mef'ul olarak mansub yapar. İki durumda nasb gelmez ve iki isim de yeniden merfu olur. Birincisi ilgadır, yani amelin iptalidir. İkincisi ta'liktir, yani amelin askıya alınmasıdır.",
+    "İlga, fiil ortada veya sonda durunca olur: زَيْدٌ ظَنَنْتُ قَائِمٌ (Zeydün zanentü kaimün), “Zeyd, sandım, ayaktadır”. Fiil orada zayıftır ve iki isim onsuz da tam bir cümledir. Bu yüzden geri çekilip yalnız bir ara söz olabilir. Bu isteğe bağlıdır. Ortada iki yol aşağı yukarı eşittir; sonda ilga daha iyidir. Baştaki fiilin amel etmesi vaciptir. Basralılar böyle der; Kufeliler orada da ilgaya cevaz verir.",
+    "Ta'lik, fiilden sonraki kelime kendi cümlesinin başını istediğinde olur: bir istifham, bir nefy veya ibtida lamı. لِنَعْلَمَ أَيُّ الْحِزْبَيْنِ أَحْصَى (li-ne'leme eyyu'l-hizbeyni ahsa), “iki topluluktan hangisinin daha iyi hesap ettiğini bilelim diye” (Kehf 18/12). “Hangi”nin önündeki hiçbir şey onda amel edemez, bu yüzden eyyü merfudur. Bu isteğe bağlı değildir: böyle olması vaciptir.",
+    "İkisi geride kalanda da ayrılır. İlga edilen fiil hiçbir şeyde amel etmez. Ta'lik edilen fiil ise nasbın yalnız lafzını kaybeder: ondan sonraki cümlenin tamamı iki mef'ulünün yerindedir. Ona atfedilen ikinci bir çift bunu gösterebilir: عَلِمْتُ لَزَيْدٌ قَائِمٌ وَبَكْرًا قَاعِدًا (alimtü le-Zeydün kaimün ve Bekran ka'iden), “Zeyd'in ayakta, Bekr'in oturmakta olduğunu bildim”. Cami adı muallaka ile, kocası kaybolmuş kadınla açıklar: ne kocası yanındadır ne de ondan serbesttir."
+  ],
+  "recognise": [
+    "İki ismi merfu olan bir sanma veya bilme fiili bulun.",
+    "Nerede durduğuna bakın. Ortada veya sonda ise ilga edilmiştir.",
+    "Baştaysa sonraki kelimeye bakın. Bir istifham kelimesi, nefyeden bir مَا (ma), لَا (la) veya إِنْ (in) yahut fethalı bir lam varsa ta'lik edilmiştir.",
+    "Denemek için fiili kaldırın. İlgadan sonra cümle aynı şeyi söyler. Ta'likten sonra ise geriye bir soru veya bir nefy kalır."
+  ],
+  "kinds": [
+    {
+      "name": "Ortada ilga",
+      "text": "“Zeyd, bildim, gidiyor”. Nasb da aynı derecede güzel olurdu."
+    },
+    {
+      "name": "Sonda ilga",
+      "text": "“Topluluk izimdedir, sandım”. Burada ilga tercih edilir."
+    },
+    {
+      "name": "İstifhamla ta'lik",
+      "text": "“Senin yanındaki Zeyd mi, Amr mı, bildim”."
+    },
+    {
+      "name": "Nefyle ta'lik",
+      "text": "“Zeyd'in ayakta olmadığını bildim”."
+    },
+    {
+      "name": "İbtida lamıyla ta'lik",
+      "text": "“Zeyd'in gerçekten ayakta olduğunu bildim”. Kasem lamı da aynısını yapar."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zeyd, sandım, ayaktadır: ilga edilmiş.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "faili olan te ile fiil-i mazi; ameli ilga edilmiştir"
+        },
+        {
+          "role": "haber, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd'in elbette gittiğini bildim: ta'lik edilmiş.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "faili olan te ile fiil-i mazi; lam ile ta'lik edilmiştir"
+        },
+        {
+          "role": "ibtida lamı; mübteda, zamme ile merfu"
+        },
+        {
+          "role": "haber, zamme ile merfu; cümlenin tamamı iki mef'ulün yerindedir"
+        }
+      ]
+    },
+    {
+      "text": "İki topluluktan hangisinin daha iyi hesap ettiğini bilelim diye: istifhamla ta'lik edilmiş.",
+      "source": "Kehf 18/12",
+      "irab": [
+        {
+          "role": "ta'lil lamı (key lamı); fiil-i muzari, fetha ile mansub; faili müstetir “Biz” zamiridir"
+        },
+        {
+          "role": "istifham kelimesi: mübteda, zamme ile merfu; muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, ya ile mecrur: tesniye"
+        },
+        {
+          "role": "haber; cümlenin tamamı iki mef'ulün yerindedir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Bu, aynı fiilin tam kuvvetli şeklidir. ظَنَنْتُ زَيْدًا قَائِمًا (zanentü Zeyden kaimen) sözünde fiil baştadır ve araya bir şey girmemiştir, bu yüzden iki isim de mansubdur. Fiili yerinden oynatın veya ardına bir istifham koyun, nasb gidebilir."
+    }
+  ]
+}

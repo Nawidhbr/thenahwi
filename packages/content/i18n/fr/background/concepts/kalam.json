@@ -4,21 +4,108 @@
   "alsoKnownAs": [
     "kalam",
     "kalâm",
-    "discours",
+    "kalaam",
+    "al-kalam",
+    "discours en grammaire arabe",
     "énoncé complet",
-    "phrase complète"
+    "phrase complète",
+    "jumla",
+    "jumla mufida",
+    "kalim",
+    "qawl",
+    "lafz"
   ],
-  "definition": "Des mots joints de sorte qu'ils donnent un sens complet, et que l'auditeur ne reste pas à attendre la suite.",
+  "definition": "En grammaire, deux mots ou plus qui donnent un sens complet, sans que l'auditeur attende la suite : « Zayd s'est levé », mais non « si Zayd s'est levé ».",
+  "facts": {
+    "english": "L'énoncé, la phrase complète",
+    "asks": "L'auditeur reste-t-il à attendre la suite ?",
+    "opposite": "ghayr mufîd, qui n'est pas complet"
+  },
   "body": [
-    "Al-Âjurrûmiyya définit le kalâm comme l'énonciation composée qui donne un sens complet, par convention. Il lui faut au moins deux mots, comme un nom avec un nom ou un verbe avec un nom.",
-    "زَيْدٌ قَائِمٌ (« Zayd est debout ») et قَامَ زَيْدٌ (« Zayd s'est levé ») sont du kalâm. إِنْ قَامَ زَيْدٌ (« si Zayd s'est levé ») ne l'est pas : l'auditeur attend la suite."
+    "Dans l'arabe de tous les jours, kalâm veut dire « paroles ». Dans les livres de grammaire, c'est un terme technique : un énoncé complet. قَامَ زَيْدٌ (qâma Zaydun), « Zayd s'est levé », est du kalâm, car l'auditeur a appris quelque chose. إِنْ قَامَ زَيْدٌ (in qâma Zaydun), « si Zayd s'est levé », a un mot de plus et n'en est pas : on attend la suite.",
+    "Al-Âjurrûmiyya le définit par quatre conditions. C'est une énonciation (lafz), un son fait de lettres ; un signe de tête n'est donc pas du kalâm. Il est composé (murakkab), fait de deux mots ou plus. Il donne un sens (mufîd) sur lequel on peut s'arrêter. Et cela par convention (bi-l-wad'), ce que certains commentateurs comprennent comme « avec des mots que les Arabes ont établis » et d'autres comme « dit avec intention ».",
+    "Ibn al-Hâjib le dit en un seul mot : les deux mots doivent être joints par l'isnâd, l'attribution, le lien entre ce que l'on dit et celui dont on le dit. Un nom peut se tenir d'un côté comme de l'autre, un verbe seulement du côté de ce que l'on dit, une particule d'aucun côté. Le kalâm est donc fait de deux noms, ou d'un verbe et d'un nom, et de rien de moins.",
+    "Un seul mot écrit peut suffire : اسْتَقِمْ (istaqim), « sois droit ! », contient son agent, « tu ». Ibn Mâlik met aussi à part deux voisins. Le kalim, c'est trois mots ou plus, complets ou non. Le qawl est tout ce qui se dit et a un sens, un mot ou une phrase. Et jumla, « phrase », est pour beaucoup la même chose que kalâm. Pour d'autres, le terme est plus large et couvre aussi une phrase qui n'est qu'une partie d'une autre."
+  ],
+  "recognise": [
+    "Comptez les mots. Il doit y en avoir deux au moins, dits ou sous-entendus. Un ordre contient « tu ».",
+    "Cherchez les deux côtés : quelque chose que l'on dit, et celui dont on le dit. « Le serviteur de Zayd », ce sont deux mots, et cela ne dit rien.",
+    "Arrêtez-vous là où s'arrêtent les mots. Si l'auditeur doit demander « et alors ? », ce n'est pas encore du kalâm."
+  ],
+  "kinds": [
+    {
+      "name": "Une phrase nominale",
+      "text": "Elle commence par un nom : un mubtada' et son khabar."
+    },
+    {
+      "name": "Une phrase verbale",
+      "text": "Elle commence par un verbe : le verbe et son agent."
+    },
+    {
+      "name": "Une information",
+      "text": "On peut la dire vraie ou fausse."
+    },
+    {
+      "name": "Une phrase qui fait quelque chose",
+      "text": "Un ordre, une question, un souhait, un serment : ni vrai ni faux."
+    }
   ],
   "examples": [
     {
-      "text": "Le discours est l'énonciation composée qui donne un sens complet, par convention (l'ouverture d'al-Âjurrûmiyya)."
+      "text": "Le discours est l'énonciation composée qui donne un sens complet, par convention. La définition est elle-même un kalâm.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "pronom de séparation entre les deux, sans position dans l'i'râb"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par la damma"
+        },
+        {
+          "role": "son épithète, au raf' par la damma"
+        },
+        {
+          "role": "une seconde épithète, au raf' par la damma"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés à al-mufîdu"
+        }
+      ]
     },
     {
-      "text": "Zayd est debout : deux noms, et le sens est complet."
+      "text": "Zayd est debout : deux noms, et le sens est complet.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma : celui dont on le dit"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par la damma : ce que l'on dit"
+        }
+      ]
+    },
+    {
+      "text": "À quand le secours de Dieu ? Une question est elle aussi du kalâm : on peut s'arrêter après elle.",
+      "source": "al-Baqara 2:214",
+      "irab": [
+        {
+          "role": "un mot interrogatif pour le temps, fixé sur le sukûn, en position de nasb comme complément de temps (zarf) ; rattaché à un « est » non dit : le prédicat (khabar), placé en premier"
+        },
+        {
+          "role": "sujet (mubtada'), au raf' par la damma ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Une kalima est un seul mot avec un seul sens, comme رَجُلٌ (rajulun), « un homme ». Le kalâm est un énoncé fait de mots, comme قَامَ رَجُلٌ (qâma rajulun), « un homme s'est levé ». Mais kalima se dit parfois de tout un propos, comme dans le Coran de toute la supplique d'un homme (al-Mu'minûn 23:100)."
     }
   ]
 }

@@ -3,23 +3,107 @@
   "transliteration": "al-mutâwa'a",
   "alsoKnownAs": [
     "mutawaa",
+    "mutawa'a",
     "mutâwa'a",
+    "al-mutawa'a",
     "acceptation de l'effet",
-    "réfléchi-passif"
+    "verbe réfléchi arabe",
+    "réfléchi-passif",
+    "infa'ala",
+    "ta al-mutawa'a",
+    "mutawi'"
   ],
-  "definition": "Le sens d'un schème qui montre que le complément d'objet d'un autre verbe se soumet à lui : « je l'ai cassé, et il s'est cassé ». Plusieurs schèmes augmentés l'ont, surtout infa'ala et tafa''ala.",
+  "definition": "Le sens d'un verbe qui dit qu'une chose a reçu l'effet d'un acte : kasartuhu fa-nkasara, « je l'ai cassé, et il s'est cassé ».",
+  "facts": {
+    "english": "Verbe pronominal de sens passif (« se casser »)",
+    "asks": "Qu'est-il advenu de l'acte ?"
+  },
   "body": [
-    "Kasara, « il a cassé », a pour verbe d'acceptation inkasara, « il s'est cassé » ; kassara, « il a fracassé », a takassara, « il s'est fracassé » ; dahraja, « il l'a roulé », a tadahraja, « il a roulé ». Le verbe d'acceptation est intransitif, puisque son agent est ce sur quoi agissait le premier verbe. Al-'Izzî et al-Maqsûd comptent la mutâwa'a parmi les sens des schèmes augmentés."
+    "كَسَرْتُهُ فَانْكَسَرَ (kasartuhu fa-nkasara), c'est « je l'ai cassé, et il s'est cassé ». Le premier verbe agit. Le second lui répond : la chose a reçu l'acte. Ce second verbe s'appelle mutâwi', « qui se soumet », et ce qu'il exprime est la mutâwa'a. Binâ' al-af'âl la définit comme l'effet d'un verbe transitif qui se produit dans la chose sur laquelle il est tombé.",
+    "Les rôles changent en chemin. Dans كَسَرْتُ الزُّجَاجَ (kasartu al-zujâja), « j'ai cassé le verre », le verre est le complément d'objet. Quand on dit qu'il s'est cassé, inkasara, le verre est l'agent, au raf'. Il ne reste pas de complément d'objet. En général, le verbe qui se soumet a un complément de moins que le verbe auquel il répond. Après un verbe à deux compléments, il en garde donc un : فَهَّمْتُ زَيْدًا الْمَسْأَلَةَ فَفَهِمَهَا (fahhamtu Zaydan al-mas'alata fa-fahimahâ), « j'ai fait comprendre la question à Zayd, et il l'a comprise ».",
+    "Pour le schème infa'ala, c'est le seul sens, et al-Shâfiya lui fixe une limite. Il est pour les actes des membres qui laissent une trace, comme casser ou couper. Pour un acte de l'esprit, on emploie un autre schème : à عَلَّمَ ('allama), « il a enseigné », répond تَعَلَّمَ (ta'allama), « il a appris ». C'est pourquoi certains tiennent انْعَدَمَ (in'adama), « il a cessé d'exister », pour une faute : manquer d'une chose ne lui fait rien."
+  ],
+  "recognise": [
+    "Cherchez deux verbes d'une même racine joints par fa-. Le premier agit sur quelque chose, le second dit que cela a eu son effet.",
+    "Souvent, seul le second est là. Demandez alors ce qui est arrivé à son agent : le verre s'est cassé, la pierre a roulé.",
+    "Regardez le schème : une hamza et un nûn en tête, un tâ' après la première lettre, ou un tâ' en tête.",
+    "Voyez s'il n'a pas de complément d'objet là où le premier verbe en aurait un."
+  ],
+  "kinds": [
+    {
+      "name": "Infa'ala répond à fa'ala",
+      "text": "Seulement pour les actes des membres : « je l'ai cassé, et il s'est cassé »."
+    },
+    {
+      "name": "Ifta'ala répond à fa'ala",
+      "text": "Pour tout acte, de la main ou du cœur : « je l'ai affligé, et il s'est affligé ». Le schème a aussi d'autres sens."
+    },
+    {
+      "name": "Tafa''ala répond à fa''ala",
+      "text": "« Je l'ai fracassé, et il s'est fracassé. »"
+    },
+    {
+      "name": "Tafâ'ala répond à fâ'ala",
+      "text": "« Je l'ai éloigné, et il s'est éloigné. » Le plus souvent, ce schème signifie un acte que plusieurs partagent."
+    },
+    {
+      "name": "Tafa'lala répond à fa'lala",
+      "text": "De même pour le verbe de quatre lettres radicales : « j'ai fait rouler la pierre, et la pierre a roulé »."
+    }
+  ],
+  "compare": [
+    {
+      "text": "ضُرِبَ زَيْدٌ (duriba Zaydun), « Zayd a été frappé », est un passif : l'agent a été omis et le complément d'objet se tient à sa place. Dans inkasara, personne n'est omis. C'est la chose elle-même qui est l'agent de son verbe. La forme diffère aussi : le passif change les voyelles, le verbe qui se soumet ajoute des lettres."
+    }
   ],
   "examples": [
     {
-      "text": "kasara, inkasara : il l'a cassé, et il s'est cassé (infa'ala)."
+      "text": "J'ai cassé le verre, et le verre s'est cassé.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "racine k-s-r, schème fa'ala ; verbe au passé, fixé sur le sukûn ; le tâ' est son agent"
+        },
+        {
+          "role": "son complément d'objet, au nasb par la fatha"
+        },
+        {
+          "role": "le fâ' coordonne ; la même racine sur infa'ala ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "démonstratif, son agent, en position de raf'"
+        },
+        {
+          "role": "le nom que l'on montre ; il suit dhâlika et est au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "kassara, takassara : il l'a fracassé, et il s'est fracassé (tafa''ala)."
+      "text": "Je l'ai fracassé, et il s'est fracassé.",
+      "source": "al-Shâfiya",
+      "irab": [
+        {
+          "role": "racine k-s-r sur fa''ala ; verbe au passé, fixé sur le sukûn ; le tâ' est son agent, le hâ' son complément d'objet"
+        },
+        {
+          "role": "le fâ' coordonne ; la même racine sur tafa''ala ; verbe au passé, fixé sur la fatha ; son agent est un « il » caché"
+        }
+      ]
     },
     {
-      "text": "dahraja, tadahraja : le verbe quadrilitère et son verbe d'acceptation."
+      "text": "Quand le ciel se fend.",
+      "source": "al-Inshiqâq 84:1",
+      "irab": [
+        {
+          "role": "« quand », nom de temps pour le futur"
+        },
+        {
+          "role": "au raf' par la damma : l'agent d'un verbe omis que le suivant explique, comme disent les Basriens"
+        },
+        {
+          "role": "racine sh-q-q sur infa'ala : le ciel reçoit la fente ; verbe au passé, le tâ' marque le féminin, son agent est un « elle » caché"
+        }
+      ]
     }
   ]
 }

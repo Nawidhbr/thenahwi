@@ -26,12 +26,17 @@ export function lessonIn(book: string, n: number, locale: string): LessonOf | un
 const lessonsOf = (list: { book: string; lesson: number }[], locale: string) => list.map((x) => lessonIn(x.book, x.lesson, locale)).filter((x): x is LessonOf => !!x);
 /** The lessons on a concept, in the order given. */
 export const conceptLessons = (c: BackgroundConcept, locale: string) => lessonsOf(c.lessons, locale);
-/** The passages of the originals, each with its translation in the page's language (English where there is none yet). */
+/**
+ * The passages of the originals, each with its translation in the page's language; one that is not translated yet is left
+ * out. An Arabic page shows the original alone, and so does a Persian book on a Persian page.
+ */
 export const conceptPassages = (c: BackgroundConcept, locale: string) =>
   c.passages.flatMap((x) => {
     const at = lessonIn(x.book, x.lesson, locale);
     const text = at?.lesson.text[x.text];
-    return at && text ? [{ ...at, text }] : [];
+    if (!at || !text) return [];
+    const readable = locale === "en" || locale === "ar" || text.lang === locale || at.book.textEdition?.language === locale;
+    return readable ? [{ ...at, text }] : [];
   });
 /** The questions, by id (`<book>-<lesson>-<n>`). */
 export const conceptQuestions = (c: BackgroundConcept, locale: string) =>

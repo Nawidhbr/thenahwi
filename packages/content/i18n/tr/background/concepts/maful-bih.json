@@ -2,20 +2,105 @@
   "name": "Mef'ulün bih",
   "alsoKnownAs": [
     "mef'ulün bih",
+    "mefulün bih",
+    "mefulun bih",
+    "mef'ûlün bih",
+    "mefulü bih",
     "mef'ul",
-    "mef'ul bih"
+    "meful",
+    "arapça nesne",
+    "arapçada nesne",
+    "belirtili nesne"
   ],
-  "definition": "İşin üzerine düştüğü mansub isim; darabe Zeydün Amran'daki Amran gibi.",
+  "definition": "Failin işinin üzerine düştüğü mansub isim: darabe Zeydün Amran, “Zeyd Amr'ı dövdü”, cümlesindeki Amran.",
+  "facts": {
+    "english": "Nesne (belirtili nesne)",
+    "state": "Nasb",
+    "asks": "Kimi? Neyi?",
+    "opposite": "Fail"
+  },
   "body": [
-    "ضَرَبَ زَيْدٌ عَمْرًا (Zeyd Amr'ı dövdü) cümlesinde Amran mef'ulün bihtir: dövme onun üzerine düştü. Ancak müteaddi bir fiil onu alır; قَامَ (kalktı) almaz.",
-    "Acurrumiyye onu, işin üzerine düştüğü mansub isim diye tarif eder. Bir zamir de olabilir: نَصَرَنِي (bana yardım etti); burada -ni mef'uldür."
+    "ضَرَبَ زَيْدٌ عَمْرًا (darabe Zeydün Amran), “Zeyd Amr'ı dövdü”, cümlesinde döven Zeyd'dir ve dövme Amr'ın üzerine düşer. Amran mef'ulün bihtir, yani “işin kendisine yapıldığı” isimdir. Bunu yeri değil nasbı gösterir: ضَرَبَ عَمْرًا زَيْدٌ (darabe Amran Zeydün) de yine Zeyd'in Amr'ı dövdüğünü bildirir.",
+    "Yalnız müteaddi bir fiilin böyle bir mef'ulü vardır. Lazım bir fiilden sonra iş bir isme harf aracılığıyla ulaşır: مَرَرْتُ بِزَيْدٍ (merartü bi-Zeydin), “Zeyd'e uğradım”; burada Zeyd mecrurdur. Bazı fiillerin iki mef'ulü vardır: أَعْطَيْتُ زَيْدًا دِرْهَمًا (e'taytü Zeyden dirhemen), “Zeyd'e bir dirhem verdim”.",
+    "Mef'ul bir zamir olabilir; ضَرَبَنِي (darabeni), “beni dövdü”, sözündeki -ni gibi. Zamirin sonu değişmez; bu yüzden onun mahallen mansub olduğu söylenir. Fail anılmayınca mef'ul onun yerini alır ve merfu olur.",
+    "Mef'ul bir fazladır: cümle onsuz da durabilir. Fiilinden önce gelebilir: زَيْدًا ضَرَبْتُ (Zeyden darabtü), “Zeyd'i dövdüm”. Bilindiğinde fiil hazfedilebilir. Ya'dan sonra, bir tahzirde ve أَهْلًا وَسَهْلًا (ehlen ve sehlen), “hoş geldiniz”, gibi kalıplaşmış sözlerde hazfedilmesi vaciptir. Kitaplar beş mef'ul sayar; müteaddi bir fiile muhtaç olan yalnız budur."
+  ],
+  "recognise": [
+    "Fiili ve failini bulun, sonra “kimi?” veya “neyi?” diye sorun: Zeyd kimi dövdü? Amr'ı.",
+    "Sona bakın: kelime nerede durursa dursun, failden, hatta fiilden önce bile, nasb.",
+    "Fiilin sonunda -ni, -ke ve -hu mef'ul, -tü, -te ve -ti faildir. -na için ondan öncesine bakın: sükunla ضَرَبْنَا (darabna) “dövdük”, fetha ile ضَرَبَنَا (darabena) “bizi dövdü” demektir.",
+    "Öbür dört mef'ulü eleyin: onlar işin kendisini, ne zaman veya nerede, niçin veya neyle birlikte yapıldığını bildirir."
+  ],
+  "kinds": [
+    {
+      "name": "Zahir isim",
+      "text": "Açıkça söylenen, mansub bir isim."
+    },
+    {
+      "name": "Muttasıl zamir",
+      "text": "Fiilin sonuna bitişir ve mahallen mansubdur. -i'den önceki nun yalnız fiilin harekesini korur."
+    },
+    {
+      "name": "Munfasıl zamir",
+      "text": "İyya- ile kurulan sigalar; zamir bitişemediğinde, hepsinden önce de başa geldiğinde kullanılır."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd Amr'ı dövdü: Amran mef'uldür."
+      "text": "Zeyd Amr'ı dövdü.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub"
+        }
+      ]
     },
     {
-      "text": "Talebe dersi yazdı: ed-derse mef'uldür."
+      "text": "Talebe dersi yazdı.",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Yalnız Sana kulluk ederiz.",
+      "source": "Fatiha 1/5",
+      "irab": [
+        {
+          "role": "munfasıl zamir, mahallen mansub, mef'ulün bih; öne alınması “yalnız” ma'nasını katar"
+        },
+        {
+          "role": "fiil-i muzari, zamme ile merfu; faili müstetir “biz” zamiridir"
+        }
+      ]
+    },
+    {
+      "text": "Hani Rabbi İbrahim'i sınamıştı: mef'ul failden önce gelir.",
+      "source": "Bakara 2/124"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Mef'ulün bih dövülen kimse, mef'ul-i mutlak dövmenin kendisidir. ضَرَبْتُ زَيْدًا (darabtü Zeyden), “Zeyd'i dövdüm”, sözünde iş Zeyd'in üzerine düşer. ضَرَبْتُ ضَرْبًا (darabtü darben), “gerçekten dövdüm”, sözünde ise “dövme” adlı biri dövülmez."
+    },
+    {
+      "text": "Bir gün ikisi de olabilir. يَخَافُونَ يَوْمًا (yahafune yevmen), “bir günden korkarlar” (Nur 24/37), sözünde gün korktukları şeydir: mef'ulün bih. صُمْتُ يَوْمَ الْجُمُعَةِ (sumtü yevme'l-cumü'ati), “cuma günü oruç tuttum”, sözünde ise ne zaman oruç tuttuğumu bildirir: zarf."
+    },
+    {
+      "text": "Fail merfu, mef'ul mansubdur. İkisinin de sonu duyulamadığında birincisi faildir: ضَرَبَ مُوسَى عِيسَى (darabe Musa İsa), “Musa İsa'yı dövdü” (iki adam)."
     }
   ]
 }

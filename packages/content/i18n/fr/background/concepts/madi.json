@@ -4,20 +4,102 @@
   "alsoKnownAs": [
     "madi",
     "mâdî",
-    "passé",
-    "accompli"
+    "al-madi",
+    "fi'l madi",
+    "al-fi'l al-madi",
+    "passé en arabe",
+    "accompli",
+    "verbe au passé arabe",
+    "conjugaison du passé en arabe"
   ],
-  "definition": "Un verbe qui indique un acte qui a eu lieu avant le moment où l'on parle.",
+  "definition": "Le verbe d'un acte accompli avant le moment où l'on parle : nasara, « il a aidé ». Sa dernière voyelle ne dépend pas des mots qui l'entourent.",
+  "facts": {
+    "english": "Passé, accompli",
+    "state": "Fixe : sur la fatha, la damma ou le sukûn",
+    "opposite": "Al-mudâri', le présent et le futur"
+  },
   "body": [
-    "نَصَرَ (« il a aidé »), كَتَبَ (« il a écrit »). Il se conjugue avec des terminaisons pour les quatorze personnes : نَصَرَا (« ils ont aidé », à deux), نَصَرُوا (« ils ont aidé »), نَصَرْتُ (« j'ai aidé »), نَصَرْنَا (« nous avons aidé »).",
-    "En nahw, le passé est mabnî : sa finale ne change pas avec la phrase. Il est mabnî sur la fatha (نَصَرَ), sur la damma devant le wâw du pluriel (نَصَرُوا), et sur le sukûn devant un pronom agent voyellé (نَصَرْتُ)."
+    "نَصَرَ (nasara), « il a aidé », parle d'un acte qui était fini avant que vous parliez. C'est ainsi que les livres définissent le mâdî : il indique un temps avant votre temps. Cette forme, « il », n'a pas de terminaison pour son agent. L'agent est un « il » caché, ou un nom qui le suit, comme dans خَرَجَ زَيْدٌ (kharaja Zaydun), « Zayd est sorti ».",
+    "Le passé a quatorze formes, une pour chaque personne. Le radical reste et la fin change : نَصَرَا (nasarâ), « tous deux ont aidé », نَصَرُوا (nasarû), « ils ont aidé », نَصَرْتُ (nasartu), « j'ai aidé ». Ces terminaisons sont des pronoms : chacune est l'agent lui-même. Une seule ne l'est pas. Le tâ' de نَصَرَتْ (nasarat), « elle a aidé », est seulement le signe que l'agent est féminin.",
+    "Le passé est fixe (mabnî) : sa dernière voyelle ne dépend pas des mots qui le précèdent. Sa base est la fatha, nasara. Devant le wâw du pluriel, il prend une damma, qui convient au wâw. Devant un pronom voyellé de l'agent, il prend un sukûn, afin que quatre voyelles ne se suivent pas dans ce qui est comme un seul mot. Al-Âjurrûmiyya dit plus brièvement que le passé se termine toujours par une fatha.",
+    "Le verbe nu de trois lettres a trois schèmes au passé, que distingue la voyelle du milieu : ضَرَبَ (daraba), « il a frappé », سَمِعَ (sami'a), « il a entendu », كَرُمَ (karuma), « il a été noble ». La forme reste au passé là où le sens ne l'est pas. Dans إِنْ ضَرَبْتَ (in darabta), « si tu frappes », l'acte est dans le futur, mais cela vient de in, « si », et non du verbe."
+  ],
+  "recognise": [
+    "Essayez le tâ' quiescent du féminin : نَصَرَتْ (nasarat). Un mot qui le prend est un verbe au passé. Laysa, « n'est pas », en est donc un aussi, puisqu'on dit laysat.",
+    "Regardez la fin. Les pronoms -tu, -ta, -ti, -tum et -tunna se joignent au passé et vous disent qui a fait l'acte.",
+    "Ne vous laissez pas tromper par une hamza en tête. Dans أَكْرَمَ (akrama), « il a honoré », elle fait partie du schème. Le présent est يُكْرِمُ (yukrimu).",
+    "Devant -nâ, regardez la voyelle. ضَرَبْنَا (darabnâ), avec un sukûn, c'est « nous avons frappé ». ضَرَبَنَا (darabanâ), avec une fatha, c'est « il nous a frappés »."
+  ],
+  "kinds": [
+    {
+      "name": "Sur la fatha",
+      "text": "Seul, et avec l'alif du duel, le tâ' quiescent de « elle », ou un pronom complément d'objet : « il a frappé », « tous deux ont frappé », « elle a frappé », « il nous a frappés »."
+    },
+    {
+      "name": "Sur la damma",
+      "text": "Avec le wâw du pluriel : « ils ont frappé »."
+    },
+    {
+      "name": "Sur le sukûn",
+      "text": "Avec un pronom voyellé qui est l'agent : « j'ai frappé », « tu as frappé », « nous avons frappé », « elles ont frappé »."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le passé ne change qu'à sa fin, le mudâri' aussi à son début : نَصَرْتُ (nasartu), « j'ai aidé », أَنْصُرُ (ansuru), « j'aide ». Le passé est fixe ; le mudâri' change sa finale selon le mot qui le précède. لَمْ يَنْصُرْ (lam yansur), « il n'a pas aidé », parle du passé, mais le verbe y est un mudâri' : c'est lam qui a déplacé son temps."
+    },
+    {
+      "text": "Sans voyelles, l'actif et le passif ont le même aspect. نَصَرَ (nasara), avec une fatha sur la première lettre, c'est « il a aidé ». نُصِرَ (nusira), avec une damma sur la première et une kasra avant la dernière, c'est « il a été aidé »."
+    }
   ],
   "examples": [
     {
-      "text": "nasara, « il a aidé »."
+      "text": "Il a aidé.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "racine n-s-r, schème fa'ala ; verbe au passé, fixé sur la fatha ; son agent est un « il » caché"
+        }
+      ]
     },
     {
-      "text": "nasarnâ, « nous avons aidé »."
+      "text": "Nous avons aidé.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "la même racine ; verbe au passé, fixé sur le sukûn ; -nâ est son agent, en position de raf'"
+        }
+      ]
+    },
+    {
+      "text": "Zayd est sorti.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "racine kh-r-j, schème fa'ala ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Et Dieu a bel et bien parlé à Moïse.",
+      "source": "al-Nisâ' 4:164",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; verbe au passé sur fa''ala, fixé sur la fatha"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        },
+        {
+          "role": "complément d'objet, au nasb ; la fatha ne peut pas s'entendre sur l'alif final"
+        },
+        {
+          "role": "complément absolu (maf'ûl mutlaq), au nasb par la fatha : il renforce le verbe"
+        }
+      ]
     }
   ]
 }

@@ -2,20 +2,110 @@
   "name": "İsm-i fail",
   "alsoKnownAs": [
     "ism-i fail",
+    "ismi fail",
+    "ism-i fâil",
     "fail ismi",
-    "ism-i fail sigası"
+    "ism-i fail kalıbı",
+    "etken sıfat-fiil",
+    "etken ortaç",
+    "sıfat-fiil",
+    "Arapçada ism-i fail"
   ],
-  "definition": "Bir fiilden türetilen ve işi yapanı bildiren isim; nasara'dan nasır (yardım eden) gibi.",
+  "definition": "İşi yapanı bildirmek için fiilden yapılan isim: ketebe, “yazdı” fiilinden katib, “yazan, yazıcı”.",
+  "facts": {
+    "english": "Etken sıfat-fiil (etken ortaç)",
+    "asks": "İşi kim yapıyor?",
+    "opposite": "İsm-i mef'ul"
+  },
   "body": [
-    "Mücerred fiilden فَاعِلٌ veznindedir: نَاصِرٌ، ضَارِبٌ، كَاتِبٌ. Mezid vezinlerden, muzaraat harfinin yerine zammeli bir mim konan ve son harften önce kesre olan muzaridir: مُكْرِمٌ (ikram eden), مُسْتَغْفِرٌ (mağfiret dileyen).",
-    "Fiili gibi amel edebilir: زَيْدٌ ضَارِبٌ عَمْرًا (Zeyd Amr'ı dövüyor) cümlesinde Amr, darib'in mef'ulü olarak mansubdur."
+    "كَتَبَ (ketebe), “yazdı” fiilinden كَاتِبٌ (katibün), “yazan” gelir. Bu ism-i faildir, “işi yapanın ismi”dir: işin kendisinde meydana geldiği kimseyi adlandırır veya niteler. Kalıcı bir özelliği değil, olan bir şeyi bildirir.",
+    "Şekli bir kurala uyar. Sülasi mücerred fiilden fa'il veznindedir: birinci kök harfinden sonra bir elif, ikincisinin altında bir kesre. Daha uzun her fiilde muzariden başlanır, ilk harfinin yerine zammeli bir mim konur ve sondan önceki harfe kesre verilir: يَسْتَغْفِرُ (yestağfiru), “mağfiret diler”, مُسْتَغْفِرٌ (müstağfirun) verir. İsim olarak müzekkeri, müennesi ve sayısı vardır: nasırun, nasırani, nasırune ve bir kadın için nasıratün.",
+    "Fiilinin işini yapabilir: زَيْدٌ ضَارِبٌ عَمْرًا (Zeydün daribün Amran), “Zeyd Amr'a vuruyor”; Amr onun mef'ulü olarak mansubdur. Elif-lamsız olunca iki şart vardır. Şimdiki veya gelecek zamanı bildirmelidir, çünkü o zaman muzariye benzer. Ve kendinden önceki bir şeye dayanmalıdır: bir mübtedaya, nitelediği bir isme, halin sahibine, bir istifhama veya bir nefye. Geçmiş için izafet kullanılır: ضَارِبُ عَمْرٍو أَمْسِ (daribü Amrin emsi), “dün Amr'a vuran”. Kisai burada da nasba izin verir.",
+    "Elif-lam ile her zamanda amel eder: الضَّارِبُ عَمْرًا أَمْسِ (ed-daribü Amran emsi), “dün Amr'a vuran”. Elif-lam burada bir ism-i mevsuldür: “o ki”."
+  ],
+  "recognise": [
+    "Üç kök harfi, birincisinden sonra uzun bir a, ikincisinin altında kesre: katib, darib, alim.",
+    "Veya mü- ile başlayan ve son harfinden önce kesre bulunan bir kelime: mükrim, müstağfir.",
+    "Sonra cümledeki yerine bakın: haber, na't, hal veya fail olabilir. İ'rabı o yerden gelir."
+  ],
+  "kinds": [
+    {
+      "name": "Mücerred fiilden",
+      "text": "Her bab için tek vezin. Kerume gibi kalıcı bir durumu bildiren fiillerin ise çoğunlukla bunun yerine bir sıfat-ı müşebbehesi vardır."
+    },
+    {
+      "name": "Daha uzun bir fiilden",
+      "text": "Mü- ve kesre ile muzari: yukrimü'den mükrim, “ikram eden”."
+    },
+    {
+      "name": "Ecvef fiilden",
+      "text": "İllet harfi hemze olur: kale'den kail, “diyen”; ba'a'dan bai', “satan”."
+    },
+    {
+      "name": "Nakıs fiilden",
+      "text": "Ya tenvinden önce düşer, elif-lam ile geri gelir: ramin, “atan”, er-rami."
+    }
   ],
   "examples": [
     {
-      "text": "nasırun, yardım eden."
+      "text": "Yardım eden, yardımcı.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "kökü n-s-r, nasara, “yardım etti”den; vezni fa'il: nundan sonra bir elif, sad'ın altında bir kesre"
+        }
+      ]
     },
     {
-      "text": "mu'allimün, öğreten, alleme'den."
+      "text": "Öğreten, öğretici.",
+      "irab": [
+        {
+          "role": "kökü '-l-m, alleme, “öğretti”den; yu'allimü'nün ilk harfinin yerine zammeli bir mim, sondan önce bir kesre"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd Amr'a vuruyor.",
+      "irab": [
+        {
+          "role": "mübtedadır, zamme ile merfu"
+        },
+        {
+          "role": "ism-i fail: haberdir, zamme ile merfu; faili müstetirdir: “o”"
+        },
+        {
+          "role": "darib'in mef'ulüdür, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Köpekleri de ön ayaklarını girişe uzatmıştı: şimdi görüyormuşuz gibi anlatılan bir geçmiş.",
+      "source": "Kehf 18/18",
+      "irab": [
+        {
+          "role": "vav; mübtedadır, zamme ile merfu ve hüm zamirine muzaftır"
+        },
+        {
+          "role": "besata'nın ism-i faili: haberdir, zamme ile merfu"
+        },
+        {
+          "role": "basit'in mef'ulüdür, ya ile mansub: muzaf olduğu için nununu kaybetmiş bir tesniyedir"
+        },
+        {
+          "role": "cer harfi ve ismi, kesre ile mecrur; basit'e mütealliktir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Biri işi yapar, öbürü işe uğrar. Daha uzun bir fiilde onları tek bir hareke ayırır: kesre ile مُكْرِمٌ (mükrimün), “ikram eden”; fetha ile مُكْرَمٌ (mükramün), “ikram edilen”."
+    },
+    {
+      "text": "Fail cümlede bir yer, ism-i fail ise kelimenin bir sigasıdır. قَامَ زَيْدٌ (kame Zeydün), “Zeyd kalktı” sözünde Zeyd faildir ama ism-i fail değildir. Zeydün daribün Amran sözünde darib ism-i faildir, ama yeri haberin yeridir."
+    },
+    {
+      "text": "Darib gelip geçen bir vurmayı bildirir. حَسَنٌ (hasenün), “güzel” ise kalan bir özelliği bildirir: o sıfat-ı müşebbehedir."
     }
   ]
 }

@@ -1,23 +1,99 @@
 {
-  "name": "Taqdir",
+  "name": "Taqdir (mengira-ngirakan yang tidak diucapkan)",
   "alsoKnownAs": [
     "taqdir",
+    "takdir dalam nahwu",
     "muqaddar",
     "muqaddarah",
-    "i'rab taqdiri",
-    "dikira-kirakan"
+    "taqdiruhu",
+    "taqdirnya",
+    "dikira-kirakan",
+    "mengira-ngirakan",
+    "makna taqdir",
+    "taqdir dalam nahwu"
   ],
-  "definition": "Mengira-ngirakan sebuah kata, harakat, atau 'amil yang tidak diucapkan tetapi diperlukan untuk menjelaskan i'rab: harakat yang “dikira-kirakan” pada kata yang berakhiran alif, fa'il yang tersembunyi pada fi'il, 'amil bagi syibhul jumlah.",
+  "definition": "Mengira-ngirakan yang diperlukan tetapi tidak diucapkan: harakat yang tidak terpikul al-fata, “engkau” dalam idhrib, “pukullah!”, atau kata yang dibuang.",
+  "facts": {
+    "english": "Tidak ada padanannya",
+    "asks": "Apa yang dimaksud di sini tetapi tidak diucapkan?",
+    "opposite": "lafazh, apa yang diucapkan"
+  },
   "body": [
-    "Taqdir bekerja pada dua tingkat. Pada akhir kata, ia memberikan i'rab taqdiri: dalam ja'al-fata, dhammah tidak dapat diucapkan pada alif terakhir dan dikatakan muqaddarah. Dalam jumlah, ia melengkapi apa yang dipahami: dalam Zaidun fid-dari, syibhul jumlah fid-dari bergantung pada kata yang tidak diucapkan seperti “tetap berada” (ka'inun atau istaqarra), dan fi'il mempunyai dhamir mustatir sebagai fa'ilnya jika fa'il itu tidak disebutkan.",
-    "Kitab-kitab syarah penuh dengannya (“taqdirnya adalah …”, “dengan taqdir …”), dan penggunaannya yang berlebihan adalah salah satu tuduhan Ibnu Madha' terhadap para ahli nahwu."
+    "Taqdir adalah cara ahli nahwu menamai apa yang dikandung sebuah jumlah tanpa mengucapkannya. Ia bermula di akhir kata. Dalam جَاءَ الْفَتَى (ja'al-fata), “pemuda itu telah datang”, fa'ilnya semestinya berakhir dengan dhammah, tetapi alif tidak dapat memikulnya. Maka dhammah itu ada secara taqdir: ia dikira-kirakan (muqaddarah).",
+    "Ia berlanjut di dalam jumlah. Fi'il membutuhkan fa'il, dan dalam idhrib, “pukullah!”, tidak ada fa'il yang terdengar, maka “engkau” dikira-kirakan. Dalam زَيْدٌ فِي الدَّارِ (Zaidun fid-dari), “Zaid berada di dalam rumah”, jar-majrur itu harus bergantung pada sesuatu. Kebanyakan ahli nahwu, yaitu ulama Bashrah, mengira-ngirakan fi'il, istaqarra, “telah menetap”. Ulama Kufah mengira-ngirakan isim fa'il, “yang menetap”.",
+    "Kata hanya boleh dibuang apabila ada yang menunjukkannya: kata lain, atau keadaan. Kepada orang yang baru tiba Anda mengatakan خَيْرَ مَقْدَمٍ (khaira maqdamin), “sebaik-baik kedatangan”. Isim itu nashab tanpa 'amil yang tampak, dan keadaan menunjukkan 'amil mana yang dimaksud: “engkau telah datang”.",
+    "Dalam kitab-kitab syarah, kata ini berarti “bentuk lengkapnya adalah”. Penulis mengutip sebuah ungkapan, mengatakan taqdiruhu, lalu memberikannya secara lengkap. Bentuk lengkap itu menjelaskan akhirannya atau maknanya. Ia bukan cara yang lebih baik untuk mengucapkan jumlah itu."
+  ],
+  "recognise": [
+    "Ada yang dituntut kaidah tetapi tidak ada: fa'il, 'amil, harakat, sesuatu yang menjadi tempat bergantung jar-majrur atau zharaf.",
+    "Tanyakan apa yang dipahami pendengar tanpa diberi tahu. Itulah yang dikira-kirakan.",
+    "Dalam kitab syarah, carilah taqdiruhu, muqaddar, atau ay, “yaitu”, sebelum bentuk yang lebih panjang dari ungkapan yang sama."
+  ],
+  "kinds": [
+    {
+      "name": "Harakat",
+      "text": "Pada huruf terakhir yang tidak dapat memikulnya, atau yang merasa berat dengannya: “pemuda itu telah datang”."
+    },
+    {
+      "name": "Dhamir",
+      "text": "Fa'il yang tersembunyi dalam fi'il: “pukullah!” mengandung “engkau”."
+    },
+    {
+      "name": "Huruf",
+      "text": "An, “bahwa”, yang tidak diucapkan menashabkan fi'il sesudah li- yang menyatakan tujuan: “Zaid telah berdiri untuk pergi”."
+    },
+    {
+      "name": "Tempat bergantung jar-majrur (muta'allaq)",
+      "text": "“Telah menetap”, bagi jar-majrur atau zharaf yang menjadi khabar."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Hadzf adalah pembuangan: pembicara membuang sebuah kata. Taqdir adalah jawaban atasnya: ahli nahwu mengatakan kata mana itu. Dalam “Tanyalah negeri itu”, hadzf adalah hilangnya kata “penduduk”; taqdir adalah mengembalikannya."
+    },
+    {
+      "text": "Taqdir mengira-ngirakan harakat yang menjadi milik kata itu. Mahall tidak mengira-ngirakan apa pun: ia hanya mengatakan keadaan apa yang akan dimiliki kata lain di tempat ini."
+    }
   ],
   "examples": [
     {
-      "text": "Pemuda itu telah datang: al-fata rafa' dengan dhammah yang dikira-kirakan (muqaddarah) pada alif."
+      "text": "Pemuda itu telah datang.",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "fa'ilnya, marfu' dengan dhammah yang dikira-kirakan pada alif"
+        }
+      ]
     },
     {
-      "text": "Zaid berada di dalam rumah: khabarnya adalah syibhul jumlah fid-dari, yang bergantung pada kata yang dikira-kirakan (“tetap berada”)."
+      "text": "Zaid berada di dalam rumah.",
+      "source": "Hidayatun Nahwi",
+      "irab": [
+        {
+          "role": "mubtada', marfu' dengan dhammah"
+        },
+        {
+          "role": "huruf jar dan isimnya, majrur dengan kasrah; muta'alliq dengan “telah menetap” yang dikira-kirakan, dan karena itu menjadi khabar"
+        }
+      ]
+    },
+    {
+      "text": "“Tanyalah negeri itu”: yaitu penduduk negeri itu.",
+      "source": "Yusuf 12:82",
+      "irab": [
+        {
+          "role": "wawu 'athaf; fi'il amar, mabni atas sukun: kasrahnya hanya menyambungkannya dengan kata berikutnya. Fa'ilnya dhamir mustatir: “engkau”"
+        },
+        {
+          "role": "maf'ul bih secara lafazh, manshub dengan fathah; “penduduk” dikira-kirakan sebelumnya, dan nashabnya berpindah kepada kata ini"
+        }
+      ]
+    },
+    {
+      "text": "“Budak Zaid: taqdirnya adalah ‘seorang budak milik Zaid’.” Demikianlah kitab-kitab memakai kata ini: li- menjelaskan mengapa Zaid jar.",
+      "source": "Hidayatun Nahwi"
     }
   ]
 }

@@ -3,19 +3,99 @@
   "alsoKnownAs": [
     "muzaaf",
     "mudaaf",
+    "mudâaf",
+    "muzaaf fiil",
     "esamm",
-    "iki harfi aynı fiil"
+    "iki harfi aynı fiil",
+    "medde yemüddü",
+    "muzaaf fiiller",
+    "şeddeli fiil"
   ],
-  "definition": "İkinci ve üçüncü kök harfi aynı olan fiil; medde (m-d-d) ve merra (m-r-r) gibi. Sertliğinden dolayı esamm, ‘sağır’ da denir.",
+  "definition": "İkinci ve üçüncü kök harfi aynı olan fiil; m-d-d'den medde, “uzattı” gibi. İkisi çoğunlukla tek bir şeddeli harf olarak söylenir.",
+  "facts": {
+    "english": "Karşılığı yok (ikiz ünsüzlü kök)",
+    "opposite": "السَّالِمُ (es-salim), salim"
+  },
   "body": [
-    "İki aynı harf, ikincisi harekeli olan her yerde idğam edilir: medde, yemüddü. Sonuncusunun sakin olması gereken yerde, meczumda, emirde ve ek alan mazide, ayrı yazılır (mededtü) veya bir hareke eklenerek idğamlı tutulur. Sarf kitapları, illet harfi olmasa da onu ‘sahih olmayan’ fiiller arasında sayar; Merahu'l-ervah da onu mehmuz ve mu'tel fiillerden önce, ilk olarak ele alır."
+    "مَدَّ (medde), “uzattı” fiilinin kökü m-d-d'dir: ikinci ve üçüncü harfin ikisi de dal'dir. Aslı مَدَدَ (medede)'dir. Birinci dal harekesini kaybedip ikincisine katılmıştır, ikisi de şedde ile bir kez yazılır. Buna idğam denir. Fiile, sertliğinden dolayı, esamm, “sağır” da denir.",
+    "Bir harf mi iki harf mi duyacağınız sonuncusuna bağlıdır. O harekeli ise ikisi idğam edilir: medde, يَمُدُّ (yemüddü), “uzatır”. -tü veya -ne gibi bir ekten önce o sakindir ve ikisi ayrı kalır: مَدَدْتُ (mededtü), “uzattım”. Cezmde ve emirde, ardından ek gelmeyince, ikisi de doğru Arapçadır: مُدَّ (müdde) veya امْدُدْ (umdüd), “uzat!”.",
+    "Muzaaf fiilde illet harfi yoktur, yine de risaleler ona sahih demez. Sebebini İzzi verir: şeddeli bir harf, illet harfi gibi değiştirilebilir veya düşürülebilir. Araplar أَمْلَلْتُ (emleltü), “yazdırdım” yerine أَمْلَيْتُ (emleytü), ظَلِلْتُ (zaliltü), “kaldım” yerine ظَلْتُ (zaltü) dedi. Yalnız vav, ya ve elifi soran Şafiye'ye göre ise sahihtir.",
+    "Muzarinin harekesi çoğu zaman ma'na ile birlikte gider. Fe'ale vezninde, mef'ul alan muzaaf fiil kural olarak zamme alır, yemüddü; mef'ul almayan ise çoğunlukla kesre alır, يَفِرُّ (yefirru), “kaçar”."
+  ],
+  "recognise": [
+    "Üç harfli bir fiilin son harfinde şedde arayın: medde, ferra, “kaçtı”.",
+    "Şeddeyi iki harf sayın. Medde'nin iki değil üç kök harfi vardır, m-d-d.",
+    "“Ben” için -tü ekleyin. Mededtü'de olduğu gibi harf artık iki kez çıkıyorsa ikisi de köke aittir.",
+    "Zelzele, “sarstı” gibi iki yarısı aynı olan dört harfli bir fiile de muzaaf denir."
+  ],
+  "kinds": [
+    {
+      "name": "Üç harfli",
+      "text": "İkinci ve üçüncü kök harfi aynıdır; mücerred fiilde de, uzun sigalarda da: '-d-d'den e'adde, “hazırladı”."
+    },
+    {
+      "name": "Dört harfli, “mutabık”",
+      "text": "Birinci ile üçüncü, ikinci ile dördüncü harf aynıdır. Hiçbir şey idğam edilmez, çünkü aynı harfler komşu değildir."
+    }
   ],
   "examples": [
     {
-      "text": "medde, yemüddü, m-d-d kökünden."
+      "text": "medde yemüddü, “uzatmak”, m-d-d'den.",
+      "source": "Binau'l-ef'al",
+      "irab": [
+        {
+          "role": "mazi, fe'ale vezninde medede'den: birinci dal harekesini kaybetti ve idğam edildi"
+        },
+        {
+          "role": "fiil-i muzari, yef'ulü vezninde yemdüdü'den: birinci dal'in zammesi geriye, mime geçti, sonra ikisi idğam edildi"
+        }
+      ]
     },
     {
-      "text": "merra, ‘geçti’, m-r-r kökünden."
+      "text": "merra, “geçti”, m-r-r'den.",
+      "irab": [
+        {
+          "role": "mazi, fe'ale vezninde merara'dan: birinci ra ikincisine idğam edildi"
+        }
+      ]
+    },
+    {
+      "text": "Allah inkar edenleri geri çevirdi.",
+      "source": "Ahzab 33/25",
+      "irab": [
+        {
+          "role": "vav atf harfi; mazi, kökü r-d-d, radede'den; fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "ism-i mevsul, mebni; mef'ulün bihtir, mahallen mansub"
+        },
+        {
+          "role": "mazi, zamme üzere mebni; vav failidir, mahallen merfu; cümle ellezine'nin sılasıdır"
+        }
+      ]
+    },
+    {
+      "text": "Sesini de kıs.",
+      "source": "Lokman 31/19",
+      "irab": [
+        {
+          "role": "vav atf harfi; emir, kökü ğ-d-d, vezni uf'ul, sükun üzere mebni: son dad sakindir ve burada ikisi ayrı tutulmuştur; faili müstetirdir: “sen”"
+        },
+        {
+          "role": "cer harfi ve ismi, kesre ile mecrur, fiile mütealliktir; kef muzafun ileyhtir, mahallen mecrur"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "عَلَّمَ (alleme), “öğretti” fiilinde şedde orta harfin üzerindedir. Kökü '-l-m'dir ve bu şedde fe''ale veznini kurmak için eklenmiştir. Medde'de ise iki aynı harf de köke aittir."
+    },
+    {
+      "text": "Muzaaf bir fiil çeşididir, idğam ise onda olan şeydir. İkisi her zaman birlikte gitmez: mededtü muzaaf bir fiilin idğamsız bir sigasıdır."
     }
   ]
 }

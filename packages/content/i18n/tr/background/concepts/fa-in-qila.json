@@ -2,21 +2,72 @@
   "name": "‘Denirse ki … derim ki’ (fe-in kile … kultü)",
   "alsoKnownAs": [
     "fe-in kile",
+    "fein kile",
+    "fe-in kulte",
     "kultü",
     "kulna",
+    "ücibe",
     "itiraz ve cevap",
-    "denirse ki"
+    "denirse ki",
+    "sual-i mukadder",
+    "fela yeridü",
+    "kile ne demek"
   ],
-  "definition": "Şerhlerin tartışırken kullandığı itiraz ve cevap kalıbı: yazar bir okuyucunun yapabileceği itirazı ortaya koyar ve ona cevap verir.",
+  "definition": "Şerhte itiraz ve cevap: yazar okuyucunun yapabileceği itirazı “denirse ki” ile söyler ve “deriz ki” ile cevap verir.",
+  "facts": {
+    "english": "“Biri itiraz ederse … cevabı şudur”"
+  },
   "body": [
-    "Bir şerh yalnız açıklamaz; metnini savunur. ‘Denirse ki…’ (fe-in kile) bir itirazı, ‘derim ki’ (kultü) veya ‘deriz ki’ (kulna) cevabı getirir; ‘denmemeli ki…’ (la yukalü) yanlış bir itirazın önünü keser, ‘çünkü deriz ki’ (li-enna nakulü) da sebebi verir. Kalıp mezheplerin münazaralarına dayanır ve fıkıhta ve kelamda da aynıdır. Şerh-i Cami ve haşiyeleri böyle karşılıklı söz alışverişlerinden kuruludur; talebe de kimin konuştuğunu takip etmeyi öğrenir."
+    "Bir şerh metnini yalnız açıklamaz, onu savunur. Hidayetü'n-nahv az önce kelamın iki isme veya bir fiil ile bir isme muhtaç olduğunu öğretmiştir. Okuyucunun aklına يَا زَيْدُ (ya Zeydü), “ey Zeyd!”, gelebilir: bir harf ve tek bir isim. Kitap bunu önce kendisi söyler: “Denirse ki: bu, nida ile bozulur; deriz ki: nida harfi, fiil olan ‘çağırıyorum’un yerindedir.” Kural ayakta kalır, siz de ya'nın ne olduğunu öğrenmiş olursunuz.",
+    "İtiraz edenin birkaç adı vardır: fe-in kile, “denirse ki”; fe-in kulte, “dersen ki”; kile aleyhi, “ona itiraz edildi”; yeridü aleyhi, “ona şu itiraz gelir”. Cevap kulna, “deriz ki”, kultü, “derim ki”, veya ucibe, “cevap verildi”, ile açılır. Sonuncusuna dikkat edin. Cami onunla başkalarının verdiği bir cevabı aktarır ve daha çok beğendiği bir cevaba geçebilir.",
+    "Çoğu zaman yalnız cevap vardır. Fe-la yeridü, “öyleyse … itirazı gelmez”, kimsenin yüksek sesle söylemediği bir şeye cevap verir. Cami, Kafiye'nin bir cümlesi için onun “söylenmemiş bir itirazın cevabı” olduğunu söyler.",
+    "Kalıp mezheplerin münazaralarına dayanır ve fıkıhta ve kelam ilminde de aynıdır. Cami yeni başlayanlar için yazdı; böyle karşılıklı sözler onları, cevabı okumadan önce itirazı bulmaya alıştırır."
+  ],
+  "recognise": [
+    "“Denirse ki” sözünde konuşan değişir. Ardından gelen yazarın görüşü değildir: onu öyle nakletmeyin.",
+    "“Deriz ki”den önce durun ve cevap vermeye çalışın.",
+    "Cevabı okuyun, sonra kurala dönün. Çoğunlukla onun bir kelimesi keskinleşmiştir.",
+    "Ardından ikinci bir “dersen ki” geliyorsa şimdi cevabın kendisine itiraz ediliyordur. Turları kenara numaralayın."
+  ],
+  "kinds": [
+    {
+      "name": "İtiraz ve cevap",
+      "text": "İki taraf da tam olarak, bazen birden fazla turda."
+    },
+    {
+      "name": "Nakledilen karşılıklı söz",
+      "text": "“… diye itiraz edildi, … diye cevap verildi”: yazar başkalarının söylediğini aktarır."
+    },
+    {
+      "name": "Yalnız cevap",
+      "text": "“Öyleyse mate mevten denmesi itiraz olarak gelmez”: itirazı cevaptan çıkarmanız gerekir."
+    },
+    {
+      "name": "“… denmemeli”",
+      "text": "Ardından “çünkü deriz ki” (li-enna nakulü) gelince yanlış bir itirazın önünü keser. Çoğunlukla yalnız bir şeklin Arapçada söylenmediğini bildirir."
+    }
   ],
   "examples": [
     {
-      "text": "‘Denirse ki … derim ki …’"
+      "text": "“Denirse ki: bu, ya Zeydü gibi nida ile bozulur; deriz ki: nida harfi ed'u'nun, ‘çağırıyorum’un, yerindedir.”",
+      "source": "Hidayetü'n-nahv"
     },
     {
-      "text": "‘Denmemeli ki … çünkü deriz ki …’"
+      "text": "“Denirse ki: işaretlerle bilinir; deriz ki: işaretler çoğu zaman bırakılır.” Soru, i'lem, “bil!”, gibi bir emrin sessiz elifinin neden yazıldığıdır.",
+      "source": "Merahu'l-ervah"
+    },
+    {
+      "text": "“Dersen ki: öyleyse atf harfi takdir edilsin; deriz ki: atf harfini hazfetmek daha da şazdır.” Soru, iyyake ve'l-esede, “aslandan sakın!”, yerine iyyake'l-esede'nin neden olmadığıdır.",
+      "source": "Şerh-i Cami"
+    },
+    {
+      "text": "“Falan, eşekten daha fakih ve duvardan daha alimdir.” Cami'nin bir cevabından. İtiraz: cem' birden “daha çok”sa, birde de bir “çokluk” bulunmalıdır. Cevap: karşılaştırmanın ikinci tarafı o özelliğe yalnız farz ederek sahip olabilir.",
+      "source": "Şerh-i Cami"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Fihi nazar bir şüphedir ve cevapsız kalabilir. Fe-in kile'de ise şüphe, cevap verilebilsin diye başkasının ağzına konur."
     }
   ]
 }

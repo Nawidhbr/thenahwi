@@ -6,27 +6,122 @@
     "abwâb",
     "bab",
     "bâb",
-    "six classes",
+    "al-abwab al-sitta",
+    "six classes du verbe arabe",
     "classes de conjugaison",
-    "six schèmes"
+    "six abwab",
+    "voyelle du présent arabe",
+    "bab nasara",
+    "bab daraba"
   ],
-  "definition": "Les six modèles de voyelles selon lesquels se conjugue le verbe trilitère nu, chacun nommé d'après son verbe modèle : nasara, daraba, fataha, sami'a, karuma, hasiba.",
+  "definition": "Les six paires de voyelles que peut avoir un verbe nu au passé et au présent, nommées d'après un modèle : nasara yansuru a a et u, daraba yadribu a et i.",
+  "facts": {
+    "english": "Pas d'équivalent ; les groupes de voyelles de la forme I",
+    "plural": "أَبْوَابٌ (abwâb), de bâb, « porte »"
+  },
   "body": [
-    "Un verbe trilitère nu porte un a sur sa première et sa troisième lettre au passé ; ce qui varie, c'est la voyelle de la lettre du milieu au passé et au présent. Les six combinaisons qu'emploient les Arabes sont les six classes : a–u (nasara, yansuru), a–i (daraba, yadribu), a–a (fataha, yaftahu), i–a (sami'a, yasma'u), u–u (karuma, yakrumu) et i–i (hasiba, yahsibu). La classe d'un verbe s'apprend en l'entendant, non par une règle, même si les livres donnent des tendances : fataha demande une lettre gutturale au milieu ou à la fin, karuma donne des verbes de qualités durables.",
-    "Les manuels ottomans les exercent dans al-Amthila et Binâ' al-af'âl, al-'Izzî les énumère dans son premier chapitre, et notre moteur conjugue chaque verbe selon sa classe."
+    "Dans نَصَرَ يَنْصُرُ (nasara yansuru), « il a aidé, il aide », la lettre du milieu a un a au passé et un u au présent. Dans ضَرَبَ يَضْرِبُ (daraba yadribu), « il a frappé, il frappe », elle a un a et un i. Les autres lettres ne varient pas d'un verbe à l'autre ; ces deux voyelles sont donc ce qu'il faut savoir d'un nouveau verbe. Chaque paire est un bâb, « porte », et porte le nom de son modèle.",
+    "Trois classes ont un a au passé, deux ont un i, et une a un u. D'après le passé seul, on ne peut pas toujours dire la classe : daraba et قَتَلَ (qatala), « il a tué », sonnent de même, mais le présent du second est يَقْتُلُ (yaqtulu). La madrasa récite donc toujours les deux formes ensemble.",
+    "La classe s'apprend en l'entendant et dans le dictionnaire. Les livres ajoutent quelque aide. La classe de fataha a besoin d'une lettre gutturale comme deuxième ou troisième lettre radicale : hamza, hâ' [ه], 'ayn, hâ' [ح], ghayn ou khâ'. Cela ne vaut que dans un sens. دَخَلَ (dakhala), « il est entré », a un khâ', et son présent est pourtant يَدْخُلُ (yadkhulu). La classe de karuma est pour les qualités durables et n'a jamais de complément d'objet. La classe de hasiba est rare.",
+    "Les modèles diffèrent un peu. Binâ' al-af'âl a 'alima, « il a su », au lieu de sami'a, « il a entendu », et hasuna, « il a été bon », au lieu de karuma. Marâh al-arwâh appelle les classes de daraba, de qatala et de 'alima les piliers, puisqu'elles sont nombreuses et que leurs deux voyelles diffèrent."
+  ],
+  "recognise": [
+    "Voyez si le verbe est nu : trois lettres au passé, à la forme « il ».",
+    "Lisez la voyelle du milieu au passé. Une damma règle la question : la classe de karuma. Une kasra veut dire le plus souvent la classe de sami'a.",
+    "Après une fatha, c'est le présent qui tranche : u, i ou a. Cherchez-le, et apprenez les deux formes comme une seule.",
+    "Si les deux ont un a, cherchez la lettre gutturale. Un verbe qui n'en a pas est irrégulier, comme أَبَى يَأْبَى (abâ ya'bâ), « il a refusé, il refuse »."
+  ],
+  "kinds": [
+    {
+      "name": "a, u : la classe de nasara",
+      "text": "Le plus souvent avec un complément d'objet, « il a aidé », mais aussi sans : kharaja, « il est sorti »."
+    },
+    {
+      "name": "a, i : la classe de daraba",
+      "text": "Le plus souvent avec un complément d'objet, « il a frappé », mais aussi sans : jalasa, « il s'est assis »."
+    },
+    {
+      "name": "a, a : la classe de fataha",
+      "text": "Seulement avec une lettre gutturale en deuxième ou troisième place : « il a ouvert »."
+    },
+    {
+      "name": "i, a : la classe de sami'a",
+      "text": "La règle pour un passé en i : « il a entendu », « il a su »."
+    },
+    {
+      "name": "u, u : la classe de karuma",
+      "text": "Des qualités qui appartiennent à quelqu'un, jamais avec un complément d'objet : « il a été noble »."
+    },
+    {
+      "name": "i, i : la classe de hasiba",
+      "text": "Rare : « il a estimé ». Waritha, « il a hérité », en est un autre."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Les schèmes augmentés s'appellent eux aussi bâb : Binâ' al-af'âl en compte trente-cinq en tout, et six seulement sont pour le verbe nu. Les six ne diffèrent que par leurs voyelles, les autres par ce qui a été ajouté, comme la hamza de akrama."
+    }
   ],
   "examples": [
     {
-      "text": "a–u : la classe de nasara."
+      "text": "Zayd a aidé 'Amr.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "de la classe en a et u, nasara yansuru ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        },
+        {
+          "role": "son complément d'objet, au nasb par la fatha"
+        }
+      ]
     },
     {
-      "text": "a–i : la classe de daraba."
+      "text": "Zayd a ouvert la porte.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "de la classe en a et a, fataha yaftahu : sa dernière lettre, hâ' [ح], est une gutturale ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        },
+        {
+          "role": "son complément d'objet, au nasb par la fatha"
+        }
+      ]
     },
     {
-      "text": "a–a : la classe de fataha."
+      "text": "Zayd a été bon.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "de la classe en u aux deux temps, hasuna yahsunu ; verbe au passé, fixé sur la fatha ; il ne prend pas de complément d'objet"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "i–a : la classe de sami'a."
+      "text": "Et Dieu sait que tu es vraiment Son messager.",
+      "source": "al-Munâfiqûn 63:1",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "de la classe en i et a, 'alima ya'lamu ; mudâri' au raf' par la damma, son agent un « Il » caché ; la phrase est le prédicat (khabar)"
+        },
+        {
+          "role": "inna ; le kâf est son nom (ism), en position de nasb"
+        },
+        {
+          "role": "le lâm d'insistance ; prédicat (khabar) de inna, au raf' par la damma ; le hâ' est mudâf ilayhi"
+        }
+      ]
     }
   ]
 }

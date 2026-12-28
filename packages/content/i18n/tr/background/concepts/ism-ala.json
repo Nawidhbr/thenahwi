@@ -2,20 +2,104 @@
   "name": "İsm-i alet",
   "alsoKnownAs": [
     "ism-i alet",
+    "ismi alet",
+    "ism-i alet nedir",
     "alet ismi",
+    "arapça alet isimleri",
     "mif'al",
-    "mif'ale"
+    "mif'ale",
+    "mif'al vezni",
+    "ism-i alet vezinleri"
   ],
-  "definition": "Bir işin kendisiyle yapıldığı alet için mif'al, mif'al [elifle] ve mif'ale vezinlerinde bir isim: fetaha'dan miftah, ‘anahtar’.",
+  "definition": "Bir işin yapıldığı aletin adı, başında mi- ile: miftah, “anahtar”, yani kendisiyle açılan şey; yeftehu'dan, “açar”.",
+  "facts": {
+    "english": "Alet adı (araç bildiren türemiş ad)",
+    "asks": "Ne ile yapılır?",
+    "plural": "مَفَاعِلُ (mefa'il), مَفَاعِيلُ (mefa'il [ya ile])"
+  },
   "body": [
-    "Mim'i kesreli olarak sülasi müteaddi bir fiilden yapılır: minsar (Osmanlı risalelerinin örneği olan yardım aleti), miftah (anahtar) ve başka vezinlerde işitilen diğerleri. Emsile ve İzzi onu her fiilden türetilen şekiller arasında sayar."
+    "يَفْتَحُ (yeftehu), “açar”, fiilinden مِفْتَاحٌ (miftahun), “bir anahtar”, gelir: kendisiyle açtığı şey. İzzi ism-i aleti, failin, tesiri ona ulaşsın diye mef'ul üzerinde kendisiyle çalıştığı şey diye tarif eder. Alameti zaid, kesreli bir mimdir. Mim fethalı olsaydı yeri bildirirdi: mikass makastır, makass ise kesme yeridir.",
+    "Üç vezni vardır: مِفْعَلٌ (mif'al), مِفْعَالٌ (mif'al [elifle]) ve مِفْعَلَةٌ (mif'ale). Aralarında ma'na farkı yoktur. Bir fiilin hangisini aldığı işitilerek öğrenilir, bazı fiillerin ise iki şekli vardır: anahtar miftah [elifle] veya miftah [elifsiz] olur. Muzarinin harekesi, ism-i mekandakinin aksine, burada rol oynamaz.",
+    "İsm-i alet mücerred sülasi bir fiilden, kural olarak da müteaddi olanından yapılır; çünkü alet bir şey üzerinde kullanılır. Hiçbir kelime işitilmemişse bu vezinlerde yenisi yapılabilir.",
+    "Birkaç kap ve alet adı mimde ve orta harfte zamme alır: الْمُنْخُلُ (el-munhulü), “elek”, ve الْمُكْحُلَةُ (el-mukhuletü), “sürmedan”. Bunlar kurala göre yapılmamıştır. Sibeveyh bunların belli kaplara verilmiş adlar olduğunu söyler: sürmedan boş dururken bile mukhule diye adlandırılır. Lamiyye, alet kastedilirse onlarda kesreye de izin verir."
+  ],
+  "recognise": [
+    "Başta zaid, kesreli bir mim arayın: mi-.",
+    "Onu kaldırın ve üç kök harfi arayın. Sonuncusundan önce bir elif (miftah) veya ondan sonra bir te (miksaha) durabilir.",
+    "“İş ne ile yapılır?” diye sorun. Kelime aleti adlandırıyorsa ism-i alettir.",
+    "Harekesiz bir metinde ve cem'de ism-i mekan aynı görünür: menasır, mensar'ın da minsar'ın da cem'idir. Kararı cümleye bırakın."
+  ],
+  "kinds": [
+    {
+      "name": "mif'al",
+      "text": "Mim kesreli, orta harf fethalı: süt sağma kabı, yahlübü'den, “sağar”."
+    },
+    {
+      "name": "mif'al [elifle]",
+      "text": "Aynısı, son harften önce bir elifle: anahtar. Cem'inde de son harften önce uzun bir sesli vardır, mefa'il [ya ile]."
+    },
+    {
+      "name": "mif'ale",
+      "text": "Aynısı, sonunda bir te ile: süpürge, yeksehu'dan, “süpürür”."
+    },
+    {
+      "name": "Zammeli, kuralsız adlar",
+      "text": "Şafiye'de altı kelime; burun damlası kabı, elek ve tokmak bunlardandır."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Onları mim ayırır: alet için kesre, yer için fetha. İzzi, مِرْقَاةٌ (mirkatun), “merdiven”, hakkında, mimine fetha verenin, kendisiyle çıkılan şeyi değil, çıkma yerini kastettiğini söyler."
+    },
+    {
+      "text": "Mif'al [elifle] bir şeyi çok yapan kimse için de vezindir: مِهْذَارٌ (mihzarun) çok konuşan bir kimsedir, alet değildir. İsm-i alet bir şeyi adlandırır; mübalağa sigası bir faili vasıflandırır."
+    }
   ],
   "examples": [
     {
-      "text": "miftah, anahtar, f-t-h kökünden."
+      "text": "Bir anahtar: açmaya yarayan şey.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "f-t-h kökü, mif'al [elifle] vezni: başta zaid, kesreli bir mim ve son kök harfinden önce zaid bir elif"
+        }
+      ]
     },
     {
-      "text": "minsar, Emsile'de nasara'nın aleti."
+      "text": "Yardım aleti, Emsile'nin örnek kelimesi.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "n-s-r kökü, mif'al vezni: zaid, kesreli bir mim, birinci kök harfinde sükun, ikincisinde fetha"
+        }
+      ]
+    },
+    {
+      "text": "Kandil bir cam içindedir.",
+      "source": "Nur 24/35",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu: s-b-h kökü, mif'al [elifle] vezni"
+        },
+        {
+          "role": "cer harfi ve mecruru, kesre ile mecrur; ikisi birlikte haberin yerini tutar"
+        }
+      ]
+    },
+    {
+      "text": "Ve tartıyı eksik tutmayın.",
+      "source": "Rahman 55/9",
+      "irab": [
+        {
+          "role": "vav atf harfi; la nehy harfidir, fiili cezm eder"
+        },
+        {
+          "role": "fiil-i muzari, meczum, alameti nunun hazfi; vav zamiri failidir, mahallen merfu"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub: v-z-n kökü, mif'al [elifle] vezni; mivzan, mizan olmuştur, çünkü kesreden sonraki sakin vav ya'ya döner"
+        }
+      ]
     }
   ]
 }

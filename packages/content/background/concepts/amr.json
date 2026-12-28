@@ -3,7 +3,17 @@
   "name": "The imperative (amr)",
   "arabic": "فِعْلُ الْأَمْرِ",
   "transliteration": "fiʿl al-amr",
-  "alsoKnownAs": ["amr", "fiil amr", "fiʿl amr", "imperative", "command", "command form", "order", "al-amr bi-l-ṣīgha", "amr al-ḥāḍir"],
+  "alsoKnownAs": [
+    "amr",
+    "fiil amr",
+    "fiʿl amr",
+    "imperative",
+    "command",
+    "command form",
+    "order",
+    "al-amr bi-l-ṣīgha",
+    "amr al-ḥāḍir"
+  ],
   "category": "verb",
   "definition": "The verb that asks the person addressed to do something: unṣur, “help!”. It is made from the present of “you” by taking off its first letter.",
   "facts": {
@@ -53,9 +63,12 @@
     {
       "arabic": "اُنْصُرْ",
       "text": "Help! (to one man)",
-      "source": "al-Amthila",
+      "source": "al-Amthila al-mukhtalifa",
       "irab": [
-        { "word": "اُنْصُرْ", "role": "root n-ṣ-r, from tanṣuru: the tāʾ dropped, a hamza of joining with ḍamma added; fixed on sukūn; its doer is a hidden “you”" }
+        {
+          "word": "اُنْصُرْ",
+          "role": "root n-ṣ-r, from tanṣuru: the tāʾ dropped, a hamza of joining with ḍamma added; fixed on sukūn; its doer is a hidden “you”"
+        }
       ]
     },
     {
@@ -63,7 +76,10 @@
       "text": "Hit! (to one woman)",
       "source": "Qaṭr al-nadā",
       "irab": [
-        { "word": "اِضْرِبِي", "role": "root ḍ-r-b, from taḍribīna; fixed on the dropping of the nūn; the yāʾ is its doer, in the place of rafʿ" }
+        {
+          "word": "اِضْرِبِي",
+          "role": "root ḍ-r-b, from taḍribīna; fixed on the dropping of the nūn; the yāʾ is its doer, in the place of rafʿ"
+        }
       ]
     },
     {
@@ -71,9 +87,18 @@
       "text": "So help us against the unbelieving people.",
       "source": "al-Baqara 2:286",
       "irab": [
-        { "word": "فَانْصُرْنَا", "role": "the fāʾ joins, and after it the hamza is not said; imperative, fixed on sukūn, its doer a hidden “You”; -nā is its object, in the place of naṣb" },
-        { "word": "عَلَى الْقَوْمِ", "role": "particle of jarr and its noun, in jarr with kasra; attached to the verb" },
-        { "word": "الْكَافِرِينَ", "role": "adjective of al-qawm, in jarr with yāʾ" }
+        {
+          "word": "فَانْصُرْنَا",
+          "role": "the fāʾ joins, and after it the hamza is not said; imperative, fixed on sukūn, its doer a hidden “You”; -nā is its object, in the place of naṣb"
+        },
+        {
+          "word": "عَلَى الْقَوْمِ",
+          "role": "particle of jarr and its noun, in jarr with kasra; attached to the verb"
+        },
+        {
+          "word": "الْكَافِرِينَ",
+          "role": "adjective of al-qawm, in jarr with yāʾ"
+        }
       ]
     }
   ],
@@ -88,22 +113,77 @@
     }
   ],
   "passages": [
-    { "book": "maqsud", "lesson": 8, "text": 1 },
-    { "book": "qatr", "lesson": 2, "text": 1 },
-    { "book": "kafiya", "lesson": 195, "text": 0 }
+    {
+      "book": "maqsud",
+      "lesson": 8,
+      "text": 1
+    },
+    {
+      "book": "qatr",
+      "lesson": 2,
+      "text": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 195,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "amthila", "lesson": 15 },
-    { "book": "ajurrumiyya", "lesson": 9 },
-    { "book": "maqsud", "lesson": 8 },
-    { "book": "izzi", "lesson": 9 },
-    { "book": "hidaya", "lesson": 52 },
-    { "book": "qatr", "lesson": 2 },
-    { "book": "marah", "lesson": 20 },
-    { "book": "kafiya", "lesson": 195 }
+    {
+      "book": "amthila",
+      "lesson": 15
+    },
+    {
+      "book": "ajurrumiyya",
+      "lesson": 9
+    },
+    {
+      "book": "maqsud",
+      "lesson": 8
+    },
+    {
+      "book": "izzi",
+      "lesson": 9
+    },
+    {
+      "book": "hidaya",
+      "lesson": 52
+    },
+    {
+      "book": "qatr",
+      "lesson": 2
+    },
+    {
+      "book": "marah",
+      "lesson": 20
+    },
+    {
+      "book": "kafiya",
+      "lesson": 195
+    }
   ],
-  "quiz": ["amthila-15-1", "hidaya-52-2", "maqsud-8-7", "qatr-2-5", "kafiya-195-4"],
-  "related": ["mudari", "madi", "fil", "hamzat-al-wasl", "ism-fil", "nun-al-tawkid"],
+  "quiz": [
+    "amthila-15-1",
+    "hidaya-52-2",
+    "maqsud-8-7",
+    "qatr-2-5",
+    "kafiya-195-4"
+  ],
+  "related": [
+    "mudari",
+    "madi",
+    "fil",
+    "hamzat-al-wasl",
+    "ism-fil",
+    "nun-al-tawkid"
+  ],
   "term": "amr",
-  "books": ["ajurrumiyya", "izzi", "qatr", "shafiya", "kafiya"]
+  "books": [
+    "ajurrumiyya",
+    "izzi",
+    "qatr",
+    "shafiya",
+    "kafiya"
+  ]
 }

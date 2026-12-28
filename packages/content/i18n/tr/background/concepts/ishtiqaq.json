@@ -2,17 +2,93 @@
   "name": "İştikak (türetme)",
   "alsoKnownAs": [
     "iştikak",
+    "iştikâk",
     "türetme",
+    "kelime türetme",
     "müştak",
-    "el-iştikakü'l-ekber"
+    "iştikak-ı sağir",
+    "iştikak-ı kebir",
+    "iştikak-ı ekber",
+    "iştikak ilmi"
   ],
-  "definition": "Aynı kök harfleri ve yakın bir ma'nası olan bir kelimeyi başka bir kelimeden almak: bir kökten fiil, ism-i fail, ism-i mef'ul ve diğer müştak isimler.",
+  "definition": "Bir kelimeyi harfleri ve ma'nası ortak olan başka bir kelimeden almak: darb, “vurmak”tan darabe, “vurdu” ve madrub, “vurulan”.",
+  "facts": {
+    "english": "Türetme",
+    "asks": "Bu kelime neyden alındı?",
+    "opposite": "Camid, türetilmemiş kelime"
+  },
   "body": [
-    "d-r-b kökünden darabe, yadribü, darib (döven), madrub (dövülen) ve diğer müştak şekiller gelir. İştikakın aslının hangisi olduğu ekoller arasında meşhur bir meseleydi: Basralılar masdar dedi, çünkü yalnız olayı adlandırır; Kufeliler fiil-i mazi dedi, çünkü masdar sıhhatte ve illette fiile uyar. İbn Cinni bir ‘büyük iştikak’ (el-iştikakü'l-ekber) ekledi: aynı üç harfin bütün dizilişlerinin ortak ma'nası."
+    "ضَرَبَ (darabe), “vurdu”, يَضْرِبُ (yadribü), “vurur”, ضَارِبٌ (daribün), “vuran”, مَضْرُوبٌ (madrubün), “vurulan”: hepsinde dad, ra ve be aynı sıradadır ve vurmak hepsinde vardır. Merahu'l-ervah iştikakın bu olduğunu söyler: iki kelimenin lafızda ve ma'nada birbirine uyduğunu bulmak. Başkasından alınan kelimeye müştak, “türetilmiş” denir.",
+    "Kaynak hangi kelimedir? Basralılar masdar der: الضَّرْبُ (ed-darbü), “vurmak”. O yalnız işi adlandırır. Fiil ona bir zaman ekler ve tek olan çok olandan önce gelir. Masdar adının kendisi de “kaynak” demektir. Kufeliler fiil der. Onlara göre bir fiil illet harfini değiştirdiği yerde masdarı da değişir, قَامَ قِيَامًا (kame kıyamen), “kalktı, kalkmak” gibi; öyleyse isim fiile uyar. İbn Malik Basra görüşünü seçer, Merahu'l-ervah da onu savunur.",
+    "İştikak bir alettir de. Kelimedeki bir harfin eklenmiş olduğunun ilk delilidir. عَنْسَلٌ (anselün), “hızlı dişi deve”, aselan, “kurdun koşması” ile birliktedir. Onda nun yoktur, öyleyse ansel'in nunu kök harfi değildir. Yalnız harfler hiçbir şeyi ispat etmez; ma'nalar da uymalıdır."
+  ],
+  "recognise": [
+    "Kök harflerini karşılaştırın: aynı mı ve aynı sırada mı?",
+    "Ma'naları karşılaştırın. Kökün ma'nası iki kelimede de bulunmalıdır.",
+    "Türetilen kelimenin ne eklediğine bakın: fiilde bir zaman, ism-i failde işi yapan, ism-i mef'ulde işe uğrayan.",
+    "Zamansız ve failsiz, yalın işi adlandıran kelime, Basralıların gördüğü gibi kaynaktır."
+  ],
+  "kinds": [
+    {
+      "name": "İştikak-ı sağir (küçük)",
+      "text": "Aynı harfler aynı sırada. Sarf, iştikak deyince bunu kasteder."
+    },
+    {
+      "name": "İştikak-ı kebir (büyük)",
+      "text": "Aynı harfler başka bir sırada: cezb, “çekmek”ten cebeze, “çekti”."
+    },
+    {
+      "name": "İştikak-ı ekber (en büyük)",
+      "text": "Ağızda hemen hemen aynı yerden çıkan harfler: nehk, “anırmak”tan ne'aka, “bağırdı”. Ayn da he de boğazdandır."
+    }
   ],
   "examples": [
     {
-      "text": "darabe, yadribü, darib, madrub: bir kök, bir ma'na, farklı şekiller."
+      "text": "Tek bir kök, d-r-b, dört kelimede.",
+      "source": "Şafiye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fe'ale: vurmak ve geçmiş bir zaman"
+        },
+        {
+          "role": "fiil-i muzari, yef'ilü: vurmak, şimdi veya sonra"
+        },
+        {
+          "role": "ism-i fail, fa'il: işi yapan"
+        },
+        {
+          "role": "ism-i mef'ul, mef'ul: işe uğrayan"
+        }
+      ]
+    },
+    {
+      "text": "Bir vuruş vurdum.",
+      "source": "Merahu'l-ervah",
+      "irab": [
+        {
+          "role": "d-r-b kökünden fiil-i mazi, sükun üzere mebni; te failidir"
+        },
+        {
+          "role": "aynı kökün masdarı; mef'ul-i mutlaktır, fetha ile mansub: fiili te'kid eder"
+        }
+      ]
+    },
+    {
+      "text": "Saf saf dizilenlere andolsun.",
+      "source": "Saffat 37/1",
+      "irab": [
+        {
+          "role": "kasem vavı; s-f-f kökünün cem'-i müennes-i salim ism-i faili, kesre ile mecrur"
+        },
+        {
+          "role": "aynı kökün masdarı; mef'ul-i mutlaktır, fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "İştikak, bir kelimeyi başkasından almaktır. Müştak ise alınan kelimedir, ضَارِبٌ (daribün), “vuran” gibi. رَجُلٌ (raculün), “adam” gibi bir işten alınmamış kelime ise camiddir."
     }
   ]
 }

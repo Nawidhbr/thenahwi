@@ -1,0 +1,112 @@
+{
+  "name": "Les cinq verbes (al-af'âl al-khamsa)",
+  "transliteration": "al-af'âl al-khamsa",
+  "alsoKnownAs": [
+    "afal khamsa",
+    "afal al-khamsa",
+    "af'al al-khamsa",
+    "al-af'âl al-khamsa",
+    "les cinq verbes",
+    "cinq verbes arabes",
+    "al-amthila al-khamsa",
+    "suppression du nun",
+    "nun du raf'"
+  ],
+  "definition": "Les verbes au présent en -âni, -ûna ou -îna. Ils gardent leur nûn au raf' et le perdent au nasb et au jazm : yadribûna, lam yadribû.",
+  "facts": {
+    "english": "Verbes au présent en -âni, -ûna et -îna",
+    "state": "Raf' avec le nûn, nasb et jazm sans lui"
+  },
+  "body": [
+    "Ce ne sont pas cinq verbes, mais cinq formes. Tout verbe au présent (mudâri') les a quand l'un de trois pronoms est joint à sa fin : l'alif de deux, le wâw d'un groupe ou le yâ' de la femme à qui l'on parle. يَضْرِبُونَ (yadribûna), « ils frappent », est l'une d'elles.",
+    "Les autres verbes au présent montrent leur état par une voyelle. Ici, le pronom occupe la fin, et un nûn placé après lui fait le travail. Le nûn est là au raf'. Il tombe au nasb et au jazm, si bien que ces deux-là se ressemblent : lan yadribû, « ils ne frapperont pas », et lam yadribû, « ils n'ont pas frappé ». Seul le mot qui précède dit duquel il s'agit.",
+    "L'alif, le wâw et le yâ' sont des pronoms, les agents du verbe, et ils restent dans tous les états. Le nûn n'est pas un pronom, seulement un signe. C'est l'inverse du nom : dans al-Zaydûna, le wâw est le signe, et le nûn ne l'est pas.",
+    "Ne confondez pas ce nûn avec le nûn des femmes de يَضْرِبْنَ (yadribna), « elles frappent ». Celui-là est un pronom, et il ne tombe jamais. Le verbe qui le porte a une finale fixe : lam yadribna, « elles n'ont pas frappé ». Al-Âjurrûmiyya nomme les cinq par le schème de fa'ala, yaf'alâni et ainsi de suite ; Ibn Hishâm les appelle les cinq modèles (al-amthila al-khamsa)."
+  ],
+  "recognise": [
+    "Est-ce un verbe au présent ?",
+    "Y a-t-il à sa fin un â, un û ou un î long pour ceux qui agissent ?",
+    "Y a-t-il un nûn après lui ? Alors il est au raf'.",
+    "Le nûn a disparu ? Regardez avant le verbe : après lan ou أَنْ (an, « que »), c'est le nasb ; après lam, « ne fais pas » ou « si », c'est le jazm."
+  ],
+  "kinds": [
+    {
+      "name": "Eux deux",
+      "text": "L'alif est le pronom : « tous deux frappent »."
+    },
+    {
+      "name": "Vous deux",
+      "text": "Le même alif, avec le tâ' de « vous »."
+    },
+    {
+      "name": "Eux",
+      "text": "Le wâw est le pronom : « ils frappent »."
+    },
+    {
+      "name": "Vous (un groupe)",
+      "text": "Le même wâw, avec le tâ' de « vous »."
+    },
+    {
+      "name": "Toi (une femme)",
+      "text": "Le yâ' est le pronom de la femme à qui l'on parle."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Ils frappent.",
+      "source": "Nahw-i Mîr",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), un pronom à finale fixe, en position de raf'"
+        },
+        {
+          "role": "mudâri' au raf', avec pour signe le nûn qui reste ; le wâw est son agent. Ensemble, ils sont le prédicat (khabar)"
+        }
+      ]
+    },
+    {
+      "text": "Mais si vous ne le faites pas, et vous ne le ferez pas.",
+      "source": "al-Baqara 2:24",
+      "irab": [
+        {
+          "role": "le fâ' coordonne ; in, « si »"
+        },
+        {
+          "role": "particule qui nie le passé et donne le jazm"
+        },
+        {
+          "role": "mudâri' au jazm, avec pour signe la suppression du nûn ; le wâw est son agent"
+        },
+        {
+          "role": "le wâw ouvre une phrase incise ; lan nie le futur et donne le nasb"
+        },
+        {
+          "role": "mudâri' au nasb, avec pour signe la suppression du nûn ; le wâw est son agent"
+        }
+      ]
+    },
+    {
+      "text": "Tu n'étais pas femme à vouloir une injustice.",
+      "source": "l'Alfiyya",
+      "irab": [
+        {
+          "role": "particule qui donne le jazm"
+        },
+        {
+          "role": "mudâri' de kâna, au jazm, avec pour signe la suppression du nûn ; le yâ' est son nom"
+        },
+        {
+          "role": "le li- après un kâna nié, avec un « que » (an) non prononcé ; mudâri' au nasb, avec pour signe la suppression du nûn ; le yâ' est son agent"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "مُسْلِمُونَ (muslimûna), « des musulmans », et يَضْرِبُونَ (yadribûna) finissent de la même façon. Dans le nom, le wâw est le signe du raf', et au nasb il se change en yâ' : muslimîna. Dans le verbe, le wâw est l'agent et ne change jamais, et c'est le nûn qui est le signe."
+    }
+  ]
+}

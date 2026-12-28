@@ -3,21 +3,119 @@
   "transliteration": "inna wa-akhawâtuhâ",
   "alsoKnownAs": [
     "inna et ses sœurs",
+    "inna wa akhawatuha",
+    "inna wa akhawatouha",
     "inna",
-    "inna wa-akhawatuha",
-    "particules semblables au verbe"
+    "anna",
+    "lakinna",
+    "ka'anna",
+    "layta",
+    "la'alla",
+    "particules semblables au verbe",
+    "ism inna",
+    "innama"
   ],
-  "definition": "Des particules qui viennent sur un mubtada' et son khabar, mettent le premier au nasb comme leur ism, et laissent le second au raf' comme leur khabar.",
+  "definition": "Six particules, comme inna (« certes »), qui viennent sur une phrase nominale : elles mettent son sujet au nasb et son prédicat au raf'.",
+  "facts": {
+    "english": "Pas d'équivalent : certes, que, mais, comme si, si seulement",
+    "state": "Leur ism au nasb, leur khabar au raf'",
+    "opposite": "Kâna et ses sœurs"
+  },
   "body": [
-    "Elles agissent à l'inverse de kâna : inna zaydan qâ'imun. Elles sont six : inna et anna pour l'insistance, lâkinna pour rectifier ce qui précède, ka'anna pour la comparaison, layta pour le souhait, la'alla pour l'espoir et l'attente, selon les sens que leur donne al-Âjurrûmiyya.",
-    "Un piège pour le débutant : le nom après inna ressemble à un mubtada' mais il est mansûb (zaydan), et le khabar garde son raf'."
+    "زَيْدٌ قَائِمٌ (Zaydun qâ'imun), « Zayd est debout », a ses deux mots au raf'. Placez inna devant, et cela devient إِنَّ زَيْدًا قَائِمٌ (inna Zaydan qâ'imun), « certes, Zayd est debout ». Le sujet est maintenant au nasb et s'appelle l'ism (« nom ») de inna. Le prédicat est au raf', désormais par inna, et s'appelle son khabar. Cinq autres particules agissent de la même façon.",
+    "Les livres les appellent les particules semblables au verbe. Elles ont trois lettres ou plus, elles finissent par une fatha comme le verbe passé, et chacune a le sens d'un verbe : « j'affirme », « je souhaite », « j'espère ». Mais elles ont moins de force qu'un verbe ; l'ordre est donc fixe : d'abord l'ism, puis le khabar. Seul un zarf, ou une particule du jarr avec son nom, peut se tenir avant l'ism : إِنَّ إِلَيْنَا إِيَابَهُمْ (inna ilaynâ iyâbahum), « c'est vers Nous qu'est leur retour » (al-Ghâshiya 88:25).",
+    "Inna ou anna ? Inna laisse la phrase être une phrase : elle se tient au début, et après « il a dit ». Anna fait de sa phrase un seul nom à l'intérieur d'une phrase plus grande : عَلِمْتُ أَنَّ زَيْدًا قَائِمٌ ('alimtu anna Zaydan qâ'imun), « j'ai su que Zayd est debout ». Si un nom verbal convient, « j'ai su le fait que Zayd se tient debout », dites anna.",
+    "Quand مَا (mâ) leur est joint, elles cessent de régir : إِنَّمَا اللَّهُ إِلَهٌ وَاحِدٌ (innamâ Allâhu ilâhun wâhidun), « Dieu n'est qu'un Dieu unique » (al-Nisâ' 4:171). Seule layta peut encore régir avec lui. Et lâkin, sans le nûn redoublé, ne régit pas."
+  ],
+  "recognise": [
+    "Cherchez l'une des six : inna, anna, ka'anna, lâkinna, layta, la'alla.",
+    "Vérifiez qu'aucun mâ n'y est joint. Après innamâ, les deux mots sont au raf', comme si rien n'était venu.",
+    "Le mot au nasb après elle est son ism. C'est souvent un pronom : innahu, « certes, il ».",
+    "Trouvez ensuite ce qui est dit de l'ism : c'est le khabar, au raf'. Il peut être aussi une phrase ou un groupe.",
+    "Si un groupe avec une particule du jarr vient d'abord, l'ism se tient après lui, toujours au nasb."
+  ],
+  "kinds": [
+    {
+      "name": "Inna : certes",
+      "text": "Elle affirme la phrase. Un lâm peut renforcer le khabar, comme ici : « certes, Zayd est bien debout »."
+    },
+    {
+      "name": "Anna : que",
+      "text": "Elle affirme aussi, mais sa phrase tient la place d'un seul nom, ici un agent : « il m'est parvenu que Zayd est debout »."
+    },
+    {
+      "name": "Ka'anna : comme si",
+      "text": "Elle compare : « c'est comme si Zayd était un lion »."
+    },
+    {
+      "name": "Lâkinna : mais",
+      "text": "Elle rectifie ce que les mots précédents pourraient laisser croire : « Zayd était absent, mais Bakr est présent »."
+    },
+    {
+      "name": "Layta : si seulement",
+      "text": "Elle souhaite, même ce qui ne peut pas être : « si seulement la jeunesse revenait »."
+    },
+    {
+      "name": "La'alla : peut-être",
+      "text": "Elle espère ou redoute, seulement ce qui peut être : « peut-être l'Heure est-elle proche » (al-Shûrâ 42:17)."
+    }
   ],
   "examples": [
     {
-      "text": "Certes, Zayd est debout (al-Âjurrûmiyya)."
+      "text": "Certes, Zayd est debout.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "particule qui affirme et ressemble au verbe"
+        },
+        {
+          "role": "ism de inna, au nasb par la fatha"
+        },
+        {
+          "role": "prédicat (khabar) de inna, au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "Si seulement 'Amr partait (al-Âjurrûmiyya)."
+      "text": "Si seulement 'Amr se mettait en route.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "particule de souhait, sœur de inna"
+        },
+        {
+          "role": "ism de layta, au nasb par la fatha"
+        },
+        {
+          "role": "prédicat (khabar) de layta, au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Dieu est pardonneur, miséricordieux : un seul ism avec deux khabar.",
+      "source": "al-Baqara 2:173",
+      "irab": [
+        {
+          "role": "particule qui affirme"
+        },
+        {
+          "role": "ism de inna, au nasb par la fatha"
+        },
+        {
+          "role": "prédicat (khabar) de inna, au raf' par la damma"
+        },
+        {
+          "role": "second prédicat (khabar), au raf' par la damma"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Toutes deux viennent sur une phrase nominale, mais agissent en sens contraire. Kâna est un verbe et donne d'abord le raf' : كَانَ زَيْدٌ قَائِمًا (kâna Zaydun qâ'iman). Inna est une particule et donne d'abord le nasb : إِنَّ زَيْدًا قَائِمٌ (inna Zaydan qâ'imun)."
+    },
+    {
+      "text": "Ce lâ met lui aussi son ism au nasb et son khabar au raf'. Mais il nie, il ne prend qu'un nom indéfini, et un nom simple après lui n'a pas de tanwîn : لَا رَجُلَ فِي الدَّارِ (lâ rajula fî al-dâri), « il n'y a aucun homme dans la maison »."
     }
   ]
 }

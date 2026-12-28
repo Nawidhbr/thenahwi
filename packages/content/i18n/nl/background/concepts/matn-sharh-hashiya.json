@@ -2,17 +2,64 @@
   "name": "Tekst, commentaar en glosse (matn, sharh, hashiya)",
   "alsoKnownAs": [
     "matn",
+    "mutun",
+    "matan",
     "sharh",
+    "shuruh",
     "hashiya",
+    "hashiyah",
+    "hawashi",
     "taqrir",
     "ta'liq",
-    "taliq",
     "commentaar",
     "glosse"
   ],
-  "definition": "De lagen van een madrasaboek: de korte tekst die uit het hoofd geleerd wordt (matn), het commentaar dat hem uitlegt (sharh), en de glosse op het commentaar (hashiya), soms met aantekeningen bij de glosse (taqrir).",
+  "definition": "De lagen van een madrasaboek: de korte tekst die je uit het hoofd leert (matn), het commentaar erop (sharh), en de glosse op het commentaar (hashiya).",
+  "facts": {
+    "english": "Basistekst, commentaar, glosse",
+    "plural": "مُتُونٌ، شُرُوحٌ، حَوَاشٍ (mutun, shuruh, hawashin)"
+  },
   "body": [
-    "De meeste boeken van de grammatica die de madrasa's lezen, bestaan uit lagen. De Kafiya van Ibn al-Hajib is de matn; de Fawa'id al-Diya'iyya van Jami is een sharh erop; die van 'Abd al-Ghafur al-Lari en van 'Isam al-Din zijn hashiya's op Jami. De Alfiyya heeft dezelfde vorm: de sharhs van Ibn 'Aqil en al-Ushmuni, en de hashiya's van al-Khudari en al-Sabban daarop.",
-    "Een sharh kan gemengd zijn (mamzuj), waarbij de woorden van de matn in zijn eigen zinnen verweven worden, of passage voor passage opgezet (“zijn woorden…, ik zeg…”). Een ta'liq is een lossere reeks aantekeningen. Een boek lezen met zijn sharh en hashiya is de manier waarop de madrasa de student leert argumenteren."
+    "Een matn is een korte tekst die zo veel mogelijk zegt in zo weinig mogelijk woorden. Hij is gemaakt om uit het hoofd geleerd te worden, in proza, zoals de Ajurrumiyya en de Kafiya, of in verzen, zoals de Alfiyya. De Kafiya besteedt één regel aan een voorschrift dat een bladzijde uitleg nodig heeft. De student draagt de regel in zijn geheugen; de leraar of een boek geeft de bladzijde.",
+    "Dat boek is de sharh. Hij gaat woord voor woord door de matn: wat het woord betekent, waarom het gekozen is, wat het buitenhoudt, welke bezwaren er gemaakt kunnen worden en hoe ze beantwoord worden. Bij de Kafiya lezen de madrasa's van India en de Osmaanse landen de Fawa'id al-Diya'iyya, die Jami (gest. 898/1492) schreef voor zijn zoon Diya' al-Din Yusuf. Bij de Alfiyya leest men Ibn 'Aqil of al-Ushmuni.",
+    "Een sharh heeft lezers die er moeilijkheden in vinden, en die schrijven er weer over. Dat is de hashiya, de “marge”, en daar staat hij in de druk vaak ook. 'Abd al-Ghafur al-Lari en 'Isam al-Din schreven hashiya's op Jami, al-Sabban een op al-Ushmuni. Aantekeningen bij een hashiya heten taqrir, en een lossere reeks aantekeningen ta'liq.",
+    "Niets in de bovenste lagen hoeft een regel te veranderen. Ze leren nauwkeurig lezen en argumenteren. Daarom blijft een madrasa zo lang bij één matn."
+  ],
+  "recognise": [
+    "Zoek eerst de woorden van de matn. Een druk geeft ze aan met versieringen of haakjes; in onze lessen staan ze tussen « ».",
+    "Lees ze alleen, en kijk wat ze zeggen. Lees ze dan nog eens met de woorden die de commentator ertussen gezet heeft.",
+    "Zoek de kleine woorden die de uitleg dragen: ay, “dat wil zeggen”; fa-in qulta, “als je zegt”, voor een bezwaar; qultu, “ik zeg”, voor het antwoord erop."
+  ],
+  "kinds": [
+    {
+      "name": "Matn in proza",
+      "text": "Een handboek in zo weinig mogelijk woorden, vaak mukhtasar, “verkorting”, of muqaddima, “inleiding”, genoemd."
+    },
+    {
+      "name": "Matn in verzen",
+      "text": "Een leerdicht, gemakkelijk te onthouden, zoals de Alfiyya en de Lamiyya."
+    },
+    {
+      "name": "Gemengd commentaar",
+      "text": "De commentator verweeft de matn in zijn eigen zinnen, zodat de twee als één tekst lezen. Zo Jami."
+    },
+    {
+      "name": "Commentaar per passage",
+      "text": "Een stuk van de matn wordt aangehaald, “zijn woorden…”, en dan uitgelegd, “ik zeg…”."
+    }
+  ],
+  "examples": [
+    {
+      "text": "“Hem volledig verbuigen is toegestaan om de noodzaak of om de overeenstemming.” De matn: één regel over de diptoot, om te leren zoals hij er staat.",
+      "source": "de Kafiya"
+    },
+    {
+      "text": "“‘En het is toegestaan’, dat wil zeggen, het is niet onmogelijk.” De sharh op het eerste woord van die regel. Jami gaat op dezelfde manier verder met elk woord dat erop volgt.",
+      "source": "Sharh Jami"
+    },
+    {
+      "text": "“Dit zijn nuttige lessen die volstaan om de moeilijkheden van de Kafiya op te lossen.” Een commentator zegt waarvoor zijn boek dient. De nuttige lessen, fawa'id, gaven het zijn naam.",
+      "source": "Sharh Jami"
+    }
   ]
 }

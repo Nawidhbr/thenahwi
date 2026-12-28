@@ -2,21 +2,112 @@
   "name": "Naib-i fail",
   "alsoKnownAs": [
     "naib-i fail",
+    "naibi fail",
     "naibü'l-fail",
+    "naib-i fail nedir",
+    "sözde özne",
+    "meçhul fiilin faili",
+    "edilgen fiilin öznesi",
     "mef'ul-i ma lem yüsemme failüh",
-    "meçhul fiilin faili"
+    "arapça edilgen",
+    "fail vekili"
   ],
-  "definition": "Meçhul bir fiilden sonra, failin duracağı yerde duran merfu isim: işin kendisine yapıldığı kimse.",
+  "definition": "Meçhul fiilden sonra failin duracağı yerde duran merfu isim: duribe Zeydün, “Zeyd dövüldü”, cümlesinde Zeyd.",
+  "facts": {
+    "english": "Sözde özne",
+    "state": "Ref', her zaman",
+    "asks": "Kime veya neye yapıldı?",
+    "opposite": "fail, işi yapanın kendisi"
+  },
   "body": [
-    "Fail bırakılınca fiil meçhul yapılır ve mef'ul failin yerini ve ref'ini alır. Acurrumiyye ona ‘faili zikredilmeyen mef'ul’ (el-mef'ulü'llezi lem yüsemme failühü) der ve onu, faili kendisiyle birlikte zikredilmeyen merfu isim diye tarif eder.",
-    "Fiili harekelerinden tanınır: mazide birinci harf zamme, sondan önceki kesre alır (duribe); muzaride birinci harf zamme, sondan önceki fetha alır (yudrabü). Fail gibi o da ya görülen bir isim ya da bir zamirdir."
+    "ضَرَبَ عَمْرٌو زَيْدًا (darabe Amrun Zeyden), “Amr Zeyd'i dövdü”, cümlesini alın ve Amr'ı bırakın. Mef'ul onun yerini ve i'rabını, yani ref'i alır, fiil de şeklini değiştirir: ضُرِبَ زَيْدٌ (duribe Zeydün), “Zeyd dövüldü”. Şimdi Zeyd naib-i faildir. Fail, herkes onu bildiği için, hiç kimse bilmediği için, korkudan veya saygıdan yahut kısa söylemek için bırakılır.",
+    "Bütün bunların alameti fiilin yeni şeklidir. Mazide ilk harf zamme, sondan önceki harf kesre alır: duribe. Muzaride ilk harf zamme, sondan önceki harf fetha alır: يُضْرَبُ (yudrabü), “dövülür”. Harekesiz yazıldığında “Zeyd dövdü” ile “Zeyd dövüldü” tıpatıp aynı görünür.",
+    "Naib-i fail, faile ait olan her şeyi devralır. Merfudur, fiilinden sonra gelir ve bırakılamaz. Fiil ondan önce müfred kalır ve müennes için te alır: كُتِبَتِ الرِّسَالَةُ (kütibeti'r-risaletü), “mektup yazıldı”.",
+    "Bir mef'ul varsa naib-i fail odur, geri kalanların hepsi mansub kalır. Mef'ulü olmayan bir fiilin naib-i faili, belirli bir şey bildiriyorsa bir şibh-i cümle, bir zarf veya bir masdar olabilir. Kafiye ve Acurrumiyye onu eski adıyla anar: “faili zikredilmeyen mef'ul”. Naib-i fail, Elfiyye'deki ve Katrü'n-neda'daki addır."
+  ],
+  "recognise": [
+    "Önce fiilin harekelerine bakın: başta zamme, sonra son harften önce kesre (mazi) veya fetha (muzari). Bu meçhuldür.",
+    "Ondan sonraki merfu ismi alın. “Kim yaptı?” değil, “kime yapıldı?” diye sorun.",
+    "Böyle bir isim yoksa bir zamir arayın, ضُرِبْتُ (duribtü), “dövüldüm”, kelimesindeki -tü gibi.",
+    "Zamir de yoksa naib-i fail bir şibh-i cümle olabilir, mürra bi-Zeydin, “Zeyd'e uğranıldı”, gibi."
+  ],
+  "kinds": [
+    {
+      "name": "Mef'ulün bih",
+      "text": "İlk tercih: mef'ulün bih bulunan yerde Basralılar başka bir şeyin naib-i fail olmasına izin vermez."
+    },
+    {
+      "name": "Cer harfi ve mecruru",
+      "text": "İsim kesresini korur, yalnız ref' mahallindedir. Fiil müzekker kalır."
+    },
+    {
+      "name": "Masdar",
+      "text": "Ancak sıfat gibi bir kelime onu daraltıyorsa: “Sura bir üfleyişle üflendiği zaman” (Hakka 69/13)."
+    },
+    {
+      "name": "Zarf",
+      "text": "Yalnız zarftan başka bir şey de olabilen: “emirin önünde oturuldu”. İnde, “yanında”, olamaz."
+    }
+  ],
+  "compare": [
+    {
+      "text": "İkisi de fiillerinden sonra merfudur. İş failden çıkar veya onda bulunur; naib-i failin ise üzerine düşer. ضَرَبَ زَيْدٌ (darabe Zeydün) cümlesinde Zeyd dövmüş, ضُرِبَ زَيْدٌ (duribe Zeydün) cümlesinde dövülmüştür. Zemahşeri naib-i faili de fail sayar; İbnü'l-Hacib ona ayrı bir sınıf verir."
+    },
+    {
+      "text": "Naib-i fail ma'nada yine mef'uldür: iş onun üzerine düşer. Şekilde ise değildir. Ma'lum bir fiilden sonra Zeyd mansubdur, Zeyden; meçhulden sonra merfudur, Zeydün."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd dövüldü (Acurrumiyye)."
+      "text": "Zeyd dövüldü.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "meçhul fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "naib-i fail, zamme ile merfu"
+        }
+      ]
     },
     {
-      "text": "Amr'a ikram edilir (Acurrumiyye)."
+      "text": "Amr'a ikram edilir.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "meçhul fiil-i muzari, zamme ile merfu"
+        },
+        {
+          "role": "naib-i fail, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "İnsan zayıf yaratıldı. Fail bilindiği için bırakılmıştır.",
+      "source": "Nisa 4/28",
+      "irab": [
+        {
+          "role": "vav atf harfi; meçhul fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "naib-i fail, zamme ile merfu"
+        },
+        {
+          "role": "hal, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Mektup yazıldı.",
+      "source": "Elfiyye",
+      "irab": [
+        {
+          "role": "meçhul fiil-i mazi, fetha üzere mebni; te müennesi gösterir, yalnız sonraki harf harekesiz olduğu için kesre almıştır"
+        },
+        {
+          "role": "naib-i fail, zamme ile merfu"
+        }
+      ]
     }
   ]
 }

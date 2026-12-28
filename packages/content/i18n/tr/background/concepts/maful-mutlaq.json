@@ -2,20 +2,106 @@
   "name": "Mef'ul-i mutlak",
   "alsoKnownAs": [
     "mef'ul-i mutlak",
+    "meful-i mutlak",
+    "mefulü mutlak",
+    "mef'ûlü mutlak",
+    "mefulu mutlak",
+    "mef'ulün mutlak",
+    "mansub masdar",
+    "te'kid masdarı",
     "masdar",
-    "te'kid masdarı"
+    "arapça pekiştirme"
   ],
-  "definition": "Kendi fiilinden sonra, onu te'kid etmek veya çeşidini ya da kaç kez yapıldığını bildirmek için mansub olan masdar.",
+  "definition": "Fiilinin işini tekrar eden mansub masdar; onu te'kid eder, çeşidini veya sayısını bildirir: darabtü darben, “gerçekten dövdüm”.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "state": "Daima nasb",
+    "asks": "Hangi iş? Ne çeşit? Kaç kez?"
+  },
   "body": [
-    "Acurrumiyye onu ‘masdar’ başlığı altında öğretir: fiilin tasrifinde üçüncü gelen mansub isim (darabe yadribü darben). Harfleri fiilinkiler olunca ‘lafzi’dir (kateltühü katlen), yalnız ma'nası öyle olunca ‘ma'nevi’dir (celestü ku'uden, bir oturuşla oturdum).",
-    "İşin bir mef'ulü değil, yeniden adı anılan işin kendisidir: bu yüzden bir harfe bağlı olmayan ‘mutlak’tır."
+    "ضَرَبْتُ ضَرْبًا (darabtü darben) lafzen “bir dövme dövdüm”, yani “gerçekten dövdüm” demektir. Darben masdardır, fiilin işini adlandıran isimdir. Kimi dövdüğümü değil, ne yaptığımı bildirir. Acurrumiyye ona sadece “masdar” der: bir fiil tasrif edilirken üçüncü gelen isim: darabe, yadribü, darben.",
+    "Onu ayıran şeyi adı söyler. Öbür dört mef'ul adlarında bir harf taşır: iş “ona” (bih), “onda” (fih), “onun için” (leh), “onunla birlikte” (maah) yapılır. Bunda ise harf yoktur. O mutlaktır, yani “kayıtsızdır”; çünkü işin kendisidir.",
+    "Mansub bir masdar olması ve onda amel edenin aynı ma'nada olması gerekir: bir fiil, ama bir ism-i fail veya başka bir masdar da olabilir. Harfleri farklı olabilir: جَلَسْتُ قُعُودًا (celestü ku'uden), “bir oturuş oturdum”, sözünde iki kök, tek ma'na vardır. كَرِهْتُ قِيَامِي (kerihtü kıyami), “ayakta durmamı istemedim”, sözünde fiil “ayakta durmak” ma'nasında değildir; bu yüzden kıyami mef'ulün bihtir.",
+    "Fiili hazfedilebilir. شُكْرًا (şükran), “teşekkürler”, ve أَيْضًا (eydan), “yine, dahi”, böyle açıklanır: “sana bir teşekkür ederim”, “bir dönüş döndü”."
+  ],
+  "recognise": [
+    "Bir fiilin yanında, çoğunlukla aynı kök harfleriyle, mansub bir masdar arayın.",
+    "Fiille aynı işi adlandırıp adlandırmadığını sorun. Başka bir işi adlandırıyorsa sebeptir veya mef'ulün bihtir.",
+    "Ne kattığına bakın. Tek başına fiili te'kid eder. Bir sıfatla veya muzafun ileyhle çeşidini bildirir. Fe'le vezninde veya tesniye olarak sayar.",
+    "Bir sayı, küll, “hepsi”, gibi bir kelime veya aletin adı onun yerini tutabilir."
+  ],
+  "kinds": [
+    {
+      "name": "Te'kid için",
+      "text": "Fiilden fazlasını söylemez, onu pekiştirir. Daima müfreddir."
+    },
+    {
+      "name": "Çeşit için",
+      "text": "İşin nasıl yapıldığını bildirir: “emirin oturuşuyla oturdum”."
+    },
+    {
+      "name": "Sayı için",
+      "text": "Kaç kez yapıldığını bildirir; tesniye veya cem' olabilir: “iki kez dövdüm”."
+    },
+    {
+      "name": "Onun yerini tutan kelime",
+      "text": "Burada masdarın nasbını bir sayı almıştır: “onlara seksen değnek vurun” (Nur 24/4)."
+    }
   ],
   "examples": [
     {
-      "text": "Onu kesin olarak öldürdüm: ‘lafzi’ bir mef'ul-i mutlak."
+      "text": "Onu kesin olarak öldürdüm: masdarda fiilinin harfleri vardır ve kitap ona “lafzi” der.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir, he zamiri mef'ulün bihidir"
+        },
+        {
+          "role": "mef'ul-i mutlak, fetha ile mansub, te'kid için"
+        }
+      ]
     },
     {
-      "text": "Oturdum: ‘ma'nevi’ (Acurrumiyye)."
+      "text": "Bir oturuş oturdum: masdarda fiilinin yalnız ma'nası vardır ve ona “ma'nevi” denir.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir"
+        },
+        {
+          "role": "mef'ul-i mutlak, fetha ile mansub; yine “oturmak” ma'nasındaki ka'ade'nin masdarıdır"
+        }
+      ]
+    },
+    {
+      "text": "Allah Musa ile gerçekten konuştu.",
+      "source": "Nisa 4/164",
+      "irab": [
+        {
+          "role": "vav atf harfi; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulün bih, elif üzerinde duyulmayan mukadder fetha ile mansub"
+        },
+        {
+          "role": "mef'ul-i mutlak, fetha ile mansub, te'kid için"
+        }
+      ]
+    },
+    {
+      "text": "Öyleyse büsbütün meyletmeyin: külle masdarın yerini tutar.",
+      "source": "Nisa 4/129"
+    }
+  ],
+  "compare": [
+    {
+      "text": "İkisi de mansub masdardır. Mef'ul-i mutlak işi tekrar eder: ضَرَبْتُهُ ضَرْبًا (darabtühü darben), “onu gerçekten dövdüm”. Mef'ulün leh ise sebebini bildirir: ضَرَبْتُهُ تَأْدِيبًا (darabtühü te'diben), “onu terbiye etmek için dövdüm”."
+    },
+    {
+      "text": "Mef'ulün bih işin üzerine düştüğü, işten başka bir şeydir. Mef'ul-i mutlak işin kendisidir. “Allah Musa ile gerçekten konuştu” (Nisa 4/164) ayetinde ikisi yan yana durur: Musa kendisiyle konuşulan, teklimen konuşmanın kendisidir."
     }
   ]
 }

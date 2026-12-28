@@ -5,26 +5,121 @@
     "bab",
     "altı bab",
     "mücerred babları",
+    "ebvab-ı sitte",
+    "sülasi mücerred babları",
     "nasara babı",
-    "darabe babı"
+    "darabe babı",
+    "aksam-ı ebvab",
+    "Arapça fiil babları"
   ],
-  "definition": "Mücerred sülasi fiilin tasrif edildiği, her biri örnek fiilinin adını taşıyan altı hareke vezni: nasara, darabe, fetaha, semi'a, kerume, hasibe.",
+  "definition": "Mücerred fiilin mazide ve muzaride aldığı altı hareke çifti, her biri bir örneğin adıyla: nasara yensuru a ve u, darabe yadribü a ve i.",
+  "facts": {
+    "english": "Karşılığı yok (Avrupa gramerlerinde I. vezin grupları)",
+    "plural": "أَبْوَابٌ (ebvab), müfredi bab, “kapı”"
+  },
   "body": [
-    "Mücerred sülasi fiilin mazisinde birinci ve üçüncü harfi fethalıdır; değişen, orta harfin mazideki ve muzarideki harekesidir. Arapların kullandığı altı birleşim altı babdır: a–u (nasara, yensuru), a–i (darabe, yadribü), a–a (fetaha, yeftahu), i–a (semi'a, yesme'u), u–u (kerume, yekrumü) ve i–i (hasibe, yahsibü). Bir fiilin hangi babdan olduğu kuralla değil semaen öğrenilir; ama kitaplar eğilimler verir: fetaha babı orta veya son harfte bir boğaz harfi ister, kerume babı kalıcı özellik bildiren fiiller verir.",
-    "Osmanlı risaleleri onları Emsile'de ve Binau'l-ef'al'de tekrar ettirir, İzzi ilk babında onları sayar; tasrif aracımız da her fiili babına göre çeker."
+    "نَصَرَ يَنْصُرُ (nasara yensuru), “yardım etti, yardım eder” fiilinde orta harf mazide a, muzaride u alır. ضَرَبَ يَضْرِبُ (darabe yadribü), “vurdu, vurur” fiilinde a ve i alır. Öteki harfler fiilden fiile değişmez, bu yüzden yeni bir fiil hakkında bilinmesi gereken bu iki harekedir. Her çift bir babdır, “kapı”, ve örneğinin adıyla anılır.",
+    "Üç bab mazide a, ikisi i, biri u alır. Yalnız maziden babı bilmek her zaman mümkün değildir: darabe ile قَتَلَ (katele), “öldürdü” aynı seslidir, ama ikincisinin muzarisi يَقْتُلُ (yaktülü)'dür. Bu yüzden medrese iki sigayı daima birlikte okur.",
+    "Bab semaen ve lügatten öğrenilir. Kitaplar biraz yardım ekler. Fetaha babı, ikinci veya üçüncü kök harfi olarak bir boğaz harfi ister: hemze, he, ayn, ha, ğayn veya hı. Bu yalnız tek yönlü geçerlidir. دَخَلَ (dahale), “girdi” fiilinde hı vardır, yine de muzarisi يَدْخُلُ (yedhulü)'dür. Kerume babı kalıcı özellikler içindir ve hiçbir zaman mef'ul almaz. Hasibe babı nadirdir.",
+    "Örnekler biraz değişir. Binau'l-ef'al semi'a, “işitti” yerine alime, “bildi”, kerume yerine hasüne, “güzel oldu” der. Merahu'l-ervah darabe, katele ve alime bablarına babların direkleri der, çünkü çokturlar ve iki harekeleri farklıdır."
+  ],
+  "recognise": [
+    "Fiilin mücerred olduğuna bakın: mazinin “o” sigasında üç harf.",
+    "Mazinin orta harekesini okuyun. Zamme işi bitirir: kerume babı. Kesre çoğunlukla semi'a babını gösterir.",
+    "Fethadan sonra muzari karar verir: u, i veya a. Lügate bakın ve iki sigayı tek bir şey gibi öğrenin.",
+    "İkisinde de a varsa boğaz harfini arayın. Onsuz bir fiil şazdır, أَبَى يَأْبَى (eba ye'ba), “reddetti, reddeder” gibi."
+  ],
+  "kinds": [
+    {
+      "name": "a, u: nasara babı",
+      "text": "Çoğunlukla mef'ul alır, “yardım etti”, ama almadığı da olur: harace, “çıktı”."
+    },
+    {
+      "name": "a, i: darabe babı",
+      "text": "Çoğunlukla mef'ul alır, “vurdu”, ama almadığı da olur: celese, “oturdu”."
+    },
+    {
+      "name": "a, a: fetaha babı",
+      "text": "Yalnız ikinci veya üçüncü yerde bir boğaz harfiyle: “açtı”."
+    },
+    {
+      "name": "i, a: semi'a babı",
+      "text": "İ'li bir mazi için kural budur: “işitti”, “bildi”."
+    },
+    {
+      "name": "u, u: kerume babı",
+      "text": "Birine ait özellikler, hiçbir zaman mef'ul almaz: “soylu oldu”."
+    },
+    {
+      "name": "i, i: hasibe babı",
+      "text": "Nadirdir: “sandı”. Bir başkası verise, “miras aldı”dır."
+    }
   ],
   "examples": [
     {
-      "text": "a–u: nasara babı."
+      "text": "Zeyd Amr'a yardım etti.",
+      "source": "Binau'l-ef'al",
+      "irab": [
+        {
+          "role": "a ve u'lu babdandır, nasara yensuru; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulüdür, fetha ile mansub"
+        }
+      ]
     },
     {
-      "text": "a–i: darabe babı."
+      "text": "Zeyd kapıyı açtı.",
+      "source": "Binau'l-ef'al",
+      "irab": [
+        {
+          "role": "a ve a'lı babdandır, fetaha yeftahu: son harfi ha, bir boğaz harfidir; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulüdür, fetha ile mansub"
+        }
+      ]
     },
     {
-      "text": "a–a: fetaha babı."
+      "text": "Zeyd güzel oldu.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "ikisinde de u olan babdandır, hasüne yahsünü; fiil-i mazi, fetha üzere mebni; mef'ul almaz"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        }
+      ]
     },
     {
-      "text": "i–a: semi'a babı."
+      "text": "Allah bilir ki sen elbette O'nun resulüsün.",
+      "source": "Münafikun 63/1",
+      "irab": [
+        {
+          "role": "vav atf harfi; mübtedadır, zamme ile merfu"
+        },
+        {
+          "role": "i ve a'lı babdandır, alime ye'lemü; fiil-i muzari, zamme ile merfu, faili müstetir bir “O”dur; cümle haberdir"
+        },
+        {
+          "role": "inne; kef onun ismidir, mahallen mansub"
+        },
+        {
+          "role": "te'kid lamı; inne'nin haberidir, zamme ile merfu; he muzafun ileyhtir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Mezid vezinlere de bab denir: Binau'l-ef'al hepsi otuz beş bab sayar, yalnız altısı mücerred fiil içindir. Bu altısı yalnız harekeleriyle ayrılır, ötekiler ekrame'nin hemzesi gibi eklenenlerle ayrılır."
     }
   ]
 }

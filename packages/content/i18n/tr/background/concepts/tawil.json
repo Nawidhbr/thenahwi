@@ -3,11 +3,88 @@
   "alsoKnownAs": [
     "te'vil",
     "tevil",
+    "te'vîl",
     "müevvel",
-    "yorum"
+    "müteevvel",
+    "müevvel bi",
+    "te'vil ne demek",
+    "yorum",
+    "nahivde tevil",
+    "ala takdiri"
   ],
-  "definition": "Bir kuralı çiğner görünen bir kullanımı onu yeniden kuralın altına sokacak şekilde okumak: gizli bir kelime takdir ederek, başka bir i'rabla veya başka bir ma'nayla.",
+  "definition": "Bir kuralı bozar görünen sözü ona uyacak şekilde okumak: bir kelime takdir edilir veya söze başka bir i'rab ya da ma'na verilir.",
+  "facts": {
+    "english": "Yorumlama, yorumla uzlaştırma",
+    "asks": "Bu, kuralla nasıl uyuşur?"
+  },
   "body": [
-    "Bir ayet veya bir söz bir kurala aykırı olunca nahivcinin üç cevabı vardır: ona şaz demek, şiir zarureti demek veya onu te'vil etmek. Basralılar te'vili, kullanımdan yeni bir kural yapmayı tercih eden Kufelilerden çok daha fazla kullandı; el-İnsaf'ta İbnü'l-Enbari'nin Basra adına verdiği cevapların çoğu Kufelilerin delillerinin te'vilidir. Şerhler onu ‘… ile müevveldir’ (müevvel bi-…) veya ‘… takdiri üzere’ (ala takdiri…) ile işaretler."
+    "Kafiye halin nekre olması gerektiğini söyler, sonra مَرَرْتُ بِهِ وَحْدَهُ (merartü bihi vahdehü), “ona tek başınayken uğradım”, örneğini getirir. Vahdehü haldir ve ona bir zamir bitişmiştir, bu yüzden ma'rifedir. Buna tek bir kelime cevap verir: müteevvel, “te'vil edilmiştir”. Onu nekre olan münferiden, “yalnız olarak”, diye alın, kural ayakta kalır. Te'vil budur.",
+    "Bir söz bir kurala aykırı olunca nahivcinin üç çıkış yolu vardır: ona şaz demek, şiir zarureti demek veya onu sonunda uyuşacak şekilde okumak. Basralılar üçüncü yolu Kufelilerden çok daha fazla kullanır; çünkü bir sebebe dayanan kural bir avuç söz için bırakılmaz. Kufeliler sözü daha çok olduğu gibi alır. Onlara göre مَسْجِدُ الْجَامِعِ (mescidü'l-cami'i) sadece “toplayan mescit”tir; Basralılar ise “toplanma vaktinin mescidi” diye okur, çünkü hiçbir isim kendi sıfatına muzaf olmaz.",
+    "Bir te'vilin ma'nası olmalıdır ve hakkında hüküm verilebilir. Cami'nin dediğine göre böyle bir okuyuş جَانِبُ الْغَرْبِيِّ (canibü'l-ğarbiyyi), “batı tarafı”, sözüne kolayca uymaz: batıda olan tarafın kendisidir, tarafı olduğu bir yer değil. İfadenin kendisi bir okuyuşu desteklediğinde bunu söyler. Bir ayeti (Sebe' 34/28) te'vil eden üç okuyuşun hepsi hakkında ise “zorlama ve tekellüf” der."
+  ],
+  "recognise": [
+    "Müteevvel, müevvel bi-, ala takdiri (“… takdiri üzere”): zahir ma'na bırakılıyordur ve başka bir okuyuş gelir.",
+    "Sözün bozar göründüğü kuralı bulun. Çoğunlukla hemen yukarıdadır.",
+    "Ey'den, “yani”, veya bi-'den sonrasına bakın: yeni okuyuş oradadır. Onu cümleye koyun ve ma'nanın kalıp kalmadığına bakın.",
+    "Fi te'vili'l-müfred, “müfred bir isim hükmünde”, daha yumuşaktır: bir ismin durabileceği yerde bütün bir cümle durur ve hiçbir kural tehlikede değildir."
+  ],
+  "kinds": [
+    {
+      "name": "Bir kelime takdir edilir",
+      "text": "“Toplanma vaktinin mescidi”: sıfat artık “vakt”i vasfeder."
+    },
+    {
+      "name": "Başka bir i'rab",
+      "text": "“Onları itişerek saldı” sözünde ma'rife olan el-irake halin kendisi değil, hazfedilmiş bir fiilin masdarıdır."
+    },
+    {
+      "name": "Başka bir ma'na",
+      "text": "Ünlü bir hakimin adı onun özelliği yerine alınır: “onun için gerçek bir hakim yok”."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Ona tek başınayken uğradım.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir, mahallen merfu"
+        },
+        {
+          "role": "be cerr yapar; zamir mahallen mecrurdur"
+        },
+        {
+          "role": "hal, fetha ile mansub, zamire muzaf; münferiden, “yalnız olarak”, diye okunur"
+        }
+      ]
+    },
+    {
+      "text": "Hilal bu gecedir. Bir zaman bir şeyin değil, yalnız bir hadisenin haberi olur. Bu yüzden te'vil edilir: hilalin doğuşu bu gecedir.",
+      "source": "Katrü'n-neda",
+      "irab": [
+        {
+          "role": "zarf-ı zaman, fetha ile mansub; öne alınmış haberdir"
+        },
+        {
+          "role": "mübteda, zamme ile merfu; “hilalin doğuşu” yerindedir"
+        }
+      ]
+    },
+    {
+      "text": "“Kad kane min matarin, ‘biraz yağmur oldu’, sözlerine ve benzerlerine gelince, te'vil edilmiştir.” Zaid min bir nefy veya istifham ister. Burada yoktur, bu yüzden “biraz yağmur” diye okunur. Kufeliler onda zaid bir min görür ve bununla yetinir.",
+      "source": "Hidayetü'n-nahv"
+    },
+    {
+      "text": "Bir dava, ve onun için bir Ebu Hasan yok! La-yı nefy-i cins bir alemde amel etmez, Ebu Hasan ise Ali'dir. Bu yüzden ad “Ebu Hasan gibi kimse yok” diye okunur.",
+      "source": "Kafiye"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Takdir duyulmayanı verir, fiilin müstetir faili gibi hiçbir kuralın tehlikede olmadığı yerde bile. Te'vil ise bir kuralı bozar görünen bir söze cevap verir ve kelime takdir etmek onun yollarından yalnız biridir."
+    },
+    {
+      "text": "Bir şekle şaz demek, kuralı bozduğunu kabul etmek ve onu bir kenara ayırmaktır. Te'vil ise kuralın bozulduğunu kabul etmez."
+    }
   ]
 }

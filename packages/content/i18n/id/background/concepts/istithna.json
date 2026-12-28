@@ -1,24 +1,124 @@
 {
   "name": "Istitsna'",
   "alsoKnownAs": [
-    "istitsna'",
     "istitsna",
-    "istithna",
+    "istitsna'",
+    "istisna",
+    "istisna'",
     "mustatsna",
-    "illa",
-    "pengecualian"
+    "mustatsna minhu",
+    "huruf istitsna",
+    "istitsna' muttashil",
+    "istitsna' munqathi'",
+    "istitsna' mufarragh",
+    "contoh istisna",
+    "kalimat pengecualian bahasa arab"
   ],
-  "definition": "Mengeluarkan sebuah kata dari apa yang dikatakan tentang yang lain, dengan illa atau saudara-saudaranya; kata yang dikeluarkan itu disebut mustatsna.",
+  "definition": "Mengeluarkan satu dari apa yang dikatakan tentang yang lain dengan illa, “kecuali”: “kaum itu berdiri kecuali Zaid”. Yang dikeluarkan disebut mustatsna.",
+  "facts": {
+    "english": "Pengecualian (keterangan pengecualian)",
+    "state": "Mustatsna: nashab, badal, atau menurut 'amilnya",
+    "asks": "Semua kecuali siapa?"
+  },
   "body": [
-    "Sesudah illa dalam kalam yang tam dan mujab, mustatsna itu manshub: qamal-qaumu illa Zaidan. Dalam kalam yang tam dan manfi, ia boleh mengikuti sebagai badal atau manshub: ma qama ahadun illa Zaidun / Zaidan. Dalam kalam yang naqish, ia menerima i'rab sesuai 'amilnya: ma qama illa Zaidun.",
-    "Sesudah ghair, siwa, suwa, dan sawa' ia jar; sesudah khala, 'ada, dan hasya boleh nashab atau jar."
+    "Dalam قَامَ الْقَوْمُ إِلَّا زَيْدًا (qamal-qaumu illa Zaidan), “kaum itu telah berdiri kecuali Zaid”, illa mengeluarkan Zaid dari apa yang dikatakan tentang yang lain. Zaid adalah mustatsna, “yang dikecualikan”. Kaum itu adalah mustatsna minhu, “yang darinya ia dikecualikan”.",
+    "I'rab sesudah illa bergantung pada dua pertanyaan. Apakah kelompoknya disebut? Maka kalam itu tam (sempurna). Apakah ia bebas dari nafi, nahi, dan istifham? Maka ia mujab. Dalam kalam yang tam dan mujab, mustatsna itu manshub, dan tidak boleh yang lain. Dalam kalam yang tam tetapi tidak mujab, sebaiknya ia mengikuti kelompok itu sebagai badal: مَا قَامَ أَحَدٌ إِلَّا زَيْدٌ (ma qama ahadun illa Zaidun), “tidak seorang pun berdiri kecuali Zaid”. Nashab, illa Zaidan, juga boleh.",
+    "Jika kelompoknya tidak disebut, illa tidak berpengaruh pada i'rab. Dalam مَا قَامَ إِلَّا زَيْدٌ (ma qama illa Zaidun), “tidak ada yang berdiri kecuali Zaid”, Zaid adalah fa'il dari fi'il itu. Jumlah seperti ini berarti “hanya”.",
+    "Mustatsna yang didahulukan atas kelompoknya itu manshub, bahkan sesudah nafi. Al-Kafiyah hanya membolehkan itu; Ibnu Malik juga menyebutkan rafa', tetapi memilih nashab. Sesudah ghair dan siwa, yang merupakan isim, mustatsna itu majrur (khafadh), dan ghair sendiri mengambil i'rab yang akan dimiliki mustatsna sesudah illa."
+  ],
+  "recognise": [
+    "Temukan kata istitsna'nya: illa, ghair, siwa, khala, 'ada, atau hasya.",
+    "Carilah kelompoknya sebelum kata itu. Jika tidak disebut, tutuplah “tidak” dan illa, lalu bacalah terus: kata itu mempunyai tempatnya yang biasa dalam jumlah.",
+    "Jika kelompoknya disebut, carilah nafi, nahi, atau istifham. Tanpa itu: nashab.",
+    "Dengan itu: i'rab yang sama dengan kelompoknya, atau nashab."
+  ],
+  "kinds": [
+    {
+      "name": "Muttashil",
+      "text": "Yang dikecualikan itu termasuk kelompoknya."
+    },
+    {
+      "name": "Munqathi'",
+      "text": "Ia tidak pernah termasuk kelompoknya: “kaum itu telah datang kepadaku, kecuali seekor keledai”. Ia manshub; hanya Bani Tamim yang juga membolehkan badal sesudah nafi."
+    },
+    {
+      "name": "Mufarragh",
+      "text": "Kelompoknya tidak disebut, maka 'amilnya kosong bagi kata sesudah illa: “Muhammad hanyalah seorang rasul” (Ali 'Imran 3:144)."
+    },
+    {
+      "name": "Dengan khala, 'ada, hasya",
+      "text": "Jika dipandang sebagai fi'il, mereka menashabkan; jika dipandang sebagai huruf, menjarkan. Sesudah ma khala, ma 'ada, laisa, dan la yakunu hanya ada nashab."
+    }
   ],
   "examples": [
     {
-      "text": "Kaum itu telah berdiri kecuali Zaid."
+      "text": "Kaum itu telah berdiri kecuali Zaid.",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "fa'ilnya, marfu' dengan dhammah; ia mustatsna minhu"
+        },
+        {
+          "role": "huruf istitsna'"
+        },
+        {
+          "role": "mustatsna, manshub dengan fathah"
+        }
+      ]
     },
     {
-      "text": "Tidak ada yang berdiri kecuali Zaid (Jurumiyah)."
+      "text": "Tidak ada yang berdiri kecuali Zaid.",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "huruf nafi"
+        },
+        {
+          "role": "fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "huruf istitsna', tanpa pengaruh pada i'rab"
+        },
+        {
+          "role": "fa'il dari qama, marfu' dengan dhammah"
+        }
+      ]
+    },
+    {
+      "text": "Maka mereka meminumnya, kecuali sedikit di antara mereka.",
+      "source": "al-Baqarah 2:249",
+      "irab": [
+        {
+          "role": "fa' 'athaf; fi'il madhi, mabni atas dhammah; wawu adalah fa'ilnya, dan mustatsna minhu"
+        },
+        {
+          "role": "huruf jar dan dhamir pada tempat jar; muta'alliq dengan fi'il itu"
+        },
+        {
+          "role": "huruf istitsna'"
+        },
+        {
+          "role": "mustatsna, manshub dengan fathah"
+        },
+        {
+          "role": "huruf jar dan dhamir pada tempat jar; keduanya bersama-sama menyifati qalilan"
+        }
+      ]
+    },
+    {
+      "text": "Niscaya mereka tidak melakukannya, kecuali sedikit di antara mereka: sesudah nafi, badal yang marfu'. Ibnu 'Amir membaca qalilan, dengan nashab.",
+      "source": "an-Nisa' 4:66"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dalam ma qama ahadun illa Zaidun, “tidak seorang pun berdiri kecuali Zaid”, Zaid dikecualikan secara makna dan menjadi badal dari ahadun secara i'rab: rafa' sesudah rafa'. Sesudah kalam yang mujab itu mustahil: “Zaid” pada tempat “kaum itu” akan berarti bahwa Zaid berdiri."
+    },
+    {
+      "text": "Ghair pada asalnya adalah shifat, “selain”, dan ketika itu ia mengikuti isimnya. Dalam istitsna' ia mengambil i'rab mustatsna: قَامَ الْقَوْمُ غَيْرَ زَيْدٍ (qamal-qaumu ghaira Zaidin). Sebaliknya, illa bisa berarti “selain”, seperti dalam “tuhan-tuhan selain Allah” (al-Anbiya' 21:22)."
     }
   ]
 }

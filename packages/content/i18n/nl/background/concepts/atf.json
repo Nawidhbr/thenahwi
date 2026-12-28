@@ -4,20 +4,115 @@
     "atf",
     "'atf",
     "nevenschikking",
-    "voegwoord",
-    "'atf al-nasaq"
+    "voegwoord Arabisch",
+    "nevenschikkend voegwoord",
+    "'atf al-nasaq",
+    "atf al-nasaq",
+    "huruf al-'atf",
+    "ma'tuf",
+    "ma'tuf 'alayhi"
   ],
-  "definition": "Een volger die met een partikel van de 'atf aan het woord ervoor verbonden wordt en zijn i'rab overneemt: raf' na raf', nasb na nasb, jarr na jarr, jazm na jazm.",
+  "definition": "Een woord met een partikel zoals wa, “en”, verbinden met het woord ervoor, met dezelfde i'rab: qama Zaydun wa-'Amrun, “Zayd en 'Amr stonden op”.",
+  "facts": {
+    "english": "Nevenschikking, nevenschikkend voegwoord",
+    "state": "Die van het woord waarmee het verbonden is"
+  },
   "body": [
-    "De tien partikels van de Ajurrumiyya: wa, fa, thumma, aw, am, imma, bal, la, lakin, en op sommige plaatsen hatta. Elk verbindt met een eigen betekenis (wa: samen, fa: direct na elkaar, thumma: na een tijd, aw: het een of het ander).",
-    "Qama zaydun wa-'amrun: 'amrun is in raf' omdat zaydun dat is; in ra'aytu zaydan wa-'amran staan beide in nasb."
+    "In قَامَ زَيْدٌ وَعَمْرٌو (qama Zaydun wa-'Amrun), “Zayd en 'Amr stonden op”, verbindt de waw 'Amr met Zayd. Het woord na het partikel is de ma'tuf, “het verbondene”; het woord ervoor is de ma'tuf 'alayhi, “waarmee verbonden is”. 'Amr staat in raf' omdat Zayd dat doet. Na nasb krijgt hij nasb, na jarr krijgt hij jarr.",
+    "Het opstaan wordt van beide mannen gezegd. Dat onderscheidt deze volger van de andere. Zijn volledige naam is 'atf al-nasaq, “verbinding in een reeks”, omdat er nog een 'atf is, de 'atf al-bayan, die geen partikel heeft.",
+    "De Ajurrumiyya, de Hidaya en de Kafiya tellen tien partikels: wa, fa, thumma, hatta, aw, imma, am, la, bal en lakin. De Alfiyya heeft er negen: ze laat imma weg, omdat de waw voor de tweede imma het verbinden doet. Elk partikel heeft een eigen betekenis.",
+    "Ook werkwoorden worden verbonden, dus de regel geldt ook voor de jazm: لَمْ يَجْلِسْ وَيَكْتُبْ (lam yajlis wa-yaktub), “hij ging niet zitten en schreef niet”. Twee voornaamwoorden vragen aandacht. Een aangehecht voornaamwoord van de raf' wordt eerst herhaald als een los woord: ضَرَبْتُ أَنَا وَزَيْدٌ (darabtu ana wa-Zaydun), “ik en Zayd sloegen”. Na een voornaamwoord in jarr wordt het woord dat de jarr gaf, nog eens gezegd: مَرَرْتُ بِكَ وَبِزَيْدٍ (marartu bika wa-bi-Zaydin), “ik kwam langs jou en langs Zayd”. De grammatici van Kufa en Ibn Malik eisen deze laatste herhaling niet."
+  ],
+  "recognise": [
+    "Zoek een van de tien partikels tussen twee woorden van dezelfde soort: twee naamwoorden, twee werkwoorden, twee zinnen.",
+    "Vergelijk de uitgangen. Bij de 'atf heeft het tweede woord de toestand van het eerste, en zou het op diens plaats kunnen staan.",
+    "Pas op met de waw: in وَاللَّهِ (wa-llahi), “bij God”, is hij een eed en geeft hij jarr."
+  ],
+  "kinds": [
+    {
+      "name": "wa: en",
+      "text": "Brengt de twee samen en zegt niets over hun volgorde: elk van beide kan eerst gekomen zijn."
+    },
+    {
+      "name": "fa en thumma: dan",
+      "text": "Beide geven de volgorde. Bij fa volgt het tweede meteen, bij thumma na een tijd."
+    },
+    {
+      "name": "hatta: zelfs",
+      "text": "Wat het verbindt, is een deel van wat ervoor kwam, en het hoogste of laagste punt ervan: “de mensen stierven, zelfs de profeten”."
+    },
+    {
+      "name": "aw en imma: of",
+      "text": "Een van de twee, opengelaten: een keuze na een verzoek, twijfel na een mededeling. Hier: “wij bleven een dag of een deel van een dag” (al-Kahf 18:19)."
+    },
+    {
+      "name": "am: of, in een vraag",
+      "text": "Vraagt welke van de twee het is, na de hamza van de vraag. Het antwoord is een naam, geen ja of nee."
+    },
+    {
+      "name": "la, bal en lakin: niet, maar",
+      "text": "Ze delen de toestand, maar niet het oordeel: maar een van de twee deed het. Hier: “Zayd stond niet op, maar wel 'Amr”."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd en 'Amr stonden op."
+      "text": "Zayd en 'Amr stonden op.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "waw van de 'atf; 'Amr is verbonden met Zayd, in raf' met de damma"
+        }
+      ]
     },
     {
-      "text": "Ik kwam langs Zayd en 'Amr (de Ajurrumiyya)."
+      "text": "Ik kwam langs Zayd en 'Amr: jarr na jarr.",
+      "source": "de Ajurrumiyya"
+    },
+    {
+      "text": "Hij ging niet zitten en schreef niet.",
+      "irab": [
+        {
+          "role": "partikel van de ontkenning, dat het werkwoord in jazm zet"
+        },
+        {
+          "role": "mudari' in jazm met de sukun; zijn fa'il is verborgen: “hij”"
+        },
+        {
+          "role": "waw van de 'atf; een werkwoord dat met yajlis verbonden is, in jazm met de sukun"
+        }
+      ]
+    },
+    {
+      "text": "Woon, jij en je vrouw, in de Tuin.",
+      "source": "al-Baqara 2:35",
+      "irab": [
+        {
+          "role": "gebiedende wijs, mabni op de sukun; zijn fa'il is verborgen: “jij”"
+        },
+        {
+          "role": "los voornaamwoord dat het verborgene benadrukt, zodat er een naamwoord mee verbonden kan worden"
+        },
+        {
+          "role": "waw van de 'atf; zawj is verbonden met het verborgen voornaamwoord, in raf' met de damma, en mudaf aan de kaf"
+        },
+        {
+          "role": "maf'ul bihi (volgens anderen: zarf van plaats), in nasb met de fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Bij de 'atf staat er een partikel tussen de twee woorden en zijn beide bedoeld. De badal heeft geen partikel, en alleen het tweede is bedoeld: جَاءَنِي زَيْدٌ أَخُوكَ (ja'ani Zaydun akhuka), “Zayd, je broer, kwam naar mij”, gaat over één man."
+    },
+    {
+      "text": "Beide komen na een waw. Met raf', جَاءَ الْأَمِيرُ وَالْجَيْشُ (ja'a al-amiru wa-l-jayshu), kwam het leger net zo goed als de vorst: 'atf. Met nasb, جَاءَ الْأَمِيرُ وَالْجَيْشَ (ja'a al-amiru wa-l-jaysha), kwam de vorst “met” het leger."
     }
   ]
 }

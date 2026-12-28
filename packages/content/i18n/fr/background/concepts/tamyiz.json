@@ -4,19 +4,109 @@
   "alsoKnownAs": [
     "tamyiz",
     "tamyîz",
-    "spécification"
+    "tamyeez",
+    "at-tamyiz",
+    "tamyiz arabe",
+    "spécification",
+    "spécificatif",
+    "accusatif de spécification",
+    "complément de spécification",
+    "mumayyiz",
+    "tamyiz al-nisba"
   ],
-  "definition": "Un nom indéterminé au nasb qui rend clair ce qui était vague dans une chose ou une quantité.",
+  "definition": "Un nom indéfini au nasb qui dit de quoi il s'agit, ou sous quel rapport : « vingt dirhams », « Zayd est content de cœur ».",
+  "facts": {
+    "english": "Pas d'équivalent ; les arabisants disent « accusatif de spécification »",
+    "state": "Nasb ; après certains nombres, jarr",
+    "asks": "De quoi ? Sous quel rapport ?"
+  },
   "body": [
-    "Tasabbaba zaydun 'araqan : « Zayd a ruisselé » — de quoi ? De sueur. Ishtaraytu 'ishrîna ghulâman : « vingt » — de quoi ? De garçons. Là où le hâl explique une manière d'être, le tamyîz explique une chose.",
-    "Al-Âjurrûmiyya : toujours indéterminé, et seulement après que la phrase est complète."
+    "Dans عِنْدِي عِشْرُونَ دِرْهَمًا ('indî 'ishrûna dirhaman), « j'ai vingt dirhams », le mot « vingt » est vague à lui seul : vingt quoi ? Dirhaman répond. Ce mot est le tamyîz : il enlève le vague du mot qui le précède.",
+    "Le vague peut aussi se trouver dans toute la phrase. Dans طَابَ زَيْدٌ نَفْسًا (tâba Zaydun nafsan), « Zayd est content de cœur », chaque mot est clair, mais on demande : content sous quel rapport ? Nafsan, « de cœur », le dit. Un tel tamyîz est souvent l'agent par le sens, car c'est le cœur de Zayd qui est content.",
+    "Deux conditions : il est toujours indéfini, et il vient après une phrase déjà complète. En règle générale, c'est un nom non dérivé, le nom d'une chose. Un adjectif se rencontre aussi : لِلَّهِ دَرُّهُ فَارِسًا (li-llâhi darruhu fârisan), « quel excellent cavalier il est ! ».",
+    "Après un nombre ou une mesure, c'est ce mot même qui régit le tamyîz ; dans une phrase, c'est le verbe. Le tamyîz ne vient pas avant un nom qui le régit. La plupart des grammairiens disent la même chose du verbe, mais al-Kisâ'î, al-Mâzinî et al-Mubarrad l'y permettent."
+  ],
+  "recognise": [
+    "Cherchez un nom indéfini au nasb après un nombre, une mesure ou une phrase déjà complète.",
+    "Demandez « de quoi ? » ou « sous quel rapport ? ». Si le mot répond, c'est un tamyîz.",
+    "Après une mesure, essayez « de » devant lui : « une livre d'huile ». Ibn Mâlik dit que le tamyîz porte le sens de مِنْ (min), « de ».",
+    "Vérifiez qu'il nomme une chose. Un mot qui décrit quelqu'un, comme « monté », est le plus souvent un hâl."
+  ],
+  "kinds": [
+    {
+      "name": "Après un nombre",
+      "text": "De onze à quatre-vingt-dix-neuf, la chose comptée est un nom singulier au nasb. Après trois à dix, c'est un pluriel au jarr ; après cent et mille, un singulier au jarr."
+    },
+    {
+      "name": "Après une mesure",
+      "text": "Un poids, un volume ou une longueur dit combien ; le tamyîz dit de quoi : « une livre d'huile »."
+    },
+    {
+      "name": "D'une relation",
+      "text": "Il éclaire ce qui est dit dans une phrase, ou dans une comparaison : « Zayd est plus noble que toi par son père »."
+    },
+    {
+      "name": "Après le kam interrogatif",
+      "text": "« Combien de ? » prend un nom singulier au nasb. Le kam qui veut dire « que de … ! » prend le jarr."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd a ruisselé de sueur."
+      "text": "Zayd a ruisselé de sueur.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "tamyîz de la relation, au nasb par la fatha ; le sens est « la sueur de Zayd a ruisselé »"
+        }
+      ]
     },
     {
-      "text": "J'ai acheté vingt garçons (al-Âjurrûmiyya)."
+      "text": "J'ai acheté vingt jeunes esclaves.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent, en position de raf'"
+        },
+        {
+          "role": "complément d'objet, au nasb par le yâ'"
+        },
+        {
+          "role": "tamyîz du nombre, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Et la tête s'est embrasée de cheveux blancs.",
+      "source": "Maryam 19:4",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "tamyîz, au nasb par la fatha, transféré de l'agent : « les cheveux blancs de la tête se sont embrasés »"
+        }
+      ]
+    },
+    {
+      "text": "J'ai plus de biens que toi : un tamyîz après une comparaison.",
+      "source": "al-Kahf 18:34"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tous deux sont des noms indéfinis au nasb après une phrase complète. Le hâl répond à « comment ? » : جَاءَ زَيْدٌ رَاكِبًا (jâ'a Zaydun râkiban), « Zayd est venu, monté ». Le tamyîz répond à « sous quel rapport ? » : طَابَ زَيْدٌ نَفْسًا (tâba Zaydun nafsan), « Zayd est content de cœur »."
+    },
+    {
+      "text": "« Une livre d'huile » peut se dire des deux façons. Dans رِطْلٌ زَيْتًا (ritlun zaytan), le tanwîn reste, et zayt est un tamyîz au nasb. Dans رِطْلُ زَيْتٍ (ritlu zaytin), le tanwîn a disparu, et zayt est un mudâf ilayhi au jarr."
     }
   ]
 }

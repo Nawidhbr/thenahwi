@@ -4,19 +4,98 @@
     "mu'tel",
     "mutel",
     "mu'tel fiil",
-    "illetli fiil"
+    "mutel fiil",
+    "illetli fiil",
+    "illet harfi",
+    "mu'tel fiiller",
+    "misal ecvef nakıs lefif",
+    "Arapçada illetli fiiller"
   ],
-  "definition": "Kök harfleri arasında bir illet harfi (vav, ya veya elif) bulunan fiil. Bu harfler, fiil tasrif edilince çoğu zaman değişir veya düşer.",
+  "definition": "Kökünde, çoğu zaman değişen veya düşen bir illet harfi (vav, ya, elif) bulunan fiil: kale, “dedi”nin kökü k-v-l'dir.",
+  "facts": {
+    "english": "Karşılığı yok (düzensiz görünen fiil)",
+    "opposite": "الصَّحِيحُ (es-sahih), sahih"
+  },
   "body": [
-    "قَالَ (dedi) fiilinin kökü ق و ل harfleridir: vavı يَقُولُ sigasında görünür ama قَالَ sigasında elif olur. رَمَى (attı) fiilinin kökü ر م ي harfleridir. وَعَدَ (va'detti) fiili يَعِدُ sigasında vavını kaybeder.",
-    "Kitaplar mu'tel fiili illet harfinin yerine göre adlandırır: başta misal (وَعَدَ), ortada ecvef (قَالَ), sonda nakıs (رَمَى). Bu değişikliklerin kuralları, yani i'lal, sarfın büyük bir kısmıdır."
+    "قَالَ (kale), “dedi”nin kökü k-v-l'dir. Vavı يَقُولُ (yakulü), “der” sigasında işitilir. Kale'de elif olmuştur, قُلْ (kul), “de!” sigasında ise düşmüştür. Kökünde böyle bir harf bulunan fiile mu'tel denir. Bu harfler üçtür, vav, ya ve elif: huruf-ı illet, “illet (hastalık) harfleri”.",
+    "Elif bir fiilde hiçbir zaman kök harfi değildir. İzzi de Şafiye de bunu söyler: bir kökte elif varmış gibi görünüyorsa vavdan veya ya'dan gelmiştir. Hangisinden geldiğini muzari veya masdar gösterir. Yakulü ve قَوْلٌ (kavlün), “söz”, kale'nin vavını gösterir; يَرْمِي (yermi), “atar”, رَمَى (rama), “attı”nın ya'sını gösterir.",
+    "Mu'tel fiil illet harfinin yerine göre adlandırılır: birinci (misal), orta (ecvef), son (nakıs) veya iki tane birden (lefif). İzzi hepsi yedi çeşit sayar, ama bunların ikisi yalnız isimlerde bulunur, يَوْمٌ (yevmün), “gün” gibi.",
+    "Mu'tel fiiller bir istisnalar listesi değildir. Maksud hepsi için tek bir yol öğretir: sigayı sahih bir fiilden yapar gibi yapın, sonra uyan kuralı uygulayın. Böylece yakulü, yensuru, “yardım eder” vezninde يَقْوُلُ (yakvulü) olarak başlar. Vavın harekesi geriye, kaf'a geçer ve yakulü kalır. Böyle değişikliklere i'lal denir."
+  ],
+  "recognise": [
+    "Üç harfli bir mazinin ikinci ve üçüncü harfine bakın. Kale veya rama'da olduğu gibi oradaki elif, kılık değiştirmiş bir vav veya ya'dır.",
+    "Muzariye bakın. Ye'idü, “va'deder” sigasında olduğu gibi muzaraat harfinden sonra bir harf eksik görünüyorsa bir vav düşmüştür.",
+    "Harfin kendisini bulmak için masdarı veya “ben” sigasını alın: kavl, rameytü, “attım”.",
+    "‘Kul’ gibi iki harfli veya kı, “koru!” gibi tek harfli bir emir çoğunlukla mu'tel bir kökü gösterir. Ama huz, kül ve mür, “al!, ye!, emret!” hemzeli köklerden gelir."
+  ],
+  "kinds": [
+    {
+      "name": "Başı illetli (misal)",
+      "text": "Vav, ardından kesre gelince muzaride düşer."
+    },
+    {
+      "name": "Ortası illetli (ecvef)",
+      "text": "“İçi boş” fiil: mazide elif, muzaride uzun bir ses."
+    },
+    {
+      "name": "Sonu illetli (nakıs)",
+      "text": "“Eksik” fiil: cezmde son harfini kaybeder, lem yermi, “atmadı”."
+    },
+    {
+      "name": "İki yeri illetli (lefif)",
+      "text": "İki illet harfi tava, “dürdü”de olduğu gibi yan yana veya vaka, “korudu”da olduğu gibi ayrı durur."
+    }
   ],
   "examples": [
     {
-      "text": "kale, yakulü: ecvef."
+      "text": "kale yakulü, “demek”: ecvef.",
+      "source": "Maksud",
+      "irab": [
+        {
+          "role": "mazi, kökü k-v-l, fe'ale vezninde kavele'den: vav fethadan sonra harekeliydi ve elif oldu"
+        },
+        {
+          "role": "fiil-i muzari, yef'ulü vezninde yakvulü'den: vavın zammesi geriye, kaf'a geçti"
+        }
+      ]
     },
     {
-      "text": "rama, yermi: nakıs."
+      "text": "rama yermi, “atmak”: nakıs.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "mazi, kökü r-m-y, rameye'den: ya fethadan sonra harekeliydi ve elif oldu"
+        },
+        {
+          "role": "fiil-i muzari, yef'ilü vezninde yermiyu'dan: zamme ya üzerinde çok ağırdır ve söylenmez"
+        }
+      ]
+    },
+    {
+      "text": "Allah'tan başka kimseden korkmadı.",
+      "source": "Tevbe 9/18",
+      "irab": [
+        {
+          "role": "vav atf harfi; lem nefy eder ve fiili cezm eder"
+        },
+        {
+          "role": "fiil-i muzari, meczum, alameti yahşa'nın elifinin hazfidir; kökü h-ş-y; faili müstetirdir: “o”"
+        },
+        {
+          "role": "istisna harfi, burada amelsizdir"
+        },
+        {
+          "role": "mef'ulün bihtir, fetha ile mansub: illa'dan önceki cümle mef'ulünü henüz almamıştı"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "نَصَرَ يَنْصُرُ (nasara yensuru), “yardım etmek” fiilini kale yakulü yanına koyun. Birincisinde orta harf iki sigada da aynıdır, ikincisinde önce elif, sonra uzun bir u'dur. Nahivde yalnız son harf sorulur: orada yermi mu'teldir, yakulü değildir."
+    },
+    {
+      "text": "Hemze illet harfi değildir: سَأَلَ (se'ele), “sordu” sahih bir fiil gibi gider. Ama bir fiilde ikisi de bulunabilir. جَاءَ (ca'e), “geldi”nin ortası illetlidir, sonunda hemze vardır."
     }
   ]
 }

@@ -4,19 +4,116 @@
   "alsoKnownAs": [
     "imad",
     "'imâd",
+    "'imad",
     "fasl",
-    "pronom de séparation",
     "damir al-fasl",
-    "damîr al-fasl"
+    "damîr al-fasl",
+    "damir al-'imad",
+    "pronom de séparation",
+    "pronom séparateur",
+    "pronom copule en arabe"
   ],
-  "definition": "Un pronom isolé de raf' placé entre le sujet et un prédicat déterminé, pour montrer que ce qui suit est le prédicat et non une épithète ; les Basriens l'appellent fasl, les Koufiens 'imâd, « appui ».",
+  "definition": "Un pronom entre le sujet et le prédicat, qui montre que le prédicat est là : huwa dans Zaydun huwa al-qâ'imu, « Zayd est celui qui est debout ».",
+  "facts": {
+    "english": "Pronom séparateur (copule)",
+    "state": "Aucun : sans position (al-Khalîl)",
+    "asks": "Prédicat ou épithète ?"
+  },
   "body": [
-    "Dans zaydun huwa al-qâ'imu, le pronom huwa empêche de lire al-qâ'imu comme une épithète de zaydun, et ajoute de l'insistance : « Zayd est celui qui est debout ». Les Basriens tenaient qu'il n'a aucune place dans l'i'râb (lâ mahalla lahu) ; les Koufiens lui donnaient une place, au cas de ce qui le précède ou le suit, et al-Insâf rapporte la question. Dans le récit d'al-Zubaydî sur la mas'ala zunbûriyya, une note explique en ces termes la réponse d'al-Kisâ'î, fa-idhâ huwa iyyâhâ : il prenait huwa pour un 'imâd et mettait ce qui le suit au nasb.",
-    "L'exemple courant des manuels est un verset du Coran, où le pronom se tient entre kunta et son prédicat."
+    "Un auditeur qui entend زَيْدٌ الْقَائِمُ (Zaydun al-qâ'imu) peut le prendre pour un nom avec sa description, « Zayd, celui qui est debout », et attendre la suite. Un petit mot tranche : زَيْدٌ هُوَ الْقَائِمُ (Zaydun huwa al-qâ'imu), « Zayd est celui qui est debout ». Huwa montre que le khabar est arrivé. Les Basriens l'appellent fasl, « séparation », parce qu'il sépare le khabar d'une épithète. Les Koufiens l'appellent 'imâd, « support ».",
+    "Il a la forme d'un pronom isolé de raf' et s'accorde avec le mubtada' : huwa pour un homme, hum pour des hommes, anta pour « tu ». Le khabar qui le suit doit être défini, car c'est alors seulement qu'il y a un doute à lever. Ou bien c'est un élatif avec min (af'alu min), « meilleur que », qui ressemble à un nom défini en ce qu'il ne peut pas prendre al-.",
+    "Il se tient aussi après kâna, inna et zanna, et l'on y voit qu'il ne change rien. Dans « Tu étais Celui qui veille sur eux » (al-Mâ'ida 5:117), le mot al-raqîba reste au nasb comme khabar de kâna, comme si anta n'était pas là. Avec le temps, on s'est mis à l'employer là où personne ne pouvait se tromper, comme dans ce verset.",
+    "Qu'est-ce donc ? Pour al-Khalîl, c'est une particule sous la forme d'un pronom, sans position dans l'i'râb. D'autres l'appellent un nom que rien ne régit. Les Koufiens lui donnaient une position, dans l'état du mot qui le précède ou de celui qui le suit. Et certains Arabes le traitent comme un véritable mubtada', avec le mot suivant pour khabar. Ils disent كَانَ زَيْدٌ هُوَ أَفْضَلُ مِنْ عَمْرٍو (kâna Zaydun huwa afdalu min 'Amrin), au raf'."
+  ],
+  "recognise": [
+    "Cherchez huwa, hiya, hum, anta ou un pronom semblable entre deux noms qui vont ensemble comme sujet et prédicat.",
+    "Vérifiez le mot qui le suit : il a al- ou est défini d'une autre manière, ou bien c'est un élatif avec min.",
+    "Retirez le pronom. Si la phrase tient toujours et que seul un doute revient, c'était un fasl.",
+    "Après kâna, regardez la finale du mot suivant. Au nasb : un fasl. Au raf' : le pronom est un mubtada'."
   ],
   "examples": [
     {
-      "text": "Coran 5:117 : anta est le pronom de séparation entre le nom de kâna et son prédicat al-raqîba."
+      "text": "Tu étais Celui qui veille sur eux.",
+      "source": "al-Mâ'ida 5:117",
+      "irab": [
+        {
+          "role": "kâna, un verbe au passé, fixé sur le sukûn ; -ta, « tu », est son nom (ism), en position de raf'"
+        },
+        {
+          "role": "pronom de séparation, sans position dans l'i'râb"
+        },
+        {
+          "role": "prédicat (khabar) de kâna, au nasb par la fatha"
+        },
+        {
+          "role": "particule du jarr avec un pronom en position de jarr ; rattachés à al-raqîba"
+        }
+      ]
+    },
+    {
+      "text": "Zayd est celui qui est debout.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "pronom de séparation, sans position dans l'i'râb"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Zayd était meilleur que 'Amr.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha ; il met le premier nom au raf' et le second au nasb"
+        },
+        {
+          "role": "le nom (ism) de kâna, au raf' par la damma"
+        },
+        {
+          "role": "pronom de séparation, sans position"
+        },
+        {
+          "role": "prédicat (khabar) de kâna, au nasb par la fatha"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés à afdala"
+        }
+      ]
+    },
+    {
+      "text": "Voilà bien le récit véridique.",
+      "source": "Âl 'Imrân 3:62",
+      "irab": [
+        {
+          "role": "une particule qui confirme ; elle met le premier nom au nasb"
+        },
+        {
+          "role": "le nom (ism) de inna : un nom fixe, en position de nasb"
+        },
+        {
+          "role": "le lâm d'insistance sur le pronom de séparation"
+        },
+        {
+          "role": "prédicat (khabar) de inna, au raf' par la damma"
+        },
+        {
+          "role": "son épithète, au raf' par la damma"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dans قُلْ هُوَ اللَّهُ أَحَدٌ (qul huwa Allâhu ahadun), « dis : Il est Dieu, Unique » (al-Ikhlâs 112:1), huwa se tient en tête, et toute une phrase après lui l'explique. C'est le pronom de l'affaire, un véritable mubtada'. Le fasl se tient au milieu, et rien ne l'explique."
+    },
+    {
+      "text": "Une épithète suit son nom sans rien entre eux. Dès que huwa se tient entre eux, le second mot n'est plus une épithète, mais le khabar."
     }
   ]
 }

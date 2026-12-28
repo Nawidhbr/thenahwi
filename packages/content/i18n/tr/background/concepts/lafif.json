@@ -2,19 +2,94 @@
   "name": "Lefif (iki harfi illetli fiil)",
   "alsoKnownAs": [
     "lefif",
+    "lefif fiil",
     "lefif-i mefruk",
-    "lefif-i makrun"
+    "lefif-i makrun",
+    "iki harfi illetli fiil",
+    "vaka yeki",
+    "lefifi mefruk",
+    "lefifi makrun"
   ],
-  "definition": "İki kök harfi illetli olan fiil: birinci ve üçüncü harfler olunca ‘ayrık’ (mefruk), vaka'da olduğu gibi; ikinci ve üçüncü harfler olunca ‘bitişik’ (makrun), tava'da olduğu gibi.",
+  "definition": "İki kök harfi illetli olan fiil: tava, “dürdü”de olduğu gibi yan yana veya vaka, “korudu”da olduğu gibi aralarında sahih bir harfle.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "opposite": "الصَّحِيحُ (es-sahih), sahih"
+  },
   "body": [
-    "Lefif-i mefruk misalin ve nakısın değişikliklerini birlikte alır; öyle ki emri tek bir harfe inebilir: vaka, ‘korumak’ fiilinin emri kı'dir. Lefif-i makrun orta harfini korur ve sonuncusuna nakısta olduğu gibi muamele eder (tava, yatvi). Sarf kitapları illetli fiilleri bu babla kapatır."
+    "وَقَى (vaka), “korudu”nun kökü v-k-y'dir: başta bir vav, sonda bir ya. طَوَى (tava), “dürdü”nün kökü t-v-y'dir: iki illet harfi yan yana durur. Böyle bir fiile lefif, “sarılmış” denir. Merahu'l-ervah, iki illet harfinin onda birlikte sarıldığını açıklar.",
+    "Ayrık çeşit (lefif-i mefruk) iki kurala birden uyar. Birinci harfi ve'ade, “va'detti”ninki gibi gider ve muzaride düşer: يَقِي (yaki), “korur”. Son harfi rama, “attı”nınki gibi gider ve cezmde ve emirde düşer. Bu yüzden vaka'nın emri tek harftir: قِ (kı), “koru!”. Üzerinde durulunca bir he eklenir: قِهْ (kıh).",
+    "Bitişik çeşit (lefif-i makrun) daha sadedir. Orta harfi sahihmiş gibi kalır, yalnız sonuncusu değişir: tava yatvi, rama yermi gibi gider. Fethadan sonraki harekeli vav kuralına göre orta harfin de elif olması gerekirdi. Tek bir kelimede iki değişiklik bir araya gelmesin diye kalır.",
+    "İki ince nokta. Mefrukun birinci harfi, ardında kesre yoksa kalır: وَجِيَ يَوْجَى (veciye yevca), “tırnağı aşınmak”. Şafiye ise ilk iki harfi illetli olan kelimeye de makrun der, يَوْمٌ (yevmün), “gün” gibi. İzzi böyle kelimelere ayrı bir çeşit verir ve onlardan hiçbir fiil yapılmadığını ekler."
+  ],
+  "recognise": [
+    "Kökü bulun ve illet harflerini sayın. İki tanesi lefif yapar.",
+    "Nerede durduklarına bakın: birinci ve üçüncü ise mefruk, ikinci ve üçüncü ise makrundur.",
+    "Yaki gibi, muzaraat harfi ile sondaki uzun i arasında tek bir harf bulunan muzari mefruktur.",
+    "Yatvi'de olduğu gibi sondaki uzun sesten önce sağlam duran bir vav makrunu gösterir."
+  ],
+  "kinds": [
+    {
+      "name": "Lefif-i mefruk (ayrık)",
+      "text": "Birinci ve üçüncü harfi illetlidir. Misalin ve nakısın kurallarını birleştirir."
+    },
+    {
+      "name": "Lefif-i makrun (bitişik)",
+      "text": "İkinci ve üçüncü harfi illetlidir. Nakıs gibi gider ve orta harfi kalır."
+    }
   ],
   "examples": [
     {
-      "text": "vaka, emri kı: tek bir harf kalır."
+      "text": "vaka, yaki, kı, “korumak”: emrin tek bir harfi kalmıştır.",
+      "source": "Maksud",
+      "irab": [
+        {
+          "role": "mazi, kökü v-k-y, vakaye'den: ya elif oldu, vav kalır"
+        },
+        {
+          "role": "fiil-i muzari, yef'ilü vezninde yevkıyu'dan: vav kesreden önce düştü, ya'nın zammesi de söylenmez"
+        },
+        {
+          "role": "emir, taki'den: muzaraat harfi gitmiştir, ya da cezmde olduğu gibi düşmüştür"
+        }
+      ]
     },
     {
-      "text": "tava, yatvi: ortadaki vav kalır."
+      "text": "tava yatvi, “dürmek”: ortadaki vav kalır.",
+      "source": "Merahu'l-ervah",
+      "irab": [
+        {
+          "role": "mazi, kökü t-v-y, taveye'den: yalnız ya elif oldu"
+        },
+        {
+          "role": "fiil-i muzari, yef'ilü vezninde yatviyu'dan: vav kesresini korur, ya sakindir"
+        }
+      ]
+    },
+    {
+      "text": "Kendinizi ve ailelerinizi bir ateşten koruyun.",
+      "source": "Tahrim 66/6",
+      "irab": [
+        {
+          "role": "erkeklere emir, nunun hazfi üzere mebni; kökü v-k-y: birinci ve son kök harfi düşmüş, yalnız kaf kalmıştır; vav failidir, mahallen merfu"
+        },
+        {
+          "role": "birinci mef'uldür, fetha ile mansub; -küm muzafun ileyhtir, mahallen mecrur"
+        },
+        {
+          "role": "vav ile ona ma'tuftur, cem'-i müzekker-i salim gibi i'rab edildiği için ya ile mansub; -küm muzafun ileyhtir, mahallen mecrur"
+        },
+        {
+          "role": "ikinci mef'uldür, fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Fiil olan her lefifin sonu, nakıs gibi, illetlidir ve son harfi aynı kurallara uyar. Kökün geri kalanı karar verir. r-m-y'den رَمَى (rama) bir, tava ise iki illet harflidir."
+    },
+    {
+      "text": "Misalin yalnız başı illetlidir, bu yüzden emri iki harfi korur: عِدْ (id), “va'det!”. Vaka'nın sonu da illetlidir, bu yüzden kı bir harfi korur."
     }
   ]
 }

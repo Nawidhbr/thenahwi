@@ -3,20 +3,109 @@
   "alsoKnownAs": [
     "mudari'",
     "mudari",
+    "al-mudari'",
+    "fi'l mudari'",
+    "fil mudari",
+    "tegenwoordige tijd Arabisch",
+    "onvoltooid tegenwoordige tijd",
+    "toekomende tijd Arabisch",
     "imperfectum",
-    "tegenwoordige tijd"
+    "al-mustaqbal",
+    "anaytu",
+    "voorvoegsels van de mudari'"
   ],
-  "definition": "Een werkwoord dat begint met een van de letters أ ن ي ت en een handeling aangeeft die nu plaatsvindt of nog komt. Zijn uitgang verandert met de zin.",
+  "definition": "Het werkwoord van nu of straks: yansuru, “hij helpt, hij zal helpen”. Het begint met een hamza, n, y of t, en zijn eind verandert in de zin.",
+  "facts": {
+    "english": "Tegenwoordige tijd, imperfectum",
+    "state": "Raf', nasb of jazm",
+    "opposite": "De madi, het verleden"
+  },
   "body": [
-    "يَنْصُرُ (hij helpt), تَنْصُرُ (je helpt; zij helpt), أَنْصُرُ (ik help), نَنْصُرُ (wij helpen). De Ajurrumiyya brengt zijn vier letters samen in het woord أَنَيْتُ.",
-    "Het is het enige werkwoord met i'rab: marfu' als niets het regeert (يَنْصُرُ), mansub na لَنْ (لَنْ يَنْصُرَ) en majzum na لَمْ (لَمْ يَنْصُرْ)."
+    "يَنْصُرُ (yansuru) is “hij helpt” en ook “hij zal helpen”. Eén vorm dient voor het heden en de toekomst, en het verband beslist. Met sa- of sawfa ervoor blijft alleen de toekomst over: سَوْفَ يَفْعَلُ (sawfa yaf'alu), “hij zal doen”.",
+    "Hij wordt van de madi gemaakt door er een van vier letters voor te zetten. De hamza is voor “ik”: أَنْصُرُ (ansuru). De nun is voor “wij”: نَنْصُرُ (nansuru). De ya' is voor “hij” en “zij” (meervoud): يَنْصُرُ (yansuru). De ta' is voor “jij”, voor “zij” (enkelvoud) en voor twee vrouwen: تَنْصُرُ (tansuru). De boeken brengen ze samen in één woord, أَنَيْتُ (anaytu) of أَتَيْنَ (atayna). De letter heeft een fatha, maar een damma als de madi vier letters heeft: أَكْرَمَ (akrama), يُكْرِمُ (yukrimu).",
+    "Het is het enige werkwoord met i'rab, een eind dat met zijn regeerder verandert. Als niets hem regeert, staat hij in raf': yansuru. Na لَنْ (lan) staat hij in nasb: لَنْ يَنْصُرَ (lan yansura), “hij zal niet helpen”. Na لَمْ (lam) staat hij in jazm: لَمْ يَنْصُرْ (lam yansur), “hij hielp niet”. In يَنْصُرُونَ (yansuruna), “zij helpen”, is de laatste nun het kenteken van de raf', en in nasb en jazm valt die weg.",
+    "De naam zegt waarom hij i'rab heeft: mudari' betekent “gelijkend”. يَضْرِبُ (yadribu) heeft dezelfde volgorde van klinkers en letters zonder klinker als het deelwoord ضَارِبٌ (daribun), en dient zoals dat voor twee tijden. Dus kreeg hij wat bij het naamwoord hoort. Twee nuns nemen de i'rab weer weg: de nun van de vrouwen, يَنْصُرْنَ (yansurna), en een nun van nadruk die er direct aan vastzit."
+  ],
+  "recognise": [
+    "Zet er lam voor. Een woord dat na lam kan komen, is een mudari': لَمْ يَنْصُرْ (lam yansur).",
+    "Kijk naar de eerste letter: hamza, nun, ya' of ta', en toegevoegd. In أَكْرَمَ (akrama), “hij eerde”, hoort de hamza bij het patroon, en in نَصَرَ (nasara) is de nun van de wortel: beide zijn madi.",
+    "Lees het eind. Een damma, of een nun na een lange klinker, betekent raf'. Een fatha betekent nasb, een sukun jazm. Is de nun weg, kijk dan naar het woord ervoor: lan of lam?",
+    "Vraag bij de ta' wie bedoeld is. تَنْصُرُ (tansuru) is “jij helpt” of “zij helpt”, en alleen de zin zegt het."
+  ],
+  "kinds": [
+    {
+      "name": "In raf'",
+      "text": "Als niets hem in nasb of jazm zet. Zijn kenteken is de damma, of de nun na een voornaamwoord."
+    },
+    {
+      "name": "In nasb",
+      "text": "Na lan, “zal niet”, en dergelijke. Zijn kenteken is de fatha, of het weglaten van die nun."
+    },
+    {
+      "name": "In jazm",
+      "text": "Na lam, “deed niet”, en dergelijke. Zijn kenteken is de sukun, of het weglaten van de nun of van een zwakke laatste letter."
+    },
+    {
+      "name": "Mabni",
+      "text": "Met de nun van de vrouwen, op de sukun, wat er ook voor staat. Met een nun van nadruk die er direct aan vastzit, op de fatha."
+    }
   ],
   "examples": [
     {
-      "text": "yansuru, hij helpt: marfu'."
+      "text": "Hij helpt, of hij zal helpen.",
+      "source": "de Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "wortel n-s-r, patroon yaf'ulu; de ya' is de toegevoegde letter; mudari' in raf' met de damma; zijn fa'il is een verborgen “hij”"
+        }
+      ]
     },
     {
-      "text": "lam yansur, hij hielp niet: majzum na lam."
+      "text": "Hij hielp niet.",
+      "source": "de Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "partikel van de ontkenning: het zet het werkwoord in jazm en verlegt zijn tijd naar het verleden"
+        },
+        {
+          "role": "mudari' in jazm met de sukun; zijn fa'il is een verborgen “hij”"
+        }
+      ]
+    },
+    {
+      "text": "U alleen aanbidden wij.",
+      "source": "al-Fatiha 1:5",
+      "irab": [
+        {
+          "role": "los voornaamwoord, de vooropgeplaatste maf'ul bihi, op de plaats van de nasb"
+        },
+        {
+          "role": "mudari' in raf' met de damma; de nun is voor “wij”, zijn verborgen fa'il"
+        }
+      ]
+    },
+    {
+      "text": "Ik zal het land niet verlaten.",
+      "source": "Yusuf 12:80",
+      "irab": [
+        {
+          "role": "de fa' verbindt; lan ontkent de toekomst en zet het werkwoord in nasb"
+        },
+        {
+          "role": "mudari' in nasb met de fatha; hier een volledig werkwoord, “verlaten”; de hamza is voor “ik”, zijn verborgen fa'il"
+        },
+        {
+          "role": "zijn maf'ul bihi, in nasb met de fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "نَصَرَ (nasara) is “hij hielp”, يَنْصُرُ (yansuru) “hij helpt”. De madi heeft vooraan niets toegevoegd, en zijn eind ligt vast. De mudari' heeft een van de vier letters vooraan, en zijn eind verandert."
+    },
+    {
+      "text": "اُنْصُرْ (unsur) is “help!”, لَا تَنْصُرْ (la tansur) is “help niet!”. Het tweede is een mudari' in jazm na de la van het verbod, en heeft zijn ta' nog. De gebiedende wijs heeft die verloren."
     }
   ]
 }

@@ -1,0 +1,100 @@
+{
+  "name": "Müsned ve müsnedün ileyh",
+  "alsoKnownAs": [
+    "müsned",
+    "müsnedün ileyh",
+    "müsned müsnedün ileyh",
+    "müsned ileyh",
+    "müsned nedir",
+    "isnad",
+    "isnad nedir nahiv",
+    "umde",
+    "cümlenin temel öğeleri",
+    "özne ve yüklem arapça"
+  ],
+  "definition": "Her cümlenin iki direği: söylenen şey (müsned) ve hakkında söylendiği şey (müsnedün ileyh). “Zeyd kalktı”da: “kalktı” ve “Zeyd”.",
+  "facts": {
+    "english": "Yüklem ve özne",
+    "asks": "Ne söyleniyor? Kimin hakkında?",
+    "opposite": "fadla, cümlenin onsuz da yapabildiği şey"
+  },
+  "body": [
+    "زَيْدٌ عَالِمٌ (Zeydün alimün), “Zeyd alimdir”, ile ضَرَبَ زَيْدٌ (darabe Zeydün), “Zeyd vurdu”, cümlelerini alın. İkisinde de Zeyd hakkında bir şey söylenir. O müsnedün ileyhtir, sözlük ma'nasıyla “kendisine bir şey isnad edilen”. “Alim” ve “vurdu” ise müsneddir, “isnad edilen şey”. Kitaplar birinci cümlede bu ikisine mübteda ve haber, ikincisinde fail ve fiil der. Müsned ve müsnedün ileyh ikisine de uyan adlardır.",
+    "Aralarındaki bağ isnaddır: dinleyen tam bir ma'na edinecek ve ondan sonra susabileceğiniz şekilde bir kelimeyi ötekine nisbet etmek. غُلَامُ زَيْدٍ (ğulamü Zeydin), “Zeyd'in hizmetçisi”, sözünde iki kelime vardır, isnad yoktur; öyleyse cümle değildir.",
+    "Her kelime çeşidinin bunda bir payı vardır. İsim ikisi de olabilir: “Zeyd alimdir” cümlesinde ikisi de isimdir. Fiil yalnız müsned olabilir, çünkü bir fiil hakkında bir şey söylenmez. Harf hiçbiri olamaz. Bu yüzden cümle ya iki isimden ya da bir fiille bir isimden kurulur ve hakkında bir şey söylenen kelime isim olmak zorundadır.",
+    "Cümlenin geri kalanı, mef'ulleri, zamanları ve halleri, bir fazlalıktır (fadla). Nahv-i Mir bu iki direği i'rab çözümlemesinin hedefi yapar: müsned ve müsnedün ileyh ortaya çıkıncaya kadar kelimelerin birbirine nasıl bağlandığına bak; o zaman cümlenin ma'nasını kesin olarak bilirsin."
+  ],
+  "recognise": [
+    "Bir fiil var mı? O müsneddir. “Kim?” diye sorun: fail veya meçhulden sonra naib-i fail müsnedün ileyhtir.",
+    "Fiil yok mu? Cümlenin neyin hakkında olduğunu sorun: o müsnedün ileyhtir. Onun hakkında öğrendiğiniz şey müsneddir.",
+    "İkisinden yalnız birini bulursanız öteki kastedilmiş, ama söylenmemiştir: idrib'de, “vur!”, o “sen”dir.",
+    "Başka her şeyi kaldırın. Geride kalan yine ma'nalıysa iki direği bulmuşsunuzdur."
+  ],
+  "kinds": [
+    {
+      "name": "Fiil ve fail",
+      "text": "Önce müsned, sonra müsnedün ileyh gelir."
+    },
+    {
+      "name": "Meçhul fiil ve naib-i fail",
+      "text": "Aynı sıra. İş, kendisine yapılan hakkında söylenir."
+    },
+    {
+      "name": "Mübteda ve haber",
+      "text": "Önce müsnedün ileyh, sonra müsned gelir."
+    },
+    {
+      "name": "İnne ve kane'nin ismi ve haberi",
+      "text": "İnne ve kane bir sonu değiştirir. Neyin kimin hakkında söylendiği aynı kalır."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Hakkında bir şey söylenen her mübteda müsnedün ileyhtir, ama tersi doğru değildir: fiilin faili de müsnedün ileyhtir. Hakkında bir şey söylenmeyen bir mübteda da vardır. مَا قَائِمٌ الزَّيْدَانِ (ma kaimün ez-Zeydani), “iki Zeyd ayakta değildir”, cümlesinde kaimün mübtedadır, ama yine de müsneddir."
+    },
+    {
+      "text": "Haber yalnız cümle-i ismiyyenin müsnedidir; cümle-i fi'liyyede müsned fiildir. Acurrumiyye'nin haber tarifinde el-müsnedü ileyh sözü geçer. Şarihler onu orada “ona”, yani mübtedaya, “isnad edilen” diye okur."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zeyd alimdir.",
+      "source": "Nahv-i Mir",
+      "irab": [
+        {
+          "role": "müsnedün ileyh: mübteda, zamme ile merfu"
+        },
+        {
+          "role": "müsned: haber, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd Amr'ı dövdü.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "müsned: fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "müsnedün ileyh: failidir, zamme ile merfu"
+        },
+        {
+          "role": "ikisi de değil, fazlalık: mef'ulün bih, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Ve iş bitirildi.",
+      "source": "Bakara 2/210",
+      "irab": [
+        {
+          "role": "vav atf harfi; müsned: meçhul fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "müsnedün ileyh: naib-i fail, zamme ile merfu"
+        }
+      ]
+    }
+  ]
+}

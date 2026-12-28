@@ -3,16 +3,102 @@
   "alsoKnownAs": [
     "tanazu'",
     "tanazu",
+    "tanazu' fil 'amal",
+    "bab tanazu'",
     "dua 'amil",
-    "perebutan 'amil"
+    "perebutan 'amil",
+    "contoh tanazu'",
+    "tanazu dalam nahwu",
+    "i'mal dua amil"
   ],
-  "definition": "Dua fi'il (atau kata yang beramal seperti fi'il) sebelum satu isim, yang masing-masing membutuhkannya: yang mana yang menjadi 'amilnya?",
+  "definition": "Dua fi'il berada sebelum satu isim dan masing-masing bisa beramal padanya: “ia memukulku, dan aku memukul Zaid”. Hanya satu yang mendapatkannya.",
+  "facts": {
+    "english": "Dua fi'il yang berbagi satu isim",
+    "state": "I'rab yang diberikan fi'il yang menang",
+    "asks": "Fi'il mana yang beramal pada isim itu?"
+  },
   "body": [
-    "Dalam “dia telah memukulku, dan aku telah memukul Zaid”, kedua fi'il menginginkan Zaid. Ulama Bashrah memberikan isim itu kepada 'amil kedua, yang lebih dekat, dan membiarkan 'amil pertama mengambil dhamir; ulama Kufah memberikannya kepada 'amil pertama, yang lebih dahulu. Keduanya boleh menjadi 'amil; Alfiyah menyebutkan bahwa ulama Bashrah mengutamakan yang kedua dan selain mereka mengutamakan yang pertama, dan masalah ini termasuk perselisihan klasik yang dicatat dalam al-Inshaf."
+    "Dalam ضَرَبَنِي وَضَرَبْتُ زَيْدًا (dharabani wa dharabtu Zaidan), “ia telah memukulku, dan aku telah memukul Zaid”, fi'il pertama membutuhkan Zaid sebagai fa'ilnya, yang kedua sebagai maf'ul bihnya. Keduanya “memperebutkannya”. Tetapi sebuah isim hanya mempunyai satu i'rab pada satu waktu, maka hanya satu dari keduanya yang bisa beramal padanya.",
+    "Ulama Bashrah dan ulama Kufah sepakat bahwa fi'il yang mana pun boleh. Mereka berbeda tentang mana yang lebih baik. Ulama Bashrah mengutamakan yang kedua, karena ia lebih dekat kepada isim itu. Ulama Kufah mengutamakan yang pertama, karena ia lebih dahulu. Akhir kata menunjukkan mana yang menang: dalam contoh itu Zaidan manshub, maka ia milik fi'il yang kedua.",
+    "Apa yang didapat fi'il yang lain? Jika yang kedua mendapat isim itu, yang pertama mengambil dhamir hanya apabila ia membutuhkan fa'il, karena fi'il tidak pernah tanpa fa'il: ضَرَبُونِي وَأَكْرَمَنِي الزَّيْدُونَ (dharabuni wa akramaniz-Zaiduna), “mereka telah memukulku, dan para Zaid telah memuliakanku”. Maf'ul bih cukup dibuang: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ (dharabtu wa akramani Zaidun). Jika yang pertama mendapat isim itu, yang kedua mengambil dhamir untuk apa yang dibutuhkannya: ضَرَبَنِي وَضَرَبْتُهُ زَيْدٌ (dharabani wa dharabtuhu Zaidun).",
+    "Dua ahli nahwu Kufah menempuh jalan sendiri. Al-Kisa'i membuang fa'il dari fi'il yang pertama. Al-Farra' tidak membolehkan fi'il kedua beramal apabila yang pertama membutuhkan fa'il. Dengan fi'il seperti “menyangka”, yang maf'ulnya tidak boleh dibuang, maf'ul itu diucapkan lengkap."
+  ],
+  "recognise": [
+    "Carilah dua fi'il berurutan dengan satu isim sesudah keduanya.",
+    "Tanyakan tentang masing-masing fi'il apakah ia membutuhkan isim itu. Jika hanya satu yang membutuhkannya, tidak ada tanazu'.",
+    "Bacalah akhir isim itu dan temukan fi'il yang memberikannya.",
+    "Lihatlah fi'il yang lain: dhamir seperti wawu pada dharabuni, atau -hu pada dharabtuhu, menunjukkan bahwa ia tidak mendapat isim itu."
+  ],
+  "kinds": [
+    {
+      "name": "Keduanya menginginkan fa'il",
+      "text": "“Zaid telah memukulku dan memuliakanku.”"
+    },
+    {
+      "name": "Keduanya menginginkan maf'ul",
+      "text": "“Aku telah memukul dan memuliakan Zaid.”"
+    },
+    {
+      "name": "Keduanya menginginkan yang berbeda",
+      "text": "Yang satu menginginkan fa'il, yang lain maf'ul, dalam urutan mana pun."
+    }
   ],
   "examples": [
     {
-      "text": "Dia telah memukulku, dan aku telah memukul Zaid: Zaidan dinashabkan oleh fi'il kedua, menurut cara ulama Bashrah."
+      "text": "Ia telah memukulku, dan aku telah memukul Zaid: fi'il yang kedua beramal, menurut cara ulama Bashrah.",
+      "source": "Qathrun Nada",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas fathah; fa'ilnya dhamir mustatir “ia” yang maksudnya Zaid; ya' adalah maf'ul bihnya"
+        },
+        {
+          "role": "wawu 'athaf; fi'il madhi, mabni atas sukun; ta' adalah fa'ilnya"
+        },
+        {
+          "role": "maf'ul bih dari fi'il yang kedua, manshub dengan fathah"
+        }
+      ]
+    },
+    {
+      "text": "Kedua Zaid itu telah memukulku dan memuliakanku.",
+      "source": "Hidayatun Nahwi",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas fathah; alif adalah fa'ilnya dan maksudnya kedua Zaid itu; ya' adalah maf'ul bihnya"
+        },
+        {
+          "role": "wawu 'athaf; fi'il madhi, mabni atas fathah; ya' adalah maf'ul bihnya"
+        },
+        {
+          "role": "fa'il dari fi'il yang kedua, marfu' dengan alif"
+        }
+      ]
+    },
+    {
+      "text": "Bawakanlah kepadaku, agar aku tuangkan ke atasnya, tembaga cair.",
+      "source": "al-Kahf 18:96",
+      "irab": [
+        {
+          "role": "fi'il amar, mabni atas dibuangnya nun; wawu adalah fa'ilnya, ya' maf'ul pertamanya; yang kedua dibuang"
+        },
+        {
+          "role": "fi'il mudhari', majzum dengan sukun, sebagai jawab bagi perintah; fa'ilnya dhamir mustatir: “aku”"
+        },
+        {
+          "role": "huruf jar dan dhamir pada tempat jar; muta'alliq dengan ufrigh"
+        },
+        {
+          "role": "maf'ul bih dari ufrigh, manshub dengan fathah"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dalam tanazu' dua 'amil berada sebelum satu isim. Dalam isytighal satu fi'il berada sesudah isim dan memegang dhamirnya: زَيْدًا ضَرَبْتُهُ (Zaidan dharabtuhu), “Zaid, aku telah memukulnya”."
+    },
+    {
+      "text": "Dalam قَامَ زَيْدٌ وَعَمْرٌو (qama Zaidun wa 'Amrun), “Zaid dan 'Amr telah berdiri”, satu fi'il mempunyai dua isim, dan yang kedua mengikuti yang pertama. Tanazu' adalah kebalikannya: dua fi'il, satu isim."
     }
   ]
 }

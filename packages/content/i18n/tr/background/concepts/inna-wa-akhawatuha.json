@@ -3,20 +3,118 @@
   "alsoKnownAs": [
     "inne ve kardeşleri",
     "inne",
+    "enne",
     "huruf-ı müşebbehe bi'l-fiil",
-    "fiile benzeyen harfler"
+    "fiile benzeyen harfler",
+    "innenin ismi ve haberi",
+    "inne'nin ismi",
+    "lakinne",
+    "leyte",
+    "lealle",
+    "innema",
+    "keenne"
   ],
-  "definition": "Mübteda ve haberin üzerine gelen, birincisini kendi ismi olarak mansub yapan ve ikincisini kendi haberi olarak merfu bırakan harfler.",
+  "definition": "Bir cümle-i ismiyyeye giren, inne (“muhakkak”) gibi altı harf: mübtedasını mansub, haberini merfu yapar.",
+  "facts": {
+    "english": "Karşılığı yok: muhakkak, ki, ama, sanki, keşke",
+    "state": "İsimleri mansub, haberleri merfu",
+    "opposite": "Kane ve kardeşleri"
+  },
   "body": [
-    "Kane'nin tersine amel ederler: inne Zeyden kaimün. Acurrumiyye'nin ma'nalarını verdiği gibi altı tanedir: te'kid için inne ve enne, öncekini düzeltmek (istidrak) için lakinne, benzetmek için keenne, temenni için leyte, ümit ve beklenti için lealle.",
-    "Başlayanlar için bir tuzak: inne'den sonraki isim mübtedaya benzer ama mansubdur (Zeyden), haber de merfu kalır."
+    "زَيْدٌ قَائِمٌ (Zeydün kaimün), “Zeyd ayaktadır”, cümlesinde iki kelime de merfudur. Önüne inne koyun: إِنَّ زَيْدًا قَائِمٌ (inne Zeyden kaimün), “muhakkak Zeyd ayaktadır”, olur. Mübteda artık mansubdur ve inne'nin ismi diye adlandırılır. Haber merfudur, ama şimdi inne ile, ve inne'nin haberi diye adlandırılır. Beş harf daha aynı şekilde amel eder.",
+    "Kitaplar onlara fiile benzeyen harfler der. Üç veya daha çok harflidirler, fiil-i mazi gibi fetha ile biterler ve her birinde bir fiilin ma'nası vardır: “te'kid ederim”, “dilerim”, “umarım”. Ama fiilden zayıftırlar; bu yüzden sıra sabittir: önce isim, sonra haber. İsimden önce yalnız bir zarf veya ismiyle birlikte bir cer harfi durabilir: إِنَّ إِلَيْنَا إِيَابَهُمْ (inne ileyna iyabehüm), “onların dönüşü Bizedir” (Gaşiye 88/25).",
+    "İnne mi, enne mi? İnne cümleyi cümle olarak bırakır: başta ve “dedi”den sonra durur. Enne ise cümlesini daha büyük bir cümlenin içinde tek bir isme çevirir: عَلِمْتُ أَنَّ زَيْدًا قَائِمٌ (alimtü enne Zeyden kaimün), “Zeyd'in ayakta olduğunu bildim”. Bir masdar uyuyorsa, “Zeyd'in ayakta oluşunu bildim”, enne deyin.",
+    "Onlara مَا (ma) bitişince amel etmez olurlar: إِنَّمَا اللَّهُ إِلَهٌ وَاحِدٌ (innema'llahu ilahün vahidün), “Allah ancak tek bir ilahtır” (Nisa 4/171). Onunla birlikte yalnız leyte yine amel edebilir. Şeddeli nunu olmayan lakin de amel etmez."
+  ],
+  "recognise": [
+    "Altısından birini arayın: inne, enne, keenne, lakinne, leyte, lealle.",
+    "Ona ma'nın bitişmediğine bakın. İnnema'dan sonra iki kelime de, hiçbir şey girmemiş gibi, merfudur.",
+    "Ondan sonraki mansub kelime ismidir. Çoğu zaman bir zamirdir: innehü, “muhakkak o”.",
+    "Sonra isim hakkında söyleneni bulun: bu haberdir, merfudur. Bir cümle yahut bir zarf veya cer ve mecrur da olabilir.",
+    "Önce ismiyle birlikte bir cer harfi geliyorsa isim ondan sonra durur ve yine mansubdur."
+  ],
+  "kinds": [
+    {
+      "name": "İnne: muhakkak",
+      "text": "Cümleyi te'kid eder. Burada olduğu gibi bir lam haberi kuvvetlendirebilir: “Zeyd elbette ayaktadır”."
+    },
+    {
+      "name": "Enne: -dığı, -dığını",
+      "text": "O da te'kid eder, ama cümlesi tek bir ismin, burada bir failin, yerini tutar: “Zeyd'in ayakta olduğu bana ulaştı”."
+    },
+    {
+      "name": "Keenne: sanki",
+      "text": "Benzetir: “Zeyd sanki bir aslandır”."
+    },
+    {
+      "name": "Lakinne: ama",
+      "text": "Öncekinin düşündürebileceği şeyi düzeltir: “Zeyd yoktu, ama Bekr hazırdır”."
+    },
+    {
+      "name": "Leyte: keşke",
+      "text": "Diler, olamayacak bir şeyi bile: “keşke gençlik geri dönse”."
+    },
+    {
+      "name": "Lealle: belki",
+      "text": "Umar veya korkar, yalnız olabilecek şey için: “belki kıyamet saati yakındır” (Şura 42/17)."
+    }
   ],
   "examples": [
     {
-      "text": "Muhakkak Zeyd ayaktadır (Acurrumiyye)."
+      "text": "Muhakkak Zeyd ayaktadır.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "te'kid harfi, fiile benzeyen harflerdendir"
+        },
+        {
+          "role": "inne'nin ismi, fetha ile mansub"
+        },
+        {
+          "role": "inne'nin haberi, zamme ile merfu"
+        }
+      ]
     },
     {
-      "text": "Keşke Amr gitse (Acurrumiyye)."
+      "text": "Keşke Amr yola çıksa.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "temenni harfi, inne'nin kardeşi"
+        },
+        {
+          "role": "leyte'nin ismi, fetha ile mansub"
+        },
+        {
+          "role": "leyte'nin haberi, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Allah bağışlayandır, merhamet edendir: iki haberli tek bir isim.",
+      "source": "Bakara 2/173",
+      "irab": [
+        {
+          "role": "te'kid harfi"
+        },
+        {
+          "role": "inne'nin ismi, fetha ile mansub"
+        },
+        {
+          "role": "inne'nin haberi, zamme ile merfu"
+        },
+        {
+          "role": "ikinci haber, zamme ile merfu"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "İkisi de bir cümle-i ismiyyeye girer, ama birbirinin tersine amel eder. Kane bir fiildir ve önce ref' verir: كَانَ زَيْدٌ قَائِمًا (kane Zeydün kaimen). İnne bir harftir ve önce nasb verir: إِنَّ زَيْدًا قَائِمٌ (inne Zeyden kaimün)."
+    },
+    {
+      "text": "Bu la da ismini mansub, haberini merfu yapar. Ama nefyeder, yalnız nekre bir isim alır ve ondan sonraki müfred ismin tenvini yoktur: لَا رَجُلَ فِي الدَّارِ (la racule fi'd-dari), “evde hiçbir adam yoktur”."
     }
   ]
 }

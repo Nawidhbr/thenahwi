@@ -4,16 +4,99 @@
   "alsoKnownAs": [
     "tasghir",
     "tasghîr",
+    "ism al-tasghir",
+    "al-musaghghar",
     "diminutif",
-    "fu'ayl"
+    "diminutif en arabe",
+    "diminutif arabe",
+    "fu'ayl",
+    "fou'ayl"
   ],
-  "definition": "Changer un nom au schème fu'ayl (et ses formes plus longues) pour le rendre petit, cher ou insignifiant : nusayr, de nasr.",
+  "definition": "Un changement dans la forme d'un nom qui dit « petit » par lui-même : rajul, « homme », devient rujayl, « petit homme ».",
+  "facts": {
+    "english": "Diminutif",
+    "opposite": "Le nom ordinaire, al-mukabbar"
+  },
   "body": [
-    "Un nom de trois lettres devient fu'ayl (rajul, rujayl), un nom de quatre lettres fu'ay'il, un nom plus long fu'ay'îl. Les livres exposent comment les lettres faibles reviennent à leur asl dans le diminutif et quels noms ne peuvent pas le prendre ; al-Shâfiya et l'Alfiyya ont un chapitre sur lui, et al-Amthila donne nusayr parmi les formes de nasara."
+    "رَجُلٌ (rajulun) est un homme, رُجَيْلٌ (rujaylun) un petit homme, sans aucun adjectif à côté. Ce qui est diminué dépend du mot : la taille d'une chose, sa valeur, son nombre (« quelques dirhams »), ou une distance dans le temps ou l'espace. La forme peut aussi montrer que quelque chose est cher.",
+    "Il se forme en trois étapes. La première lettre prend la damma, la deuxième prend la fatha, et un yâ' avec sukûn vient en troisième. Un nom de trois lettres est alors achevé : fu'ayl. Dans un nom plus long, la lettre après le yâ' prend la kasra : دِرْهَمٌ (dirhamun), دُرَيْهِمٌ (durayhimun). Elle garde la fatha avant une finale du féminin, comme dans hubaylâ, de hublâ, « enceinte ».",
+    "Le diminutif montre de quoi un mot est fait. بَابٌ (bâbun), « porte », a un alif qui était autrefois un wâw, et le wâw revient : بُوَيْبٌ (buwaybun). Une lettre radicale perdue revient aussi : dam, « sang », dumayy. Et si un nom de trois lettres est féminin sans le montrer, le tâ' apparaît : دَارٌ (dârun), « maison », دُوَيْرَةٌ (duwayratun). Les grammairiens s'en servent comme d'une épreuve pour les trois.",
+    "Seuls les noms déclinables ont un diminutif. Les verbes, les particules et les pronoms n'en ont pas, et un participe n'en a pas tant qu'il régit un complément d'objet. Contre la règle, les Arabes l'ont formé à partir de quelques mots fixes, comme dhâ, « ceci » : dhayyâ."
+  ],
+  "recognise": [
+    "Cherchez une damma sur la première lettre, une fatha sur la deuxième et un yâ' avec sukûn en troisième place : u, a, y.",
+    "Enlevez le yâ' et voyez s'il reste un nom connu : nusayr, nasr.",
+    "Si la deuxième lettre est un wâw, le nom ordinaire a peut-être un alif à cet endroit : buwayb, bâb.",
+    "Ne concluez pas trop vite que quelque chose est petit. Quelques mots ont été forgés dans cette forme, comme kumayt, « un cheval bai », et beaucoup de noms propres l'ont."
+  ],
+  "kinds": [
+    {
+      "name": "Trois lettres : fu'ayl",
+      "text": "Pour un nom de trois lettres : un petit homme."
+    },
+    {
+      "name": "Quatre lettres : fu'ay'il",
+      "text": "Avec une kasra après le yâ' : un petit scorpion, de 'aqrab."
+    },
+    {
+      "name": "Avec une voyelle longue : fu'ay'îl",
+      "text": "Pour quatre lettres avec une voyelle longue avant la dernière : une petite clé, de miftâh."
+    },
+    {
+      "name": "Le diminutif abrégé (tasghîr al-tarkhîm)",
+      "text": "On retire d'abord toutes les lettres ajoutées. Ahmad, Hâmid et Mahmûd donnent tous Humayd."
+    }
   ],
   "examples": [
     {
-      "text": "nusayr, le diminutif de nasr, dans al-Amthila."
+      "text": "Une petite aide, de nasr.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "racine n-s-r, schème fu'ayl : une damma sur le nûn, une fatha sur le sâd, puis le yâ' du diminutif"
+        }
+      ]
+    },
+    {
+      "text": "Ton petit frère est venu à moi.",
+      "source": "Sharh Jâmî",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha ; le nûn le protège, et le yâ' est son complément d'objet, en position de nasb"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma, non par le wâw, parce que c'est un diminutif ; de akh, dont la dernière lettre perdue est revenue ; le kâf est mudâf ilayhi, en position de jarr"
+        }
+      ]
+    },
+    {
+      "text": "Mon cher fils, n'associe rien à Dieu. Luqmân parle à son fils avec amour.",
+      "source": "Luqmân 31:13",
+      "irab": [
+        {
+          "role": "particule de l'interpellation"
+        },
+        {
+          "role": "l'interpellé, au nasb par une fatha sous-entendue, car il est mudâf au yâ' de celui qui parle ; le diminutif de ibn : sa première hamza tombe et sa dernière lettre perdue revient"
+        },
+        {
+          "role": "le lâ de l'interdiction, qui met le verbe au jazm"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn ; son agent est caché : « tu »"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés au verbe"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tous deux changent l'intérieur du nom et ramènent des lettres : abwâb et buwayb montrent l'un et l'autre le wâw de bâb. Les voyelles les distinguent : un diminutif commence toujours par u, a, et un yâ' en troisième place."
+    },
+    {
+      "text": "Le tarkhîm abrège le nom de quelqu'un que l'on appelle en coupant la fin. Le diminutif abrégé (tasghîr al-tarkhîm) n'en partage que l'idée de couper : il retire les lettres ajoutées, où qu'elles se tiennent, puis rend la racine petite."
     }
   ]
 }

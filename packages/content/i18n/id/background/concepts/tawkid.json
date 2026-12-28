@@ -3,22 +3,107 @@
   "alsoKnownAs": [
     "taukid",
     "ta'kid",
+    "takid",
     "tawkid",
     "taukid lafzhi",
     "taukid ma'nawi",
+    "taukid lafdzi dan ma'nawi",
+    "muakkad",
+    "contoh taukid",
     "penegasan"
   ],
-  "definition": "Tabi' yang menegaskan kata sebelumnya dengan kata-kata tertentu (nafs, 'ain, kull, ajma'), sesuai dengannya dalam i'rab dan ma'rifahnya.",
+  "definition": "Kata yang mengikuti kata lain dan menghilangkan keraguan tentangnya, dengan i'rab yang sama: qama Zaidun nafsuhu, “Zaid sendiri telah berdiri”.",
+  "facts": {
+    "english": "Penegasan; tidak ada padanan yang tepat",
+    "state": "Keadaan kata yang dikuatkannya",
+    "asks": "Sungguh dia? Sungguh semuanya?"
+  },
   "body": [
-    "Qama Zaidun nafsuhu: Zaid sendiri telah berdiri, bukan orang yang diutusnya. Ra'aitul-qauma kullahum: aku telah melihat kaum itu, semuanya, bukan hanya sebagian.",
-    "Jurumiyah mengajarkan taukid ma'nawi dengan kata-kata ini (an-nafs, al-'ain, kull, ajma' dan pengikut-pengikutnya akta', abta', absha'); mengulang kata itu sendiri adalah taukid lafzhi, yang diajarkan dalam kitab-kitab yang lebih panjang."
+    "Seseorang berkata: “Amir telah datang.” Apakah ia sendiri yang datang, atau ia mengirim utusan atau surat? Dengan نَفْسُهُ (nafsuhu), “dirinya sendiri”, keraguan itu hilang: جَاءَ الْأَمِيرُ نَفْسُهُ (ja'al-amiru nafsuhu). Seseorang berkata: “Aku telah melihat kaum itu.” Semuanya, atau kebanyakannya? كُلَّهُمْ (kullahum), “semuanya”, tidak menyisakan seorang pun. Kata yang berbuat demikian adalah taukid, disebut juga ta'kid; kata yang dikuatkannya adalah muakkad.",
+    "Ia tabi' (pengikut): ia tidak menambahkan sesuatu yang baru dan mengambil i'rab kata sebelumnya. Dalam qama Zaidun nafsuhu ia marfu', dalam ra'aitul-qauma kullahum ia manshub.",
+    "Taukid ma'nawi memakai beberapa kata tertentu. Nafs, 'ain, kull, kila, dan kilta memerlukan dhamir yang kembali kepada kata yang dikuatkannya dan sesuai dengannya: nafsuhu, nafsuha, kulluhum. Ajma' kebanyakan datang sesudah kull dan tidak mempunyai dhamir. Kull dan ajma' hanya dikatakan tentang sesuatu yang mempunyai bagian, atau yang dapat diambil sebagian: tidak dikatakan “Zaid telah datang, seluruhnya”, tetapi “aku telah membeli budak itu, seluruhnya” benar, karena orang dapat membeli sebagian kepemilikannya.",
+    "Karena dhamir itu, kata-kata taukid adalah ma'rifah. Maka ulama Bashrah melarangnya sesudah isim nakirah; ulama Kufah dan Ibnu Malik membolehkannya jika ia memberi faedah, seperti “sebulan seluruhnya”. Jika nafs atau 'ain menguatkan dhamir rafa' yang muttashil, dhamir munfashil datang lebih dahulu: ضَرَبْتَ أَنْتَ نَفْسُكَ (dharabta anta nafsuka), “engkau telah memukul, engkau sendiri”."
+  ],
+  "recognise": [
+    "Carilah salah satu kata yang tertentu itu (nafs, 'ain, kull, kila, kilta, ajma') sesudah isim atau dhamir, atau kata yang sama yang diucapkan dua kali.",
+    "Periksalah dhamirnya: ia harus kembali kepada kata sebelumnya.",
+    "Bandingkan i'rabnya: sama dengan i'rab kata sebelumnya.",
+    "Buanglah kata itu. Jumlahnya tetap utuh dan mengatakan perkara yang sama, hanya kurang tegas."
+  ],
+  "kinds": [
+    {
+      "name": "Diri: nafs dan 'ain",
+      "text": "Bukan orang lain. Dengan mutsanna atau jamak keduanya memakai bentuk jamak: anfusuhum, “mereka sendiri”."
+    },
+    {
+      "name": "Keduanya: kila dan kilta",
+      "text": "Kila untuk dua mudzakkar, kilta untuk dua muannats: “dua orang Zaid itu telah datang, keduanya”."
+    },
+    {
+      "name": "Semua: kull dan ajma'",
+      "text": "Tidak seorang pun tertinggal. Akta', abta', dan absha' hanya menguatkan ajma' dan datang sesudahnya."
+    },
+    {
+      "name": "Mengulang: taukid lafzhi",
+      "text": "Penguatan dengan lafazh: kata itu sendiri diulang. Ia boleh berupa isim, fi'il, huruf, atau jumlah yang utuh."
+    }
   ],
   "examples": [
     {
-      "text": "Zaid sendiri telah berdiri."
+      "text": "Zaid sendiri telah berdiri.",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "fa'ilnya, marfu' dengan dhammah"
+        },
+        {
+          "role": "taukid bagi Zaid, marfu' dengan dhammah; mudhaf kepada dhamir yang kembali kepadanya"
+        }
+      ]
     },
     {
-      "text": "Aku telah melihat kaum itu, semuanya (Jurumiyah)."
+      "text": "Aku telah melihat kaum itu, semuanya.",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "fi'il madhi, mabni atas sukun; ta' adalah fa'ilnya"
+        },
+        {
+          "role": "maf'ul bih, manshub dengan fathah"
+        },
+        {
+          "role": "taukid bagi al-qaum, manshub dengan fathah; mudhaf kepada dhamir hum"
+        }
+      ]
+    },
+    {
+      "text": "Maka bersujudlah para malaikat itu semuanya bersama-sama.",
+      "source": "al-Hijr 15:30",
+      "irab": [
+        {
+          "role": "fa' 'athaf; fi'il madhi, mabni atas fathah"
+        },
+        {
+          "role": "fa'ilnya, marfu' dengan dhammah"
+        },
+        {
+          "role": "taukid, marfu' dengan dhammah; mudhaf kepada dhamir hum"
+        },
+        {
+          "role": "taukid kedua, marfu' dengan wawu; ia tidak mempunyai dhamir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Na'at memberitahukan sesuatu yang baru tentang isimnya, “Zaid yang berakal”; taukid hanya memastikan apa yang sudah dikatakan, “Zaid sendiri”. Beberapa na'at boleh disambung dengan wa, kata-kata taukid tidak boleh: tidak dikatakan kulluhum wa ajma'una."
+    },
+    {
+      "text": "Itu adalah nun di akhir fi'il, bukan kata tersendiri. Satu ayat memuat keduanya: لَأُغْوِيَنَّهُمْ أَجْمَعِينَ (la-ughwiyannahum ajma'ina), “sungguh aku akan menyesatkan mereka semuanya” (Shad 38:82). Nun yang bertasydid menguatkan fi'ilnya, ajma'ina menguatkan “mereka”."
     }
   ]
 }

@@ -2,20 +2,110 @@
   "name": "Mücerred",
   "alsoKnownAs": [
     "mücerred",
+    "mücerret",
     "mücerred fiil",
-    "sülasi mücerred"
+    "sülasi mücerred",
+    "sülasi mücerret",
+    "rubai mücerred",
+    "mücerred ne demek",
+    "kök fiil"
   ],
-  "definition": "Yalnız kök harflerinden oluşan, eklenmiş hiçbir harfi olmayan fiil veya isim.",
+  "definition": "Yalnız kök harflerinden oluşan fiil veya isim: kerume, “soylu oldu” mücerreddir; ekrame, “ikram etti”ye bir hemze eklenmiştir.",
+  "facts": {
+    "english": "Karşılığı yok; Avrupa gramerlerinde I. vezin",
+    "opposite": "Mezid"
+  },
   "body": [
-    "Fiillerin çoğunun üç kök harfi vardır (sülasi): نَصَرَ، ضَرَبَ، فَتَحَ. Birkaçının dört harfi vardır (rubai); دَحْرَجَ (yuvarladı) gibi. Mücerred şekilde gaib sigasının mazisinde yalnız bu harfler bulunur.",
-    "Mücerred sülasi fiil, aynü'l-fiilin mazideki ve muzarideki harekesine göre adlandırılan altı babda gelir (ebvab): نَصَرَ يَنْصُرُ، ضَرَبَ يَضْرِبُ، فَتَحَ يَفْتَحُ، سَمِعَ يَسْمَعُ، كَرُمَ يَكْرُمُ، حَسِبَ يَحْسِبُ. Bir fiilin hangi babdan olduğu kuralla değil, işitilerek öğrenilir."
+    "كَرُمَ (kerume), “soylu oldu” fiilinin üç harfi vardır, kef, ra ve mim, üçü de köke aittir. Hiçbir şey eklenmemiştir, bu yüzden fiile mücerred, “yalın” denir. Önüne bir hemze koyun, أَكْرَمَ (ekrame), “ikram etti” olur; o artık mücerred değildir. Her fiil bu ikisinden biridir. Maksud mücerred fiile “asli” der.",
+    "Buna mazinin “o” sigasında karar verilir. يَكْرُمُ (yekrumü), “soylu olur” fiilinde bir harf daha vardır, ama o harf fiilin veznine değil, zamana aittir.",
+    "Mücerred bir fiilin üç veya dört kök harfi vardır, hiçbir zaman daha fazlası olmaz: نَصَرَ (nasara), “yardım etti”, دَحْرَجَ (dahrace), “yuvarladı”. Mücerred bir isim beş harfli olabilir: سَفَرْجَلٌ (sefercelün), “bir ayva”. Bir isimde veya fiilde üçten az harf varsa bir harf düşmüştür; يَدٌ (yedün), “bir el” kelimesinde olduğu gibi.",
+    "Sülasi mücerred fiilin birinci harfi fethalıdır; değişen orta harekedir. Bu hareke, muzaridekiyle birlikte altı babı verir. Bir fiilin hangisini aldığı semaen ve lügatten öğrenilir. Masdarı için de durum aynıdır. Burada mezid fiil daha kolaydır: masdarını kıyasen yapar."
+  ],
+  "recognise": [
+    "Mazinin “o” sigasına dönün: يَعْلَمُ (ye'lemü), “bilir”den عَلِمَ (alime), “bildi”ye.",
+    "Harfleri sayın. Üç ise fiil mücerreddir.",
+    "Dört ise birinin çıkarılıp çıkarılamayacağına bakın. Ekrame'den hemzeyi alın, kerume kalır; öyleyse ekrame mücerred değildir. Dahrace'de dört harfin hepsi köktendir, öyleyse mücerreddir.",
+    "Beş veya altı ise fiil meziddir."
+  ],
+  "kinds": [
+    {
+      "name": "Üç harfli mücerred fiil",
+      "text": "Mazide orta harekeye göre üç vezin: fe'ale, fe'ile, fe'ule."
+    },
+    {
+      "name": "Dört harfli mücerred fiil",
+      "text": "Yalnız bir vezin, fe'lele."
+    },
+    {
+      "name": "Mücerred isim",
+      "text": "Üç, dört veya beş harf, birçok vezinde: “at”, “dere”, “ayva”."
+    }
   ],
   "examples": [
     {
-      "text": "nasara yensuru: mazide a, muzaride u."
+      "text": "Yardım etti, yardım eder.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "kökü n-s-r, vezni fe'ale: üç harf, hepsi köktendir, öyleyse fiil mücerreddir"
+        },
+        {
+          "role": "muzarisidir: ya zamana aittir, fiil yine mücerreddir"
+        }
+      ]
     },
     {
-      "text": "semi'a yesme'u: mazide i, muzaride a."
+      "text": "İşitti, işitir.",
+      "source": "Mizanü's-sarf",
+      "irab": [
+        {
+          "role": "kökü s-m-', vezni fe'ile; mücerred"
+        },
+        {
+          "role": "muzarisidir, vezni yef'alü"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd taşı yuvarladı.",
+      "source": "Binau'l-ef'al",
+      "irab": [
+        {
+          "role": "kökü d-h-r-c, vezni fe'lele: dört harf, hepsi köktendir, öyleyse fiil mücerreddir; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulüdür, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Yenilmelerinden sonra onlar galip gelecekler.",
+      "source": "Rum 30/3",
+      "irab": [
+        {
+          "role": "vav atf harfi; munfasıl zamir, mübtedadır, mahallen merfu"
+        },
+        {
+          "role": "cer harfi ve ismi, kesre ile mecrur; muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur; ğ-l-b kökünün harf eklenmemiş masdarı; -him zamirdir"
+        },
+        {
+          "role": "se- gelecek içindir; fiil-i muzari, merfu, alameti nundur; vav failidir, cümle haberdir. Mazide ğalebe'dir, mücerred bir fiildir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Mücerred fiilin yalnız kök harfleri, mezid fiilin bir, iki veya üç harfi daha vardır. عَلِمَ (alime), “bildi” mücerreddir. عَلَّمَ (alleme), “öğretti”nin orta harfi şeddelenmiştir; تَعَلَّمَ (te'alleme), “öğrendi”de ayrıca bir te vardır."
+    },
+    {
+      "text": "Mücerred, bir harfin eklenip eklenmediğini; sahih ise kök harflerinin ne olduğunu sorar. وَعَدَ (ve'ade), “va'detti” mücerreddir ama sahih değildir, çünkü kökünde vav vardır. أَكْرَمَ (ekrame) sahihtir ama mücerred değildir."
     }
   ]
 }

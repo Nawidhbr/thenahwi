@@ -3,22 +3,114 @@
   "alsoKnownAs": [
     "ism-i zaman",
     "ism-i mekan",
+    "ismi zaman ismi mekan",
+    "ism-i zaman ve mekan",
     "zaman ismi",
     "mekan ismi",
     "mef'al",
     "mef'il",
-    "masdar-ı mimi"
+    "arapça yer isimleri",
+    "ism-i zarf"
   ],
-  "definition": "Bir işin zamanı veya yeri için mef'al veya mef'il vezninde bir isim: mensar, ‘yardım etme yeri veya zamanı’.",
+  "definition": "Fiilden, işin yeri veya zamanı için me- ile yapılan isim: meclis, “oturma yeri”, yeclisü'den, “oturur”.",
+  "facts": {
+    "english": "Yer ve zaman bildiren türemiş ad",
+    "asks": "Nerede? Ne zaman?",
+    "plural": "مَفَاعِلُ (mefa'il), menasır gibi"
+  },
   "body": [
-    "Sülasi bir fiilden, muzarisinin ortası a veya u olunca mef'al (yensuru'dan mensar), i olunca mef'il olur (yeclisü'den meclis); mezid fiillerden ism-i mef'ul şeklini alır. Aynı mef'al vezni, önünde mim olan masdarı, yani masdar-ı mimiyi de yapar: hangisinin kastedildiğini siyak söyler."
+    "Arapça يَجْلِسُ (yeclisü), “oturur”, fiilinden الْمَجْلِسُ (el-meclisü), “oturma yeri”, kelimesini yapar. Alameti, kökün önündeki fethalı bir mimdir. Tek bir şekil hem yer hem zaman için kullanılır, kararı cümle verir: مَقْتَلُ الْحُسَيْنِ (maktelü'l-Hüseyni), Hüseyin'in öldürüldüğü yer veya onun öldürülme zamanıdır.",
+    "Ortada hangi hareke gelir? Maziye değil, muzariye bakın. Muzarinin orta kök harfi fetha veya zamme alıyorsa isim mef'al olur: yaktülü'den maktel, “öldürme yeri”. Kesre alıyorsa isim mef'il olur, meclis gibi. Mef'ul [vavsız] diye bir vezin yoktur; çünkü Arapçada müfred bir isim için böyle bir vezin bulunmaz.",
+    "İllet harfleri bu kuralın önüne geçer. Vav ile başlayan fiil her zaman kesre alır: مَوْعِدٌ (mev'idün), “söz verme zamanı veya yeri”. İllet harfiyle biten fiil her zaman fetha alır: مَرْمًى (mermen), “atma yeri”; oysa yermi [ya ile] kesrelidir. İki uç da illetliyse kitaplar ayrılır: Maksud kesre, Lamiyyetü'l-ef'al fetha verir.",
+    "Çok yaygın bazı kelimeler kuralı bozar. Yescüdü zammelidir, öyleyse mesced beklenir; ama herkes الْمَسْجِدُ (el-mescidü), “mescit”, der. Şafiye böyle on iki kelime sayar. Sibeveyh, mescidin bir binanın adı olduğunu ve artık fiiline bağlı kalmadığını söyleyerek bunu açıklar."
+  ],
+  "recognise": [
+    "Üç kök harfinin önünde zaid, fethalı bir mim arayın: me-. Kesreliyse, mi- ise, kelime bir alettir.",
+    "“Nerede olur?” veya “ne zaman?” diye sorun. Kelimenin kendisi cevap veriyorsa bu isimdir.",
+    "Harekeyi muzariyle karşılaştırın: fetha veya zamme mef'al'i, kesre mef'il'i verir.",
+    "El-mudhal gibi mu- ile başlıyorsa, yer mi, zaman mı, iş mi, işin kendisine yapıldığı şey mi olduğunu yalnız cümle gösterir."
+  ],
+  "kinds": [
+    {
+      "name": "Fetha ile: mef'al",
+      "text": "Muzari fetha veya zamme alır yahut fiil illet harfiyle biter: gitme yeri, içme yeri."
+    },
+    {
+      "name": "Kesre ile: mef'il",
+      "text": "Muzari kesre alır yahut fiil vav ile başlar: oturma yeri, geceleme yeri."
+    },
+    {
+      "name": "Kurala aykırı kesre",
+      "text": "Ezberlenir: mescit, doğu, batı."
+    },
+    {
+      "name": "Daha uzun fiillerden",
+      "text": "Yalnız tek şekil, ism-i mef'ul şekli: edhale'den “giriş yeri”."
+    },
+    {
+      "name": "Bir şeyle dolu yer",
+      "text": "Fiilden değil, isimden yapılır: yırtıcı hayvanlarla dolu bir arazi."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Yalnız mimin harekesi farklıdır: مَنْصَرٌ (mensarun) yardım etme yeri veya zamanıdır, مِنْصَرٌ (minsarun) yardım aletidir. Cem'leri aynıdır, menasır."
+    },
+    {
+      "text": "Masdar-ı mimi işi adlandırır ve fethalıdır: مَضْرَبٌ (madrabün) “vurma”, مَضْرِبٌ (madribün) ise onun yeri veya zamanıdır. Muzarinin fetha veya zamme aldığı yerde maktel gibi tek bir şekil ikisi de olur."
+    },
+    {
+      "text": "Zarf cümlede bir görevdir, ne zaman veya nerede olduğunu bildiren mansub bir kelimedir. Bu isim ise kelimenin bir şeklidir ve her görevde bulunabilir. جَلَسْتُ مَجْلِسَ زَيْدٍ (celestü meclise Zeydin), “Zeyd'in yerinde oturdum”, cümlesinde meclis ikisi birdendir."
+    }
   ],
   "examples": [
     {
-      "text": "mensar, Emsile'de yardım etme yeri veya zamanı."
+      "text": "Yardım etme yeri veya zamanı.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "n-s-r kökü, mef'al vezni: zaid, fethalı bir mim; muzarisi olan yensuru zamme aldığı için sad fetha almıştır"
+        }
+      ]
     },
     {
-      "text": "madrab, dövme yeri veya zamanı."
+      "text": "Vurma yeri veya zamanı.",
+      "source": "Şafiye",
+      "irab": [
+        {
+          "role": "d-r-b kökü, mef'il vezni: muzarisi olan yadribü kesre aldığı için ra kesre almıştır"
+        }
+      ]
+    },
+    {
+      "text": "Onlara vadedilen zaman sabahtır. Burada mev'id bir zamandır.",
+      "source": "Hud 11/81",
+      "irab": [
+        {
+          "role": "ismini nasb eden harf"
+        },
+        {
+          "role": "ismi, fetha ile mansub: ve'ade'den ism-i zaman; hüm zamiri muzafun ileyh, mahallen mecrur"
+        },
+        {
+          "role": "haberidir, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Doğu da batı da Allah'ındır: güneşin doğduğu ve battığı yerler.",
+      "source": "Bakara 2/115",
+      "irab": [
+        {
+          "role": "vav atf harfi; lam cer harfi ve mecruru: öne alınmış haber"
+        },
+        {
+          "role": "mübteda, haberinden sonraya bırakılmış, zamme ile merfu: kurala aykırı olarak kesreli bir ism-i mekan"
+        },
+        {
+          "role": "ona vav ile ma'tuf, zamme ile merfu"
+        }
+      ]
     }
   ]
 }

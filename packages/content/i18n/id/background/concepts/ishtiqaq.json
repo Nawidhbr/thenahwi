@@ -2,18 +2,94 @@
   "name": "Isytiqaq",
   "alsoKnownAs": [
     "isytiqaq",
-    "ishtiqaq",
+    "istiqaq",
+    "isytiqoq",
+    "isytiqaq shaghir",
+    "isytiqaq kabir",
+    "isytiqaq akbar",
+    "musytaq",
     "isim musytaq",
-    "al-isytiqaq al-akbar",
-    "pembentukan kata"
+    "isytiqaq adalah",
+    "asal usul kata bahasa arab"
   ],
-  "definition": "Mengambil satu kata dari kata lain dengan huruf-huruf akar yang sama dan makna yang berkaitan: fi'il, isim fa'il, isim maf'ul, dan isim-isim musytaq lainnya dari satu akar.",
+  "definition": "Mengambil kata dari kata lain yang sama huruf dan maknanya: dari dharb, “memukul”, terbentuk dharaba, “dia telah memukul”, dan madhrub, “yang dipukul”.",
+  "facts": {
+    "english": "Pembentukan kata (derivasi)",
+    "asks": "Dari apa kata ini diambil?",
+    "opposite": "Jamid, kata yang tidak diambil dari kata lain"
+  },
   "body": [
-    "Dari akar dh-r-b terbentuk dharaba, yadhribu, dharib (pemukul), madhrub (yang dipukul), dan bentuk-bentuk musytaq lainnya. Mana yang menjadi asal isytiqaq adalah masalah terkenal di antara kedua mazhab: ulama Bashrah mengatakan mashdar, karena ia menamai kejadian semata; ulama Kufah mengatakan fi'il madhi, karena mashdar mengikuti fi'il dalam keshahihan dan keterlemahannya (i'lal). Ibnu Jinni menambahkan “isytiqaq yang lebih besar” (al-isytiqaq al-akbar), yaitu makna yang dimiliki bersama oleh semua susunan dari tiga huruf yang sama."
+    "ضَرَبَ (dharaba), “dia telah memukul”, يَضْرِبُ (yadhribu), “dia memukul”, ضَارِبٌ (dharibun), “yang memukul”, مَضْرُوبٌ (madhrubun), “yang dipukul”: semuanya mempunyai dh, r, dan b dalam urutan yang sama, dan makna memukul ada pada semuanya. Marah al-Arwah mengatakan bahwa inilah isytiqaq: mendapati dua kata yang bersesuaian dalam lafazh dan dalam makna. Kata yang diambil dari kata lain disebut musytaq.",
+    "Kata mana yang menjadi sumbernya? Ulama Bashrah mengatakan mashdar: الضَّرْبُ (adh-dharbu), “memukul”. Ia menamai perbuatannya saja. Fi'il menambahkan waktu padanya, dan yang tunggal mendahului yang lebih banyak. Nama mashdar itu sendiri berarti “sumber”. Ulama Kufah mengatakan fi'il. Mereka berhujah bahwa jika fi'il mengubah huruf 'illatnya, mashdarnya berubah pula, seperti dalam قَامَ قِيَامًا (qama qiyaman), “dia telah berdiri, berdiri”, maka isim itu mengikuti fi'il. Ibnu Malik memilih pendapat Bashrah, dan Marah al-Arwah membelanya.",
+    "Isytiqaq juga merupakan alat. Ia bukti pertama bahwa sebuah huruf dalam kata adalah tambahan. عَنْسَلٌ ('ansalun), “unta betina yang cepat”, seakar dengan 'asalan, “larinya serigala”. Di dalamnya tidak ada nun, maka nun 'ansal bukan huruf asli. Huruf-huruf saja tidak membuktikan apa-apa; maknanya pun harus sesuai."
+  ],
+  "recognise": [
+    "Bandingkan huruf-huruf aslinya: apakah sama, dan dalam urutan yang sama?",
+    "Bandingkan maknanya. Apa yang ditunjukkan akar harus ada dalam kedua kata.",
+    "Lihatlah apa yang ditambahkan kata yang musytaq: waktu pada fi'il, yang melakukan pada isim fa'il, yang dikenai pada isim maf'ul.",
+    "Kata yang menamai perbuatan semata, tanpa waktu dan tanpa pelaku, adalah sumbernya, menurut pandangan ulama Bashrah."
+  ],
+  "kinds": [
+    {
+      "name": "Isytiqaq shaghir (yang kecil)",
+      "text": "Huruf yang sama dalam urutan yang sama. Inilah yang dimaksud sharaf jika ia mengatakan isytiqaq."
+    },
+    {
+      "name": "Isytiqaq kabir (yang besar)",
+      "text": "Huruf yang sama dalam urutan lain: jabadza, “dia telah menarik”, dari jadzb, “menarik”."
+    },
+    {
+      "name": "Isytiqaq akbar (yang terbesar)",
+      "text": "Huruf-huruf yang diucapkan di tempat yang hampir sama dalam mulut: na'aqa, “dia telah berteriak”, dari nahq, “ringkikan keledai”. 'Ain dan ha' (ه) sama-sama huruf halq."
+    }
   ],
   "examples": [
     {
-      "text": "dharaba, yadhribu, dharibun, madhrubun: satu akar, satu makna, bentuk-bentuk yang berbeda."
+      "text": "Satu akar, dh-r-b, dalam empat kata.",
+      "source": "asy-Syafiyah",
+      "irab": [
+        {
+          "role": "fi'il madhi, fa'ala: pukulan dan waktu lampau"
+        },
+        {
+          "role": "fi'il mudhari', yaf'ilu: pukulan, sekarang atau nanti"
+        },
+        {
+          "role": "isim fa'il, fa'il (فَاعِل): yang melakukannya"
+        },
+        {
+          "role": "isim maf'ul, maf'ul: yang dikenainya"
+        }
+      ]
+    },
+    {
+      "text": "Aku telah memukul, suatu pukulan.",
+      "source": "Marah al-Arwah",
+      "irab": [
+        {
+          "role": "fi'il madhi dari dh-r-b, mabni atas sukun; ta' adalah fa'ilnya"
+        },
+        {
+          "role": "mashdar dari akar yang sama; maf'ul muthlaq, manshub dengan fathah: ia menguatkan fi'ilnya"
+        }
+      ]
+    },
+    {
+      "text": "Demi yang berbaris bershaf-shaf.",
+      "source": "ash-Shaffat 37:1",
+      "irab": [
+        {
+          "role": "wawu qasam; isim fa'il dari sh-f-f dalam jamak muannats salim, majrur dengan kasrah"
+        },
+        {
+          "role": "mashdar dari akar yang sama; maf'ul muthlaq, manshub dengan fathah"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Isytiqaq adalah pengambilan satu kata dari kata lain. Musytaq adalah kata yang diambil itu, seperti ضَارِبٌ (dharibun), “yang memukul”. Kata yang tidak diambil dari perbuatan, seperti رَجُلٌ (rajulun), “laki-laki”, adalah jamid."
     }
   ]
 }

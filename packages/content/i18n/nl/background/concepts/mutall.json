@@ -3,19 +3,99 @@
   "alsoKnownAs": [
     "mu'tall",
     "mutall",
-    "zwak werkwoord"
+    "al-mu'tall",
+    "fi'l mu'tall",
+    "zwak werkwoord",
+    "zwakke werkwoorden Arabisch",
+    "onregelmatig werkwoord Arabisch",
+    "zwakke wortel",
+    "werkwoord met zwakke letter"
   ],
-  "definition": "Een werkwoord met een zwakke letter (waw, ya' of alif) onder zijn stamletters. Deze letters veranderen of vallen vaak weg bij het vervoegen.",
+  "definition": "Een werkwoord met een zwakke letter (waw, ya' of alif) in zijn wortel, die vaak verandert of wegvalt: qala, “hij zei”, komt van de wortel q-w-l.",
+  "facts": {
+    "english": "Geen equivalent (niet: “werkte, gewerkt”)",
+    "opposite": "الصَّحِيحُ (al-sahih), het gave werkwoord"
+  },
   "body": [
-    "قَالَ (hij zei) heeft de wortel ق و ل: zijn waw verschijnt in يَقُولُ maar wordt een alif in قَالَ. رَمَى (hij wierp) heeft de wortel ر م ي. وَعَدَ (hij beloofde) verliest zijn waw in يَعِدُ.",
-    "De boeken noemen het zwakke werkwoord naar de plaats van de zwakke letter: mithal aan het begin (وَعَدَ), ajwaf in het midden (قَالَ), naqis aan het eind (رَمَى). De regels voor deze veranderingen, de i'lal, vormen een groot deel van de sarf."
+    "De wortel van قَالَ (qala), “hij zei”, is q-w-l. Zijn waw is te horen in يَقُولُ (yaqulu), “hij zegt”. In qala is hij een alif geworden, en in قُلْ (qul), “zeg!”, is hij weggevallen. Een werkwoord met zo'n letter in zijn wortel heet mu'tall. De letters zijn er drie, waw, ya' en alif: de huruf al-'illa, “letters van zwakte”.",
+    "Een alif is in een werkwoord nooit een stamletter. De 'Izzi en de Shafiya zeggen dat allebei: waar een wortel er een lijkt te hebben, komt ze van een waw of een ya'. De mudari' of de masdar laat zien welke. Yaqulu en قَوْلٌ (qawlun), “een uitspraak”, tonen de waw van qala; يَرْمِي (yarmi), “hij werpt”, toont de ya' van رَمَى (rama), “hij wierp”.",
+    "Het zwakke werkwoord wordt genoemd naar de plaats van zijn zwakke letter: eerste (mithal), middelste (ajwaf), laatste (naqis), of twee tegelijk (lafif). De 'Izzi telt in totaal zeven soorten, maar twee daarvan komen alleen in naamwoorden voor, zoals يَوْمٌ (yawmun), “een dag”.",
+    "Zwakke werkwoorden zijn geen lijst van uitzonderingen. De Maqsud leert één methode voor alle: maak de vorm zoals van een gaaf werkwoord, en pas dan de regel toe die erbij hoort. Dus begint yaqulu als يَقْوُلُ (yaqwulu), op de maat van yansuru, “hij helpt”. De klinker van de waw gaat terug naar de qaf, en yaqulu blijft over. Zulke veranderingen heten i'lal."
+  ],
+  "recognise": [
+    "Kijk naar de tweede en de derde letter van een drieletterige madi. Een alif daar, zoals in qala of rama, is een vermomde waw of ya'.",
+    "Kijk naar de mudari'. Lijkt er na het voorvoegsel een letter te ontbreken, zoals in ya'idu, “hij belooft”, dan is er een waw weggevallen.",
+    "Neem de masdar of de vorm van “ik” om de letter zelf te vinden: qawl, ramaytu, “ik wierp”.",
+    "Een gebiedende wijs van twee letters, zoals qul, of van een, zoals qi, “bescherm!”, wijst meestal op een zwakke wortel. Maar khudh, kul en mur, “neem!, eet!, gebied!”, komen van wortels met een hamza."
+  ],
+  "kinds": [
+    {
+      "name": "Zwak aan het begin (mithal)",
+      "text": "De waw valt in de mudari' weg als er een kasra op volgt."
+    },
+    {
+      "name": "Zwak in het midden (ajwaf)",
+      "text": "Het holle werkwoord: een alif in de madi, een lange klinker in de mudari'."
+    },
+    {
+      "name": "Zwak aan het eind (naqis)",
+      "text": "Het gebrekkige werkwoord: het verliest zijn laatste letter in de jazm, lam yarmi, “hij wierp niet”."
+    },
+    {
+      "name": "Zwak op twee plaatsen (lafif)",
+      "text": "De twee zwakke letters staan naast elkaar, zoals in tawa, “vouwen”, of uit elkaar, zoals in waqa, “beschermen”."
+    }
   ],
   "examples": [
     {
-      "text": "qala, yaqulu: hol (ajwaf)."
+      "text": "qala yaqulu, “zeggen”: hol (ajwaf).",
+      "source": "de Maqsud",
+      "irab": [
+        {
+          "role": "madi, wortel q-w-l, uit qawala op de maat fa'ala: de waw had een klinker na een fatha en werd een alif"
+        },
+        {
+          "role": "mudari', uit yaqwulu op de maat yaf'ulu: de damma van de waw ging terug naar de qaf"
+        }
+      ]
     },
     {
-      "text": "rama, yarmi: gebrekkig (naqis)."
+      "text": "rama yarmi, “werpen”: gebrekkig (naqis).",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "madi, wortel r-m-y, uit ramaya: de ya' had een klinker na een fatha en werd een alif"
+        },
+        {
+          "role": "mudari', uit yarmiyu op de maat yaf'ilu: de damma is te zwaar op de ya' en wordt niet uitgesproken"
+        }
+      ]
+    },
+    {
+      "text": "En hij vreesde niemand dan God.",
+      "source": "al-Tawba 9:18",
+      "irab": [
+        {
+          "role": "de waw verbindt; lam ontkent en zet het werkwoord in jazm"
+        },
+        {
+          "role": "mudari' in jazm, met als kenteken het weglaten van de alif van yakhsha; wortel kh-sh-y; zijn fa'il is verborgen: “hij”"
+        },
+        {
+          "role": "partikel van de uitzondering, hier zonder werking"
+        },
+        {
+          "role": "maf'ul bihi, in nasb met de fatha: de zin voor illa had nog geen voorwerp"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Zet نَصَرَ يَنْصُرُ (nasara yansuru), “helpen”, naast qala yaqulu. In het eerste is de middelste letter in beide vormen dezelfde, in het tweede is ze een alif en dan een lange u. In de nahw wordt alleen naar de laatste letter gevraagd: daar is yarmi zwak, maar yaqulu niet."
+    },
+    {
+      "text": "De hamza is geen zwakke letter: سَأَلَ (sa'ala), “hij vroeg”, gaat als een gaaf werkwoord. Maar een werkwoord kan beide hebben. جَاءَ (ja'a), “hij kwam”, is zwak in het midden en heeft een hamza aan het eind."
     }
   ]
 }

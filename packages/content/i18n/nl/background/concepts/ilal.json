@@ -3,20 +3,101 @@
   "alsoKnownAs": [
     "i'lal",
     "ilal",
-    "qalb",
-    "veranderingen van de zwakke letters"
+    "al-i'lal",
+    "verandering van zwakke letters",
+    "klankveranderingen Arabisch",
+    "regels van de zwakke letters",
+    "i'lal bi-l-qalb",
+    "i'lal bi-l-naql",
+    "i'lal bi-l-hadhf"
   ],
-  "definition": "De veranderingen die waw, ya' en alif (en de hamza) in een woord ondergaan om het spreken te vergemakkelijken: omgezet in een andere letter, van hun klinker ontdaan, of weggelaten.",
+  "definition": "De veranderingen van de zwakke letters om het spreken te verlichten: een andere letter worden, de klinker verliezen of wegvallen. Zo werd qawala qala.",
+  "facts": {
+    "english": "Geen equivalent",
+    "asks": "Wat gebeurde er met de zwakke letter?"
+  },
   "body": [
-    "De i'lal heeft drie soorten. Door omzetting (qalb) wordt een zwakke letter een andere: de waw van de wortel w-z-n wordt een ya' in mizan, waarvan de oorspronkelijke vorm miwzan is. Door het wegnemen van de klinker (taskin of naql) verliest een zwakke letter zijn klinker aan de letter ervoor: yaqulu uit een oorspronkelijk yaqwulu. Door weglating (hadhf) valt hij weg: de waw van wa'ada in ya'idu en 'id.",
-    "De boeken van de sarf besteden de meeste bladzijden aan deze regels, in de hoofdstukken over de mithal, de ajwaf, de naqis en de lafif: de Marah al-arwah heeft er voor elk een hoofdstuk, en de Shafiya en de Mumti' zetten de regels uiteen met hun voorwaarden en uitzonderingen. Waar een vorm tegen de regel in zijn zwakke letter houdt, heet hij shadhdh (afwijkend)."
+    "De Shafiya definieert de i'lal in een paar woorden: een zwakke letter veranderen om haar te verlichten. De zwakke letters zijn waw, ya' en alif. Er volgen twee grenzen uit. Wat er met een hamza of met een vaste letter gebeurt, heeft andere namen. En een verandering waar een regeerder om vraagt, is niet bedoeld: akhuka en akhaka, “je broer”, verschillen in i'rab, niet om het gemak.",
+    "Er zijn drie manieren, en de wortel q-w-l toont ze alle. De letter wordt omgezet in een andere (qalb): قَوَلَ (qawala) werd قَالَ (qala), “hij zei”. Of ze verliest haar klinker (iskan), die vaak naar de letter ervoor gaat, als die er geen heeft (naql): يَقْوُلُ (yaqwulu) werd يَقُولُ (yaqulu), “hij zegt”. Of ze valt weg (hadhf): قُلْ (qul), “zeg!”, heeft geen waw meer.",
+    "Een paar regels dekken de meeste vormen. Een waw of ya' met een klinker na een fatha wordt een alif. Een waw zonder klinker na een kasra wordt een ya', een ya' zonder klinker na een damma een waw: مُوسِرٌ (musirun), “rijk”, uit muysir. Een waw tussen een ya' en een kasra valt weg. Dat doet ook een zwakke letter die een andere letter zonder klinker treft.",
+    "Een zwakke letter kan ook een reden hebben om te blijven. In قَوْلٌ (qawlun), “een uitspraak”, is de waw van het begin af zonder klinker, na een lichte fatha. In طَوَى (tawa), “hij vouwde”, is alleen de laatste letter veranderd, zodat er geen twee veranderingen samenkomen. عَوِرَ ('awira), “hij was eenogig”, houdt zijn waw, hoewel de oorzaak er is."
+  ],
+  "recognise": [
+    "Zoek de wortel en zet hem op de maat van een gaaf werkwoord. Q-w-l op fa'ala geeft qawala: dat is de vorm eronder.",
+    "Stel twee vragen: welke klinker heeft de zwakke letter, en welke heeft de letter ervoor? De Marah al-arwah leidt al zijn gevallen uit deze twee af.",
+    "Pas de regel toe die erbij hoort: zet de letter om, verplaats haar klinker of laat haar weg.",
+    "Kijk naar het resultaat. Staan er nu twee letters zonder klinker naast elkaar, dan gaat de zwakke weg: li-yaqul [met lange u] wordt li-yaqul, “laat hem zeggen”."
+  ],
+  "kinds": [
+    {
+      "name": "Omzetten (qalb)",
+      "text": "De zwakke letter wordt een andere zwakke letter, of een hamza, zoals in qa'il, “zeggend”."
+    },
+    {
+      "name": "De klinker verplaatsen (naql, iskan)",
+      "text": "De klinker gaat terug naar de letter zonder klinker ervoor. Heeft die letter er al een, dan wordt hij alleen weggenomen, zoals in yarmi, “hij werpt”."
+    },
+    {
+      "name": "Weglaten (hadhf)",
+      "text": "De zwakke letter valt weg, en er kan een klinker of een ta' overblijven om eraan te herinneren."
+    }
   ],
   "examples": [
     {
-      "text": "miwzan wordt mizan: de waw na een kasra wordt een ya' (de Marah al-arwah)."
+      "text": "miwzan wordt mizan, “weegschaal”: de waw na een kasra wordt een ya'.",
+      "source": "de Marah al-arwah",
+      "irab": [
+        {
+          "role": "de vorm eronder: wortel w-z-n, maat mif'al"
+        },
+        {
+          "role": "de gebruikte vorm: de waw was zonder klinker na een kasra en werd een ya', nu een lange i"
+        }
+      ]
     },
     {
-      "text": "wa'ada, ya'idu, 'id: de waw valt weg in de mudari' en de gebiedende wijs."
+      "text": "wa'ada, ya'idu, 'id, “beloven”: de waw valt weg in de mudari' en de gebiedende wijs.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "madi, wortel w-'-d: aan het begin van een woord blijft de waw"
+        },
+        {
+          "role": "mudari', uit yaw'idu: de waw viel weg tussen de ya' en de kasra"
+        },
+        {
+          "role": "gebiedende wijs: die volgt de mudari'"
+        }
+      ]
+    },
+    {
+      "text": "qila, “er werd gezegd”: twee veranderingen, de een na de ander.",
+      "source": "de Maqsud",
+      "irab": [
+        {
+          "role": "madi in het passief, uit quwila op de maat fu'ila: de kasra ging terug naar de qaf, en de waw, nu zonder klinker na een kasra, werd een ya'"
+        }
+      ]
+    },
+    {
+      "text": "En Hij stelde de weegschaal in.",
+      "source": "al-Rahman 55:7",
+      "irab": [
+        {
+          "role": "de eerste waw verbindt; madi, wortel w-d-', mabni op de fatha: aan het begin van het werkwoord blijft de waw; zijn fa'il is verborgen: “Hij”"
+        },
+        {
+          "role": "maf'ul bihi, in nasb met de fatha; wortel w-z-n, uit miwzan"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Ibdal is welke letter dan ook in de plaats van een andere zetten. De i'lal gaat alleen over de zwakke letters, maar omvat ook het verplaatsen van een klinker en het weglaten. De alif van qala is allebei. De zware ta' van اصْطَبَرَ (istabara), “hij was geduldig”, voor een ta', is alleen ibdal; de verloren waw van ya'idu is alleen i'lal."
+    },
+    {
+      "text": "De hamza kan ook in een andere letter veranderen of wegvallen: ras voor ra's, “een hoofd”. Maar ze is geen zwakke letter, dus behandelen de boeken dit apart, en in de regel is het toegestaan, niet verplicht."
     }
   ]
 }

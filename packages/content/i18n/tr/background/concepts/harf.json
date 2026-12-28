@@ -2,21 +2,93 @@
   "name": "Harf",
   "alsoKnownAs": [
     "harf",
-    "harf (ma'na harfi)",
+    "harf nedir nahiv",
+    "ma'na harfi",
+    "arapça edat",
+    "arapça edatlar",
     "huruf",
-    "ma'na harfi"
+    "huruf-ı meani",
+    "harfin alametleri",
+    "arapçada bağlaç ve edatlar"
   ],
-  "definition": "Ma'nası ancak başka bir kelimeyle birlikte ortaya çıkan kelime; ne isimdir ne fiil.",
+  "definition": "Ma'nası ancak başka bir kelimeyle birlikte ortaya çıkan kelime; fi, “içinde”, veya lem, “-medi”, gibi. Ne isimdir ne fiil.",
+  "facts": {
+    "english": "Edat, bağlaç, ek …",
+    "state": "Yoktur: sonu mebnidir",
+    "asks": "“İçinde”: neyin içinde? “Değil”: ne değil?",
+    "plural": "حُرُوفٌ (huruf)"
+  },
   "body": [
-    "فِي (içinde), مِنْ (-den), لَمْ (-medi) ve هَلْ (-mı?) harftir. فِي tek başına az şey söyler; فِي البَيْتِ (evde) açıktır.",
-    "Acurrumiyye harfi eksik olduğu şeyle tarif eder: ismin de fiilin de alametlerinden hiçbirini almaz. Birçok harf amel eder: bir ismi mahfuz, bir fiili mansub veya meczum yapar."
+    "مِنْ (min), “-den”, bir şeyin bir yerde başladığını bildirir. Ama nerede? Bunu yalnız sonraki kelime söyler: سِرْتُ مِنَ الْبَصْرَةِ إِلَى الْكُوفَةِ (sirtü mine'l-Basrati ile'l-Kufeti), “Basra'dan Kufe'ye yolculuk ettim”. Bu yüzden kitaplar, harf kendi içinde değil, başka bir kelimede bir ma'na gösterir, der.",
+    "Harf adı “kenar” demektir. Harf sözün kenarında durur: asla cümlenin iki tarafından biri olmaz. Hiçbir şey hakkında söylenmez ve onun hakkında da bir şey söylenmez. Ötekilere hizmet eder. زَيْدٌ فِي الدَّارِ (Zeydün fi'd-dari), “Zeyd evdedir”, cümlesindeki gibi iki ismi, bir fiille bir ismi veya “eğer” gibi iki bütün cümleyi birbirine bağlar.",
+    "Kendine ait bir alameti yoktur. Alameti, ismin de fiilin de hiçbir alametinin ona uymamasıdır. Hocalar onu, cim ile hı arasında noktasızlığıyla bilinen ha harfine benzetir.",
+    "Birçok harf amel eder: fi bir ismi mecrur, inne bir ismi mansub, lem bir fiili meczum yapar. Hel, “-mi?”, ve kad gibi başkaları hiçbir sonu değiştirmez. Hiçbir harfe de asla amel edilmez, hepsinin sonu mebnidir. Ada dikkat edin: harf, alfabenin bir harfi de demektir. Acurrumiyye bu yüzden “bir ma'na için gelen harf”ten söz eder."
+  ],
+  "recognise": [
+    "İsmin alametlerini deneyin. Elif-lam da tenvin de almaz.",
+    "Fiilin alametlerini deneyin. Kad, lem ve te almaz.",
+    "Cümlenin iki tarafından biri olup olamayacağını sorun. Onun hakkında bir şey söylenemiyor ve o da bir şey hakkında söylenemiyorsa harftir.",
+    "Sonraki kelime gelince bir ma'nası olduğundan emin olun. Zeyd'in ze'sinin asla ma'nası olmaz: o hece harfidir."
+  ],
+  "kinds": [
+    {
+      "name": "Yalnız isimlerin önünde",
+      "text": "Cer harfleri gibi: “evde”."
+    },
+    {
+      "name": "Yalnız fiillerin önünde",
+      "text": "Lem, kad, se- ve sevfe gibi: “vurmadı”."
+    },
+    {
+      "name": "İkisinin de önünde",
+      "text": "Hel gibi: “Zeyd vurdu mu?”, “Zeyd ayakta mı?”. Hiçbirine amel etmez."
+    }
+  ],
+  "compare": [
+    {
+      "text": "الِابْتِدَاءُ (el-ibtidaü), “başlama”, isimdir: onun zor olduğunu söyleyebilirsiniz. مِنْ (min), “-den”, özünde aynı ma'nadadır, ama onun hakkında bir şey söylenemez."
+    },
+    {
+      "text": "لَيْسَ (leyse) ile مَا (ma) ikisi de “değildir” der. Leyse failin te'sini alır, لَسْتُ (lestü), “değilim”; öyleyse fiildir. Ma hiçbir alamet almaz; öyleyse harftir."
+    }
   ],
   "examples": [
     {
-      "text": "fi'l-beyti, evde: fi, el-beyt'i mahfuz yapar."
+      "text": "Evde.",
+      "irab": [
+        {
+          "role": "cer harfi, sonu mebnidir"
+        },
+        {
+          "role": "isim, fi onu cerr eder, kesre ile mecrur"
+        }
+      ]
     },
     {
-      "text": "lem yezheb, gitmedi: lem fiili meczum yapar."
+      "text": "Gitmedi.",
+      "irab": [
+        {
+          "role": "nefy harfi; muzariyi cezm eder"
+        },
+        {
+          "role": "fiil-i muzari, sükun ile meczum; faili müstetir hüve zamiridir"
+        }
+      ]
+    },
+    {
+      "text": "Gözlerinin üzerinde bir perde vardır.",
+      "source": "Bakara 2/7",
+      "irab": [
+        {
+          "role": "iki harf: atf eden vav, “ve”, ile cer harfi ala, “üzerinde”"
+        },
+        {
+          "role": "isim, kesre ile mecrur; him zamiri onun muzafun ileyhidir, mahallen mecrur. Ala ile birlikte öne alınmış haberdir"
+        },
+        {
+          "role": "mübteda, haberinden sonraya bırakılmış, zamme ile merfu"
+        }
+      ]
     }
   ]
 }

@@ -1,22 +1,115 @@
 {
   "name": "Fi'il majhul",
   "alsoKnownAs": [
-    "majhul",
     "fi'il majhul",
-    "mabni lil-majhul",
-    "mabni lil-maf'ul",
-    "bentuk pasif"
+    "fiil majhul",
+    "mabni majhul",
+    "mabni lil majhul",
+    "mabni lil maf'ul",
+    "ma'lum dan majhul",
+    "kata kerja pasif bahasa arab",
+    "cara membuat fi'il majhul",
+    "contoh fi'il majhul"
   ],
-  "definition": "Fi'il yang fa'ilnya tidak disebutkan, dibentuk untuk maf'ulnya: dalam madhi dengan u pada huruf pertama dan i sebelum huruf terakhir (nushira), dalam mudhari' dengan u pada huruf mudhara'ah dan a sebelum huruf terakhir (yunsharu).",
+  "definition": "Fi'il yang fa'ilnya tidak disebut: nushira, “dia telah ditolong”, dari nashara. Harakatnya berubah, dan maf'ul bih menempati tempat fa'il.",
+  "facts": {
+    "english": "Kata kerja pasif",
+    "state": "Isim yang dibicarakannya marfu'",
+    "opposite": "Fi'il ma'lum (aktif)"
+  },
   "body": [
-    "Kitab-kitab menyebutnya fi'il yang “dibentuk untuk yang tidak diketahui” (al-mabni lil-majhul) atau “untuk maf'ul” (lil-maf'ul), dan isim yang menempati tempat fa'il disebut naibul fa'il. Bentuk-bentuknya dibuat dari fi'il ma'lum dengan mengubah harakat-harakatnya, dan setiap bab memberikan pola yang sama; mesin tashrif tabel-tabel tashrif membentuknya dari fi'il ma'lum."
+    "Dalam ضُرِبَ زَيْدٌ (dhuriba Zaidun), “Zaid telah dipukul”, tidak seorang pun mengatakan siapa yang memukul. Fa'ilnya dibuang. Zaid tadinya maf'ul bih; sekarang ia berdiri di tempat fa'il dan mendapat rafa' fa'il. Fi'il menampakkan perubahan itu dalam harakat-harakatnya. Ia disebut majhul, “tidak diketahui”, karena fa'ilnya tidak disebut. Kitab-kitab juga mengatakan “fi'il yang tidak disebut fa'ilnya” dan “yang dibentuk untuk maf'ul”.",
+    "Kaidahnya singkat. Dalam madhi huruf pertama berharakat dhammah dan huruf sebelum yang terakhir berharakat kasrah: نُصِرَ (nushira), “dia telah ditolong”, أُكْرِمَ (ukrima), “dia telah dimuliakan”. Dalam mudhari' huruf pertama berharakat dhammah dan huruf sebelum yang terakhir berharakat fathah: يُنْصَرُ (yunsharu), “dia ditolong”. Harakat fi'il ma'lumnya tidak membuat perbedaan, dan akhiran-akhirannya tetap: نُصِرْتُ (nushirtu), “aku telah ditolong”.",
+    "Fi'il yang diawali ta' tambahan atau hamzah washal memerlukan satu dhammah lagi, agar tidak tertukar. Tanpa dhammah itu, تُعُلِّمَ (tu'ullima), “telah dipelajari”, ketika waqaf akan berbunyi seperti تُعَلِّمُ (tu'allimu), “engkau mengajar”.",
+    "Pada umumnya hanya fi'il yang mempunyai maf'ul bih yang memiliki bentuk majhul, karena harus ada yang menempati tempat fa'il. Jar-majrur dapat melakukannya juga: مُرَّ بِزَيْدٍ (murra bi-Zaidin), “Zaid telah dilewati”. Fa'il boleh dibuang karena semua orang mengenalnya, karena tidak seorang pun mengenalnya, atau karena orang lebih suka tidak menyebutnya. “Dan manusia diciptakan dalam keadaan lemah” (an-Nisa' 4:28): Penciptanya sudah diketahui."
+  ],
+  "recognise": [
+    "Dengarkan huruf pertamanya. Dhammah di awal fi'il madhi adalah tandanya: dhuriba, ukrima.",
+    "Dalam mudhari' dhammah itu tidak cukup, karena يُكْرِمُ (yukrimu), “dia memuliakan”, adalah ma'lum. Lihatlah huruf sebelum yang terakhir: dengan fathah, يُكْرَمُ (yukramu), ia “dia dimuliakan”.",
+    "Lihatlah isim yang marfu' sesudahnya. Dialah yang dikenai perbuatan.",
+    "Dalam teks tanpa harakat kedua bacaan mungkin saja. Tanyakan siapa yang dapat melakukan perbuatan itu, dan apakah maf'ul bihnya ada."
+  ],
+  "kinds": [
+    {
+      "name": "Madhi majhul",
+      "text": "Dhammah pada huruf pertama, kasrah sebelum huruf terakhir. Pada fi'il tsulatsi mujarrad selalu fu'ila."
+    },
+    {
+      "name": "Mudhari' majhul",
+      "text": "Dhammah pada huruf mudhara'ah, fathah sebelum huruf terakhir. Pada fi'il tsulatsi mujarrad selalu yuf'alu."
+    },
+    {
+      "name": "Yang diawali hamzah washal",
+      "text": "Huruf ketiga juga berharakat dhammah: “telah dikeluarkan”."
+    },
+    {
+      "name": "Yang diawali ta' tambahan",
+      "text": "Huruf kedua juga berharakat dhammah: “telah dipelajari”."
+    },
+    {
+      "name": "Yang 'ain fi'ilnya huruf 'illat",
+      "text": "Madhinya berkasrah, “telah dikatakan”. Dalam mudhari' huruf 'illatnya berupa alif, yuqalu."
+    }
   ],
   "examples": [
     {
-      "text": "nushira, yunsharu: fi'il majhul dari nashara."
+      "text": "Zaid telah ditolong.",
+      "source": "al-'Izzi",
+      "irab": [
+        {
+          "role": "akar n-sh-r, wazan fu'ila; fi'il madhi majhul, mabni atas fathah"
+        },
+        {
+          "role": "naibul fa'il, marfu' dengan dhammah"
+        }
+      ]
     },
     {
-      "text": "dhuriba, yudhrabu: fi'il majhul dari dharaba."
+      "text": "Zaid dipukul.",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "akar dh-r-b, wazan yuf'alu; fi'il mudhari' majhul, marfu' dengan dhammah"
+        },
+        {
+          "role": "naibul fa'il, marfu' dengan dhammah"
+        }
+      ]
+    },
+    {
+      "text": "Surat itu telah ditulis.",
+      "source": "Alfiyah",
+      "irab": [
+        {
+          "role": "akar k-t-b, wazan fu'ila; fi'il madhi majhul; ta' menandai muannats, dan kasrahnya hanya menyambungkannya dengan kata berikutnya"
+        },
+        {
+          "role": "naibul fa'il, marfu' dengan dhammah"
+        }
+      ]
+    },
+    {
+      "text": "Dan manusia diciptakan dalam keadaan lemah.",
+      "source": "an-Nisa' 4:28",
+      "irab": [
+        {
+          "role": "wawu 'athaf; fi'il madhi majhul, mabni atas fathah"
+        },
+        {
+          "role": "naibul fa'il, marfu' dengan dhammah"
+        },
+        {
+          "role": "hal, manshub dengan fathah: keadaannya ketika diciptakan"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "كَسَرْتُهُ فَانْكَسَرَ (kasartuhu fankasara) adalah “aku telah memecahkannya, maka ia pecah”. Inkasara adalah fi'il ma'lum dengan huruf-huruf tambahan, dan benda yang pecah adalah fa'ilnya. Dalam dhuriba Zaidun tidak ada huruf yang ditambahkan, hanya harakat yang berubah, dan Zaid bukan fa'il: ia menggantikan fa'il yang dibuang."
+    },
+    {
+      "text": "ضُرِبَ (dhuriba), “dia telah dipukul”, adalah fi'il: ia mempunyai waktu. مَضْرُوبٌ (madhrubun), “yang dipukul”, adalah isim yang menyifati seseorang, dan ia menerima tanwin seperti isim yang lain."
     }
   ]
 }

@@ -3,7 +3,20 @@
   "name": "Annexation (iḍāfa)",
   "arabic": "الْإِضَافَةُ",
   "transliteration": "al-iḍāfa",
-  "alsoKnownAs": ["idafa", "idhafa", "idaafa", "iḍāfa", "construct state", "genitive construct", "possessive construction", "mudaf", "muḍāf", "mudaf ilayh", "muḍāf ilayhi", "annexation"],
+  "alsoKnownAs": [
+    "idafa",
+    "idhafa",
+    "idaafa",
+    "iḍāfa",
+    "construct state",
+    "genitive construct",
+    "possessive construction",
+    "mudaf",
+    "muḍāf",
+    "mudaf ilayh",
+    "muḍāf ilayhi",
+    "annexation"
+  ],
   "category": "governors",
   "definition": "Joining a noun to the noun after it, as in “Zayd's servant”, ghulāmu Zaydin: the first loses its tanwīn, the second is in jarr.",
   "facts": {
@@ -13,13 +26,13 @@
   },
   "body": [
     "غُلَامُ زَيْدٍ (ghulāmu Zaydin) is “Zayd's servant”. Two nouns stand side by side, and the second tells whose the first is. Arabic needs no word for “of”. The first noun is the muḍāf, “the joined”, the second the muḍāf ilayhi, “the one it is joined to”.",
-    "The second is always in jarr. The first takes whatever case its place in the sentence asks: ghulāmu as a doer, ghulāma as an object, ghulāmi after a particle of jarr. But it has no tanwīn, and a dual or a sound plural loses its nūn: مُسْلِمُو مِصْرَ (muslimū Miṣra), “the Muslims of Egypt”, from muslimūna. Nor does it take al-: one does not say al-ghulāmu Zaydin.",
+    "The second is always in jarr. The first takes whatever case its place in the sentence asks: ghulāmu as a doer, ghulāma as an object, ghulāmi after a particle of jarr. But it has no tanwīn, and a dual or a sound masculine plural loses its nūn: مُسْلِمُو مِصْرَ (muslimū Miṣra), “the Muslims of Egypt”, from muslimūna. Nor does it take al-: one does not say al-ghulāmu Zaydin.",
     "What does the first noun gain? Joined to a definite noun it becomes definite itself, without an article: “the servant of Zayd”. Joined to an indefinite noun it only becomes more particular: غُلَامُ رَجُلٍ (ghulāmu rajulin), “a man's servant”. Words such as ghayr, “other than”, and mithl, “like”, stay indefinite all the same.",
     "One kind gives nothing of this. In ضَارِبُ زَيْدٍ (ḍāribu Zaydin), “hitting Zayd”, a participle or an adjective is joined to the word it governs. It stands for ḍāribun Zaydan and only makes the phrase lighter to say. So it stays indefinite, and in some cases its first word may even have al-: الْحَسَنُ الْوَجْهِ (al-ḥasanu al-wajhi), “the handsome of face”."
   ],
   "recognise": [
     "Two nouns stand next to each other, and the second is in jarr though no particle stands before it.",
-    "The first has no tanwīn and no al-; a dual or a sound plural has lost its nūn.",
+    "The first has no tanwīn and no al-; a dual or a sound masculine plural has lost its nūn.",
     "Try “of” between them, or “'s”: servant of Zayd, ring of iron.",
     "Is the first a participle or an adjective that governs the second, as in “hitting Zayd” or “handsome of face”? Then it is an iḍāfa of wording.",
     "A pronoun at the end of a noun is a second noun too: ghulāmuka, “your servant”."
@@ -56,8 +69,14 @@
       "text": "Zayd's servant.",
       "source": "al-Ājurrūmiyya",
       "irab": [
-        { "word": "غُلَامُ", "role": "muḍāf, without tanwīn; in rafʿ here, but its case depends on the sentence" },
-        { "word": "زَيْدٍ", "role": "muḍāf ilayhi, in jarr with kasra" }
+        {
+          "word": "غُلَامُ",
+          "role": "muḍāf, without tanwīn; in rafʿ here, but its case depends on the sentence"
+        },
+        {
+          "word": "زَيْدٍ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        }
       ]
     },
     {
@@ -70,9 +89,18 @@
       "text": "Muḥammad is the Messenger of God.",
       "source": "al-Fatḥ 48:29",
       "irab": [
-        { "word": "مُحَمَّدٌ", "role": "subject (mubtadaʾ), in rafʿ with ḍamma" },
-        { "word": "رَسُولُ", "role": "predicate (khabar), in rafʿ with ḍamma; it is muḍāf, so it has no tanwīn, and it is definite" },
-        { "word": "اللَّهِ", "role": "muḍāf ilayhi, in jarr with kasra" }
+        {
+          "word": "مُحَمَّدٌ",
+          "role": "subject (mubtadaʾ), in rafʿ with ḍamma"
+        },
+        {
+          "word": "رَسُولُ",
+          "role": "predicate (khabar), in rafʿ with ḍamma; it is muḍāf, so it has no tanwīn, and it is definite"
+        },
+        {
+          "word": "اللَّهِ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        }
       ]
     },
     {
@@ -80,10 +108,22 @@
       "text": "This is the city of the Messenger of God: a chain, in which the middle noun is both second and first.",
       "source": "al-Alfiyya, commentary",
       "irab": [
-        { "word": "هَذِهِ", "role": "demonstrative, fixed, in the place of rafʿ: the subject (mubtadaʾ)" },
-        { "word": "مَدِينَةُ", "role": "predicate (khabar), in rafʿ with ḍamma, and muḍāf" },
-        { "word": "رَسُولِ", "role": "muḍāf ilayhi, in jarr with kasra, and itself muḍāf" },
-        { "word": "اللَّهِ", "role": "muḍāf ilayhi, in jarr with kasra" }
+        {
+          "word": "هَذِهِ",
+          "role": "demonstrative, fixed, in the place of rafʿ: the subject (mubtadaʾ)"
+        },
+        {
+          "word": "مَدِينَةُ",
+          "role": "predicate (khabar), in rafʿ with ḍamma, and muḍāf"
+        },
+        {
+          "word": "رَسُولِ",
+          "role": "muḍāf ilayhi, in jarr with kasra, and itself muḍāf"
+        },
+        {
+          "word": "اللَّهِ",
+          "role": "muḍāf ilayhi, in jarr with kasra"
+        }
       ]
     }
   ],
@@ -98,22 +138,80 @@
     }
   ],
   "passages": [
-    { "book": "ajurrumiyya", "lesson": 35, "text": 2 },
-    { "book": "kafiya", "lesson": 97, "text": 0 },
-    { "book": "kafiya", "lesson": 98, "text": 0 },
-    { "book": "alfiyya", "lesson": 110, "text": 0 }
+    {
+      "book": "ajurrumiyya",
+      "lesson": 35,
+      "text": 2
+    },
+    {
+      "book": "kafiya",
+      "lesson": 97,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 98,
+      "text": 0
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 110,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "ajurrumiyya", "lesson": 35 },
-    { "book": "hidaya", "lesson": 24 },
-    { "book": "izhar", "lesson": 20 },
-    { "book": "qatr", "lesson": 37 },
-    { "book": "kafiya", "lesson": 97 },
-    { "book": "kafiya", "lesson": 98 },
-    { "book": "jami", "lesson": 107 },
-    { "book": "alfiyya", "lesson": 110 }
+    {
+      "book": "ajurrumiyya",
+      "lesson": 35
+    },
+    {
+      "book": "hidaya",
+      "lesson": 24
+    },
+    {
+      "book": "izhar",
+      "lesson": 20
+    },
+    {
+      "book": "qatr",
+      "lesson": 37
+    },
+    {
+      "book": "kafiya",
+      "lesson": 97
+    },
+    {
+      "book": "kafiya",
+      "lesson": 98
+    },
+    {
+      "book": "jami",
+      "lesson": 107
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 110
+    }
   ],
-  "quiz": ["ajurrumiyya-35-2", "ajurrumiyya-35-5", "hidaya-24-4", "kafiya-97-2", "hidaya-24-7"],
-  "related": ["jarr", "huruf-al-jarr", "tanwin", "marifa-nakira", "naat", "asma-khamsa"],
-  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+  "quiz": [
+    "ajurrumiyya-35-2",
+    "ajurrumiyya-35-5",
+    "hidaya-24-4",
+    "kafiya-97-2",
+    "hidaya-24-7"
+  ],
+  "related": [
+    "jarr",
+    "huruf-al-jarr",
+    "tanwin",
+    "marifa-nakira",
+    "naat",
+    "asma-khamsa"
+  ],
+  "books": [
+    "ajurrumiyya",
+    "qatr",
+    "kafiya",
+    "alfiyya"
+  ]
 }

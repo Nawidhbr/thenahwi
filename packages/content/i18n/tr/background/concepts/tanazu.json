@@ -3,16 +3,102 @@
   "alsoKnownAs": [
     "tenazu'",
     "tenazu",
+    "tenâzu",
+    "tenazü",
+    "tenazu fi'l-amel",
+    "amillerin çekişmesi",
     "iki amil",
-    "amillerin çekişmesi"
+    "tenazu babı",
+    "arapça tenazu"
   ],
-  "definition": "Her biri ona muhtaç olan, tek bir isimden önce gelen iki fiil (veya fiil gibi amel eden kelimeler): onda hangisi amel eder?",
+  "definition": "Bir isimden önce, onda amel edebilecek iki fiil: “beni dövdü, ben de Zeyd'i dövdüm”. İsmi yalnız biri alır.",
+  "facts": {
+    "english": "Karşılığı yok: bir isme ortak iki fiil",
+    "state": "Kazanan fiilin verdiği i'rab",
+    "asks": "İsimde hangi fiil amel eder?"
+  },
   "body": [
-    "‘Beni dövdü, ben de Zeyd'i dövdüm’ cümlesinde iki fiil de Zeyd'e uzanır. Basralılar ismi daha yakın olan ikinci amile verdi ve birincisine bir zamir aldırdı; Kufeliler onu daha önce gelen birinciye verdi. İkisi de amel edebilir; Elfiyye, Basralıların ikinciyi, başkalarının birinciyi tercih ettiğini nakleder; mesele, el-İnsaf'ta kaydedilen klasik ihtilaflardan biridir."
+    "ضَرَبَنِي وَضَرَبْتُ زَيْدًا (darabeni ve darabtü Zeyden), “beni dövdü, ben de Zeyd'i dövdüm”, sözünde birinci fiil Zeyd'e fail olarak, ikincisi mef'ul olarak muhtaçtır. Onun için “çekişirler”. Ama bir ismin bir anda yalnız bir i'rabı vardır; bu yüzden onda yalnız biri amel edebilir.",
+    "Basralılar ve Kufeliler, iki fiilden her birinin amel edebileceğinde birleşir. Hangisinin daha iyi olduğunda ayrılırlar. Basralılar ikincisini tercih eder; çünkü isme daha yakındır. Kufeliler birincisini tercih eder; çünkü daha önce gelmiştir. Hangisinin kazandığını son gösterir: örnekte Zeyden mansubdur, demek ki ikinci fiile aittir.",
+    "Öbür fiil ne alır? İsim ikincinin olursa birinci yalnız bir faile muhtaç olduğunda zamir alır; çünkü fiil hiçbir zaman failsiz olmaz: ضَرَبُونِي وَأَكْرَمَنِي الزَّيْدُونَ (darabuni ve ekrameni'z-Zeydune), “beni dövdüler ve Zeydler bana ikram etti”. Mef'ul ise düpedüz hazfedilir: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ (darabtü ve ekrameni Zeydün). İsim birincinin olursa ikinci, muhtaç olduğu şey için bir zamir alır: ضَرَبَنِي وَضَرَبْتُهُ زَيْدٌ (darabeni ve darabtühü Zeydün).",
+    "Kufe'nin iki nahivcisi kendi yolunda gitti. Kisai birinci fiilin failini hazfetti. Ferra, birincinin faile muhtaç olduğu yerde ikinci fiilin amel etmesine izin vermedi. “Sanmak” gibi, mef'ulleri düşürülemeyen fiillerde mef'ul tam olarak söylenir."
+  ],
+  "recognise": [
+    "Ardı ardına gelen ve ikisinden sonra tek bir isim bulunan iki fiil arayın.",
+    "Her fiil için o isme muhtaç olup olmadığını sorun. Yalnız biri muhtaçsa çekişme yoktur.",
+    "İsmin sonunu okuyun ve onu veren fiili bulun.",
+    "Öbür fiile bakın: darabuni'deki vav veya darabtühü'daki -hu gibi bir zamir, onun isimsiz kaldığını gösterir."
+  ],
+  "kinds": [
+    {
+      "name": "İkisi de fail ister",
+      "text": "“Zeyd beni dövdü ve bana ikram etti.”"
+    },
+    {
+      "name": "İkisi de mef'ul ister",
+      "text": "“Zeyd'i dövdüm ve ona ikram ettim.”"
+    },
+    {
+      "name": "Farklı şeyler isterler",
+      "text": "Biri fail, öbürü mef'ul ister; sıra iki türlü de olabilir."
+    }
   ],
   "examples": [
     {
-      "text": "Beni dövdü, ben de Zeyd'i dövdüm: Zeyden'de, Basra yoluyla, ikinci fiil amel eder."
+      "text": "Beni dövdü, ben de Zeyd'i dövdüm: ikinci fiil amel eder, Basra yolu.",
+      "source": "Katrü'n-neda",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; faili Zeyd'i kasteden müstetir “o” zamiridir; ya mef'ulüdür"
+        },
+        {
+          "role": "vav atf harfi; fiil-i mazi, sükun üzere mebni; te zamiri failidir"
+        },
+        {
+          "role": "ikinci fiilin mef'ulü, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "İki Zeyd beni dövdü ve bana ikram etti.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; elif failidir ve iki Zeyd'i kasteder; ya mef'ulüdür"
+        },
+        {
+          "role": "vav atf harfi; fiil-i mazi, fetha üzere mebni; ya mef'ulüdür"
+        },
+        {
+          "role": "ikinci fiilin failidir, elif ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Bana erimiş bakır getirin de üzerine dökeyim.",
+      "source": "Kehf 18/96",
+      "irab": [
+        {
+          "role": "emr, nunun hazfi üzere mebni; vav failidir, ya birinci mef'ulüdür; ikincisi hazfedilmiştir"
+        },
+        {
+          "role": "fiil-i muzari, emre cevap olarak sükun ile meczum; faili müstetir “ben” zamiridir"
+        },
+        {
+          "role": "cer harfi ve mahallen mecrur zamir; müteallakı üfriğ'dir"
+        },
+        {
+          "role": "üfriğ'in mef'ulü, fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tenazu'da iki amil bir isimden önce durur. İştigalde bir fiil bir isimden sonra durur ve onun zamirini tutar: زَيْدًا ضَرَبْتُهُ (Zeyden darabtühü), “Zeyd'i, onu dövdüm”."
+    },
+    {
+      "text": "قَامَ زَيْدٌ وَعَمْرٌو (kame Zeydün ve Amrun), “Zeyd ve Amr kalktı”, sözünde bir fiilin iki ismi vardır ve ikincisi birincisine uyar. Tenazu' bunun tersidir: iki fiil, bir isim."
     }
   ]
 }

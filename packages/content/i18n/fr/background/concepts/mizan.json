@@ -4,22 +4,113 @@
   "alsoKnownAs": [
     "mizan",
     "mîzân",
+    "al-mizan al-sarfi",
+    "mizan sarfi",
     "wazn",
+    "awzan",
     "schème",
-    "balance",
-    "fa'ala"
+    "schèmes arabes",
+    "balance morphologique",
+    "fa'ala",
+    "fa 'ayn lam"
   ],
-  "definition": "Le schème فَعَلَ, dont les lettres fâ', 'ayn et lâm représentent la première, la deuxième et la troisième lettre radicale de n'importe quel mot.",
+  "definition": "Les lettres fâ', 'ayn et lâm, mises pour les lettres radicales d'un mot afin d'en montrer la structure : nasara se pèse fa'ala, yansuru yaf'ulu.",
+  "facts": {
+    "english": "Schème, modèle",
+    "asks": "Quelles lettres sont radicales, lesquelles sont ajoutées ?",
+    "plural": "أَوْزَانٌ (awzân), de wazn, « poids »"
+  },
   "body": [
-    "Pour décrire la forme d'un mot, le sarf le pèse sur فعل. نَصَرَ est sur le schème فَعَلَ : son nûn est le fâ', son sâd le 'ayn, son râ' le lâm. يَنْصُرُ est sur le schème يَفْعُلُ, et نَاصِرٌ sur فَاعِلٌ.",
-    "Les lettres ajoutées à la racine apparaissent telles quelles dans le schème : أَكْرَمَ est أَفْعَلَ, et اِسْتَغْفَرَ est اِسْتَفْعَلَ. Ainsi la balance montre d'un coup d'œil quelles lettres appartiennent à la racine et lesquelles ont été ajoutées."
+    "Pour dire comment un mot est construit, le sarf le pèse sur فَعَلَ (fa'ala), « il a fait ». À la première lettre radicale répond le fâ', à la deuxième le 'ayn, à la troisième le lâm, et la balance reprend les voyelles du mot. نَصَرَ (nasara), « il a aidé », est fa'ala : son nûn est le fâ', son sâd le 'ayn, son râ' le lâm. C'est pourquoi les livres disent « le 'ayn du verbe » pour sa lettre radicale du milieu.",
+    "Une lettre ajoutée se tient sur la balance telle quelle. أَكْرَمَ (akrama), « il a honoré », est أَفْعَلَ (af'ala). ضَارِبٌ (dâribun), « celui qui frappe », est فَاعِلٌ (fâ'ilun). مَضْرُوبٌ (madrûbun), « celui qui est frappé », est مَفْعُولٌ (maf'ûlun). La mesure, appelée wazn, montre donc d'un coup d'œil quelles lettres sont de la racine et lesquelles ont été mises en plus.",
+    "La balance montre le schème et non le son que prend un mot donné. Quelques sortes de lettres demandent du soin pour cette raison ; la liste ci-dessous les donne. Les particules et les pronoms ne se pèsent pas du tout. Personne ne demande la racine de مِنْ (min), « de », ni de هُوَ (huwa), « il ».",
+    "Pourquoi ces trois lettres ? Marâh al-arwâh répond qu'elles viennent des trois régions de la parole : les lèvres, la gorge et le milieu de la bouche. D'autres ajoutent que « faire » est un sens commun à tous les verbes."
+  ],
+  "recognise": [
+    "Trouvez la racine. Ôtez ce qui tombe dans les mots apparentés : مَكْتُوبٌ (maktûbun), « écrit », à côté de كَتَبَ (kataba), « il a écrit », laisse k-t-b.",
+    "Écrivez fâ', 'ayn et lâm à la place des trois lettres radicales.",
+    "Mettez chaque lettre ajoutée à sa propre place, inchangée : ici le mîm et le wâw.",
+    "Donnez à chaque lettre la voyelle ou le sukûn qu'elle a dans le mot : maf'ûl."
+  ],
+  "kinds": [
+    {
+      "name": "Une lettre ajoutée",
+      "text": "S'écrit telle quelle."
+    },
+    {
+      "name": "Une quatrième ou une cinquième lettre radicale",
+      "text": "S'écrit comme un deuxième et un troisième lâm."
+    },
+    {
+      "name": "Une lettre répétée",
+      "text": "S'écrit comme la lettre qu'elle répète : le tâ' [ط] redoublé comme un 'ayn redoublé."
+    },
+    {
+      "name": "Un tâ' changé par son voisin",
+      "text": "Dans ifta'ala, le tâ' [ت] peut devenir un tâ' [ط] ou un dâl. Sur la balance, il reste un tâ' [ت]."
+    },
+    {
+      "name": "Une lettre tombée",
+      "text": "Elle tombe aussi de la balance : 'ida, « une promesse », de w-'-d, est 'ila."
+    },
+    {
+      "name": "Des lettres qui ont échangé leurs places",
+      "text": "La balance les suit : ayisa, « il a désespéré », de ya'isa, est 'afila."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Une mesure est la structure d'un seul mot : daraba est fa'ala, yadribu est yaf'ilu. Une classe (bâb) réunit deux mesures d'un même verbe, le passé et le présent : fa'ala yaf'ilu."
+    }
   ],
   "examples": [
     {
-      "text": "nasara est sur le schème fa'ala."
+      "text": "Il a aidé : sur le schème fa'ala.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "trois lettres, toutes de la racine : n le fâ', s le 'ayn, r le lâm ; chacune a une fatha"
+        },
+        {
+          "role": "sa mesure, avec les trois mêmes voyelles"
+        }
+      ]
     },
     {
-      "text": "istaghfara est sur le schème istaf'ala : l'alif, le sîn et le tâ' sont ajoutés."
+      "text": "Il a demandé pardon : sur le schème istaf'ala.",
+      "source": "al-Maqsûd",
+      "irab": [
+        {
+          "role": "racine gh-f-r ; la hamza, le sîn et le tâ' en tête sont ajoutés"
+        },
+        {
+          "role": "sa mesure : les trois lettres ajoutées telles quelles, puis fâ', 'ayn et lâm"
+        }
+      ]
+    },
+    {
+      "text": "En sa faveur ce qu'elle a acquis, et contre elle ce qu'elle a commis.",
+      "source": "al-Baqara 2:286",
+      "irab": [
+        {
+          "role": "une particule du jarr avec un pronom : ne se pèse pas"
+        },
+        {
+          "role": "« ce que », un nom fixe : ne se pèse pas"
+        },
+        {
+          "role": "racine k-s-b, mesure fa'alat ; le tâ' du féminin tel quel"
+        },
+        {
+          "role": "des particules et un pronom : ne se pèsent pas"
+        },
+        {
+          "role": "comme plus haut"
+        },
+        {
+          "role": "la même racine, mesure ifta'alat : une hamza en tête et un tâ' après le fâ' sont ajoutés"
+        }
+      ]
     }
   ]
 }

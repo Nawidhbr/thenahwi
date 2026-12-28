@@ -1,21 +1,122 @@
 {
   "name": "Fi'il naqish",
   "alsoKnownAs": [
-    "naqish",
-    "naqis",
+    "fi'il naqish",
+    "fiil naqish",
+    "fi'il naqis",
+    "naqish wawi",
+    "naqish ya'i",
+    "bina' naqish",
+    "bina' naqis wawi",
     "mu'tal lam",
-    "dzul-arba'ah"
+    "dzul-arba'ah",
+    "contoh fi'il naqish",
+    "rama yarmi"
   ],
-  "definition": "Fi'il yang lam fi'ilnya berupa wawu atau ya', seperti ghaza (gh-z-w) dan rama (r-m-y); disebut naqish, “kurang”, karena ia kehilangan harakat atau huruf terakhirnya dalam sebagian bentuk.",
+  "definition": "Fi'il yang huruf asli terakhirnya wawu atau ya', seperti rama, “dia telah melempar”, dari r-m-y. Dalam jazem huruf itu dibuang: lam yarmi.",
+  "facts": {
+    "english": "Tidak ada padanannya",
+    "opposite": "الصَّحِيحُ (ash-shahihu), fi'il shahih"
+  },
   "body": [
-    "Huruf 'illat di akhir berubah menjadi alif dalam fi'il madhi (ghaza, rama), tetap sebagai bunyi panjang dalam fi'il mudhari' (yaghzu, yarmi), dan dibuang dalam fi'il mudhari' yang majzum dan fi'il amar (lam yarmi [tanpa ya'], irmi). Fi'il mudhari' yang rafa' dhammahnya dikira-kirakan, tidak diucapkan, sehingga kitab-kitab juga berbicara tentang taqdir di sini. Dalam nahwu, kata naqish yang sama menamai sesuatu yang lain: kana dan saudara-saudaranya, fi'il-fi'il “naqish” yang memerlukan khabar."
+    "Huruf asli terakhir pada رَمَى (rama), “dia telah melempar”, adalah ya': r-m-y. Pada غَزَا (ghaza), “dia telah menyerbu”, ia wawu: gh-z-w. Keduanya berharakat sesudah fathah dan menjadi alif. Naqish adalah “kurang”: fi'il itu berkurang di akhirnya, karena huruf terakhirnya hilang dalam banyak bentuk. Dengan “aku” ia mempunyai empat huruf, رَمَيْتُ (ramaitu), “aku telah melempar”, maka kitab-kitab juga menyebutnya dzul-arba'ah, “yang berempat”.",
+    "Mudhari'nya menunjukkan apa yang sanggup dibawa huruf 'illat. Dalam rafa' dhammah terlalu berat baginya dan hanya dikira-kirakan: يَرْمِي (yarmi), يَغْزُو (yaghzu), يَخْشَى (yakhsya), “dia takut”. Dalam nashab fathah yang ringan diucapkan pada wawu dan ya', لَنْ يَرْمِيَ (lan yarmiya), “dia tidak akan melempar”. Alif sama sekali tidak menerima harakat, maka yakhsya tetap sebagaimana adanya. Dalam jazem huruf itu dibuang: لَمْ يَرْمِ (lam yarmi), “dia tidak melempar”.",
+    "Dalam madhi ia dibuang sebelum wawu jamaah, رَمَوْا (ramau), “mereka telah melempar”, dan sebelum ta' ta'nits, رَمَتْ (ramat), “dia (perempuan) telah melempar”. Tetapi sesudah kasrah, ya' tetap ada sebelum ta' itu: رَضِيَتْ (radhiyat), “dia (perempuan) telah rida”. Isim fa'ilnya kehilangan ya'-nya sebelum tanwin, رَامٍ (ramin), “yang melempar”, dan mendapatkannya kembali bersama alif lam, الرَّامِي (ar-rami)."
+  ],
+  "recognise": [
+    "Carilah madhi yang berakhir dengan a panjang atau -iya: rama, ghaza, radhiya, “dia telah rida”.",
+    "Tambahkan -tu, “aku”, pada fi'il tiga huruf: ramaitu menampakkan ya', ghazautu menampakkan wawu.",
+    "Carilah mudhari' yang berakhir dengan i, u, atau a panjang, tanpa huruf lain sesudahnya.",
+    "Sesudah lam dan dalam fi'il amar huruf terakhirnya hilang, dan hanya harakat pendeknya yang tersisa: lam yarmi, اُدْعُ (ud'u), “panggillah!”."
+  ],
+  "kinds": [
+    {
+      "name": "Mudhari' dengan u panjang",
+      "text": "Akarnya mengandung wawu. Nashab: lan yaghzuwa. Jazem: lam yaghzu [tanpa wawu]."
+    },
+    {
+      "name": "Mudhari' dengan i panjang",
+      "text": "Akarnya mengandung ya'. Nashab: lan yarmiya. Jazem: lam yarmi [tanpa ya']."
+    },
+    {
+      "name": "Mudhari' dengan a panjang",
+      "text": "Madhinya kebanyakan berharakat kasrah sebelum ya'-nya. Rafa' dan nashabnya berbunyi sama, yardha. Jazem: lam yardha [tanpa alif]."
+    }
   ],
   "examples": [
     {
-      "text": "rama, yarmi: dari r-m-y."
+      "text": "rama yarmi, “melempar”, dari r-m-y.",
+      "source": "al-'Izzi",
+      "irab": [
+        {
+          "role": "fi'il madhi, dari ramaya, mengikuti wazan fa'ala: ya' berharakat sesudah fathah dan menjadi alif"
+        },
+        {
+          "role": "fi'il mudhari' marfu', dari yarmiyu, mengikuti wazan yaf'ilu: dhammahnya dikira-kirakan pada ya'"
+        }
+      ]
     },
     {
-      "text": "ghaza, yaghzu: dari gh-z-w."
+      "text": "ghaza yaghzu, “menyerbu”, dari gh-z-w.",
+      "source": "al-Maqshud",
+      "irab": [
+        {
+          "role": "fi'il madhi, dari ghazawa, mengikuti wazan fa'ala: wawu menjadi alif"
+        },
+        {
+          "role": "fi'il mudhari' marfu', dari yaghzuwu, mengikuti wazan yaf'ulu: dhammahnya dikira-kirakan pada wawu"
+        }
+      ]
+    },
+    {
+      "text": "Kami tidak akan menyeru tuhan selain Dia.",
+      "source": "al-Kahf 18:14",
+      "irab": [
+        {
+          "role": "menafikan waktu yang akan datang dan menashabkan fi'il"
+        },
+        {
+          "role": "fi'il mudhari', manshub, fathahnya diucapkan pada wawu; akar d-'-w; fa'ilnya dhamir mustatir: “kami”"
+        },
+        {
+          "role": "huruf jar dan isimnya, majrur dengan kasrah; ha' adalah mudhaf ilaih, pada tempat jar"
+        },
+        {
+          "role": "maf'ul bih, manshub dengan fathah"
+        }
+      ]
+    },
+    {
+      "text": "Dan janganlah engkau menyeru tuhan lain di samping Allah.",
+      "source": "al-Qashash 28:88",
+      "irab": [
+        {
+          "role": "wawu 'athaf; la nahi, yang menjazemkan fi'il"
+        },
+        {
+          "role": "fi'il mudhari', majzum, tandanya dibuangnya wawu; akar d-'-w; fa'ilnya dhamir mustatir: “engkau”"
+        },
+        {
+          "role": "zharaf, manshub dengan fathah; ia mudhaf"
+        },
+        {
+          "role": "mudhaf ilaih, majrur dengan kasrah"
+        },
+        {
+          "role": "maf'ul bih, manshub dengan fathah"
+        },
+        {
+          "role": "na'atnya, manshub dengan fathah; ghairu munsharif, maka tanpa tanwin"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dalam nahwu kata naqish yang sama menamai kana dan saudara-saudaranya: semuanya “kurang” karena memerlukan khabar, seperti dalam كَانَ زَيْدٌ قَائِمًا (kana Zaidun qa'iman), “Zaid dahulu berdiri”. Dalam sharaf yang kurang adalah hurufnya, seperti dalam rama. Kana sendiri di sana adalah fi'il ajwaf, dari k-w-n."
+    },
+    {
+      "text": "Manqush dalam nahwu adalah isim yang berakhir dengan i panjang, seperti الْقَاضِي (al-qadhi), “hakim itu”. Asy-Syafiyah memakai kata itu untuk setiap akar yang huruf akhirnya huruf 'illat, termasuk fi'il rama."
     }
   ]
 }

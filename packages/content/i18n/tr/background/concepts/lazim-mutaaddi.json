@@ -3,23 +3,111 @@
   "alsoKnownAs": [
     "lazım",
     "müteaddi",
+    "lâzım fiil",
+    "müteaddî fiil",
+    "lazım ve müteaddi fiiller",
+    "geçişli fiil arapça",
+    "geçişsiz fiil arapça",
     "ta'diye",
-    "mef'ul almayan",
-    "mef'ul alan"
+    "tadiye",
+    "mef'ul alan fiil"
   ],
-  "definition": "Bir fiil, ma'nası failde kalıp mef'ulün bih almadığında lazım, bir mef'ule geçtiğinde müteaddidir.",
+  "definition": "Lazım fiil failinde kalır: “oturdu”. Müteaddi fiil bir mef'ule geçer: “Zeyd'i dövdü”.",
+  "facts": {
+    "english": "Geçişsiz ve geçişli fiil",
+    "state": "Müteaddinin mef'ulü: nasb",
+    "asks": "İşin, üzerine düşeceği biri gerekir mi?"
+  },
   "body": [
-    "Kerume, ‘şerefli olmak’, lazımdır; darabe, ‘dövmek’, müteaddidir. Lazım bir fiil, sarf kitaplarının saydığı üç yolla müteaddi yapılabilir: ef'ale vezniyle (kerume, ekrame, ‘ikram etmek’), fe''ale vezniyle veya bir cerr harfiyle (zehebe bihi, ‘onu götürdü’). Mutavaat vezinleri ters yöne gider ve müteaddi bir fiili lazım yapar."
+    "قَعَدَ زَيْدٌ (ka'ade Zeydün), “Zeyd oturdu”, yalnız failiyle anlaşılır. ضَرَبَ (darabe), “dövdü”, ise anlaşılmaz: insan kimin dövüldüğünü duymayı bekler. Birinci fiil lazımdır, yani “ayrılmayan”dır; çünkü ma'nası failde kalır. İkincisi müteaddidir, yani “öteye geçen”dir; çünkü mansub yaptığı bir mef'ulün bihe geçer.",
+    "Bazı fiiller ancak lazım olabilir. Fe'ule vezni, حَسُنَ (hasüne), “iyi veya güzel olmak”, gibi tabiatları bildirir ve bir tabiat başkasına geçmez. Temizlik ve kirlilik fiilleri, hasta veya sevinçli olmak gibi gelip geçen bir durumun fiilleri ve infe'ale vezni de her zaman lazımdır.",
+    "Lazım bir fiil müteaddi yapılabilir. İki yol şeklini değiştirir: ef'ale vezni, celese, “oturdu”, fiilinden أَجْلَسْتُهُ (eclestühü), “onu oturttum”; ve orta harfin (aynın) şeddelenmesi, feriha, “sevindi”, fiilinden فَرَّحْتُ زَيْدًا (ferrahtü Zeyden), “Zeyd'i sevindirdim”. Üçüncüsü bir cer harfidir ve her fiile yarar: ذَهَبْتُ بِزَيْدٍ (zehebtü bi-Zeydin), “Zeyd'i götürdüm”.",
+    "Bu fark meçhul için önemlidir. Lazım bir fiilin, failin yerini alabilecek bir mef'ulü yoktur; bu yüzden kendi başına ne meçhulü ne de ism-i mef'ulü olur."
+  ],
+  "recognise": [
+    "İşin, üzerine düşeceği birine veya bir şeye muhtaç olup olmadığını sorun. Dövmek dövülen birini ister; oturmak istemez.",
+    "Fiile -hu, “onu”, bitiştirmeyi deneyin: عَمِلْتُهُ (amiltühü), “onu yaptım”. Bu doğruysa ve -hu işin kendisini kastetmiyorsa fiil müteaddidir.",
+    "Vezne bakın: fe'ule ve infe'ale mef'ul almaz.",
+    "Merra'nın bi- ile yaptığı gibi, fiil ismine yalnız bir harf aracılığıyla ulaşıyorsa lazımdır."
+  ],
+  "kinds": [
+    {
+      "name": "Lazım",
+      "text": "Mef'ulün bih yoktur: “Zeyd güzel oldu”."
+    },
+    {
+      "name": "Bir mef'ulle",
+      "text": "Yaygın olan çeşit."
+    },
+    {
+      "name": "İki mef'ulle",
+      "text": "İki farklı şey; biri anılmayabilir: “Zeyd'e bir dirhem verdim”."
+    },
+    {
+      "name": "Ef'al-i kulub",
+      "text": "“Bilmek” ve “sanmak”: ikinci mef'ul birincisi hakkında söylenir ve hiçbiri tek başına anılmadan bırakılamaz."
+    },
+    {
+      "name": "Üç mef'ulle",
+      "text": "“Bildirmek” ma'nasında yedi fiil, e'leme gibi."
+    }
   ],
   "examples": [
     {
-      "text": "kerume, ‘şerefli oldu’: lazım."
+      "text": "Şerefli oldu: lazım.",
+      "source": "Şafiye",
+      "irab": [
+        {
+          "role": "kök k-r-m, vezin fe'ule, tabiatların vezni: mef'ul almaz"
+        }
+      ]
     },
     {
-      "text": "ekrame, ‘ikram etti’: ef'ale vezniyle müteaddi yapılmış."
+      "text": "İkram etti: aynı kök, şimdi müteaddi.",
+      "source": "Binau'l-ef'al",
+      "irab": [
+        {
+          "role": "kök k-r-m, vezin ef'ale: zaid hemze fiili bir mef'ule geçirir"
+        }
+      ]
     },
     {
-      "text": "darabe, ‘dövdü’: müteaddi."
+      "text": "Zeyd Amr'ı dövdü.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "fiil-i mazi, bir mef'ule müteaddi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Biz sana Kevser'i verdik.",
+      "source": "Kevser 108/1",
+      "irab": [
+        {
+          "role": "inne ve ismi olan -na zamiri, mahallen mansub"
+        },
+        {
+          "role": "fiil-i mazi, iki mef'ule müteaddi, sükun üzere mebni; -na failidir, kef birinci mef'ulüdür; cümle inne'nin haberidir"
+        },
+        {
+          "role": "ikinci mef'ul, fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "İkisi ters yönlere gider. Ta'diye fiile bir mef'ul verir: celese, “oturdu”, eclese, “oturttu”. Mutavaat ise bir mef'ulü alır: كَسَرَ (kesera), “onu kırdı”, انْكَسَرَ (inkesera), “kırıldı”."
+    },
+    {
+      "text": "مَرَرْتُ بِزَيْدٍ (merartü bi-Zeydin), “Zeyd'e uğradım”, sözünde Zeyd başka dillerde mef'ul gibi görünebilir. Arapçada fiil lazımdır ve Zeyd harf ile mecrurdur."
     }
   ]
 }

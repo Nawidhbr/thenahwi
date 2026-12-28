@@ -3,19 +3,94 @@
   "transliteration": "al-harf",
   "alsoKnownAs": [
     "harf",
-    "particule"
+    "al-harf",
+    "huruf",
+    "hurûf",
+    "particule",
+    "particule en arabe",
+    "particules arabes",
+    "préposition",
+    "conjonction",
+    "harf al-ma'na"
   ],
-  "definition": "Un mot dont le sens n'apparaît qu'avec un autre mot ; ce n'est ni un nom ni un verbe.",
+  "definition": "Un mot dont le sens n'apparaît qu'avec un autre mot, comme fî, « dans », ou lam, « ne pas ». Ce n'est ni un nom ni un verbe.",
+  "facts": {
+    "english": "Mot invariable : préposition, conjonction …",
+    "state": "Aucun : sa finale est fixe",
+    "asks": "« Dans » quoi ? « Ne pas » quoi ?",
+    "plural": "حُرُوفٌ (hurûf)"
+  },
   "body": [
-    "فِي (« dans »), مِنْ (« de »), لَمْ (« n'a pas ») et هَلْ (« est-ce que ? ») sont des particules. فِي seul dit peu de chose ; فِي البَيْتِ (« dans la maison ») est clair.",
-    "Al-Âjurrûmiyya définit la particule par ce qui lui manque : elle ne prend aucun des signes du nom ni du verbe. Beaucoup de particules régissent : elles mettent un nom au khafd, ou un verbe au nasb ou au jazm."
+    "مِنْ (min), « de », veut dire que quelque chose commence quelque part. Mais où ? Seul le mot suivant le dit : سِرْتُ مِنَ الْبَصْرَةِ إِلَى الْكُوفَةِ (sirtu mina al-Basrati ilâ al-Kûfati), « j'ai voyagé de Bassora à Koufa ». Les livres disent donc qu'une particule montre un sens non pas en elle-même, mais dans un autre mot.",
+    "Le nom harf signifie « bord ». La particule se tient au bord du discours : elle n'est jamais l'un des deux côtés d'une phrase. On ne la dit de rien, et l'on ne dit rien d'elle. Elle est au service des autres. Elle relie deux noms, comme dans زَيْدٌ فِي الدَّارِ (Zaydun fî al-dâri), « Zayd est dans la maison », un verbe et un nom, ou deux phrases entières, comme le fait « si ».",
+    "Elle n'a pas de signe à elle. Son signe est qu'aucun signe du nom et aucun signe du verbe ne lui convient. Les maîtres la comparent à la lettre hâ' [ح], que l'on reconnaît entre le jîm et le khâ' à ce qu'elle n'a pas de point.",
+    "Beaucoup de particules régissent : fî met un nom au jarr, inna en met un au nasb, lam met un verbe au jazm. D'autres, comme hal, « est-ce que ? », et qad, ne changent aucune finale. Aucune particule n'est jamais régie elle-même, et toutes ont une finale fixe. Attention au nom : harf est aussi une lettre de l'alphabet. C'est pourquoi al-Âjurrûmiyya parle de « la particule (harf) venue pour un sens »."
+  ],
+  "recognise": [
+    "Essayez les signes du nom. Elle ne prend ni al- ni tanwîn.",
+    "Essayez les signes du verbe. Elle ne prend ni qad, ni lam, ni tâ'.",
+    "Demandez si elle peut être l'un des côtés d'une phrase. Si l'on ne peut rien dire d'elle et qu'on ne peut la dire de rien, c'est une particule.",
+    "Vérifiez qu'elle a un sens une fois que le mot suivant est là. Le z de Zayd n'en a jamais : c'est une lettre."
+  ],
+  "kinds": [
+    {
+      "name": "Devant les noms seulement",
+      "text": "Comme les particules du jarr : « dans la maison »."
+    },
+    {
+      "name": "Devant les verbes seulement",
+      "text": "Comme lam, qad, sa- et sawfa : « il n'a pas frappé »."
+    },
+    {
+      "name": "Devant les deux",
+      "text": "Comme hal : « Zayd a-t-il frappé ? », « Zayd est-il debout ? ». Elle ne régit ni l'un ni l'autre."
+    }
   ],
   "examples": [
     {
-      "text": "fî l-bayti, « dans la maison » : fî met al-bayt au khafd."
+      "text": "Dans la maison.",
+      "irab": [
+        {
+          "role": "particule du jarr, à finale fixe"
+        },
+        {
+          "role": "un nom, mis au jarr par fî, avec la kasra"
+        }
+      ]
     },
     {
-      "text": "lam yadhhab, « il n'est pas parti » : lam met le verbe au jazm."
+      "text": "Il n'est pas parti.",
+      "irab": [
+        {
+          "role": "particule de négation ; elle met le mudâri' au jazm"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn ; son agent est caché : « il »"
+        }
+      ]
+    },
+    {
+      "text": "Et sur leurs yeux est un voile.",
+      "source": "al-Baqara 2:7",
+      "irab": [
+        {
+          "role": "deux particules : le wâw, « et », qui coordonne, et 'alâ, « sur », particule du jarr"
+        },
+        {
+          "role": "un nom au jarr par la kasra ; -him est son mudâf ilayhi, en position de jarr. Avec 'alâ, il est le prédicat (khabar), placé en premier"
+        },
+        {
+          "role": "sujet (mubtada'), placé après son prédicat (khabar), au raf' par la damma"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "الِابْتِدَاءُ (al-ibtidâ'), « le commencement », est un nom : on peut dire de lui qu'il est difficile. مِنْ (min), « de, à partir de », a au fond le même sens, mais on ne peut rien dire de lui."
+    },
+    {
+      "text": "لَيْسَ (laysa) et مَا (mâ) disent tous deux « n'est pas ». Laysa prend le tâ' de l'agent, لَسْتُ (lastu), « je ne suis pas » ; c'est donc un verbe. Mâ ne prend aucun signe ; c'est donc une particule."
     }
   ]
 }

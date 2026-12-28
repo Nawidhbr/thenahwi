@@ -1,0 +1,103 @@
+{
+  "name": "Le raf' (l'état en -u)",
+  "transliteration": "al-raf'",
+  "alsoKnownAs": [
+    "raf",
+    "raf'",
+    "rafa",
+    "marfu",
+    "marfu'",
+    "marfû'",
+    "nominatif",
+    "nominatif arabe",
+    "indicatif",
+    "cas sujet",
+    "damma"
+  ],
+  "definition": "Le cas de l'agent et du sujet, et le mode du verbe au présent ordinaire. Son signe de base est -u : qâma Zaydun, « Zayd s'est levé ».",
+  "facts": {
+    "english": "Nominatif (nom), indicatif (verbe)",
+    "state": "Des noms et des verbes au présent",
+    "asks": "Qui l'a fait ? De quoi parle-t-on ?"
+  },
+  "body": [
+    "Dans قَامَ زَيْدٌ (qâma Zaydun), « Zayd s'est levé », le nom finit en -un. Cette finale montre que Zayd est celui qui s'est levé. L'état qu'elle marque s'appelle le raf', et un mot dans cet état est marfû'. Les verbes ont eux aussi le raf' : dans يَقُومُ زَيْدٌ (yaqûmu Zaydun), « Zayd se lève », les deux mots sont marfû'.",
+    "Un nom est au raf' à cause de son rôle dans la phrase. Al-Âjurrûmiyya compte sept rôles de ce genre : l'agent (fâ'il), l'objet dont l'agent n'est pas nommé, le sujet (mubtada'), son prédicat (khabar), le nom de kâna, le prédicat de inna, et tout ce qui suit un nom au raf', comme son épithète. Ibn al-Hâjib les résume : le raf' est la marque du fait d'être agent. Les autres ressemblent à l'agent et prennent sa marque.",
+    "Un verbe au présent (mudâri') est au raf' tant qu'aucun mot placé avant lui ne lui donne le nasb ou le jazm. Qu'est-ce qui lui donne alors le raf' ? Les Koufiens disent : simplement cette absence. Les Basriens disent : il se tient là où un nom pourrait se tenir. La plupart des livres plus tardifs suivent ici les Koufiens.",
+    "Le raf' est le nom de l'état, non de la voyelle. Dans الزَّيْدَانِ (al-Zaydâni), « les deux Zayd », il n'y a pas de -u à la fin, et le mot est pourtant marfû' : dans certaines sortes de mots, une lettre tient lieu de la damma."
+  ],
+  "recognise": [
+    "Demandez d'abord de quelle sorte de mot il s'agit, car le signe en dépend.",
+    "Un singulier, un pluriel brisé ou un pluriel féminin en -ât : cherchez -u ou -un.",
+    "Le duel finit en -âni, le pluriel masculin sain en -ûna, et l'un des cinq noms a un û long, comme dans abûka, « ton père ».",
+    "Un verbe au présent : -u à la fin, ou un nûn qui est encore à sa place, comme dans تَضْرِبِينَ (tadribîna), « tu frappes » (à une femme).",
+    "Nommez ensuite le rôle : agent, sujet, prédicat. Le rôle est la raison ; la finale ne fait que le montrer."
+  ],
+  "kinds": [
+    {
+      "name": "La damma",
+      "text": "Le signe de base : au singulier, au pluriel brisé, au pluriel féminin sain, et dans un verbe au présent à la fin duquel rien n'est attaché."
+    },
+    {
+      "name": "Le wâw",
+      "text": "Au pluriel masculin sain et dans les cinq noms : « ton frère s'est levé »."
+    },
+    {
+      "name": "L'alif",
+      "text": "Au duel des noms seulement : « les deux Zayd se sont levés ». Dans un verbe comme yadribâni, l'alif est un pronom, l'agent."
+    },
+    {
+      "name": "Le nûn",
+      "text": "Dans les cinq verbes : le nûn qui reste à la fin. « Tous deux frappent. »"
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zayd se lève.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "mudâri' au raf' par la damma : aucun mot du nasb ou du jazm n'est avant lui"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Les deux Zayd sont debout.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par l'alif, comme duel"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par l'alif"
+        }
+      ]
+    },
+    {
+      "text": "Et ton Seigneur est puissant.",
+      "source": "al-Furqân 25:54",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; kâna, verbe au passé fixé sur la fatha, qui met son nom au raf' et son prédicat au nasb"
+        },
+        {
+          "role": "le nom de kâna, au raf' par la damma ; il est mudâf, et le kâf est en position de jarr"
+        },
+        {
+          "role": "le prédicat de kâna, au nasb par la fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "C'est le rôle qui les distingue. Dans ضَرَبَ زَيْدٌ عَمْرًا (daraba Zaydun 'Amran), « Zayd a frappé 'Amr », l'agent est au raf' et le complément d'objet au nasb. Dans ضَرَبَ زَيْدًا عَمْرٌو (daraba Zaydan 'Amrun), l'ordre est le même, mais cette fois c'est 'Amr qui a frappé."
+    },
+    {
+      "text": "Le -u d'un mot à finale fixe n'est pas un raf'. حَيْثُ (haythu), « là où », finit en -u partout : il est « fixé sur le damm ». On ne parle de raf' que pour une finale qu'un régissant a amenée."
+    }
+  ]
+}

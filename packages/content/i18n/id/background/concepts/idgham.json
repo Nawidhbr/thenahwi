@@ -2,21 +2,93 @@
   "name": "Idgham",
   "alsoKnownAs": [
     "idgham",
+    "idghom",
+    "idgham shorof",
+    "idgham dalam ilmu sharaf",
+    "idgham wajib",
+    "idgham jaiz",
+    "idgham mumtani'",
+    "mudgham dan mudgham fih",
     "tasydid",
-    "mudha'af",
-    "peleburan huruf"
+    "contoh idgham"
   ],
-  "definition": "Menggabungkan dua huruf sejenis menjadi satu huruf bertasydid, yang pertama mati dan yang kedua berharakat; dalam sharaf terutama fi'il mudha'af, yang 'ain fi'il dan lam fi'ilnya sama.",
+  "definition": "Mengucapkan dua huruf sejenis sebagai satu huruf bertasydid, yang pertama mati dan yang kedua berharakat: madada menjadi madda, “dia telah memanjangkan”.",
+  "facts": {
+    "english": "Tidak ada padanannya; peleburan dua huruf",
+    "opposite": "الْإِظْهَارُ (al-izhharu), memisahkan"
+  },
   "body": [
-    "Dalam fi'il mudha'af, bentuk asal madada menjadi madda: dal pertama kehilangan harakatnya dan dileburkan ke dalam dal kedua. Ketika huruf kedua harus mati, seperti dalam fi'il mudhari' yang majzum dan fi'il amar, idgham itu dapat dibuka kembali (lam yamdud) atau dipertahankan dengan harakat bantuan (lam yamudda), dan kitab-kitab menjelaskan kedua pemakaian itu.",
-    "Kaidah-kaidah idgham termasuk dalam sharaf dan dalam bacaan Al-Qur'an (tajwid), tempat huruf-huruf yang berdekatan makhrajnya juga dileburkan; asy-Syafiyah diakhiri dengan bab panjang tentangnya."
+    "Mengidghamkan adalah mengucapkan dua huruf dengan satu gerakan lidah. Huruf pertama dimatikan dan dileburkan ke dalam yang kedua: مَدَدَ (madada) menjadi مَدَّ (madda), “dia telah memanjangkan”. Dalam tulisan tinggal satu huruf, dengan tasydid, tetapi ia dihitung dua. Yang pertama disebut mudgham, “yang dimasukkan”, yang kedua mudgham fih, “yang dimasuki”.",
+    "Satu pertanyaan menyelesaikan kebanyakan masalah: apakah huruf kedua berharakat? Jika ya, idgham itu wajib: madda, يَمُدُّ (yamuddu), “dia memanjangkan”. Jika akhiran seperti -tu atau -na membuatnya tetap mati, idgham itu mumtani': مَدَدْتُ (madadtu), “aku telah memanjangkan”. Jika ia mati hanya karena jazem atau karena amar, Anda boleh memilih: لَمْ يَمُدَّ (lam yamudda) atau لَمْ يَمْدُدْ (lam yamdud), “dia tidak memanjangkan”.",
+    "Jika Anda mengidghamkan dalam jazem, huruf terakhirnya memerlukan harakat. Fathah adalah yang paling ringan, kasrah adalah harakat yang biasa bagi huruf mati, dan dhammah boleh jika ada dhammah sebelumnya, seperti dalam lam yamuddu. Memisahkan adalah bahasa Hijaz, mengidghamkan bahasa Tamim, dan Al-Qur'an memuat keduanya.",
+    "Dua huruf yang diucapkan di tempat yang berdekatan dalam mulut pun dapat diidghamkan, sesudah yang satu diubah menjadi yang lain: ادَّكَرَ (iddakara), “dia telah teringat”, dari dz-k-r. Dan beberapa kata tetap terpisah karena suatu alasan. قَرْدَدٌ (qardadun), “tanah tinggi yang keras”, dibentuk agar sesuai dengan wazan empat huruf, dan idgham akan merusak kesesuaian itu."
+  ],
+  "recognise": [
+    "Tasydid menunjukkan dua huruf, yang pertama tanpa harakat.",
+    "Bukalah kembali untuk menemukan wazannya: madda adalah madada, maka ia fa'ala.",
+    "Pada fi'il mudha'af lihatlah huruf terakhirnya. Jika berharakat ia diidghamkan; sebelum -tu, -na, dan -na [dengan alif] tidak.",
+    "Sesudah lam dan dalam fi'il amar, kedua bentuk itu mungkin ada: mudda dan umdud, “panjangkanlah!”, adalah perintah yang sama."
+  ],
+  "kinds": [
+    {
+      "name": "Idgham wajib",
+      "text": "Kedua huruf berharakat, atau hanya yang kedua yang berharakat."
+    },
+    {
+      "name": "Idgham jaiz (boleh)",
+      "text": "Huruf kedua mati untuk sementara, karena jazem atau amar."
+    },
+    {
+      "name": "Idgham mumtani' (tidak mungkin)",
+      "text": "Huruf kedua di sana selalu mati, sebelum akhiran yang diawali konsonan."
+    }
   ],
   "examples": [
     {
-      "text": "madda, yamuddu: dari m-d-d, kedua dal dileburkan."
+      "text": "madda yamuddu, “memanjangkan”, dari m-d-d: kedua dal diidghamkan.",
+      "source": "Bina' al-Af'al",
+      "irab": [
+        {
+          "role": "fi'il madhi, dari madada: dal pertama kehilangan harakatnya dan dileburkan ke dalam yang kedua"
+        },
+        {
+          "role": "fi'il mudhari', dari yamdudu: dhammah dal pertama berpindah ke belakang kepada mim yang mati, lalu keduanya diidghamkan"
+        }
+      ]
     },
     {
-      "text": "Bentuk asal madada menjadi madda."
+      "text": "radada menjadi radda, “dia telah mengembalikan”.",
+      "source": "al-'Izzi"
+    },
+    {
+      "text": "Dan siapa di antara kalian yang murtad dari agamanya: dipisahkan.",
+      "source": "al-Baqarah 2:217",
+      "irab": [
+        {
+          "role": "wawu 'athaf; man, “siapa yang”, menjazemkan fi'il; mubtada', pada tempat rafa'"
+        },
+        {
+          "role": "fi'il mudhari' dari ifta'ala, majzum dengan sukun, akar r-d-d: dal kedua mati dan keduanya tetap terpisah; fa'ilnya dhamir mustatir: “dia”"
+        },
+        {
+          "role": "huruf jar dan dhamirnya, pada tempat jar"
+        },
+        {
+          "role": "huruf jar dan isimnya, majrur dengan kasrah; ha' adalah mudhaf ilaih, pada tempat jar"
+        }
+      ]
+    },
+    {
+      "text": "Siapa di antara kalian yang murtad dari agamanya: fi'il yang sama, majzum, diidghamkan, dengan fathah.",
+      "source": "al-Ma'idah 5:54"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Mudha'af adalah fi'il dengan dua huruf asli yang sama. Idgham adalah apa yang dilakukan terhadap keduanya. Ia juga terjadi pada akar yang tidak mempunyai huruf yang sama, seperti dalam iddakara, dan fi'il mudha'af dapat tanpa idgham, seperti dalam madadtu."
+    },
+    {
+      "text": "Ibdal mengubah sebuah huruf, idgham meleburkan satu huruf ke dalam huruf berikutnya. Dalam اتَّعَدَ (itta'ada), “dia telah menerima janji”, dari w-'-d, keduanya terjadi: wawu lebih dahulu menjadi ta', lalu ia diidghamkan ke dalam ta' wazannya."
     }
   ]
 }

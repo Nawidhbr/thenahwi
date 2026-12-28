@@ -2,22 +2,98 @@
   "name": "Takdir",
   "alsoKnownAs": [
     "takdir",
+    "takdir nedir",
     "mukadder",
     "mukaddere",
+    "takdiren",
     "takdiri i'rab",
-    "takdiren"
+    "takdiruhu",
+    "takdirühü",
+    "takdir etmek",
+    "lafzen ve takdiren"
   ],
-  "definition": "Telaffuz edilmeyen ama i'rabı açıklamak için gereken bir kelimeyi, harekeyi veya amili var saymak: elifle biten bir kelimede ‘takdir edilen’ hareke, bir fiilin gizli faili, bir zarfın amili.",
+  "definition": "Söylenmeyen ama gereken şeyi var saymak: el-feta'nın taşıyamadığı hareke, idrib'deki (“vur!”) “sen” veya hazfedilmiş bir kelime.",
+  "facts": {
+    "english": "Karşılığı yok (düşmüş öğeyi tamamlama)",
+    "asks": "Burada kastedilen ama söylenmeyen nedir?",
+    "opposite": "lafız, söylenen şey"
+  },
   "body": [
-    "Takdir iki seviyede işler. Kelimenin sonunda takdiri i'rabı verir: ca'e'l-feta'da zamme sondaki elifte telaffuz edilemez ve mukaddere olduğu söylenir. Cümlede anlaşılanı tamamlar: Zeydün fi'd-dari'de fi'd-dari, ‘bulunan’ gibi söylenmeyen bir kelimeye bağlıdır (kainün veya istakarra); açıkça zikredilmeyince bir fiilin faili de gizli bir zamirdir.",
-    "Şerhler onunla doludur (‘takdiri şudur…’, ‘… takdiriyle’); onun aşırı kullanımı da İbn Mada''ın nahivcilere yönelttiği suçlamalardan biriydi."
+    "Takdir, nahivcinin, cümlenin söylemeden içinde taşıdığı şeyi adlandırma yoludur. Kelimenin sonunda başlar. جَاءَ الْفَتَى (ca'e'l-feta), “genç geldi”, cümlesinde fail zamme ile bitmelidir, ama elif onu taşıyamaz. Öyleyse zamme takdirendir: var sayılır (mukadder).",
+    "Cümlede devam eder. Fiile bir fail gerekir; idrib, “vur!”, derken hiçbiri işitilmez, bu yüzden “sen” takdir edilir. زَيْدٌ فِي الدَّارِ (Zeydün fi'd-dari), “Zeyd evdedir”, cümlesinde şibh-i cümle bir şeye bağlı olmalıdır. Nahivcilerin çoğu, yani Basralılar, bir fiil takdir eder: istakarra, “yerleşti”. Kufeliler bir ism-i fail takdir eder: “yerleşmiş”.",
+    "Bir kelime ancak onu gösteren bir şey varsa hazfedilebilir: başka bir kelime veya içinde bulunulan durum. Gelen birine خَيْرَ مَقْدَمٍ (hayra makdemin), “gelişlerin en hayırlısı”, dersiniz. İsim mansubdur, ama ortada amil görünmez; hangisinin kastedildiğini durum gösterir: “geldin”.",
+    "Şerhlerde bu söz “aslı şudur” demektir. Şarih bir ibareyi nakleder, takdiruhu der ve onu tam olarak verir. Tam şekil, sonu veya ma'nayı açıklar. Cümleyi söylemenin daha iyi bir yolu değildir."
+  ],
+  "recognise": [
+    "Kuralın istediği bir şey eksiktir: bir fail, bir amil, bir hareke, şibh-i cümlenin bağlanacağı bir şey.",
+    "Dinleyenin kendisine söylenmeden ne anladığını sorun. Takdir edilen odur.",
+    "Bir şerhte takdiruhu, mukadder veya ey (“yani”) sözlerini, aynı ibarenin daha uzun bir şeklinin önünde arayın."
+  ],
+  "kinds": [
+    {
+      "name": "Hareke",
+      "text": "Onu taşıyamayan veya ağır bulan bir son harfin üzerinde: “genç geldi”."
+    },
+    {
+      "name": "Zamir",
+      "text": "Fiilin müstetir faili: “vur!” sözünde “sen” vardır."
+    },
+    {
+      "name": "Harf",
+      "text": "Söylenmeyen bir en, ta'lil lamından (li-, “-mek için”) sonra fiili nasb eder: “Zeyd gitmek için kalktı”."
+    },
+    {
+      "name": "Şibh-i cümlenin müteallakı",
+      "text": "Haber olan bir şibh-i cümle için “yerleşti”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Hazf düşürmektir: konuşan bir kelimeyi söylemez. Takdir ona cevaptır: nahivci bunun hangi kelime olduğunu söyler. “Şehre sor” sözünde hazf, eksik olan “halk” kelimesidir; takdir onu yerine koymaktır."
+    },
+    {
+      "text": "Takdir, kelimenin üzerinde olması gereken bir harekeyi tamamlar. Mahal hiçbir şey tamamlamaz: yalnız bu yerde başka bir kelimenin hangi i'rabı alacağını söyler."
+    }
   ],
   "examples": [
     {
-      "text": "Genç geldi: el-feta, elif üzerinde takdir edilen (mukaddere) bir zamme ile merfudur."
+      "text": "Genç geldi.",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, elif üzerinde takdir edilen zamme ile merfu"
+        }
+      ]
     },
     {
-      "text": "Zeyd evdedir: haber, söylenmeyen bir kelimeye (‘bulunan’) bağlı olan fi'd-dari'dir."
+      "text": "Zeyd evdedir.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "cer harfi ve mecruru, kesre ile mecrur; takdir edilen “yerleşti”ye müteallik, bu yolla haber"
+        }
+      ]
+    },
+    {
+      "text": "“Şehre sor”: yani şehrin halkına.",
+      "source": "Yusuf 12/82",
+      "irab": [
+        {
+          "role": "vav atf harfi; emr-i hazır, sükun üzere mebni: kesre onu yalnız sonraki kelimeye bağlar. Faili müstetir ente zamiridir"
+        },
+        {
+          "role": "lafzen mef'ulün bih, fetha ile mansub; önünde “halkı” takdir edilir, onun nasbı bu kelimeye geçmiştir"
+        }
+      ]
+    },
+    {
+      "text": "“Zeyd'in hizmetçisi: takdiri ‘Zeyd'e ait bir hizmetçi’dir.” Kitaplar bu sözü böyle kullanır: li- Zeyd'in niçin mecrur olduğunu açıklar.",
+      "source": "Hidayetü'n-nahv"
     }
   ]
 }

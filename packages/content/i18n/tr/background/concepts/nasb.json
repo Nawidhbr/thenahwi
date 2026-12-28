@@ -1,0 +1,110 @@
+{
+  "name": "Nasb",
+  "alsoKnownAs": [
+    "nasb",
+    "nasp",
+    "mansub",
+    "mansub nedir",
+    "mansup",
+    "üstün",
+    "fetha",
+    "belirtme hali",
+    "mansubat",
+    "nasb alametleri"
+  ],
+  "definition": "Mef'ulün ve len'den sonraki muzarinin i'rabı. Asli alameti fethadır (-e, -a): raeytü Zeyden, “Zeyd'i gördüm”.",
+  "facts": {
+    "english": "İsimde belirtme durumu; fiilde karşılığı yok",
+    "state": "İsimlerde ve fiil-i muzaride",
+    "asks": "Kimi? Neyi? Ne zaman? Nerede? Nasıl? Niçin?"
+  },
+  "body": [
+    "رَأَيْتُ زَيْدًا (raeytü Zeyden), “Zeyd'i gördüm”, cümlesinde isim -en ile biter. Zeyd görmez: görülen odur. Bunu gösteren i'raba nasb, bu i'rabı alan kelimeye de mansub denir. Fiillerde de vardır: لَنْ يَضْرِبَ (len yadribe), “vurmayacak”.",
+    "Mansub isimlerin çoğu fazlalıktır (fadla). Cümle onlarsız tamdır; onlar kimi, ne zaman, nerede, nasıl veya niçin olduğunu ekler. Hidayetü'n-nahv ile Kafiye on iki tane sayar: beş mef'ul, hal, temyiz, “hariç”ten sonraki isim (müstesna) ve özel bir kelimenin nasb ettiği dört isim; inne'nin ismi ile kane'nin haberi bunlardandır. İbnü'l-Hacib hepsini özetler: nasb mef'ul olmanın alametidir.",
+    "Fiil-i muzari dört harften sonra mansubdur: أَنْ (en, “-mek, -mesi”), len (“-meyecek”), key (“-sin diye”) ve izen (“öyleyse”). Hatta (“-inceye kadar”) ve ta'lil lamı (li-, “-mek için”) gibi başka bazılarından sonra da mansubdur.",
+    "Nasb şeklini çoğu zaman ödünç alır. Tesniyede ve iki salim cem'de cerre, ef'al-i hamsede cezme benzer. En bilinen tuzak رَأَيْتُ الْمُسْلِمَاتِ (raeytü'l-müslimati), “Müslüman kadınları gördüm”, cümlesidir: kelime -i ile biter, ama mef'uldür, mansubdur."
+  ],
+  "recognise": [
+    "Fiil-i muzaride: önünde nasb harflerinden birini arayın.",
+    "İsimde: önce cümlenin temelini bulun; bu ya bir fiil ile faili ya da bir mübteda ile haberidir. Geriye kalan ve önünde cer harfi bulunmayan isim kural olarak mansubdur.",
+    "Ne eklediğini sorun: kimi veya neyi (mef'ulün bih), ne zaman veya nerede, nasıl (hal), ne bakımdan (temyiz), niçin.",
+    "İnne veya kane arayın. İnne iki isimden birincisini, kane ikincisini nasb eder.",
+    "Yalnız fethaya değil, bu kelime çeşidine ait alamete bakın."
+  ],
+  "kinds": [
+    {
+      "name": "Fetha",
+      "text": "Asli alamet: müfred isimde, cem'-i mükesserde ve sonuna bir şey bitişmemiş fiil-i muzaride."
+    },
+    {
+      "name": "Elif",
+      "text": "Esma-i hamsede: “babanı gördüm”."
+    },
+    {
+      "name": "Kesre",
+      "text": "Cem'-i müennes-i salimde, fethanın yerine."
+    },
+    {
+      "name": "Ya",
+      "text": "Tesniyede (-eyni) ve cem'-i müzekker-i salimde (-ine): “iki adamı gördüm”."
+    },
+    {
+      "name": "Nunun hazfi",
+      "text": "Ef'al-i hamsede: yadribune, len yadribu (“vurmayacaklar”) olur."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tesniyede ve salim cem'lerde ikisinin şekli birdir: رَأَيْتُ مُسْلِمِينَ (raeytü müslimine), “Müslümanları gördüm”, ve مَرَرْتُ بِمُسْلِمِينَ (merartü bi-müslimine), “Müslümanlara uğradım”. Kararı önceki kelime verir: mef'ul isteyen bir fiil nasb eder, bir cer harfi veya bir muzaf cerr eder."
+    },
+    {
+      "text": "Ef'al-i hamse ikisinde de nununu düşürür. Harfe bakın: لَنْ يَضْرِبُوا (len yadribu), “vurmayacaklar”, nasbdır; لَمْ يَضْرِبُوا (lem yadribu), “vurmadılar”, cezmdir."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zeyd'i gördüm.",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir, mahallen merfu"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd kalkmayacak: bir isimde ve bir fiilde nasb.",
+      "source": "Katrü'n-neda",
+      "irab": [
+        {
+          "role": "ismini nasb, haberini ref' eden harf"
+        },
+        {
+          "role": "inne'nin ismi, fetha ile mansub"
+        },
+        {
+          "role": "nefy-i istikbal harfi, muzariyi nasb eder"
+        },
+        {
+          "role": "fiil-i muzari, fetha ile mansub; faili müstetir hüve zamiridir. “Kalkmayacak” inne'nin haberidir"
+        }
+      ]
+    },
+    {
+      "text": "Allah gökleri yarattı.",
+      "source": "Ankebut 29/44",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulün bih, cem'-i müennes-i salim olduğu için kesre ile mansub"
+        }
+      ]
+    }
+  ]
+}

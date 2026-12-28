@@ -2,16 +2,100 @@
   "name": "De oorspronkelijke vorm (asl)",
   "alsoKnownAs": [
     "asl",
+    "al-asl",
+    "usul",
     "oorspronkelijke vorm",
+    "onderliggende vorm",
+    "grondvorm",
+    "grondregel",
+    "stamletter",
     "khilaf al-asl"
   ],
-  "definition": "De vorm die een woord volgens de regel zou hebben voor de veranderingen van i'lal, ibdal en idgham; ook, in de grammatica in het algemeen, het uitgangspunt waarvan andere gevallen afwijken.",
+  "definition": "De vorm die een woord volgens de regel had voor zijn letters veranderden: mizan was miwzan. Ruimer: wat geldt zolang er geen reden is ervan af te wijken.",
+  "facts": {
+    "english": "Onderliggende vorm; grondregel",
+    "plural": "أُصُولٌ (usul)",
+    "opposite": "Far', “tak”: wat afgeleid is"
+  },
   "body": [
-    "De sarf verklaart een vorm vanuit zijn asl: mizan is “in zijn asl” miwzan, madda is madada. De asl is een theoretische vorm die de grammatici reconstrueren, niet iets wat de Arabieren gezegd zouden hebben. In de nahw heeft het woord een ruimer gebruik: “de asl van het naamwoord is dat het verbogen wordt (mu'rab)”, “de asl van de mubtada' is dat hij vooraan komt”, zodat wat ervan afwijkt een reden nodig heeft; de commentaren zeggen van zulke gevallen “tegen de asl in” (khilaf al-asl)."
+    "مِيزَانٌ (mizanun), “weegschaal”, komt van de wortel w-z-n. Toch zit er geen waw in. Volgens zijn patroon zou het مِوْزَانٌ (miwzanun) zijn. Maar een waw zonder klinker na een kasra verandert in een ya', de letter die bij de kasra past. Dus zeggen de boeken: de asl van mizan is miwzan. Eerst geven ze de vorm die de regel vraagt, dan de verandering, dan de vorm die men zegt.",
+    "Zo'n vorm is beredeneerd en niet gehoord. Toch laat hij sporen na. Als de reden voor de verandering weg is, keert de oude letter terug: het meervoud is مَوَازِينُ (mawazinu), met zijn waw. Voor تُكْرِمُ (tukrimu), “jij eert”, is de asl تُؤَكْرِمُ (tu'akrimu), met de hamza van akrama, “hij eerde”. Die hamza is terug in het gebod أَكْرِمْ (akrim), “eer!”, en een dichter heeft haar zelfs in de mudari' gehouden. De Shafiya noemt zijn vers onregelmatig.",
+    "In de nahw reikt het woord verder. Daar is de asl wat men verwacht zolang er niets tegen spreekt. De asl van de mubtada' is dat hij vooraan komt. De asl van het naamwoord is dat het i'rab heeft, een uitgang die verandert, en die van het werkwoord dat het mabni is. Wat zich aan zijn asl houdt, heeft geen verklaring nodig. Wat ervan afwijkt wel. Dus verklaren de boeken waarom de mudari' i'rab heeft: hij lijkt op een naamwoord. In de woorden van de Shafiya over de klinker tussen twee letters zonder klinker: de asl is kasra, “en als ervan afgeweken wordt, is er een reden”."
+  ],
+  "recognise": [
+    "Als een woord niet bij zijn patroon lijkt te passen, zoek dan zijn wortel en schrijf het patroon met de stamletters uit.",
+    "Kijk waar de twee verschillen. Meestal is dat bij een zwakke letter, een hamza of twee gelijke letters.",
+    "Zoek een verwant woord dat de verloren letter nog toont: een meervoud, een verkleinwoord, een masdar. بَابٌ (babun), “een deur”, heeft het verkleinwoord بُوَيْبٌ (buwaybun).",
+    "Gaat de tekst over een volgorde, een toestand of een klinker, en niet over de letters van een woord, lees asl dan als “wat in beginsel geldt”."
+  ],
+  "kinds": [
+    {
+      "name": "De vorm voor een verandering",
+      "text": "Wat de regel geeft voordat een letter veranderd, samengetrokken of weggelaten werd."
+    },
+    {
+      "name": "De stamletter",
+      "text": "Een letter die in alle vormen van een woord blijft, tegenover een toegevoegde: d, r en b."
+    },
+    {
+      "name": "De bron van de afleiding",
+      "text": "Het woord waaruit andere genomen worden. Voor de Basrische grammatici is dat de masdar, voor de Kufiërs het werkwoord."
+    },
+    {
+      "name": "De grondregel",
+      "text": "Wat geldt zolang er geen reden is ervan af te wijken: de mubtada' komt vooraan."
+    }
   ],
   "examples": [
     {
-      "text": "De asl miwzan en het woord mizan."
+      "text": "De asl miwzan, en het woord mizan, “weegschaal”.",
+      "source": "de Marah al-arwah",
+      "irab": [
+        {
+          "role": "de asl: wortel w-z-n, met een mim en een alif toegevoegd; de waw is zonder klinker na een kasra"
+        },
+        {
+          "role": "het woord dat men zegt: de waw is een ya' geworden, om bij de kasra te passen"
+        }
+      ]
+    },
+    {
+      "text": "Want de asl van tukrimu, “jij eert”, is tu'akrimu.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "de fa' verbindt; inna"
+        },
+        {
+          "role": "ism van inna, in nasb met de fatha; het is mudaf"
+        },
+        {
+          "role": "een werkwoord, als woord genoemd, op de plaats van de jarr"
+        },
+        {
+          "role": "nog een genoemd woord, de khabar van inna: het heeft de hamza van akrama nog"
+        }
+      ]
+    },
+    {
+      "text": "O jij die in je mantel gehuld bent!",
+      "source": "al-Muddaththir 74:1",
+      "irab": [
+        {
+          "role": "partikel van het roepen"
+        },
+        {
+          "role": "de munada, mabni op de damma, op de plaats van de nasb; -ha vraagt de aandacht"
+        },
+        {
+          "role": "het naamwoord dat ayy beschrijft, in raf' met de damma; het deelwoord van iddaththara, waarvan de asl tadaththara is: de ta' is in de dal samengetrokken"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "De asl is de vorm ervoor, de i'lal is een verandering die ervan wegleidt. قَالَ (qala), “hij zei”, heeft als asl قَوَلَ (qawala). Dat zijn waw een alif werd, is i'lal."
     }
   ]
 }

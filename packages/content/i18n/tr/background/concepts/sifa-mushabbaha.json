@@ -2,16 +2,109 @@
   "name": "Sıfat-ı müşebbehe",
   "alsoKnownAs": [
     "sıfat-ı müşebbehe",
-    "sifat-i musebbehe",
-    "ism-i faile benzeyen sıfat"
+    "sıfatı müşebbehe",
+    "sıfat-ı müşebbehe bi ismi'l-fail",
+    "ism-i faile benzeyen sıfat",
+    "sıfatı müşebbehe vezinleri",
+    "benzetilmiş sıfat"
   ],
-  "definition": "Kalıcı bir özelliği bildiren, lazım bir fiilden yapılan sıfat; hasüne'den hasen, ‘güzel’ gibi. İsm-i fail gibi amel ettiği için ona ‘benzetilmiştir’.",
+  "definition": "Mef'ul almayan bir fiilden yapılan ve kalıcı bir özelliği bildiren sıfat: hasen, “güzel”. İsm-i fail gibi amel eder.",
+  "facts": {
+    "english": "Karşılığı yok (niteleme sıfatı)",
+    "asks": "O nasıl biridir?"
+  },
   "body": [
-    "İsm-i fail (darib) bir zamanda bir şey yapan kimseyi bildirirken, sıfat-ı müşebbehe kalıcı bir özelliği bildirir. Çoğunlukla kerume ve semi'a babının fiillerinden, semai vezinlerde yapılır: hasen, kerim, sa'b ve daha birçoğu. Nahivde kendinden sonraki bir isimde üç şekilde amel eder (hasenü'l-vechi, hasenün vechühü, hasenün vechen); Elfiyye bunu ayrı bir babda ele alır."
+    "حَسَنٌ (hasenün), “güzel”, حَسُنَ (hasüne), “güzel oldu” fiilinden gelir. Güzelliğin ona bir anda geldiğini değil, yalnız onun olduğunu söyler. Kalan bir özellik için böyle bir sıfat, sıfat-ı müşebbehedir. Tam adı “ism-i faile benzetilen sıfat”tır: ism-i fail gibi müzekkeri ve müennesi, tesniyesi ve cem'i vardır ve bu benzerlikle amel edebilir.",
+    "Lazım, yani bir mef'ule geçmeyen bir fiilden yapılır. Şekli belli bir kurala uymaz. Bir fiilin hangi vezne sahip olduğu semaen öğrenilir; ama bazı vezinler belli bir ma'na türüyle birlikte gider, renklerle ef'al gibi.",
+    "İsm-i fail gibi kendinden önceki bir şeye dayanır, ama zaman şartına muhtaç değildir: kalıcı olan bir zamana bağlı değildir. Ondan sonraki isim üç i'rabın her birini alabilir. Merfu olunca failidir: زَيْدٌ حَسَنٌ وَجْهُهُ (Zeydün hasenün vechühü), “Zeyd'in yüzü güzeldir”. Mansub olunca: حَسَنٌ وَجْهًا (hasenün vechen), “yüzce güzel”, temyizdir. İzafetle mecrur olunca: حَسَنُ الْوَجْهِ (hasenü'l-vechi), “güzel yüzlü”.",
+    "Bu son kullanım onun alametidir. Güzel olan yüzdür, öyleyse ma'naca fail odur, ama yine de mecrurdur. İsm-i fail ile bu yapılamaz: “Zeyd'in babası vuruyor” sözü Zeydün daribü'l-ebi değildir. Amel ettiği isim hiçbir zaman ondan önce gelmez ve nitelenen kimseye ait olmalıdır."
+  ],
+  "recognise": [
+    "Üç harfli bir fiilden gelen ve فَاعِلٌ (fa'il) vezninde olmayan bir sıfat: hasen, sa'b, kerim, atşan.",
+    "Ne bildirdiğini sorun. Kalıcı bir özellikse sıfat-ı müşebbehe, gelip geçen bir işse ism-i faildir.",
+    "Fiile bakın: mef'ulü yoktur, hasüne, “güzel oldu” gibi.",
+    "Özelliğin bulunduğu şeye izafeti deneyin: “güzel yüzlü”. Bu doğru Arapça ise sıfat-ı müşebbehedir."
+  ],
+  "kinds": [
+    {
+      "name": "fe'al",
+      "text": "Hasüne'den “güzel”; batal, “yiğit” de öyledir."
+    },
+    {
+      "name": "Fe'l",
+      "text": "Sa'ube'den “zor, güç”. Fe'ule veznindeki fiillerde yaygındır."
+    },
+    {
+      "name": "fe'il [ya ile]",
+      "text": "Kerume'den “soylu, cömert”: fe'ule veznindeki fiillerin alışılmış şeklidir."
+    },
+    {
+      "name": "fe'il",
+      "text": "Feriha'dan “sevinçli”: gönül durumları için, fe'ile veznindeki fiillerden."
+    },
+    {
+      "name": "ef'al",
+      "text": "“Siyah”: renkler ve bedende görünen şeyler için. Müennesi fe'la' veznindedir."
+    },
+    {
+      "name": "Fe'lan",
+      "text": "“Susamış”: dolu veya boş olmak için. Müennesi fe'la veznindedir."
+    }
   ],
   "examples": [
     {
-      "text": "hasüne, ‘güzel olmak’, ve sıfatı hasen."
+      "text": "Güzel, iyi.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "kökü h-s-n, hasüne, “güzel oldu”dan; vezni fe'al, semaen bilinir"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd'in yüzü güzeldir.",
+      "source": "İzharu'l-esrar",
+      "irab": [
+        {
+          "role": "mübtedadır, zamme ile merfu"
+        },
+        {
+          "role": "sıfat-ı müşebbehe: haberdir, zamme ile merfu"
+        },
+        {
+          "role": "hasen'in failidir, zamme ile merfu; hü zamiri onu Zeyd'e bağlar"
+        }
+      ]
+    },
+    {
+      "text": "Güzel yüzlü bir adama uğradım.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te failidir"
+        },
+        {
+          "role": "cer harfi ve ismi, kesre ile mecrur"
+        },
+        {
+          "role": "sıfat-ı müşebbehe: racul'un na'tıdır, kesre ile mecrur ve muzaftır; yine de nekredir"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur: ma'naca faildir"
+        }
+      ]
+    },
+    {
+      "text": "Artık güzel bir sabır! Cemil, “güzel”, فَعِيلٌ (fe'il [ya ile]) veznindedir, cemüle'den.",
+      "source": "Yusuf 12/18"
+    }
+  ],
+  "compare": [
+    {
+      "text": "İsm-i fail olan bir şeyi, sıfat-ı müşebbehe kalan bir şeyi bildirir. Hasüne'den ikisi de yapılabilir: hasen “güzel”dir; fa'il vezninde hasin ise yarın gelecek bir güzellik için söylenir."
+    },
+    {
+      "text": "İkisi de ef'al vezninde olabilir. أَسْوَدُ (esvedü), “siyah” bir özelliği yalnız bir şeye verir; أَكْبَرُ (ekberu), “daha büyük” ise kıyaslar. Renklerin kıyas bildiren bir ef'al'ı yoktur, çünkü sıfatları zaten bu şekildedir."
     }
   ]
 }

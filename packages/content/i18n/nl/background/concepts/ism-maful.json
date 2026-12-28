@@ -1,20 +1,118 @@
 {
   "name": "Het passief deelwoord (ism al-maf'ul)",
   "alsoKnownAs": [
-    "ism maf'ul",
     "ism al-maf'ul",
-    "passief deelwoord"
+    "ism maf'ul",
+    "ism al-maful",
+    "ism maful",
+    "passief deelwoord",
+    "passief participium",
+    "voltooid deelwoord Arabisch",
+    "verleden deelwoord",
+    "nomen patientis"
   ],
-  "definition": "Een naamwoord, afgeleid van een werkwoord, voor wie de handeling ondergaat, zoals mansur (geholpen) van nasara.",
+  "definition": "Een naamwoord, gemaakt van een werkwoord, voor wie of wat de handeling ondergaat: maktub, “geschreven”, van kataba, “hij schreef”.",
+  "facts": {
+    "english": "Voltooid (verleden) deelwoord",
+    "asks": "Met wie, of waarmee, gebeurt het?",
+    "opposite": "Ism al-fa'il, het actief deelwoord"
+  },
   "body": [
-    "Van het kale werkwoord staat het op het patroon مَفْعُولٌ: مَنْصُورٌ، مَضْرُوبٌ، مَكْتُوبٌ (geschreven). Van de vermeerderde patronen is het als het actief deelwoord, maar met een fatha voor de laatste letter: مُكْرَمٌ (geëerd), مُعَلَّمٌ (onderwezen)."
+    "Van كَتَبَ (kataba), “hij schreef”, komt مَكْتُوبٌ (maktubun), “geschreven”. Dit is de ism al-maf'ul: het noemt of beschrijft degene op wie de handeling valt. Het hoort bij het passieve werkwoord zoals de ism al-fa'il bij het actieve: maktub gaat samen met “het werd geschreven”, katib met “hij schreef”.",
+    "Van het kale werkwoord met drie letters staat het op het patroon maf'ul: een mim met fatha voor de wortel, een lange u voor de laatste letter. Bij elk langer werkwoord is het gelijk aan het actief deelwoord, met één verandering: de letter voor de laatste heeft een fatha in plaats van de kasra. مُسْتَخْرِجٌ (mustakhrijun) is “iemand die eruit haalt”, مُسْتَخْرَجٌ (mustakhrajun) “eruit gehaald”. Als naamwoord heeft het geslacht en getal: mansurun, mansurani, mansuruna, en mansuratun voor een vrouw.",
+    "Alleen een werkwoord met een maf'ul bihi heeft een eigen passief deelwoord. Een werkwoord dat zijn voorwerp door een partikel bereikt, houdt het partikel: مَمْرُورٌ بِهِ (mamrurun bihi), “waar men langs komt”. Voor het vrouwelijke en het meervoud verandert alleen het voornaamwoord: mamrurun biha, mamrurun bihim.",
+    "Het regeert zoals zijn passieve werkwoord, onder dezelfde voorwaarden als het actief deelwoord: zonder al- moet het op het heden of de toekomst slaan en steunen op iets ervoor. Wat erna in raf' staat, is de na'ib al-fa'il: زَيْدٌ مَضْرُوبٌ غُلَامُهُ (Zaydun madrubun ghulamuhu), “Zayd, zijn knecht wordt geslagen”."
+  ],
+  "recognise": [
+    "Een woord met ma- voor de wortel en een lange u voor de laatste letter: maktub, mansur, madrub.",
+    "Of een woord dat met mu- begint en een fatha voor zijn laatste letter heeft: mukram, mustakhraj.",
+    "Vraag: “wie of wat ondergaat het?”. Noemt het woord degene die het doet, dan is dat het actief deelwoord.",
+    "Is de klinker voor de laatste letter niet te zien, zoals in مُخْتَارٌ (mukhtarun), “kiezend” of “gekozen”, dan beslist alleen de betekenis."
+  ],
+  "kinds": [
+    {
+      "name": "Van het kale werkwoord",
+      "text": "Eén patroon voor elke bab."
+    },
+    {
+      "name": "Van een langer werkwoord",
+      "text": "Het actief deelwoord met een fatha voor de laatste letter."
+    },
+    {
+      "name": "Van een werkwoord met een zwakke middelste letter",
+      "text": "Eén letter valt weg: maqul, “gezegd”, uit maqwul; mabi', “verkocht”, uit mabyu'. Sibawayh en al-Akhfash verschillen van mening over welke dat is."
+    },
+    {
+      "name": "Van een werkwoord met een zwakke laatste letter",
+      "text": "De lange u loopt samen met de zwakke letter: marmiyy, “geworpen”; maghzuww, “aangevallen”."
+    },
+    {
+      "name": "Fa'il [met lange i] met dezelfde betekenis",
+      "text": "Qatil, “gedood”, jarih, “gewond”: gehoord, niet vrij te vormen. Na zijn naamwoord is het voor een man en een vrouw hetzelfde."
+    }
   ],
   "examples": [
     {
-      "text": "mansurun, geholpen."
+      "text": "Geholpen, iemand die geholpen wordt.",
+      "source": "de Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "wortel n-s-r, van het passieve nusira, “hij werd geholpen”; patroon maf'ul: ma- voor de wortel, u na de sad"
+        }
+      ]
     },
     {
-      "text": "mukramun, geëerd."
+      "text": "Geëerd.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "wortel k-r-m, van akrama, “hij eerde”; mu- met een fatha voor de laatste letter"
+        }
+      ]
+    },
+    {
+      "text": "Zayd, zijn knecht wordt geslagen.",
+      "source": "de Hidaya",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma"
+        },
+        {
+          "role": "ism al-maf'ul: de khabar, in raf' met de damma"
+        },
+        {
+          "role": "na'ib al-fa'il van madrub, in raf' met de damma; de hu verbindt hem met Zayd"
+        }
+      ]
+    },
+    {
+      "text": "Dat is een dag waarvoor de mensen verzameld worden.",
+      "source": "Hud 11:103",
+      "irab": [
+        {
+          "role": "aanwijzend naamwoord, mabni, op de plaats van de raf': de mubtada'"
+        },
+        {
+          "role": "khabar, in raf' met de damma"
+        },
+        {
+          "role": "ism al-maf'ul van jama'a: na't van yawm, in raf' met de damma"
+        },
+        {
+          "role": "partikel van de jarr en zijn voornaamwoord, dat terugverwijst naar de dag"
+        },
+        {
+          "role": "na'ib al-fa'il van majmu', in raf' met de damma"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Kasra voor wie het doet, fatha voor wie het ondergaat: مُكْرِمٌ (mukrimun), “iemand die eert”, مُكْرَمٌ (mukramun), “geëerd”. Bij het kale werkwoord verschillen de patronen helemaal: nasir, “helper”, mansur, “geholpen”."
+    },
+    {
+      "text": "De maf'ul bihi is een plaats in de zin, het lijdend voorwerp van een werkwoord; de ism al-maf'ul is een vorm van het woord. In رَأَيْتُ زَيْدًا (ra'aytu Zaydan), “ik zag Zayd”, is Zayd de maf'ul bihi, maar geen deelwoord."
     }
   ]
 }

@@ -4,22 +4,105 @@
   "alsoKnownAs": [
     "mahmuz",
     "mahmûz",
+    "mahmouz",
+    "al-mahmuz",
+    "fi'l mahmuz",
     "verbe hamzé",
-    "hamza"
+    "verbe hamzé arabe",
+    "verbe avec hamza",
+    "mahmuz al-fa",
+    "mahmuz al-'ayn",
+    "mahmuz al-lam",
+    "khudh kul mur"
   ],
-  "definition": "Un verbe qui a une hamza parmi ses lettres radicales : en premier (akhadha), au milieu (sa'ala) ou en dernier (qara'a).",
+  "definition": "Un verbe qui a une hamza parmi ses lettres radicales : au début, akhadha, « prendre », au milieu, sa'ala, « demander », ou à la fin, qara'a, « lire ».",
+  "facts": {
+    "english": "Verbe hamzé",
+    "opposite": "السَّالِمُ (al-sâlim), le verbe entièrement sain"
+  },
   "body": [
-    "La hamza compte comme une lettre saine, mais elle est allégée ou supprimée dans certaines formes. Trois verbes à hamza initiale la perdent à l'impératif, selon un usage que les livres tiennent des Arabes : khudh de akhadha, kul de akala et mur de amara. Une hamza du milieu peut tomber et donner sa voyelle à la lettre qui la précède, comme dans sal, un impératif de sa'ala ; une hamza finale fait par endroits se comporter le verbe comme un défectueux."
+    "La hamza peut se tenir à trois places de la racine : en premier dans أَخَذَ (akhadha), « il a pris », au milieu dans سَأَلَ (sa'ala), « il a demandé », en dernier dans قَرَأَ (qara'a), « il a lu ». Le verbe se nomme d'après cette place. Fâ', 'ayn et lâm sont les noms de la première, de la deuxième et de la troisième lettre radicale ; ce sont donc le mahmûz al-fâ', le mahmûz al-'ayn et le mahmûz al-lâm.",
+    "La hamza n'est pas une lettre faible. Al-'Izzî dit que le verbe hamzé se conjugue comme le verbe sain : أَمَلَ يَأْمُلُ (amala ya'mulu), « espérer », va comme nasara yansuru, « aider ». Mais une hamza est difficile à dire, car elle vient de la partie la plus reculée de la gorge, et on l'allège donc parfois. Pour cette raison, les manuels font de ce verbe une sorte à part. Al-Shâfiya le compte comme sain.",
+    "Un allègement est obligatoire. Quand deux hamzas se rencontrent dans un mot et que la seconde est quiescente, elle devient la voyelle longue de la première : آمَنَ (âmana), « il a cru », de la racine '-m-n. La plupart des autres sont libres. Dans يَرَى (yarâ), « il voit », de رَأَى (ra'â), les Arabes se sont accordés à supprimer la hamza.",
+    "Trois impératifs ont perdu leur hamza contre la règle, parce qu'on les emploie beaucoup : خُذْ (khudh), « prends ! », كُلْ (kul), « mange ! », et مُرْ (mur), « ordonne ! ». Après wa-, la forme entière du dernier est meilleure : وَأْمُرْ (wa-'mur), « et ordonne »."
+  ],
+  "recognise": [
+    "Laissez de côté les lettres ajoutées et cherchez une hamza dans ce qui reste. La hamza de akrama, « il a honoré », est ajoutée ; ce verbe n'est donc pas mahmûz.",
+    "Regardez au-delà de l'orthographe. La hamza peut être posée sur un alif, un wâw ou un yâ' : سَأَلَ (sa'ala), لَؤُمَ (la'uma), « il a été vil », سُئِلَ (su'ila), « il a été interrogé ».",
+    "Une voyelle longue au tout début d'un mot, après une hamza, cache souvent une seconde hamza : âmana, îmân, « la foi ».",
+    "Khudh, kul et mur ne montrent aucune hamza. Revenez au passé : akhadha, akala, amara."
+  ],
+  "kinds": [
+    {
+      "name": "La hamza en premier",
+      "text": "À l'impératif, deux hamzas se rencontrent, et la seconde devient une voyelle longue : ûmul, « espère ! »."
+    },
+    {
+      "name": "La hamza au milieu",
+      "text": "La hamza peut donner sa voyelle à une lettre quiescente qui la précède et tomber : sal, « demande ! », pour is'al."
+    },
+    {
+      "name": "La hamza en dernier",
+      "text": "Le passé va comme celui d'un verbe sain. Avec en plus un milieu faible, c'est jâ'a, « il est venu »."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Une lettre faible change souvent, une hamza reste le plus souvent. Ajoutez -tu, « je » : سَأَلْتُ (sa'altu), « j'ai demandé », a gardé sa hamza, قُلْتُ (qultu), « j'ai dit », a perdu le wâw de q-w-l."
+    },
+    {
+      "text": "La hamza de اُنْصُرْ (unsur), « aide ! », n'est pas une lettre radicale. Elle est là pour que l'on puisse commencer, et elle s'en va quand un mot vient avant. La hamza de akhadha appartient à la racine et se dit toujours."
+    }
   ],
   "examples": [
     {
-      "text": "khudh, kul, mur : les impératifs de akhadha, akala et amara, sans leur hamza."
+      "text": "khudh, kul, mur, « prends !, mange !, ordonne ! » : sans leur hamza.",
+      "source": "al-Maqsûd",
+      "irab": [
+        {
+          "role": "impératif de akhadha, racine '-kh-dh : la hamza de la racine est tombée, et il n'en faut pas d'autre en tête"
+        },
+        {
+          "role": "le wâw coordonne ; impératif de akala, racine '-k-l"
+        },
+        {
+          "role": "le wâw coordonne ; impératif de amara, racine '-m-r"
+        }
+      ]
     },
     {
-      "text": "sa'ala, yas'alu : hamza au milieu."
+      "text": "sa'ala yas'alu, « demander » : la hamza reste.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "passé, racine s-'-l, mesure fa'ala : rien n'a changé"
+        },
+        {
+          "role": "mudâri', mesure yaf'alu ; yasâlu est permis, avec la hamza allégée en alif"
+        }
+      ]
     },
     {
-      "text": "qara'a : hamza à la fin."
+      "text": "qara'a, « il a lu » : la hamza est la dernière lettre radicale.",
+      "source": "Binâ' al-af'âl"
+    },
+    {
+      "text": "Prends le parti du pardon, et ordonne ce qui est convenable.",
+      "source": "al-A'râf 7:199",
+      "irab": [
+        {
+          "role": "impératif de akhadha, sa hamza tombée, fixé sur le sukûn ; la kasra ne fait que le lier au mot suivant ; son agent est caché : « tu »"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        },
+        {
+          "role": "le wâw coordonne ; impératif de amara, racine '-m-r, avec sa hamza gardée, fixé sur le sukûn ; son agent est caché : « tu »"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachée au verbe"
+        }
+      ]
     }
   ]
 }

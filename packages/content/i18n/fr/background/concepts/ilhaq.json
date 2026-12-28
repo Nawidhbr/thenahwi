@@ -4,23 +4,108 @@
   "alsoKnownAs": [
     "ilhaq",
     "ilhâq",
+    "al-ilhaq",
     "mulhaq",
+    "al-mulhaq",
     "rattachement",
-    "rattaché"
+    "mulhaq bi-dahraja",
+    "mulhaq bi-l-ruba'i",
+    "verbes rattachés au quadrilitère",
+    "jalbaba"
   ],
-  "definition": "Ajouter une lettre à un mot pour qu'il corresponde à un schème plus long et soit traité comme lui : des verbes trilitères mis en correspondance avec le quadrilitère dahraja.",
+  "definition": "Ajouter une lettre à une racine de trois lettres à seule fin de lui donner la figure d'un mot plus long : jalbaba, de j-l-b, se conjugue comme dahraja.",
+  "facts": {
+    "english": "Pas d'équivalent",
+    "opposite": "Un ajout qui apporte un sens"
+  },
   "body": [
-    "Jalbaba, « revêtir d'un manteau », ajoute un second bâ' à j-l-b ; hawqala ajoute un wâw ; baytara ajoute un yâ' : chacun se conjugue désormais exactement comme dahraja (yujalbibu comme yudahriju), et on l'appelle mulhaq bi-dahraja. La lettre ajoutée n'apporte aucun sens nouveau, et c'est ce qui sépare l'ilhâq des schèmes augmentés, dont les lettres en apportent un. Al-'Izzî et Marâh al-arwâh énumèrent les schèmes de l'ilhâq après le verbe quadrilitère."
+    "جَلْبَبَ (jalbaba), « il a revêtu d'un jilbâb », a la racine j-l-b. Le second bâ' a été ajouté. Il ne dit rien de nouveau ; il rend seulement le mot aussi long que دَحْرَجَ (dahraja), « il a fait rouler ». Dès lors, le mot est traité comme dahraja : يُجَلْبِبُ (yujalbibu) comme يُدَحْرِجُ (yudahriju). C'est l'ilhâq, « le rattachement ». Jalbaba est le mulhaq, le mot rattaché, et dahraja le mulhaq bihi, le mot auquel il est rattaché.",
+    "Le critère est le nom verbal. Un verbe rattaché a le même que son modèle : جَلْبَبَةً (jalbabatan) comme دَحْرَجَةً (dahrajatan). أَكْرَمَ (akrama), « il a honoré », a lui aussi quatre lettres, mais son nom verbal est إِكْرَامٌ (ikrâmun), et sa hamza a un sens. Akrama est donc un verbe augmenté et non un verbe rattaché.",
+    "La lettre qui rattache se tient au milieu du mot ou à sa fin, jamais en tête. Dans تَجَلْبَبَ (tajalbaba), « il a mis un jilbâb », c'est encore le second bâ'. Le tâ' en tête a une autre tâche : il dit que l'acte a été reçu, comme dans tadahraja.",
+    "On rattache aussi des noms. قَرْدَدٌ (qardadun), « un sol dur », de q-r-d, est rattaché à جَعْفَرٌ (ja'farun). Deux lettres semblables se fondent d'ordinaire, mais ici les deux dâl restent séparés, parce que le mot doit garder cette figure. مَقْتَلٌ (maqtalun) n'a que l'apparence de ja'far. Son mîm a un sens, un lieu ou un temps ; il n'est donc pas rattaché."
+  ],
+  "recognise": [
+    "Trouvez la racine. Si le mot a quatre lettres et que trois seulement sont de la racine, l'une a été ajoutée.",
+    "Demandez ce que signifie la lettre ajoutée. Si elle ne fait qu'allonger le mot, pensez à l'ilhâq.",
+    "Formez le nom verbal. S'il va comme dahraja, le verbe y est rattaché.",
+    "Pesez le mot. Une lettre répétée s'écrit comme celle qu'elle répète, toute autre comme elle-même : jalbaba est fa'lala, hawqala est faw'ala."
+  ],
+  "kinds": [
+    {
+      "name": "Un wâw après la première lettre",
+      "text": "« Il a vieilli et perdu ses forces », de h-q-l."
+    },
+    {
+      "name": "Un yâ' après la première lettre",
+      "text": "« Il a fendu », ou « il a soigné des bêtes », de b-t-r."
+    },
+    {
+      "name": "Un wâw après la deuxième lettre",
+      "text": "« Il a dit à voix haute », de j-h-r."
+    },
+    {
+      "name": "La dernière lettre répétée",
+      "text": "« Il a revêtu d'un jilbâb », de j-l-b."
+    },
+    {
+      "name": "Rattaché à tadahraja",
+      "text": "La même chose avec un tâ' en tête : « il a mis un jilbâb »."
+    },
+    {
+      "name": "Rattaché à ihranjama",
+      "text": "Avec une hamza et un nûn : « il a bombé la poitrine », de q-'-s. C'est le second sîn qui le rattache."
+    }
+  ],
+  "compare": [
+    {
+      "text": "La balance écrit dahraja et jalbaba tous deux fa'lala. Seule la racine les distingue. Dahraja a quatre lettres radicales. Jalbaba en a trois, et sa quatrième lettre répète la troisième."
+    },
+    {
+      "text": "Dans le verbe augmenté, la lettre ajoutée fait quelque chose : la hamza de akrama donne un complément d'objet au verbe, le sîn et le tâ' de istaf'ala signifient la demande. Dans l'ilhâq, elle ne sert que la figure."
+    }
   ],
   "examples": [
     {
-      "text": "jalbaba, de j-l-b avec un second bâ'."
+      "text": "Zayd a revêtu quelqu'un du jilbâb.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "racine j-l-b, schème fa'lala : le second bâ' répète la dernière lettre radicale et rattache le verbe à dahraja ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        },
+        {
+          "role": "son complément d'objet, au nasb par la fatha"
+        }
+      ]
     },
     {
-      "text": "hawqala, avec un wâw ajouté."
+      "text": "Zayd a vieilli et perdu ses forces.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "racine h-q-l, schème faw'ala : le wâw est ajouté ; verbe au passé, fixé sur la fatha ; il n'a jamais de complément d'objet"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "baytara, avec un yâ' ajouté."
+      "text": "Zayd a fendu le calame.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "racine b-t-r, schème fay'ala : le yâ' est ajouté ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        },
+        {
+          "role": "son complément d'objet, au nasb par la fatha"
+        }
+      ]
     }
   ]
 }

@@ -4,20 +4,92 @@
   "alsoKnownAs": [
     "shadhdh",
     "shâdhdh",
+    "shadh",
+    "chadh",
+    "chaz",
+    "shudhûdh",
     "irrégulier",
+    "forme irrégulière en arabe",
+    "exception",
     "nadir",
     "nâdir",
-    "muttarid",
-    "régulier"
+    "muttarid"
   ],
-  "definition": "Un usage ou une forme qui s'écarte de la règle (le qiyâs) ou de ce que dit la plupart des Arabes ; gardé là où il a été entendu, mais non pris pour modèle.",
+  "definition": "Une forme qui va contre la règle bien que les Arabes l'aient dite : juste là où on l'a entendue, jamais un modèle. Ainsi abâ ya'bâ, « refuser ».",
+  "facts": {
+    "english": "Irrégulier, exceptionnel",
+    "plural": "شَوَاذُّ (shawâdhdh)",
+    "opposite": "Muttarid, régulier"
+  },
   "body": [
-    "Les commentaires graduent l'usage : muttarid (régulier, conforme à la règle), kathîr (fréquent), qalîl (rare), nâdir (très rare) et shâdhdh (contraire à la règle). Ibn Jinnî distinguait quatre cas : régulier dans la règle et dans l'usage (l'agent au raf'), régulier dans la règle mais rare dans l'usage, rare dans la règle mais régulier dans l'usage, et irrégulier dans les deux.",
-    "Une forme peut être shâdhdh selon la règle et pourtant être un arabe parfaitement bon : l'exemple des commentateurs est istahwadha dans le Coran, qui garde son wâw là où la règle de l'i'lâl le changerait en alif. Une telle forme est gardée là où elle a été entendue et ne sert pas à en bâtir d'autres. Une lecture shâdhdh du Coran est autre chose : une lecture en dehors des lectures canoniques."
+    "Un verbe peut avoir une fatha au passé et au présent si sa deuxième ou sa troisième radicale est une lettre gutturale, comme dans سَأَلَ يَسْأَلُ (sa'ala yas'alu), « demander ». أَبَى يَأْبَى (abâ ya'bâ), « refuser », n'en a pas à ces places, et a les deux fatha malgré tout. « Irrégulier », dit al-'Izzî. Il ne dit pas « fautif ». Tout le monde dit abâ ya'bâ, et le Coran aussi (al-Tawba 9:32).",
+    "Le terme juge une forme d'après la règle, non d'après son usage. La règle et l'usage sont deux échelles. Al-Shâfiya dit de مَاءٌ (mâ'un), « eau », qu'il est شَاذٌّ لَازِمٌ (shâdhdhun lâzimun), « irrégulier mais nécessaire » : aucune règle ne donne au mot sa hamza, et personne ne le dit autrement. Ibn Jinnî compte quatre cas : régulier dans les deux, dans la règle seule, dans l'usage seul, et dans aucun des deux.",
+    "Une forme shâdhdh s'emploie, mais ne se copie pas. Le nom de lieu de sajada devrait, par règle, être masjad. Vous dites al-masjid, et vous n'en formez pas d'autres pareils. De telles choses, Ibn Mâlik dit : وَلَا تَقِسْ عَلَى الَّذِي مِنْهُ أُثِرْ (wa-lâ taqis 'alâ alladhî minhu uthir), « et n'en forme pas d'autres d'après ce qui en a été transmis ».",
+    "Deux précautions. Le terme peut ne vouloir dire guère plus que « rare » : c'est ainsi qu'al-Kâfiya l'emploie à propos de lâ agissant comme laysa, « n'est pas », et Jâmî ajoute « peu ». Et ce qui rompt la règle dépend de la règle de qui il s'agit : une forme peut être irrégulière pour Sîbawayh et régulière pour al-Akhfash. Une lecture shâdhdh du Coran est une autre affaire : une lecture en dehors des lectures canoniques."
+  ],
+  "recognise": [
+    "Shâdhdh, shadhdha, 'alâ al-shudhûdh, ou ashadhdh, « plus irrégulier encore » : la forme rompt une règle.",
+    "Trouvez cette règle. Elle se trouve le plus souvent dans la phrase précédente. Si vous ne pouvez pas dire ce qui est rompu, relisez.",
+    "Apprenez la forme par cœur, avec les quelques autres nommées à côté d'elle.",
+    "Ne la corrigez pas dans un texte, et ne bâtissez rien dessus."
+  ],
+  "kinds": [
+    {
+      "name": "Régulier",
+      "text": "La règle vaut partout : tout verbe de trois lettres a un nom verbal sur maf'al."
+    },
+    {
+      "name": "Rare",
+      "text": "Entendu, mais presque jamais. Al-Shâfiya connaît deux noms verbaux sur maf'ul."
+    },
+    {
+      "name": "Peu solide",
+      "text": "Entendu, mais de peu de gens et contre la voie courante."
+    }
   ],
   "examples": [
     {
-      "text": "Coran 58:19 : istahwadha garde son wâw contre la règle de l'i'lâl ; irrégulier selon l'analogie, éloquent dans l'usage."
+      "text": "Satan a pris sur eux l'empire. Par règle, le wâw aurait dû devenir un alif. Il reste, dit Marâh al-arwâh, pour indiquer l'origine, comme dans mâ aqwalahu, « qu'il est éloquent ! »",
+      "source": "al-Mujâdala 58:19",
+      "irab": [
+        {
+          "role": "verbe au passé sur istaf'ala, de la racine h-w-dh [ح و ذ], fixé sur la fatha"
+        },
+        {
+          "role": "particule du jarr et son pronom, en position de jarr"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Refuser : le premier exemple d'un verbe shâdhdh dans al-'Izzî.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "passé sur fa'ala, racine '-b-y ; la dernière lettre est devenue un alif"
+        },
+        {
+          "role": "présent sur yaf'alu ; la deuxième radicale est b, la troisième y, dont aucune n'est une lettre gutturale : shâdhdh"
+        }
+      ]
+    },
+    {
+      "text": "« Sont irréguliers al-masjid, al-mashriq et al-maghrib » : la mosquée, l'orient et l'occident. Leurs verbes ont une damma au présent, et le nom de lieu devrait avoir une fatha ; il a une kasra.",
+      "source": "al-'Izzî"
+    },
+    {
+      "text": "De Thaqîf, de Quraysh. Par règle, le yâ' n'est supprimé qu'avec un tâ', comme dans hanafî, de Hanîfa. Ces deux noms propres n'ont pas de tâ', et perdent leur yâ' malgré tout : shâdhdh.",
+      "source": "al-Shâfiya"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Une licence poétique (darûra) est accordée au poète parce que le mètre en a besoin. Une forme shâdhdh se dit aussi en simple prose."
+    },
+    {
+      "text": "Toute forme shâdhdh est connue par l'audition (samâ'), mais tout ce qui est connu par l'audition n'est pas shâdhdh. Le nom verbal d'un verbe de trois lettres doit être entendu, et ne rompt aucune règle, puisqu'il n'y en a pas."
     }
   ]
 }

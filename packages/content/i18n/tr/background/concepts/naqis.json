@@ -3,18 +3,118 @@
   "alsoKnownAs": [
     "nakıs",
     "nakıs fiil",
-    "son harfi illetli fiil"
+    "nakıs-ı vavi",
+    "nakıs-ı yai",
+    "mu'tellü'l-lam",
+    "zü'l-erba'a",
+    "son harfi illetli fiil",
+    "rama yermi",
+    "nakıs fiiller"
   ],
-  "definition": "Son kök harfi vav veya ya olan fiil; ğaza (ğ-z-v) ve rama (r-m-y) gibi. Bazı şekillerde son harekeden veya harften yoksun olduğu için ‘eksik’ denir.",
+  "definition": "Son kök harfi vav veya ya olan fiil; r-m-y'den rama, “attı” gibi. Cezmde bu harf düşer: lem yermi.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "opposite": "الصَّحِيحُ (es-sahih), sahih"
+  },
   "body": [
-    "Sondaki illet harfi mazide elif olur (ğaza, rama), muzaride uzun bir sesli olarak kalır (yağzu, yermi) ve meczumda ve emirde düşer (lem yermi, irmi). Merfu muzarinin zammesi telaffuz edilmez, takdir edilir; bu yüzden kitaplar burada da takdirden söz eder. Nahivde aynı nakıs kelimesi başka bir şeyi adlandırır: haber isteyen ‘eksik’ fiilleri, yani kane ve kardeşlerini."
+    "رَمَى (rama), “attı”nın son kök harfi ya'dır: r-m-y. غَزَا (ğaza), “akın etti”ninki vavdır: ğ-z-v. İkisi de fethadan sonra harekeliydi ve elif oldu. Nakıs “eksik” demektir: fiil sonunda eksik kalır, çünkü son harf birçok sigada kaybolur. “Ben” ile dört harflidir, رَمَيْتُ (rameytü), “attım”; bu yüzden kitaplar ona zü'l-erba'a, “dört sahibi” de der.",
+    "Bir illet harfinin ne taşıyabildiğini muzari gösterir. Ref'de zamme ona çok ağırdır, yalnız takdir edilir: يَرْمِي (yermi), يَغْزُو (yağzu), يَخْشَى (yahşa), “korkar”. Nasbda hafif olan fetha vav ve ya üzerinde söylenir, لَنْ يَرْمِيَ (len yermiye), “atmayacak”. Elif hiç hareke almaz, bu yüzden yahşa olduğu gibi kalır. Cezmde harf düşer: لَمْ يَرْمِ (lem yermi), “atmadı”.",
+    "Mazide erkeklerin vavından önce, رَمَوْا (ramev), “attılar”, ve te'nis te'sinden önce, رَمَتْ (ramet), “o [kadın] attı”, düşer. Ama kesreden sonra ya bu te'den önce kalır: رَضِيَتْ (radıyet), “o [kadın] razı oldu”. İsm-i fail tenvinden önce ya'sını kaybeder, رَامٍ (ramin), “atan”, elif-lam ile onu yeniden alır, الرَّامِي (er-rami)."
+  ],
+  "recognise": [
+    "Uzun a veya -iye ile biten bir mazi arayın: rama, ğaza, radıye, “razı oldu”.",
+    "Üç harfli bir fiile “ben” için -tü ekleyin: rameytü bir ya, ğazevtü bir vav gösterir.",
+    "Ardında başka harf bulunmayan uzun bir i, u veya a ile biten bir muzari arayın.",
+    "Lem'den sonra ve emirde son harf gitmiştir, yalnız kısa harekesi kalmıştır: lem yermi, اُدْعُ (ud'u), “çağır!”."
+  ],
+  "kinds": [
+    {
+      "name": "Uzun u ile biten muzari",
+      "text": "Kökünde vav vardır. Nasb: len yağzuve. Cezm: lem yağzu."
+    },
+    {
+      "name": "Uzun i ile biten muzari",
+      "text": "Kökünde ya vardır. Nasb: len yermiye. Cezm: lem yermi."
+    },
+    {
+      "name": "Uzun a ile biten muzari",
+      "text": "Mazisinde ya'dan önce çoğunlukla kesre vardır. Ref' ile nasb aynı duyulur, yerda [elifle]. Cezm: lem yerda."
+    }
   ],
   "examples": [
     {
-      "text": "rama, yermi: r-m-y kökünden."
+      "text": "rama yermi, “atmak”, r-m-y'den.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "mazi, fe'ale vezninde rameye'den: ya fethadan sonra harekeliydi ve elif oldu"
+        },
+        {
+          "role": "merfu fiil-i muzari, yef'ilü vezninde yermiyu'dan: zamme ya üzerinde mukadderdir"
+        }
+      ]
     },
     {
-      "text": "ğaza, yağzu: ğ-z-v kökünden."
+      "text": "ğaza yağzu, “akın etmek”, ğ-z-v'den.",
+      "source": "Maksud",
+      "irab": [
+        {
+          "role": "mazi, fe'ale vezninde ğazeve'den: vav elif oldu"
+        },
+        {
+          "role": "merfu fiil-i muzari, yef'ulü vezninde yağzuvu'den: zamme vav üzerinde mukadderdir"
+        }
+      ]
+    },
+    {
+      "text": "O'ndan başka bir ilaha asla yalvarmayacağız.",
+      "source": "Kehf 18/14",
+      "irab": [
+        {
+          "role": "geleceği nefy eder ve fiili nasb eder"
+        },
+        {
+          "role": "fiil-i muzari, vav üzerinde söylenen fetha ile mansub; kökü d-'-v; faili müstetirdir: “biz”"
+        },
+        {
+          "role": "cer harfi ve ismi, kesre ile mecrur; he muzafun ileyhtir, mahallen mecrur"
+        },
+        {
+          "role": "mef'ulün bihtir, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Allah ile birlikte başka bir ilaha yalvarma.",
+      "source": "Kasas 28/88",
+      "irab": [
+        {
+          "role": "vav atf harfi; fiili cezm eden nehy la'sı"
+        },
+        {
+          "role": "fiil-i muzari, meczum, alameti vavın hazfidir; kökü d-'-v; faili müstetirdir: “sen”"
+        },
+        {
+          "role": "zarftır, fetha ile mansub; muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        },
+        {
+          "role": "mef'ulün bihtir, fetha ile mansub"
+        },
+        {
+          "role": "onun na'tıdır, fetha ile mansub; gayr-i munsarif olduğu için tenvinsizdir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Nahivde aynı nakıs kelimesi kane ve kardeşlerini adlandırır: habere muhtaç oldukları için “eksik”tirler, كَانَ زَيْدٌ قَائِمًا (kane Zeydün kaimen), “Zeyd ayaktaydı” sözünde olduğu gibi. Sarfta ise eksik kalan harflerdir, rama'da olduğu gibi. Kane'nin kendisi orada k-v-n'den bir ecveftir."
+    },
+    {
+      "text": "Nahivde menkus, uzun i ile biten bir isimdir, الْقَاضِي (el-kadi), “kadı” gibi. Şafiye bu kelimeyi sonu illetli her kök için, rama fiili için de kullanır."
     }
   ]
 }

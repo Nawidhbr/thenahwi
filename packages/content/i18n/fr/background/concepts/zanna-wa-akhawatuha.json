@@ -3,21 +3,97 @@
   "transliteration": "zanna wa-akhawâtuhâ",
   "alsoKnownAs": [
     "zanna et ses sœurs",
+    "zanna wa akhawatuha",
+    "dhanna wa akhawatuha",
+    "danna wa akhawatouha",
     "zanantu",
-    "zanna",
-    "verbes du cœur"
+    "verbes du cœur",
+    "af'al al-qulub",
+    "verbes à deux compléments",
+    "af'âl al-tasyîr",
+    "hasiba",
+    "ra'â"
   ],
-  "definition": "Des verbes de pensée, de savoir et de transformation qui viennent sur un mubtada' et son khabar et les mettent tous deux au nasb, comme leurs deux compléments d'objet.",
+  "definition": "Verbes de pensée, de savoir ou de transformation qui mettent sujet et prédicat au nasb, comme deux compléments : « j'ai pensé que Zayd partait ».",
+  "facts": {
+    "english": "Verbes à complément d'objet et attribut de l'objet (croire, juger, rendre)",
+    "state": "Les deux noms au nasb"
+  },
   "body": [
-    "Zanantu zaydan muntaliqan : « j'ai pensé que Zayd partait ». Ce qui était une phrase nominale (zaydun muntaliqun) est devenu les deux compléments d'objet du verbe.",
-    "Al-Âjurrûmiyya nomme zanantu, hasibtu, khiltu, za'amtu, ra'aytu, 'alimtu, wajadtu, ittakhadhtu, ja'altu et sami'tu."
+    "ظَنَنْتُ زَيْدًا مُنْطَلِقًا (zanantu Zaydan muntaliqan), « j'ai pensé que Zayd partait ». Dessous se trouve une phrase à part entière, Zaydun muntaliqun, « Zayd part ». Le verbe a son agent, le -tu, et prend le sujet comme premier complément d'objet et le prédicat comme second. Tous deux passent donc au nasb.",
+    "La plupart de ces verbes nomment ce qui se passe dans l'esprit, et s'appellent les verbes du cœur (af'âl al-qulûb). Ils disent sur quoi repose la phrase : sur le savoir ou sur l'opinion. D'autres sont les verbes de transformation (af'âl al-tasyîr), faire d'une chose une autre. Les listes diffèrent. Al-Âjurrûmiyya en a dix, avec sami'tu, « j'ai entendu », que beaucoup ne comptent pas. Ibn al-Hâjib donne sept verbes du cœur, Ibn Mâlik davantage.",
+    "Les deux compléments vont ensemble, car un seul est une moitié de phrase. « J'ai su Zayd » ne dit pas ce que vous saviez de lui. On ne supprime donc ni l'un ni l'autre, à moins que le contexte ne le montre. De même, c'est le sens qui décide : ra'aytu, « j'ai vu de mes yeux », prend un complément d'objet ; ra'aytu, « j'ai tenu pour », en prend deux.",
+    "Le verbe du cœur n'a toute sa force qu'en tête. Au milieu ou à la fin, sa rection peut être annulée : زَيْدٌ ظَنَنْتُ قَائِمٌ (Zaydun zanantu qâ'imun), « Zayd, ai-je pensé, est debout ». Devant une interrogation, une négation ou le lâm du début, elle est suspendue, et les deux noms restent au raf'."
+  ],
+  "recognise": [
+    "Cherchez un verbe de pensée, de savoir ou de transformation avec deux noms au nasb après lui.",
+    "Enlevez le verbe avec son agent et mettez les deux noms au raf'. S'ils font une phrase, « Zayd part », le verbe est l'un de ceux-là.",
+    "Le premier nom est le premier complément d'objet, celui dont on parle. Le second en dit quelque chose.",
+    "S'il n'y a qu'un seul complément d'objet, le verbe a un autre sens : « j'ai vu Zayd », « j'ai trouvé la chamelle perdue »."
+  ],
+  "kinds": [
+    {
+      "name": "Penser",
+      "text": "J'ai pensé, j'ai estimé, je me suis figuré, j'ai prétendu : une opinion. « Ne pensez pas que ce soit un mal pour vous » (al-Nûr 24:11)."
+    },
+    {
+      "name": "Savoir",
+      "text": "J'ai su, j'ai tenu pour, j'ai trouvé : la certitude. « J'ai su que Zayd était digne de confiance »."
+    },
+    {
+      "name": "Transformer en",
+      "text": "Il a fait de, il a pris pour, il a laissé tel. Aucun acte de l'esprit, mais les deux mêmes compléments : « j'ai pris Zayd pour ami »."
+    },
+    {
+      "name": "Faire savoir : trois compléments",
+      "text": "Un complément de plus vient en tête, la personne à qui l'on fait savoir : « Dieu a fait savoir à Zayd que 'Amr était excellent »."
+    }
   ],
   "examples": [
     {
-      "text": "J'ai pensé que Zayd partait (al-Âjurrûmiyya)."
+      "text": "J'ai pensé que Zayd partait.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent, en position de raf'"
+        },
+        {
+          "role": "premier complément d'objet, au nasb par la fatha"
+        },
+        {
+          "role": "second complément d'objet, au nasb par la fatha"
+        }
+      ]
     },
     {
-      "text": "Je me suis figuré que 'Amr se mettait en route (al-Âjurrûmiyya)."
+      "text": "Je me suis figuré que 'Amr se mettait en route.",
+      "source": "al-Âjurrûmiyya"
+    },
+    {
+      "text": "Et Dieu a pris Abraham pour ami.",
+      "source": "al-Nisâ' 4:125",
+      "irab": [
+        {
+          "role": "le wâw ouvre la phrase ; verbe au passé de transformation, fixé sur la fatha"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        },
+        {
+          "role": "premier complément d'objet, au nasb par la fatha ; sans tanwîn, car c'est un nom étranger"
+        },
+        {
+          "role": "second complément d'objet, au nasb par la fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Kâna laisse le sujet au raf' et n'a pas d'autre agent : كَانَ زَيْدٌ قَائِمًا (kâna Zaydun qâ'iman). Zanna a un agent à lui, les deux noms sont donc ses compléments : ظَنَنْتُ زَيْدًا قَائِمًا (zanantu Zaydan qâ'iman)."
+    },
+    {
+      "text": "« Donner » a lui aussi deux compléments d'objet : أَعْطَيْتُ زَيْدًا دِرْهَمًا (a'taytu Zaydan dirhaman), « j'ai donné à Zayd un dirham ». Mais ceux-ci n'ont jamais été une phrase : « Zayd est un dirham » ne dit rien. L'un ou l'autre peut donc être supprimé, et la rection du verbe n'est jamais annulée."
     }
   ]
 }

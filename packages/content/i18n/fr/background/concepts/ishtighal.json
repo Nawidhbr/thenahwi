@@ -1,0 +1,107 @@
+{
+  "name": "L'occupation du verbe par un pronom (ishtighâl)",
+  "transliteration": "al-ishtighâl",
+  "alsoKnownAs": [
+    "ishtighal",
+    "ishtighâl",
+    "ichtighal",
+    "al-ishtighal",
+    "zaydan darabtuhu",
+    "al-mashghûl 'anhu",
+    "al-mushtaghal 'anhu",
+    "mâ udmira 'âmiluhu",
+    "occupation du verbe",
+    "dislocation à gauche",
+    "thématisation en arabe"
+  ],
+  "definition": "Un nom vient en premier et son verbe régit déjà un pronom qui le reprend : « Zayd, je l'ai frappé ». Le nom peut être au raf' ou au nasb.",
+  "facts": {
+    "english": "Dislocation à gauche (reprise par un pronom) : « Zayd, je l'ai frappé »",
+    "state": "Raf' ou nasb, selon la phrase",
+    "asks": "Qu'est-ce qui régit le premier nom ?"
+  },
+  "body": [
+    "Dans زَيْدًا ضَرَبْتُهُ (Zaydan darabtuhu), « Zayd, je l'ai frappé », le verbe aurait pu régir Zayd. Mais il est occupé (mushtaghil) par -hu, un pronom qui représente Zayd, et il a donc déjà son complément. Qu'est-ce qui donne alors à Zayd son état ?",
+    "Il y a deux voies. Au raf', زَيْدٌ ضَرَبْتُهُ (Zaydun darabtuhu), Zayd est un mubtada' et la phrase qui le suit est son khabar. Au nasb, il est le complément d'objet d'un verbe sous-entendu avant lui, « j'ai frappé Zayd ». Ce verbe ne se prononce jamais, parce que celui qui suit l'explique. Les livres plus anciens appellent donc ce chapitre « ce dont le régissant est caché à condition d'explication ». Les Koufiens font régir au verbe prononcé à la fois le nom et le pronom.",
+    "Le verbe caché n'est pas forcément le même que le verbe prononcé. Dans زَيْدًا مَرَرْتُ بِهِ (Zaydan marartu bihi), « Zayd, je suis passé près de lui », marra ne l'atteint que par bi- ; on sous-entend donc jâwaztu, « j'ai dépassé ». Dans زَيْدًا ضَرَبْتُ غُلَامَهُ (Zaydan darabtu ghulâmahu), « Zayd, j'ai frappé son serviteur », Zayd n'a pas été frappé : on sous-entend « j'ai humilié ».",
+    "Quelle voie est la meilleure ? Quand rien ne précède le nom, le raf', puisqu'il n'y a rien à sous-entendre. Là où l'on attend un verbe, le nasb. Les livres comptent cinq règles, de « nasb obligatoire » à « raf' obligatoire »."
+  ],
+  "recognise": [
+    "Un nom vient en premier, et un verbe ou un participe vient après lui.",
+    "Cherchez un pronom de ce nom auprès du verbe : -hu, bihi, ou dans un mot comme ghulâmahu.",
+    "Enlevez le pronom. Si le verbe pouvait maintenant régir le nom, c'est l'ishtighâl.",
+    "Regardez le mot placé avant le nom : « si », une interrogation, une négation ou le idhâ de surprise décide entre nasb et raf'."
+  ],
+  "kinds": [
+    {
+      "name": "Nasb obligatoire",
+      "text": "Après un mot qui ne se tient que devant des verbes, comme إِنْ (in), « si », ou hallâ, « pourquoi ne pas ? »."
+    },
+    {
+      "name": "Nasb meilleur",
+      "text": "Devant un ordre ou une interdiction, après une interrogation ou une négation, ou quand le nom est coordonné à une phrase verbale."
+    },
+    {
+      "name": "Les deux égaux",
+      "text": "Après une phrase qui commence par un nom et dont le prédicat contient un verbe."
+    },
+    {
+      "name": "Raf' meilleur",
+      "text": "Partout où rien n'appelle le nasb."
+    },
+    {
+      "name": "Raf' obligatoire",
+      "text": "Après un mot qui n'est suivi que d'une phrase nominale, comme le idhâ de surprise, « et voilà que » ; ou quand un mot interrogatif ou le mâ de négation se tient entre le nom et le verbe."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zayd, je l'ai frappé.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "complément d'objet d'un verbe supprimé, « j'ai frappé », que le mot suivant explique ; au nasb par la fatha"
+        },
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent, le hâ' [ه] son complément d'objet ; la phrase ne fait qu'expliquer et n'a pas de position dans l'i'râb"
+        }
+      ]
+    },
+    {
+      "text": "Zayd, je l'ai frappé : le même sens, et la meilleure voie.",
+      "source": "Qatr al-nadâ",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "verbe au passé avec son agent et son complément d'objet ; la phrase est le prédicat (khabar), en position de raf'"
+        }
+      ]
+    },
+    {
+      "text": "Et les bestiaux, Il les a créés : coordonné à « Il a créé l'homme », une phrase verbale.",
+      "source": "al-Nahl 16:5",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; complément d'objet d'un verbe supprimé, « Il a créé », au nasb par la fatha"
+        },
+        {
+          "role": "verbe au passé, fixé sur la fatha ; son agent est caché : « Il » ; -hâ est son complément d'objet"
+        }
+      ]
+    },
+    {
+      "text": "Nous avons créé toute chose avec mesure : le nasb montre que « Nous avons créé » est dit de toutes les choses.",
+      "source": "al-Qamar 54:49"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dans زَيْدًا ضَرَبْتُ (Zaydan darabtu), « c'est Zayd que j'ai frappé », le verbe n'a pas d'autre complément et régit Zaydan lui-même : un complément d'objet placé en premier. Ajoutez -hu, et le verbe est occupé : ishtighâl."
+    },
+    {
+      "text": "Ils sont l'inverse l'un de l'autre. Dans l'ishtighâl, un seul régissant suit un nom et en porte le pronom. Dans le tanâzu', deux régissants viennent avant un seul nom, et tous deux le veulent."
+    }
+  ]
+}

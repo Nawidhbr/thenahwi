@@ -1,0 +1,104 @@
+{
+  "name": "İstigase ve nüdbe",
+  "alsoKnownAs": [
+    "istigase",
+    "istiğase",
+    "istigâse",
+    "nüdbe",
+    "müstegas",
+    "müstegas leh",
+    "müstegâs",
+    "mendub",
+    "mendûb",
+    "yardıma çağırma",
+    "arapça ağıt",
+    "va harfi"
+  ],
+  "definition": "İki özel seslenme: yardım için ya le-Zeydin li-Amrin, “Zeyd, Amr'a yetiş!”, acı için va Zeydah, “vah Zeyd!”.",
+  "facts": {
+    "english": "Seslenme (yardım çağrısı; ağıt)",
+    "state": "İstigase: lam ile cerr; nüdbe: münada gibi"
+  },
+  "body": [
+    "İkisi de seslenmenin şeklini seslenmekten fazlası için kullanır. İstigase, bir sıkıntıdan kurtarabilecek birini çağırır. Nüdbe, gitmiş biri veya bir ağrı için acı çığlığıdır. Cevap beklenmez.",
+    "يَا لَزَيْدٍ لِعَمْرٍو (ya le-Zeydin li-Amrin), “ey Zeyd, Amr'a yetiş!”, sözünde iki lam vardır. Yardıma çağrılan müstegastır; lamı fethalıdır, le-. Kendisi için yardım istenen müstegas lehtir; lamı kesrelidir, li-. Lam bir cer harfidir, bu yüzden iki ad da mecrurdur. Sondaki bir elif birinci lamın yerini tutabilir: يَا زَيْدَا لِعَمْرٍو (ya Zeyda li-Amrin). İkisi hiçbir zaman birlikte kullanılmaz.",
+    "Kendisine ağlanan mendubdur: وَا زَيْدَاهْ (va Zeydah), “vah Zeyd!”. Va yalnız nüdbe içindir; ya ise kimsenin onu sade bir seslenme sanamayacağı yerde kullanılır. Mendub, seslenilen herhangi bir ismin sonlarını alır: zamme ile وَا زَيْدُ (va Zeydü), nasb ile وَا عَبْدَ اللَّهِ (va Abdellahi). Sesi uzatmak için bir elif, vakıfta da ondan sonra bir he eklenebilir.",
+    "Yalnız bilinen birine, adıyla veya herkesin onun hakkında bildiği bir şeyle ağlanır. “Vah bir adam!” denmez. İki seslenmede de harf hazfedilemez."
+  ],
+  "recognise": [
+    "Ya'nın ardından fethalı le-: bir yardım çağrısı. Kimin için olduğunu görmek üzere ondan sonra li- arayın.",
+    "Bir isimden önce, uzun elifle, وَا (va): her zaman bir ağıt.",
+    "Ya'dan sonra uzun -a veya -ah ile biten bir ad: ma'naya bakın. Ardından li- geliyorsa yardım isteniyordur; biri ölmüş veya gitmişse bu bir ağıttır.",
+    "Ya le-'den sonra seslenilen şey, su gibi, yardım edemiyorsa konuşan ona şaşıyordur."
+  ],
+  "kinds": [
+    {
+      "name": "Müstegas",
+      "text": "Le-'den sonra mecrurdur. Ona atfedilen ikinci bir yardımcı, ya yeniden söylenmedikçe, li- alır."
+    },
+    {
+      "name": "Müstegas leh",
+      "text": "Li-'den sonra mecrurdur. Yardım edecek olan hazfedilebilir: “mazluma [yetişin]!”."
+    },
+    {
+      "name": "Taaccüb için seslenme",
+      "text": "Aynı şekil, şaşılacak bir şey hakkında söylenir: “ne su!”."
+    },
+    {
+      "name": "Bir ağrı için nüdbe",
+      "text": "Ağrıyan şeye bir kişiymiş gibi seslenilir: “vah başım!”."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Ey Allah'ım, Müslümanlara yetiş! Ömer bunu hançerlendiğinde söyledi.",
+      "source": "Katrü'n-neda",
+      "irab": [
+        {
+          "role": "nida harfi"
+        },
+        {
+          "role": "fethalı istigase lamı; müstegas, kesre ile mecrur"
+        },
+        {
+          "role": "kesreli lam; müstegas leh, ya ile mecrur"
+        }
+      ]
+    },
+    {
+      "text": "Vah Zeyd!",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "nüdbe harfi"
+        },
+        {
+          "role": "mendub, eliften önceki fethaya yerini bırakan bir zamme üzere mebni, mahallen mansub; elif sesi uzatır, he vakıfta eklenir"
+        }
+      ]
+    },
+    {
+      "text": "Vah Emirü'l-mü'minin!",
+      "source": "Katrü'n-neda",
+      "irab": [
+        {
+          "role": "nüdbe harfi"
+        },
+        {
+          "role": "mendub, fetha ile mansub; muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, ya ile mecrur; sonra nüdbe elifi ve vakıf he'si"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Sade bir münadadan size yönelmesi istenir: يَا زَيْدُ (ya Zeydü), zamme üzere mebni. Yardıma çağrılınca lam ona i'rabını geri verir: يَا لَزَيْدٍ (ya le-Zeydin), mecrur. Mendub ise münadanın sonlarını korur."
+    },
+    {
+      "text": "Taaccübün kendine ait fiil sigaları vardır: مَا أَحْسَنَ زَيْدًا (ma ahsene Zeyden), “Zeyd ne güzel!”. Bir şeyle birlikte ya le-, يَا لَلْعَجَبِ (ya le'l-acebi), “ne şaşılacak şey!”, yardıma çağırmanın şeklini ödünç alır."
+    }
+  ]
+}

@@ -3,7 +3,18 @@
   "name": "The present and future tense (muḍāriʿ)",
   "arabic": "الْفِعْلُ الْمُضَارِعُ",
   "transliteration": "al-fiʿl al-muḍāriʿ",
-  "alsoKnownAs": ["mudari", "muḍāriʿ", "mudhari", "fiil mudari", "present tense", "imperfect", "imperfect tense", "al-mustaqbal", "anaytu", "letters of the muḍāriʿ"],
+  "alsoKnownAs": [
+    "mudari",
+    "muḍāriʿ",
+    "mudhari",
+    "fiil mudari",
+    "present tense",
+    "imperfect",
+    "imperfect tense",
+    "al-mustaqbal",
+    "anaytu",
+    "letters of the muḍāriʿ"
+  ],
   "category": "verb",
   "definition": "The verb for what happens now or later: yanṣuru, “he helps, he will help”. It begins with a hamza, n, y or t, and its end changes in the sentence.",
   "facts": {
@@ -53,18 +64,27 @@
     {
       "arabic": "يَنْصُرُ",
       "text": "He helps, or he will help.",
-      "source": "al-Amthila",
+      "source": "al-Amthila al-mukhtalifa",
       "irab": [
-        { "word": "يَنْصُرُ", "role": "root n-ṣ-r, pattern yafʿulu; the yāʾ is the added letter; muḍāriʿ in rafʿ with ḍamma; its doer is a hidden “he”" }
+        {
+          "word": "يَنْصُرُ",
+          "role": "root n-ṣ-r, pattern yafʿulu; the yāʾ is the added letter; muḍāriʿ in rafʿ with ḍamma; its doer is a hidden “he”"
+        }
       ]
     },
     {
       "arabic": "لَمْ يَنْصُرْ",
       "text": "He did not help.",
-      "source": "al-Amthila",
+      "source": "al-Amthila al-mukhtalifa",
       "irab": [
-        { "word": "لَمْ", "role": "particle of negation: it puts the verb in jazm and turns its time to the past" },
-        { "word": "يَنْصُرْ", "role": "muḍāriʿ in jazm with sukūn; its doer is a hidden “he”" }
+        {
+          "word": "لَمْ",
+          "role": "particle of negation: it puts the verb in jazm and turns its time to the past"
+        },
+        {
+          "word": "يَنْصُرْ",
+          "role": "muḍāriʿ in jazm with sukūn; its doer is a hidden “he”"
+        }
       ]
     },
     {
@@ -72,8 +92,14 @@
       "text": "You alone we worship.",
       "source": "al-Fātiḥa 1:5",
       "irab": [
-        { "word": "إِيَّاكَ", "role": "separate pronoun, the object put first, in the place of naṣb" },
-        { "word": "نَعْبُدُ", "role": "muḍāriʿ in rafʿ with ḍamma; the nūn is for “we”, which is its hidden doer" }
+        {
+          "word": "إِيَّاكَ",
+          "role": "separate pronoun, the object put first, in the place of naṣb"
+        },
+        {
+          "word": "نَعْبُدُ",
+          "role": "muḍāriʿ in rafʿ with ḍamma; the nūn is for “we”, which is its hidden doer"
+        }
       ]
     },
     {
@@ -81,9 +107,18 @@
       "text": "I will not leave the land.",
       "source": "Yūsuf 12:80",
       "irab": [
-        { "word": "فَلَنْ", "role": "the fāʾ joins; lan denies the future and puts the verb in naṣb" },
-        { "word": "أَبْرَحَ", "role": "muḍāriʿ in naṣb with fatḥa; a complete verb here, “to leave”; the hamza is for “I”, its hidden doer" },
-        { "word": "الْأَرْضَ", "role": "its object, in naṣb with fatḥa" }
+        {
+          "word": "فَلَنْ",
+          "role": "the fāʾ joins; lan denies the future and puts the verb in naṣb"
+        },
+        {
+          "word": "أَبْرَحَ",
+          "role": "muḍāriʿ in naṣb with fatḥa; a complete verb here, “to leave”; the hamza is for “I”, its hidden doer"
+        },
+        {
+          "word": "الْأَرْضَ",
+          "role": "its object, in naṣb with fatḥa"
+        }
       ]
     }
   ],
@@ -98,23 +133,82 @@
     }
   ],
   "passages": [
-    { "book": "ajurrumiyya", "lesson": 9, "text": 1 },
-    { "book": "izzi", "lesson": 7, "text": 1 },
-    { "book": "qatr", "lesson": 3, "text": 0 },
-    { "book": "kafiya", "lesson": 184, "text": 0 }
+    {
+      "book": "ajurrumiyya",
+      "lesson": 9,
+      "text": 1
+    },
+    {
+      "book": "izzi",
+      "lesson": 7,
+      "text": 1
+    },
+    {
+      "book": "qatr",
+      "lesson": 3,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 184,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "amthila", "lesson": 5 },
-    { "book": "ajurrumiyya", "lesson": 9 },
-    { "book": "izzi", "lesson": 7 },
-    { "book": "hidaya", "lesson": 47 },
-    { "book": "qatr", "lesson": 3 },
-    { "book": "marah", "lesson": 15 },
-    { "book": "kafiya", "lesson": 184 },
-    { "book": "kafiya", "lesson": 185 }
+    {
+      "book": "amthila",
+      "lesson": 5
+    },
+    {
+      "book": "ajurrumiyya",
+      "lesson": 9
+    },
+    {
+      "book": "izzi",
+      "lesson": 7
+    },
+    {
+      "book": "hidaya",
+      "lesson": 47
+    },
+    {
+      "book": "qatr",
+      "lesson": 3
+    },
+    {
+      "book": "marah",
+      "lesson": 15
+    },
+    {
+      "book": "kafiya",
+      "lesson": 184
+    },
+    {
+      "book": "kafiya",
+      "lesson": 185
+    }
   ],
-  "quiz": ["amthila-5-2", "qatr-3-1", "ajurrumiyya-9-4", "hidaya-47-3", "qatr-3-5"],
-  "related": ["madi", "amr", "fil", "nawasib-jawazim", "afal-khamsa", "nun-al-tawkid"],
+  "quiz": [
+    "amthila-5-2",
+    "qatr-3-1",
+    "ajurrumiyya-9-4",
+    "hidaya-47-3",
+    "qatr-3-5"
+  ],
+  "related": [
+    "madi",
+    "amr",
+    "fil",
+    "nawasib-jawazim",
+    "afal-khamsa",
+    "nun-al-tawkid"
+  ],
   "term": "mudari",
-  "books": ["ajurrumiyya", "izzi", "qatr", "shafiya", "kafiya"]
+  "books": [
+    "ajurrumiyya",
+    "izzi",
+    "qatr",
+    "shafiya",
+    "kafiya"
+  ]
 }

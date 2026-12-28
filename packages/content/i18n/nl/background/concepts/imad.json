@@ -4,16 +4,113 @@
     "'imad",
     "imad",
     "fasl",
-    "voornaamwoord van de scheiding"
+    "damir al-fasl",
+    "damir al-'imad",
+    "voornaamwoord van de scheiding",
+    "scheidend voornaamwoord",
+    "koppelwerkwoord Arabisch"
   ],
-  "definition": "Een los voornaamwoord van raf' tussen de mubtada' en een bepaalde khabar, om te laten zien dat wat volgt de khabar is en geen bijvoeglijk naamwoord; de Basrische grammatici noemen het fasl, de Kufiërs 'imad, “steun”.",
+  "definition": "Een voornaamwoord tussen mubtada' en khabar dat laat zien dat de khabar gekomen is: huwa in Zaydun huwa al-qa'imu, “Zayd is degene die staat”.",
+  "facts": {
+    "english": "Geen vast woord; het doet wat het koppelwerkwoord “is” doet",
+    "state": "Geen: geen plaats in de i'rab (al-Khalil)",
+    "asks": "Khabar of bijvoeglijk naamwoord?"
+  },
   "body": [
-    "In zaydun huwa al-qa'imu voorkomt het voornaamwoord huwa dat al-qa'imu gelezen wordt als bijvoeglijk naamwoord bij zaydun, en het voegt nadruk toe: “Zayd is degene die staat”. De Basrische grammatici meenden dat het helemaal geen plaats in de i'rab heeft (la mahall lahu); de Kufiërs gaven het een plaats, in de toestand van wat ervoor of erna kwam, en de Insaf vermeldt de kwestie. In het verslag van al-Zubaydi over de mas'ala zunburiyya verklaart een aantekening het antwoord van al-Kisa'i, fa-idha huwa iyyaha, in deze termen: hij nam huwa als een 'imad en zette wat erop volgt in nasb.",
-    "Het gangbare voorbeeld van de handboeken is een vers van de Koran, waar het voornaamwoord tussen kunta en zijn khabar staat."
+    "Een luisteraar die زَيْدٌ الْقَائِمُ (Zaydun al-qa'imu) hoort, kan het opvatten als een naam met zijn beschrijving, “Zayd, degene die staat”, en op de rest wachten. Een klein woord maakt het duidelijk: زَيْدٌ هُوَ الْقَائِمُ (Zaydun huwa al-qa'imu), “Zayd is degene die staat”. Huwa laat zien dat de khabar gekomen is. De Basrische grammatici noemen het fasl, “scheiding”, omdat het de khabar van een bijvoeglijk naamwoord scheidt. De Kufiërs noemen het 'imad, “steun”.",
+    "Het heeft de vorm van een los voornaamwoord van raf' en komt overeen met de mubtada': huwa voor één man, hum voor mannen, anta voor “jij”. De khabar erna moet bepaald zijn, want alleen dan is er een twijfel om weg te nemen. Of hij is een overtreffende vorm met min (af'alu min), “beter dan”, die op een bepaald naamwoord lijkt doordat hij geen al- kan krijgen.",
+    "Het staat ook na kana, inna en zanna, en daar zie je dat het niets verandert. In “U was de Waker over hen” (al-Ma'ida 5:117) blijft het woord al-raqiba in nasb als de khabar van kana, alsof anta er niet stond. Mettertijd is men het ook gaan gebruiken waar niemand op een dwaalspoor kon raken, zoals in dit vers.",
+    "Wat is het dan? Voor al-Khalil is het een partikel in de gedaante van een voornaamwoord, zonder plaats in de i'rab. Anderen noemen het een naamwoord dat door niets geregeerd wordt. De Kufiërs gaven het een plaats, in de toestand van het woord ervoor of erna. En sommige Arabieren behandelen het als een echte mubtada' met het volgende woord als zijn khabar. Zij zeggen كَانَ زَيْدٌ هُوَ أَفْضَلُ مِنْ عَمْرٍو (kana Zaydun huwa afdalu min 'Amrin), met raf'."
+  ],
+  "recognise": [
+    "Zoek huwa, hiya, hum, anta of zo'n voornaamwoord tussen twee naamwoorden die als mubtada' en khabar bij elkaar horen.",
+    "Controleer het woord erna: het heeft al- of is op een andere manier bepaald, of het is een overtreffende vorm met min.",
+    "Haal het voornaamwoord weg. Als de zin overeind blijft en er alleen een twijfel terugkomt, was het een fasl.",
+    "Kijk na kana naar de uitgang van het volgende woord. In nasb: een fasl. In raf': het voornaamwoord is een mubtada'."
+  ],
+  "compare": [
+    {
+      "text": "In قُلْ هُوَ اللَّهُ أَحَدٌ (qul huwa Allahu ahadun), “zeg: Hij is God, Eén” (al-Ikhlas 112:1), staat huwa vooraan, en een hele zin erna verklaart het. Dat is het voornaamwoord van de zaak, een echte mubtada'. De fasl staat in het midden en wordt door niets verklaard."
+    },
+    {
+      "text": "Een bijvoeglijk naamwoord volgt zijn naamwoord met niets ertussen. Zodra huwa ertussen staat, is het tweede woord geen bijvoeglijk naamwoord maar de khabar."
+    }
   ],
   "examples": [
     {
-      "text": "Koran 5:117: anta is het voornaamwoord van de scheiding tussen het ism van kana en zijn khabar al-raqiba."
+      "text": "U was de Waker over hen.",
+      "source": "al-Ma'ida 5:117",
+      "irab": [
+        {
+          "role": "kana, een madi, mabni op de sukun; -ta, “jij”, is haar ism, op de plaats van de raf'"
+        },
+        {
+          "role": "voornaamwoord van de scheiding, zonder plaats in de i'rab"
+        },
+        {
+          "role": "khabar van kana, in nasb met de fatha"
+        },
+        {
+          "role": "partikel van de jarr met een voornaamwoord op de plaats van de jarr; verbonden aan al-raqiba"
+        }
+      ]
+    },
+    {
+      "text": "Zayd is degene die staat.",
+      "source": "de Kafiya",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma"
+        },
+        {
+          "role": "voornaamwoord van de scheiding, zonder plaats in de i'rab"
+        },
+        {
+          "role": "khabar, in raf' met de damma"
+        }
+      ]
+    },
+    {
+      "text": "Zayd was beter dan 'Amr.",
+      "source": "de Kafiya",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha; ze zet het eerste naamwoord in raf' en het tweede in nasb"
+        },
+        {
+          "role": "het ism van kana, in raf' met de damma"
+        },
+        {
+          "role": "voornaamwoord van de scheiding, zonder plaats"
+        },
+        {
+          "role": "khabar van kana, in nasb met de fatha"
+        },
+        {
+          "role": "partikel van de jarr en zijn naamwoord, in jarr met de kasra; verbonden aan afdala"
+        }
+      ]
+    },
+    {
+      "text": "Dit is voorwaar het ware verhaal.",
+      "source": "Al 'Imran 3:62",
+      "irab": [
+        {
+          "role": "een partikel dat bevestigt; het zet het eerste naamwoord in nasb"
+        },
+        {
+          "role": "het ism van inna: een mabni naamwoord, op de plaats van de nasb"
+        },
+        {
+          "role": "de lam van nadruk bij het voornaamwoord van de scheiding"
+        },
+        {
+          "role": "khabar van inna, in raf' met de damma"
+        },
+        {
+          "role": "zijn bijvoeglijk naamwoord, in raf' met de damma"
+        }
+      ]
     }
   ]
 }

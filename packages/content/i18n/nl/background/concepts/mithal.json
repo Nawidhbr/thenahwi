@@ -2,18 +2,103 @@
   "name": "Het werkwoord met een zwakke eerste letter (mithal)",
   "alsoKnownAs": [
     "mithal",
-    "werkwoord met zwakke eerste stamletter"
+    "al-mithal",
+    "fi'l mithal",
+    "mu'tall al-fa'",
+    "geassimileerd werkwoord",
+    "werkwoord met zwakke eerste stamletter",
+    "eerste radicaal zwak",
+    "verba primae w",
+    "wa'ada ya'idu"
   ],
-  "definition": "Een werkwoord waarvan de eerste stamletter een waw of een ya' is, zoals wa'ada; mithal, “gelijkend”, genoemd omdat zijn madi lijkt op die van het gave werkwoord.",
+  "definition": "Een werkwoord met een waw of een ya' als eerste stamletter, zoals wa'ada, “beloven”. De waw valt weg in de mudari': ya'idu, “hij belooft”.",
+  "facts": {
+    "english": "Geassimileerd werkwoord",
+    "opposite": "الصَّحِيحُ (al-sahih), het gave werkwoord"
+  },
   "body": [
-    "De waw van een mithal valt weg in de mudari' en de gebiedende wijs van de bab van daraba (wa'ada, ya'idu, 'id), en in de masdar op het patroon 'ida; hij blijft waar de mudari' er een fatha of damma na heeft (wajila, yawjalu). In het patroon ifta'ala wordt hij een ta' (itta'ada). De Marah al-arwah en de 'Izzi geven hem een eigen hoofdstuk."
+    "In وَعَدَ (wa'ada), “hij beloofde”, is de eerste stamletter een waw. In de madi gebeurt er niets mee: hij krijgt zijn klinker zoals elke andere letter. Daar komt de naam vandaan. Mithal is “gelijkend”, want het werkwoord draagt de klinkers zoals het gave. De Marah al-arwah kent een tweede reden: zijn gebiedende wijs عِدْ ('id), “beloof!”, heeft twee letters, zoals die van een hol werkwoord.",
+    "In de mudari' is de waw weg: يَعِدُ (ya'idu), “hij belooft”, uit يَوْعِدُ (yaw'idu). Een waw tussen de ya' van het voorvoegsel en een kasra is zwaar, dus valt hij weg. Ta'idu en a'idu volgen, en de gebiedende wijs ook. Hij valt ook weg uit de masdar op de maat fi'la, waar een ta' aan het eind hem vergoedt: عِدَةٌ ('idatun), “een belofte”.",
+    "Zonder kasra erna blijft de waw: وَجِلَ يَوْجَلُ (wajila yawjalu), “bang zijn”, en in het passief يُوعَدُ (yu'adu), “hem wordt beloofd”. Toch heeft وَضَعَ يَضَعُ (wada'a yada'u), “neerzetten”, een fatha en geen waw. Het was yawdi'u, leggen de boeken uit: de waw viel weg voor de kasra, en daarna maakte de keelletter 'ayn van de kasra een fatha.",
+    "Een ya' op de eerste plaats valt niet weg: يَسَرَ يَيْسِرُ (yasara yaysiru), “met lootpijlen spelen”. In het patroon ifta'ala worden beide letters een ta' en smelten ze samen met de ta' van het patroon: اتَّعَدَ (itta'ada), “hij nam een belofte aan”."
+  ],
+  "recognise": [
+    "Kijk naar de madi: een drieletterig werkwoord dat met een waw of een ya' begint, zoals wa'ada of waritha, “erven”.",
+    "Kijk naar de mudari'. Blijven er na het voorvoegsel maar twee stamletters over, zoals in ya'idu, dan is er aan het begin een waw weggevallen. De 'Izzi noemt dit het bewijs dat de wortel een waw heeft.",
+    "Een gebiedende wijs van twee letters kan ervan komen: 'id, hab, “geef!”. De mudari' beslist: yahabu, “hij geeft”, heeft geen lange klinker, en die van een hol werkwoord wel."
+  ],
+  "kinds": [
+    {
+      "name": "Met waw",
+      "text": "De waw valt weg voor een kasra en blijft elders."
+    },
+    {
+      "name": "Met ya'",
+      "text": "De ya' valt niet weg. Zonder klinker na een damma wordt hij een waw: aysara yusiru, “rijk worden”."
+    }
   ],
   "examples": [
     {
-      "text": "wa'ada, ya'idu, 'id: de waw valt weg in de mudari' en de gebiedende wijs."
+      "text": "wa'ada, ya'idu, 'id, “beloven”: de waw valt weg in de mudari' en de gebiedende wijs.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "madi, wortel w-'-d, maat fa'ala: er is niets veranderd"
+        },
+        {
+          "role": "mudari', uit yaw'idu op de maat yaf'ilu: de waw viel weg tussen de ya' en de kasra"
+        },
+        {
+          "role": "gebiedende wijs, uit ta'idu zonder zijn voorvoegsel; de 'ayn heeft een klinker, dus is er vooraan geen hamza nodig"
+        }
+      ]
     },
     {
-      "text": "itta'ada: de waw wordt een ta' in ifta'ala."
+      "text": "itta'ada, “hij nam een belofte aan”: de waw wordt een ta' in ifta'ala.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "madi van ifta'ala, wortel w-'-d: de waw werd een ta' en smolt samen met de toegevoegde ta'"
+        }
+      ]
+    },
+    {
+      "text": "De satan belooft jullie armoede.",
+      "source": "al-Baqara 2:268",
+      "irab": [
+        {
+          "role": "mubtada', in raf' met de damma"
+        },
+        {
+          "role": "mudari' in raf' met de damma, uit yaw'idu; zijn fa'il is verborgen: “hij”; -kum is zijn eerste maf'ul bihi, op de plaats van de nasb; de zin is de khabar"
+        },
+        {
+          "role": "tweede maf'ul bihi, in nasb met de fatha"
+        }
+      ]
+    },
+    {
+      "text": "Hij heeft niet verwekt en is niet verwekt.",
+      "source": "al-Ikhlas 112:3",
+      "irab": [
+        {
+          "role": "ontkent en zet het werkwoord in jazm"
+        },
+        {
+          "role": "mudari' in jazm met de sukun, wortel w-l-d, uit yawlidu: de waw viel weg voor de kasra; zijn fa'il is verborgen: “Hij”"
+        },
+        {
+          "role": "de waw verbindt; lam zoals hiervoor"
+        },
+        {
+          "role": "mudari' in het passief, in jazm met de sukun: er volgt een fatha, dus blijft de waw, als een lange u; zijn na'ib al-fa'il is verborgen: “Hij”"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Beide kunnen een gebiedende wijs van twee letters hebben: 'id, “beloof!”, en قُلْ (qul), “zeg!”. In 'id ontbreekt de eerste stamletter, in qul de middelste. De madi houdt ze uit elkaar: wa'ada begint met een waw, قَالَ (qala), “hij zei”, heeft een alif in het midden."
     }
   ]
 }

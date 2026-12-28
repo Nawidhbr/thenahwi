@@ -5,19 +5,98 @@
     "cevazim",
     "nasb harfleri",
     "cezm harfleri",
-    "muzariyi nasb ve cezm edenler"
+    "nasb eden harfler",
+    "cezm eden harfler",
+    "cezm edatları",
+    "nasb edatları",
+    "en len key izen",
+    "lem lemma",
+    "muzariyi nasbeden harfler",
+    "şart edatları"
   ],
-  "definition": "Muzariyi ref'den çıkaran harfler: onu on tanesi mansub, on sekiz tanesi meczum yapar (Acurrumiyye).",
+  "definition": "Muzarinin sonunu değiştiren kelimeler: len, “-meyecek”, nasb eder (len yadribe); lem, “-medi”, cezm eder (lem yadrib).",
+  "facts": {
+    "english": "Karşılığı yok",
+    "plural": "نَوَاصِبُ، جَوَازِمُ (müfredi nasıb, cazim)"
+  },
   "body": [
-    "Muzari, üzerine bir şey gelene kadar merfudur. Nevasıb: en, len, izen, key, key lamı, cuhud lamı, hatta ve fe, vav ve ev ile cevap. Cevazim: lem, lemma, e-lem, e-lemma, emir lamı, nehiy la'sı ve şart kelimeleri in, ma, men, mehma, izma, eyy, meta, eyyane, eyne, enna, haysüma, keyfema (ve şiirde iza).",
-    "Nasbda müfred fiil fetha alır (len yadribe); cezmde sükun alır (lem yadrib); -ani, -une, -ine ile biten fiiller ikisinde de nunlarını kaybeder."
+    "Fiil-i muzari, üzerine bunu değiştiren bir kelime gelinceye kadar merfudur. يَضْرِبُ (yadribü), “vurur”, bir nasb kelimesinden sonra yadribe, bir cezm kelimesinden sonra yadrib olur. -ani, -une veya -ine ile biten ef'al-i hamse ikisinde de nununu kaybeder.",
+    "Dört kelime kendi başına nasb eder: أَنْ (en, “-mek, -mesi”), لَنْ (len, “-meyecek”), كَيْ (key, “-sin diye”) ve إِذَنْ (izen, “öyleyse”). Acurrumiyye on tane sayar; ta'lil lamını, menfi kane'den sonraki lamı (cuhud lamı), hatta'yı (“-inceye kadar”), bir talebe veya nefye cevapta gelen fe- ile ve-'yi ve ev'i (“-inceye kadar, -medikçe”) ekler. Basralılar bu altısından sonra işi söylenmeyen bir أَنْ harfinin yaptığını söyler.",
+    "Tek fiili lem, lemma (“henüz -medi”), emir lamı ve “yapma” diyen la cezm eder. İki fiili şart kelimeleri cezm eder: إِنْ (in, “eğer”), مَنْ (men, “kim”), ma (“ne”), meta (“ne zaman”), eynema (“nerede”) ve başkaları. Acurrumiyye on sekiz cezm kelimesi sayar ve iza'yı, “-dığında”, yalnız şiirde cezm eden bir kelime olarak anar. Onun saydığı keyfema'yı, “nasıl -se”, Kufeliler sayar, Basralılar saymaz.",
+    "Kelimelerden ikisi dikkat ister. İzen yalnız cümlesinin başında ve gelecek hakkındaki bir fiilin önünde amel eder. Bir bilme fiilinden sonra ise أَنْ, أَنَّ (enne) harfinin hafifletilmiş şeklidir ve fiili merfu bırakır: عَلِمْتُ أَنْ سَيَقُومُ (alimtü en se-yakumü), “kalkacağını biliyorum”."
+  ],
+  "recognise": [
+    "Lem mi, len mi? Lem geçmişten söz eder ve cezm eder, len gelecekten söz eder ve nasb eder.",
+    "Fiilden önce li-: “-mek için” nasb eder; “-sin” cezm eder, لِيَنْصُرْ (li-yensur), “yardım etsin”, gibi.",
+    "Fiilden önce la: “yapma” cezm eder; “yapmaz” hiçbir şeyi değiştirmez.",
+    "Bir talepten veya nefyden sonra fiilden önce fe- veya ve-: fiil ona cevap veriyorsa nasb.",
+    "“Eğer”, “kim”, “nerede” ve benzerleri: iki meczum fiil arayın."
+  ],
+  "kinds": [
+    {
+      "name": "Kendi başına nasb edenler",
+      "text": "En, len, key ve izen: “vurmayacak”."
+    },
+    {
+      "name": "Söylenmeyen en ile nasb edenler",
+      "text": "Li-, hatta, ev ve cevabın fe- veya ve-'sinden sonra: “yazmak için oturdum”."
+    },
+    {
+      "name": "Tek fiili cezm edenler",
+      "text": "Lem, lemma, emir lamı ve “yapma” diyen la: “vurma”."
+    },
+    {
+      "name": "İki fiili cezm edenler",
+      "text": "Şart kelimeleri: “vurursan vururum”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "أَنْ (en) ile أَنَّ (enne) ikisi de “-dığı, -mesi” ma'nasını verir. Birincisi fiil-i muzarinin önüne gelir ve onu nasb eder; ikincisi bir ismin önüne gelir ve onu nasb eder. Bir bilme fiilinden sonra hafifletilmiş enne birincisine benzer, ama fiili merfu bırakır."
+    }
   ],
   "examples": [
     {
-      "text": "dövmeyecek: nasb."
+      "text": "Vurmayacak: nasb."
     },
     {
-      "text": "dövmedi: cezm."
+      "text": "Vurmadı: cezm."
+    },
+    {
+      "text": "Oruç tutmanız sizin için daha hayırlıdır.",
+      "source": "Bakara 2/184",
+      "irab": [
+        {
+          "role": "vav atf harfi; en nasb eder ve fiilini masdar yapar: “oruç tutmanız”"
+        },
+        {
+          "role": "fiil-i muzari, mansub, alameti nunun hazfi; vav zamiri failidir. “Oruç tutmanız” mübtedadır"
+        },
+        {
+          "role": "haberidir, zamme ile merfu"
+        },
+        {
+          "role": "li- cer harfi ve zamir, mahallen mecrur"
+        }
+      ]
+    },
+    {
+      "text": "Senin göğsünü açmadık mı?",
+      "source": "İnşirah 94/1",
+      "irab": [
+        {
+          "role": "hemze istifham içindir; lem cezm eder"
+        },
+        {
+          "role": "fiil-i muzari, sükun ile meczum; faili müstetir nahnü zamiridir"
+        },
+        {
+          "role": "li- cer harfi ve zamir, mahallen mecrur"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub; kef zamiri mahallen mecrur"
+        }
+      ]
     }
   ]
 }

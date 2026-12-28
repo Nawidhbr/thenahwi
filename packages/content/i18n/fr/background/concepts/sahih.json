@@ -4,21 +4,92 @@
   "alsoKnownAs": [
     "sahih",
     "sahîh",
+    "al-sahih",
+    "fi'l sahih",
     "verbe sain",
+    "verbe sain arabe",
+    "verbe régulier arabe",
     "salim",
-    "sâlim"
+    "sâlim",
+    "fi'l salim"
   ],
-  "definition": "Un verbe dont les lettres radicales ne comprennent aucune des lettres faibles : wâw, yâ' et alif.",
+  "definition": "Un verbe sans lettre faible (wâw, yâ' ou alif) dans sa racine, comme nasara, « aider ». Dans la plupart des manuels, il n'a ni hamza ni lettre redoublée.",
+  "facts": {
+    "english": "Verbe sain, verbe régulier",
+    "opposite": "الْمُعْتَلُّ (al-mu'tall), le verbe faible"
+  },
   "body": [
-    "نَصَرَ، ضَرَبَ، كَتَبَ sont sains. Leurs lettres restent telles quelles dans toutes les formes, si bien que leur conjugaison suit exactement les schèmes.",
-    "Parmi les verbes sains, les livres distinguent le sâlim (sans hamza et sans lettre redoublée, comme نَصَرَ), le mahmûz (avec une hamza, comme أَكَلَ) et le mudâ'af (dont la deuxième et la troisième radicale sont identiques, comme مَدَّ). L'outil de conjugaison de The Nahwi travaille sur le sâlim."
+    "Tout verbe se mesure sur فَعَلَ (fa'ala) : sa première lettre radicale s'appelle le fâ', la deuxième le 'ayn, la troisième le lâm. Dans نَصَرَ (nasara), « il a aidé », ce sont nûn, sâd et râ'. Aucune n'est un wâw, un yâ' ou un alif, les lettres faibles qui se changent l'une en l'autre ou tombent. Toutes trois s'entendent donc dans chaque forme : يَنْصُرُ (yansuru), « il aide », اُنْصُرْ (unsur), « aide ! », نَاصِرٌ (nâsirun), « celui qui aide ».",
+    "L'étendue du nom diffère d'un livre à l'autre. Dans al-Binâ', al-Maqsûd et Marâh al-arwâh, un verbe sain n'a ni lettre faible, ni hamza, ni lettre redoublée. أَكَلَ (akala), « il a mangé », et مَدَّ (madda), « il a étendu », n'y sont donc pas sains. Al-Shâfiya ne divise qu'en deux : ce qui a une lettre faible est faible, et tout le reste est sain, avec akala et madda. Al-'Izzî appelle le verbe exempt des trois السَّالِمُ (al-sâlim). Tout verbe sâlim est donc sahîh au sens large d'al-Shâfiya, mais akala y est sahîh sans être sâlim.",
+    "Marâh al-arwâh donne la raison du sens strict. Une hamza peut s'adoucir en une lettre faible, et l'une de deux lettres semblables peut elle aussi se changer en une lettre faible. De tels verbes ne gardent pas toujours leurs lettres.",
+    "Seule la racine compte. أَكْرَمَ (akrama), « il a honoré », commence par une hamza, mais cette hamza est ajoutée. Sa racine est k-r-m, et le verbe est sain. Le verbe sain est aussi la mesure de tous les autres. Al-Maqsûd se termine par ce conseil : formez chaque forme comme vous le feriez d'un verbe sain, et ne changez que ce qu'une règle vous dit de changer."
+  ],
+  "recognise": [
+    "Prenez le passé à la forme « il » et laissez de côté les lettres ajoutées. Ce qui reste est la racine.",
+    "Cherchez-y un wâw, un yâ' ou un alif. Un alif y est toujours un wâw ou un yâ' changé ; qâla, « il a dit », et ramâ, « il a lancé », sont donc faibles.",
+    "Cherchez une hamza, ou la même lettre deux fois à la fin. Avec l'une de ces choses, la plupart des manuels n'appellent plus le verbe sain.",
+    "Si vous n'en trouvez aucune, le verbe est sain, et ses formes suivent exactement les schèmes."
+  ],
+  "kinds": [
+    {
+      "name": "Exempt des trois (sâlim)",
+      "text": "Pas de lettre faible, pas de hamza, pas de redoublement. Pour les livres stricts, c'est le seul verbe sain."
+    },
+    {
+      "name": "Avec une hamza (mahmûz)",
+      "text": "Sain dans al-Shâfiya, une sorte à part dans les manuels."
+    },
+    {
+      "name": "Géminé (mudâ'af)",
+      "text": "Deuxième et troisième lettres radicales semblables. Sain dans al-Shâfiya, une sorte à part dans les manuels."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le verbe sain garde ses lettres : نَصَرْتُ (nasartu), « j'ai aidé », a encore les trois. Le verbe faible peut en perdre une : قُلْتُ (qultu), « j'ai dit », n'a que le qâf et le lâm de q-w-l. En nahw, les deux mots ne regardent que la dernière lettre, parce que c'est là que se tiennent les finales. يَقُومُ (yaqûmu), « il se lève », est donc faible en sarf et compte comme sain en nahw (al-Kâfiya)."
+    }
   ],
   "examples": [
     {
-      "text": "kataba yaktubu : sain ; chaque lettre reste."
+      "text": "kataba yaktubu, « écrire » : chaque lettre radicale reste.",
+      "irab": [
+        {
+          "role": "passé, racine k-t-b, mesure fa'ala : le kâf est le fâ', le tâ' le 'ayn, le bâ' le lâm"
+        },
+        {
+          "role": "mudâri', mesure yaf'ulu : le yâ' est un préfixe, et les trois lettres radicales suivent inchangées"
+        }
+      ]
     },
     {
-      "text": "akala, « il a mangé » : sain, avec une hamza (mahmûz)."
+      "text": "akala, « il a mangé » : sain pour al-Shâfiya, un verbe hamzé (mahmûz) pour les manuels."
+    },
+    {
+      "text": "akrama, « il a honoré » : sain, bien qu'il commence par une hamza.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "passé, racine k-r-m, mesure af'ala : la hamza appartient au schème, non à la racine"
+        }
+      ]
+    },
+    {
+      "text": "N'avons-Nous pas ouvert pour toi ta poitrine ?",
+      "source": "al-Sharh 94:1",
+      "irab": [
+        {
+          "role": "la hamza pose une question ; lam nie et met le verbe au jazm"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn ; racine sh-r-h, mesure naf'al, les trois lettres en place ; son agent est caché : « Nous »"
+        },
+        {
+          "role": "particule du jarr et son pronom, en position de jarr ; rattachée au verbe"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha ; le kâf est mudâf ilayhi, en position de jarr"
+        }
+      ]
     }
   ]
 }

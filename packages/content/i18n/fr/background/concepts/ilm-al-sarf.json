@@ -1,21 +1,91 @@
 {
   "name": "La morphologie (sarf)",
+  "title": "Qu'est-ce que le sarf (الصرف) ? La morphologie arabe",
   "transliteration": "'ilm al-sarf",
   "alsoKnownAs": [
     "sarf",
+    "serf",
     "'ilm al-sarf",
+    "ilm sarf",
+    "ilm as-sarf",
+    "c'est quoi le sarf",
     "tasrif",
     "tasrîf",
-    "morphologie arabe"
+    "morphologie arabe",
+    "conjugaison arabe",
+    "sarf et nahw"
   ],
-  "definition": "La science des formes des mots isolés : comment une même racine prend différents schèmes, et ce qui change à l'intérieur d'un mot, en dehors de sa finale.",
+  "definition": "Le sarf est la morphologie arabe : la science du mot isolé et des formes d'une même racine, comme nasara, « il a aidé », et nâsir, « celui qui aide ».",
+  "facts": {
+    "english": "Morphologie",
+    "asks": "Quelle est la forme de ce mot ?",
+    "opposite": "Le nahw, la science de la phrase"
+  },
   "body": [
-    "Le sarf, appelé aussi tasrîf, regarde un mot pour lui-même. Il étudie les schèmes (awzân) dans lesquels se coulent les lettres radicales, comment un verbe se conjugue selon les personnes et les temps, et comment des noms comme le participe actif et le participe passif dérivent d'une même racine.",
-    "Dans la madrasa, on lit d'ordinaire le sarf en premier, parce que le nahw parle des finales de mots dont l'étudiant doit déjà reconnaître les formes. Un dicton que répètent les maîtres appelle le sarf la mère des sciences et le nahw leur père."
+    "De la racine n-s-r viennent نَصَرَ (nasara), « il a aidé », يَنْصُرُ (yansuru), « il aide », نَاصِرٌ (nâsirun), « celui qui aide », et مَنْصُورٌ (mansûrun), « celui que l'on aide ». Chaque forme a un sens qu'aucune autre ne donne. C'est par là qu'al-'Izzî définit le sarf, ou tasrîf : faire passer une origine unique en différentes formes, pour des sens que l'on n'obtient que par elles. Dans la langue ordinaire, tasrîf veut dire « changement ».",
+    "Al-Shâfiya le définit comme la science : une connaissance de règles par lesquelles on connaît les situations des schèmes des mots qui ne sont pas l'i'râb. Les derniers termes tracent la frontière avec le nahw. La fin de yadribu, yadriba, yadrib est changée par des régissants et relève du nahw ; tout le reste de sa forme relève du sarf. Son objet est le nom déclinable et le verbe qui change. Les particules et les mots fixes n'ont pas de telles formes.",
+    "Qu'apprend-on d'abord ? La balance f-'-l, sur laquelle on pèse chaque mot, et un verbe sain à toutes ses personnes. Puis les schèmes nus et augmentés, puis les verbes faibles, géminés et hamzés, dont les lettres changent. Le fruit en est que l'on reconnaît un mot et que l'on peut le trouver, par sa racine, dans un dictionnaire. Al-Mabâdi', notre propre premier livre, gratuit (niveau 0), commence par le sarf et en explique un par un les premiers termes.",
+    "À l'origine, le sarf était une partie du nahw, comme dans al-Kitâb de Sîbawayh. Des savants plus tardifs nomment Mu'âdh al-Harrâ' de Koufa (m. 187/803) comme le premier à l'avoir traité à part, mais aucun livre de lui ne subsiste. Le plus ancien livre conservé est al-Tasrîf d'al-Mâzinî (m. 249/863). Les madrasas de l'Inde et des pays ottomans commencent par le sarf, avec Mîzân al-sarf et al-Amthila, car il faut connaître un mot avant de pouvoir juger de sa finale. Marâh al-arwâh appelle le sarf la mère des sciences et le nahw leur père."
+  ],
+  "recognise": [
+    "La question porte-t-elle sur l'intérieur d'un mot : sa racine, son schème, une lettre ajoutée ou manquante ? C'est du sarf.",
+    "Porte-t-elle sur le temps, la personne, l'actif et le passif, le singulier et le pluriel, ou sur la formation d'un participe ? C'est du sarf.",
+    "Porte-t-elle sur la dernière voyelle et sur ce qui l'amène ? C'est alors du nahw.",
+    "Pour travailler sur un mot comme le fait le sarf, trouvez les lettres radicales, pesez le mot sur f-'-l, et expliquez ce qui a été ajouté, changé ou supprimé."
   ],
   "examples": [
     {
-      "text": "D'une seule racine, n-s-r : il a aidé, il aide, celui qui aide, aidé."
+      "text": "D'une seule racine : il a aidé, il aide, celui qui aide, celui que l'on aide.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "racine n-s-r, schème fa'ala : passé, « il », actif"
+        },
+        {
+          "role": "schème yaf'ulu : un yâ' ajouté devant, mudâri', « il »"
+        },
+        {
+          "role": "schème fâ'il : un alif ajouté après la première radicale, participe actif"
+        },
+        {
+          "role": "schème maf'ûl : un mîm devant et un wâw avant la dernière lettre, participe passif"
+        }
+      ]
+    },
+    {
+      "text": "Si vous aidez Dieu, Il vous aidera.",
+      "source": "Muhammad 47:7",
+      "irab": [
+        {
+          "role": "particule de la condition ; comme particule, elle est en dehors du sarf"
+        },
+        {
+          "role": "racine n-s-r, mudâri' : le tâ' et le wâw disent « vous » (pluriel) ; son nûn est tombé, ce que le nahw explique comme un jazm"
+        },
+        {
+          "role": "le complément d'objet, au nasb par la fatha"
+        },
+        {
+          "role": "la même racine et le même temps, avec le yâ' de « il » ; kum, « vous », est le complément d'objet"
+        }
+      ]
+    },
+    {
+      "text": "Il a dit.",
+      "source": "Marâh al-arwâh",
+      "irab": [
+        {
+          "role": "racine q-w-l, schème fa'ala : qawala est devenu qâla, car un wâw voyellé après une fatha se change en alif"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le sarf regarde le mot à lui seul, le nahw le mot dans sa phrase. Pourquoi est-ce nâsir et non mansûr ? Le sarf répond. Pourquoi est-ce nâsirun ici et nâsiran là ? Le nahw répond."
+    },
+    {
+      "text": "Le terme sarf a un second sens. Dans mamnû' min al-sarf, « privé de sarf », c'est le tanwîn d'un nom pleinement décliné. C'est une affaire de finales, et cela relève du nahw."
     }
   ]
 }

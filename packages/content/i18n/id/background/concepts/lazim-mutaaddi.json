@@ -1,26 +1,114 @@
 {
   "name": "Lazim dan muta'addi",
   "alsoKnownAs": [
+    "fi'il lazim",
+    "fi'il muta'addi",
     "lazim",
     "muta'addi",
     "mutaaddi",
+    "fiil lazim dan mutaaddi",
+    "fi'il muta'adi",
     "ta'diyah",
-    "fi'il lazim",
-    "fi'il muta'addi"
+    "contoh fi'il lazim",
+    "contoh fi'il muta'addi",
+    "kata kerja transitif bahasa arab"
   ],
-  "definition": "Fi'il disebut lazim jika maknanya tetap pada fa'il dan tidak membutuhkan maf'ul bih, dan muta'addi jika maknanya melampaui kepada maf'ul.",
+  "definition": "Fi'il lazim berhenti pada fa'ilnya: “ia telah duduk”. Fi'il muta'addi melampauinya sampai kepada maf'ul bih: “ia telah memukul Zaid”.",
+  "facts": {
+    "english": "Kata kerja intransitif dan transitif",
+    "state": "Maf'ul bih dari yang muta'addi: nashab",
+    "asks": "Apakah perbuatan itu membutuhkan yang dikenainya?"
+  },
   "body": [
-    "Karuma, “mulia”, adalah lazim; dharaba, “memukul”, adalah muta'addi. Fi'il lazim dapat dijadikan muta'addi dengan tiga cara yang disebutkan kitab-kitab sharaf: dengan wazan af'ala (karuma, akrama, “memuliakan”), dengan wazan fa''ala, atau dengan huruf jar (dzahaba bihi, “ia membawanya pergi”). Wazan-wazan muthawa'ah berjalan ke arah sebaliknya dan menjadikan fi'il muta'addi lazim."
+    "قَعَدَ زَيْدٌ (qa'ada Zaidun), “Zaid telah duduk”, dipahami dengan fa'ilnya saja. ضَرَبَ (dharaba), “ia telah memukul”, tidak: orang menunggu untuk mendengar siapa yang dipukul. Fi'il pertama adalah lazim, “melekat”, karena maknanya tetap pada fa'il. Yang kedua adalah muta'addi, “melampaui”, karena ia sampai kepada maf'ul bih, yang dinashabkannya.",
+    "Sebagian fi'il hanya bisa lazim. Wazan fa'ula menerangkan tabiat, seperti حَسُنَ (hasuna), “baik atau elok”, dan tabiat tidak berpindah kepada orang lain. Fi'il-fi'il tentang kebersihan dan kekotoran, fi'il-fi'il tentang keadaan yang sementara, seperti sakit atau gembira, dan wazan infa'ala juga selalu lazim.",
+    "Fi'il lazim dapat dijadikan muta'addi. Dua cara mengubah bentuknya: wazan af'ala, dari jalasa, “ia telah duduk”, أَجْلَسْتُهُ (ajlastuhu), “aku telah mendudukkannya”; dan 'ain fi'il yang ditasydid, dari fariha, “ia telah gembira”, فَرَّحْتُ زَيْدًا (farrahtu Zaidan), “aku telah menggembirakan Zaid”. Yang ketiga adalah huruf jar, dan ia berlaku untuk fi'il apa pun: ذَهَبْتُ بِزَيْدٍ (dzahabtu bi-Zaidin), “aku telah membawa Zaid pergi”.",
+    "Perbedaan ini penting bagi fi'il majhul. Fi'il lazim tidak mempunyai maf'ul bih yang bisa menggantikan fa'il, maka dengan sendirinya ia tidak menghasilkan fi'il majhul dan tidak pula isim maf'ul."
+  ],
+  "recognise": [
+    "Tanyakan apakah perbuatan itu membutuhkan orang atau sesuatu yang dikenainya. Memukul membutuhkan yang dipukul; duduk tidak.",
+    "Cobalah menyambungkan -hu, “-nya”, pada fi'il itu: عَمِلْتُهُ ('amiltuhu), “aku telah mengerjakannya”. Jika itu benar, dan -hu tidak berarti perbuatan itu sendiri, fi'il itu muta'addi.",
+    "Lihatlah wazannya: fa'ula dan infa'ala tidak mempunyai maf'ul bih.",
+    "Jika fi'il itu sampai kepada isimnya hanya melalui huruf, seperti marra dengan bi-, ia lazim."
+  ],
+  "kinds": [
+    {
+      "name": "Lazim",
+      "text": "Tanpa maf'ul bih: “Zaid telah menjadi baik”."
+    },
+    {
+      "name": "Dengan satu maf'ul",
+      "text": "Macam yang biasa."
+    },
+    {
+      "name": "Dengan dua maf'ul",
+      "text": "Dua perkara yang berbeda, dan salah satunya boleh dibuang: “aku telah memberi Zaid satu dirham”."
+    },
+    {
+      "name": "Af'alul qulub",
+      "text": "“Mengetahui” dan “menyangka”: maf'ul kedua dikatakan tentang yang pertama, dan tidak satu pun boleh dibuang sendirian."
+    },
+    {
+      "name": "Dengan tiga maf'ul",
+      "text": "Tujuh fi'il yang berarti “memberitahukan”, seperti a'lama."
+    }
   ],
   "examples": [
     {
-      "text": "karuma, “dia telah mulia”: lazim."
+      "text": "Ia telah mulia: lazim.",
+      "source": "asy-Syafiyah",
+      "irab": [
+        {
+          "role": "akar kata k-r-m, wazan fa'ula, wazan tabiat: ia tidak mempunyai maf'ul bih"
+        }
+      ]
     },
     {
-      "text": "akrama, “dia telah memuliakan”: dijadikan muta'addi dengan wazan af'ala."
+      "text": "Ia telah memuliakan: akar kata yang sama, kini muta'addi.",
+      "source": "Bina' al-Af'al",
+      "irab": [
+        {
+          "role": "akar kata k-r-m, wazan af'ala: hamzah tambahan itu membuat fi'il sampai kepada maf'ul bih"
+        }
+      ]
     },
     {
-      "text": "dharaba, “dia telah memukul”: muta'addi."
+      "text": "Zaid telah memukul 'Amr.",
+      "source": "Hidayatun Nahwi",
+      "irab": [
+        {
+          "role": "fi'il madhi, muta'addi kepada satu maf'ul, mabni atas fathah"
+        },
+        {
+          "role": "fa'ilnya, marfu' dengan dhammah"
+        },
+        {
+          "role": "maf'ul bih, manshub dengan fathah"
+        }
+      ]
+    },
+    {
+      "text": "Sesungguhnya Kami telah memberimu al-Kautsar.",
+      "source": "al-Kautsar 108:1",
+      "irab": [
+        {
+          "role": "inna dengan isimnya, dhamir -na, pada tempat nashab"
+        },
+        {
+          "role": "fi'il madhi, muta'addi kepada dua maf'ul, mabni atas sukun; -na adalah fa'ilnya, kaf maf'ul pertamanya; jumlah itu khabar inna"
+        },
+        {
+          "role": "maf'ul kedua, manshub dengan fathah"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Keduanya berlawanan arah. Ta'diyah memberi fi'il sebuah maf'ul bih: jalasa, “ia telah duduk”, ajlasa, “ia telah mendudukkan”. Muthawa'ah mengambilnya: كَسَرَ (kasara), “ia telah memecahkannya”, انْكَسَرَ (inkasara), “ia telah pecah”."
+    },
+    {
+      "text": "Dalam مَرَرْتُ بِزَيْدٍ (marartu bi-Zaidin), “aku telah melewati Zaid”, Zaid tampak seperti maf'ul bih dalam bahasa Indonesia. Dalam bahasa Arab fi'ilnya lazim, dan Zaid majrur oleh huruf jar."
     }
   ]
 }

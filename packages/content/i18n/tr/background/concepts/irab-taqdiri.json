@@ -1,0 +1,118 @@
+{
+  "name": "Takdiri i'rab",
+  "alsoKnownAs": [
+    "takdiri i'rab",
+    "takdiri irab",
+    "takdirî i'rab",
+    "mukadder hareke",
+    "mukadder irab",
+    "lafzi ve takdiri irab",
+    "teazzür",
+    "istiskal",
+    "maksur isim irabı",
+    "menkus isim irabı"
+  ],
+  "definition": "Kurala göre var olan ama işitilemeyen i'rab: ca'e'l-feta, “genç geldi”, cümlesinde son harf olan elif zamme taşımaz.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "opposite": "lafzi i'rab, işitilen i'rab"
+  },
+  "body": [
+    "جَاءَ زَيْدٌ (ca'e Zeydün), “Zeyd geldi”, cümlesinde failin zammesini işitirsiniz. جَاءَ الْفَتَى (ca'e'l-feta), “genç geldi”, cümlesinde bir şey işitmezsiniz, oysa o da aynı derecede faildir. Nahivciler onun, elif üzerinde takdir edilen (mukadder) bir zamme ile merfu olduğunu söyler. Kural aynıdır; eksik olan yalnız sestir.",
+    "Bunun iki sebebi vardır. Birincisi harekenin imkansız olmasıdır (teazzür): elif hiçbir hareke taşıyamaz. İkincisi ağır gelmesidir (istiskal). الْقَاضِي (el-kadı), “kadı”, kelimesinde ya zamme veya kesre taşıyabilirdi, ama el-kadıyü dile ağır gelir; bu yüzden onlar söylenmez. Fetha hafiftir ve işitilir: رَأَيْتُ الْقَاضِيَ (raeytü'l-kadıye), “kadıyı gördüm”.",
+    "“Benim” zamirine muzaf olan ismin i'rabı da takdiridir. غُلَامِي (ğulami), “hizmetçim”, kelimesinde ya kendinden önce bir kesre ister; bu da başka bir harekeye yer bırakmaz. Bazıları bi-ğulami'deki kesrenin cerr alameti olduğunu söyledi. Cami bunu reddeder: kesre, bi- gelmeden önce de ya için oradaydı.",
+    "İllet harfiyle biten muzariler de aynı sebeplere uyar. Onların cezmi asla takdiri olmaz, çünkü cezmde harfin kendisi düşer."
+  ],
+  "recognise": [
+    "Kelimenin yerine Zeyd'i koyun. O değişir de kelime değişmezse kelimenin son harfine bakın.",
+    "Elif: bütün harekeler takdir edilir.",
+    "Kesreden sonra ya: zamme ve kesre takdir edilir, fetha işitilir.",
+    "İsmin sonunda “benim” zamiri: bütün harekeler takdir edilir.",
+    "“Bu” veya “kim” gibi mebni bir kelime olmadığından emin olun. Böyle bir kelimenin cümlede mahalli vardır, takdir edilen bir harekesi yoktur."
+  ],
+  "kinds": [
+    {
+      "name": "Elifle biten isim (maksur)",
+      "text": "Üç i'rabın hepsi takdir edilir. Elif-lamsız şekli feten'dir ve elif söyleyişte düşer."
+    },
+    {
+      "name": "Ya ile biten isim (menkus)",
+      "text": "Ref' ve cerr takdir edilir, nasb işitilir."
+    },
+    {
+      "name": "“Benim” zamirine muzaf isim",
+      "text": "Üçü de takdir edilir. Cem'-i müzekker-i salimde, müslimiyye, “Müslümanlarım”, kelimesinde ise yalnız ref' takdir edilir."
+    },
+    {
+      "name": "Elifle biten fiil",
+      "text": "Ref' ve nasb takdir edilir: “korkmayacak”."
+    },
+    {
+      "name": "Vav veya ya ile biten fiil",
+      "text": "Yalnız ref' takdir edilir; nasb işitilir: “atmayacak”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "İkisi de değişmeyen bir kelime için söylenir. El-feta değişebilirdi, ama son harfi buna engel olur: harekesi takdir edilir. هَؤُلَاءِ (haulai), “bunlar”, ise hiç değişmeyen kelimelerdendir: üzerinde hareke takdir edilmez, yalnız “ref' mahallindedir” deriz."
+    },
+    {
+      "text": "Takdir daha geniş bir sözdür: söylenmeyen herhangi bir şeyi var saymaktır; bir zamiri, hatta bütün bir fiili de. Takdiri i'rab onun kullanıldığı yerlerden biridir."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Genç geldi.",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, elif üzerinde takdir edilen zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Kadı hükmetmeyecek ve çağırmayacak: burada her fetha işitilir.",
+      "source": "Katrü'n-neda",
+      "irab": [
+        {
+          "role": "ismini nasb eden harf"
+        },
+        {
+          "role": "inne'nin ismi, ya üzerinde işitilen fetha ile mansub"
+        },
+        {
+          "role": "fiili nasb eden harf"
+        },
+        {
+          "role": "fiil-i muzari, ya üzerinde işitilen fetha ile mansub"
+        },
+        {
+          "role": "vav atf harfi; yine len"
+        },
+        {
+          "role": "fiil-i muzari, vav üzerinde işitilen fetha ile mansub; önceki fiile ma'tuf; o fiil len'i ile birlikte inne'nin haberidir"
+        }
+      ]
+    },
+    {
+      "text": "Musa bize dönünceye kadar.",
+      "source": "Taha 20/91",
+      "irab": [
+        {
+          "role": "“-inceye kadar”; ondan sonra söylenmeyen bir en nasb eder"
+        },
+        {
+          "role": "fiil-i muzari, fetha ile mansub"
+        },
+        {
+          "role": "cer harfi ve zamir, mahallen mecrur; fiile müteallik"
+        },
+        {
+          "role": "failidir, elif üzerinde takdir edilen zamme ile merfu"
+        }
+      ]
+    }
+  ]
+}

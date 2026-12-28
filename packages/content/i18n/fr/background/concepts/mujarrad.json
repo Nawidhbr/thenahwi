@@ -3,22 +3,112 @@
   "transliteration": "al-mujarrad",
   "alsoKnownAs": [
     "mujarrad",
+    "al-mujarrad",
+    "thulathi mujarrad",
+    "thulâthî mujarrad",
+    "ruba'i mujarrad",
     "forme nue",
     "verbe nu",
-    "thulathi mujarrad",
-    "thulâthî mujarrad"
+    "forme I",
+    "forme simple du verbe arabe",
+    "verbe trilitère nu"
   ],
-  "definition": "Un verbe ou un nom fait seulement de ses lettres radicales, sans lettre ajoutée.",
+  "definition": "Un verbe ou un nom fait de ses seules lettres radicales : karuma, « il a été noble », est nu ; akrama, « il a honoré », a une hamza ajoutée.",
+  "facts": {
+    "english": "Forme I, forme simple",
+    "opposite": "Al-mazîd, la forme augmentée"
+  },
   "body": [
-    "La plupart des verbes ont trois lettres radicales (thulâthî) : نَصَرَ، ضَرَبَ، فَتَحَ. Quelques-uns en ont quatre (rubâ'î), comme دَحْرَجَ (« il a roulé »). Dans la forme nue, le passé de la troisième personne n'a que ces lettres.",
-    "Le verbe trilitère nu se présente en six classes (abwâb), nommées d'après la voyelle du 'ayn au passé et au présent : نَصَرَ يَنْصُرُ، ضَرَبَ يَضْرِبُ، فَتَحَ يَفْتَحُ، سَمِعَ يَسْمَعُ، كَرُمَ يَكْرُمُ، حَسِبَ يَحْسِبُ. La classe que prend un verbe s'apprend en l'entendant, non par une règle."
+    "كَرُمَ (karuma), « il a été noble », a trois lettres, k, r et m, et toutes trois appartiennent à la racine. Rien n'a été ajouté ; le verbe est donc appelé mujarrad, « nu ». Mettez une hamza en tête et vous avez أَكْرَمَ (akrama), « il a honoré », qui n'est plus nu. Tout verbe est l'un ou l'autre. Al-Maqsûd appelle le verbe nu aslî, « originel ».",
+    "On en juge d'après le passé, à la forme « il ». يَكْرُمُ (yakrumu), « il est noble », a une lettre de plus, mais cette lettre appartient au temps et non au schème du verbe.",
+    "Un verbe nu a trois ou quatre lettres radicales, jamais davantage : نَصَرَ (nasara), « il a aidé », دَحْرَجَ (dahraja), « il a fait rouler ». Un nom nu peut en avoir cinq : سَفَرْجَلٌ (safarjalun), « un coing ». Là où un nom ou un verbe en a moins de trois, une lettre s'est perdue, comme dans يَدٌ (yadun), « une main ».",
+    "Le verbe nu de trois lettres a une fatha sur sa première lettre ; ce qui varie, c'est la voyelle du milieu. Cette voyelle, avec celle du présent, donne les six classes (bâb). Laquelle prend un verbe, cela s'apprend en l'entendant et dans le dictionnaire. Il en va de même de son nom verbal. Le verbe augmenté est ici plus facile : il forme son nom verbal par règle."
+  ],
+  "recognise": [
+    "Revenez au passé, « il » : de يَعْلَمُ (ya'lamu), « il sait », à عَلِمَ ('alima), « il a su ».",
+    "Comptez les lettres. Trois : le verbe est nu.",
+    "Quatre : voyez si l'on peut en ôter une. Ôtez la hamza de akrama et il reste karuma, akrama n'est donc pas nu. Dans dahraja, les quatre lettres sont toutes de la racine, il l'est donc.",
+    "Cinq ou six : le verbe est augmenté."
+  ],
+  "kinds": [
+    {
+      "name": "Le verbe nu de trois lettres",
+      "text": "Trois schèmes au passé, d'après la voyelle du milieu : fa'ala, fa'ila, fa'ula."
+    },
+    {
+      "name": "Le verbe nu de quatre lettres",
+      "text": "Un seul schème, fa'lala."
+    },
+    {
+      "name": "Le nom nu",
+      "text": "Trois, quatre ou cinq lettres, sur de nombreux schèmes : « cheval », « ruisseau », « coing »."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le verbe nu n'a que ses lettres radicales, le verbe augmenté en a une, deux ou trois de plus. عَلِمَ ('alima), « il a su », est nu. عَلَّمَ ('allama), « il a enseigné », a sa lettre du milieu redoublée, et تَعَلَّمَ (ta'allama), « il a appris », un tâ' en plus."
+    },
+    {
+      "text": "« Nu » demande si une lettre a été ajoutée ; « sain » demande quelles sont les lettres radicales. وَعَدَ (wa'ada), « il a promis », est nu mais non sain, car il a un wâw dans sa racine. أَكْرَمَ (akrama) est sain mais non nu."
+    }
   ],
   "examples": [
     {
-      "text": "nasara yansuru : a au passé, u au présent."
+      "text": "Il a aidé, il aide.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "racine n-s-r, schème fa'ala : trois lettres, toutes de la racine, le verbe est donc nu"
+        },
+        {
+          "role": "son mudâri' : le yâ' appartient au temps, et le verbe est toujours nu"
+        }
+      ]
     },
     {
-      "text": "sami'a yasma'u : i au passé, a au présent."
+      "text": "Il a entendu, il entend.",
+      "source": "Mîzân al-sarf",
+      "irab": [
+        {
+          "role": "racine s-m-', schème fa'ila ; nu"
+        },
+        {
+          "role": "son mudâri', schème yaf'alu"
+        }
+      ]
+    },
+    {
+      "text": "Zayd a fait rouler la pierre.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "racine d-h-r-j, schème fa'lala : quatre lettres, toutes de la racine, le verbe est donc nu ; verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent, au raf' par la damma"
+        },
+        {
+          "role": "son complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Et après avoir été vaincus, ils vaincront.",
+      "source": "al-Rûm 30:3",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; pronom isolé, le sujet (mubtada'), en position de raf'"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra ; nom verbal de la racine gh-l-b, sans lettre ajoutée ; -him est le pronom"
+        },
+        {
+          "role": "sa- pour le futur ; mudâri' au raf', dont le signe est le nûn ; le wâw est son agent, et la phrase est le prédicat (khabar). Au passé, c'est ghalaba, un verbe nu"
+        }
+      ]
     }
   ]
 }

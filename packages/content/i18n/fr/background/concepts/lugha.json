@@ -1,21 +1,87 @@
 {
   "name": "Un usage dialectal (lugha)",
-  "transliteration": "lugha",
+  "transliteration": "al-lugha",
   "alsoKnownAs": [
     "lugha",
+    "lougha",
+    "lughah",
     "lughat",
     "lughât",
-    "dialecte",
+    "dialecte arabe ancien",
+    "dialectes des tribus arabes",
+    "usage tribal",
+    "parler",
     "akaluni al-baraghith",
-    "akalûnî al-barâghîth"
+    "ma al-hijaziyya",
+    "lughat Tamim"
   ],
-  "definition": "Dans les livres de grammaire, une manière de parler d'une tribu ou d'un groupe d'Arabes qui diffère de l'usage commun : « il y a là deux lugha ».",
+  "definition": "Dans les livres de grammaire : la façon de parler d'une tribu ou d'une région des Arabes, là où elle diffère de l'usage commun. Pluriel : lughât.",
+  "facts": {
+    "english": "Dialecte, variante d'usage",
+    "plural": "لُغَاتٌ (lughât), duel لُغَتَانِ (lughatâni)",
+    "opposite": "لَحْنٌ (lahn), une faute"
+  },
   "body": [
-    "Les grammairiens ont recueilli les usages des tribus, Tamîm, le Hijâz, Tayyi' et d'autres, et les ont gardés comme lughât à côté de la règle. Les gens du Hijâz donnent à mâ l'action de laysa (mâ zaydun qâ'iman), ceux de Tamîm non ; et certains Arabes mettent une marque du pluriel sur un verbe placé devant son agent au pluriel, l'usage que les livres appellent « le dialecte d'akalûnî al-barâghîth », d'après l'exemple « les puces m'ont mangé ». Al-Zubaydî rapporte que 'Îsâ ibn 'Umar fut le premier à bâtir un livre sur l'usage de la plupart des Arabes et à appeler le reste lughât."
+    "Dans un dictionnaire, lugha est « langue ». Quand un grammairien écrit وَهَذِهِ لُغَةُ أَهْلِ الْحِجَازِ (wa-hâdhihi lughatu ahli al-Hijâzi), « c'est là la lugha des gens du Hijâz », il veut dire leur façon de dire une certaine chose. Le cas le plus connu est mâ, « ne pas ». Les gens du Hijâz le font agir comme laysa et mettent le khabar au nasb : مَا زَيْدٌ قَائِمًا (mâ Zaydun qâ'iman). Tamîm laisse la phrase telle quelle : مَا زَيْدٌ قَائِمٌ (mâ Zaydun qâ'imun). Les deux veulent dire « Zayd n'est pas debout ».",
+    "Une lugha n'est pas une faute. C'est le bon arabe de ceux qui la parlent, et les grammairiens l'ont consignée à côté de la règle. Le Coran lui-même est venu ici dans l'usage du Hijâz : « ce n'est pas un être humain » (Yûsuf 12:31) a basharan, au nasb.",
+    "Le terme se dit aussi des formes d'un seul mot. La Hidâya dit qu'il y a des lughât dans la'alla, « peut-être », comme 'alla et la'anna, et Marâh al-arwâh en compte trois pour qîla, « on a dit ». Un livre peut les classer : la plus éloquente, la rare, la moins solide.",
+    "Al-Zubaydî rapporte que 'Îsâ ibn 'Umar de Bassora (m. 149/766) fut le premier à bâtir un livre sur ce que disent la plupart des Arabes et à appeler le reste lughât."
+  ],
+  "recognise": [
+    "Vous voyez lugha avec le nom d'un peuple après lui : lisez « dans l'usage de ».",
+    "Vous voyez « il y a là deux lugha » (fîhi lughatâni) : lisez « cela se dit de deux façons, et les deux sont justes ».",
+    "Demandez quel usage le livre prend pour règle. L'autre est là pour que vous compreniez un vers ou une lecture, non pour que vous l'imitiez."
+  ],
+  "kinds": [
+    {
+      "name": "Le Hijâz",
+      "text": "Mâ agit comme laysa. Après une exception disjointe, toujours le nasb."
+    },
+    {
+      "name": "Tamîm",
+      "text": "Mâ n'agit pas. Eux et la plupart des gens du Najd inclinent le â vers le î (imâla)."
+    },
+    {
+      "name": "Tayyi'",
+      "text": "Dhû au sens de alladhî : « mon puits est celui que j'ai creusé »."
+    },
+    {
+      "name": "Un usage moins solide",
+      "text": "Entendu, mais lourd ou rare : qûla pour qîla, « on a dit »."
+    }
   ],
   "examples": [
     {
-      "text": "« Les puces m'ont mangé » : le dialecte qui marque le pluriel sur le verbe devant un agent au pluriel."
+      "text": "« Les puces m'ont mangé ». C'est le nom d'une lugha : certains Arabes mettent le signe du pluriel sur un verbe alors que son agent au pluriel le suit. Dans l'usage commun, le verbe n'a pas de wâw ici.",
+      "source": "Qatr al-nadâ"
+    },
+    {
+      "text": "Ce n'est pas un être humain : le mâ du Hijâz dans le Coran.",
+      "source": "Yûsuf 12:31",
+      "irab": [
+        {
+          "role": "particule de négation, qui agit comme laysa"
+        },
+        {
+          "role": "son nom (ism) : un démonstratif, fixé sur le sukûn, en position de raf'"
+        },
+        {
+          "role": "son prédicat (khabar), au nasb par la fatha ; dans l'usage de Tamîm, il serait au raf'"
+        }
+      ]
+    },
+    {
+      "text": "« Il répondit : tuer l'amant n'est pas interdit. » Le poète a demandé à une personne svelte sa lignée. En disant harâmu au raf' après mâ, elle montre qu'elle est de Tamîm.",
+      "source": "Hidâyat al-nahw"
+    },
+    {
+      "text": "« Et dhû est au sens de alladhî dans la lugha des Banû Tayyi' » : c'est ainsi qu'un livre rapporte un usage avant de citer un vers pour lui.",
+      "source": "Hidâyat al-nahw"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Shâdhdh, « irrégulier », se dit d'une forme qui va contre la règle. Une lugha est régulière chez ceux qui la parlent. Les deux peuvent se rencontrer : « des anges se succèdent parmi vous », avec un verbe au pluriel devant son agent, est irrégulier pour Ibn Hishâm, et pour Ibn Mâlik un usage de certains Arabes."
     }
   ]
 }

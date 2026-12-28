@@ -3,21 +3,102 @@
   "transliteration": "al-mudâ'af",
   "alsoKnownAs": [
     "mudaaf",
+    "muda'af",
     "mudâ'af",
-    "géminé",
+    "al-muda'af",
+    "fi'l muda'af",
     "verbe géminé",
-    "asamm"
+    "verbe sourd",
+    "verbe sourd arabe",
+    "asamm",
+    "verbe redoublé arabe",
+    "conjugaison de madda"
   ],
-  "definition": "Un verbe dont la deuxième et la troisième lettre radicale sont identiques, comme madda (m-d-d) et marra (m-r-r) ; appelé aussi asamm, « le sourd », pour sa dureté.",
+  "definition": "Un verbe dont la deuxième et la troisième lettre radicale sont les mêmes, comme madda, « étendre », de m-d-d. On les dit souvent en une seule, redoublée.",
+  "facts": {
+    "english": "Verbe sourd, verbe redoublé",
+    "opposite": "السَّالِمُ (al-sâlim), le verbe entièrement sain"
+  },
   "body": [
-    "Les deux lettres semblables s'assimilent (idghâm) partout où la seconde est voyellée : madda, yamuddu. Là où la dernière doit être sans voyelle, au jazm, à l'impératif et au passé avec un suffixe, elles s'écrivent séparées (madadtu) ou restent assimilées avec une voyelle ajoutée. Les livres de sarf le comptent parmi les verbes qui ne sont pas sâlim, bien qu'il n'ait pas de lettre faible, et Marâh al-arwâh le traite en premier, avant le hamzé et les faibles."
+    "Dans مَدَّ (madda), « il a étendu », la racine est m-d-d : la deuxième et la troisième lettre sont toutes deux un dâl. Dessous se tient مَدَدَ (madada). Le premier dâl a perdu sa voyelle et s'est replié dans le second, et les deux s'écrivent une seule fois, avec une shadda. C'est ce qu'on appelle idghâm, « l'assimilation ». Le verbe se nomme aussi al-asamm, « le sourd », pour sa dureté.",
+    "Que l'on entende une lettre ou deux, cela dépend de la dernière. Si elle a une voyelle, les deux se fondent : madda, يَمُدُّ (yamuddu), « il étend ». Devant une terminaison comme -tu ou -na, elle est quiescente, et elles restent séparées : مَدَدْتُ (madadtu), « j'ai étendu ». Au jazm et à l'impératif, où aucune terminaison ne suit, les deux sont de l'arabe correct : مُدَّ (mudda) ou امْدُدْ (umdud), « étends ! ».",
+    "Le verbe géminé n'a pas de lettre faible, et pourtant les manuels ne l'appellent pas sain. Al-'Izzî en donne la raison : une lettre redoublée peut être remplacée ou supprimée, comme peut l'être une lettre faible. Les Arabes ont dit أَمْلَيْتُ (amlaytu) pour أَمْلَلْتُ (amlaltu), « j'ai dicté », et ظَلْتُ (zaltu) pour ظَلِلْتُ (zaliltu), « je suis resté ». Pour al-Shâfiya, qui ne s'enquiert que du wâw, du yâ' et de l'alif, il est sain.",
+    "La voyelle du présent va souvent avec le sens. Sur la mesure fa'ala, un verbe géminé qui prend un complément d'objet a en règle générale une damma, yamuddu ; celui qui n'en prend pas a le plus souvent une kasra, يَفِرُّ (yafirru), « il s'enfuit »."
+  ],
+  "recognise": [
+    "Cherchez une shadda sur la dernière lettre d'un verbe de trois lettres : madda, farra, « il s'est enfui ».",
+    "Comptez la shadda pour deux lettres. Madda a trois lettres radicales, m-d-d, non deux.",
+    "Ajoutez -tu, « je ». Si la lettre sort alors deux fois, comme dans madadtu, toutes deux appartiennent à la racine.",
+    "Un verbe de quatre lettres à deux moitiés semblables, comme zalzala, « secouer », s'appelle lui aussi géminé."
+  ],
+  "kinds": [
+    {
+      "name": "De trois lettres",
+      "text": "Deuxième et troisième lettres radicales semblables, dans le verbe nu et dans les formes plus longues : a'adda, « préparer », de '-d-d."
+    },
+    {
+      "name": "De quatre lettres, « celui qui se correspond »",
+      "text": "Première et troisième lettres semblables, deuxième et quatrième semblables. Rien ne se fond, car les lettres semblables ne sont pas voisines."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dans عَلَّمَ ('allama), « il a enseigné », la shadda se tient sur la lettre du milieu. Sa racine est '-l-m, et le redoublement a été ajouté pour former la mesure fa''ala. Dans madda, les deux lettres semblables appartiennent à la racine."
+    },
+    {
+      "text": "Le mudâ'af est une sorte de verbe, l'idghâm est ce qui s'y produit. Les deux ne vont pas toujours ensemble : madadtu est une forme d'un verbe géminé sans assimilation."
+    }
   ],
   "examples": [
     {
-      "text": "madda, yamuddu, de m-d-d."
+      "text": "madda yamuddu, « étendre », de m-d-d.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "passé, de madada sur la mesure fa'ala : le premier dâl a perdu sa voyelle et s'est fondu"
+        },
+        {
+          "role": "mudâri', de yamdudu sur la mesure yaf'ulu : la damma du premier dâl a reculé vers le mîm, puis les deux se sont fondus"
+        }
+      ]
     },
     {
-      "text": "marra, « il est passé », de m-r-r."
+      "text": "marra, « il est passé », de m-r-r.",
+      "irab": [
+        {
+          "role": "passé, de marara sur la mesure fa'ala : le premier râ' s'est fondu dans le second"
+        }
+      ]
+    },
+    {
+      "text": "Et Dieu a repoussé ceux qui ont mécru.",
+      "source": "al-Ahzâb 33:25",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; passé, racine r-d-d, de radada ; fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "nom relatif, fixe ; complément d'objet, en position de nasb"
+        },
+        {
+          "role": "passé, fixé sur la damma ; le wâw est son agent, en position de raf' ; la phrase est la sila de alladhîna"
+        }
+      ]
+    },
+    {
+      "text": "Et baisse ta voix.",
+      "source": "Luqmân 31:19",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; impératif, racine gh-d-d, mesure uf'ul, fixé sur le sukûn : le dernier dâd est quiescent, et ici les deux restent séparés ; son agent est caché : « tu »"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra, rattachée au verbe ; le kâf est mudâf ilayhi, en position de jarr"
+        }
+      ]
     }
   ]
 }

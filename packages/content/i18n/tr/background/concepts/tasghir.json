@@ -3,16 +3,100 @@
   "alsoKnownAs": [
     "tasgir",
     "ism-i tasgir",
+    "ismi tasgir",
+    "küçültme ismi",
     "küçültme",
-    "fu'ayl"
+    "arapça küçültme",
+    "fu'ayl",
+    "musaggar",
+    "tasgir vezinleri",
+    "terhim tasgiri"
   ],
-  "definition": "Bir ismi küçültmek, sevimli veya önemsiz göstermek için fu'ayl veznine (ve onun uzun şekillerine) çevirmek: nasr'dan nusayr.",
+  "definition": "İsmin şeklinde yapılan ve “küçük”ü tek başına bildiren değişiklik: racul, “adam”, ruceyl, “adamcağız”, olur.",
+  "facts": {
+    "english": "Küçültme (-cik, -cağız)",
+    "opposite": "yalın isim, el-mükebber"
+  },
   "body": [
-    "Üç harfli isim fu'ayl olur (racul, ruceyl), dört harfli fu'ay'il, daha uzunu fu'ay'il [ya ile]. Kitaplar illet harflerinin tasgirde asıllarına nasıl döndüğünü ve hangi isimlerin onu alamayacağını ortaya koyar; Şafiye ve Elfiyye'nin onun hakkında bir babı vardır, Emsile de nusayr'ı nasara'nın şekilleri arasında verir."
+    "رَجُلٌ (raculün) bir adam, رُجَيْلٌ (ruceylün) küçük bir adamdır; yanında bir sıfat yoktur. Neyin küçültüldüğü kelimeden anlaşılır: bir şeyin büyüklüğü, değeri, sayısı (“birkaç dirhem”) veya zamanda yahut yerde bir uzaklık. Bu şekil bir şeyin sevildiğini de gösterebilir.",
+    "Üç adımda yapılır. Birinci harf zamme, ikinci harf fetha alır, üçüncü sıraya sakin bir ya gelir. Üç harfli bir isim böylece tamamdır: fu'ayl. Daha uzun bir isimde ya'dan sonraki harf kesre alır: دِرْهَمٌ (dirhemün), دُرَيْهِمٌ (düreyhimün). Bir te'nis ekinden önce ise fethasını korur, hubla'dan (“gebe”) hubeyla gibi.",
+    "Tasgir bir kelimenin neden yapıldığını gösterir. بَابٌ (babün), “kapı”, kelimesinin elifi bir zamanlar vavdı, bu vav geri gelir: بُوَيْبٌ (büveybün). Kaybolan bir kök harfi de geri gelir: dem, “kan”, dümeyy. Üç harfli bir isim müennes olup bunu göstermiyorsa te ortaya çıkar: دَارٌ (darun), “ev”, دُوَيْرَةٌ (düveyratun). Nahivciler onu üçü için de bir sınama olarak kullanır.",
+    "Yalnız mu'reb isimlerin tasgiri vardır. Fiillerin, harflerin ve zamirlerin yoktur; ism-i failin de bir mef'ule amel ederken yoktur. Araplar kurala aykırı olarak onu birkaç mebni kelimeden yaptı, za, “bu”, kelimesinden zeyya gibi."
+  ],
+  "recognise": [
+    "Birinci harfte zamme, ikincide fetha ve üçüncü sırada sakin bir ya arayın: u, e, y.",
+    "Ya'yı çıkarın ve bilinen bir ismin kalıp kalmadığına bakın: nusayr, nasr.",
+    "İkinci harf vavsa yalın isimde orada bir elif olabilir: büveyb, bab.",
+    "Bir şeyin küçük olduğu sonucuna hemen varmayın. Bazı kelimeler bu şekilde konmuştur, kümeyt, “doru at”, gibi; birçok özel isim de bu şekildedir."
+  ],
+  "kinds": [
+    {
+      "name": "Üç harf: fu'ayl",
+      "text": "Üç harfli isim için: adamcağız."
+    },
+    {
+      "name": "Dört harf: fu'ay'il",
+      "text": "Ya'dan sonra kesreyle: küçük bir akrep, akrab'dan."
+    },
+    {
+      "name": "Uzun sesliyle: fu'ay'il [ya ile]",
+      "text": "Sonuncusundan önce uzun bir sesli bulunan dört harf için: küçük bir anahtar, miftah'tan."
+    },
+    {
+      "name": "Terhim tasgiri",
+      "text": "Önce bütün zaid harfler düşürülür. Ahmed, Hamid ve Mahmud'un hepsi Humeyd verir."
+    }
+  ],
+  "compare": [
+    {
+      "text": "İkisi de ismin içini değiştirir ve harfleri geri getirir: ebvab da büveyb de bab'ın vavını gösterir. Onları harekeler ayırır: tasgir her zaman u, e ve üçüncü sırada bir ya ile başlar."
+    },
+    {
+      "text": "Terhim, seslenilen birinin adını sonunu keserek kısaltır. Terhim tasgiri onunla yalnız kesme fikrini paylaşır: zaid harfleri, nerede olurlarsa olsunlar, düşürür ve sonra kökü küçültür."
+    }
   ],
   "examples": [
     {
-      "text": "nusayr, nasr'ın tasgiri, Emsile'de."
+      "text": "Küçük bir yardım, nasr'dan.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "n-s-r kökü, fu'ayl vezni: nunda zamme, sad'da fetha, sonra tasgir ya'sı"
+        }
+      ]
+    },
+    {
+      "text": "Bana kardeşciğin geldi.",
+      "source": "Şerh-i Cami",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; nun onu korur (nun-ı vikaye), ya zamiri mef'ulüdür, mahallen mansub"
+        },
+        {
+          "role": "failidir, ism-i tasgir olduğu için vav ile değil, zamme ile merfu; kaybolan son harfi geri gelmiş olan ah'tan; kef zamiri muzafun ileyh, mahallen mecrur"
+        }
+      ]
+    },
+    {
+      "text": "Yavrucuğum, Allah'a ortak koşma. Lokman oğluyla sevgiyle konuşur.",
+      "source": "Lokman 31/13",
+      "irab": [
+        {
+          "role": "nida harfi"
+        },
+        {
+          "role": "münada, mütekellim ya'sına muzaf olduğu için takdir edilen fetha ile mansub; ibn'in tasgiridir: baştaki hemzesi düşer, kaybolan son harfi geri gelir"
+        },
+        {
+          "role": "nehy harfi la, fiili cezm eder"
+        },
+        {
+          "role": "fiil-i muzari, sükun ile meczum; faili müstetir ente zamiridir"
+        },
+        {
+          "role": "cer harfi ve mecruru, kesre ile mecrur; fiile müteallik"
+        }
+      ]
     }
   ]
 }

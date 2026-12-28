@@ -3,21 +3,96 @@
   "alsoKnownAs": [
     "bina'",
     "bina",
+    "binaa",
     "mabni",
+    "mabnie",
     "vaste uitgang",
-    "onverbogen"
+    "onverbogen",
+    "onverbuigbaar Arabisch",
+    "onveranderlijke woorden Arabisch"
   ],
-  "definition": "De toestand van een woord waarvan de uitgang gelijk blijft, welke regeerder er ook op komt; zo'n woord is mabni.",
+  "definition": "De toestand van een woord waarvan de uitgang gelijk blijft, wat het ook regeert, zoals ha'ula'i, “dezen”. Zo'n woord heet mabni.",
+  "facts": {
+    "english": "Onverbuigbaar zijn",
+    "opposite": "i'rab, de uitgang die verandert"
+  },
   "body": [
-    "هٰذَا (dit) blijft هٰذَا op elke plaats: جَاءَ هٰذَا، رَأَيْتُ هٰذَا، مَرَرْتُ بِهٰذَا. Alle partikels zijn mabni, net als de madi en de gebiedende wijs, en sommige naamwoorden, zoals de voornaamwoorden en de aanwijzende naamwoorden.",
-    "Als een mabni woord staat waar een mu'rab woord zou veranderen, zegt de grammaticus dat het op de plaats van raf', nasb of khafd staat (fi mahall…), omdat zijn rol duidelijk is, ook al laat zijn uitgang die niet zien."
+    "هَؤُلَاءِ (ha'ula'i), “dezen”, eindigt in elke zin op -i: ja'ani ha'ula'i, “dezen kwamen naar mij toe”; ra'aytu ha'ula'i, “ik zag dezen”; marartu bi-ha'ula'i, “ik kwam langs dezen”. Zayd zou drie keer veranderen. Een woord dat dat niet doet, is mabni, en zijn toestand is bina', letterlijk “bouwen”.",
+    "Drie groepen zijn van oorsprong mabni: alle partikels, de madi en de gebiedende wijs. (De Kufiërs rekenen de gebiedende wijs als een werkwoord in jazm.) De mudari' wordt alleen mabni wanneer de nun van de vrouwen of de nun van nadruk er rechtstreeks aan verbonden is, zoals in يَضْرِبْنَ (yadribna), “zij (vrouwen) slaan”.",
+    "Naamwoorden horen te veranderen. Een naamwoord is alleen mabni omdat het op een partikel lijkt. Ibn Malik noemt vier manieren: het is even kort als een partikel, zoals de ta' van darabtu, “ik sloeg”; het draagt de betekenis van een partikel, zoals mata, “wanneer?”; het staat voor een werkwoord en wordt nooit geregeerd; of het heeft altijd een zin na zich nodig, zoals alladhi, “die”. Dus zijn de voornaamwoorden, de aanwijzende naamwoorden en de meeste betrekkelijke naamwoorden mabni. Ibn al-Hajib voegt het naamwoord toe dat alleen gezegd wordt, zoals bij het tellen: niets regeert het nog.",
+    "De uitgangen hebben eigen namen: damm, fath, kasr en sukun. De namen raf', nasb, jarr en jazm blijven voor uitgangen die veranderen. Wanneer een mabni woord de fa'il is, zeggen we dat het “op de plaats van de raf'” staat. In de ontledingen op deze site heet een vaste fath vaak gewoon fatha, zoals in veel boeken."
+  ],
+  "recognise": [
+    "Een partikel, een madi of een gebiedende wijs: vast.",
+    "Een mudari': alleen vast met de nun van de vrouwen of van nadruk.",
+    "Een naamwoord: is het een voornaamwoord, “dit” of “dat”, “die” of “welke”, een vraagwoord? Deze zijn bijna altijd vast.",
+    "Probeer het woord als fa'il, als voorwerp en na bi-. Als de uitgang blijft, kijk dan naar de laatste letter: is het een alif, zoals in al-fata, “de jongeman”? Dan kan het woord volgens de regel veranderen en zijn alleen zijn klinkers niet te horen."
+  ],
+  "kinds": [
+    {
+      "name": "Op sukun",
+      "text": "De basisvorm van de bina', omdat hij de lichtste is: “hoeveel?”"
+    },
+    {
+      "name": "Op fath",
+      "text": "“Waar?”, en de madi: nasara, “hij hielp”."
+    },
+    {
+      "name": "Op kasr",
+      "text": "“Dezen”. Geen werkwoord is mabni op kasr."
+    },
+    {
+      "name": "Op damm",
+      "text": "“Waar”, en qablu, “ervoor”, wanneer het naamwoord erna is weggelaten."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Ook الْفَتَى (al-fata), “de jongeman”, klinkt overal gelijk, maar het is niet mabni. Zijn alif kan geen klinker dragen, dus zijn zijn klinkers verondersteld. In ha'ula'i draagt de laatste letter wel een klinker, en toch verandert die klinker nooit."
+    }
   ],
   "examples": [
     {
-      "text": "hadha, dit: mabni op sukun."
+      "text": "Dit: een aanwijzend naamwoord, mabni op sukun."
     },
     {
-      "text": "nasara: de madi is mabni op fatha."
+      "text": "Hij hielp: de madi is mabni op fath."
+    },
+    {
+      "text": "Dezen stonden op.",
+      "source": "de Hidaya",
+      "irab": [
+        {
+          "role": "madi, mabni op fath"
+        },
+        {
+          "role": "zijn fa'il, mabni op kasr, op de plaats van de raf'"
+        }
+      ]
+    },
+    {
+      "text": "Aan God behoort de beschikking, ervoor en erna.",
+      "source": "al-Rum 30:4",
+      "irab": [
+        {
+          "role": "li- en zijn naamwoord, in jarr met de kasra; de khabar, vooropgeplaatst"
+        },
+        {
+          "role": "mubtada', in raf' met de damma"
+        },
+        {
+          "role": "partikel van de jarr, mabni op de sukun"
+        },
+        {
+          "role": "mabni op damm, op de plaats van de jarr; “daarvoor” is bedoeld, en “daar” is weggelaten"
+        },
+        {
+          "role": "de waw verbindt; opnieuw min"
+        },
+        {
+          "role": "mabni op damm, op de plaats van de jarr"
+        }
+      ]
     }
   ]
 }

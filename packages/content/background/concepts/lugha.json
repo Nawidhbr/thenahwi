@@ -3,7 +3,18 @@
   "name": "A dialect usage (lugha)",
   "arabic": "اللُّغَةُ",
   "transliteration": "al-lugha",
-  "alsoKnownAs": ["lugha", "lughah", "lughat", "lughāt", "dialect", "Arabic dialects", "tribal usage", "akaluni al-baraghith", "mā al-ḥijāziyya", "lughat Tamim"],
+  "alsoKnownAs": [
+    "lugha",
+    "lughah",
+    "lughat",
+    "lughāt",
+    "dialect",
+    "Arabic dialects",
+    "tribal usage",
+    "akaluni al-baraghith",
+    "mā al-ḥijāziyya",
+    "lughat Tamim"
+  ],
   "category": "jargon",
   "definition": "In the books of grammar: the way of speaking of one tribe or region of the Arabs, where it differs from the common one. Plural lughāt.",
   "facts": {
@@ -45,7 +56,7 @@
       "name": "A weak usage",
       "arabic": "لُغَةٌ ضَعِيفَةٌ",
       "text": "Heard, but heavy or rare: qūla for qīla, “it was said”.",
-      "example": "قُوْلَ"
+      "example": "قُولَ"
     }
   ],
   "examples": [
@@ -59,9 +70,18 @@
       "text": "This is no mortal: the Ḥijāzī mā in the Qurʾān.",
       "source": "Yūsuf 12:31",
       "irab": [
-        { "word": "مَا", "role": "particle of negation, working like laysa" },
-        { "word": "هَذَا", "role": "its ism: a demonstrative, fixed on sukūn, in the place of rafʿ" },
-        { "word": "بَشَرًا", "role": "its predicate (khabar), in naṣb with fatḥa; in the usage of Tamīm it would be in rafʿ" }
+        {
+          "word": "مَا",
+          "role": "particle of negation, working like laysa"
+        },
+        {
+          "word": "هَذَا",
+          "role": "its ism: a demonstrative, fixed on sukūn, in the place of rafʿ"
+        },
+        {
+          "word": "بَشَرًا",
+          "role": "its predicate (khabar), in naṣb with fatḥa; in the usage of Tamīm it would be in rafʿ"
+        }
       ]
     },
     {
@@ -82,21 +102,74 @@
     }
   ],
   "passages": [
-    { "book": "hidaya", "lesson": 32, "text": 3 },
-    { "book": "kafiya", "lesson": 94, "text": 0 },
-    { "book": "marah", "lesson": 53, "text": 0 }
+    {
+      "book": "hidaya",
+      "lesson": 32,
+      "text": 3
+    },
+    {
+      "book": "kafiya",
+      "lesson": 94,
+      "text": 0
+    },
+    {
+      "book": "marah",
+      "lesson": 53,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "hidaya", "lesson": 23 },
-    { "book": "hidaya", "lesson": 32 },
-    { "book": "qatr", "lesson": 24 },
-    { "book": "kafiya", "lesson": 94 },
-    { "book": "marah", "lesson": 53 },
-    { "book": "alfiyya", "lesson": 51 },
-    { "book": "alfiyya", "lesson": 69 },
-    { "book": "jami", "lesson": 93 }
+    {
+      "book": "hidaya",
+      "lesson": 23
+    },
+    {
+      "book": "hidaya",
+      "lesson": 32
+    },
+    {
+      "book": "qatr",
+      "lesson": 24
+    },
+    {
+      "book": "kafiya",
+      "lesson": 94
+    },
+    {
+      "book": "marah",
+      "lesson": 53
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 51
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 69
+    },
+    {
+      "book": "jami",
+      "lesson": 93
+    }
   ],
-  "quiz": ["hidaya-23-6", "kafiya-94-1", "kafiya-94-6", "hidaya-32-6", "marah-53-2"],
-  "related": ["samaa", "shadhdh", "shahid", "ma-anwauha", "imala", "basriyyun-kufiyyun"],
-  "books": ["qatr", "kafiya", "alfiyya"]
+  "quiz": [
+    "hidaya-23-6",
+    "kafiya-94-1",
+    "kafiya-94-6",
+    "hidaya-32-6",
+    "marah-53-2"
+  ],
+  "related": [
+    "samaa",
+    "shadhdh",
+    "shahid",
+    "ma-anwauha",
+    "imala",
+    "basriyyun-kufiyyun"
+  ],
+  "books": [
+    "qatr",
+    "kafiya",
+    "alfiyya"
+  ]
 }

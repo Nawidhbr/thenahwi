@@ -2,19 +2,93 @@
   "name": "Cümle-i ismiyye",
   "alsoKnownAs": [
     "cümle-i ismiyye",
-    "isim cümlesi"
+    "cümlei ismiye",
+    "isim cümlesi",
+    "arapça isim cümlesi",
+    "mübteda haber",
+    "mübteda ve haber cümlesi",
+    "el-cümletü'l-ismiyye",
+    "arapçada isim cümlesi örnekleri"
   ],
-  "definition": "İsimle başlayan cümle. En basit şekli bir mübteda ve onun haberidir.",
+  "definition": "İsimle başlayan cümle: Zeydün kaimün, “Zeyd ayaktadır”, gibi. Bir mübteda ve onun hakkında söylenen haberden oluşur.",
+  "facts": {
+    "english": "İsim cümlesi",
+    "state": "İki kısmı da merfu",
+    "opposite": "cümle-i fi'liyye, fiil cümlesi"
+  },
   "body": [
-    "زَيْدٌ قَائِمٌ (Zeyd ayaktadır), العِلْمُ نُورٌ (ilim nurdur). Arapçanın “-dır” için bir kelimeye ihtiyacı yoktur: yan yana iki isim tam ma'nayı verir.",
-    "Temel cümlede iki kısım da merfudur. كَانَ ve إِنَّ gibi kelimeler önüne gelip bir kısmın sonunu değiştirebilir; kitaplar onları mübteda ve haberden sonra ele alır."
+    "زَيْدٌ قَائِمٌ (Zeydün kaimün), “Zeyd ayaktadır”, iki isimdir ve tam bir sözdür. Birincisi, yani mübteda, cümlenin neyin hakkında olduğunu bildirir. İkincisi, yani haber, onun hakkında bir şey söyler. Türkçenin “-dır” dediği yerde Arapça ikisini yan yana koyar ve dinleyen artık bir şey beklemez.",
+    "Tek kelimelik haber kural olarak mübtedaya sayıda ve müzekkerlik müenneslikte uyar. Ama haberin isim olması gerekmez. زَيْدٌ فِي الدَّارِ (Zeydün fi'd-dari), “Zeyd evdedir”, cümlesindeki gibi bir şibh-i cümle veya زَيْدٌ قَامَ أَبُوهُ (Zeydün kame ebuhü), “Zeyd'in babası kalktı”, cümlesindeki gibi kendi başına bir cümle olabilir. Bu sonuncusunda bir fiil vardır, ama cümle yine de cümle-i ismiyyedir; çünkü Zeyd ile başlar ve Zeyd hakkında konuşur.",
+    "Önlerinde bir amil durmadıkça iki kısım da merfudur, yani zamme ile biter. Kane, “idi”, birincisini merfu bırakır ve ikincisini fetha ile nasb eder: كَانَ زَيْدٌ قَائِمًا (kane Zeydün kaimen). İnne, “şüphesiz”, tersini yapar: إِنَّ زَيْدًا قَائِمٌ (inne Zeyden kaimün). Birgivi'nin İzhar'da dediği gibi, inne ile de cümle yine cümle-i ismiyyedir.",
+    "Mübteda tabiatı gereği önce gelir, ama sıra değişebilir: فِي الدَّارِ زَيْدٌ (fi'd-dari Zeydün), “evde olan Zeyd'dir”. Bu, haberi öne alınmış aynı cümle-i ismiyyedir."
+  ],
+  "recognise": [
+    "Harf olmayan ilk kelimeye bakın. Merfu bir isimse bu bir cümle-i ismiyyedir.",
+    "Haberi bulun: “ona ne olmuş?” diye sorun.",
+    "Cümle bir şibh-i cümle veya zarfla başlıyorsa ondan sonra merfu bir isim arayın: haberi öne alınmıştır.",
+    "İlk isim mansubsa ve arkasından bir fiil geliyorsa o fiilin mef'ulü olabilir; o zaman bu bir cümle-i fi'liyyedir. İnne ve kardeşlerinden sonra ise yine cümle-i ismiyye olur."
+  ],
+  "compare": [
+    {
+      "text": "Kararı ilk kısım verir. قَامَ زَيْدٌ (kame Zeydün) fiiliyle başlar: cümle-i fi'liyyedir ve Zeyd faildir. زَيْدٌ قَامَ (Zeydün kame) isimle başlar: cümle-i ismiyyedir ve “kalktı” onun haberidir. Türkçede ikisi de “Zeyd kalktı” olur."
+    },
+    {
+      "text": "Kelam her tam sözdür. Cümle-i ismiyye onun iki şeklinden biridir, öteki cümle-i fi'liyyedir. “Zeyd'in hizmetçisi” sözü de isimle başlar, ama cümle değildir: onun hakkında bir şey söylenmez."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd ayaktadır."
+      "text": "Zeyd ayaktadır.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "haberidir, zamme ile merfu"
+        }
+      ]
     },
     {
-      "text": "İlim nurdur."
+      "text": "İlim nurdur.",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu; elif-lam ile ma'rife"
+        },
+        {
+          "role": "haberidir, zamme ile merfu; nekre"
+        }
+      ]
+    },
+    {
+      "text": "Muhammed Allah'ın Resulüdür.",
+      "source": "Fetih 48/29",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "haberidir, zamme ile merfu; muzaf"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        }
+      ]
+    },
+    {
+      "text": "Şüphesiz Zeyd ayaktadır.",
+      "source": "Nahv-i Mir",
+      "irab": [
+        {
+          "role": "te'kid harfi; ilk ismi nasb eder"
+        },
+        {
+          "role": "inne'nin ismi, aslında mübteda, fetha ile mansub"
+        },
+        {
+          "role": "inne'nin haberi, zamme ile merfu"
+        }
+      ]
     }
   ]
 }

@@ -3,7 +3,20 @@
   "name": "Text, commentary, gloss (matn, sharḥ, ḥāshiya)",
   "arabic": "الْمَتْنُ وَالشَّرْحُ وَالْحَاشِيَةُ",
   "transliteration": "al-matn wa-l-sharḥ wa-l-ḥāshiya",
-  "alsoKnownAs": ["matn", "mutun", "matan", "sharh", "shuruh", "hashiya", "hashiyah", "hawashi", "taqrīr", "taʿlīq", "commentary", "gloss"],
+  "alsoKnownAs": [
+    "matn",
+    "mutun",
+    "matan",
+    "sharh",
+    "shuruh",
+    "hashiya",
+    "hashiyah",
+    "hawashi",
+    "taqrīr",
+    "taʿlīq",
+    "commentary",
+    "gloss"
+  ],
   "category": "jargon",
   "definition": "The layers of a madrasa book: the short text learnt by heart (matn), its commentary (sharḥ), and the gloss on the commentary (ḥāshiya).",
   "facts": {
@@ -54,29 +67,77 @@
     {
       "arabic": "«وَيَجُوزُ» أَيْ لَا يَمْتَنِعُ",
       "text": "“‘And it is allowed’, that is, it is not impossible.” The sharḥ on the first word of that line. Jāmī goes on in the same way with every word that follows it.",
-      "source": "al-Fawāʾid al-Ḍiyāʾiyya"
+      "source": "Sharḥ Jāmī"
     },
     {
       "arabic": "فَهَذِهِ فَوَائِدُ وَافِيَةٌ بِحَلِّ مُشْكِلَاتِ الْكَافِيَةِ",
       "text": "“These are benefits sufficient to resolve the difficulties of al-Kāfiya.” A commentator says what his book is for. The benefits, fawāʾid, gave it its name.",
-      "source": "al-Fawāʾid al-Ḍiyāʾiyya"
+      "source": "Sharḥ Jāmī"
     }
   ],
   "passages": [
-    { "book": "lamiyya", "lesson": 1, "text": 1 },
-    { "book": "shafiya", "lesson": 1, "text": 0 },
-    { "book": "jami", "lesson": 21, "text": 0 }
+    {
+      "book": "lamiyya",
+      "lesson": 1,
+      "text": 1
+    },
+    {
+      "book": "shafiya",
+      "lesson": 1,
+      "text": 0
+    },
+    {
+      "book": "jami",
+      "lesson": 21,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "hidaya", "lesson": 1 },
-    { "book": "lamiyya", "lesson": 1 },
-    { "book": "shafiya", "lesson": 1 },
-    { "book": "jami", "lesson": 1 },
-    { "book": "jami", "lesson": 2 },
-    { "book": "jami", "lesson": 21 },
-    { "book": "alfiyya", "lesson": 1 }
+    {
+      "book": "hidaya",
+      "lesson": 1
+    },
+    {
+      "book": "lamiyya",
+      "lesson": 1
+    },
+    {
+      "book": "shafiya",
+      "lesson": 1
+    },
+    {
+      "book": "jami",
+      "lesson": 1
+    },
+    {
+      "book": "jami",
+      "lesson": 2
+    },
+    {
+      "book": "jami",
+      "lesson": 21
+    },
+    {
+      "book": "alfiyya",
+      "lesson": 1
+    }
   ],
-  "quiz": ["jami-1-1", "jami-1-2", "jami-1-7"],
-  "related": ["fa-in-qila", "fihi-nazar", "hadd", "shahid", "tanbih", "ilm-al-nahw"],
-  "books": ["kafiya", "alfiyya", "ajurrumiyya"]
+  "quiz": [
+    "jami-1-1",
+    "jami-1-2",
+    "jami-1-7"
+  ],
+  "related": [
+    "fa-in-qila",
+    "fihi-nazar",
+    "hadd",
+    "shahid",
+    "tanbih",
+    "ilm-al-nahw"
+  ],
+  "books": [
+    "kafiya",
+    "alfiyya",
+    "ajurrumiyya"
+  ]
 }

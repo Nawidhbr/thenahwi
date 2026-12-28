@@ -4,19 +4,119 @@
   "alsoKnownAs": [
     "naqis",
     "nâqis",
+    "al-naqis",
+    "fi'l naqis",
     "verbe défectueux",
-    "troisième radicale faible"
+    "verbe défectueux arabe",
+    "verbe à troisième radicale faible",
+    "dhu al-arba'a",
+    "conjugaison de rama",
+    "mu'tall al-lam"
   ],
-  "definition": "Un verbe dont la dernière lettre radicale est un wâw ou un yâ', comme ghazâ (gh-z-w) et ramâ (r-m-y) ; « défectueux » parce qu'il lui manque, dans certaines formes, la dernière voyelle ou la dernière lettre.",
+  "definition": "Un verbe dont la dernière lettre radicale est un wâw ou un yâ', comme ramâ, « il a lancé », de r-m-y. Au jazm, cette lettre tombe : lam yarmi.",
+  "facts": {
+    "english": "Verbe défectueux",
+    "opposite": "الصَّحِيحُ (al-sahîh), le verbe sain"
+  },
   "body": [
-    "La lettre faible finale devient alif au passé (ghazâ, ramâ), reste comme voyelle longue au présent (yaghzû, yarmî), et tombe au jazm et à l'impératif (lam yarmi, irmi). Au présent au raf', sa damma est sous-entendue, non prononcée, et les livres parlent donc ici aussi de taqdîr. En nahw, le même mot nâqis désigne autre chose : kâna et ses sœurs, les verbes « incomplets » qui ont besoin d'un prédicat."
+    "La dernière lettre radicale de رَمَى (ramâ), « il a lancé », est un yâ' : r-m-y. Celle de غَزَا (ghazâ), « il a fait une razzia », est un wâw : gh-z-w. Toutes deux avaient une voyelle après une fatha et sont devenues un alif. Nâqis veut dire « défectueux » : le verbe est en défaut à sa fin, car la dernière lettre se perd dans beaucoup de formes. Avec « je », il a quatre lettres, رَمَيْتُ (ramaytu), « j'ai lancé » ; les livres l'appellent donc aussi dhû al-arba'a, « celui des quatre ».",
+    "Le présent montre ce que peut porter une lettre faible. Au raf', la damma est trop lourde pour elle et n'est que sous-entendue : يَرْمِي (yarmî), يَغْزُو (yaghzû), يَخْشَى (yakhshâ), « il craint ». Au nasb, la fatha, légère, se dit sur le wâw et le yâ', لَنْ يَرْمِيَ (lan yarmiya), « il ne lancera pas ». Un alif ne prend pas de voyelle du tout, yakhshâ reste donc tel quel. Au jazm, la lettre tombe : لَمْ يَرْمِ (lam yarmi), « il n'a pas lancé ».",
+    "Au passé, elle tombe devant le wâw des hommes, رَمَوْا (ramaw), « ils ont lancé », et devant le tâ' du féminin, رَمَتْ (ramat), « elle a lancé ». Mais après une kasra, le yâ' reste devant ce tâ' : رَضِيَتْ (radiyat), « elle a été satisfaite ». Le participe actif perd son yâ' devant le tanwîn, رَامٍ (râmin), « lançant », et le retrouve avec l'article, الرَّامِي (al-râmî)."
+  ],
+  "recognise": [
+    "Cherchez un passé qui se termine par un â long ou par -iya : ramâ, ghazâ, radiya, « il a été satisfait ».",
+    "Ajoutez -tu, « je », à un verbe de trois lettres : ramaytu montre un yâ', ghazawtu un wâw.",
+    "Cherchez un présent qui se termine par un î, un û ou un â long, sans autre lettre après lui.",
+    "Après lam et à l'impératif, la dernière lettre a disparu, et il ne reste que sa voyelle brève : lam yarmi, اُدْعُ (ud'u), « appelle ! »."
+  ],
+  "kinds": [
+    {
+      "name": "Présent en û",
+      "text": "La racine a un wâw. Nasb : lan yaghzuwa. Jazm : lam yaghzu."
+    },
+    {
+      "name": "Présent en î",
+      "text": "La racine a un yâ'. Nasb : lan yarmiya. Jazm : lam yarmi."
+    },
+    {
+      "name": "Présent en â",
+      "text": "Le passé a le plus souvent une kasra devant son yâ'. Le raf' et le nasb sonnent de même, yardâ. Jazm : lam yarda."
+    }
+  ],
+  "compare": [
+    {
+      "text": "En nahw, le même mot nâqis désigne kâna et ses sœurs : elles sont « incomplètes » parce qu'elles ont besoin d'un khabar, comme dans كَانَ زَيْدٌ قَائِمًا (kâna Zaydun qâ'iman), « Zayd était debout ». En sarf, ce sont les lettres qui sont en défaut, comme dans ramâ. Kâna lui-même y est un verbe concave, de k-w-n."
+    },
+    {
+      "text": "Le manqûs, en nahw, est un nom qui se termine en -î, comme الْقَاضِي (al-qâdî), « le juge ». Al-Shâfiya emploie ce mot pour toute racine à fin faible, le verbe ramâ compris."
+    }
   ],
   "examples": [
     {
-      "text": "ramâ, yarmî : de r-m-y."
+      "text": "ramâ yarmî, « lancer », de r-m-y.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "passé, de ramaya sur la mesure fa'ala : le yâ' avait une voyelle après une fatha et est devenu un alif"
+        },
+        {
+          "role": "mudâri' au raf', de yarmiyu sur la mesure yaf'ilu : la damma est sous-entendue sur le yâ'"
+        }
+      ]
     },
     {
-      "text": "ghazâ, yaghzû : de gh-z-w."
+      "text": "ghazâ yaghzû, « faire une razzia », de gh-z-w.",
+      "source": "al-Maqsûd",
+      "irab": [
+        {
+          "role": "passé, de ghazawa sur la mesure fa'ala : le wâw est devenu un alif"
+        },
+        {
+          "role": "mudâri' au raf', de yaghzuwu sur la mesure yaf'ulu : la damma est sous-entendue sur le wâw"
+        }
+      ]
+    },
+    {
+      "text": "Nous n'invoquerons pas d'autre dieu que Lui.",
+      "source": "al-Kahf 18:14",
+      "irab": [
+        {
+          "role": "nie le futur et met le verbe au nasb"
+        },
+        {
+          "role": "mudâri' au nasb, dont la fatha se dit sur le wâw ; racine d-'-w ; son agent est caché : « nous »"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; le hâ' est mudâf ilayhi, en position de jarr"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Et n'invoque pas, avec Dieu, un autre dieu.",
+      "source": "al-Qasas 28:88",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; le lâ de l'interdiction, qui met le verbe au jazm"
+        },
+        {
+          "role": "mudâri' au jazm, dont le signe est la suppression du wâw ; racine d-'-w ; son agent est caché : « tu »"
+        },
+        {
+          "role": "zarf, au nasb par la fatha ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        },
+        {
+          "role": "son épithète, au nasb par la fatha ; un diptote, donc sans tanwîn"
+        }
+      ]
     }
   ]
 }

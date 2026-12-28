@@ -3,18 +3,90 @@
   "alsoKnownAs": [
     "illet",
     "ilel",
+    "illet ne demek",
     "sebep",
     "nahiv illetleri",
-    "ta'lil"
+    "ilelü'n-nahv",
+    "ta'lil",
+    "ta'lîl",
+    "ta'limi illet",
+    "kıyasi illet",
+    "cedeli illet"
   ],
-  "definition": "Nahivcilerin bir kural için verdiği sebep: bir kelimenin aldığı sonu veya şekli neden aldığı.",
+  "definition": "Nahivcilerin bir kural için verdiği sebep: kelimenin o sonu veya şekli neden aldığı. “Zeyd fail olduğu için merfudur.”",
+  "facts": {
+    "english": "Sebep, gerekçe",
+    "asks": "Niçin?",
+    "plural": "عِلَلٌ (ilel)"
+  },
   "body": [
-    "Zeccaci, el-İzah fi ileli'n-nahv'de illetleri üç dereceye ayırdı. Ta'limi illet talebenin ihtiyaç duyduğu illettir: Zeydün fail olduğu için merfudur. Kıyasi illet failin neden merfu olduğunu sorar, cedeli nazari illet de neden nasb değil de ref' aldığını sorar; sonraki kitaplar bunlara birinci, ikinci ve üçüncü illet der.",
-    "İlletler Basra ekolünün bir övüncü ve onu eleştirenlerin hedefiydi. İbn Mada', nahivcilerden birinci illeti korumalarını, ikinci ve üçüncüyü bırakmalarını istedi; çünkü konuşan birinin ihtiyaç duyduğu hiçbir şeyi açıklamazlar. Şerhlerde kelime sürekli geçer: ‘mebni olmasının illeti harfe benzemesidir’."
+    "ضَرَبَ زَيْدٌ عَمْرًا (darabe Zeydün Amran), “Zeyd Amr'ı dövdü”, cümlesinde “Zeyd” neden -ün ile biter? Çünkü faildir. Bu bir illettir. Daha ileri sorulabilir: fail neden merfudur? Ve neden nasb değil de ref'? Zeccaci, bu illetler hakkında elimizde bulunan en eski kitapta, onları bu soruların her biri için bir tane olmak üzere üç dereceye ayırır. Sonraki kitaplar onlara birinci, ikinci ve üçüncü illet der.",
+    "Birincisi i'rab yapmanıza yardım eder. Öbürleri zaten bildiğiniz bir kuralı açıklar ve herkes onları gerekli görmedi. İbn Mada' nahivcilerden birincisini koruyup gerisini bırakmalarını istedi. Hidayetü'n-nahv'in yazarı, delilleri ve illetleri “yeni başlayanın zihnini dağıtmasın diye” bıraktığını söyler. Şerhlerde onlara her sayfada rastlarsınız.",
+    "Bazı illetler gerçek bir iş görür: kural onlarla gelir ve gider. Bir isimde dokuz sebepten ikisi veya iki yerine geçen biri bulunursa gayr-i munsariftir. مَرَرْتُ بِأَحْمَدَ (merartü bi-Ahmede), “Ahmed'e uğradım”, sözünde kesre ve tenvin yoktur; çünkü Ahmed hem alemdir hem de fiil veznindedir. مُحَمَّدٌ (Muhammedün) ise yalnız alemdir. Bu tek bir sebeptir ve kelime tam i'rab alır.",
+    "Ya'dan, “ey”, sonraki isim de böyledir. Harfe benzediği için mebnidir. Önüne isimlere ait olan istigase lamını koyun, benzerlik zayıflar: isim yeniden mu'reb olur."
+  ],
+  "recognise": [
+    "Li-enne, “çünkü”; bir isimle li-, li-kesratihi, “çokluğundan dolayı”, gibi; ve min semmete, “ve bu sebeple”: bir illet veriliyordur veya az önce verilmiştir.",
+    "Önce kuralı alın. Onu sebepsiz olarak kendinize söyleyin ve uygulayabildiğinize bakın.",
+    "Sonra sebebi sınayın: illeti kaldırın. Gayr-i munsarifte olduğu gibi kural onunla düşüyorsa illeti bir şart olarak öğrenin. Düşmüyorsa hafızaya bir yardımdır."
+  ],
+  "kinds": [
+    {
+      "name": "Öğretici illet (ta'limi illet)",
+      "text": "Talebenin muhtaç olduğu: Zeyd fail olduğu için merfudur."
+    },
+    {
+      "name": "Kıyasi illet",
+      "text": "Failin neden merfu olduğunu sorar: onu mef'ulden ayırmak için."
+    },
+    {
+      "name": "Nazari illet (cedeli nazari)",
+      "text": "Failin neden nasb değil de ref' aldığını sorar: bir fiilin tek faili, çok mef'ulü vardır ve daha ağır son daha az olana gitmiştir."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd Amr'ı dövdü: Zeydün neden merfudur? Fail olduğu için (birinci illet); fail neden merfudur? Onu mef'ulden ayırmak için (ikinci); neden nasb değil de ref'? Çünkü fail bir, mef'uller çoktur ve daha ağır hareke daha az olana verildi (nahivcilerin verdiği bir üçüncü illet)."
+      "text": "Zeyd Amr'ı dövdü. Her sonun bir illeti vardır.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; illeti: fiiller aslen mebnidir"
+        },
+        {
+          "role": "zamme ile merfu; illeti: faildir"
+        },
+        {
+          "role": "fetha ile mansub; illeti: mef'ulün bihtir"
+        }
+      ]
+    },
+    {
+      "text": "“Böylece ağır olan az olana verildi.” Cami'nin üçüncü soru için verdiği sebep: ref' ağırdır ve fail birdir, nasb hafiftir ve mef'uller beştir.",
+      "source": "Şerh-i Cami"
+    },
+    {
+      "text": "Ahmed'e uğradım: iki sebep, bu yüzden kesre ve tenvin yok.",
+      "source": "Şerh-i Cami",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir, mahallen merfu"
+        },
+        {
+          "role": "be cerr yapar; Ahmed gayr-i munsarif olduğu için kesre yerine fetha ile mecrurdur"
+        }
+      ]
+    },
+    {
+      "text": "“Çünkü onun mebni olmasının illeti harfe benzemesiydi.” Kelimeye en çok bu şekilde rastlarsınız: bunun illeti şudur.",
+      "source": "Şerh-i Cami"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Aynı kelime, başka bir ma'nayla. İllet “zayıflık” demektir de; illet harfleri zayıf harflerdir: vav, elif ve ya. “Mebni olmasının illeti” bir sebeptir; “illet harfli fiil” ise mu'tel bir fiildir."
+    },
+    {
+      "text": "Amil sonu getiren kelimedir, illet ise onun sebebidir. قَامَ زَيْدٌ (kame Zeydün), “Zeyd kalktı”, sözünde amil kame'dir. Ref'in illeti ise Zeyd'in fail olmasıdır."
     }
   ]
 }

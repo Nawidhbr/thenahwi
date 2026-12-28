@@ -3,19 +3,123 @@
   "alsoKnownAs": [
     "masdar",
     "mastar",
-    "masdarlar"
+    "masdarlar",
+    "masdar nedir",
+    "semai masdar",
+    "kıyasi masdar",
+    "isim-fiil",
+    "fiil ismi",
+    "Arapçada masdar"
   ],
-  "definition": "İşin kendisini zamansız olarak adlandıran isim; nasara'dan nasr (yardım etmek) gibi.",
+  "definition": "İşin kendisini, zamanı ve faili olmadan adlandıran isim: nasara, “yardım etti” fiilinden nasr, “yardım etmek, yardım”.",
+  "facts": {
+    "english": "İsim-fiil (mastar)",
+    "asks": "İşin adı nedir?",
+    "plural": "مَصَادِرُ (masadir)"
+  },
   "body": [
-    "نَصْرٌ (yardım etmek), ضَرْبٌ (dövmek), عِلْمٌ (bilmek). Mücerred sülasi fiil için masdar semaen öğrenilir; mezid vezinler için bir kurala uyar: عَلَّمَ fiilinden تَعْلِيمٌ, أَكْرَمَ fiilinden إِكْرَامٌ, اِسْتَغْفَرَ fiilinden اِسْتِغْفَارٌ.",
-    "Basra nahivcileri, masdarın fiilin ve diğer şekillerin kendisinden alındığı kaynak olduğunu söyledi; Kufe nahivcileri kaynağın fiil olduğunu söyledi. Masdar adı, yani bir şeyin çıktığı yer, Basra görüşünü yansıtır."
+    "نَصْرٌ (nasrun) “yardım etmek” veya “yardım” demektir. Nasara fiili, birinin bir zamanda yardım ettiğini söyler. Masdar yalnız işi adlandırır: zaman yok, fail yok. İsimdir, bu yüzden i'rab ve elif-lam alır. Medrese onu maziden ve muzariden sonra üçüncü olarak okur: ضَرَبَ يَضْرِبُ ضَرْبًا (darabe, yadribü, darben), “vurdu, vurur, vurmak”.",
+    "Sülasi mücerred fiilin masdarı semaen öğrenilir ve lügat onu verir: otuzdan çok vezin vardır. Bazıları fiillerin çoğu için geçerlidir. Mef'ul alan fiilin masdarı çoğunlukla fe'l veznindedir, darb gibi; fe'ale vezninde mef'ul almayan fiilinki fu'ul, culus, “oturmak” gibi; bir meslek bildireninki fi'ale, kitabe, “yazıcılık” gibi. Daha uzun fiiller bir kurala uyar; ekrame'yi bilen ikram'ı da bilir.",
+    "Yerinde “onu yapması” sözünün durabildiği her yerde, her zamanda fiilinin işini yapar. Çoğunlukla failine muzaf olur, mef'ulü de mansub olarak ardından gelir: أَعْجَبَنِي ضَرْبُ زَيْدٍ عَمْرًا (e'cebeni darbü Zeydin Amran), “Zeyd'in Amr'a vurması hoşuma gitti”. Amel ettiği şey hiçbir zaman ondan önce gelmez. Fail zikredilmeyebilir; buna hiçbir fiil izin vermez.",
+    "Önce hangisi geldi, fiil mi masdar mı? Basra nahivcilerine göre asıl masdardır, çünkü o bir şeyi, işi bildirir, fiil ise iki şeyi, işi ve zamanını bildirir; adı da zaten “kaynak” demektir. Kufeliler ise aslın fiil olduğunu savundu."
+  ],
+  "recognise": [
+    "Kelimenin bir işi adlandırıp adlandırmadığını sorun: “yardım etmek”, “çıkmak”, “ikram etmek”.",
+    "Onda bir zaman veya fail arayın. “Yardım etti” diyorsa fiil, “yardım eden” diyorsa ism-i faildir.",
+    "Daha uzun vezinleri deneyin: son harften önce bir elif (ikram, istihrac), uzun bir i ile tef- (takdis) veya sondan önce bir zamme (tecemmül).",
+    "Mücerred fiil için lügate bakın: orada fiilin yanında, mansub olarak durur."
+  ],
+  "kinds": [
+    {
+      "name": "Mücerred fiilden",
+      "text": "Semaen: “anladı, anlamak”."
+    },
+    {
+      "name": "Fe''ale'den: tef'il",
+      "text": "Kıyasen. Son kök harfi illetliyse tef'ile: tezkiye, “arındırmak”."
+    },
+    {
+      "name": "Ef'ale'den: if'al",
+      "text": "Kıyasen: “çıkardı, çıkarmak”."
+    },
+    {
+      "name": "Vasl hemzesiyle başlayan fiillerden",
+      "text": "Üçüncü harfte bir kesre ve sondan önce bir elif."
+    },
+    {
+      "name": "Mim ile",
+      "text": "Mef'al vezninde, aynı ma'nada: maktel, “öldürmek”."
+    },
+    {
+      "name": "Bir kerelik ve tarz bildiren",
+      "text": "Fetha ile fe'le, “bir kere oturmak”; kesre ile fi'le, bir oturma tarzı."
+    }
   ],
   "examples": [
     {
-      "text": "nasrun, yardım etmek."
+      "text": "Yardım etmek, yardım.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "kökü n-s-r, nasara'dan; vezni fe'l, semaen bilinir"
+        }
+      ]
     },
     {
-      "text": "ikramün, ikram etmek, ekrame'den."
+      "text": "İkram etmek.",
+      "source": "Katrü'n-neda",
+      "irab": [
+        {
+          "role": "kökü k-r-m, ekrame, “ikram etti”den; vezni if'al, kıyasen"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd'in Amr'a vurması hoşuma gitti.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; ya, “beni”, onun mef'ulüdür"
+        },
+        {
+          "role": "masdar: e'cebe'nin failidir, zamme ile merfu ve muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur; ma'naca vurmanın failidir"
+        },
+        {
+          "role": "masdarın mef'ulüdür, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Allah'ın insanları savması olmasaydı.",
+      "source": "Bakara 2/251",
+      "irab": [
+        {
+          "role": "vav; levla, “olmasaydı”, ardından bir mübteda gelir"
+        },
+        {
+          "role": "masdar: mübtedadır, zamme ile merfu ve muzaftır; haberi mukadderdir"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur; ma'naca faildir"
+        },
+        {
+          "role": "masdarın mef'ulüdür, fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Masdar kelimenin bir türüdür; mef'ul-i mutlak ise onun yerlerinden biridir. Kendi fiilinin yanında mansub olunca mef'ul-i mutlaktır: ضَرَبْتُ ضَرْبًا (darabtü darben), “sert vurdum”, kelimesi kelimesine “bir vuruş vurdum”. Orada hiçbir şeye amel etmez. Başka yerlerde fail, mübteda veya mef'ulün bih olabilir."
+    },
+    {
+      "text": "“Kalkmanı istiyorum” düz bir masdarla söylenebilir: أُرِيدُ قِيَامَكَ (uridü kıyameke). Bir de masdar olarak okunan bir cümleyle söylenebilir: أُرِيدُ أَنْ تَقُومَ (uridü en takume)."
+    },
+    {
+      "text": "Nasr yardım etmenin kendisi, nasır ise yardım edendir."
     }
   ]
 }

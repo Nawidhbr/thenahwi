@@ -3,7 +3,18 @@
   "name": "Inflection of the ending (iʿrāb)",
   "arabic": "الْإِعْرَابُ",
   "transliteration": "al-iʿrāb",
-  "alsoKnownAs": ["irab", "i'rab", "eraab", "iʿrāb", "case endings", "declension", "inflection", "murab", "muʿrab", "parsing"],
+  "alsoKnownAs": [
+    "irab",
+    "i'rab",
+    "eraab",
+    "iʿrāb",
+    "case endings",
+    "declension",
+    "inflection",
+    "murab",
+    "muʿrab",
+    "parsing"
+  ],
   "category": "irab",
   "definition": "The change at the end of a word that the word governing it brings about: Zaydun, Zaydan, Zaydin for one and the same Zayd.",
   "facts": {
@@ -55,12 +66,30 @@
       "text": "Zayd came to me, I saw Zayd, and I passed by Zayd.",
       "source": "Hidāyat al-naḥw",
       "irab": [
-        { "word": "جَاءَنِي", "role": "past verb, fixed on fatḥa; the yāʾ is its object, in the place of naṣb" },
-        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" },
-        { "word": "وَرَأَيْتُ", "role": "the wāw joins; past verb with its doer, the tāʾ" },
-        { "word": "زَيْدًا", "role": "direct object, in naṣb with fatḥa" },
-        { "word": "وَمَرَرْتُ", "role": "the wāw joins; past verb with its doer, the tāʾ" },
-        { "word": "بِزَيْدٍ", "role": "bi- and its noun, in jarr with kasra" }
+        {
+          "word": "جَاءَنِي",
+          "role": "past verb, fixed on fatḥa; the yāʾ is its object, in the place of naṣb"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "its doer (fāʿil), in rafʿ with ḍamma"
+        },
+        {
+          "word": "وَرَأَيْتُ",
+          "role": "the wāw joins; past verb with its doer, the tāʾ"
+        },
+        {
+          "word": "زَيْدًا",
+          "role": "direct object, in naṣb with fatḥa"
+        },
+        {
+          "word": "وَمَرَرْتُ",
+          "role": "the wāw joins; past verb with its doer, the tāʾ"
+        },
+        {
+          "word": "بِزَيْدٍ",
+          "role": "bi- and its noun, in jarr with kasra"
+        }
       ]
     },
     {
@@ -68,10 +97,22 @@
       "text": "And when his Lord tested Abraham: the object comes first, and only the endings show it.",
       "source": "al-Baqara 2:124",
       "irab": [
-        { "word": "وَإِذِ", "role": "the wāw joins; idh, “when”, fixed on sukūn: the kasra only joins it to the next word" },
-        { "word": "ابْتَلَى", "role": "past verb, fixed on a fatḥa assumed on the alif" },
-        { "word": "إِبْرَاهِيمَ", "role": "direct object, put first, in naṣb with fatḥa" },
-        { "word": "رَبُّهُ", "role": "its doer (fāʿil), in rafʿ with ḍamma; it is muḍāf, and the hāʾ is in the place of jarr" }
+        {
+          "word": "وَإِذِ",
+          "role": "the wāw joins; idh, “when”, fixed on sukūn, in the place of naṣb by an unsaid “remember”; the kasra only joins it to the next word"
+        },
+        {
+          "word": "ابْتَلَى",
+          "role": "past verb, fixed on a fatḥa assumed on the alif"
+        },
+        {
+          "word": "إِبْرَاهِيمَ",
+          "role": "direct object, put first, in naṣb with fatḥa"
+        },
+        {
+          "word": "رَبُّهُ",
+          "role": "its doer (fāʿil), in rafʿ with ḍamma; it is muḍāf, and the hāʾ is in the place of jarr"
+        }
       ]
     }
   ],
@@ -82,22 +123,76 @@
     }
   ],
   "passages": [
-    { "book": "hidaya", "lesson": 4, "text": 2 },
-    { "book": "qatr", "lesson": 1, "text": 1 },
-    { "book": "kafiya", "lesson": 5, "text": 0 }
+    {
+      "book": "hidaya",
+      "lesson": 4,
+      "text": 2
+    },
+    {
+      "book": "qatr",
+      "lesson": 1,
+      "text": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 5,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "ajurrumiyya", "lesson": 3 },
-    { "book": "nahwmir", "lesson": 7 },
-    { "book": "hidaya", "lesson": 4 },
-    { "book": "izhar", "lesson": 44 },
-    { "book": "qatr", "lesson": 1 },
-    { "book": "kafiya", "lesson": 4 },
-    { "book": "kafiya", "lesson": 5 },
-    { "book": "jami", "lesson": 14 }
+    {
+      "book": "ajurrumiyya",
+      "lesson": 3
+    },
+    {
+      "book": "nahwmir",
+      "lesson": 7
+    },
+    {
+      "book": "hidaya",
+      "lesson": 4
+    },
+    {
+      "book": "izhar",
+      "lesson": 44
+    },
+    {
+      "book": "qatr",
+      "lesson": 1
+    },
+    {
+      "book": "kafiya",
+      "lesson": 4
+    },
+    {
+      "book": "kafiya",
+      "lesson": 5
+    },
+    {
+      "book": "jami",
+      "lesson": 14
+    }
   ],
-  "quiz": ["ajurrumiyya-3-1", "ajurrumiyya-3-2", "ajurrumiyya-3-7", "kafiya-5-6", "kafiya-4-7"],
-  "related": ["anwa-al-irab", "alamat-al-irab", "bina", "amil", "mahall", "ilm-al-nahw"],
+  "quiz": [
+    "ajurrumiyya-3-1",
+    "ajurrumiyya-3-2",
+    "ajurrumiyya-3-7",
+    "kafiya-5-6",
+    "kafiya-4-7"
+  ],
+  "related": [
+    "anwa-al-irab",
+    "alamat-al-irab",
+    "bina",
+    "amil",
+    "mahall",
+    "ilm-al-nahw"
+  ],
   "term": "irab",
-  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
+  "books": [
+    "ajurrumiyya",
+    "qatr",
+    "kafiya",
+    "alfiyya"
+  ]
 }

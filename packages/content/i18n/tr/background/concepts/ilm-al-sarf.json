@@ -1,19 +1,91 @@
 {
   "name": "Sarf ilmi",
+  "title": "Sarf (الصرف) nedir? Arapça sarf ilmi ve konusu",
   "alsoKnownAs": [
     "sarf",
-    "tasrif",
+    "sarf nedir",
+    "sarf ilmi",
     "ilm-i sarf",
-    "Arapça kelime yapısı"
+    "tasrif",
+    "arapça sarf",
+    "arapça fiil çekimi",
+    "arapça kelime yapısı",
+    "sarf ve nahiv",
+    "sarf dersleri",
+    "emsile bina maksud",
+    "arapça morfoloji"
   ],
-  "definition": "Tek kelimelerin şekillerini bildiren ilim: bir kökün nasıl farklı vezinler aldığı ve bir kelimenin içinde, sonu dışında, neyin değiştiği.",
+  "definition": "Sarf, tek kelimenin ve bir kökün aldığı şekillerin ilmidir: nasara, “yardım etti”, ve nasır, “yardım eden”, gibi.",
+  "facts": {
+    "english": "Yapı bilgisi (morfoloji)",
+    "asks": "Bu kelime hangi şekildedir ve nasıl yapılmıştır?",
+    "opposite": "nahiv, cümlenin ilmi"
+  },
   "body": [
-    "Tasrif de denen sarf, kelimeye tek başına bakar. Kök harflerinin döküldüğü vezinleri (evzan), bir fiilin sigalar ve zamanlar boyunca nasıl çekildiğini ve fail ile mef'ul gibi isimlerin bir kökten nasıl türetildiğini inceler.",
-    "Medresede sarf çoğunlukla önce okunur, çünkü nahiv, talebenin şekillerini zaten tanıması gereken kelimelerin sonlarından söz eder. Hocaların tekrarladığı bir söz, sarfı ilimlerin anası, nahvi de babası diye anar."
+    "n-s-r kökünden نَصَرَ (nasara), “yardım etti”, يَنْصُرُ (yensuru), “yardım eder”, نَاصِرٌ (nasırun), “bir yardım eden”, ve مَنْصُورٌ (mensurun), “bir yardım edilen”, gelir. Her şeklin, başka hiçbirinin vermediği bir ma'nası vardır. İzzi sarfı veya tasrifi bununla tarif eder: tek bir aslı, ancak onlarla elde edilen ma'nalar için farklı şekillere çevirmek. Alışılmış bir söz olarak tasrif “değiştirmek” demektir.",
+    "Şafiye onu ilim olarak tarif eder: kelimelerin yapılarının i'rab olmayan durumlarının kendisiyle bilindiği kaidelerin ilmi. Son sözler nahivle sınırı çizer. Yadribü, yadribe, yadrib'in sonunu amiller değiştirir ve bu nahve aittir; şeklindeki başka her şey sarfa aittir. Konusu mu'reb isim ve tasrif edilen fiildir. Harflerin ve mebni kelimelerin böyle şekilleri yoktur.",
+    "Önce ne öğrenilir? Her kelimenin tartıldığı f-'-l mizanı ve bütün şahıslarında tek bir sahih fiil. Sonra mücerred ve mezid vezinler, sonra harfleri değişen mu'tel, muzaaf ve mehmuz fiiller. Meyvesi, bir kelimeyi tanımak ve onu köküyle bir sözlükte bulabilmektir. Ücretsiz ilk kitabımız Mebadi (0. seviye) sarfla başlar ve ilk terimlerini tek tek açıklar.",
+    "Sarf ilk önce nahvin bir parçasıydı; Sibeveyh'in el-Kitab'ında olduğu gibi. Sonraki alimler onu ilk kez tek başına ele alan kimse olarak Kufeli Muaz el-Herra'yı (ö. 187/803) anar, ama ondan hiçbir kitap kalmamıştır. Kalanların en eskisi Mazini'nin (ö. 249/863) et-Tasrif'idir. Hindistan ve Osmanlı medreseleri sarfla, Mizanü's-sarf ve Emsile ile başlar; çünkü sonu hakkında hüküm vermeden önce kelimeyi tanımak gerekir. Merahu'l-ervah sarfa ilimlerin anası, nahve de babası der."
+  ],
+  "recognise": [
+    "Soru bir kelimenin içi hakkında mı: kökü, vezni, zaid veya eksik bir harf? Bu sarftır.",
+    "Zaman, şahıs, ma'lum ve meçhul, müfred ve cem' veya ism-i failin nasıl yapıldığı hakkında mı? Bu sarftır.",
+    "Son hareke ve onu getiren şey hakkında mı? Öyleyse nahivdir.",
+    "Bir kelimeyi sarfın yaptığı gibi ele almak için kök harflerini bulun, kelimeyi f-'-l üzerinde tartın ve neyin eklendiğini, değiştiğini veya düştüğünü açıklayın."
+  ],
+  "compare": [
+    {
+      "text": "Sarf kelimeye tek başına, nahiv cümlesinin içinde bakar. Niçin mensur değil de nasır? Buna sarf cevap verir. Niçin burada nasırun, orada nasıran? Buna nahiv cevap verir."
+    },
+    {
+      "text": "Sarf kelimesinin ikinci bir ma'nası vardır. Memnu' mine's-sarf, “sarftan men edilmiş”, sözünde sarf, munsarif ismin tenvinidir. Bu, sonlarla ilgili bir meseledir ve nahve aittir."
+    }
   ],
   "examples": [
     {
-      "text": "Tek bir kökten, n-s-r: yardım etti, yardım ediyor, yardım eden, yardım edilen."
+      "text": "Tek bir kökten: yardım etti, yardım eder, bir yardım eden, bir yardım edilen.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "n-s-r kökü, fe'ale vezni: mazi, “o”, ma'lum"
+        },
+        {
+          "role": "yef'ulü vezni: başa eklenen bir ya, fiil-i muzari, “o”"
+        },
+        {
+          "role": "fa'il vezni: birinci kök harfinden sonra eklenen bir elif, ism-i fail"
+        },
+        {
+          "role": "mef'ul vezni: başta bir mim ve son harften önce bir vav, ism-i mef'ul"
+        }
+      ]
+    },
+    {
+      "text": "Allah'a yardım ederseniz O da size yardım eder.",
+      "source": "Muhammed 47/7",
+      "irab": [
+        {
+          "role": "şart harfi; harf olarak sarfın dışındadır"
+        },
+        {
+          "role": "n-s-r kökü, fiil-i muzari: te ve vav “siz” der; nunu düşmüştür, nahiv bunu cezm diye açıklar"
+        },
+        {
+          "role": "mef'ul, fetha ile mansub"
+        },
+        {
+          "role": "aynı kök ve zaman, “o”nun ya'sıyla; küm, “siz”, mef'uldür"
+        }
+      ]
+    },
+    {
+      "text": "Dedi.",
+      "source": "Merahu'l-ervah",
+      "irab": [
+        {
+          "role": "k-v-l kökü, fe'ale vezni: kavele, kale olmuştur, çünkü fethadan sonraki harekeli vav elife döner"
+        }
+      ]
     }
   ]
 }

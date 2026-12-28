@@ -2,18 +2,115 @@
   "name": "Kane ve kardeşleri",
   "alsoKnownAs": [
     "kane ve kardeşleri",
+    "kâne ve kardeşleri",
     "kane",
+    "nakıs fiiller",
     "ef'al-i nakısa",
-    "nakıs fiiller"
+    "ef'âl-i nâkısa",
+    "kanenin ismi ve haberi",
+    "kane'nin haberi",
+    "leyse",
+    "ma zale",
+    "ma dame",
+    "nevasih"
   ],
-  "definition": "Mübteda ve haberin üzerine gelen, birincisini kendi ismi olarak merfu bırakan ve ikincisini kendi haberi olarak mansub yapan fiiller.",
+  "definition": "“İdi”, “oldu”, “değildir” gibi fiiller: bir cümle-i ismiyyeye girer, mübtedasını merfu bırakır, haberini mansub yapar.",
+  "facts": {
+    "english": "Ek fiil ve “olmak”: idi, oldu, değil",
+    "state": "İsmi merfu, haberi mansub",
+    "opposite": "İnne ve kardeşleri"
+  },
   "body": [
-    "Kane ‘idi’ ve kardeşleri bir iş bildirmez, bir zaman veya bir durum bildirir: bunu bir cümle-i ismiyyeye ekler. İsimleri merfu kalır, haberleri mansub olur: Zeydün kaimün, kane Zeydün kaimen olur.",
-    "Acurrumiyye onları sayar: kane, emsa, asbaha, adha, zalle, bate, sara, leyse, ma zale, ma infekke, ma feti'e, ma beriha, ma dame ve onlardan yapılanlar (yekunü, kün, yusbihu …)."
+    "Kane, bir mübteda ile bir haberden oluşan cümlenin önüne gelir. زَيْدٌ قَائِمٌ (Zeydün kaimün), “Zeyd ayaktadır”, كَانَ زَيْدٌ قَائِمًا (kane Zeydün kaimen), “Zeyd ayaktaydı”, olur. Mübteda ref'ini korur ve artık kane'nin ismi diye adlandırılır. Haber mansub olur ve kane'nin haberi diye adlandırılır. Kardeşleri, aynı şeyi yapan öbür fiillerdir.",
+    "Bu fiiller bir iş bildirmez. Habere bir zaman, bir değişme veya bir nefy yüklerler. Onlara nakıs denir; çünkü yalnız isimleriyle tam bir şey söylemezler: “Zeyd idi” haberini bekler. Öbür sigaları da aynı işi görür: yekunü, kün, yusbihu. Leyse'nin ve dame'nin yalnız mazisi vardır.",
+    "Haber hepsinde isimden önce gelebilir: وَكَانَ حَقًّا عَلَيْنَا نَصْرُ الْمُؤْمِنِينَ (ve kane hakkan aleyna nasru'l-mü'minine), “mü'minlere yardım etmek üzerimize bir haktı” (Rum 30/47). Fiilden önce bile gelebilir, قَائِمًا كَانَ زَيْدٌ (kaimen kane Zeydün); ama ma zale gibi ma ile başlayan bir fiilden önce gelemez. Leyse hakkında ayrılırlar: İbnü'l-Hacib yalnız ihtilafı nakleder, İbn Malik bunu yasaklar.",
+    "Kane tam da olabilir: “bulunmak, meydana gelmek”. O zaman bir faili vardır, haberi yoktur: وَإِنْ كَانَ ذُو عُسْرَةٍ (ve in kane zu usratin), “darlık içinde biri varsa” (Bakara 2/280). Hiçbir amel etmeden zaid de olabilir: مَا كَانَ أَحْسَنَ زَيْدًا (ma kane ahsene Zeyden), “Zeyd ne güzeldi!”."
+  ],
+  "recognise": [
+    "Bu fiillerden birini, herhangi bir sigasıyla arayın: kane, yekunü, kün, asbaha, leyse, ma zale.",
+    "Onu kaldırın. Geriye mübteda ve haberden oluşan tam bir cümle kalıyorsa fiil bu ailedendir.",
+    "Mübtedayı merfu, haberi mansub okuyun, alametleri ne ise onunla: كَانَ الزَّيْدُونَ قَائِمِينَ (kane'z-Zeydune kaimine), “Zeydler ayaktaydı”.",
+    "Mansub bir isim yoksa haber bir cümle yahut bir zarf veya cer ve mecrur olabilir: kane Zeydün fi'd-dari, “Zeyd evdeydi”. “Ne idi?” sorusuna hiçbir şey cevap vermiyorsa kane tamdır."
+  ],
+  "kinds": [
+    {
+      "name": "İdi",
+      "text": "Kane haberi geçmişe koyar. Sürdüğü mü, bittiği mi başka yerden bilinir."
+    },
+    {
+      "name": "Günün bir vaktinde idi veya oldu",
+      "text": "Asbaha sabahleyin, adha kuşluk vaktinde, emsa akşamleyin, zalle gündüzün, bate geceleyin. “Zeyd sabahleyin Allah'ı anıyordu”. Çoğu zaman yalnız “oldu” ma'nasındadırlar."
+    },
+    {
+      "name": "Oldu",
+      "text": "Sara bir durumdan başka bir duruma geçişi bildirir: “Zeyd zengin oldu”."
+    },
+    {
+      "name": "Hep öyle kaldı, bırakmadı",
+      "text": "Her fiil tek başına “bıraktı” ma'nasındadır. Bulunması şart olan nefyle birlikte sürüp gitmeyi bildirirler: “Zeyd hep alimdir”."
+    },
+    {
+      "name": "-dığı sürece",
+      "text": "Bir şeyin zamanını başka bir şeyle belirler, bu yüzden yanında bir cümleye muhtaçtır: “emir oturduğu sürece ayakta dururum”."
+    },
+    {
+      "name": "Değildir",
+      "text": "Leyse cümleyi şimdiki zamanda nefyeder. Bazıları “her zamanda” der."
+    }
   ],
   "examples": [
     {
-      "text": "Zeyd ayaktaydı: Zeydün kane'nin ismi, kaimen haberi."
+      "text": "Zeyd ayaktaydı.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, nakıs, fetha üzere mebni"
+        },
+        {
+          "role": "kane'nin ismi, zamme ile merfu"
+        },
+        {
+          "role": "kane'nin haberi, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Rabbin her şeye gücü yetendir: sürekli olan için kane.",
+      "source": "Furkan 25/54",
+      "irab": [
+        {
+          "role": "vav söz başıdır; kane fiil-i mazi, nakıs, fetha üzere mebni"
+        },
+        {
+          "role": "kane'nin ismi, zamme ile merfu; muzaftır; kef onun muzafun ileyhidir, mahallen mecrur"
+        },
+        {
+          "role": "kane'nin haberi, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Amr yola çıkmıyor.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "şekilce fiil-i mazi, nakıs, fetha üzere mebni; nefy bildirir"
+        },
+        {
+          "role": "leyse'nin ismi, zamme ile merfu"
+        },
+        {
+          "role": "leyse'nin haberi, fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Kane bir fiildir: önce ref', sonra nasb, كَانَ زَيْدٌ قَائِمًا (kane Zeydün kaimen). İnne bir harftir ve tersini yapar: إِنَّ زَيْدًا قَائِمٌ (inne Zeyden kaimün). İki cümleyi bir çift olarak öğrenin."
+    },
+    {
+      "text": "Kane'nin haberi hale benzer: vasfeden mansub bir isim. Ama hal çıkarılabilir: جَاءَ زَيْدٌ رَاكِبًا (ca'e Zeydün rakiben), “Zeyd binmiş olarak geldi”, cümlesinde “Zeyd geldi” tamdır. Kane'den sonra kaimen'i çıkarın, hiçbir şey söylenmemiş olur."
     }
   ]
 }

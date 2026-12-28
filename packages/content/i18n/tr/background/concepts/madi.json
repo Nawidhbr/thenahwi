@@ -1,21 +1,104 @@
 {
   "name": "Fiil-i mazi",
   "alsoKnownAs": [
-    "mazi",
     "fiil-i mazi",
-    "geçmiş zaman"
+    "fiili mazi",
+    "mazi",
+    "mazi fiil",
+    "geçmiş zaman",
+    "Arapçada geçmiş zaman",
+    "mazi çekimi",
+    "emsile mazi",
+    "nasara çekimi"
   ],
-  "definition": "Konuşma zamanından önce olmuş bir işi gösteren fiil.",
+  "definition": "Konuşma anından önce yapılmış bir işi bildiren fiil: nasara, “yardım etti”. Son harekesi çevresindeki kelimelere bağlı değildir.",
+  "facts": {
+    "english": "Geçmiş zaman (-di'li geçmiş)",
+    "state": "Mebni: fetha, zamme veya sükun üzere",
+    "opposite": "Fiil-i muzari, şimdiki ve gelecek zaman"
+  },
   "body": [
-    "نَصَرَ (yardım etti), كَتَبَ (yazdı). On dört siga için eklerle tasrif edilir: نَصَرَا (ikisi yardım etti), نَصَرُوا (onlar yardım etti), نَصَرْتُ (yardım ettim), نَصَرْنَا (yardım ettik).",
-    "Nahivde fiil-i mazi mebnidir: sonu cümleye göre değişmez. Fetha üzere (نَصَرَ), cem' vavından önce zamme üzere (نَصَرُوا) ve harekeli bir fail zamirinden önce sükun üzere (نَصَرْتُ) mebnidir."
+    "نَصَرَ (nasara), “yardım etti”, siz konuşmadan önce bitmiş bir işi bildirir. Kitaplar maziyi böyle tarif eder: sizin zamanınızdan önceki bir zamanı gösterir. Bu “o” sigasında fail için bir ek yoktur. Fail, müstetir bir “o” veya خَرَجَ زَيْدٌ (harace Zeydün), “Zeyd çıktı” sözünde olduğu gibi ondan sonra gelen bir isimdir.",
+    "Mazinin, her şahıs için biri olmak üzere on dört sigası vardır. Gövde kalır, son değişir: نَصَرَا (nasara [elifle]), “ikisi yardım etti”, نَصَرُوا (nasaru), “yardım ettiler”, نَصَرْتُ (nasartü), “yardım ettim”. Bu ekler zamirdir: her biri failin kendisidir. Biri öyle değildir. نَصَرَتْ (nasarat), “o [kadın] yardım etti” sigasındaki te, yalnız failin müennes olduğunun alametidir.",
+    "Mazi mebnidir: son harekesi kendinden önceki kelimelere bağlı değildir. Aslı fethadır, nasara. Cem' vavından önce, vava uygun olan zammeyi alır. Harekeli bir fail zamirinden önce sükun alır; böylece tek kelime gibi olan şeyde dört hareke art arda gelmez. Acurrumiyye daha kısa olarak mazinin sonunun daima fethalı olduğunu söyler.",
+    "Sülasi mücerred fiilin mazide, orta harekeyle ayrılan üç vezni vardır: ضَرَبَ (darabe), “vurdu”, سَمِعَ (semi'a), “işitti”, كَرُمَ (kerume), “soylu oldu”. Ma'nası mazi olmasa da siga mazi kalır. إِنْ ضَرَبْتَ (in darabte), “vurursan” sözünde iş gelecektedir, ama bu fiilden değil, in, “eğer” harfinden gelir."
+  ],
+  "recognise": [
+    "Sakin te'nis te'sini deneyin: نَصَرَتْ (nasarat). Onu alan kelime fiil-i mazidir. Bu yüzden leyse, “değildir” de öyledir, çünkü leyset denir.",
+    "Sona bakın. -tü, -te, -ti, -tüm ve -tünne zamirleri maziye bitişir ve işi kimin yaptığını söyler.",
+    "Öndeki bir hemze sizi yanıltmasın. أَكْرَمَ (ekrame), “ikram etti” fiilinde o, veznin bir parçasıdır. Muzarisi يُكْرِمُ (yukrimü)'dür.",
+    "-na'dan önce harekeye bakın. Sükunla ضَرَبْنَا (darabna), “vurduk”; fetha ile ضَرَبَنَا (darabena), “bize vurdu” demektir."
+  ],
+  "kinds": [
+    {
+      "name": "Fetha üzere",
+      "text": "Tek başına, tesniye elifi ile, “o [kadın]” için sakin te ile veya mef'ul olan bir zamirle: “vurdu”, “ikisi vurdu”, “o [kadın] vurdu”, “bize vurdu”."
+    },
+    {
+      "name": "Zamme üzere",
+      "text": "Cem' vavı ile: “vurdular”."
+    },
+    {
+      "name": "Sükun üzere",
+      "text": "Fail olan harekeli bir zamirle: “vurdum”, “vurdun”, “vurduk”, “[kadınlar] vurdular”."
+    }
   ],
   "examples": [
     {
-      "text": "nasara, yardım etti."
+      "text": "Yardım etti.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "kökü n-s-r, vezni fe'ale; fiil-i mazi, fetha üzere mebni; faili müstetir bir “o”dur"
+        }
+      ]
     },
     {
-      "text": "nasarna, yardım ettik."
+      "text": "Yardım ettik.",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "aynı kök; fiil-i mazi, sükun üzere mebni; -na failidir, mahallen merfu"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd çıktı.",
+      "source": "Binau'l-ef'al",
+      "irab": [
+        {
+          "role": "kökü h-r-c, vezni fe'ale; fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Allah Musa ile gerçekten konuştu.",
+      "source": "Nisa 4/164",
+      "irab": [
+        {
+          "role": "vav atf harfi; fe''ale vezninde fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulün bihtir, mansub; fetha sondaki elif üzerinde işitilemez"
+        },
+        {
+          "role": "mef'ul-i mutlaktır, fetha ile mansub: fiili kuvvetlendirir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Mazi yalnız sonunda, muzari başında da değişir: نَصَرْتُ (nasartü), “yardım ettim”, أَنْصُرُ (ensuru), “yardım ederim”. Mazi mebnidir; muzarinin sonu ise kendinden önceki kelimeye göre değişir. لَمْ يَنْصُرْ (lem yensur), “yardım etmedi” geçmişten söz eder, ama içindeki fiil muzaridir: lem onun zamanını değiştirmiştir."
+    },
+    {
+      "text": "Harekesiz olunca ma'lum ile meçhul aynı görünür. Birinci harfi fethalı نَصَرَ (nasara), “yardım etti”dir. Birinci harfi zammeli, sondan önceki harfi kesreli نُصِرَ (nusıra), “ona yardım edildi”dir."
     }
   ]
 }

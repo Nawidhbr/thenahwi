@@ -3,19 +3,99 @@
   "alsoKnownAs": [
     "fi'l",
     "fil",
-    "werkwoord"
+    "al-fi'l",
+    "werkwoord Arabisch",
+    "werkwoorden Arabisch",
+    "af'al",
+    "afal",
+    "kentekens van het werkwoord",
+    "'alamat al-fi'l"
   ],
-  "definition": "Een woord dat uit zichzelf een betekenis aangeeft, samen met een van de drie tijden: verleden, heden of toekomst.",
+  "definition": "Een woord dat een handeling of toestand samen met een tijd aangeeft, zoals nasara, “hij hielp”. Het is een madi, een mudari' of een gebiedende wijs.",
+  "facts": {
+    "english": "Werkwoord",
+    "state": "Alleen de mudari': raf', nasb of jazm",
+    "asks": "Wat wordt er gedaan, en wanneer?",
+    "plural": "أَفْعَالٌ (af'al)"
+  },
   "body": [
-    "نَصَرَ (hij hielp) geeft een handeling en een verleden tijd; يَنْصُرُ (hij helpt, hij zal helpen) de handeling in het heden of de toekomst; اُنْصُرْ (help!) een bevel voor de tijd die komt.",
-    "De Ajurrumiyya geeft het werkwoord zijn kentekens: qad ervoor (قَدْ نَصَرَ), de sin en sawfa van de toekomst (سَيَنْصُرُ), en de vrouwelijke ta' met sukun (نَصَرَتْ)."
+    "نَصَرَ (nasara), “hij hielp”, zegt twee dingen tegelijk: een handeling, die van zijn wortel komt, en een tijd, het verleden, die van zijn patroon komt. يَنْصُرُ (yansuru) is dezelfde handeling in het heden of de toekomst, “hij helpt” of “hij zal helpen”. De gebiedende wijs vraagt erom. Zo definiëren de boeken het werkwoord: het geeft een betekenis aan die in het woord zelf ligt, verbonden met een van de drie tijden.",
+    "Een werkwoord is altijd wat er gezegd wordt, nooit waarover iets gezegd wordt. Het heeft dus een naamwoord nodig: elk werkwoord heeft een fa'il (een doener) en zet hem in raf'. In قَامَ زَيْدٌ (qama Zaydun), “Zayd stond op”, zie je hem. In زَيْدٌ قَامَ (Zaydun qama) is de fa'il een “hij” die in het werkwoord verborgen is. Een werkwoord waarvan de handeling op iets neerkomt, heeft ook een voorwerp, in nasb.",
+    "Van de drie vormen verandert alleen de mudari', het heden en de toekomst, zijn uitgang. Hij staat in raf' tot een partikel hem in nasb of in jazm zet, zoals lam doet in لَمْ يَضْرِبْ (lam yadrib), “hij sloeg niet”. De madi heeft een vaste uitgang. De gebiedende wijs heeft die voor de Basrische grammatici ook; de Kufiërs, en met hen de Ajurrumiyya, noemen hem majzum.",
+    "Sommige werkwoorden zien er niet uit als werkwoorden. لَيْسَ (laysa), “is niet”, en ni'ma, “hoe goed is”, hebben geen mudari' en geen gebiedende wijs, maar ze nemen de ta' van de madi aan, dus zijn het volgens de juistere opvatting werkwoorden."
+  ],
+  "recognise": [
+    "Zet er qad voor: dat gaat samen met de madi en de mudari' en met geen enkel naamwoord.",
+    "Zet er sa-, sawfa of lam voor. Als er een past, is het een mudari'.",
+    "Zoek de vrouwelijke ta' met sukun aan het eind, zoals in ضَرَبَتْ (darabat), “zij sloeg”, of de ta' van de fa'il, zoals in ضَرَبْتُ (darabtu), “ik sloeg”. Dat is een madi.",
+    "Als het om iets vraagt en de ya' van de vrouw tot wie gesproken wordt kan aannemen, zoals idrib en idribi, “sla!”, is het een gebiedende wijs.",
+    "Als het al- of tanwin heeft, is het geen werkwoord, wat het ook betekent."
+  ],
+  "kinds": [
+    {
+      "name": "De madi",
+      "text": "Te kennen aan de ta' met sukun. Zijn uitgang is vast, op fatha waar er niets aan verbonden is."
+    },
+    {
+      "name": "De mudari'",
+      "text": "Hij begint met een toegevoegde hamza, nun, ya' of ta', en lam kan ervoor staan."
+    },
+    {
+      "name": "De gebiedende wijs",
+      "text": "Hij vraagt om een handeling en heeft zijn fa'il, “jij”, in zich verborgen."
+    }
+  ],
+  "compare": [
+    {
+      "text": "De masdar noemt de handeling en laat de tijd weg: ضَرْبٌ (darbun), “het slaan”. Het werkwoord zegt dat ze gebeurde, gebeurt of moet gebeuren: ضَرَبَ (daraba), “hij sloeg”. De masdar is een naamwoord en neemt tanwin aan."
+    },
+    {
+      "text": "صَهْ (sah), “wees stil!”, vraagt om iets zoals een gebiedende wijs doet. Maar het neemt de ya' van de vrouw tot wie gesproken wordt niet aan, dus is het een naamwoord met de betekenis van een werkwoord."
+    }
   ],
   "examples": [
     {
-      "text": "qad nasara, hij heeft geholpen: qad kenmerkt een werkwoord."
+      "text": "Hij heeft geholpen: qad kenmerkt een werkwoord.",
+      "irab": [
+        {
+          "role": "een partikel dat alleen bij werkwoorden komt"
+        },
+        {
+          "role": "madi, mabni op de fatha; zijn fa'il is verborgen: “hij”"
+        }
+      ]
     },
     {
-      "text": "sa-yansuru, hij zal helpen: sa- kenmerkt een werkwoord."
+      "text": "Hij zal helpen: sa- kenmerkt een mudari'.",
+      "irab": [
+        {
+          "role": "sa-, het partikel van de toekomst; dan de mudari', in raf' met de damma; zijn fa'il is verborgen: “hij”"
+        }
+      ]
+    },
+    {
+      "text": "De bedoeïenen zeiden.",
+      "source": "al-Hujurat 49:14",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha; de vrouwelijke ta', die zelf een sukun heeft, krijgt een kasra om het volgende woord te verbinden"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        }
+      ]
+    },
+    {
+      "text": "Hij sloeg niet.",
+      "source": "de Nahw-i Mir",
+      "irab": [
+        {
+          "role": "een partikel van ontkenning dat de mudari' in jazm zet"
+        },
+        {
+          "role": "mudari' in jazm met de sukun; zijn fa'il is verborgen: “hij”"
+        }
+      ]
     }
   ]
 }

@@ -6,23 +6,111 @@
     "lâzim",
     "mutaaddi",
     "muta'addî",
+    "lazim et mutaaddi",
+    "fi'l lazim",
+    "fi'l muta'addi",
+    "verbe transitif en arabe",
+    "verbe intransitif en arabe",
     "transitif",
     "intransitif",
     "ta'diya"
   ],
-  "definition": "Un verbe est intransitif (lâzim) quand son sens reste avec l'agent et ne prend pas de complément d'objet, transitif (muta'addî) quand il passe à un complément.",
+  "definition": "Un verbe intransitif (lâzim) s'arrête à son agent : « il s'est assis ». Un transitif (muta'addî) passe à un complément d'objet : « il a frappé Zayd ».",
+  "facts": {
+    "english": "Verbe intransitif et verbe transitif",
+    "state": "Le complément d'objet du transitif : nasb",
+    "asks": "L'acte a-t-il besoin de quelqu'un sur qui il est fait ?"
+  },
   "body": [
-    "Karuma, « être noble », est lâzim ; daraba, « frapper », est muta'addî. Un verbe intransitif peut être rendu transitif de trois façons qu'énumèrent les livres de sarf : par le schème af'ala (karuma, akrama, « honorer »), par le schème fa''ala, ou par une particule du jarr (dhahaba bihi, « il l'a emmené »). Les schèmes de mutâwa'a (l'acceptation de l'effet) vont dans l'autre sens et rendent intransitif un verbe transitif."
+    "قَعَدَ زَيْدٌ (qa'ada Zaydun), « Zayd s'est assis », se comprend avec son agent seul. ضَرَبَ (daraba), « il a frappé », non : on attend de savoir qui a été frappé. Le premier verbe est lâzim, « qui s'attache », parce que son sens reste avec l'agent. Le second est muta'addî, « qui passe au-delà », parce qu'il passe à un complément d'objet, qu'il met au nasb.",
+    "Certains verbes ne peuvent être qu'intransitifs. Le schème fa'ula dit des qualités naturelles, comme حَسُنَ (hasuna), « être bon ou beau », et une qualité naturelle ne passe à personne d'autre. Les verbes de propreté et de saleté, les verbes d'une disposition passagère, comme être malade ou content, et le schème infa'ala sont eux aussi toujours intransitifs.",
+    "Un verbe intransitif peut être rendu transitif. Deux moyens changent sa forme : le schème af'ala, de jalasa, « il s'est assis », أَجْلَسْتُهُ (ajlastuhu), « je l'ai fait asseoir » ; et la lettre du milieu redoublée (le 'ayn), de fariha, « il s'est réjoui », فَرَّحْتُ زَيْدًا (farrahtu Zaydan), « j'ai réjoui Zayd ». Le troisième est une particule du jarr, et il sert pour tout verbe : ذَهَبْتُ بِزَيْدٍ (dhahabtu bi-Zaydin), « j'ai emmené Zayd ».",
+    "La différence compte pour le passif. Un verbe intransitif n'a pas de complément d'objet qui puisse prendre la place de l'agent ; à lui seul, il ne donne donc ni passif ni participe passif."
+  ],
+  "recognise": [
+    "Demandez-vous si l'acte a besoin de quelqu'un ou de quelque chose sur quoi il est fait. Frapper demande quelqu'un qui est frappé ; s'asseoir, non.",
+    "Essayez de joindre -hu, « le », au verbe : عَمِلْتُهُ ('amiltuhu), « je l'ai fait ». Si c'est correct, et que -hu ne désigne pas l'acte lui-même, le verbe est transitif.",
+    "Regardez le schème : fa'ula et infa'ala ne prennent pas de complément d'objet.",
+    "Si le verbe n'atteint son nom que par une particule, comme marra par bi-, il est intransitif."
+  ],
+  "kinds": [
+    {
+      "name": "Intransitif",
+      "text": "Pas de complément d'objet : « Zayd a été bon »."
+    },
+    {
+      "name": "À un complément d'objet",
+      "text": "Le cas courant."
+    },
+    {
+      "name": "À deux compléments d'objet",
+      "text": "Deux choses différentes, et l'une peut être supprimée : « j'ai donné à Zayd un dirham »."
+    },
+    {
+      "name": "Les verbes du cœur",
+      "text": "« Savoir » et « penser » : le second complément est dit du premier, et aucun des deux ne peut être supprimé seul."
+    },
+    {
+      "name": "À trois compléments d'objet",
+      "text": "Sept verbes qui signifient « faire savoir », comme a'lama."
+    }
   ],
   "examples": [
     {
-      "text": "karuma, « il a été noble » : lâzim."
+      "text": "Il a été noble : intransitif.",
+      "source": "al-Shâfiya",
+      "irab": [
+        {
+          "role": "racine k-r-m, schème fa'ula, le schème des qualités naturelles : il ne prend pas de complément d'objet"
+        }
+      ]
     },
     {
-      "text": "akrama, « il a honoré » : rendu transitif par le schème af'ala."
+      "text": "Il a honoré : la même racine, désormais transitive.",
+      "source": "Binâ' al-af'âl",
+      "irab": [
+        {
+          "role": "racine k-r-m, schème af'ala : la hamza ajoutée fait passer le verbe à un complément d'objet"
+        }
+      ]
     },
     {
-      "text": "daraba, « il a frappé » : muta'addî."
+      "text": "Zayd a frappé 'Amr.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "verbe au passé, transitif à un complément d'objet, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Nous t'avons donné al-Kawthar.",
+      "source": "al-Kawthar 108:1",
+      "irab": [
+        {
+          "role": "inna avec son ism, le pronom -nâ, en position de nasb"
+        },
+        {
+          "role": "verbe au passé, transitif à deux compléments d'objet, fixé sur le sukûn ; -nâ est son agent, le kâf son premier complément d'objet ; la phrase est le prédicat (khabar) de inna"
+        },
+        {
+          "role": "second complément d'objet, au nasb par la fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Les deux vont en sens contraire. Rendre transitif donne à un verbe un complément d'objet : jalasa, « il s'est assis », ajlasa, « il a fait asseoir ». Le mutâwa'a en enlève un : كَسَرَ (kasara), « il l'a cassé », انْكَسَرَ (inkasara), « il s'est cassé »."
+    },
+    {
+      "text": "Dans مَرَرْتُ بِزَيْدٍ (marartu bi-Zaydin), « je suis passé près de Zayd », Zayd ressemble, par le sens, à un complément d'objet. En arabe, le verbe est lâzim, et Zayd est au jarr par la particule."
     }
   ]
 }

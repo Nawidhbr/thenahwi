@@ -3,20 +3,109 @@
   "transliteration": "ism al-fâ'il",
   "alsoKnownAs": [
     "ism fail",
+    "ism al-fail",
     "ism al-fâ'il",
-    "participe actif"
+    "participe actif",
+    "participe présent en arabe",
+    "nom d'agent",
+    "participe actif arabe",
+    "schème fâ'il"
   ],
-  "definition": "Un nom dérivé d'un verbe pour celui qui fait l'acte, comme nâsir (« celui qui aide ») de nasara.",
+  "definition": "Un nom formé d'un verbe pour celui qui fait l'acte : kâtib, « écrivant, celui qui écrit », de kataba, « il a écrit ».",
+  "facts": {
+    "english": "Participe présent, nom d'agent",
+    "asks": "Qui fait l'acte ?",
+    "opposite": "Ism al-maf'ûl, le participe passif"
+  },
   "body": [
-    "À partir du verbe nu, il est sur le schème فَاعِلٌ : نَاصِرٌ، ضَارِبٌ، كَاتِبٌ. À partir des schèmes augmentés, c'est le présent avec un mîm et une damma à la place du préfixe, et une kasra devant la dernière lettre : مُكْرِمٌ (« celui qui honore »), مُسْتَغْفِرٌ (« celui qui demande pardon »).",
-    "Il peut agir comme son verbe : dans زَيْدٌ ضَارِبٌ عَمْرًا (« Zayd frappe 'Amr »), 'Amr est mansûb comme complément d'objet de dârib."
+    "De كَتَبَ (kataba), « il a écrit », vient كَاتِبٌ (kâtibun), « écrivant, celui qui écrit ». C'est l'ism al-fâ'il, « le nom de l'agent » : il nomme ou décrit celui en qui l'acte a lieu. Il parle de quelque chose qui advient, non d'une qualité durable.",
+    "La forme suit une règle. À partir du verbe nu de trois lettres, il est sur le schème fâ'il : un alif après la première lettre radicale, une kasra sous la deuxième. À partir de tout verbe plus long, on part du mudâri', on met un mîm avec une damma à la place de sa première lettre, et on donne une kasra à l'avant-dernière : يَسْتَغْفِرُ (yastaghfiru), « il demande pardon », donne مُسْتَغْفِرٌ (mustaghfirun). Comme nom, il a un genre et un nombre : nâsirun, nâsirâni, nâsirûna, et nâsiratun pour une femme.",
+    "Il peut faire le travail de son verbe : زَيْدٌ ضَارِبٌ عَمْرًا (Zaydun dâribun 'Amran), « Zayd frappe 'Amr », avec 'Amr comme complément d'objet au nasb. Sans al-, il y a deux conditions. Il doit avoir le sens du présent ou du futur, parce qu'il ressemble alors au mudâri'. Et il doit s'appuyer sur quelque chose avant lui : un sujet (mubtada'), un nom qu'il décrit, le possesseur d'un hâl, une interrogation ou une négation. Pour le passé, on emploie une idâfa : ضَارِبُ عَمْرٍو أَمْسِ (dâribu 'Amrin amsi), « celui qui a frappé 'Amr hier ». Al-Kisâ'î admet le nasb là aussi.",
+    "Avec al-, il régit dans tous les temps : الضَّارِبُ عَمْرًا أَمْسِ (al-dâribu 'Amran amsi), « celui qui a frappé 'Amr hier ». Al- est ici un relatif, « celui qui »."
+  ],
+  "recognise": [
+    "Trois lettres radicales avec un â long après la première et une kasra sous la deuxième : kâtib, dârib, 'âlim.",
+    "Ou un mot qui commence par mu- et a une kasra avant sa dernière lettre : mukrim, mustaghfir.",
+    "Regardez ensuite sa place dans la phrase : ce peut être un prédicat, une épithète, un hâl, un agent. Son état vient de cette place."
+  ],
+  "kinds": [
+    {
+      "name": "À partir du verbe nu",
+      "text": "Un seul schème pour toutes les classes (bâb). Les verbes qui nomment une qualité durable, comme karuma, ont le plus souvent un adjectif à la place."
+    },
+    {
+      "name": "À partir d'un verbe plus long",
+      "text": "Le mudâri' avec mu- et une kasra : mukrim, « celui qui honore », de yukrimu."
+    },
+    {
+      "name": "À partir d'un verbe à deuxième radicale faible",
+      "text": "La lettre faible devient une hamza : qâ'il, « disant », de qâla ; bâ'i', « vendant », de bâ'a."
+    },
+    {
+      "name": "À partir d'un verbe à dernière radicale faible",
+      "text": "Le yâ' tombe devant le tanwîn et revient avec l'article : râmin, « lançant », al-râmî."
+    }
+  ],
+  "compare": [
+    {
+      "text": "L'un fait l'acte, l'autre le subit. À partir d'un verbe plus long, une seule voyelle les distingue : مُكْرِمٌ (mukrimun), « celui qui honore », avec une kasra ; مُكْرَمٌ (mukramun), « honoré », avec une fatha."
+    },
+    {
+      "text": "Le fâ'il est une place dans la phrase, l'ism al-fâ'il une forme du mot. Dans قَامَ زَيْدٌ (qâma Zaydun), « Zayd s'est levé », Zayd est le fâ'il, mais ce n'est pas un participe. Dans Zaydun dâribun 'Amran, dârib est un participe, mais sa place est celle du prédicat (khabar)."
+    },
+    {
+      "text": "Dârib parle d'un coup qui vient et passe. حَسَنٌ (hasanun), « beau », parle d'une qualité qui reste : c'est une sifa mushabbaha."
+    }
   ],
   "examples": [
     {
-      "text": "nâsirun, « celui qui aide »."
+      "text": "Celui qui aide, un aide.",
+      "source": "al-Amthila al-mukhtalifa",
+      "irab": [
+        {
+          "role": "racine n-s-r, de nasara, « il a aidé » ; schème fâ'il : un alif après le nûn, une kasra sous le sâd"
+        }
+      ]
     },
     {
-      "text": "mu'allimun, « celui qui enseigne », de 'allama."
+      "text": "Celui qui enseigne, un enseignant.",
+      "irab": [
+        {
+          "role": "racine '-l-m, de 'allama, « il a enseigné » ; un mîm avec une damma à la place de la première lettre de yu'allimu, une kasra avant la dernière"
+        }
+      ]
+    },
+    {
+      "text": "Zayd frappe 'Amr.",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "ism al-fâ'il : le prédicat (khabar), au raf' par la damma ; son agent est caché : « il »"
+        },
+        {
+          "role": "complément d'objet de dârib, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Et leur chien étendait ses pattes de devant à l'entrée : un passé raconté comme si nous le voyions maintenant.",
+      "source": "al-Kahf 18:18",
+      "irab": [
+        {
+          "role": "wâw ; sujet (mubtada'), au raf' par la damma, et mudâf au pronom hum"
+        },
+        {
+          "role": "ism al-fâ'il de basata : le prédicat (khabar), au raf' par la damma"
+        },
+        {
+          "role": "complément d'objet de bâsit, au nasb par le yâ' : un duel qui a perdu son nûn parce qu'il est mudâf"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachée à bâsit"
+        }
+      ]
     }
   ]
 }

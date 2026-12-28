@@ -4,19 +4,90 @@
   "alsoKnownAs": [
     "illa",
     "'illa",
+    "al-'illa",
     "ilal",
     "'ilal",
+    "ta'lil",
+    "ta'lîl",
     "cause",
-    "causes de la grammaire"
+    "cause grammaticale",
+    "causes de la grammaire",
+    "'ilal al-nahw"
   ],
-  "definition": "La raison que donnent les grammairiens d'une règle : pourquoi un mot prend la finale ou la forme qu'il prend.",
+  "definition": "La raison que donnent les grammairiens d'une règle : pourquoi un mot a sa finale ou sa forme. « Zayd est au raf' parce qu'il est l'agent. »",
+  "facts": {
+    "english": "La cause, la raison",
+    "asks": "Pourquoi ?",
+    "plural": "عِلَلٌ ('ilal)"
+  },
   "body": [
-    "Al-Zajjâjî, dans al-Îdâh fî 'ilal al-nahw, a rangé les causes en trois degrés. La cause d'enseignement ('illa ta'lîmiyya) est celle dont l'étudiant a besoin : zaydun est au raf' parce qu'il est l'agent. La cause analogique (qiyâsiyya) demande pourquoi l'agent est au raf', et la cause dialectique et spéculative (jadaliyya nazariyya) demande pourquoi il a pris le raf' et non le nasb ; les livres plus tardifs les appellent la première, la deuxième et la troisième cause.",
-    "Les causes étaient une fierté de l'école basrienne et une cible de ses critiques. Ibn Madâ' demandait aux grammairiens de garder la première cause et d'abandonner la deuxième et la troisième, puisqu'elles n'expliquent rien dont un locuteur ait besoin. Dans les commentaires, le mot revient sans cesse : « la 'illa de son état de mabnî est sa ressemblance avec la particule »."
+    "Dans ضَرَبَ زَيْدٌ عَمْرًا (daraba Zaydun 'Amran), « Zayd a frappé 'Amr », pourquoi « Zayd » finit-il par -un ? Parce qu'il est l'agent. C'est une 'illa. On peut demander plus loin : pourquoi un agent est-il au raf' ? Et pourquoi le raf', et non le nasb ? Al-Zajjâjî, dans le plus ancien livre sur ces causes que nous ayons encore, les range en trois degrés, un pour chacune de ces questions. Des livres plus tardifs les appellent la première, la deuxième et la troisième cause.",
+    "La première vous aide à analyser. Les autres expliquent une règle que vous connaissez déjà, et tous ne les ont pas crues nécessaires. Ibn Madâ' demandait aux grammairiens de garder la première et d'abandonner le reste. L'auteur de Hidâyat al-nahw dit qu'il laisse de côté les preuves et les raisons, « de peur qu'elles ne distraient l'esprit du débutant ». Dans les commentaires, vous les rencontrez à chaque page.",
+    "Certaines causes font un vrai travail : la règle vient et s'en va avec elles. Un nom est un diptote (ghayr munsarif) si deux de neuf causes se rencontrent en lui, ou une qui compte pour deux. مَرَرْتُ بِأَحْمَدَ (marartu bi-Ahmada), « je suis passé près d'Ahmad », n'a ni kasra ni tanwîn, parce que Ahmad est un nom propre et a le schème d'un verbe. مُحَمَّدٌ (Muhammadun) n'est qu'un nom propre. Cela fait une seule cause, et il est pleinement décliné.",
+    "Il en va de même du nom après yâ, « ô ». Il est fixe parce qu'il ressemble à une particule. Placez devant lui le lâm de l'appel au secours, qui est propre aux noms, et la ressemblance perd sa force : le nom est de nouveau déclinable."
+  ],
+  "recognise": [
+    "Li-anna, « parce que » ; li- avec un nom, comme li-kathratihi, « à cause de sa fréquence » ; wa-min thammata, « et pour cette raison » : une 'illa est donnée, ou vient de l'être.",
+    "Prenez d'abord la règle. Dites-la-vous sans la raison, et voyez si vous pouvez l'appliquer.",
+    "Éprouvez ensuite la raison : enlevez la cause. Si la règle tombe avec elle, comme pour le diptote, apprenez la cause comme une condition. Sinon, c'est une aide pour la mémoire."
+  ],
+  "kinds": [
+    {
+      "name": "La cause d'enseignement ('illa ta'lîmiyya)",
+      "text": "Celle dont un étudiant a besoin : Zayd est au raf' parce qu'il est l'agent."
+    },
+    {
+      "name": "La cause analogique ('illa qiyâsiyya)",
+      "text": "Elle demande pourquoi l'agent est au raf' : pour le distinguer du complément d'objet."
+    },
+    {
+      "name": "La cause spéculative (jadaliyya nazariyya)",
+      "text": "Elle demande pourquoi l'agent a le raf' et non le nasb : un verbe a un seul agent et beaucoup de compléments, et la finale la plus lourde est allée au moins nombreux."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd a frappé 'Amr : pourquoi zaydun est-il au raf' ? Parce qu'il est l'agent (la première cause) ; pourquoi l'agent est-il au raf' ? Pour le distinguer du complément d'objet (la deuxième) ; pourquoi le raf' et non le nasb ? Parce que l'agent est unique et les compléments nombreux, et que la voyelle la plus lourde est allée au moins nombreux (une troisième cause donnée par les grammairiens)."
+      "text": "Zayd a frappé 'Amr. Chaque finale a sa 'illa.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha ; la cause : les verbes sont fixes par origine"
+        },
+        {
+          "role": "au raf' par la damma ; la cause : c'est l'agent"
+        },
+        {
+          "role": "au nasb par la fatha ; la cause : c'est le complément d'objet"
+        }
+      ]
+    },
+    {
+      "text": "« Le lourd a donc été donné au peu nombreux. » La raison de Jâmî pour la troisième question : le raf' est lourd et l'agent est unique, le nasb est léger et les compléments sont cinq.",
+      "source": "Sharh Jâmî"
+    },
+    {
+      "text": "Je suis passé près d'Ahmad : deux causes, donc ni kasra ni tanwîn.",
+      "source": "Sharh Jâmî",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent, en position de raf'"
+        },
+        {
+          "role": "le bâ' donne le jarr ; Ahmad est au jarr par la fatha à la place de la kasra, puisque c'est un diptote"
+        }
+      ]
+    },
+    {
+      "text": "« Parce que la 'illa du fait qu'il était fixe était sa ressemblance avec la particule. » La forme sous laquelle vous rencontrerez le plus souvent ce terme : la 'illa de ceci est cela.",
+      "source": "Sharh Jâmî"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le même mot dans un autre sens. 'Illa veut dire aussi faiblesse, et hurûf al-'illa sont les lettres faibles : wâw, alif et yâ'. « La 'illa du fait qu'il est fixe » est une cause ; « un verbe avec une lettre de 'illa » est un verbe faible."
+    },
+    {
+      "text": "Le régissant ('âmil) est le mot qui amène la finale, la 'illa en est la raison. Dans قَامَ زَيْدٌ (qâma Zaydun), « Zayd s'est levé », le régissant est qâma. La cause du raf' est que Zayd est l'agent."
     }
   ]
 }

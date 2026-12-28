@@ -3,21 +3,120 @@
   "alsoKnownAs": [
     "ruba'i",
     "rubai",
-    "vierletterig werkwoord"
+    "al-ruba'i",
+    "vierletterig werkwoord",
+    "vierradicalig werkwoord",
+    "werkwoord met vier stamletters",
+    "quadriliteraal",
+    "dahraja",
+    "ruba'i mujarrad"
   ],
-  "definition": "Een werkwoord met vier stamletters, zoals dahraja, “hij rolde”; kaal op het patroon fa'lala, met eigen vermeerderde patronen.",
+  "definition": "Een werkwoord met vier stamletters, zoals dahraja, “hij rolde”. Kaal heeft het één patroon, fa'lala; met toegevoegde letters heeft het er drie.",
+  "facts": {
+    "english": "Vierradicalig werkwoord",
+    "opposite": "Al-thulathi, het drieletterige werkwoord"
+  },
   "body": [
-    "De kale ruba'i heeft één patroon, fa'lala (dahraja, yudahriju); de vermeerderde vormen zijn tafa'lala (tadahraja, meegaand), if'anlala en if'alalla (iqsha'arra, “huiveren”). Sommige drieletterige werkwoorden worden er met een toegevoegde letter aan gelijk gemaakt: dat zijn de mulhaq werkwoorden."
+    "In دَحْرَجَ زَيْدٌ الْحَجَرَ (dahraja Zaydun al-hajara), “Zayd rolde de steen”, heeft het werkwoord vier letters, d, h, r en j, en geen ervan is toegevoegd. Dat maakt het ruba'i, “van vier”. Op de weegschaal van de sarf wordt de vierde letter als een tweede lam geschreven: fa'lala.",
+    "Het kale werkwoord heeft alleen dit ene patroon. Vier klinkers op een rij zouden te zwaar zijn, dus is de tweede letter zonder klinker (ze heeft een sukun) en hebben de andere een fatha. De mudari' krijgt een damma op het voorvoegsel: يُدَحْرِجُ (yudahriju). Er zijn twee masdars, دَحْرَجَةٌ (dahrajatun) en دِحْرَاجٌ (dihrajun), “het rollen”. Elk vierletterig werkwoord heeft de eerste. De tweede wordt gebruikt waar men hem gehoord heeft.",
+    "Het kale werkwoord kan een lijdend voorwerp hebben of niet. Zijn vermeerderde patronen hebben er nooit een. Er zijn er drie, en de lijst hieronder toont ze.",
+    "Een bijzondere soort zegt twee letters twee keer: زَلْزَلَ (zalzala), “hij schudde”, وَسْوَسَ (waswasa), “hij fluisterde”. Voor Ibn al-Hajib zijn alle vier stamletters. De Kufiërs leidden zalzala af van زَلَّ (zalla), omdat de betekenissen overeenkomen. Let op het woord ruba'i zelf. In sommige passages telt het de letters van de madi en niet die van de wortel. Dan is zelfs أَكْرَمَ (akrama), “hij eerde”, “van vier letters”."
+  ],
+  "recognise": [
+    "Ga naar de madi, “hij”. Vier letters met de klinkers a, geen, a, a: da-h-ra-ja.",
+    "Kijk of er een letter af kan. In akrama kan de hamza eraf: karuma blijft over. In حَوْقَلَ (hawqala), “hij werd oud en krachteloos”, is de waw aan h-q-l toegevoegd. Geen van beide is een vierletterig werkwoord.",
+    "Twee keer dezelfde twee letters, zoals in waswasa: neem alle vier als de wortel, want zonder hen blijft er geen betekenis over.",
+    "Staat er ta- vooraan, of een hamza met een nun of een verdubbeld eind, tel dan wat overblijft. Vier stamletters: het is een van de vermeerderde patronen."
+  ],
+  "kinds": [
+    {
+      "name": "Kaal",
+      "text": "“Hij rolde”. Zijn masdar is dahraja, op fa'lala."
+    },
+    {
+      "name": "Met een ta' vooraan",
+      "text": "“Het rolde”. Het antwoordt op het kale werkwoord: ik rolde het, en het rolde."
+    },
+    {
+      "name": "Met een hamza en een nun",
+      "text": "“Zij dromden samen”."
+    },
+    {
+      "name": "Met een hamza en een verdubbelde laatste letter",
+      "text": "“Het huiverde”. Een sterke mate, zoals in vorm IX van het drieletterige werkwoord."
+    }
   ],
   "examples": [
     {
-      "text": "dahraja, yudahriju: het kale vierletterige werkwoord."
+      "text": "Hij rolde, hij rolt.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "wortel d-h-r-j, patroon fa'lala: kaal, vier stamletters"
+        },
+        {
+          "role": "zijn mudari', yufa'lilu: damma op het voorvoegsel, kasra voor de laatste letter"
+        }
+      ]
     },
     {
-      "text": "tadahraja: vermeerderd, meegaand."
+      "text": "Ik rolde de steen, en die steen rolde.",
+      "source": "de Bina' al-af'al",
+      "irab": [
+        {
+          "role": "het kale werkwoord; madi, mabni op de sukun; de ta' is zijn fa'il"
+        },
+        {
+          "role": "zijn maf'ul bihi, in nasb met de fatha"
+        },
+        {
+          "role": "de fa' verbindt; dezelfde wortel met een toegevoegde ta', tafa'lala; madi, mabni op de fatha"
+        },
+        {
+          "role": "aanwijzend naamwoord, zijn fa'il, op de plaats van de raf'"
+        },
+        {
+          "role": "het naamwoord waarnaar gewezen wordt; het volgt dhalika en staat in raf' met de damma"
+        }
+      ]
     },
     {
-      "text": "iqsha'arra: met twee letters vermeerderd."
+      "text": "De huid van de man huiverde.",
+      "source": "de Bina' al-af'al",
+      "irab": [
+        {
+          "role": "wortel q-sh-'-r, patroon if'alalla: een hamza vooraan en de laatste letter verdubbeld; madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma; het is mudaf"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra"
+        }
+      ]
+    },
+    {
+      "text": "Wanneer de aarde geschud wordt met haar schudden.",
+      "source": "al-Zalzala 99:1",
+      "irab": [
+        {
+          "role": "“wanneer”, een naamwoord van tijd voor de toekomst, mudaf aan de zin erna"
+        },
+        {
+          "role": "wortel z-l-z-l; madi in het passief, fu'lila; de ta' duidt het vrouwelijke aan, en haar kasra verbindt het alleen met het volgende woord"
+        },
+        {
+          "role": "na'ib al-fa'il, in raf' met de damma"
+        },
+        {
+          "role": "masdar op fi'lal; maf'ul mutlaq, in nasb met de fatha; -ha is mudaf ilayhi"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "جَلْبَبَ (jalbaba), “hij kleedde in een jilbab”, klinkt precies als dahraja. Maar zijn wortel heeft drie letters, j-l-b, en de tweede ba' herhaalt de laatste daarvan. In dahraja zijn alle vier de letters van de wortel. Het ene is aan het vierletterige werkwoord aangehecht, het andere is een vierletterig werkwoord."
     }
   ]
 }

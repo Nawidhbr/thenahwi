@@ -1,0 +1,130 @@
+{
+  "name": "Sayılar (aded) ve ma'dud",
+  "alsoKnownAs": [
+    "aded",
+    "adet",
+    "arapça sayılar",
+    "aded ma'dud",
+    "adet madud",
+    "sayı isimleri arapça",
+    "ma'dud",
+    "sayıların temyizi",
+    "aded temyizi",
+    "arapça sıra sayıları",
+    "mümeyyiz",
+    "arapça sayılar kuralı"
+  ],
+  "definition": "Sayı kelimeleri ve saydıkları isim. Üçten ona kadar sayı, müzekker isimle te alır, müennes isimle almaz.",
+  "facts": {
+    "english": "Sayı sıfatları",
+    "state": "Yerine göre; 11 ve 13-19 mebni",
+    "asks": "Kaç?",
+    "plural": "أَعْدَادٌ (e'dad)"
+  },
+  "body": [
+    "Her sayı iki soru sorar. Te'si var mı, yok mu? Ve sayılan isim ondan sonra hangi şekilde gelir? Aşağıdaki liste her takım için ikisine de cevap verir.",
+    "Şaşırtıcı olan te'dir. Üçten ona kadar müzekkerle bulunur, müennesle bulunmaz: ثَلَاثَةُ رِجَالٍ (selasetü ricalin), “üç adam”, ثَلَاثُ نِسْوَةٍ (selasü nisvetin), “üç kadın”. Hesaba katılan, müfredin cinsiyetidir. سَبْعَ لَيَالٍ وَثَمَانِيَةَ أَيَّامٍ (seb'a leyalin ve semaniyete eyyamin), “yedi gece ve sekiz gün” (Hakka 69/7), sözünde leyle, “gece”, müennes, yevm, “gün”, müzekkerdir.",
+    "Sayılan ismin üç şekli vardır. Üçten ona kadar olanlardan sonra mecrur bir cem'dir; en iyisi cem'-i kıllettir. On birden doksan dokuza kadar olanlardan sonra mansub bir müfreddir. Yüzden ve binden sonra mecrur bir müfreddir. Uzun bir sayıda son kelime karar verir: mi'etün ve hamsetü ricalin, “yüz beş adam”, ama mi'etün ve hamsune raculen, “yüz elli adam”. Sıra bin, yüz, birlik, onluktur.",
+    "“Üçüncü” ve “dördüncü” fa'il vezninde sade sıfatlardır: el-yevmü's-salisü, “üçüncü gün”, el-leyletü's-salisetü, “üçüncü gece”."
+  ],
+  "recognise": [
+    "Saymak istediğiniz ismin müfredini alın ve cinsiyetini belirleyin.",
+    "Sayının takımını aşağıda bulun; birliğe ve onluğa te verin veya vermeyin.",
+    "Sayılan ismi şekline koyun: mecrur cem', mansub müfred veya mecrur müfred.",
+    "Sayıya cümledeki yerinin i'rabını verin: üçten ona kadar olanlara ve yüze harekeyle, onluklara vav ve ya ile. On birden on dokuza kadar olanlar iki parçada da fethayı korur; yalnız on ikinin “iki”si değişir: isna ve isney."
+  ],
+  "kinds": [
+    {
+      "name": "Bir ve iki",
+      "text": "Bunu isim tek başına söyler: bir müfred, bir tesniye. Sayı eklenirse sıfat olarak ardından gelir ve uyar: raculün vahidün."
+    },
+    {
+      "name": "Üçten ona",
+      "text": "Müzekkerle te vardır, müennesle yoktur. İsim mecrur bir cem'dir."
+    },
+    {
+      "name": "On bir ve on iki",
+      "text": "İki parça da isme uyar. İsim mansub bir müfreddir."
+    },
+    {
+      "name": "On üçten on dokuza",
+      "text": "Birlik ismin tersine gider, onluk ona uyar; böylece toplam bir te bulunur. İsim mansub bir müfreddir."
+    },
+    {
+      "name": "Yirmiden doksan dokuza",
+      "text": "Onluklar iki cinsiyet için de aynıdır. Birlik, ve- ile birlikte, önce gelir ve kendi kuralını korur. İsim mansub bir müfreddir."
+    },
+    {
+      "name": "Yüz ve bin",
+      "text": "İki cinsiyet için de, tesniyede de aynıdır. İsim mecrur bir müfreddir. “Üç yüz” sözünde birliğin te'si yoktur ve mi'e müfred kalır: selasümi'e."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Yedi gece ve sekiz gün.",
+      "source": "Hakka 69/7",
+      "irab": [
+        {
+          "role": "zarf-ı zaman, fetha ile mansub; te'sizdir, çünkü leyle müennestir; muzaftır"
+        },
+        {
+          "role": "ma'dud (sayılan isim), cem', muzafun ileyh, mecrur; alameti düşmüş ya üzerinde takdir edilir"
+        },
+        {
+          "role": "vav ile atfedilmiştir, fetha ile mansub; te'lidir, çünkü yevm müzekkerdir; muzaftır"
+        },
+        {
+          "role": "ma'dud, cem', kesre ile mecrur"
+        }
+      ]
+    },
+    {
+      "text": "On bir yıldız gördüm.",
+      "source": "Yusuf 12/4",
+      "irab": [
+        {
+          "role": "inne ve ismi olan “ben” zamiri, mahallen mansub"
+        },
+        {
+          "role": "faili olan te ile fiil-i mazi; cümle inne'nin haberidir"
+        },
+        {
+          "role": "on birin birinci parçası, fetha üzere mebni; iki parça birlikte mef'ulün bihtir, mahallen mansub"
+        },
+        {
+          "role": "ikinci parça, fetha üzere mebni; kevkeb müzekker olduğu için iki parça da müzekker şeklindedir"
+        },
+        {
+          "role": "ma'dud: temyiz, müfred, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Yirmi dirhemim var: sayı vav ile merfu, sayılan isim mansubdur.",
+      "source": "Hidayetü'n-nahv"
+    },
+    {
+      "text": "Aralarında bin yıl kaldı.",
+      "source": "Ankebut 29/14",
+      "irab": [
+        {
+          "role": "fe atf harfidir; fiil-i mazi, faili müstetir “o” zamiridir"
+        },
+        {
+          "role": "cer harfi ve zamiri"
+        },
+        {
+          "role": "zarf-ı zaman, fetha ile mansub; muzaftır"
+        },
+        {
+          "role": "ma'dud, muzafun ileyh: müfred, kesre ile mecrur"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "On birden doksan dokuza kadar olanlardan sonraki isim hakiki bir temyizdir, mansubdur: عِشْرُونَ رَجُلًا (işrune raculen). Üçten ona kadar olanlardan ve yüzden sonra ise aynı işi görür, ama muzafun ileyhtir, mecrurdur: مِائَةُ رَجُلٍ (mi'etü raculin)."
+    }
+  ]
+}

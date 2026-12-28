@@ -3,13 +3,55 @@
   "alsoKnownAs": [
     "nawasib",
     "jawazim",
-    "subjunctief",
-    "jussief"
+    "nasib",
+    "jazim",
+    "huruf al-nasb",
+    "huruf al-jazm",
+    "partikels van de nasb",
+    "partikels van de jazm",
+    "subjunctief Arabisch",
+    "jussief Arabisch"
   ],
-  "definition": "De partikels die de mudari' uit zijn raf' halen: tien zetten hem in nasb, achttien in jazm (de Ajurrumiyya).",
+  "definition": "De woorden die de uitgang van een mudari' veranderen: lan, “zal niet”, geeft nasb (lan yadriba), en lam, dat het verleden ontkent, geeft jazm (lam yadrib).",
+  "facts": {
+    "english": "Geen vast woord; partikels van de subjunctief en de jussief",
+    "plural": "نَوَاصِبُ، جَوَازِمُ (nawasib, jawazim; van nasib, jazim)"
+  },
   "body": [
-    "De mudari' is in raf' tot er iets op komt. De nawasib: an, lan, idhan, kay, de lam van kay, de lam van de ontkenning, hatta, en het antwoord met fa, wa en aw. De jawazim: lam, lamma, a-lam, a-lamma, de lam van het gebod, de la van het verbod, en de voorwaardewoorden in, ma, man, mahma, idhma, ayy, mata, ayyana, ayna, anna, haythuma, kayfama (en idha in de poëzie).",
-    "In nasb krijgt het enkelvoudige werkwoord een fatha (lan yadriba); in jazm een sukun (lam yadrib); de werkwoorden op -ani, -una, -ina verliezen in beide hun nun."
+    "Een mudari' staat in raf' tot er een woord op komt dat dit verandert. يَضْرِبُ (yadribu), “hij slaat”, wordt yadriba na een woord van de nasb en yadrib na een woord van de jazm. De vijf werkwoorden, die op -ani, -una of -ina eindigen, verliezen in beide hun nun.",
+    "Vier woorden geven uit zichzelf nasb: أَنْ (an, “dat”), لَنْ (lan, “zal niet”), كَيْ (kay, “opdat”) en إِذَنْ (idhan, “dan”). De Ajurrumiyya telt er tien: ze voegt de li- van het doel toe, de li- na een ontkende kana, hatta (“totdat”), fa- en wa- in het antwoord op een verzoek of een ontkenning, en aw (“totdat, tenzij”). De Basrische grammatici zeggen dat na deze zes een onuitgesproken أَنْ het werk doet.",
+    "Jazm van één werkwoord komt van lam, lamma (“nog niet”), de li- van het gebod en de la van het verbod. Jazm van twee werkwoorden komt van de woorden van de voorwaarde: إِنْ (in, “als”), مَنْ (man, “wie ook”), ma (“wat ook”), mata (“wanneer ook”), aynama (“waar ook”) en andere. De Ajurrumiyya telt achttien woorden van de jazm, en noemt idha, “wanneer”, als een dat alleen in verzen jazm geeft. Haar kayfama, “hoe ook”, wordt door de Kufiërs meegeteld en door de Basrische grammatici niet.",
+    "Twee van de woorden vragen aandacht. Idhan werkt alleen aan het begin van zijn zin en voor een werkwoord over de toekomst. En na een werkwoord van weten is أَنْ een verlichte vorm van أَنَّ (anna) en laat het werkwoord in raf': عَلِمْتُ أَنْ سَيَقُومُ ('alimtu an sa-yaqumu), “ik weet dat hij zal opstaan”."
+  ],
+  "recognise": [
+    "Lam of lan? Lam spreekt over het verleden en geeft jazm, lan over de toekomst en geeft nasb.",
+    "Li- voor een werkwoord: “opdat” geeft nasb; “laat hem” geeft jazm, zoals in لِيَنْصُرْ (li-yansur), “laat hem helpen”.",
+    "La voor een werkwoord: “doe niet” geeft jazm; “doet niet” verandert niets.",
+    "Fa- of wa- voor een werkwoord, na een verzoek of een ontkenning: als het werkwoord daarop antwoordt, nasb.",
+    "“Als”, “wie ook”, “waar ook” en dergelijke: zoek twee werkwoorden in jazm."
+  ],
+  "kinds": [
+    {
+      "name": "Nasb, uit zichzelf",
+      "text": "An, lan, kay en idhan: “hij zal niet slaan”."
+    },
+    {
+      "name": "Nasb, met een onuitgesproken “dat”",
+      "text": "Na li-, hatta, aw, en de fa- of wa- van een antwoord: “ik ging zitten om te schrijven”."
+    },
+    {
+      "name": "Jazm van één werkwoord",
+      "text": "Lam, lamma, de li- van het gebod en de la van het verbod: “sla niet”."
+    },
+    {
+      "name": "Jazm van twee werkwoorden",
+      "text": "De woorden van de voorwaarde: “als jij slaat, sla ik”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "أَنْ (an) en أَنَّ (anna) betekenen allebei “dat”. Het eerste komt voor een mudari' en zet hem in nasb, het tweede voor een naamwoord en zet dat in nasb. De verlichte anna, na een werkwoord van weten, ziet eruit als het eerste, maar laat het werkwoord in raf'."
+    }
   ],
   "examples": [
     {
@@ -17,6 +59,42 @@
     },
     {
       "text": "Hij sloeg niet: jazm."
+    },
+    {
+      "text": "En dat jullie vasten is beter voor jullie.",
+      "source": "al-Baqara 2:184",
+      "irab": [
+        {
+          "role": "de waw verbindt; an, “dat”, geeft nasb en maakt van zijn werkwoord een naamwoord: “jullie vasten”"
+        },
+        {
+          "role": "mudari' in nasb, met als kenteken het weglaten van de nun; de waw is zijn fa'il. “Dat jullie vasten” is de mubtada'"
+        },
+        {
+          "role": "zijn khabar, in raf' met de damma"
+        },
+        {
+          "role": "li- met een voornaamwoord, op de plaats van de jarr"
+        }
+      ]
+    },
+    {
+      "text": "Hebben Wij je borst niet voor je geopend?",
+      "source": "al-Sharh 94:1",
+      "irab": [
+        {
+          "role": "de hamza vraagt; lam geeft jazm"
+        },
+        {
+          "role": "mudari' in jazm met de sukun; zijn fa'il is verborgen: “Wij”"
+        },
+        {
+          "role": "li- met een voornaamwoord, op de plaats van de jarr"
+        },
+        {
+          "role": "maf'ul bihi (lijdend voorwerp), in nasb met de fatha; de kaf staat op de plaats van de jarr"
+        }
+      ]
     }
   ]
 }

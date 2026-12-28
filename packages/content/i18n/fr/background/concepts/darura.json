@@ -4,19 +4,82 @@
   "alsoKnownAs": [
     "darura",
     "darûra",
+    "daroura",
     "darurat al-shi'r",
     "darûrat al-shi'r",
+    "al-idtirar",
     "licence poétique",
-    "licence du vers"
+    "licence poétique en arabe",
+    "nécessité du vers",
+    "nécessité métrique"
   ],
-  "definition": "Ce qu'un poète peut faire pour le mètre ou la rime et qui n'est pas permis en prose : ajouter ou retirer le tanwîn, allonger ou abréger une voyelle, changer l'ordre des mots.",
+  "definition": "Ce qu'un poète peut faire pour le mètre ou la rime et que la prose ne permet pas, comme donner le tanwîn à un nom qui en est privé.",
+  "facts": {
+    "english": "Licence poétique, nécessité du mètre",
+    "plural": "ضَرَائِرُ (darâ'ir)",
+    "opposite": "سَعَةُ الْكَلَامِ (sa'at al-kalâm), la parole libre"
+  },
   "body": [
-    "Les grammairiens tenaient une liste des licences du vers (darâ'ir al-shi'r) ; Ibn 'Usfûr en a écrit un livre. À un contre-exemple tiré de la poésie, on répond souvent « c'est une darûra », ce qui sauve la règle pour la prose. Les deux écoles divergeaient sur l'étendue de la licence : les Koufiens permettaient par exemple, en vers, de faire d'un diptote un triptote plus librement que les Basriens, et al-Insâf rapporte plusieurs questions de ce genre.",
-    "L'exemple le plus connu des livres est le vers d'Imru' al-Qays où le nom de femme 'Unayza, un diptote, prend le tanwîn pour le mètre."
+    "Darûra signifie « nécessité ». Un vers a son mètre, et parfois un mot n'y entre pas sous la forme que la règle lui donne. Imru' al-Qays veut dire « la litière de 'Unayza ». Un nom de femme ne prend pas de tanwîn et a la fatha au jarr : 'Unayzata. Son mètre a besoin d'un son de plus, et il dit عُنَيْزَةٍ ('Unayzatin). Les grammairiens appellent cela une darûra. Ibn Mâlik emploie un autre mot de la même racine, idtirâr, « contrainte ».",
+    "Jâmî l'explique comme le besoin du mètre ou le souci d'une rime. Il compte aussi comme un besoin le cas où le vers tiendrait sans la licence, mais boiterait.",
+    "Toute liberté n'est pas admise d'un commun accord. Donner au diptote son tanwîn est permis par tous, car cela ramène le nom à son origine. Retirer le tanwîn à un nom qui l'a est disputé : les Koufiens, al-Akhfash et al-Fârisî le permettent, la plupart des Basriens le refusent. Il en va de même pour la longueur : tous permettent à un poète d'abréger un nom comme al-hidhâ', « la chaussure », en al-hidhâ ; seuls les Koufiens lui permettent d'en allonger un bref.",
+    "C'est dans une discussion que le terme compte le plus. Quand quelqu'un prouve une règle par un vers, l'autre partie peut répondre « c'est une darûra » : le poète y était contraint, et il ne s'ensuit donc rien pour la prose. Ibn 'Usfûr a écrit tout un livre sur ces licences."
+  ],
+  "kinds": [
+    {
+      "name": "Le tanwîn sur un diptote",
+      "text": "Admis par tous : masâ'ibun, « des malheurs ». Avec masâ'ibu, comme en prose, le mètre se romprait."
+    },
+    {
+      "name": "Le tanwîn sur un nom que l'on appelle",
+      "text": "Le poète peut garder la damma ou la changer en nasb."
+    },
+    {
+      "name": "Yâ avec al-",
+      "text": "« Ô vous, les deux garçons ». En prose, on dit yâ ayyuhâ. Les Koufiens le permettent partout."
+    },
+    {
+      "name": "Un nom abrégé hors de l'appel",
+      "text": "Mâl pour Mâlik. En prose, on n'abrège qu'un nom que l'on appelle."
+    }
   ],
   "examples": [
     {
-      "text": "Imru' al-Qays : 'unayzatin avec tanwîn, que ne prend pas un nom de femme en prose : une darûra du vers."
+      "text": "Et le jour où j'entrai dans la litière, la litière de 'Unayza.",
+      "source": "Imru' al-Qays, cité à propos de l'Alfiyya",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; un nom de temps, au nasb par la fatha, mudâf à la phrase qui le suit"
+        },
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent, en position de raf'"
+        },
+        {
+          "role": "le lieu où l'on entre, au nasb par la fatha"
+        },
+        {
+          "role": "badal de celui-ci, au nasb par la fatha ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra et avec tanwîn : la darûra ; en prose, c'est 'Unayzata, au jarr par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "« On y a répondu que cela tient à la nécessité du vers. » C'est ainsi que Jâmî rapporte la réponse faite à ceux qui prouvaient par un vers qu'un pronom peut se tenir dans l'agent avant l'objet auquel il renvoie. La règle, ajoute-t-il, parle de la parole libre.",
+      "source": "Sharh Jâmî"
+    },
+    {
+      "text": "« Et par contrainte ou par harmonie, le diptote est pleinement décliné. » La règle de 'Unayzatin dans le vers d'Ibn Mâlik. L'harmonie veut dire s'accorder au mot voisin, et cela arrive aussi en prose.",
+      "source": "l'Alfiyya"
+    }
+  ],
+  "compare": [
+    {
+      "text": "Shâdhdh se dit de toute forme contraire à la règle, en prose ou en vers. Une darûra n'appartient qu'au vers et a une raison, le mètre ou la rime."
+    },
+    {
+      "text": "Un shâhid est un vers cité pour prouver une règle ; la darûra est l'une des réponses par lesquelles on refuse sa preuve."
     }
   ]
 }

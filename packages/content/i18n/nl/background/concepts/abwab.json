@@ -3,26 +3,124 @@
   "alsoKnownAs": [
     "abwab",
     "bab",
+    "babs",
+    "zes babs",
     "zes patronen",
-    "vervoegingsklassen"
+    "vervoegingsklassen Arabisch",
+    "klinkerklassen vorm I",
+    "al-abwab al-sitta",
+    "abwab al-thulathi",
+    "bab nasara",
+    "bab daraba"
   ],
-  "definition": "De zes klinkerpatronen waarnaar het kale drieletterige werkwoord vervoegd wordt, elk genoemd naar zijn voorbeeldwerkwoord: nasara, daraba, fataha, sami'a, karuma, hasiba.",
+  "definition": "De zes klinkerparen van een kaal werkwoord in madi en mudari', elk naar een voorbeeld genoemd: nasara yansuru heeft a en u, daraba yadribu a en i.",
+  "facts": {
+    "english": "De klinkerklassen van vorm I",
+    "plural": "أَبْوَابٌ (abwab), van bab, “deur”"
+  },
   "body": [
-    "Een kaal drieletterig werkwoord heeft in de madi een a op de eerste en de derde letter; wat verschilt, is de klinker van de middelste letter in de madi en in de mudari'. De zes combinaties die de Arabieren gebruiken, zijn de zes babs: a–u (nasara, yansuru), a–i (daraba, yadribu), a–a (fataha, yaftahu), i–a (sami'a, yasma'u), u–u (karuma, yakrumu) en i–i (hasiba, yahsibu). Tot welke bab een werkwoord behoort, leer je door het te horen, niet uit een regel, al geven de boeken neigingen: fataha vraagt een keelletter op de middelste of de laatste plaats, karuma geeft werkwoorden van blijvende eigenschappen.",
-    "De Osmaanse beginnersboeken oefenen ze in de Amthila en de Bina' al-af'al, de 'Izzi noemt ze in zijn eerste hoofdstuk, en onze vervoegingsengine vervoegt elk werkwoord volgens zijn bab."
+    "In نَصَرَ يَنْصُرُ (nasara yansuru), “hij hielp, hij helpt”, heeft de middelste letter een a in de madi en een u in de mudari'. In ضَرَبَ يَضْرِبُ (daraba yadribu), “hij sloeg, hij slaat”, heeft ze een a en een i. De andere letters verschillen niet van werkwoord tot werkwoord, dus deze twee klinkers zijn wat men van een nieuw werkwoord moet weten. Elk paar is een bab, “deur”, en is naar zijn voorbeeld genoemd.",
+    "Drie babs hebben een a in de madi, twee hebben een i, en één heeft een u. Aan de madi alleen is de bab niet altijd te zien: daraba en قَتَلَ (qatala), “hij doodde”, klinken gelijk, maar de mudari' van het tweede is يَقْتُلُ (yaqtulu). Daarom zegt de madrasa de twee vormen altijd samen op.",
+    "De bab leert men door hem te horen en uit het woordenboek. De boeken geven wat hulp. De bab van fataha heeft een keelletter nodig als tweede of derde stamletter: hamza, ha' (de lichte h), 'ayn, ha' (de zware h), ghayn of kha'. Dit werkt maar in één richting. دَخَلَ (dakhala), “hij ging binnen”, heeft een kha', en toch is zijn mudari' يَدْخُلُ (yadkhulu). De bab van karuma is voor blijvende eigenschappen en heeft nooit een lijdend voorwerp. De bab van hasiba is zeldzaam.",
+    "De voorbeelden verschillen een beetje. De Bina' al-af'al heeft 'alima, “hij wist”, voor sami'a, “hij hoorde”, en hasuna, “hij was goed”, voor karuma. De Marah al-arwah noemt de babs van daraba, qatala en 'alima de pijlers, omdat ze talrijk zijn en hun twee klinkers verschillen."
+  ],
+  "recognise": [
+    "Kijk of het werkwoord kaal is: drie letters in de madi, in de vorm van “hij”.",
+    "Lees de middelste klinker van de madi. Een damma beslist het: de bab van karuma. Een kasra betekent meestal de bab van sami'a.",
+    "Na een fatha beslist de mudari': u, i of a. Zoek hem op, en leer de twee vormen als één.",
+    "Hebben beide een a, zoek dan de keelletter. Een werkwoord zonder keelletter is onregelmatig, zoals أَبَى يَأْبَى (aba ya'ba), “hij weigerde, hij weigert”."
+  ],
+  "kinds": [
+    {
+      "name": "a, u: de bab van nasara",
+      "text": "Meestal met een lijdend voorwerp, “hij hielp”, maar ook zonder: kharaja, “hij ging naar buiten”."
+    },
+    {
+      "name": "a, i: de bab van daraba",
+      "text": "Meestal met een lijdend voorwerp, “hij sloeg”, maar ook zonder: jalasa, “hij zat”."
+    },
+    {
+      "name": "a, a: de bab van fataha",
+      "text": "Alleen met een keelletter op de tweede of derde plaats: “hij opende”."
+    },
+    {
+      "name": "i, a: de bab van sami'a",
+      "text": "De regel voor een madi met i: “hij hoorde”, “hij wist”."
+    },
+    {
+      "name": "u, u: de bab van karuma",
+      "text": "Eigenschappen die bij iemand horen, nooit met een lijdend voorwerp: “hij was edel”."
+    },
+    {
+      "name": "i, i: de bab van hasiba",
+      "text": "Zeldzaam: “hij rekende”. Waritha, “hij erfde”, is er nog een."
+    }
   ],
   "examples": [
     {
-      "text": "a–u: de bab van nasara."
+      "text": "Zayd hielp 'Amr.",
+      "source": "de Bina' al-af'al",
+      "irab": [
+        {
+          "role": "van de bab met a en u, nasara yansuru; madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "zijn maf'ul bihi, in nasb met de fatha"
+        }
+      ]
     },
     {
-      "text": "a–i: de bab van daraba."
+      "text": "Zayd opende de deur.",
+      "source": "de Bina' al-af'al",
+      "irab": [
+        {
+          "role": "van de bab met a en a, fataha yaftahu: zijn laatste letter, de ha' (de zware h), is een keelletter; madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "zijn maf'ul bihi, in nasb met de fatha"
+        }
+      ]
     },
     {
-      "text": "a–a: de bab van fataha."
+      "text": "Zayd was goed.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "van de bab met u in beide, hasuna yahsunu; madi, mabni op de fatha; het heeft geen lijdend voorwerp"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        }
+      ]
     },
     {
-      "text": "i–a: de bab van sami'a."
+      "text": "En God weet dat u werkelijk Zijn gezant bent.",
+      "source": "al-Munafiqun 63:1",
+      "irab": [
+        {
+          "role": "de waw verbindt; mubtada', in raf' met de damma"
+        },
+        {
+          "role": "van de bab met i en a, 'alima ya'lamu; mudari' in raf' met de damma, zijn fa'il een verborgen “Hij”; de zin is de khabar"
+        },
+        {
+          "role": "inna; de kaf is zijn ism, op de plaats van de nasb"
+        },
+        {
+          "role": "de lam van nadruk; khabar van inna, in raf' met de damma; de ha' is mudaf ilayhi"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "De vermeerderde patronen heten ook babs: de Bina' al-af'al telt er vijfendertig in totaal, en maar zes zijn voor het kale werkwoord. De zes verschillen alleen in hun klinkers, de andere in wat er is toegevoegd, zoals de hamza van akrama."
     }
   ]
 }

@@ -1,0 +1,123 @@
+{
+  "name": "Ma'rife ve nekre",
+  "alsoKnownAs": [
+    "marife ve nekre",
+    "ma'rife ve nekre",
+    "marife nekre",
+    "marife nedir",
+    "nekre nedir",
+    "nekire",
+    "mârife",
+    "belirli belirsiz isim arapça",
+    "mübhemat",
+    "ma'rifelerin sıralanması"
+  ],
+  "definition": "Ma'rife isim belli bir şeyi bildirir: “(belli) adam”, “Zeyd”, “o”. Nekre isim cinsinden herhangi birini bildirir: “bir adam”.",
+  "facts": {
+    "english": "Belirli ve belirsiz isim",
+    "asks": "Hangisi? Belli biri mi, herhangi biri mi?",
+    "plural": "مَعَارِفُ (me'arif), ma'rife için"
+  },
+  "body": [
+    "رَجُلٌ (raculün) “bir adam”dır, hangi adam olursa olsun. الرَّجُلُ (er-raculü) “(belli) adam”dır, konuşanın da dinleyenin de bildiği kişidir. Birincisi nekre, ikincisi ma'rife bir isimdir. Kafiye bunu şöyle söyler: ma'rife “muayyen bir şey için”, yani başkası değil o şeyin kendisi için, nekre ise “muayyen olmayan” bir şey, herhangi biri için konmuştur.",
+    "Ma'rife olmanın tek yolu harf-i ta'rif değildir. Zamirler, alemler, ism-i işaretler ve ism-i mevsuller onsuz ma'rifedir. Bir isim, ma'rife bir isme izafetle de, غُلَامُ زَيْدٍ (ğulamü Zeydin), “Zeyd'in kölesi”, kendisine seslenilmekle de, يَا رَجُلُ (ya raculü), “ey adam”, ma'rife olur. Kitaplar farklı sayar: Acurrumiyye beş, Katrü'n-neda altı, Nahv-i Mir yedi çeşit verir.",
+    "Cümlede birçok şey buna bağlıdır. Sıfat, isminin ma'rifeliğini alır: الرَّجُلُ الْعَاقِلُ (er-raculü'l-akılü), “akıllı adam”, cümle değil, sıfatıyla bir isimdir. İkinci kelimede elif-lam yoksa o haberdir ve elinizde bir cümle vardır: الرَّجُلُ عَاقِلٌ (er-raculü akılün), “adam akıllıdır”.",
+    "Ma'rife isimlerin bazısı bazısından daha ma'rifedir. Önce mütekellim zamiri, “ben”, gelir, sonra “sen”, sonra “o”; onlardan sonra alem, ism-i işaretler ve ism-i mevsuller, sonra da elif-lamlı isim. Başkasına muzaf olan isim onun rütbesini alır. Katrü'n-neda bir istisna yapar: zamire muzaf olan, alemle aynı rütbededir."
+  ],
+  "recognise": [
+    "Zamir, alem, ism-i işaret veya ism-i mevsul mü? Öyleyse kendiliğinden ma'rifedir.",
+    "El- var mı? Öyleyse ma'rifedir.",
+    "Bir izafetin birinci kelimesi mi? İkincisine bakın. Kitabü Zeydin, “Zeyd'in kitabı”, ma'rifedir; kitabü raculin, “bir adamın kitabı”, değildir.",
+    "Bunların hiçbiri uymuyorsa önüne el- koyun. El- alan ve onunla ma'rife olan kelime nekreydi."
+  ],
+  "kinds": [
+    {
+      "name": "Zamir",
+      "text": "Konuşanı, kendisiyle konuşulanı veya daha önce anılmış olanı bildirir."
+    },
+    {
+      "name": "Alem",
+      "text": "Tek bir kişiye, yere veya hayvana aittir."
+    },
+    {
+      "name": "Mübhem isimler",
+      "text": "İsm-i işaretler ve ism-i mevsuller. Tek başlarına mübhemdirler; hangisinin kastedildiğini işaret etmek veya ardından gelen cümle bildirir."
+    },
+    {
+      "name": "Elif-lamlı isim",
+      "text": "Harf-i ta'rifin ma'rife yaptığı nekre bir isim."
+    },
+    {
+      "name": "Ma'rife bir isme muzaf",
+      "text": "Ma'rifeliğini muzafun ileyhinden alır. Mef'ulünden önceki bir ism-i fail almaz: daribü Zeydin, “Zeyd'i döven”, nekre kalır."
+    },
+    {
+      "name": "Kendisine seslenilen",
+      "text": "Kastedilen tek bir adama söylenen nekre bir isim."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Adam akıllıdır.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu; el- ile ma'rife"
+        },
+        {
+          "role": "haber, zamme ile merfu; nekredir, bu yüzden burada sıfat değildir"
+        }
+      ]
+    },
+    {
+      "text": "Bana bir adam geldi, ben de o adama ikram ettim.",
+      "source": "İzharu'l-esrar",
+      "irab": [
+        {
+          "role": "fiil-i mazi; “beni” ma'nasındaki ya mef'ulün bihtir, mahallen mansub"
+        },
+        {
+          "role": "failidir, zamme ile merfu; nekredir, çünkü dinleyen için yenidir"
+        },
+        {
+          "role": "fe atf harfidir; faili olan te ile fiil-i mazi"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub; ma'rifedir, çünkü az önce anılmıştır"
+        }
+      ]
+    },
+    {
+      "text": "Bu benim kitabımdır.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "ism-i işaret, mübteda, mahallen merfu; kendiliğinden ma'rife"
+        },
+        {
+          "role": "haber, ya'dan önce takdir edilen zamme ile merfu; mütekellim ya'sına muzaftır, bu yüzden ma'rifedir"
+        }
+      ]
+    },
+    {
+      "text": "İnsan zayıf yaratıldı.",
+      "source": "Nisa 4/28",
+      "irab": [
+        {
+          "role": "vav atf harfi; meçhul fiil-i mazi"
+        },
+        {
+          "role": "naib-i fail, zamme ile merfu; ma'rife: her insan"
+        },
+        {
+          "role": "hal, fetha ile mansub; her hal gibi nekredir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tenvin nekrenin alameti değildir. قَامَ زَيْدٌ (kame Zeydün), “Zeyd kalktı”, sözünde Zeyd tenvinlidir ve ma'rifedir; çünkü alemdir. Doğru olan şudur: el- ile tenvin hiçbir zaman tek kelimede bulunmaz: raculün veya er-raculü."
+    }
+  ]
+}

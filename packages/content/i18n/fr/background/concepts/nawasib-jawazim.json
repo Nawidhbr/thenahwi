@@ -6,20 +6,97 @@
     "jawazim",
     "nawâsib",
     "jawâzim",
-    "nasb du verbe",
-    "jazm du verbe"
+    "nasib",
+    "jazim",
+    "huruf al-nasb",
+    "huruf al-jazm",
+    "particules du subjonctif arabe",
+    "particules de l'apocopé",
+    "lan et lam"
   ],
-  "definition": "Les particules qui font sortir le mudâri' de son raf' : dix le mettent au nasb, dix-huit au jazm (al-Âjurrûmiyya).",
+  "definition": "Les mots qui changent la finale du verbe au présent : lan, au futur, donne le nasb (lan yadriba) ; lam, au passé, le jazm (lam yadrib).",
+  "facts": {
+    "english": "Particules du subjonctif et de l'apocopé",
+    "plural": "نَوَاصِبُ، جَوَازِمُ (de nâsib, jâzim)"
+  },
   "body": [
-    "Le mudâri' est au raf' jusqu'à ce que quelque chose vienne sur lui. Les nawâsib : an, lan, idhan, kay, le lâm de kay, le lâm de la négation du passé (jahd), hattâ, et la réponse avec fa, wa et aw. Les jawâzim : lam, lammâ, a-lam, a-lammâ, le lâm de l'ordre, le lâ de l'interdiction, et les mots de condition in, mâ, man, mahmâ, idhmâ, ayy, matâ, ayyâna, ayna, annâ, haythumâ, kayfamâ (et idhâ en poésie).",
-    "Au nasb, le verbe au singulier prend la fatha (lan yadriba) ; au jazm, il prend le sukûn (lam yadrib) ; les verbes en -âni, -ûna, -îna perdent leur nûn dans les deux cas."
+    "Un verbe au présent (mudâri') est au raf' jusqu'à ce qu'un mot vienne sur lui et change cela. يَضْرِبُ (yadribu), « il frappe », devient yadriba après un mot du nasb et yadrib après un mot du jazm. Les cinq verbes, qui finissent en -âni, -ûna ou -îna, perdent leur nûn dans les deux cas.",
+    "Quatre mots donnent le nasb par eux-mêmes : أَنْ (an, « que »), لَنْ (lan, « ne pas », au futur), كَيْ (kay, « afin que ») et إِذَنْ (idhan, « alors »). Al-Âjurrûmiyya en compte dix, en ajoutant le li- du but, le li- après un kâna nié, hattâ (« jusqu'à ce que »), fa- et wa- en réponse à une demande ou à une négation, et aw (« jusqu'à ce que, à moins que »). Les Basriens disent qu'après ces six-là, c'est un أَنْ non prononcé qui agit.",
+    "Le jazm d'un seul verbe vient de lam, lammâ (« pas encore »), le li- de l'ordre et le lâ de « ne fais pas ». Le jazm de deux verbes vient des mots de condition : إِنْ (in, « si »), مَنْ (man, « quiconque »), mâ (« quoi que »), matâ (« chaque fois que »), aynamâ (« où que ») et d'autres. Al-Âjurrûmiyya compte dix-huit mots du jazm, et nomme idhâ, « quand », comme un mot qui ne donne le jazm qu'en vers. Son kayfamâ, « de quelque manière que », est compté par les Koufiens et non par les Basriens.",
+    "Deux de ces mots demandent de l'attention. Idhan n'agit qu'en tête de sa phrase et devant un verbe qui porte sur le futur. Et après un verbe de savoir, أَنْ est une forme allégée de أَنَّ (anna) et laisse le verbe au raf' : عَلِمْتُ أَنْ سَيَقُومُ ('alimtu an sa-yaqûmu), « je sais qu'il se lèvera »."
+  ],
+  "recognise": [
+    "Lam ou lan ? Lam parle du passé et donne le jazm, lan du futur et donne le nasb.",
+    "Li- devant un verbe : « afin que » donne le nasb ; « qu'il fasse » donne le jazm, comme dans لِيَنْصُرْ (li-yansur), « qu'il aide ».",
+    "Lâ devant un verbe : « ne fais pas » donne le jazm ; « il ne fait pas » ne change rien.",
+    "Fa- ou wa- devant un verbe, après une demande ou une négation : si le verbe y répond, le nasb.",
+    "« Si », « quiconque », « où que » et leurs semblables : cherchez deux verbes au jazm."
+  ],
+  "kinds": [
+    {
+      "name": "Le nasb, par eux-mêmes",
+      "text": "An, lan, kay et idhan : « il ne frappera pas »."
+    },
+    {
+      "name": "Le nasb, avec un « que » non prononcé",
+      "text": "Après li-, hattâ, aw, et le fa- ou le wa- d'une réponse : « je me suis assis pour écrire »."
+    },
+    {
+      "name": "Le jazm d'un seul verbe",
+      "text": "Lam, lammâ, le li- de l'ordre et le lâ de « ne fais pas » : « ne frappe pas »."
+    },
+    {
+      "name": "Le jazm de deux verbes",
+      "text": "Les mots de condition : « si tu frappes, je frappe »."
+    }
   ],
   "examples": [
     {
-      "text": "il ne frappera pas : le nasb."
+      "text": "Il ne frappera pas : le nasb."
     },
     {
-      "text": "il n'a pas frappé : le jazm."
+      "text": "Il n'a pas frappé : le jazm."
+    },
+    {
+      "text": "Et que vous jeûniez est meilleur pour vous.",
+      "source": "al-Baqara 2:184",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; an, « que », donne le nasb et fait de son verbe un nom : « votre jeûne »"
+        },
+        {
+          "role": "mudâri' au nasb, avec pour signe la suppression du nûn ; le wâw est son agent. « Que vous jeûniez » est le sujet (mubtada')"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par la damma"
+        },
+        {
+          "role": "li- avec un pronom, en position de jarr"
+        }
+      ]
+    },
+    {
+      "text": "N'avons-Nous pas ouvert pour toi ta poitrine ?",
+      "source": "al-Sharh 94:1",
+      "irab": [
+        {
+          "role": "la hamza interroge ; lam donne le jazm"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn ; son agent est caché : « Nous »"
+        },
+        {
+          "role": "li- avec un pronom, en position de jarr"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha ; le kâf est en position de jarr"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "أَنْ (an) et أَنَّ (anna) veulent dire tous deux « que ». Le premier vient devant un verbe au présent et le met au nasb, le second devant un nom et met celui-ci au nasb. Le anna allégé, après un verbe de savoir, ressemble au premier, mais il laisse le verbe au raf'."
     }
   ]
 }

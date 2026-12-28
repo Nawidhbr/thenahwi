@@ -1,0 +1,131 @@
+{
+  "name": "Les nombres et leur accord ('adad)",
+  "transliteration": "al-'adad",
+  "alsoKnownAs": [
+    "adad",
+    "'adad",
+    "al-'adad",
+    "al-'adad wa al-ma'dud",
+    "nombres en arabe",
+    "chiffres en arabe",
+    "compter en arabe",
+    "accord des nombres en arabe",
+    "nombres cardinaux arabes",
+    "tamyîz al-'adad",
+    "nombres ordinaux arabes",
+    "ma'dud"
+  ],
+  "definition": "Les noms de nombre et le nom qu'ils comptent. De trois à dix, le nombre a un tâ' avec un nom masculin et n'en a pas avec un féminin.",
+  "facts": {
+    "english": "Adjectifs numéraux (noms de nombre)",
+    "state": "Selon sa place ; 11 et 13 à 19 sont fixes",
+    "asks": "Combien ?",
+    "plural": "أَعْدَادٌ (a'dâd)"
+  },
+  "body": [
+    "Tout nombre pose deux questions. A-t-il un tâ' ou non ? Et sous quelle forme le nom compté le suit-il ? La liste ci-dessous répond aux deux pour chaque groupe.",
+    "Le tâ' est la surprise. De trois à dix, il se trouve avec le masculin et manque avec le féminin : ثَلَاثَةُ رِجَالٍ (thalâthatu rijâlin), « trois hommes », ثَلَاثُ نِسْوَةٍ (thalâthu niswatin), « trois femmes ». Ce qui compte, c'est le genre du singulier. Dans سَبْعَ لَيَالٍ وَثَمَانِيَةَ أَيَّامٍ (sab'a layâlin wa-thamâniyata ayyâmin), « sept nuits et huit jours » (al-Hâqqa 69:7), layla, « nuit », est féminin et yawm, « jour », masculin.",
+    "Le nom compté a trois formes. Après trois à dix, c'est un pluriel au jarr, de préférence un pluriel de petit nombre. Après onze à quatre-vingt-dix-neuf, c'est un singulier au nasb. Après cent et mille, c'est un singulier au jarr. Dans un long nombre, c'est le dernier mot qui décide : mi'atun wa-khamsatu rijâlin, « cent cinq hommes », mais mi'atun wa-khamsûna rajulan, « cent cinquante hommes ». L'ordre est millier, centaine, unité, dizaine.",
+    "« Troisième » et « quatrième » sont de simples adjectifs sur le schème fâ'il : al-yawmu al-thâlithu, « le troisième jour », al-laylatu al-thâlithatu, « la troisième nuit »."
+  ],
+  "recognise": [
+    "Prenez le singulier du nom que vous voulez compter et fixez son genre.",
+    "Trouvez ci-dessous le groupe du nombre, et donnez ou non le tâ' à l'unité et à la dizaine.",
+    "Mettez le nom compté à sa forme : pluriel au jarr, singulier au nasb ou singulier au jarr.",
+    "Donnez au nombre l'état de sa place dans la phrase : de trois à dix et cent par des voyelles, les dizaines par le wâw et le yâ'. De onze à dix-neuf, les deux parties gardent la fatha ; seul le « deux » de douze change, ithnâ et ithnay."
+  ],
+  "kinds": [
+    {
+      "name": "Un et deux",
+      "text": "Le nom à lui seul le dit : un singulier, un duel. Si l'on ajoute le nombre, il suit comme épithète et s'accorde : rajulun wâhidun."
+    },
+    {
+      "name": "De trois à dix",
+      "text": "Un tâ' avec le masculin, aucun avec le féminin. Le nom est un pluriel au jarr."
+    },
+    {
+      "name": "Onze et douze",
+      "text": "Les deux parties s'accordent avec le nom. Le nom est un singulier au nasb."
+    },
+    {
+      "name": "De treize à dix-neuf",
+      "text": "L'unité va à l'inverse du nom, la dizaine s'accorde avec lui ; il y a donc un seul tâ' en tout. Le nom est un singulier au nasb."
+    },
+    {
+      "name": "De vingt à quatre-vingt-dix-neuf",
+      "text": "Les dizaines sont les mêmes pour les deux genres. Une unité vient avant, avec wa-, et garde sa propre règle. Le nom est un singulier au nasb."
+    },
+    {
+      "name": "Cent et mille",
+      "text": "Les mêmes pour les deux genres, au duel aussi. Le nom est un singulier au jarr. Dans « trois cents », l'unité n'a pas de tâ' et mi'a reste au singulier : thalâthumi'a."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Sept nuits et huit jours.",
+      "source": "al-Hâqqa 69:7",
+      "irab": [
+        {
+          "role": "zarf de temps, au nasb par la fatha ; sans tâ', car layla est féminin ; mudâf"
+        },
+        {
+          "role": "le nom compté, un pluriel, mudâf ilayhi au jarr, son signe sous-entendu sur le yâ' qui est tombé"
+        },
+        {
+          "role": "coordonné par le wâw, au nasb par la fatha ; avec tâ', car yawm est masculin ; mudâf"
+        },
+        {
+          "role": "le nom compté, un pluriel, au jarr par la kasra"
+        }
+      ]
+    },
+    {
+      "text": "J'ai vu onze étoiles.",
+      "source": "Yûsuf 12:4",
+      "irab": [
+        {
+          "role": "inna avec son nom, le pronom « je », en position de nasb"
+        },
+        {
+          "role": "verbe au passé avec son agent, le tâ' ; la phrase est le prédicat de inna"
+        },
+        {
+          "role": "première partie de onze, fixée sur la fatha ; les deux parties ensemble sont le complément d'objet, en position de nasb"
+        },
+        {
+          "role": "seconde partie, fixée sur la fatha ; les deux parties à la forme du masculin, car kawkab est masculin"
+        },
+        {
+          "role": "le nom compté : tamyîz, singulier, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "J'ai vingt dirhams : le nombre est au raf' par le wâw, le nom compté au nasb.",
+      "source": "Hidâyat al-nahw"
+    },
+    {
+      "text": "Et il demeura parmi eux mille ans.",
+      "source": "al-'Ankabût 29:14",
+      "irab": [
+        {
+          "role": "le fâ' coordonne ; verbe au passé, son agent caché : « il »"
+        },
+        {
+          "role": "particule du jarr avec son pronom"
+        },
+        {
+          "role": "zarf de temps, au nasb par la fatha ; mudâf"
+        },
+        {
+          "role": "le nom compté, mudâf ilayhi : singulier, au jarr par la kasra"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le nom qui suit onze à quatre-vingt-dix-neuf est un vrai tamyîz, au nasb : عِشْرُونَ رَجُلًا ('ishrûna rajulan). Après trois à dix et après cent, il fait le même travail, mais il est mudâf ilayhi, au jarr : مِائَةُ رَجُلٍ (mi'atu rajulin)."
+    }
+  ]
+}

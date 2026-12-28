@@ -3,19 +3,121 @@
   "transliteration": "al-khabar",
   "alsoKnownAs": [
     "khabar",
-    "prédicat"
+    "al-khabar",
+    "prédicat",
+    "prédicat en arabe",
+    "attribut",
+    "attribut du sujet en arabe",
+    "khabar al-mubtada",
+    "khabar mufrad",
+    "shibh al-jumla",
+    "rabit",
+    "'a'id",
+    "pronom de rappel"
   ],
-  "definition": "Ce qu'on dit du mubtada', qui complète le sens de la phrase nominale. Il est marfû'.",
+  "definition": "Ce qu'une phrase nominale dit de son sujet : « debout » dans Zaydun qâ'imun, « Zayd est debout ». Il est au raf' et complète le sens.",
+  "facts": {
+    "english": "Attribut du sujet (prédicat)",
+    "state": "Le raf'",
+    "asks": "Qu'en dit-on ?",
+    "plural": "أَخْبَارٌ (akhbâr)",
+    "opposite": "mubtada', ce dont on le dit"
+  },
   "body": [
-    "Dans زَيْدٌ قَائِمٌ, qâ'imun est le khabar : il dit ce qu'est Zayd. Le khabar peut être un seul mot, une phrase (زَيْدٌ قَامَ أَبُوهُ, « Zayd, son père s'est levé ») ou un groupe de mots (زَيْدٌ فِي الدَّارِ, « Zayd est dans la maison »).",
-    "Un khabar d'un seul mot est d'ordinaire indéterminé et s'accorde avec le mubtada' en nombre et en genre : الطَّالِبَانِ مُجْتَهِدَانِ (« les deux étudiants sont appliqués »)."
+    "Dans زَيْدٌ قَائِمٌ (Zaydun qâ'imun), « Zayd est debout », vous nommez Zayd, le mubtada', puis vous dites ce qui est nouveau : il est debout. Qâ'imun est le khabar. Comme le mubtada', il est au raf', l'état à finale en -u. L'Alfiyya l'appelle « la partie qui complète le sens » : tant qu'elle manque, l'auditeur attend.",
+    "Un khabar d'un seul mot s'accorde en règle générale avec son mubtada' en nombre et en genre : الزَّيْدَانِ قَائِمَانِ (al-Zaydâni qâ'imâni), « les deux Zayd sont debout ». Il est en règle générale indéfini, car ce que vous dites est nouveau. Il peut aussi être défini : اللَّهُ رَبُّنَا (Allâhu rabbunâ), « Dieu est notre Seigneur ».",
+    "Une phrase entière peut être le khabar, et il lui faut alors, en règle générale, un lien avec le mubtada'. Dans زَيْدٌ قَامَ أَبُوهُ (Zaydun qâma abûhu), « Zayd, son père s'est levé », le lien est -hu, « son ». Enlevez-le, et la phrase ne dit rien de Zayd. Le lien est le plus souvent un pronom. Ce peut être aussi un mot qui renvoie en arrière, comme « celui-là » dans « mais le vêtement de la piété, celui-là est meilleur » (al-A'râf 7:26).",
+    "La place du khabar est après le mubtada'. Il peut venir en premier là où il n'y a pas de confusion, et il doit venir en premier quand c'est un mot interrogatif, comme dans أَيْنَ زَيْدٌ (ayna Zaydun), « où est Zayd ? ». Un seul mubtada' peut en avoir plusieurs : « Zayd est savant, excellent, sensé ». Après lawlâ, « n'eût été », il est omis."
+  ],
+  "recognise": [
+    "Trouvez le mubtada', le nom dont parle la phrase, et demandez « qu'en dit-on ? ». La réponse est le khabar.",
+    "Si la réponse est un seul mot, vérifiez qu'il est au raf' et qu'il s'accorde avec le mubtada' en nombre et en genre.",
+    "Si un verbe suit, ou un second nom avec son propre khabar, prenez toute cette phrase comme khabar et cherchez le pronom qui revient en arrière.",
+    "Si seul un groupe comme « dans la maison » ou « chez toi » suit, ajoutez « est » : le groupe tient lieu de khabar."
+  ],
+  "kinds": [
+    {
+      "name": "Un seul mot",
+      "text": "« Simple » (mufrad) veut dire : ni une phrase ni un groupe prépositionnel. Un duel ou un pluriel est simple lui aussi."
+    },
+    {
+      "name": "Une phrase verbale",
+      "text": "Un verbe avec son agent. L'ensemble est en position de raf'."
+    },
+    {
+      "name": "Une phrase nominale",
+      "text": "Un second mubtada' avec son propre khabar : « Zayd, son père est debout »."
+    },
+    {
+      "name": "Une particule du jarr avec son nom",
+      "text": "Le groupe dépend d'un mot qui n'est pas dit. La plupart fournissent un verbe, istaqarra, « il est établi » ; d'autres un nom, mustaqirrun."
+    },
+    {
+      "name": "Un adverbe (zarf)",
+      "text": "Il dépend du même mot non dit. Un adverbe de temps ne se dit pas d'une personne : non pas « Zayd est aujourd'hui », mais « le combat est aujourd'hui »."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd est dans la maison : un groupe de mots comme khabar."
+      "text": "Zayd est dans la maison.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés à un « est établi » non dit : le prédicat (khabar)"
+        }
+      ]
     },
     {
-      "text": "Les deux étudiants sont appliqués : le khabar s'accorde en nombre."
+      "text": "Les deux étudiants sont appliqués.",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par l'alif, car c'est un duel"
+        },
+        {
+          "role": "prédicat (khabar), au raf' par l'alif ; un duel comme son sujet (mubtada')"
+        }
+      ]
+    },
+    {
+      "text": "Zayd, son père s'est levé.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par le wâw ; -hu est mudâf ilayhi et renvoie à Zayd. La phrase « son père s'est levé » est le prédicat (khabar), en position de raf'"
+        }
+      ]
+    },
+    {
+      "text": "Et la caravane était plus bas que vous.",
+      "source": "al-Anfâl 8:42",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; al-rakbu est le sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "adverbe de lieu, au nasb par la fatha ; rattaché à un « est établi » non dit : le prédicat (khabar)"
+        },
+        {
+          "role": "particule du jarr avec un pronom en position de jarr ; rattachés à asfala"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le mubtada' est connu de l'auditeur, le khabar est la nouvelle. Le nom défini est donc le mubtada', et l'indéfini le khabar. Si les deux sont définis, seul l'ordre le dit : زَيْدٌ أَخُوكَ (Zaydun akhûka), c'est « Zayd est ton frère »."
+    },
+    {
+      "text": "Une épithète s'accorde avec son nom aussi dans le défini ou l'indéfini, et la phrase n'est pas complète avec elle. Dans زَيْدٌ الْقَائِمُ (Zaydun al-qâ'imu), « Zayd, celui qui est debout », vous attendez peut-être encore la nouvelle. Dans زَيْدٌ قَائِمٌ (Zaydun qâ'imun), le second mot est indéfini après un nom propre ; c'est donc le khabar."
     }
   ]
 }

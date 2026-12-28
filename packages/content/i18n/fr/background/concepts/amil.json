@@ -3,25 +3,103 @@
   "transliteration": "al-'âmil",
   "alsoKnownAs": [
     "amil",
+    "'amil",
     "'âmil",
-    "âmil",
     "régissant",
+    "gouverneur",
+    "régent",
+    "recteur grammatical",
     "awamil",
     "'awâmil",
-    "gouverneur"
+    "ma'mul",
+    "ma'mûl",
+    "régi"
   ],
-  "definition": "Ce qui produit l'i'râb d'un mot : le mot (ou le sens) qui le met au raf', au nasb, au jarr ou au jazm.",
+  "definition": "Le mot, ou l'idée, qui donne à un autre mot sa finale : dans qâma Zaydun, « Zayd s'est levé », c'est le verbe qui met Zayd au raf'.",
+  "facts": {
+    "english": "Le mot qui régit (recteur)",
+    "asks": "Qu'est-ce qui a mis cette finale ici ?",
+    "plural": "عَوَامِلُ ('awâmil)",
+    "opposite": "ma'mûl, le mot régi"
+  },
   "body": [
-    "L'i'râb, dans la définition de la madrasa, est le changement de la finale d'un mot à cause des régissants qui viennent sur lui. Le régissant est la cause ; le mot qu'il régit est le ma'mûl ; la finale qu'il apporte est le 'amal, la rection. Dans قَامَ زَيْدٌ, le verbe قَامَ régit زَيْدٌ et lui donne le raf'.",
-    "La plupart des régissants sont des mots exprimés, que l'on voit (lafzî) : les verbes, les particules du jarr, inna et ses sœurs, les particules qui mettent le mudâri' au nasb ou au jazm. Quelques-uns sont des sens (ma'nawî) : le mubtada' est au raf' parce qu'il se tient en tête, libre de tout régissant (al-ibtidâ'), et le mudâri' est au raf' quand rien ne le met au nasb ou au jazm.",
-    "L'idée est ancienne, mais deux livres en ont fait un cours à part entière : al-'Awâmil al-mi'a de 'Abd al-Qâhir al-Jurjânî, cent régissants, lu dans la madrasa indienne, et al-'Awâmil al-jadîda de l'imam Birgivî, soixante régissants avec les régis et les états de l'i'râb, le premier livre de nahw de la madrasa ottomane."
+    "Dans قَامَ زَيْدٌ (qâma Zaydun), « Zayd s'est levé », le verbe qâma est le régissant ('âmil), Zayd est le mot régi (ma'mûl), et son raf' est l'effet produit, la rection ('amal). Dans la madrasa, aucune finale ne reste sans son régissant : de chaque mot, on demande ce qui a mis là sa finale.",
+    "Comment un verbe fait-il cela ? Ibn al-Hâjib donne une chaîne de trois maillons. Le régissant amène un sens, et ce sens appelle une finale. Qâma fait de Zayd un agent, et le fait d'être agent appelle le raf'.",
+    "La plupart des régissants sont des mots (lafzî) : un verbe, une particule ou un nom. Deux ne sont que des idées (ma'nawî). Le sujet d'une phrase comme Zaydun qâ'imun, « Zayd est debout », n'a aucun mot avant lui, et ce qui le met au raf' est le fait de se tenir en tête (al-ibtidâ'). Le verbe au présent est au raf' parce qu'aucun mot ne lui donne le nasb ou le jazm ou, comme le disent les Basriens, parce qu'il se tient là où un nom pourrait se tenir.",
+    "Un mot peut régir et être régi en même temps. Dans ضَرَبَ زَيْدٌ غُلَامَ عَمْرٍو (daraba Zaydun ghulâma 'Amrin), « Zayd a frappé le serviteur de 'Amr », ghulâma tient son nasb du verbe et donne à 'Amr son jarr. D'autres mots, comme hal, « est-ce que… ? », ne régissent rien. Deux livres courts enseignent le nahw comme une liste de régissants : al-'Awâmil al-mi'a d'al-Jurjânî, qui en a cent, et al-'Awâmil de Birgivî, soixante."
+  ],
+  "recognise": [
+    "Un nom au jarr : le mot placé juste avant lui le régit, une particule du jarr ou le premier nom d'une idâfa.",
+    "Un autre nom : cherchez le verbe dont il est l'agent ou le complément d'objet, ou un mot comme inna ou kâna.",
+    "Pas de mot de ce genre ? Si le nom est en tête de la phrase, son régissant est l'ibtidâ'.",
+    "Un verbe au présent : cherchez lan, lam ou une autre particule. S'il n'y en a pas, c'est cette absence qui est le régissant.",
+    "Un mot qui en suit un autre, comme une épithète, a le même régissant que le mot qu'il suit."
+  ],
+  "kinds": [
+    {
+      "name": "Le verbe",
+      "text": "Tout verbe régit. Il donne à son agent le raf' et à son complément d'objet le nasb."
+    },
+    {
+      "name": "La particule",
+      "text": "Certaines régissent des noms, comme bi- et inna ; certaines le verbe au présent, comme lan et lam ; certaines rien."
+    },
+    {
+      "name": "Le nom",
+      "text": "Le premier nom d'une idâfa donne le jarr. Un participe ou un masdar peut régir comme le fait son verbe."
+    },
+    {
+      "name": "Le régissant abstrait",
+      "text": "Non un mot, mais une idée. Il donne le raf' au sujet et au verbe au présent ordinaire."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd s'est levé : le verbe est le régissant, zaydun le régi, au raf'."
+      "text": "Zayd s'est levé.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "verbe au passé : le régissant"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma : régi par qâma"
+        }
+      ]
     },
     {
-      "text": "Je suis passé près de Zayd : la particule bi- régit zaydin et le met au jarr."
+      "text": "Je suis passé près de Zayd.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "verbe au passé ; il régit son agent, le tâ', qui est en position de raf'"
+        },
+        {
+          "role": "bi- est le régissant ; Zayd est au jarr par la kasra"
+        }
+      ]
+    },
+    {
+      "text": "Quand vient le secours de Dieu.",
+      "source": "al-Nasr 110:1",
+      "irab": [
+        {
+          "role": "« quand », fixé sur le sukûn, en position de nasb comme complément de temps (zarf)"
+        },
+        {
+          "role": "verbe au passé : le régissant du mot suivant"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma ; comme premier nom d'une idâfa, il régit le mot suivant"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra, régi par nasru"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Les deux se ressemblent à l'oreille, et en français on pourrait dire des deux « ce qui agit ». الْفَاعِلُ (al-fâ'il) est celui de qui l'on dit l'acte ; الْعَامِلُ (al-'âmil) est ce qui donne à un mot sa finale. Dans qâma Zaydun, le fâ'il est Zayd et le 'âmil est le verbe."
     }
   ]
 }

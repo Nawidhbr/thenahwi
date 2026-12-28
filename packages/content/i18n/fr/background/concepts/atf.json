@@ -5,21 +5,116 @@
     "atf",
     "'atf",
     "coordination",
-    "conjonction",
+    "conjonction de coordination en arabe",
+    "atf al-nasaq",
     "'atf al-nasaq",
-    "atf al-nasaq"
+    "huruf al-atf",
+    "hurûf al-'atf",
+    "particules de coordination",
+    "ma'tuf",
+    "ma'tuf 'alayh"
   ],
-  "definition": "Un suivant joint au mot qui le précède par une particule de coordination, et qui prend son i'râb : raf' après raf', nasb après nasb, jarr après jarr, jazm après jazm.",
+  "definition": "Joindre un mot au précédent par une particule comme wa, « et » ; il prend le même i'râb : qâma Zaydun wa-'Amrun, « Zayd et 'Amr se sont levés ».",
+  "facts": {
+    "english": "Conjonction de coordination",
+    "state": "Celui du mot auquel il est joint"
+  },
   "body": [
-    "Les dix particules d'al-Âjurrûmiyya : wa, fa, thumma, aw, am, immâ, bal, lâ, lâkin, et hattâ dans certains cas. Chacune joint avec un sens qui lui est propre (wa ensemble, fa à la suite et aussitôt, thumma après un temps, aw l'un ou l'autre).",
-    "Qâma zaydun wa-'amrun : 'amrun est au raf' parce que zaydun l'est ; dans ra'aytu zaydan wa-'amran, les deux sont au nasb."
+    "Dans قَامَ زَيْدٌ وَعَمْرٌو (qâma Zaydun wa-'Amrun), « Zayd et 'Amr se sont levés », le wâw coordonne 'Amr à Zayd. Le mot après la particule est le ma'tûf, « le joint » ; le mot avant elle est le ma'tûf 'alayhi, « celui auquel on joint ». 'Amr est au raf' parce que Zayd l'est. Après un nasb il a le nasb, après un jarr il a le jarr.",
+    "Le fait de se lever est dit des deux hommes. C'est ce qui met ce suivant à part des autres. Son nom complet est 'atf al-nasaq, « la jonction en série », parce qu'il y a un autre 'atf, le 'atf al-bayân, qui n'a pas de particule.",
+    "Al-Âjurrûmiyya, Hidâyat al-nahw et al-Kâfiya comptent dix particules : wa, fa, thumma, hattâ, aw, immâ, am, lâ, bal et lâkin. L'Alfiyya en a neuf : elle laisse immâ de côté, puisque c'est le wâw devant le second immâ qui fait la jonction. Chaque particule a un sens qui lui est propre.",
+    "On joint aussi des verbes, si bien que la règle vaut également pour le jazm : لَمْ يَجْلِسْ وَيَكْتُبْ (lam yajlis wa-yaktub), « il ne s'est pas assis ni n'a écrit ». Deux pronoms demandent du soin. Un pronom attaché de raf' est d'abord répété sous forme isolée : ضَرَبْتُ أَنَا وَزَيْدٌ (darabtu anâ wa-Zaydun), « moi et Zayd avons frappé ». Après un pronom au jarr, on redit le mot qui a donné le jarr : مَرَرْتُ بِكَ وَبِزَيْدٍ (marartu bika wa-bi-Zaydin), « je suis passé près de toi et de Zayd ». Les grammairiens de Koufa et Ibn Mâlik n'exigent pas cette dernière répétition."
+  ],
+  "recognise": [
+    "Trouvez l'une des dix particules entre deux mots de même sorte : deux noms, deux verbes, deux phrases.",
+    "Comparez les finales. Dans le 'atf, le second mot a l'état du premier et pourrait se tenir à sa place.",
+    "Méfiez-vous du wâw : dans وَاللَّهِ (wa-llâhi), « par Dieu », c'est un serment et il donne le jarr."
+  ],
+  "kinds": [
+    {
+      "name": "wa : et",
+      "text": "Réunit les deux et ne dit rien de leur ordre : l'un ou l'autre a pu venir en premier."
+    },
+    {
+      "name": "fa et thumma : puis",
+      "text": "Toutes deux donnent l'ordre. Avec fa, le second suit aussitôt, avec thumma après un temps."
+    },
+    {
+      "name": "hattâ : même",
+      "text": "Ce qu'elle joint est une partie de ce qui précède, et son point le plus haut ou le plus bas : « les gens sont morts, même les prophètes »."
+    },
+    {
+      "name": "aw et immâ : ou",
+      "text": "L'un des deux, laissé ouvert : un choix après une demande, un doute après une affirmation. Ici : « nous sommes restés un jour ou une partie d'un jour » (al-Kahf 18:19)."
+    },
+    {
+      "name": "am : ou, dans une question",
+      "text": "Demande lequel des deux, après la hamza de l'interrogation. La réponse est un nom, non oui ou non."
+    },
+    {
+      "name": "lâ, bal et lâkin : non, mais",
+      "text": "Elles partagent l'état, mais non le jugement : un seul des deux a fait l'acte. Ici : « Zayd ne s'est pas levé, mais plutôt 'Amr »."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Dans le 'atf, une particule se tient entre les deux mots et tous deux sont visés. Le badal n'a pas de particule, et seul le second est visé : جَاءَنِي زَيْدٌ أَخُوكَ (jâ'anî Zaydun akhûka), « Zayd, ton frère, est venu à moi », parle d'un seul homme."
+    },
+    {
+      "text": "Tous deux viennent après un wâw. Au raf', جَاءَ الْأَمِيرُ وَالْجَيْشُ (jâ'a al-amîru wa-l-jayshu), l'armée est venue aussi bien que le prince : 'atf. Au nasb, جَاءَ الْأَمِيرُ وَالْجَيْشَ (jâ'a al-amîru wa-l-jaysha), le prince est venu « avec » l'armée."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd et 'Amr se sont levés."
+      "text": "Zayd et 'Amr se sont levés.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "wâw du 'atf ; 'Amr est coordonné à Zayd, au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "Je suis passé près de Zayd et de 'Amr (al-Âjurrûmiyya)."
+      "text": "Je suis passé près de Zayd et de 'Amr : jarr après jarr.",
+      "source": "al-Âjurrûmiyya"
+    },
+    {
+      "text": "Il ne s'est pas assis ni n'a écrit.",
+      "irab": [
+        {
+          "role": "particule de négation, qui met le verbe au jazm"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn ; son agent est caché : « il »"
+        },
+        {
+          "role": "wâw du 'atf ; verbe coordonné à yajlis, au jazm par le sukûn"
+        }
+      ]
+    },
+    {
+      "text": "Habite, toi et ton épouse, le Jardin.",
+      "source": "al-Baqara 2:35",
+      "irab": [
+        {
+          "role": "impératif, fixé sur le sukûn ; son agent est caché : « tu »"
+        },
+        {
+          "role": "pronom isolé qui corrobore le pronom caché, afin qu'un nom puisse lui être joint"
+        },
+        {
+          "role": "wâw du 'atf ; zawj est coordonné au pronom caché, au raf' par la damma, et mudâf au kâf"
+        },
+        {
+          "role": "complément d'objet (d'autres : un complément de lieu), au nasb par la fatha"
+        }
+      ]
     }
   ]
 }

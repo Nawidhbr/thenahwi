@@ -2,20 +2,111 @@
   "name": "De hal (de toestandsbepaling)",
   "alsoKnownAs": [
     "hal",
+    "haal",
+    "al-hal",
     "toestandsbepaling",
+    "bepaling van gesteldheid Arabisch",
+    "bijwoord van wijze Arabisch",
+    "sahib al-hal",
+    "dhu al-hal",
     "toestand"
   ],
-  "definition": "Een naamwoord in nasb dat de toestand van een persoon of een ding beschrijft op het moment van de handeling.",
+  "definition": "Een naamwoord in nasb dat zegt in welke toestand iemand of iets was toen de handeling plaatsvond: “Zayd kwam rijdend”.",
+  "facts": {
+    "english": "Bepaling van gesteldheid (dubbelverbonden bepaling)",
+    "state": "Nasb, altijd",
+    "asks": "Hoe? In welke toestand?",
+    "plural": "أَحْوَالٌ (ahwal)"
+  },
   "body": [
-    "Ja'a zaydun rakiban: “Zayd kwam rijdend.” De hal antwoordt op de vraag “in welke toestand?”. De Ajurrumiyya: hij is altijd onbepaald, komt alleen na een volledige zin, en degene wiens toestand hij beschrijft (sahib al-hal), is meestal bepaald.",
-    "Hij verschilt van de na't: al-rakibu na zaydun zou Zayd altijd beschrijven; rakiban zegt alleen hoe hij kwam."
+    "In جَاءَ زَيْدٌ رَاكِبًا (ja'a Zaydun rakiban), “Zayd kwam rijdend”, is de zin al volledig met “Zayd kwam”. Rakiban is eraan toegevoegd en antwoordt op de vraag كَيْفَ (kayfa), “hoe?”. Dat woord is de hal. Degene wiens toestand het vertelt, hier Zayd, heet sahib al-hal of dhu al-hal, “de bezitter van de hal”.",
+    "De bezitter kan de fa'il of het voorwerp zijn. In رَكِبْتُ الْفَرَسَ مُسْرَجًا (rakibtu al-farasa musrajan), “ik reed op het paard, gezadeld”, is het het paard dat gezadeld is. In لَقِيتُ عَمْرًا رَاكِبَيْنِ (laqitu 'Amran rakibayni), “ik ontmoette 'Amr, wij beiden rijdend”, laat het tweevoud zien dat de hal bij beiden hoort.",
+    "De boeken geven hem drie voorwaarden. Hij is onbepaald: rakiban, nooit al-rakiba. Hij komt na een zin die zonder hem volledig is. En zijn bezitter is in de regel bepaald; waar de bezitter onbepaald is, wordt de hal ervoor gezet: جَاءَنِي رَاكِبًا رَجُلٌ (ja'ani rakiban rajulun), “een man kwam rijdend naar mij toe”, zodat niemand hem voor een bijvoeglijk naamwoord houdt.",
+    "De hal is een toevoeging (fadla): hij is niet datgene waarover de zin gaat en ook niet wat erover gezegd wordt. Dat maakt hem niet overbodig. In “loop niet hoogmoedig over de aarde” (al-Isra' 17:37) draagt de hal, marahan, waar het om gaat."
+  ],
+  "recognise": [
+    "Zoek een naamwoord in nasb dat na een volledige zin komt.",
+    "Vraag “hoe?” of “in welke toestand?”. Als het woord daarop antwoordt, is het een hal; als het antwoordt op “in welk opzicht?”, is het een tamyiz.",
+    "Controleer of het onbepaald is, en in de regel een afgeleid woord dat beschrijft: een deelwoord zoals رَاكِبًا (rakiban, “rijdend”) of مَكْتُوفًا (maktufan, “vastgebonden”).",
+    "Zoek zijn bezitter: het bepaalde naamwoord of het voornaamwoord waarvan het de toestand vertelt. Het komt daarmee overeen in geslacht en getal."
+  ],
+  "kinds": [
+    {
+      "name": "Een enkel woord",
+      "text": "Eén woord in nasb, meestal een deelwoord. Het heeft niets nodig om het met zijn bezitter te verbinden."
+    },
+    {
+      "name": "Een naamwoordzin",
+      "text": "Met zijn bezitter verbonden door de waw van de hal (“terwijl”), een voornaamwoord, of beide: “Zayd kwam terwijl hij reed”."
+    },
+    {
+      "name": "Een werkwoordzin",
+      "text": "Een bevestigde mudari' wordt alleen door zijn voornaamwoord verbonden, zonder waw: “Zayd ging lachend naar buiten”. Een madi krijgt qad."
+    },
+    {
+      "name": "De niet-afgeleide hal",
+      "text": "Een naamwoord dat geen bijvoeglijk naamwoord is maar wel zo gelezen kan worden: “Zayd viel aan, een leeuw”, dat wil zeggen, als een leeuw."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Beide zijn onbepaalde naamwoorden in nasb na een volledige zin. De hal vertelt in welke toestand iemand is en antwoordt op “hoe?”; hij is meestal een afgeleid woord. De tamyiz verheldert wat vaag is en antwoordt op “in welk opzicht?” of “waarvan?”; hij is meestal een niet-afgeleid naamwoord, zoals in طَابَ زَيْدٌ نَفْسًا (taba Zaydun nafsan), “Zayd is opgewekt van hart”."
+    },
+    {
+      "text": "Een bijvoeglijk naamwoord volgt zijn naamwoord in bepaaldheid en in toestand; de hal niet. جَاءَ زَيْدٌ الرَّاكِبُ (ja'a Zaydun al-rakibu) is “Zayd de ruiter kwam”: het zegt welke Zayd. جَاءَ زَيْدٌ رَاكِبًا (ja'a Zaydun rakiban) is “Zayd kwam rijdend”: het zegt hoe hij kwam."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd kwam rijdend."
+      "text": "Zayd kwam rijdend.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma; de bezitter van de hal"
+        },
+        {
+          "role": "hal, in nasb met de fatha"
+        }
+      ]
     },
     {
-      "text": "Ik ontmoette 'Abd Allah rijdend (de Ajurrumiyya)."
+      "text": "Ik ontmoette 'Abd Allah rijdend: de spreker of 'Abd Allah kan degene zijn die rijdt, en het verband beslist.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "madi, mabni op de sukun; de ta' is zijn fa'il, op de plaats van de raf'"
+        },
+        {
+          "role": "maf'ul bihi (lijdend voorwerp), in nasb met de fatha; het is mudaf"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra"
+        },
+        {
+          "role": "hal, bij de fa'il of bij het voorwerp, in nasb met de fatha"
+        }
+      ]
+    },
+    {
+      "text": "En loop niet hoogmoedig over de aarde.",
+      "source": "al-Isra' 17:37",
+      "irab": [
+        {
+          "role": "de waw verbindt; la van het verbod, die het werkwoord in jazm zet"
+        },
+        {
+          "role": "mudari' in jazm, met als kenteken het weglaten van de ya'; zijn fa'il is verborgen: “jij”"
+        },
+        {
+          "role": "partikel van de jarr en zijn naamwoord, in jarr met de kasra; verbonden aan het werkwoord"
+        },
+        {
+          "role": "hal, in nasb met de fatha: een masdar, gelezen als “hoogmoedig”"
+        }
+      ]
     }
   ]
 }

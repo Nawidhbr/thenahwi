@@ -1,19 +1,117 @@
 {
   "name": "Zamir-i fasl (imad)",
   "alsoKnownAs": [
-    "imad",
-    "fasl",
     "zamir-i fasl",
-    "fasl zamiri"
+    "zamiri fasıl",
+    "fasl zamiri",
+    "fasıl zamiri",
+    "imad",
+    "zamirü'l-fasl",
+    "zamirü'l-imad",
+    "ayırma zamiri",
+    "mübteda ile haber arasındaki zamir"
   ],
-  "definition": "Mübteda ile ma'rife bir haber arasına konan munfasıl bir ref' zamiri; ardından gelenin sıfat değil haber olduğunu gösterir. Basralılar ona fasl, Kufeliler imad, ‘dayanak’ der.",
+  "definition": "Mübteda ile haber arasında duran ve haberin geldiğini gösteren zamir: Zeydün hüve'l-kaimü, “ayakta olan Zeyd'dir”de hüve.",
+  "facts": {
+    "english": "Karşılığı yok (ayırma zamiri)",
+    "state": "Yoktur: i'rabdan mahalli yoktur (Halil)",
+    "asks": "Haber mi, sıfat mı?"
+  },
   "body": [
-    "Zeydün hüve'l-kaimü cümlesinde hüve zamiri, el-kaimü'nün Zeydün'ün sıfatı olarak okunmasını engeller ve te'kid katar: ‘kalkan Zeyd'dir’. Basralılar onun i'rabda hiç mahalli olmadığını söyledi (la mahalle lehü); Kufeliler ona, kendinden önce veya sonra gelenin i'rabında bir mahal verdi; el-İnsaf da meseleyi kaydeder. Zübeydi'nin Zünburiyye meselesi anlatımında bir not, Kisai'nin fe-iza hüve iyyaha cevabını bu terimlerle açıklar: hüve'yi imad saydı ve ardından geleni nasb etti.",
-    "El kitaplarının bilinen örneği, zamirin künte ile haberi arasında durduğu bir ayettir."
+    "زَيْدٌ الْقَائِمُ (Zeydün el-kaimü) sözünü işiten bunu vasfıyla birlikte bir isim, “ayakta olan Zeyd”, sanabilir ve gerisini bekleyebilir. Küçük bir kelime bunu çözer: زَيْدٌ هُوَ الْقَائِمُ (Zeydün hüve'l-kaimü), “ayakta olan Zeyd'dir”. Hüve haberin geldiğini gösterir. Basralılar ona fasl, “ayırma”, der, çünkü haberi sıfattan ayırır. Kufeliler imad, “dayanak”, der.",
+    "Munfasıl bir ref' zamiri şeklindedir ve mübtedaya uyar: bir erkek için hüve, erkekler için hüm, “sen” için ente. Ondan sonraki haber ma'rife olmalıdır, çünkü giderilecek bir şüphe ancak o zaman vardır. Veya min ile kullanılan bir ism-i tafdildir (ef'alü min), “-den daha iyi” gibi; bu da elif-lam alamadığı için ma'rife bir isme benzer.",
+    "Kane, inne ve zanne'den sonra da durur ve orada hiçbir şeyi değiştirmediğini görürsünüz. “Onların üzerinde gözetleyici Sen oldun” (Maide 5/117) ayetinde er-rakibe kelimesi, ente orada yokmuş gibi, kane'nin haberi olarak mansub kalır. Zamanla, bu ayetteki gibi kimsenin yanılmayacağı yerlerde de kullanılır oldu.",
+    "Öyleyse nedir? Halil'e göre zamir şeklinde bir harftir, i'rabdan mahalli yoktur. Başkaları ona hiçbir şeyin amel etmediği bir isim der. Kufeliler ona bir mahal verdi: kendisinden önceki veya sonraki kelimenin i'rabı. Bazı Araplar ise onu gerçek bir mübteda, sonraki kelimeyi de onun haberi sayar. كَانَ زَيْدٌ هُوَ أَفْضَلُ مِنْ عَمْرٍو (kane Zeydün hüve efdalü min Amrin) derler, ref' ile."
+  ],
+  "recognise": [
+    "Mübteda ve haber olarak birbirine ait iki isim arasında hüve, hiye, hüm, ente veya bunlar gibi bir zamir arayın.",
+    "Ondan sonraki kelimeye bakın: elif-lamı vardır, başka bir yolla ma'rifedir veya min ile bir ism-i tafdildir.",
+    "Zamiri çıkarın. Cümle yine tamam oluyor ve yalnız bir şüphe geri geliyorsa o fasldı.",
+    "Kane'den sonra sonraki kelimenin sonuna bakın. Mansubsa: fasl. Merfuysa: zamir mübtedadır."
+  ],
+  "compare": [
+    {
+      "text": "قُلْ هُوَ اللَّهُ أَحَدٌ (kul hüve'llahü ehadün), “de ki: O Allah'tır, birdir” (İhlas 112/1), ayetinde hüve başta durur ve ondan sonraki bütün bir cümle onu açıklar. Bu zamir-i şe'ndir, gerçek bir mübtedadır. Fasl ise ortada durur ve onu hiçbir şey açıklamaz."
+    },
+    {
+      "text": "Sıfat ismini arada hiçbir şey olmadan izler. Aralarında hüve durur durmaz ikinci kelime artık sıfat değil, haberdir."
+    }
   ],
   "examples": [
     {
-      "text": "Maide 5/117: ente, kane'nin ismi ile haberi er-rakibe arasındaki zamir-i fasldır."
+      "text": "Onların üzerinde gözetleyici Sen oldun.",
+      "source": "Maide 5/117",
+      "irab": [
+        {
+          "role": "kane, fiil-i mazi, sükun üzere mebni; te zamiri (“sen”) ismidir, mahallen merfu"
+        },
+        {
+          "role": "zamir-i fasl, i'rabdan mahalli yoktur"
+        },
+        {
+          "role": "kane'nin haberi, fetha ile mansub"
+        },
+        {
+          "role": "cer harfi ve zamir, mahallen mecrur; er-rakibe'ye müteallik"
+        }
+      ]
+    },
+    {
+      "text": "Ayakta olan Zeyd'dir.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "zamir-i fasl, i'rabdan mahalli yoktur"
+        },
+        {
+          "role": "haber, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd Amr'dan daha faziletliydi.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni; birinci ismi ref', ikincisini nasb eder"
+        },
+        {
+          "role": "kane'nin ismi, zamme ile merfu"
+        },
+        {
+          "role": "zamir-i fasl, mahalli yoktur"
+        },
+        {
+          "role": "kane'nin haberi, fetha ile mansub"
+        },
+        {
+          "role": "cer harfi ve mecruru, kesre ile mecrur; efdale'ye müteallik"
+        }
+      ]
+    },
+    {
+      "text": "Şüphesiz bu, gerçek kıssanın ta kendisidir.",
+      "source": "Al-i İmran 3/62",
+      "irab": [
+        {
+          "role": "te'kid harfi; ilk ismi nasb eder"
+        },
+        {
+          "role": "inne'nin ismi: mebni isim, mahallen mansub"
+        },
+        {
+          "role": "zamir-i faslın üzerinde te'kid lamı"
+        },
+        {
+          "role": "inne'nin haberi, zamme ile merfu"
+        },
+        {
+          "role": "onun sıfatı, zamme ile merfu"
+        }
+      ]
     }
   ]
 }

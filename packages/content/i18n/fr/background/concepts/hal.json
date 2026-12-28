@@ -4,20 +4,111 @@
   "alsoKnownAs": [
     "hal",
     "hâl",
+    "haal",
     "complément d'état",
-    "état"
+    "complément circonstanciel de manière",
+    "accusatif d'état",
+    "sahib al-hal",
+    "sâhib al-hâl",
+    "dhu al-hal",
+    "hal en arabe"
   ],
-  "definition": "Un nom au nasb qui indique l'état d'une personne ou d'une chose au moment de l'acte.",
+  "definition": "Un nom au nasb qui dit dans quelle manière d'être se trouvait quelqu'un ou quelque chose au moment de l'acte : « Zayd est venu à cheval ».",
+  "facts": {
+    "english": "Complément circonstanciel de manière",
+    "state": "Le nasb, toujours",
+    "asks": "Comment ? Dans quelle manière d'être ?",
+    "plural": "أَحْوَالٌ (ahwâl)"
+  },
   "body": [
-    "Jâ'a zaydun râkiban : « Zayd est venu à cheval ». Le hâl répond à la question « dans quelle manière d'être ? ». Al-Âjurrûmiyya : il est toujours indéterminé, ne vient qu'après une phrase complète, et celui dont il décrit l'état (sâhib al-hâl) est le plus souvent déterminé.",
-    "Il diffère du na't : al-râkibu après zaydun décrirait Zayd toujours ; râkiban dit seulement comment il est venu."
+    "Dans جَاءَ زَيْدٌ رَاكِبًا (jâ'a Zaydun râkiban), « Zayd est venu à cheval », la phrase est déjà entière avec « Zayd est venu ». Râkiban s'y ajoute et répond à la question كَيْفَ (kayfa), « comment ? ». Ce mot est le hâl. Celui dont il dit la manière d'être, ici Zayd, est appelé sâhib al-hâl ou dhû al-hâl, « le possesseur du hâl ».",
+    "Le possesseur peut être l'agent ou le complément d'objet. Dans رَكِبْتُ الْفَرَسَ مُسْرَجًا (rakibtu al-farasa musrajan), « j'ai monté le cheval sellé », c'est le cheval qui est sellé. Dans لَقِيتُ عَمْرًا رَاكِبَيْنِ (laqîtu 'Amran râkibayni), « j'ai rencontré 'Amr, tous deux à cheval », le duel montre que le hâl appartient aux deux.",
+    "Les livres lui donnent trois conditions. Il est indéfini : râkiban, jamais al-râkiba. Il vient après une phrase qui est complète sans lui. Et son possesseur est en règle générale défini ; là où le possesseur est indéfini, on met le hâl avant lui : جَاءَنِي رَاكِبًا رَجُلٌ (jâ'anî râkiban rajulun), « un homme est venu à moi à cheval », pour que personne ne le prenne pour une épithète.",
+    "Le hâl est un surplus (fadla) : il n'est ni ce dont parle la phrase ni ce qu'on en dit. Il n'est pas inutile pour autant. Dans « ne marche pas sur la terre avec insolence » (al-Isrâ' 17:37), c'est le hâl, marahan, qui porte tout le propos."
+  ],
+  "recognise": [
+    "Cherchez un nom au nasb qui vient après une phrase complète.",
+    "Demandez « comment ? » ou « dans quelle manière d'être ? ». Si le mot répond, c'est un hâl ; s'il répond à « sous quel rapport ? », c'est un tamyîz.",
+    "Vérifiez qu'il est indéfini et, en règle générale, que c'est un mot dérivé qui décrit : un participe comme رَاكِبًا (râkiban, « à cheval ») ou مَكْتُوفًا (maktûfan, « ligoté »).",
+    "Trouvez son possesseur : le nom défini ou le pronom dont il dit la manière d'être. Il s'accorde avec lui en genre et en nombre."
+  ],
+  "kinds": [
+    {
+      "name": "Un seul mot",
+      "text": "Un mot au nasb, le plus souvent un participe. Il n'a besoin de rien pour le relier à son possesseur."
+    },
+    {
+      "name": "Une phrase nominale",
+      "text": "Reliée à son possesseur par le wâw du hâl (« alors que »), par un pronom ou par les deux : « Zayd est venu alors qu'il était à cheval »."
+    },
+    {
+      "name": "Une phrase verbale",
+      "text": "Un mudâri' affirmatif est relié par son seul pronom, sans wâw : « Zayd est sorti en riant ». Un verbe au passé prend qad."
+    },
+    {
+      "name": "Le hâl non dérivé",
+      "text": "Un nom qui n'est pas un adjectif mais que l'on peut lire comme tel : « Zayd a chargé, un lion », c'est-à-dire comme un lion."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd est venu à cheval."
+      "text": "Zayd est venu à cheval.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma ; le possesseur du hâl"
+        },
+        {
+          "role": "hâl, au nasb par la fatha"
+        }
+      ]
     },
     {
-      "text": "J'ai rencontré 'Abd Allâh à cheval (al-Âjurrûmiyya)."
+      "text": "J'ai rencontré 'Abd Allâh à cheval : celui qui est à cheval peut être celui qui parle ou 'Abd Allâh, et le contexte décide.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le tâ' est son agent, en position de raf'"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha ; il est mudâf"
+        },
+        {
+          "role": "mudâf ilayhi, au jarr par la kasra"
+        },
+        {
+          "role": "hâl, de l'agent ou du complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Et ne marche pas sur la terre avec insolence.",
+      "source": "al-Isrâ' 17:37",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; le lâ de l'interdiction, qui met le verbe au jazm"
+        },
+        {
+          "role": "mudâri' au jazm, avec pour signe la suppression du yâ' ; son agent est caché : « tu »"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra ; rattachés au verbe"
+        },
+        {
+          "role": "hâl, au nasb par la fatha : un masdar compris comme « insolent »"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tous deux sont des noms indéfinis au nasb après une phrase complète. Le hâl dit la manière d'être de quelqu'un et répond à « comment ? » ; c'est le plus souvent un mot dérivé. Le tamyîz éclaircit ce qui est vague et répond à « sous quel rapport ? » ou « de quoi ? » ; c'est le plus souvent un nom non dérivé, comme dans طَابَ زَيْدٌ نَفْسًا (tâba Zaydun nafsan), « Zayd est content de cœur »."
+    },
+    {
+      "text": "Une épithète suit son nom dans le défini ou l'indéfini et dans l'état de l'i'râb ; le hâl, non. جَاءَ زَيْدٌ الرَّاكِبُ (jâ'a Zaydun al-râkibu), c'est « Zayd le cavalier est venu » : cela dit de quel Zayd il s'agit. جَاءَ زَيْدٌ رَاكِبًا (jâ'a Zaydun râkiban), c'est « Zayd est venu à cheval » : cela dit comment il est venu."
     }
   ]
 }

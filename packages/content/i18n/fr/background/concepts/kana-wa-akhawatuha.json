@@ -3,20 +3,115 @@
   "transliteration": "kâna wa-akhawâtuhâ",
   "alsoKnownAs": [
     "kana et ses sœurs",
+    "kana wa akhawatuha",
+    "kana wa akhawatouha",
     "kâna",
-    "kana",
     "verbes incomplets",
+    "verbes défectifs",
     "al-af'al al-naqisa",
-    "al-af'âl al-nâqisa"
+    "ism kana",
+    "khabar kana",
+    "nawasikh",
+    "laysa",
+    "ma zala"
   ],
-  "definition": "Des verbes qui viennent sur un mubtada' et son khabar, gardent le premier au raf' comme leur ism, et mettent le second au nasb comme leur khabar.",
+  "definition": "Des verbes comme « était », « devint », « n'est pas » devant une phrase nominale : le sujet reste au raf', le prédicat passe au nasb.",
+  "facts": {
+    "english": "Verbes d'état (être, devenir, rester) avec un attribut",
+    "state": "Son ism au raf', son khabar au nasb",
+    "opposite": "Inna et ses sœurs"
+  },
   "body": [
-    "Kâna « était » et ses sœurs ne rapportent pas un acte, mais un temps ou un état : elles l'ajoutent à une phrase nominale. Leur ism reste marfû' et leur khabar devient mansûb : zaydun qâ'imun devient kâna zaydun qâ'iman.",
-    "Al-Âjurrûmiyya les énumère : kâna, amsâ, asbaha, adhâ, zalla, bâta, sâra, laysa, mâ zâla, mâ nfakka, mâ fati'a, mâ bariha, mâ dâma, et ce qui en est formé (yakûnu, kun, yusbihu …)."
+    "Kâna vient devant une phrase faite d'un sujet et d'un prédicat. زَيْدٌ قَائِمٌ (Zaydun qâ'imun), « Zayd est debout », devient كَانَ زَيْدٌ قَائِمًا (kâna Zaydun qâ'iman), « Zayd était debout ». Le sujet garde son raf' et s'appelle désormais l'ism (« nom ») de kâna. Le prédicat passe au nasb et s'appelle son khabar. Les sœurs sont les autres verbes qui font de même.",
+    "Ces verbes ne disent pas un acte. Ils posent sur le prédicat un temps, un changement ou un démenti. On les appelle incomplets (nâqisa), parce qu'avec leur seul ism ils ne disent rien de complet : « Zayd était » attend son khabar. Leurs autres formes font le même travail : yakûnu, kun, yusbihu. Laysa et dâma n'ont que la forme du passé.",
+    "Le khabar peut se tenir avant l'ism avec eux tous : وَكَانَ حَقًّا عَلَيْنَا نَصْرُ الْمُؤْمِنِينَ (wa-kâna haqqan 'alaynâ nasru al-mu'minîna), « et c'était un devoir pour Nous de secourir les croyants » (al-Rûm 30:47). Il peut même se tenir avant le verbe, قَائِمًا كَانَ زَيْدٌ (qâ'iman kâna Zaydun), mais non avant un verbe qui commence par mâ, comme mâ zâla. Sur laysa, ils sont en désaccord : Ibn al-Hâjib ne fait que rapporter la divergence, Ibn Mâlik l'interdit.",
+    "Kâna peut aussi être complet (tâmma), « exister, avoir lieu ». Il a alors un agent et pas de khabar : وَإِنْ كَانَ ذُو عُسْرَةٍ (wa-in kâna dhû 'usratin), « et s'il y a quelqu'un dans la gêne » (al-Baqara 2:280). Et il peut être additionnel, sans aucune rection, comme dans مَا كَانَ أَحْسَنَ زَيْدًا (mâ kâna ahsana Zaydan), « que Zayd était beau ! »."
+  ],
+  "recognise": [
+    "Cherchez l'un de ces verbes, dans n'importe laquelle de ses formes : kâna, yakûnu, kun, asbaha, laysa, mâ zâla.",
+    "Enlevez-le. S'il reste une phrase complète, sujet et prédicat, le verbe est de cette famille.",
+    "Lisez le sujet au raf' et le prédicat au nasb, avec le signe que chacun prend : كَانَ الزَّيْدُونَ قَائِمِينَ (kâna al-Zaydûna qâ'imîna), « les Zayd étaient debout ».",
+    "Si aucun nom n'est au nasb, le khabar peut être une phrase ou un groupe : kâna Zaydun fî al-dâri, « Zayd était dans la maison ». Si rien du tout ne répond à « était quoi ? », kâna est complet."
+  ],
+  "kinds": [
+    {
+      "name": "Était",
+      "text": "Kâna met le khabar dans le passé. S'il a duré ou pris fin, on le sait par ailleurs."
+    },
+    {
+      "name": "Était ou devint, à un moment du jour",
+      "text": "Asbaha le matin, adhâ dans la matinée, amsâ le soir, zalla le jour, bâta la nuit. « Zayd, le matin, invoquait Dieu. » Souvent, ils veulent simplement dire « devint »."
+    },
+    {
+      "name": "Devint",
+      "text": "Sâra dit le passage d'une condition à une autre : « Zayd est devenu riche »."
+    },
+    {
+      "name": "Encore, n'a pas cessé",
+      "text": "Chaque verbe seul veut dire « cesser ». Avec la négation, qu'ils doivent avoir, ils disent la durée : « Zayd n'a pas cessé d'être savant »."
+    },
+    {
+      "name": "Tant que",
+      "text": "Il mesure la durée d'une chose par une autre ; il lui faut donc une phrase à côté de lui : « je reste debout tant que le prince est assis »."
+    },
+    {
+      "name": "N'est pas",
+      "text": "Laysa nie la phrase au présent. Certains disent : en tout temps."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd était debout : zaydun est l'ism de kâna, qâ'iman son khabar."
+      "text": "Zayd était debout.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, incomplet, fixé sur la fatha"
+        },
+        {
+          "role": "ism de kâna, au raf' par la damma"
+        },
+        {
+          "role": "prédicat (khabar) de kâna, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Et ton Seigneur est puissant : kâna pour ce qui dure.",
+      "source": "al-Furqân 25:54",
+      "irab": [
+        {
+          "role": "le wâw ouvre la phrase ; kâna, verbe au passé, incomplet, fixé sur la fatha"
+        },
+        {
+          "role": "ism de kâna, au raf' par la damma, et mudâf ; le kâf est son mudâf ilayhi, en position de jarr"
+        },
+        {
+          "role": "prédicat (khabar) de kâna, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "'Amr ne se met pas en route.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé par la forme, incomplet, fixé sur la fatha ; il nie"
+        },
+        {
+          "role": "ism de laysa, au raf' par la damma"
+        },
+        {
+          "role": "prédicat (khabar) de laysa, au nasb par la fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Kâna est un verbe : le raf' d'abord, puis le nasb, كَانَ زَيْدٌ قَائِمًا (kâna Zaydun qâ'iman). Inna est une particule et fait l'inverse : إِنَّ زَيْدًا قَائِمٌ (inna Zaydan qâ'imun). Apprenez les deux phrases comme une paire."
+    },
+    {
+      "text": "Le khabar de kâna ressemble à un hâl : un nom au nasb qui décrit. Mais le hâl peut être laissé de côté : dans جَاءَ زَيْدٌ رَاكِبًا (jâ'a Zaydun râkiban), « Zayd est venu, monté », « Zayd est venu » est complet. Enlevez qâ'iman après kâna, et rien n'a été dit."
     }
   ]
 }

@@ -1,26 +1,85 @@
 {
   "name": "‘Daha sahih görüşe göre’ (ala'l-esahh)",
   "alsoKnownAs": [
-    "esahh",
     "ala'l-esahh",
+    "alel esah",
+    "esahh",
+    "esah",
     "sahih",
     "racih",
     "mercuh",
     "muhtar",
     "kile",
-    "tercih ifadeleri"
+    "tercih ifadeleri",
+    "esah ne demek"
   ],
-  "definition": "Bir tercih ifadesi: her birinin bir dayanağı olan iki veya daha fazla görüşten yazar daha sahih saydığını alır.",
+  "definition": "“Daha sahih görüşe göre”: nahivciler ayrılır, yazarın tercih ettiği görüş budur. Demek ki bilinecek bir başkası daha vardır.",
+  "facts": {
+    "english": "“Daha doğru görüşe göre”"
+  },
   "body": [
-    "El kitapları görüşleri sabit bir kelimeler takımıyla tartar. el-Esahh, ‘daha sahih olan’, sağlam bir görüşü başka sağlam bir görüşe tercih eder; es-Sahih, ‘sahih olan’, bir görüşü yazarın sağlam saymadığı bir görüşün karşısına koyar; er-racih ve el-mercuh daha güçlü ve daha zayıf olandır; el-muhtar yazarın kendi tercihidir. Bir görüşten önce ‘denildi’ (kile) çoğu zaman onu zayıf diye işaretler, ‘iddia etti’ (zeame) de yazarın reddettiği bir görüş olarak.",
-    "Süyuti'nin Hem'u'l-hevami'i ve İbn Malik'in et-Teshil'i bu terimleri özenle kullanır; şarihler de belli bir yazarın hangisini kastettiği üzerinde tartışır."
+    "El-esahh bir ism-i tafdildir: “daha sahih, daha doğru”. Söz aynı anda iki şey söyler: yazarın ne görüşte olduğunu ve birinin başka görüşte olduğunu. دَخَلْتُ الدَّارَ (dahaltü'd-dara), “eve girdim”, sözünde Kafiye “ev”i işin mekanı, yani mef'ulün fih sayar ve ala'l-esahh diye ekler. Öbür görüşe göre o mef'ulün bihtir.",
+    "Metin ötekilerin adını vermez. Bu, şerhin işidir. Kafiye تَمْرٌ (temrun), “hurma”, ve رَكْبٌ (rakbün), “süvariler”, kelimelerinin daha sahih görüşe göre cem' olmadığını söyler: birincisi ism-i cins, ikincisi ism-i cem'dir. Adları Cami tamamlar. Bu Sibeveyh'in görüşüdür; Ahfeş rakb'a, Ferra temr'e de cem' dedi.",
+    "Bu bir tercihtir, bir delil değildir. “Eve girdim” sözünde Cami durur, sebepleri tartar ve öbür görüşü daha açık bulur. Söz, yazarından başka kimseyi bağlamaz.",
+    "Bir görüş, desteklenmeden de nakledilebilir: kile veya yukalü, “denilir”, ile. Kafiye şöyle yazar: “Denilir ki za yakın, zalike uzak, zake ise ikisinin arası içindir.” Cami sebebini açıklar: yazar her birinin ne kadar sık ötekilerin yerinde kullanıldığını gördü ve bu ayrımı kendisi benimsemedi. “İddia etti” (zeame) daha ileri gider. Çoğunlukla yazarın reddettiği bir görüşü işaretler."
+  ],
+  "recognise": [
+    "Tam olarak neyin ihtilaflı olduğunu yazın: burada her mekan ismi değil, dahaltü'den sonraki isim.",
+    "Öbür görüşü ve sahibini şerhte arayın.",
+    "İ'rab yaparken önce yazarın görüşünü verin, sonra ikincisini anın.",
+    "Sözü “ittifakla” diye okumayın. Tersini söyler."
+  ],
+  "kinds": [
+    {
+      "name": "Sahih olan",
+      "text": "Öbür görüş, yazarın gözünde, sağlam değildir."
+    },
+    {
+      "name": "Tercih edilen (muhtar)",
+      "text": "İkisi de caiz olan iki yoldan yazarın tutacağı yol."
+    },
+    {
+      "name": "Daha güçlü olan (racih)",
+      "text": "Sebepleri daha ağır basar. Zayıf taraf mercuhtur."
+    },
+    {
+      "name": "Daha fasih olan",
+      "text": "Bir görüş değil, bir şekildir: ikisi de işitilmiştir, bu daha iyi Arapçadır."
+    },
+    {
+      "name": "Denildi ki (kile)",
+      "text": "Yazarın naklettiği ve benimsemediği bir görüş."
+    }
   ],
   "examples": [
     {
-      "text": "‘Daha sahih görüşe göre.’"
+      "text": "Eve girdim: bir cümle, iki i'rab.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; te zamiri failidir, mahallen merfu"
+        },
+        {
+          "role": "fetha ile mansub: daha sahih görüşe göre işin mekanı (mef'ulün fih), öbür görüşe göre mef'ulün bih"
+        }
+      ]
     },
     {
-      "text": "‘Ve denildi ki’: ardından daha zayıf bir görüş gelir."
+      "text": "“Öyleyse temr ve rakb gibileri, daha sahih görüşe göre, cem' değildir.”",
+      "source": "Kafiye"
+    },
+    {
+      "text": "“‘Daha sahih görüşe göre’ dedi, bu Sibeveyh'in sözüdür; çünkü …”; sonra Cami başka türlü söyleyenlerin adını verir. Böylece sözü açar: kimin görüşüdür ve kime karşıdır.",
+      "source": "Şerh-i Cami"
+    },
+    {
+      "text": "“Kade'ye nefy girince, daha sahih görüşe göre, öbür fiiller gibidir. Denildi ki: onun nefyi isbat olur.” Öyleyse ma kade yef'alü “onu yapmaya yaklaşmadı”dır. Yalnız kile'den sonraki görüşe göre onu yaptığı ma'nasına gelir.",
+      "source": "Kafiye"
+    }
+  ],
+  "compare": [
+    {
+      "text": "“Cumhura göre” bir görüşün sahiplerini sayar, “daha sahih görüşe göre” ise yazarın kendi tercihini verir. Yazar çoğunluğu nakledip öbür tarafı tercih edebilir."
     }
   ]
 }

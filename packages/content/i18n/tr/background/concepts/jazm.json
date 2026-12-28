@@ -1,0 +1,106 @@
+{
+  "name": "Cezm",
+  "alsoKnownAs": [
+    "cezm",
+    "cezim",
+    "meczum",
+    "meczum nedir",
+    "cezm alametleri",
+    "cevazim",
+    "cezm eden harfler",
+    "lem",
+    "cezimli fiil"
+  ],
+  "definition": "Muzarinin lem'den, “yapma!” diyen la'dan ve “eğer”den sonraki i'rabı. Fiil sonunu kaybeder: lem yadrib, “vurmadı”.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "state": "Yalnız fiil-i muzaride"
+  },
+  "body": [
+    "يَضْرِبُ (yadribü), “vurur”, zamme ile biter. لَمْ (lem), “-medi”, gelince bu hareke gider: لَمْ يَضْرِبْ (lem yadrib), “vurmadı”. Bu i'raba cezm, onu alan fiile de meczum denir. Yalnız fiil-i muzaride vardır. İsimlerde asla bulunmaz, fiillerde cerrin asla bulunmaması gibi.",
+    "Cezm bir kayıptır; neyin kaybedildiği fiilin sonuna bağlıdır: bir hareke, bir illet harfi veya bir nun. Kitaplar bunu iki şekilde sayar. Acurrumiyye'de iki alamet vardır, sükun ve hazf. Birgivi'de üç alamet vardır, hepsi de hazftir; ona göre lem yadrib'in sükunu “harekenin hazfi”dir.",
+    "Dört kelime tek fiili cezm eder: lem, lemma (“henüz -medi”), emir lamı (li-, “-sin”) ve nehy la'sı (“-me”). إِنْ (in, “eğer”) ve مَنْ (men, “kim”) gibi şart kelimeleri iki fiili cezm eder: إِنْ تَضْرِبْ أَضْرِبْ (in tadrib adrib), “vurursan vururum”. Bir emre cevap veren fiil de takdir edilen bir “eğer” ile meczumdur: زُرْنِي أُكْرِمْكَ (zürni ukrimke), “beni ziyaret et, sana ikram edeyim”.",
+    "Emir hakkında ekoller ayrılır. İdrib, “vur!”, Kufelilere göre meczumdur, Acurrumiyye de böyle der. Basralılara göre onun sükunu binadır."
+  ],
+  "recognise": [
+    "Fiilin önünde lem, lemma, li-, la veya bir şart kelimesi arayın.",
+    "La varsa ne yaptığını sorun. لَا تَكْتُبْ (la tektüb), “yazma”, ister ve cezm eder; لَا تَكْتُبُ (la tektübü), “yazmazsın”, yalnız bildirir ve fiili merfu bırakır.",
+    "Sona bakın: hareke yoktur, uzun bir seslinin yerinde kısa bir sesli vardır veya nun yoktur.",
+    "Bir şart kelimesinden sonra ikinci fiili, yani cevabı arayın. O da meczumdur."
+  ],
+  "kinds": [
+    {
+      "name": "Sükun",
+      "text": "Son harfi sahih olan fiilde: harekesi gider."
+    },
+    {
+      "name": "İllet harfinin hazfi",
+      "text": "Vav, ya veya elif ile biten fiilde: yağzu [vav ile], “gaza eder”, vavını kaybeder."
+    },
+    {
+      "name": "Nunun hazfi",
+      "text": "Ef'al-i hamsede: yadribune nununu kaybeder."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Aralarında bir harf fark vardır: lem geriye bakar ve cezm eder, len ileriye bakar ve nasb eder. لَمْ يَضْرِبْ (lem yadrib), “vurmadı” demektir; لَنْ يَضْرِبَ (len yadribe), “vurmayacak” demektir."
+    },
+    {
+      "text": "Kesre ile biten bir fiil mecrur değildir. أَسْلِمْ تَدْخُلِ الْجَنَّةَ (eslim tedhuli'l-cennete), “Müslüman ol, cennete girersin”, cümlesinde ikinci fiil bir emrin cevabı olarak meczumdur; kesre onu yalnız sonraki kelimeye bağlar."
+    }
+  ],
+  "examples": [
+    {
+      "text": "O doğurmadı ve doğurulmadı.",
+      "source": "İhlas 112/3",
+      "irab": [
+        {
+          "role": "nefy ve cezm harfi: geçmişi nefyeder"
+        },
+        {
+          "role": "fiil-i muzari, sükun ile meczum; faili müstetir hüve zamiridir"
+        },
+        {
+          "role": "vav atf harfi; yine lem"
+        },
+        {
+          "role": "meçhul fiil-i muzari, sükun ile meczum; naib-i faili müstetir hüve zamiridir"
+        }
+      ]
+    },
+    {
+      "text": "Ve Allah'tan başkasından korkmadı.",
+      "source": "Tevbe 9/18",
+      "irab": [
+        {
+          "role": "vav atf harfi; lem cezm eder"
+        },
+        {
+          "role": "fiil-i muzari, meczum, alameti yahşa'nın elifinin hazfi; faili müstetir hüve zamiridir"
+        },
+        {
+          "role": "istisna harfi; burada i'raba tesiri yoktur"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub"
+        }
+      ]
+    },
+    {
+      "text": "Bana ikram edersen sana ikram ederim.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "şart harfi: iki fiili cezm eder"
+        },
+        {
+          "role": "şart fiili, sükun ile meczum; ya zamiri mef'ulüdür, mahallen mansub"
+        },
+        {
+          "role": "cevabı, sükun ile meczum; kef zamiri mef'ulüdür, mahallen mansub"
+        }
+      ]
+    }
+  ]
+}

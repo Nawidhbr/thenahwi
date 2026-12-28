@@ -2,20 +2,113 @@
   "name": "De kale vorm (mujarrad)",
   "alsoKnownAs": [
     "mujarrad",
+    "al-mujarrad",
+    "kale vorm",
     "kaal werkwoord",
-    "thulathi mujarrad"
+    "vorm I Arabisch",
+    "grondvorm",
+    "basisvorm",
+    "stam I",
+    "thulathi mujarrad",
+    "ruba'i mujarrad",
+    "asli"
   ],
-  "definition": "Een werkwoord of naamwoord dat alleen uit zijn stamletters bestaat, zonder toegevoegde letter.",
+  "definition": "Een werkwoord of naamwoord dat alleen uit zijn stamletters bestaat: karuma, “hij was edel”, is kaal; akrama, “hij eerde”, heeft er een hamza bij.",
+  "facts": {
+    "english": "Vorm I, de grondvorm",
+    "opposite": "Al-mazid, de vermeerderde vorm"
+  },
   "body": [
-    "De meeste werkwoorden hebben drie stamletters (thulathi): نَصَرَ، ضَرَبَ، فَتَحَ. Een paar hebben er vier (ruba'i), zoals دَحْرَجَ (hij rolde). In de kale vorm heeft de madi van de derde persoon alleen deze letters.",
-    "Het kale drieletterige werkwoord komt in zes patronen (abwab), genoemd naar de klinker van de 'ayn in de madi en in de mudari': نَصَرَ يَنْصُرُ، ضَرَبَ يَضْرِبُ، فَتَحَ يَفْتَحُ، سَمِعَ يَسْمَعُ، كَرُمَ يَكْرُمُ، حَسِبَ يَحْسِبُ. Welk patroon een werkwoord heeft, leer je door het te horen, niet uit een regel."
+    "كَرُمَ (karuma), “hij was edel”, heeft drie letters, k, r en m, en alle drie horen bij de wortel. Er is niets toegevoegd, dus heet het werkwoord mujarrad, “kaal”. Zet er een hamza voor en je hebt أَكْرَمَ (akrama), “hij eerde”, dat niet meer kaal is. Elk werkwoord is het een of het ander. De Maqsud noemt het kale werkwoord asli, “oorspronkelijk”.",
+    "Men oordeelt naar de madi, in de vorm van “hij”. يَكْرُمُ (yakrumu), “hij is edel”, heeft een letter meer, maar die letter hoort bij de tijd en niet bij het patroon van het werkwoord.",
+    "Een kaal werkwoord heeft drie of vier stamletters, en nooit meer: نَصَرَ (nasara), “hij hielp”, دَحْرَجَ (dahraja), “hij rolde”. Een kaal naamwoord kan er vijf hebben: سَفَرْجَلٌ (safarjalun), “een kweepeer”. Waar een naamwoord of een werkwoord er minder dan drie heeft, is er een letter verloren gegaan, zoals in يَدٌ (yadun), “een hand”.",
+    "Het kale werkwoord met drie letters heeft een fatha op de eerste letter; wat verschilt, is de middelste klinker. Die klinker geeft samen met die in de mudari' de zes babs. Welke daarvan een werkwoord volgt, leer je door het te horen en uit het woordenboek. Hetzelfde geldt voor zijn masdar. Het vermeerderde werkwoord is hier makkelijker: het maakt zijn masdar volgens een regel."
+  ],
+  "recognise": [
+    "Ga terug naar de madi, “hij”: van يَعْلَمُ (ya'lamu), “hij weet”, naar عَلِمَ ('alima), “hij wist”.",
+    "Tel de letters. Drie: het werkwoord is kaal.",
+    "Vier: kijk of er een af kan. Haal de hamza van akrama en karuma blijft over, dus akrama is niet kaal. In dahraja zijn alle vier de letters van de wortel, dus dat is het wel.",
+    "Vijf of zes: het werkwoord is vermeerderd."
+  ],
+  "kinds": [
+    {
+      "name": "Het kale werkwoord met drie letters",
+      "text": "Drie patronen in de madi, naar de middelste klinker: fa'ala, fa'ila, fa'ula."
+    },
+    {
+      "name": "Het kale werkwoord met vier letters",
+      "text": "Maar één patroon, fa'lala."
+    },
+    {
+      "name": "Het kale naamwoord",
+      "text": "Drie, vier of vijf letters, op veel patronen: “paard”, “beek”, “kweepeer”."
+    }
   ],
   "examples": [
     {
-      "text": "nasara yansuru: a in de madi, u in de mudari'."
+      "text": "Hij hielp, hij helpt.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "wortel n-s-r, patroon fa'ala: drie letters, alle van de wortel, dus het werkwoord is kaal"
+        },
+        {
+          "role": "zijn mudari': de ya' hoort bij de tijd, en het werkwoord is nog steeds kaal"
+        }
+      ]
     },
     {
-      "text": "sami'a yasma'u: i in de madi, a in de mudari'."
+      "text": "Hij hoorde, hij hoort.",
+      "source": "de Mizan al-sarf",
+      "irab": [
+        {
+          "role": "wortel s-m-', patroon fa'ila; kaal"
+        },
+        {
+          "role": "zijn mudari', patroon yaf'alu"
+        }
+      ]
+    },
+    {
+      "text": "Zayd rolde de steen.",
+      "source": "de Bina' al-af'al",
+      "irab": [
+        {
+          "role": "wortel d-h-r-j, patroon fa'lala: vier letters, alle van de wortel, dus het werkwoord is kaal; madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "zijn maf'ul bihi, in nasb met de fatha"
+        }
+      ]
+    },
+    {
+      "text": "En zij zullen, na hun overwonnen zijn, overwinnen.",
+      "source": "al-Rum 30:3",
+      "irab": [
+        {
+          "role": "de waw verbindt; los voornaamwoord, de mubtada', op de plaats van de raf'"
+        },
+        {
+          "role": "partikel van de jarr en zijn naamwoord, in jarr met de kasra; het is mudaf"
+        },
+        {
+          "role": "mudaf ilayhi, in jarr met de kasra; een masdar van de wortel gh-l-b, zonder toegevoegde letter; -him is het voornaamwoord"
+        },
+        {
+          "role": "sa- voor de toekomst; mudari' in raf', met de nun als kenteken; de waw is zijn fa'il, en de zin is de khabar. In de madi is het ghalaba, een kaal werkwoord"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Het kale werkwoord heeft alleen zijn stamletters, het vermeerderde heeft er een, twee of drie meer. عَلِمَ ('alima), “hij wist”, is kaal. عَلَّمَ ('allama), “hij onderwees”, heeft een verdubbelde middelste letter, en تَعَلَّمَ (ta'allama), “hij leerde”, daarbij nog een ta'."
+    },
+    {
+      "text": "Kaal vraagt of er een letter is toegevoegd; gaaf vraagt wat de stamletters zijn. وَعَدَ (wa'ada), “hij beloofde”, is kaal maar niet gaaf, want het heeft een waw in zijn wortel. أَكْرَمَ (akrama) is gaaf maar niet kaal."
     }
   ]
 }

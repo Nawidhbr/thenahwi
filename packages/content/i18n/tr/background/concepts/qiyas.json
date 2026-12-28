@@ -2,17 +2,91 @@
   "name": "Kıyas",
   "alsoKnownAs": [
     "kıyas",
+    "kıyâs",
     "kıyasi",
-    "nahivde kıyas"
+    "nahivde kıyas",
+    "kıyasen",
+    "muttarid",
+    "hilaf-ı kıyas",
+    "gayr-i kıyasi",
+    "kıyas maa'l-farık",
+    "kıyas ne demek arapça"
   ],
-  "definition": "Bir kuralı işitilenden işitilmeyene, ikisi kuralın sebebinde ortak olduğu için taşımak: sema'dan sonra nahvin ikinci kaynağı.",
+  "definition": "Arapların sözünden çıkarılan bir kuralı, onlardan işitilmemiş kelimelere uygulamak; “kıyasen”: işitmeyle değil, kurala göre.",
+  "facts": {
+    "english": "Kurallı oluş; “kurala göre”",
+    "opposite": "Sema', işitmeyle bilinen"
+  },
   "body": [
-    "İbnü'l-Enbari'nin fıkıh kıyası örneğine göre ortaya koyduğu gibi nahivcilerin kıyasının dört rüknü vardır: asıl (asl), kendisine genişletilen durum (fer'), ortak sebep (illet) ve hüküm. Araplar faili merfu yaparken işitildiği için, Arapların hiç söylemediği sözlerdekiler de dahil her fail merfu yapılır.",
-    "Zübeydi'nin naklettiğine göre kıyası ilk genişleten İbn Ebu İshak'tı; Basralılar ona Kufelilerden daha sıkı bağlı kaldı: ona aykırı olana şaz dediler, onu te'vil ettiler veya şiirin ihtiyacına (zaruret) bağladılar. ‘Nahiv uyulan bir kıyastır’ (en-nahvu kıyasün yüttebe'u) sözü birçok kitapta nakledilir."
+    "Kıyas bir şeyi başka bir şeyle ölçmektir. Arapların أَخْرَجَ إِخْرَاجًا (ahrace ihracen), “çıkardı, bir çıkarma”, dediği ve bu sigadan fiil fiil böyle dediği işitildi. Nahivciler bunlardan bir kural çıkardı. Böyle bir fiille ilk kez karşılaştığınızda, onun söylenmiş olduğunu size kimse bildirmese de masdarını aynı şekilde yaparsınız. İbn Malik bunu, başka bir kural hakkında söylenmiş yarım beyitte verir: وَلْيُقَسْ مَا لَمْ يُقَلْ (ve'l-yukas ma lem yukal), “söylenmemiş olan da ona kıyas edilsin”.",
+    "Kitaplarda kelime çoğunlukla sonucun, yani kuralın kendisinin yerindedir. Kıyasen “kurala göre”, kıyasi “kurallı” demektir. İzhar ölçüyü verir: bir şey hakkında, cüz'ilerinin sınırı olmayan umumi bir kural söylenebiliyorsa o şey kıyasidir; “her fiil ref' yapar” gibi.",
+    "Kıyasın, İbnü'l-Enbari'nin fakihlerin örneğine göre ortaya koyduğu dört rüknü vardır: asıl, yeni durum (fer'), ortak illet ve hüküm. Üçüncüsüyle ayakta durur veya düşer. Ferra الضَّارِبُ زَيْدٍ (ed-daribü Zeydin), “Zeyd'i döven”, sözüne cevaz verdi; Cami'nin tahminine göre belki الضَّارِبُ الرَّجُلِ (ed-daribü'r-raculi), “adamı döven”, dendiği için. Ama buna, iki kelimesi de elif-lamlı olduğu için cevaz verilir. Zeyd'de elif-lam yoktur, bu yüzden kıyas tam önemli olan noktada düşer.",
+    "Onu iki şey sınırlar. İşitilen kuraldan önce gelir: خُذْ (huz), “al!”, kuralı bozar, ama yine de doğrudur. Üstatlar kuralın ne olduğunda da ayrılabilir; öyle ki bir şekil Sibeveyh'e göre şaz, Ahfeş'e göre kıyasidir."
+  ],
+  "recognise": [
+    "Kıyasen, kıyasi, muttarid (“istisnasız”): burada bir kural vardır. Şartını öğrenin, sonra kendi örneklerinizi yapın.",
+    "Ala gayri'l-kıyas, ala hilafi'l-kıyas, “kıyası … olurdu”: şekil düzgün Arapçadır, ama kurala aykırıdır. Onu öğrenin, örnek almayın.",
+    "“Sibeveyh'in kıyası”, “Mazini'nin kıyası”: o alimin kendi esaslarından çıkan sonuç. Adı kuralın yanında tutun.",
+    "Birinin kıyasla delil getirdiği yerde Cami'nin sorduğunu sorun: iki durum kuralın sebebinde ortak mıdır?"
+  ],
+  "kinds": [
+    {
+      "name": "Kurala göre",
+      "text": "Şekil, çeşidinin vezninden çıkar. Onu kendiniz yapabilirsiniz."
+    },
+    {
+      "name": "Kurala aykırı",
+      "text": "Araplar onu kuralın istediğinden başka türlü söyledi; burada, bu kelimeler çok kullanıldığı için."
+    },
+    {
+      "name": "Yanlış kıyas",
+      "text": "“Farka rağmen kıyas” (kıyas maa'l-farık): iki durum, kuralın dayandığı noktada birbirine benzemez."
+    }
   ],
   "examples": [
     {
-      "text": "Her fail merfudur: Arapların sözünde işitilen ve kıyasla her faile genişletilen bir kural."
+      "text": "Her fail merfudur. Kural işitilenden çıkarılmıştır ve kıyasla her fail için, hiçbir Arabın söylemediği cümlelerde bile geçerlidir.",
+      "irab": [
+        {
+          "role": "mübteda, zamme ile merfu; muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        },
+        {
+          "role": "haber, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "“Sülasiden semaidir, başkasından kıyasidir.” Bu, masdar hakkında söylenmiştir. Öyleyse darabe'nin masdarına sözlükten bakın, ekrame'ninkini kendiniz yapın.",
+      "source": "Kafiye"
+    },
+    {
+      "text": "Sen yürümekten başka bir şey yapmıyorsun. Fiil kurala göre (kıyasen) hazfedilmiştir.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "nefy ma'sı; burada hiçbir şeyde amel etmez"
+        },
+        {
+          "role": "mübteda, mahallen merfu zamir"
+        },
+        {
+          "role": "hasr harfi: “…den başka değil”"
+        },
+        {
+          "role": "mef'ul-i mutlak, fetha ile mansub; hazfi vacip bir fiilin: tesiru, “yürüyorsun”, ki haber odur"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Kıyas size bir kural, sema' bir liste verir. سَقْيًا (sakyen), “Allah sana su versin!”, böyle işitildiği için fiilsiz durur ve ona benzer başkalarını yapamazsınız. مَا أَنْتَ إِلَّا سَيْرًا (ma ente illa seyran), “sen yürümekten başka bir şey yapmıyorsun”, ise kurala göre fiilsizdir: yürümenin yerine istediğiniz işi koyun."
+    },
+    {
+      "text": "İllet sebeptir, kıyas onunla attığınız adımdır. Bir kelimenin fail olduğu için merfu olması bir illettir. Hiç karşılaşmadığınız bir failin de bu yüzden merfu olması kıyastır."
     }
   ]
 }

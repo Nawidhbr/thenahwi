@@ -3,20 +3,104 @@
   "alsoKnownAs": [
     "maf'ul mutlaq",
     "maful mutlaq",
+    "mafʿūl muṭlaq",
+    "mafoel moetlaq",
     "absoluut voorwerp",
-    "al-masdar"
+    "absoluut object",
+    "inwendig voorwerp",
+    "cognaat object",
+    "masdar in nasb"
   ],
-  "definition": "De masdar in nasb na zijn eigen werkwoord, om het te bevestigen, of om de soort aan te geven of hoe vaak het gedaan werd.",
+  "definition": "Een masdar in nasb die de handeling van zijn werkwoord herhaalt, voor de nadruk, de soort of het aantal: darabtu darban, “ik sloeg echt”.",
+  "facts": {
+    "english": "Inwendig voorwerp (“een strijd strijden”)",
+    "state": "Nasb, altijd",
+    "asks": "Welke handeling? Van welke soort? Hoe vaak?"
+  },
   "body": [
-    "De Ajurrumiyya behandelt hem onder “de masdar”: het mansub naamwoord dat als derde komt in de vervoeging van het werkwoord (daraba yadribu darban). Hij is “in de bewoording” (lafzi) als zijn letters die van het werkwoord zijn (qataltuhu qatlan), en “in de betekenis” (ma'nawi) als alleen zijn betekenis dat is (jalastu qu'udan, “ik zat een zitten”).",
-    "Hij is geen voorwerp van de handeling, maar de handeling zelf, opnieuw genoemd: daarom “absoluut”, niet gebonden door een partikel van de jarr."
+    "ضَرَبْتُ ضَرْبًا (darabtu darban) is woord voor woord “ik sloeg een slaan”, dat wil zeggen “ik sloeg echt”. Darban is de masdar, het naamwoord dat de handeling van het werkwoord noemt. Het zegt niet wie ik sloeg, maar wat ik deed. De Ajurrumiyya noemt het gewoon “de masdar”, het naamwoord dat als derde komt wanneer men een werkwoord opzegt: daraba, yadribu, darban.",
+    "De naam zegt wat het onderscheidt. De vier andere voorwerpen dragen een partikel in hun naam: gedaan “aan hem” (bihi), “erin” (fihi), “ervoor” (lahu), “ermee” (ma'ahu). Dit heeft er geen. Het is mutlaq, “zonder band”, omdat het de handeling zelf is.",
+    "Het moet een masdar in nasb zijn, en wat hem regeert moet dezelfde betekenis hebben: een werkwoord, maar ook een deelwoord of een andere masdar. De letters mogen verschillen: جَلَسْتُ قُعُودًا (jalastu qu'udan), “ik ging zitten”, heeft twee wortels met één betekenis. In كَرِهْتُ قِيَامِي (karihtu qiyami), “ik had een hekel aan mijn staan”, betekent het werkwoord niet “staan”, dus is qiyami een lijdend voorwerp.",
+    "Zijn werkwoord mag weggelaten worden. Zo worden شُكْرًا (shukran), “bedankt”, en أَيْضًا (aydan), “ook”, uitgelegd: “ik bedank je een bedanken”, “het keerde terug een terugkeren”."
+  ],
+  "recognise": [
+    "Zoek een masdar in nasb naast een werkwoord, meestal met dezelfde stamletters.",
+    "Vraag of hij dezelfde handeling noemt als het werkwoord. Noemt hij een andere handeling, dan is hij de reden of een voorwerp.",
+    "Kijk wat hij toevoegt. Alleen geeft hij het werkwoord nadruk. Met een bijvoeglijk naamwoord of een mudaf ilayhi noemt hij de soort. Op het patroon fa'la, of in het tweevoud, telt hij.",
+    "Een getal, een woord zoals kull, “al”, of het werktuig kan op zijn plaats staan."
+  ],
+  "kinds": [
+    {
+      "name": "Voor de nadruk",
+      "text": "Hij zegt niet meer dan het werkwoord en maakt het krachtiger. Hij is altijd enkelvoud."
+    },
+    {
+      "name": "Voor de soort",
+      "text": "Hij zegt hoe de handeling gedaan werd: “ik zat zoals de emir zit”."
+    },
+    {
+      "name": "Voor het aantal",
+      "text": "Hij zegt hoeveel keer, en mag tweevoud of meervoud zijn: “ik gaf twee slagen”."
+    },
+    {
+      "name": "Een woord op zijn plaats",
+      "text": "Hier heeft een getal de nasb van de masdar overgenomen: “geselt hen met tachtig slagen” (al-Nur 24:4)."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Beide zijn masdars in nasb. Het absolute voorwerp herhaalt de handeling: ضَرَبْتُهُ ضَرْبًا (darabtuhu darban), “ik sloeg hem echt”. De maf'ul lahu geeft de reden ervan: ضَرَبْتُهُ تَأْدِيبًا (darabtuhu ta'diban), “ik sloeg hem om hem op te voeden”."
+    },
+    {
+      "text": "Het lijdend voorwerp is waar de handeling op valt, iets anders dan de handeling. Het absolute voorwerp is de handeling. In “God sprak werkelijk tot Mozes” (al-Nisa' 4:164) staan beide naast elkaar: Mozes is degene tot wie gesproken wordt, takliman het spreken."
+    }
   ],
   "examples": [
     {
-      "text": "Ik doodde hem werkelijk: een absoluut voorwerp “in de bewoording”."
+      "text": "Ik doodde hem echt: de masdar heeft de letters van zijn werkwoord, en het boek noemt hem “naar de woorden” (lafzi).",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "madi, mabni op de sukun; de ta' is zijn fa'il, de ha' zijn maf'ul bihi"
+        },
+        {
+          "role": "maf'ul mutlaq, in nasb met de fatha, voor de nadruk"
+        }
+      ]
     },
     {
-      "text": "Ik ging zitten: “in de betekenis” (de Ajurrumiyya)."
+      "text": "Ik ging zitten: de masdar heeft alleen de betekenis van zijn werkwoord, en heet ma'nawi, “naar de betekenis”.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "madi, mabni op de sukun; de ta' is zijn fa'il"
+        },
+        {
+          "role": "maf'ul mutlaq, in nasb met de fatha; het is de masdar van qa'ada, dat ook “zitten” betekent"
+        }
+      ]
+    },
+    {
+      "text": "En God sprak werkelijk tot Mozes.",
+      "source": "al-Nisa' 4:164",
+      "irab": [
+        {
+          "role": "de waw verbindt; madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "maf'ul bihi, in nasb met een fatha die op de alif niet te horen is"
+        },
+        {
+          "role": "maf'ul mutlaq, in nasb met de fatha, voor de nadruk"
+        }
+      ]
+    },
+    {
+      "text": "Neig dus niet geheel en al: kulla staat op de plaats van de masdar.",
+      "source": "al-Nisa' 4:129"
     }
   ]
 }

@@ -6,18 +6,77 @@
     "faidah",
     "tatimmah",
     "takmilah",
-    "khatimah"
+    "khatimah",
+    "fashal",
+    "i'lam",
+    "istilah kitab kuning",
+    "tanbihan 'ala",
+    "fawa'id"
   ],
-  "definition": "Judul-judul kecil yang di bawahnya sebuah syarah menambahkan apa yang tidak ada dalam matannya: peringatan (tanbih), faedah (fa'idah), pelengkap (tatimmah), penutup (khatimah).",
+  "definition": "Judul-judul yang di bawahnya kitab syarah menambah matannya: tanbih, yang perlu diperhatikan; fa'idah, yang berguna; tatimmah, yang tertinggal.",
+  "facts": {
+    "english": "“Catatan”, “faedah”, “pelengkap”"
+  },
   "body": [
-    "Tanbih menarik perhatian kepada suatu masalah yang mungkin terlewat atau keliru dipahami pembaca; fa'idah menambahkan sesuatu yang berguna di samping masalah itu; tatimmah atau takmilah melengkapi sebuah bab dengan apa yang ditinggalkan matan; khatimah menutup sebuah kitab atau satu bagian. Kitab-kitab al-Suyuti dan hasyiyah-hasyiyah al-Azhar memakainya dengan leluasa, dan dalam Syarh Ibnu 'Aqil sebuah “tanbih” sering menyelesaikan masalah susunan kata-kata Alfiyah."
+    "Kitab syarah mengikuti matannya kata demi kata. Apa yang tidak cocok ke dalamnya mendapat judul kecilnya sendiri, salah satu dari yang di bawah ini. Kitab-kitab al-Suyuti dan hasyiyah-hasyiyah al-Azhar memakainya dengan leluasa.",
+    "Anda menemukan kata-kata yang sama di dalam suatu ucapan. تَنْبِيهًا عَلَى (tanbihan 'ala), “untuk menarik perhatian kepada”, adalah salah satu cara al-Jami menjelaskan pilihan kata. Al-Kafiyah mengatakan bahwa Sibawaih berbeda pendapat dengan al-Akhfasy, padahal al-Akhfasy adalah muridnya. Bukan demikian orang berbicara tentang seorang guru. Al-Jami menjawab: pendapat sang murid di sini lebih jelas, maka penulis menjadikannya pokok, dan mengungkapkannya dengan cara ini “untuk menarik perhatian kepadanya”. Jadi sebuah tanbih bisa tersembunyi di dalam susunan kata, dan kitab syarah mengeluarkannya.",
+    "Dua istilah nahwu berbunyi sama. Harf tanbih adalah huruf yang menarik perhatian, seperti ha pada هَذَا (hadza), “ini”: ia ada, kata Hidayatun Nahwi, agar pendengar tidak melewatkan apa pun dari yang dikatakan. Dan fa'idah suatu jumlah adalah makna yang diberikannya: untuk menjadi kalam ia membutuhkan fa'idah tammah, yang sempurna, yang sesudahnya pendengar tidak dibiarkan menunggu.",
+    "Kitab-kitab pegangan lebih sederhana. Hidayatun Nahwi dibagi menjadi bagian-bagian, masing-masing dibuka dengan fashl. Ia menandai apa yang harus Anda pegang dengan وَاعْلَمْ أَنَّ (wa'lam anna), “dan ketahuilah bahwa”."
+  ],
+  "recognise": [
+    "Pada tanbih, pelankanlah: sebuah kesalahan sedang dicegah. Tulislah ia di samping kaidahnya.",
+    "Pada fa'idah, ambillah ia sebagai tambahan. Kaidahnya berdiri tanpanya.",
+    "Pada tatimmah, bandingkanlah dengan matannya: apa yang ditinggalkannya?",
+    "Pada “dan ketahuilah bahwa”, hafalkanlah ucapan itu sebagaimana adanya."
+  ],
+  "kinds": [
+    {
+      "name": "Tanbih",
+      "text": "“Menarik perhatian”: sesuatu yang mungkin Anda lewatkan atau keliru memahaminya."
+    },
+    {
+      "name": "Fa'idah",
+      "text": "“Faedah”: sesuatu yang berguna di samping masalahnya. Dalam bentuk jamak ia menjadi judul: al-Jami menamakan syarahnya al-Fawa'id adh-Dhiya'iyyah, untuk putranya Dhiya'uddin."
+    },
+    {
+      "name": "Tatimmah",
+      "text": "“Pelengkap”: apa yang ditinggalkan matan dari suatu bab. Disebut juga takmilah."
+    },
+    {
+      "name": "Khatimah",
+      "text": "“Penutup” sebuah kitab atau satu bagian. Ia tidak harus pendek: dalam Hidayatun Nahwi khatimah bab pertama memuat semua tawabi'."
+    },
+    {
+      "name": "Fashl",
+      "text": "“Fashal”: pemisah biasa di antara dua masalah."
+    }
   ],
   "examples": [
     {
-      "text": "Peringatan."
+      "text": "“Ia memberikan dua contoh hanya untuk menarik perhatian kepada ini: isim yang berada di tempat khabar bisa nakirah atau ma'rifah.” Apabila matan yang ringkas memberikan dua contoh, tanyakan untuk apa yang kedua.",
+      "source": "Syarh Jami"
     },
     {
-      "text": "Faedah."
+      "text": "“Dan ketahuilah bahwa nun mutsanna selalu berkasrah, dan nun jamak salim selalu berfathah.” Salah satu ucapan yang perlu dihafal.",
+      "source": "Hidayatun Nahwi"
+    },
+    {
+      "text": "Lihatlah, sungguh Zaid berdiri. Inilah tanbih sebagai istilah nahwu.",
+      "source": "Syarh Jami",
+      "irab": [
+        {
+          "role": "huruf yang menarik perhatian (harf tanbih); ia tidak beramal pada apa pun"
+        },
+        {
+          "role": "huruf yang menashabkan isimnya dan merafa'kan khabarnya"
+        },
+        {
+          "role": "isim inna, manshub dengan fathah"
+        },
+        {
+          "role": "khabarnya, marfu' dengan dhammah"
+        }
+      ]
     }
   ]
 }

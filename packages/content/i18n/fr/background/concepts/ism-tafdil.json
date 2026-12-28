@@ -2,20 +2,109 @@
   "name": "L'élatif (ism al-tafdîl)",
   "transliteration": "ism al-tafdîl",
   "alsoKnownAs": [
+    "ism tafdil",
     "ism al-tafdil",
     "ism al-tafdîl",
-    "af'al",
+    "af'al al-tafdil",
     "élatif",
-    "comparatif",
-    "superlatif"
+    "comparatif en arabe",
+    "superlatif en arabe",
+    "comparatif et superlatif arabe",
+    "nom de préférence",
+    "af'al"
   ],
-  "definition": "Un nom sur le schème af'al qui dit qu'une chose possède une qualité plus qu'une autre : akbar, « plus grand ».",
+  "definition": "Un nom sur le schème af'al qui dit qu'une chose a une qualité plus qu'une autre : akbar, « plus grand, le plus grand ».",
+  "facts": {
+    "english": "Comparatif et superlatif (élatif)",
+    "asks": "Qui l'est plus, qui l'est le plus ?",
+    "state": "Diptote : pas de tanwîn, jarr par la fatha"
+  },
   "body": [
-    "Il se forme à partir d'un verbe trilitère qui admet la comparaison, sur af'al au masculin et fu'lâ au féminin. Il s'emploie de trois façons : suivi de min (akbaru min…), avec l'article (al-akbaru), ou en idâfa (akbaru al-qawmi). Quand un verbe n'admet pas le schème, les livres placent ashaddu ou akthar devant le masdar. L'Alfiyya et Qatr al-nadâ exposent quand il s'accorde avec son nom et quand il ne s'accorde pas."
+    "Dans زَيْدٌ أَفْضَلُ مِنْ عَمْرٍو (Zaydun afdalu min 'Amrin), « Zayd est meilleur que 'Amr », deux personnes partagent une qualité et l'une en a davantage. Le mot qui le dit, afdalu, est l'ism al-tafdîl. L'arabe emploie le même mot pour « meilleur » et pour « le meilleur ». Le masculin est sur af'al, le féminin sur fu'lâ : أَكْبَرُ (akbaru), الْكُبْرَى (al-kubrâ).",
+    "Il ne se forme que d'un verbe nu de trois lettres dont la qualité admet le plus et le moins, et non d'une couleur ni d'un défaut, puisque là af'al est déjà le simple adjectif : ahmar, c'est « rouge », non « plus rouge ». Pour de tels verbes, on prend « plus fort » ou « plus nombreux » et l'on met après lui le masdar comme tamyîz : هُوَ أَشَدُّ حُمْرَةً مِنْهُ (huwa ashaddu humratan minhu), « il est plus rouge que lui ». Trois mots ont perdu leur hamza par l'usage fréquent : khayr, « meilleur », sharr, « pire », et, en poésie, habb, « plus cher ».",
+    "Il s'emploie de l'une de trois façons, jamais de deux à la fois : avec min, avec al-, ou dans une idâfa. La façon décide s'il change avec le nom qu'il décrit. Si celui qui est surpassé est connu, min peut être omis : اللَّهُ أَكْبَرُ (Allâhu akbaru), « Dieu est plus grand », que tout.",
+    "Sa rection a peu de force. Son agent est un pronom caché en lui, et il ne met jamais de complément d'objet au nasb. Une phrase célèbre, sur le khôl dans l'œil de Zayd, est l'exception où il met un nom au raf'."
+  ],
+  "recognise": [
+    "Un mot sur af'al sans tanwîn, ou sur fu'lâ au féminin.",
+    "Cherchez min après lui, al- devant lui, ou un nom au jarr auquel il est joint.",
+    "Demandez s'il compare. Akrama, avec une fatha à la fin, est un verbe, « il a honoré » ; ahmar est une couleur. Aucun des deux ne compare.",
+    "Vérifiez ensuite l'accord : avec min, il doit être au masculin singulier."
+  ],
+  "kinds": [
+    {
+      "name": "Avec min : « que »",
+      "text": "Toujours au masculin singulier, quel que soit celui que l'on décrit : deux Zayd, ou Hind."
+    },
+    {
+      "name": "Avec al-",
+      "text": "Il s'accorde comme toute épithète et ne prend pas min : « Hind est la meilleure »."
+    },
+    {
+      "name": "Joint à un nom défini",
+      "text": "Le meilleur d'un groupe connu. Il peut rester tel quel ou s'accorder."
+    },
+    {
+      "name": "Joint à un nom indéfini",
+      "text": "Il reste au masculin singulier ; c'est le nom après lui qui montre le nombre : afdalu rajulin, « le meilleur homme », afdalu rajulayni, « les deux meilleurs hommes »."
+    }
+  ],
+  "compare": [
+    {
+      "text": "أَحْمَرُ (ahmaru), « rouge », et أَفْضَلُ (afdalu), « meilleur », ont un seul schème. Le premier donne une qualité à une seule chose, et son féminin est fa'lâ' ; le second regarde deux côtés, et son féminin est fu'lâ."
+    },
+    {
+      "text": "Une forme intensive comme nassâr, « qui aide beaucoup », dit « beaucoup ». L'ism al-tafdîl ansar, « qui aide davantage », dit « plus qu'un autre »."
+    }
   ],
   "examples": [
     {
-      "text": "akbaru, « plus grand », de k-b-r."
+      "text": "Plus grand, le plus grand.",
+      "irab": [
+        {
+          "role": "racine k-b-r, schème af'al : une hamza devant la racine, pas de tanwîn ; son féminin est kubrâ"
+        }
+      ]
+    },
+    {
+      "text": "Zayd est meilleur que 'Amr.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "ism al-tafdîl : le prédicat (khabar), au raf' par la damma, sans tanwîn ; son agent est caché : « il »"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par la kasra : celui qui est surpassé"
+        }
+      ]
+    },
+    {
+      "text": "Joseph et son frère sont plus chers à notre père que nous : au singulier, bien que ce soit dit de deux.",
+      "source": "Yûsuf 12:8",
+      "irab": [
+        {
+          "role": "le lâm du début ; sujet (mubtada'), au raf' par la damma, un diptote"
+        },
+        {
+          "role": "coordonné à Yûsuf, au raf' par le wâw ; mudâf au pronom"
+        },
+        {
+          "role": "ism al-tafdîl : le prédicat (khabar), au raf' par la damma"
+        },
+        {
+          "role": "particule du jarr et son nom, au jarr par le yâ', comme l'un des cinq noms ; mudâf au pronom nâ"
+        },
+        {
+          "role": "min et son pronom : ceux qui sont surpassés"
+        }
+      ]
+    },
+    {
+      "text": "À Dieu appartiennent les plus beaux noms : avec al-, il s'accorde, ici au féminin.",
+      "source": "al-A'râf 7:180"
     }
   ]
 }

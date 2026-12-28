@@ -3,22 +3,97 @@
   "alsoKnownAs": [
     "kalima",
     "kalimah",
-    "woord"
+    "kalimat",
+    "al-kalima",
+    "woord Arabisch",
+    "woordsoorten Arabisch",
+    "ism fi'l harf",
+    "kalim",
+    "aqsam al-kalima"
   ],
-  "definition": "Een enkele uiting, vastgelegd voor één betekenis. Elk woord is een naamwoord, een werkwoord of een partikel.",
+  "definition": "Eén uiting met één betekenis, zoals rajul, “een man”. Elk Arabisch woord is een van drie soorten: een naamwoord, een werkwoord of een partikel.",
+  "facts": {
+    "english": "Woord",
+    "asks": "Naamwoord, werkwoord of partikel?",
+    "plural": "كَلِمَاتٌ، كَلِمٌ (kalimat, kalim)",
+    "opposite": "kalam, een volledige uitspraak"
+  },
   "body": [
-    "Een kalima is één woord met één betekenis, zoals رَجُلٌ (een man) of ذَهَبَ (hij ging). De grammatici delen elk woord in drie soorten in, en niets valt erbuiten: het naamwoord (ism), het werkwoord (fi'l) en het partikel (harf).",
-    "Een woord op zichzelf zegt nog niets volledigs. Als woorden zo verbonden worden dat de luisteraar een volledige betekenis heeft, is het resultaat kalam."
+    "رَجُلٌ (rajulun), “een man”, ضَرَبَ (daraba), “hij sloeg”, en فِي (fi), “in”, zijn elk een kalima. De boeken definiëren haar als een uiting die voor één betekenis is vastgelegd. Een uiting is een klank die uit letters bestaat, dus een gebaar is geen woord. Vastgelegd wil zeggen dat de Arabieren haar een betekenis gaven: dayz, dat is Zayd achterstevoren gelezen, heeft er nooit een gekregen. En het is één betekenis: غُلَامُ زَيْدٍ (ghulamu Zaydin), “de knecht van Zayd”, is twee woorden voor twee betekenissen.",
+    "Er zijn drie soorten woord en geen vierde. De Kafiya bewijst dat met twee vragen. Geeft het woord uit zichzelf een betekenis? Zo niet, dan is het een partikel. Zo ja, komt er bij die betekenis een tijd, verleden, heden of toekomst? Zo ja, dan is het een werkwoord; zo niet, een naamwoord. Elke vraag wordt met ja of nee beantwoord, dus er valt niets buiten.",
+    "Hier begint alle ontleding. Als een zin veel woorden heeft, zegt de Nahw-i Mir, onderscheid dan eerst het naamwoord, het werkwoord en het partikel. Vraag daarna of elk zijn uitgang kan veranderen, en wat wat regeert.",
+    "Een kalima hoeft niet los geschreven te worden. De -tu van قُمْتُ (qumtu), “ik stond op”, is een woord, een naamwoord van één letter, want het opstaan wordt erover gezegd. En een woord alleen vertelt nog niemand iets. Verbonden met een ander, zodat de betekenis volledig is, wordt het deel van de kalam."
+  ],
+  "recognise": [
+    "Neem één stuk dat één eigen betekenis heeft. De z van Zayd heeft er geen: dat is een letter en geen woord.",
+    "Probeer de kentekens van het naamwoord: al-, tanwin, een partikel van de jarr ervoor. Eén is genoeg.",
+    "Probeer de kentekens van het werkwoord: qad, sa-, sawfa of lam ervoor, de ta' met sukun of de -tu van “ik” aan het eind.",
+    "Als van geen van beide een kenteken past, is het een partikel."
+  ],
+  "kinds": [
+    {
+      "name": "Het naamwoord",
+      "text": "Het heeft uit zichzelf een betekenis, en er komt geen tijd bij: “een man”."
+    },
+    {
+      "name": "Het werkwoord",
+      "text": "Het heeft uit zichzelf een betekenis, samen met een tijd: “hij sloeg”."
+    },
+    {
+      "name": "Het partikel",
+      "text": "Zijn betekenis blijkt alleen in een ander woord: “vanuit Basra”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Een kalima is één woord, de kalam een volledige uitspraak. زَيْدٌ (Zaydun) alleen laat de luisteraar wachten; زَيْدٌ قَائِمٌ (Zaydun qa'imun), “Zayd staat”, niet. Toch wordt kalima soms van een hele uitspraak gezegd: kalimat al-tawhid, “het woord van Gods eenheid”, is de zin “er is geen god dan God”."
+    }
   ],
   "examples": [
     {
-      "text": "rajulun, een man: een naamwoord."
+      "text": "Een man: een naamwoord. Het neemt tanwin aan."
     },
     {
-      "text": "dhahaba, hij ging: een werkwoord."
+      "text": "Hij ging: een werkwoord. Een handeling, en het verleden."
     },
     {
-      "text": "fi, in: een partikel."
+      "text": "In: een partikel. In wat? Het wacht op een naamwoord."
+    },
+    {
+      "text": "De gelovigen zijn geslaagd: alle drie de soorten in drie woorden.",
+      "source": "al-Mu'minun 23:1",
+      "irab": [
+        {
+          "role": "partikel: het neemt geen kenteken van het naamwoord of het werkwoord aan, en bevestigt het werkwoord"
+        },
+        {
+          "role": "werkwoord: qad staat ervoor; een madi, mabni op de fatha"
+        },
+        {
+          "role": "naamwoord: het heeft al-; zijn fa'il, in raf' met de waw"
+        }
+      ]
+    },
+    {
+      "text": "Ik reisde van Basra naar Kufa.",
+      "source": "de Hidaya",
+      "irab": [
+        {
+          "role": "twee woorden: een madi, en het voornaamwoord -tu, een naamwoord, zijn fa'il op de plaats van de raf'"
+        },
+        {
+          "role": "partikel van de jarr; het geeft aan waar de reis begint"
+        },
+        {
+          "role": "naamwoord, in jarr met de kasra"
+        },
+        {
+          "role": "partikel van de jarr; het geeft aan waar ze eindigt"
+        },
+        {
+          "role": "naamwoord, in jarr met de kasra"
+        }
+      ]
     }
   ]
 }

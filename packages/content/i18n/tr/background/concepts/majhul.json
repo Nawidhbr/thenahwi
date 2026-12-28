@@ -2,20 +2,114 @@
   "name": "Meçhul fiil",
   "alsoKnownAs": [
     "meçhul",
-    "mebni li'l-meçhul",
+    "meçhul fiil",
     "fiil-i meçhul",
-    "mebni li'l-mef'ul"
+    "mebni li'l-meçhul",
+    "mebni li'l-mef'ul",
+    "edilgen fiil",
+    "edilgen çatı",
+    "Arapçada edilgen",
+    "malum meçhul"
   ],
-  "definition": "Faili zikredilmeyen, mef'ulü için kurulan fiil: mazide birinci harf zammeli ve sondan önceki harf kesreli (nusıra), muzaride muzaraat harfi zammeli ve sondan önceki harf fethalı (yunsaru).",
+  "definition": "Faili söylenmeyen fiil: nasara, “yardım etti”den nusıra, “yardım edildi”. Harekeleri değişir, mef'ul failin yerine geçer.",
+  "facts": {
+    "english": "Edilgen çatı (edilgen fiil)",
+    "state": "Hakkında söylendiği isim merfudur",
+    "opposite": "Ma'lum fiil"
+  },
   "body": [
-    "Kitaplar ona ‘meçhul için kurulan’ (el-mebni li'l-meçhul) veya ‘mef'ul için kurulan’ (li'l-mef'ul) fiil der, failin yerini alan isme de naib-i fail. Şekilleri ma'lumdan harekeler değiştirilerek yapılır ve her bab aynı kalıbı verir; tasrif cetvellerinin aracı da onları ma'lum fiilden yapar."
+    "ضُرِبَ زَيْدٌ (duribe Zeydün), “Zeyd dövüldü” sözünde döveni kimse söylemez. Fail bırakılmıştır. Zeyd mef'uldü; şimdi failin yerinde durur ve failin ref'ini alır. Fiil bu değişikliği harekelerinde gösterir. Faili söylenmediği için ona meçhul, “bilinmeyen” denir. Kitaplar “faili söylenmeyen fiil” ve “mef'ul için kurulan” da der.",
+    "Kural kısadır. Mazide birinci harf zamme, sondan önceki harf kesre alır: نُصِرَ (nusıra), “yardım edildi”, أُكْرِمَ (ukrime), “ikram edildi”. Muzaride birinci harf zamme, sondan önceki harf fetha alır: يُنْصَرُ (yunsaru), “yardım edilir”. Ma'lumun harekeleri bir fark yapmaz ve ekler kalır: نُصِرْتُ (nusırtü), “bana yardım edildi”.",
+    "Zaid bir te ile veya vasl hemzesiyle başlayan fiiller, karışma korkusuyla bir zamme daha ister. O olmasa تُعُلِّمَ (tu'ullime), “öğrenildi”, vakfta تُعَلِّمُ (tu'allimü), “öğretirsin” gibi duyulurdu.",
+    "Kural olarak yalnız mef'ul alan bir fiilin meçhulü vardır, çünkü failin yerini bir şey almalıdır. Bir cer harfi ile mecruru da bunu yapabilir: مُرَّ بِزَيْدٍ (mürra bi-Zeydin), “Zeyd'e uğranıldı”. Fail, onu herkes bildiği için, kimse bilmediği için veya söylenmek istenmediği için bırakılabilir. “İnsan zayıf yaratıldı” (Nisa 4/28): Yaratan bilinir."
+  ],
+  "recognise": [
+    "Birinci harfi dinleyin. Mazi bir fiilin başındaki zamme alamettir: duribe, ukrime.",
+    "Muzaride zamme yetmez, çünkü يُكْرِمُ (yukrimü), “ikram eder” ma'lumdur. Sondan önceki harfe bakın: fetha ile يُكْرَمُ (yukramü), “ikram edilir”dir.",
+    "Ondan sonraki merfu isme bakın. İşin kendisine yapıldığı odur.",
+    "Harekesiz bir metinde iki okuyuş da mümkün olabilir. İşi kimin yapmış olabileceğini ve mef'ulün orada olup olmadığını sorun."
+  ],
+  "kinds": [
+    {
+      "name": "Mazi",
+      "text": "Birinci harfte zamme, sondan önce kesre. Mücerred fiilde daima fu'ile."
+    },
+    {
+      "name": "Muzari",
+      "text": "Muzaraat harfinde zamme, son harften önce fetha. Mücerred fiilde daima yuf'alü."
+    },
+    {
+      "name": "Vasl hemzesiyle",
+      "text": "Üçüncü harf de zamme alır: “çıkarıldı”."
+    },
+    {
+      "name": "Önünde zaid bir te ile",
+      "text": "İkinci harf de zamme alır: “öğrenildi”."
+    },
+    {
+      "name": "Orta harfi illetli olan",
+      "text": "Mazi kesre alır, “denildi”. Muzaride illet harfi elif olur, yukalü."
+    }
   ],
   "examples": [
     {
-      "text": "nusıra, yunsaru: nasara'nın meçhulü."
+      "text": "Zeyd'e yardım edildi.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "kökü n-s-r, vezni fu'ile; fiil-i mazi, meçhul, fetha üzere mebni"
+        },
+        {
+          "role": "naib-i faildir, zamme ile merfu"
+        }
+      ]
     },
     {
-      "text": "duribe, yudrabü: darabe'nin meçhulü."
+      "text": "Zeyd dövülür.",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "kökü d-r-b, vezni yuf'alü; fiil-i muzari, meçhul, zamme ile merfu"
+        },
+        {
+          "role": "naib-i faildir, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "Mektup yazıldı.",
+      "source": "Elfiyye",
+      "irab": [
+        {
+          "role": "kökü k-t-b, vezni fu'ile; fiil-i mazi, meçhul; te müennesliği gösterir, kesresi onu yalnız sonraki kelimeye bağlar"
+        },
+        {
+          "role": "naib-i faildir, zamme ile merfu"
+        }
+      ]
+    },
+    {
+      "text": "İnsan zayıf olarak yaratıldı.",
+      "source": "Nisa 4/28",
+      "irab": [
+        {
+          "role": "vav atf harfi; fiil-i mazi, meçhul, fetha üzere mebni"
+        },
+        {
+          "role": "naib-i faildir, zamme ile merfu"
+        },
+        {
+          "role": "haldir, fetha ile mansub: yaratıldığı durum"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "كَسَرْتُهُ فَانْكَسَرَ (kesertühü fe'nkesera), “onu kırdım, o da kırıldı” demektir. İnkesera harf eklenmiş ma'lum bir fiildir, faili de kırılan şeydir. Duribe Zeydün sözünde ise hiçbir harf eklenmez, yalnız harekeler değişir; Zeyd de fail değildir: bırakılan birinin yerini tutar."
+    },
+    {
+      "text": "ضُرِبَ (duribe), “dövüldü” bir fiildir: zamanı vardır. مَضْرُوبٌ (madrubün), “dövülmüş” ise birini niteleyen bir isimdir ve öteki isimler gibi tenvin alır."
     }
   ]
 }

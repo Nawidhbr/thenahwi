@@ -1,0 +1,120 @@
+{
+  "name": "Zamir",
+  "alsoKnownAs": [
+    "zamir",
+    "damir",
+    "zamîr",
+    "arapça zamirler",
+    "muttasıl zamir",
+    "munfasıl zamir",
+    "bitişik zamir",
+    "ayrı zamir",
+    "arapça şahıs zamirleri",
+    "muzmer",
+    "zamirler tablosu"
+  ],
+  "definition": "Konuşanın, kendisiyle konuşulanın veya daha önce anılanın yerini tutan isim: ena, “ben”, ente, “sen”, hüve, “o”.",
+  "facts": {
+    "english": "Kişi zamiri; iyelik ve nesne eki",
+    "state": "Mebni: mahallen merfu, mansub veya mecrur",
+    "asks": "Kim? Ben mi, sen mi, o mu?",
+    "plural": "ضَمَائِرُ (damair)"
+  },
+  "body": [
+    "“Ben” ve “sen” konuşmanın kendisinden bellidir. “O” ise belli değildir: birinin önce anılmış olması gerekir. ضَرَبَ زَيْدٌ غُلَامَهُ (darabe Zeydün ğulamehü), “Zeyd kölesini dövdü”, sözünde -hu Zeyd'e döner. Zamir, bütün isimlerin en ma'rifesidir.",
+    "Munfasıl (ayrı) zamir tek başına durur; أَنَا (ena), “ben”, gibi. Muttasıl (bitişik) zamir ise önceki kelimeye bağlıdır: قُمْتُ (kumtü), “kalktım”, kelimesinin te'si, أَكْرَمَكَ (ekrameke), “sana ikram etti”, kelimesinin kefi, غُلَامِهِ (ğulamihi), “kölesinin”, kelimesinin he'si.",
+    "Her zamir mebnidir. Başka sonları olmaz, başka yerler için başka kelimeleri vardır: “ben” ref'de -tü veya ena, nasbda -ni veya iyyaye, cerde -i'dir. Cerde munfasıl zamir yoktur; çünkü her zaman harfine veya ismine bağlıdır. Böylece beş takım olur. Her birinde on iki tane olunca Hidaye altmış zamir sayar; Nahv-i Mir erkeklerin ve kadınların tesniyesini ayrı sayar ve yetmişe ulaşır.",
+    "Muttasıl zamirin mümkün olduğu yerde munfasıl zamir kullanılmaz. Ekramtüke doğrudur, ekramtü iyyake doğru değildir. Munfasıl zamir, إِيَّاكَ نَعْبُدُ (iyyake ne'büdü), “yalnız Sana kulluk ederiz”, sözündeki gibi önünde bağlanacağı bir şey bulunmayan yerde ve illa'dan, “ancak”, sonra gelir."
+  ],
+  "recognise": [
+    "Kimseyi adıyla anmayan, ama “ben”e, “sen”e veya “o”na işaret eden bir kelime arayın.",
+    "Tek başına mı duruyor? Ena, ente, hüve ve benzerleri mahallen merfu, iyya- ile kurulanların hepsi mahallen mansubdur.",
+    "Bir fiile mi bağlı? Öyleyse ya faildir (-tü, -te, -u'nun vavı) ya da mef'uldür (-ni, -ke, -hu).",
+    "Bir isme veya li- gibi bir harfe mi bağlı? Öyleyse mahallen mecrurdur. İnne'den sonra ise mansubdur.",
+    "Fiilin anılmış bir faili yokken hiçbir zamir duymuyor musunuz? Öyleyse zamir müstetirdir."
+  ],
+  "kinds": [
+    {
+      "name": "Munfasıl, merfu",
+      "text": "Ena, nahnü; ente, enti, entüma, entüm, entünne; hüve, hiye, hüma, hüm, hünne."
+    },
+    {
+      "name": "Munfasıl, mansub",
+      "text": "İyyaye, “beni”, iyyana, iyyake, iyyahu ve benzerleri: başta veya illa'dan sonra duran bir mef'ul."
+    },
+    {
+      "name": "Muttasıl, merfu",
+      "text": "Fiilindeki fail: -tü, -na, -te, -ti, iki kişinin elifi, erkeklerin vavı, kadınların nunu."
+    },
+    {
+      "name": "Muttasıl, mansub",
+      "text": "Fiilindeki mef'ul veya inne'nin ismi: -ni, -na, -ke, -hu, -ha."
+    },
+    {
+      "name": "Muttasıl, mecrur",
+      "text": "Bir isimden veya cer harfinden sonra. Şekilleri nasbınkilerdir: bike'deki -ke, ekrameke'daki -ke'dir."
+    },
+    {
+      "name": "Müstetir",
+      "text": "Kastedilen ama duyulmayan bir fail: kame, “kalktı”, fiilindeki “o”."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Yalnız Sana kulluk ederiz.",
+      "source": "Fatiha 1/5",
+      "irab": [
+        {
+          "role": "munfasıl zamir, mahallen mansub: fiilinden önce getirilmiş mef'ulün bih"
+        },
+        {
+          "role": "fiil-i muzari, zamme ile merfu; faili müstetir nahnü, “biz”, zamiridir"
+        }
+      ]
+    },
+    {
+      "text": "Zeyd kölesini dövdü.",
+      "source": "Kafiye",
+      "irab": [
+        {
+          "role": "fiil-i mazi, fetha üzere mebni"
+        },
+        {
+          "role": "failidir, zamme ile merfu"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub; muzaftır; he muttasıl zamirdir, mahallen mecrur, Zeyd'e döner"
+        }
+      ]
+    },
+    {
+      "text": "Bizi tanı; çünkü bağışlara eriştik: üç yerde tek bir zamir, na.",
+      "source": "Elfiyye",
+      "irab": [
+        {
+          "role": "emr, sükun üzere mebni; faili müstetir “sen” zamiridir"
+        },
+        {
+          "role": "bi- ve na zamiri, mahallen mecrur; müteallakı emrdir"
+        },
+        {
+          "role": "fe, inne ve onun ismi olan na, mahallen mansub"
+        },
+        {
+          "role": "fiil-i mazi, sükun üzere mebni; na failidir, mahallen merfu; cümle inne'nin haberidir"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "İkisi de işaret eder, ama zamir zihinde, ism-i işaret elle veya gözle işaret eder. Ne kadar yakın göründüklerini kef gösterir: أَكْرَمَكَ (ekrameke) kelimesinde zamirdir, “seni”; ذَاكَ (zake), “şu”, kelimesinde ise kiminle konuşulduğunu bildiren bir harftir."
+    },
+    {
+      "text": "زَيْدٌ هُوَ الْقَائِمُ (Zeydün hüve'l-kaimü), “ayakta olan Zeyd'dir”, sözünde hüve'nin yalnız şekli zamirdir. Yalnız haberin sıfat olarak duyulmasını önler ve Halil'e göre i'rabda mahalli yoktur."
+    }
+  ]
+}

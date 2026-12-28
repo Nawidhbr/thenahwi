@@ -4,19 +4,101 @@
   "alsoKnownAs": [
     "fil",
     "fi'l",
-    "verbe"
+    "al-fil",
+    "fi'il",
+    "verbe",
+    "verbe en arabe",
+    "verbe arabe",
+    "af'al",
+    "af'âl",
+    "signes du verbe",
+    "'alâmât al-fi'l"
   ],
-  "definition": "Un mot qui indique un sens en lui-même, joint à l'un des trois temps : passé, présent ou futur.",
+  "definition": "Un mot qui montre un acte ou une manière d'être avec son temps, comme nasara, « il a aidé » : un passé, un présent-futur ou un ordre.",
+  "facts": {
+    "english": "Le verbe",
+    "state": "Le seul mudâri' : raf', nasb ou jazm",
+    "asks": "Que fait-on, et quand ?",
+    "plural": "أَفْعَالٌ (af'âl)"
+  },
   "body": [
-    "نَصَرَ (« il a aidé ») donne un acte et un temps passé ; يَنْصُرُ (« il aide, il aidera ») l'acte au présent ou au futur ; اُنْصُرْ (« aide ! ») un ordre pour le temps à venir.",
-    "Al-Âjurrûmiyya donne au verbe ses signes : qad devant lui (قَدْ نَصَرَ), le sîn et sawfa du futur (سَيَنْصُرُ), et le tâ' du féminin avec sukûn (نَصَرَتْ)."
+    "نَصَرَ (nasara), « il a aidé », dit deux choses à la fois : un acte, qui vient de sa racine, et un temps, le passé, qui vient de son schème. يَنْصُرُ (yansuru) est le même acte au présent ou au futur, « il aide » ou « il aidera ». L'ordre le demande. C'est ainsi que les livres définissent le verbe : il montre un sens en lui-même, joint à l'un des trois temps.",
+    "Un verbe est toujours ce que l'on dit, jamais ce dont on dit quelque chose. Il a donc besoin d'un nom : tout verbe a un agent (fâ'il) et le met au raf'. Dans قَامَ زَيْدٌ (qâma Zaydun), « Zayd s'est levé », vous le voyez. Dans زَيْدٌ قَامَ (Zaydun qâma), l'agent est un « il » caché dans le verbe. Un verbe dont l'acte tombe sur quelque chose a aussi un complément d'objet, au nasb.",
+    "Des trois formes, seul le mudâri', le présent-futur, change sa finale. Il est au raf' jusqu'à ce qu'une particule le mette au nasb ou au jazm, comme le fait lam dans لَمْ يَضْرِبْ (lam yadrib), « il n'a pas frappé ». Le passé est fixe. L'ordre l'est aussi pour les Basriens ; les Koufiens, et al-Âjurrûmiyya avec eux, le disent majzûm.",
+    "Certains verbes n'ont pas l'air de verbes. لَيْسَ (laysa), « n'est pas », et ni'ma, « quel bon… », n'ont ni présent ni impératif, mais ils prennent le tâ' du passé ; ce sont donc des verbes selon l'avis le plus correct."
+  ],
+  "recognise": [
+    "Mettez qad devant lui : il va avec le passé et le mudâri', et avec aucun nom.",
+    "Mettez sa-, sawfa ou lam devant lui. Si l'un d'eux convient, c'est un mudâri'.",
+    "Cherchez à la fin le tâ' quiescent du féminin, comme dans ضَرَبَتْ (darabat), « elle a frappé », ou le tâ' de l'agent, comme dans ضَرَبْتُ (darabtu), « j'ai frappé ». C'est alors un passé.",
+    "S'il demande quelque chose et peut prendre le yâ' de la femme à qui l'on parle, comme idrib et idribî, « frappe ! », c'est un ordre.",
+    "S'il a al- ou un tanwîn, ce n'est pas un verbe, quel que soit son sens."
+  ],
+  "kinds": [
+    {
+      "name": "Le passé",
+      "text": "Reconnaissable au tâ' quiescent. Sa finale est fixe, sur la fatha là où rien ne lui est joint."
+    },
+    {
+      "name": "Le présent-futur",
+      "text": "Il commence par une hamza, un nûn, un yâ' ou un tâ' ajouté, et lam peut se tenir devant lui."
+    },
+    {
+      "name": "L'ordre",
+      "text": "Il demande un acte et contient son agent caché, « tu »."
+    }
   ],
   "examples": [
     {
-      "text": "qad nasara, « il a aidé » : qad marque un verbe."
+      "text": "Il a aidé : qad marque un verbe.",
+      "irab": [
+        {
+          "role": "une particule qui ne va qu'avec les verbes"
+        },
+        {
+          "role": "verbe au passé, fixé sur la fatha ; son agent est caché : « il »"
+        }
+      ]
     },
     {
-      "text": "sa-yansuru, « il aidera » : sa- marque un verbe."
+      "text": "Il aidera : sa- marque un mudâri'.",
+      "irab": [
+        {
+          "role": "sa-, la particule du futur ; puis le mudâri', au raf' par la damma ; son agent est caché : « il »"
+        }
+      ]
+    },
+    {
+      "text": "Les Bédouins ont dit.",
+      "source": "al-Hujurât 49:14",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha ; le tâ' du féminin, quiescent par lui-même, a une kasra pour le relier au mot suivant"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Il n'a pas frappé.",
+      "source": "Nahw-i Mîr",
+      "irab": [
+        {
+          "role": "une particule de négation qui met le mudâri' au jazm"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn ; son agent est caché : « il »"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le masdar nomme l'acte et laisse le temps de côté : ضَرْبٌ (darbun), « le fait de frapper ». Le verbe dit qu'il a eu lieu, a lieu ou doit avoir lieu : ضَرَبَ (daraba), « il a frappé ». Le masdar est un nom et prend le tanwîn."
+    },
+    {
+      "text": "صَهْ (sah), « tais-toi ! », demande quelque chose comme le fait un ordre. Mais il ne prend pas le yâ' de la femme à qui l'on parle ; c'est donc un nom qui a le sens d'un verbe."
     }
   ]
 }

@@ -1,20 +1,82 @@
 {
   "name": "De wetenschap van de nahw",
+  "title": "Wat is nahw (النحو)? De Arabische zinsleer uitgelegd",
   "alsoKnownAs": [
     "nahw",
-    "zinsleer",
-    "Arabische grammatica",
+    "nahu",
+    "naho",
+    "wat is nahw",
+    "'ilm al-nahw",
+    "ilm al-nahw",
+    "zinsleer Arabisch",
     "Arabische zinsleer",
-    "i'rab"
+    "Arabische grammatica",
+    "nahw en sarf",
+    "syntaxis Arabisch"
   ],
-  "definition": "De wetenschap van hoe woorden zich tot zinnen verbinden, en van de uitgangen (i'rab) die de rol van elk woord tonen.",
+  "definition": "De nahw is de Arabische zinsleer: hoe woorden zich tot zinnen verbinden, en de uitgangen (i'rab) die de rol van elk woord laten zien.",
+  "facts": {
+    "english": "Zinsleer (syntaxis); in ruime zin de Arabische grammatica",
+    "asks": "Wat doet dit woord in de zin?",
+    "opposite": "De sarf, de wetenschap van het losse woord"
+  },
   "body": [
-    "De nahw bekijkt het woord binnen een zin: of het de fa'il is of het lijdend voorwerp, waarom de laatste letter een damma, fatha of kasra draagt, en welke woorden andere regeren. De boeken noemen haar de wetenschap van de toestanden van de uitgangen van de woorden, in i'rab en bina'.",
-    "Haar doel is de tong voor fouten te behoeden in het Arabisch van de Koran en de Sunna, en de teksten met begrip te lezen. Haar eerste boeken, zoals de Ajurrumiyya, beginnen met wat de kalam is en hoe de woorden worden ingedeeld."
+    "In ضَرَبَ زَيْدٌ عَمْرًا (daraba Zaydun 'Amran), “Zayd sloeg 'Amr”, laat de uitgang -un zien wie sloeg en de uitgang -an wie geslagen werd. Draai de namen om, ضَرَبَ عَمْرًا زَيْدٌ (daraba 'Amran Zaydun), en het is nog steeds Zayd die slaat. De nahw verklaart zulke uitgangen: welke rol elk woord heeft, en welk ander woord zijn uitgang teweegbrengt.",
+    "De Hidaya geeft de drie dingen die een student van een wetenschap moet weten voor hij begint. De definitie: de nahw is een kennis van regels waardoor men de toestanden van de uiteinden van de woorden kent, of ze veranderen (i'rab) of blijven (bina'), en hoe woorden samengesteld worden. Het voorwerp van studie: de kalima en de kalam. Het doel: de geest behoeden voor fouten in de bewoording van het Arabisch. De vrucht ervan is dat men de Koran, de Sunna en de boeken van de geleerden met begrip kan lezen.",
+    "De overlevering noemt Abu al-Aswad al-Du'ali van Basra (gest. 69/688) als haar grondlegger. In een bekend bericht gaf 'Ali ibn Abi Talib hem de indeling van het woord en zei hij hem “deze weg te volgen” (unhu hadha al-nahw), wat de naam zou verklaren. Het eerste grote boek is de Kitab van Sibawayh (gest. ca. 180/796), de leerling van al-Khalil.",
+    "Wat leer je eerst? Wat de kalam is; het naamwoord, het werkwoord en het partikel; dan de i'rab, haar vier toestanden en hun kentekens; dan de woorden die in raf', nasb en jarr staan. In de Arabische wereld leert men dit uit de Ajurrumiyya, in India uit de Nahw-i Mir, in de Osmaanse landen uit de 'Awamil van Birgivi. De Kafiya en de Alfiyya komen aan het eind. Wie nog niets weet, kan beginnen met al-Mabadi', ons eigen gratis eerste boek (niveau 0), dat de eerste begrippen van de sarf en de nahw een voor een uitlegt."
+  ],
+  "recognise": [
+    "Gaat de vraag over de laatste letter van een woord, en waarom die deze klinker heeft? Dat is nahw.",
+    "Gaat ze over de rol van een woord: fa'il, voorwerp, bijvoeglijk naamwoord, khabar? Ook dat is nahw.",
+    "Gaat ze over de binnenkant van het woord, zijn wortel, zijn patroon of zijn tijd? Dan is het sarf. Van daraba naar yadribu verandert de vorm: sarf. Van yadribu naar lam yadrib verandert de uitgang door een regeerder: nahw.",
+    "Kijk wie er spreekt. In ouder gebruik is de nahw de hele grammatica, met de sarf erbij, zoals in de opening van de Alfiyya."
+  ],
+  "compare": [
+    {
+      "text": "De sarf vormt het woord, de nahw zet het in een zin aan het werk. Dat زَيْدٌ (Zaydun) de fa'il is in ضَرَبَ زَيْدٌ (daraba Zaydun), is nahw. Dat daraba een madi is met de wortel d-r-b, en dat darib en madrub ervan gemaakt zijn, is sarf."
+    },
+    {
+      "text": "De i'rab is de verandering aan het eind van een woord die een regeerder teweegbrengt. Ze is het hart van de nahw maar niet alles ervan: de nahw behandelt ook de woorden waarvan het eind nooit verandert, en de volgorde van de woorden."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd sloeg 'Amr: Zayd eindigt op -un als de fa'il, 'Amr op -an als het lijdend voorwerp."
+      "text": "Zayd sloeg 'Amr.",
+      "source": "de Hidaya",
+      "irab": [
+        {
+          "role": "madi, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "maf'ul bihi (lijdend voorwerp), in nasb met de fatha"
+        }
+      ]
+    },
+    {
+      "text": "Zayd stond op; ik zag Zayd; ik kwam langs Zayd. Eén naam in drie rollen, met drie uitgangen.",
+      "source": "de Ajurrumiyya"
+    },
+    {
+      "text": "En toen zijn Heer Ibrahim op de proef stelde. Wie op de proef gesteld wordt, staat eerst; de uitgangen laten zien wie op de proef stelt.",
+      "source": "al-Baqara 2:124",
+      "irab": [
+        {
+          "role": "de waw verbindt; idh, “toen”, een naamwoord van verleden tijd, mabni op de sukun, op de plaats van de nasb; de kasra verbindt het alleen met het volgende woord"
+        },
+        {
+          "role": "madi, mabni op een veronderstelde fatha op de alif"
+        },
+        {
+          "role": "maf'ul bihi (lijdend voorwerp), voor de fa'il geplaatst, in nasb met de fatha; een diptoot, dus zonder tanwin"
+        },
+        {
+          "role": "zijn fa'il, achteraan geplaatst, in raf' met de damma; de ha', “zijn”, is mudaf ilayhi, op de plaats van de jarr, en verwijst terug naar Ibrahim"
+        }
+      ]
     }
   ]
 }

@@ -2,21 +2,117 @@
   "name": "Münada",
   "alsoKnownAs": [
     "münada",
+    "münâdâ",
+    "munada",
     "nida",
+    "nidâ",
+    "nida harfleri",
     "ya harfi",
-    "nida harfleri"
+    "arapça seslenme",
+    "arapça hitap",
+    "seslenme edatı",
+    "münada nedir"
   ],
-  "definition": "Ya harfi veya kardeşleriyle çağrılan isim: beş çeşittir; ikisi zamme üzere mebni, üçü mansubdur.",
+  "definition": "Ya, “ey”, ile seslenilen isim: ya Zeydü, “ey Zeyd!”, zamme üzere mebni; ya Abdellahi, “ey Abdullah!”, mansub.",
+  "facts": {
+    "english": "Seslenme (hitap)",
+    "state": "Ref' alameti üzere mebni veya mansub",
+    "asks": "Kime sesleniliyor?"
+  },
   "body": [
-    "Müfred alem (ya Zeydü) ve belli birini kasteden nekre (ya raculü, önünüzdeki bir adama ‘ey adam’) tenvinsiz olarak zamme üzere mebnidir.",
-    "Belli birini kastetmeyen nekre, muzaf (ya Abdellahi) ve muzafa benzeyen mansubdur."
+    "يَا زَيْدُ (ya Zeydü), “ey Zeyd!”, sözünde ya, kendisiyle birlikte hiçbir zaman söylenmeyen bir fiilin işini görür: أَدْعُو (ed'u), “çağırıyorum”. Bu yüzden seslenilen aslında mef'ulün bihtir. Zamme duyulan yerde bile mahalli nasbdır.",
+    "Zamme, hem müfred hem ma'rife olan isme aittir. “Müfred” burada, ardında onu tamamlayan bir kelime bulunmayan demektir. O zaman tesniye ve cem' de müfreddir. “Ma'rife” ise bir alemdir veya seslenmenin kendisinin ma'rife yaptığı bir isimdir: önünüzdeki tek bir adama söylenen يَا رَجُلُ (ya raculü) gibi. Böyle bir isim, tenvinsiz olarak, ref'de aldığı alamet üzere mebnidir: zamme, يَا زَيْدَانِ (ya Zeydani), “ey iki Zeyd”, sözündeki elif veya يَا زَيْدُونَ (ya Zeydune), “ey Zeydler”, sözündeki vav.",
+    "Öbürlerinin hepsi mansubdur: muzaf (bir izafetin birinci ismi), muzafa benzeyen isim ve belli birini kastetmeyen nekre. Herhangi birine seslenen kör bir adam şöyle der: يَا رَجُلًا خُذْ بِيَدِي (ya raculen huz bi-yedi), “ey bir adam, elimi tut!”.",
+    "Ya, elif-lamın hemen önünde durmaz. Aralarına bir köprü girer: يَا أَيُّهَا الرَّجُلُ (ya eyyuha'r-raculü), “ey adam!”. Yalnız Allah'ın adına onsuz seslenilir: يَا اللَّهُ (ya Allahu). Ya'nın kendisi hazfedilebilir: يُوسُفُ أَعْرِضْ عَنْ هَذَا (Yusüfü e'rid an haza), “Yusuf, bundan yüz çevir” (Yusuf 12/29)."
+  ],
+  "recognise": [
+    "Ya'yı veya bir kardeşini arayın: eya, heya, ey veya yakındaki için bir hemze.",
+    "Ya yok mu? Zammeli ve tenvinsiz bir alem, ardında bir emir varsa, çoğunlukla bir seslenmedir.",
+    "İsmin sonraki kelimeyle tamamlanıp tamamlanmadığına bakın. Tamamlanıyorsa nasb bekleyin.",
+    "Tek başına duruyorsa belli birinin kastedilip kastedilmediğini sorun. Kastediliyorsa tenvinsiz zamme, kastedilmiyorsa tenvinli nasb."
+  ],
+  "kinds": [
+    {
+      "name": "Müfred alem",
+      "text": "Zamme üzere veya elif ya da vav üzere mebnidir."
+    },
+    {
+      "name": "Nekre-i maksude",
+      "text": "Önünüzdeki tek bir kişi için söylenen bir cins ismi: zamme üzere mebnidir."
+    },
+    {
+      "name": "Nekre-i gayr-i maksude",
+      "text": "Herhangi biri: tenvinle mansubdur."
+    },
+    {
+      "name": "Muzaf",
+      "text": "Bir izafetin birinci ismi: mansubdur."
+    },
+    {
+      "name": "Muzafa benzeyen (şebih bi'l-muzaf)",
+      "text": "Kendisinden sonraki bir kelimede amel eden isim: “ey dağa tırmanan!”. Mansubdur."
+    }
   ],
   "examples": [
     {
-      "text": "Ey Zeyd!"
+      "text": "Ey Zeyd!",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "nida harfi, “çağırıyorum”un yerindedir"
+        },
+        {
+          "role": "münada, zamme üzere mebni, mahallen mansub"
+        }
+      ]
     },
     {
-      "text": "Ey adam! (Acurrumiyye)"
+      "text": "Ey adam! Kastedilen tek bir adama söylenir.",
+      "source": "Acurrumiyye"
+    },
+    {
+      "text": "Ey Abdullah!",
+      "source": "Acurrumiyye",
+      "irab": [
+        {
+          "role": "nida harfi"
+        },
+        {
+          "role": "münada, fetha ile mansub; muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        }
+      ]
+    },
+    {
+      "text": "Ey insanlar, Rabbinize kulluk edin.",
+      "source": "Bakara 2/21",
+      "irab": [
+        {
+          "role": "nida harfi"
+        },
+        {
+          "role": "eyyü münadadır, zamme üzere mebni, mahallen mansub; ha tenbih harfidir"
+        },
+        {
+          "role": "eyyü'nün sıfatı, zamme ile merfu"
+        },
+        {
+          "role": "emr, nunun hazfi üzere mebni; vav failidir"
+        },
+        {
+          "role": "mef'ulün bih, fetha ile mansub; -küm onun muzafun ileyhidir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "İkisi de eyyuha'yı kullanabilir. Münada başka birine seslenir ve önünde ya bulunabilir. İhtisas ismi kimseye seslenmez: “ben” veya “biz”den sonra konuşanın kim olduğunu bildirir ve önüne hiçbir zaman ya gelmez."
+    },
+    {
+      "text": "Sade bir seslenme birinden size yönelmesini ister. Yardıma çağırma adın önüne bir lam koyar, ya le-Zeydin; ağıt ise va kullanır, va Zeydah, “vah Zeyd!”."
     }
   ]
 }

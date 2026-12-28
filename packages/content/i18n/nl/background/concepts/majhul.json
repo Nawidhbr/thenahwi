@@ -2,19 +2,116 @@
   "name": "Het werkwoord in het passief (al-majhul)",
   "alsoKnownAs": [
     "majhul",
+    "al-majhul",
+    "fi'l majhul",
     "passief",
-    "mabni li-l-majhul"
+    "lijdende vorm",
+    "lijdende vorm Arabisch",
+    "passieve vorm",
+    "mabni li-l-majhul",
+    "mabni lil majhul",
+    "mabni li-l-maf'ul",
+    "fi'l ma lam yusamma fa'iluhu"
   ],
-  "definition": "Het werkwoord waarvan de fa'il niet genoemd wordt, gebouwd voor zijn lijdend voorwerp: in de madi met u op de eerste letter en i voor de laatste (nusira), in de mudari' met u op het voorvoegsel en a voor de laatste (yunsaru).",
+  "definition": "Het werkwoord waarvan de fa'il niet genoemd wordt: nusira, “hij werd geholpen”, van nasara. De klinkers veranderen en het voorwerp komt op zijn plaats.",
+  "facts": {
+    "english": "Lijdende vorm, passief",
+    "state": "Het naamwoord waarover het gaat, staat in raf'",
+    "opposite": "Al-ma'lum, het actief"
+  },
   "body": [
-    "De boeken noemen het het werkwoord “gebouwd voor het onbekende” (al-mabni li-l-majhul) of “voor het voorwerp” (li-l-maf'ul), en het naamwoord dat de plaats van de fa'il inneemt de na'ib al-fa'il. Zijn vormen worden van het actief gemaakt door de klinkers te veranderen, en elke bab geeft hetzelfde patroon; de vervoegingsengine van de vervoegingstabellen maakt ze van het actieve werkwoord."
+    "In ضُرِبَ زَيْدٌ (duriba Zaydun), “Zayd werd geslagen”, zegt niemand wie er sloeg. De fa'il is weggelaten. Zayd was de maf'ul bihi; nu staat hij op de plaats van de fa'il en heeft hij diens raf'. Het werkwoord toont de verandering in zijn klinkers. Het heet majhul, “onbekend”, omdat zijn fa'il niet genoemd wordt. De boeken zeggen ook “het werkwoord waarvan de fa'il niet genoemd wordt” en “gebouwd voor het voorwerp”.",
+    "De regel is kort. In de madi krijgt de eerste letter een damma en de letter voor de laatste een kasra: نُصِرَ (nusira), “hij werd geholpen”, أُكْرِمَ (ukrima), “hij werd geëerd”. In de mudari' krijgt de eerste letter een damma en de letter voor de laatste een fatha: يُنْصَرُ (yunsaru), “hij wordt geholpen”. De klinkers van het actief maken geen verschil, en de uitgangen blijven: نُصِرْتُ (nusirtu), “ik werd geholpen”.",
+    "Werkwoorden die met een toegevoegde ta' of met een verbindingshamza beginnen, hebben nog een damma nodig, uit vrees voor verwarring. Zonder die damma zou تُعُلِّمَ (tu'ullima), “het werd geleerd”, bij een pauze klinken als تُعَلِّمُ (tu'allimu), “jij onderwijst”.",
+    "In de regel heeft alleen een werkwoord met een lijdend voorwerp een passief, want iets moet de plaats van de fa'il innemen. Een woordgroep kan dat ook: مُرَّ بِزَيْدٍ (murra bi-Zaydin), “er werd langs Zayd gekomen”. De fa'il kan weggelaten zijn omdat iedereen hem kent, omdat niemand hem kent, of omdat men hem liever niet noemt. “De mens is zwak geschapen” (al-Nisa' 4:28): de Schepper is bekend."
+  ],
+  "recognise": [
+    "Luister naar de eerste letter. Een damma aan het begin van een madi is het kenmerk: duriba, ukrima.",
+    "In de mudari' is de damma niet genoeg, want يُكْرِمُ (yukrimu), “hij eert”, is actief. Kijk naar de letter voor de laatste: met fatha, يُكْرَمُ (yukramu), is het “hij wordt geëerd”.",
+    "Kijk naar het naamwoord in raf' erna. Dat is degene die de handeling onderging.",
+    "In een tekst zonder klinkertekens kunnen beide lezingen mogelijk zijn. Vraag wie de handeling verricht kan hebben, en of het lijdend voorwerp er staat."
+  ],
+  "kinds": [
+    {
+      "name": "De madi",
+      "text": "Damma op de eerste letter, kasra voor de laatste. Bij het kale werkwoord altijd fu'ila."
+    },
+    {
+      "name": "De mudari'",
+      "text": "Damma op het voorvoegsel, fatha voor de laatste letter. Bij het kale werkwoord altijd yuf'alu."
+    },
+    {
+      "name": "Met een verbindingshamza",
+      "text": "De derde letter krijgt ook een damma: “het werd eruit gehaald”."
+    },
+    {
+      "name": "Met een toegevoegde ta' vooraan",
+      "text": "De tweede letter krijgt ook een damma: “het werd geleerd”."
+    },
+    {
+      "name": "Met een zwakke middelste letter",
+      "text": "De madi krijgt een kasra, “er werd gezegd”. In de mudari' is de zwakke letter een alif, yuqalu."
+    }
   ],
   "examples": [
     {
-      "text": "nusira, yunsaru: het passief van nasara."
+      "text": "Zayd werd geholpen.",
+      "source": "de 'Izzi",
+      "irab": [
+        {
+          "role": "wortel n-s-r, patroon fu'ila; madi in het passief, mabni op de fatha"
+        },
+        {
+          "role": "na'ib al-fa'il, in raf' met de damma"
+        }
+      ]
     },
     {
-      "text": "duriba, yudrabu: het passief van daraba."
+      "text": "Zayd wordt geslagen.",
+      "source": "de Ajurrumiyya",
+      "irab": [
+        {
+          "role": "wortel d-r-b, patroon yuf'alu; mudari' in het passief, in raf' met de damma"
+        },
+        {
+          "role": "na'ib al-fa'il, in raf' met de damma"
+        }
+      ]
+    },
+    {
+      "text": "De brief werd geschreven.",
+      "source": "de Alfiyya",
+      "irab": [
+        {
+          "role": "wortel k-t-b, patroon fu'ila; madi in het passief; de ta' duidt het vrouwelijke aan, en haar kasra verbindt het alleen met het volgende woord"
+        },
+        {
+          "role": "na'ib al-fa'il, in raf' met de damma"
+        }
+      ]
+    },
+    {
+      "text": "En de mens is zwak geschapen.",
+      "source": "al-Nisa' 4:28",
+      "irab": [
+        {
+          "role": "de waw verbindt; madi in het passief, mabni op de fatha"
+        },
+        {
+          "role": "na'ib al-fa'il, in raf' met de damma"
+        },
+        {
+          "role": "hal, in nasb met de fatha: de toestand waarin hij geschapen werd"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "كَسَرْتُهُ فَانْكَسَرَ (kasartuhu fa-nkasara) is “ik brak het, en het brak”. Inkasara is een actief werkwoord met toegevoegde letters, en het ding dat brak is zijn fa'il. In duriba Zaydun is er geen letter toegevoegd, alleen klinkers veranderen, en Zayd is niet de fa'il: hij vervangt iemand die weggelaten is."
+    },
+    {
+      "text": "ضُرِبَ (duriba), “hij werd geslagen”, is een werkwoord: het heeft een tijd. مَضْرُوبٌ (madrubun), “geslagen”, is een naamwoord dat iemand beschrijft, en het krijgt tanwin zoals andere naamwoorden."
     }
   ]
 }

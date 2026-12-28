@@ -2,22 +2,111 @@
   "name": "Idhafah",
   "alsoKnownAs": [
     "idhafah",
-    "idafa",
+    "idhofah",
+    "idhafat",
+    "idafah",
     "mudhaf",
     "mudhaf ilaih",
-    "susunan idhafah"
+    "mudhof mudhof ilaih",
+    "susunan idhafah",
+    "contoh idhafah",
+    "idhafah ma'nawiyyah",
+    "idhafah lafzhiyyah"
   ],
-  "definition": "Menyandarkan sebuah isim kepada isim sesudahnya, yang dijadikan jar: ghulamu Zaidin, “budak Zaid”.",
+  "definition": "Menyandarkan isim kepada isim sesudahnya, seperti ghulamu Zaidin, “budak Zaid”: yang pertama kehilangan tanwinnya, yang kedua majrur.",
+  "facts": {
+    "english": "Frasa kepemilikan (konstruksi genitif)",
+    "state": "Yang pertama: menurut 'amilnya. Yang kedua: selalu jar",
+    "asks": "Milik siapa? Dari apa?"
+  },
   "body": [
-    "Isim pertama adalah mudhaf: ia kehilangan tanwin dan alif lamnya, dan menerima i'rab apa pun yang diberikan jumlah kepadanya. Isim kedua, mudhaf ilaih, selalu jar.",
-    "Dua macam idhafah dalam Jurumiyah: yang bermakna li- (ghulamu Zaidin, budak milik Zaid) dan yang bermakna min (tsaubu khazzin, pakaian dari sutra; khatamu hadidin, cincin dari besi)."
+    "غُلَامُ زَيْدٍ (ghulamu Zaidin) adalah “budak Zaid”. Dua isim berdampingan, dan yang kedua memberitahukan milik siapa yang pertama. Bahasa Arab tidak memerlukan kata untuk “milik”. Isim pertama adalah mudhaf, “yang disandarkan”, yang kedua mudhaf ilaih, “yang disandari”.",
+    "Yang kedua selalu majrur. Yang pertama mengambil i'rab apa pun yang diminta kedudukannya dalam jumlah: ghulamu sebagai fa'il, ghulama sebagai maf'ul bih, ghulami sesudah huruf jar. Tetapi ia tidak bertanwin, dan mutsanna atau jamak mudzakkar salim kehilangan nunnya: مُسْلِمُو مِصْرَ (muslimu Mishra), “kaum muslimin Mesir”, dari muslimuna. Ia juga tidak memakai al-: tidak dikatakan al-ghulamu Zaidin.",
+    "Apa yang diperoleh isim pertama? Jika disandarkan kepada isim ma'rifah, ia sendiri menjadi ma'rifah, tanpa alif lam: “budak Zaid itu”. Jika disandarkan kepada isim nakirah, ia hanya menjadi lebih khusus: غُلَامُ رَجُلٍ (ghulamu rajulin), “budak seorang laki-laki”. Kata-kata seperti ghair, “selain”, dan mitsl, “seperti”, bagaimanapun tetap nakirah.",
+    "Ada satu macam yang tidak memberi semua ini. Dalam ضَارِبُ زَيْدٍ (dharibu Zaidin), “yang memukul Zaid”, isim fa'il atau shifat disandarkan kepada kata yang menjadi ma'mulnya. Ia menggantikan dharibun Zaidan dan hanya membuat ucapannya lebih ringan. Maka ia tetap nakirah, dan pada sebagian tempat kata pertamanya bahkan boleh memakai al-: الْحَسَنُ الْوَجْهِ (al-hasanul-wajhi), “yang tampan wajahnya”."
+  ],
+  "recognise": [
+    "Dua isim berdampingan, dan yang kedua majrur padahal tidak ada huruf jar sebelumnya.",
+    "Yang pertama tidak bertanwin dan tidak memakai al-; mutsanna atau jamak mudzakkar salim telah kehilangan nunnya.",
+    "Cobalah meletakkan “milik” atau “dari” di antara keduanya: budak milik Zaid, cincin dari besi.",
+    "Apakah yang pertama isim fa'il atau shifat yang beramal pada yang kedua, seperti dalam “yang memukul Zaid” atau “yang tampan wajahnya”? Maka ia idhafah lafzhiyyah.",
+    "Dhamir di akhir isim juga merupakan isim kedua: ghulamuka, “budakmu”."
+  ],
+  "kinds": [
+    {
+      "name": "Bermakna li-: milik",
+      "text": "Macam yang umum, dipakai di mana pun kedua macam yang lain tidak cocok."
+    },
+    {
+      "name": "Bermakna min: terbuat dari",
+      "text": "Yang kedua adalah bahan bagi yang pertama, dan dapat dikatakan tentangnya: cincin itu besi."
+    },
+    {
+      "name": "Bermakna fi: di, pada",
+      "text": "Yang kedua adalah waktu atau tempat bagi yang pertama: “tipu daya pada waktu malam dan siang” (Saba' 34:33). Banyak ahli nahwu memasukkannya ke dalam li-."
+    },
+    {
+      "name": "Idhafah lafzhiyyah",
+      "text": "“Hadyu yang sampai ke Ka'bah” (al-Ma'idah 5:95): baligha menyifati isim nakirah, maka ia sendiri nakirah. Tiga macam di atas adalah idhafah ma'nawiyyah."
+    }
   ],
   "examples": [
     {
-      "text": "Budak Zaid."
+      "text": "Budak Zaid.",
+      "source": "al-Ajurrumiyyah",
+      "irab": [
+        {
+          "role": "mudhaf, tanpa tanwin; di sini marfu', tetapi i'rabnya muta'alliq dengan jumlahnya"
+        },
+        {
+          "role": "mudhaf ilaih, majrur dengan kasrah"
+        }
+      ]
     },
     {
-      "text": "Cincin dari besi (Jurumiyah)."
+      "text": "Cincin dari besi.",
+      "source": "al-Ajurrumiyyah"
+    },
+    {
+      "text": "Muhammad adalah utusan Allah.",
+      "source": "al-Fath 48:29",
+      "irab": [
+        {
+          "role": "mubtada', marfu' dengan dhammah"
+        },
+        {
+          "role": "khabar, marfu' dengan dhammah; ia mudhaf, maka ia tidak bertanwin, dan ia ma'rifah"
+        },
+        {
+          "role": "mudhaf ilaih, majrur dengan kasrah"
+        }
+      ]
+    },
+    {
+      "text": "Ini kota Rasulullah: sebuah rangkaian, di mana isim yang di tengah menjadi yang kedua sekaligus yang pertama.",
+      "source": "syarah Alfiyah",
+      "irab": [
+        {
+          "role": "isim isyarah, mabni, pada tempat rafa': mubtada'"
+        },
+        {
+          "role": "khabar, marfu' dengan dhammah, dan mudhaf"
+        },
+        {
+          "role": "mudhaf ilaih, majrur dengan kasrah, dan ia sendiri mudhaf"
+        },
+        {
+          "role": "mudhaf ilaih, majrur dengan kasrah"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Isim dan na'atnya menyebut satu perkara dan mempunyai i'rab yang sama: رَجُلٌ عَالِمٌ (rajulun 'alimun), “seorang laki-laki yang berilmu”. Idhafah mengikat dua perkara: yang kedua majrur apa pun i'rab yang pertama, dan yang pertama tidak bertanwin, seperti dalam غُلَامُ رَجُلٍ (ghulamu rajulin), “budak seorang laki-laki”. Na'at bagi isim pertama menunggu sampai sesudah isim kedua: ghulamu Zaidin al-'aqilu, “budak Zaid yang berakal”."
+    },
+    {
+      "text": "“Cincin dari besi” dapat dikatakan dengan dua cara: خَاتَمُ حَدِيدٍ (khatamu hadidin), idhafah dan yang lebih lazim, atau خَاتَمٌ حَدِيدًا (khatamun hadidan), dengan tanwin pada yang pertama dan tamyiz yang manshub sesudahnya."
     }
   ]
 }

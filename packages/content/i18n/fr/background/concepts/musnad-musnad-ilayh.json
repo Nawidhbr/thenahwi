@@ -1,0 +1,103 @@
+{
+  "name": "Les deux piliers de la phrase (musnad, musnad ilayhi)",
+  "transliteration": "al-musnad wa-l-musnad ilayhi",
+  "alsoKnownAs": [
+    "musnad",
+    "musnad ilayh",
+    "musnad ilayhi",
+    "mousnad",
+    "mousnad ilayh",
+    "isnad",
+    "isnâd",
+    "prédication en arabe",
+    "sujet et prédicat en arabe",
+    "al-musnad bihi",
+    "'umda",
+    "piliers de la phrase"
+  ],
+  "definition": "Les deux piliers de toute phrase : ce que l'on dit (musnad) et ce dont on le dit (musnad ilayhi). Dans « Zayd s'est levé » : « s'est levé » et « Zayd ».",
+  "facts": {
+    "english": "Prédicat et sujet",
+    "asks": "Que dit-on ? De qui ?",
+    "opposite": "fadla, ce dont la phrase peut se passer"
+  },
+  "body": [
+    "Prenez زَيْدٌ عَالِمٌ (Zaydun 'âlimun), « Zayd est savant », et ضَرَبَ زَيْدٌ (daraba Zaydun), « Zayd a frappé ». Dans les deux, on dit quelque chose de Zayd. Il est le musnad ilayhi, littéralement « ce à quoi l'on attribue quelque chose ». « Savant » et « a frappé » sont le musnad, « ce qui est attribué ». Dans la première phrase, les livres appellent les deux mubtada' et khabar ; dans la seconde, agent et verbe. Musnad et musnad ilayhi sont les noms qui conviennent aux deux.",
+    "Le lien entre eux est l'isnâd, l'attribution : rapporter un mot à un autre de sorte que l'auditeur ait un sens complet, après lequel vous pouvez vous taire. غُلَامُ زَيْدٍ (ghulâmu Zaydin), « le serviteur de Zayd », a deux mots et pas d'isnâd ; ce n'est donc pas une phrase.",
+    "Chaque sorte de mot y a sa part. Un nom peut être l'un ou l'autre : dans « Zayd est savant », les deux sont des noms. Un verbe ne peut être que le musnad, car on ne dit rien d'un verbe. Une particule ne peut être ni l'un ni l'autre. C'est pourquoi une phrase est faite de deux noms ou d'un verbe et d'un nom, et pourquoi un mot dont on dit quelque chose est forcément un nom.",
+    "Tout le reste d'une phrase, ses compléments d'objet, ses temps et ses manières d'être, est un surplus (fadla). Nahw-i Mîr fait des deux piliers le but de l'analyse : regardez comment les mots vont ensemble, jusqu'à ce qu'apparaissent le musnad et le musnad ilayhi, et vous savez alors avec certitude ce que veut dire la phrase."
+  ],
+  "recognise": [
+    "Y a-t-il un verbe ? C'est un musnad. Demandez « qui ? » : l'agent, ou le substitut après un passif, est le musnad ilayhi.",
+    "N'y a-t-il pas de verbe ? Demandez de quoi parle la phrase : c'est le musnad ilayhi. Ce que vous en apprenez est le musnad.",
+    "Si vous ne trouvez que l'un des deux, l'autre est sous-entendu et non dit : dans idrib, « frappe ! », c'est « tu ».",
+    "Enlevez tout le reste. Si ce qui demeure a encore un sens, vous avez les deux piliers."
+  ],
+  "kinds": [
+    {
+      "name": "Verbe et agent",
+      "text": "Le musnad vient en premier, le musnad ilayhi après lui."
+    },
+    {
+      "name": "Verbe au passif et substitut",
+      "text": "Le même ordre. On dit l'acte de celui à qui il a été fait."
+    },
+    {
+      "name": "Mubtada' et khabar",
+      "text": "Le musnad ilayhi vient en premier, le musnad après lui."
+    },
+    {
+      "name": "Le nom et le khabar de inna et de kâna",
+      "text": "Inna et kâna changent une finale. Ce que l'on dit, et de qui, reste le même."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zayd est savant.",
+      "source": "Nahw-i Mîr",
+      "irab": [
+        {
+          "role": "le musnad ilayhi : sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "le musnad : prédicat (khabar), au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Zayd a frappé 'Amr.",
+      "source": "Hidâyat al-nahw",
+      "irab": [
+        {
+          "role": "le musnad : verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "le musnad ilayhi : son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "ni l'un ni l'autre, un surplus : complément d'objet, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "Et l'affaire a été décidée.",
+      "source": "al-Baqara 2:210",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; le musnad : verbe au passé, au passif, fixé sur la fatha"
+        },
+        {
+          "role": "le musnad ilayhi : le substitut de l'agent, au raf' par la damma"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tout mubtada' dont on dit quelque chose est un musnad ilayhi, mais l'inverse n'est pas vrai : l'agent d'un verbe en est un aussi. Il existe un mubtada' dont on ne dit rien. Dans مَا قَائِمٌ الزَّيْدَانِ (mâ qâ'imun al-Zaydâni), « les deux Zayd ne sont pas debout », qâ'imun est le mubtada', et pourtant le musnad."
+    },
+    {
+      "text": "Le khabar n'est le musnad que d'une phrase nominale ; dans une phrase verbale, c'est le verbe qui est le musnad. La définition du khabar dans al-Âjurrûmiyya porte les termes al-musnad ilayhi. Les commentateurs les y lisent comme « attribué à lui », c'est-à-dire au mubtada'."
+    }
+  ]
+}

@@ -3,20 +3,91 @@
   "alsoKnownAs": [
     "emir",
     "emr",
+    "emir fiili",
     "fiil-i emr",
-    "emr-i hazır"
+    "emr-i hazır",
+    "emri hazır",
+    "emir kipi",
+    "Arapçada emir",
+    "emr-i gaib"
   ],
-  "definition": "Muhataptan bir şey yapmasını isteyen fiil. Muhatabın fiil-i muzarisinden yapılır.",
+  "definition": "Muhataptan bir şey yapmasını isteyen fiil: unsur, “yardım et!”. Muhatabın muzarisinden, ilk harfi atılarak yapılır.",
+  "facts": {
+    "english": "Emir kipi",
+    "state": "Cezm alameti üzere mebni",
+    "opposite": "Nehy: la tensur"
+  },
   "body": [
-    "تَنْصُرُ (yardım ediyorsun) fiilinden te'yi atın ve sonunu sakin yapın: نْصُرْ. Bir kelime sükunla başlayamaz, bu yüzden başa aynü'l-fiilin harekesiyle bir hemze getirilir: اُنْصُرْ. تَضْرِبُ fiilinden اِضْرِبْ, تَفْتَحُ fiilinden اِفْتَحْ gelir.",
-    "Emir mebnidir, çoğunlukla sükun üzere (اُنْصُرْ), ve muhataplar için altı sigası vardır: اُنْصُرْ، اُنْصُرَا، اُنْصُرُوا، اُنْصُرِي، اُنْصُرَا، اُنْصُرْنَ."
+    "اُنْصُرْ (unsur), “yardım et!” ile işi karşınızdaki kişiden istersiniz. Bu, emirdir (emr). Muhatapların her biri için bir sigası vardır: bir erkeğe اُنْصُرْ (unsur), iki kişiye اُنْصُرَا (unsura), erkeklere اُنْصُرُوا (unsuru), bir kadına اُنْصُرِي (unsuri), kadınlara اُنْصُرْنَ (unsurne).",
+    "Fiil-i muzariden yapılır. تَنْصُرُ (tensuru), “yardım edersin” fiilini alın ve te'yi atın. Sonraki harf harekeli ise sonu sakin yapmak yeter: تُدَحْرِجُ (tüdahricu), دَحْرِجْ (dahric), “yuvarla!” verir. Sonraki harf sakin, yani harekesiz ise önüne bir vasl hemzesi konur, çünkü hiçbir kelime sakin bir harfle başlayamaz. Orta kök harfi zammeli ise bu hemze de zammelidir, unsur'da olduğu gibi. Değilse kesrelidir: اِضْرِبْ (idrib), “vur!”, اِعْلَمْ (i'lem), “bil!”.",
+    "Bir veznin kendine ait bir hemzesi vardır. أَكْرَمَ (ekrame), “ikram etti”, fetha ile أَكْرِمْ (ekrim), “ikram et!” verir. Bu hemze daima söylenir. Unsur'un hemzesi ise başka bir kelimeden sonra düşer: فَانْصُرْنَا (fe'nsurna), “öyleyse bize yardım et”.",
+    "Sonu meczum bir muzarinin sonudur: sükun; unsuru'da olduğu gibi nunsuz; veya اِرْمِ (irmi), “at!” fiilinde olduğu gibi illetli son harf olmadan. Basralılar onun yalnız meczuma benzediğini söyler. Onlara göre emir mebnidir, çünkü muzariyi isme benzeten harfi kaybetmiştir. Kufeliler onun meczum olduğunu söyler, Acurrumiyye de onlara uyar. Sigalar ikisine göre de aynıdır."
+  ],
+  "recognise": [
+    "Bir şey ister ve onu muhataptan ister.",
+    "Muhatap kadının ya'sını alır: اِضْرِبْ (idrib), اِضْرِبِي (idribi). İki alamet de gereklidir. صَهْ (sah), “sus!” ister ama ya'yı almaz, öyleyse fiil ma'nasında bir isimdir.",
+    "Önünde “sen” te'si yoktur. لَا تَنْصُرْ (la tensur), “yardım etme!” sözünde vardır: o nehydir.",
+    "Fiilini bulmak için muzariye dönün. Hemzenin harekesi yardım eder: unsur'da olduğu gibi zamme, u'lu bir muzariyi, yensuru'yu gösterir."
+  ],
+  "kinds": [
+    {
+      "name": "Muhataba",
+      "text": "Asıl emir: harfsiz, kendine ait bir siga. “Yardım et!”"
+    },
+    {
+      "name": "Orada olmayana",
+      "text": "Emir lamı ile meczum fiil-i muzari: “yardım etsin”. Kafiye bunu emir saymaz."
+    },
+    {
+      "name": "Meçhulde",
+      "text": "Meçhulün emir sigası yoktur, bu yüzden lam muhatap için bile kullanılır: “sana yardım edilsin!”."
+    },
+    {
+      "name": "Nehy",
+      "text": "Emir değil, onun karşılığıdır: la ile meczum fiil-i muzari, “yardım etme!”."
+    }
   ],
   "examples": [
     {
-      "text": "unsur, yardım et! (bir erkeğe)."
+      "text": "Yardım et! (bir erkeğe)",
+      "source": "Emsile",
+      "irab": [
+        {
+          "role": "kökü n-s-r, tensuru'dan: te atılmış, zammeli bir vasl hemzesi eklenmiştir; sükun üzere mebni; faili müstetir bir “sen”dir"
+        }
+      ]
     },
     {
-      "text": "idribi, vur! (bir kadına)."
+      "text": "Vur! (bir kadına)",
+      "source": "Katrü'n-neda",
+      "irab": [
+        {
+          "role": "kökü d-r-b, tadribine'den; nunun hazfi üzere mebni; ya failidir, mahallen merfu"
+        }
+      ]
+    },
+    {
+      "text": "Öyleyse kafir kavme karşı bize yardım et.",
+      "source": "Bakara 2/286",
+      "irab": [
+        {
+          "role": "fe atf harfidir, ondan sonra hemze söylenmez; emir, sükun üzere mebni, faili müstetir bir “sen”; -na mef'ulüdür, mahallen mansub"
+        },
+        {
+          "role": "cer harfi ve ismi, kesre ile mecrur; fiile mütealliktir"
+        },
+        {
+          "role": "el-kavm'ın na'tıdır, ya ile mecrur"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "اُنْصُرْ (unsur), “yardım et!” ve لَمْ تَنْصُرْ (lem tensur), “yardım etmedin” aynı sonla biter. İkincisinin te'si ve sükuna sebep olan bir amili, lem'i vardır. Emirde ikisi de yoktur."
+    },
+    {
+      "text": "صَهْ (sah), bir emir gibi “sus!” demektir, ama isimdir. Muhatap kadının ya'sını almaz. Emir ise şahsa göre değişir: idrib, idribi, idribu."
     }
   ]
 }

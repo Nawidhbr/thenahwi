@@ -3,23 +3,102 @@
   "transliteration": "al-ajwaf",
   "alsoKnownAs": [
     "ajwaf",
+    "al-ajwaf",
+    "fi'l ajwaf",
     "verbe concave",
-    "verbe creux",
-    "deuxième radicale faible"
+    "verbe concave arabe",
+    "verbe creux arabe",
+    "verbe à deuxième radicale faible",
+    "dhu al-thalatha",
+    "conjugaison de qala",
+    "mu'tall al-'ayn"
   ],
-  "definition": "Un verbe dont la lettre radicale du milieu est un wâw ou un yâ', comme qâla (q-w-l) et bâ'a (b-y-'), appelé « creux » parce que son milieu est vide d'une lettre saine.",
+  "definition": "Un verbe dont la lettre radicale du milieu est un wâw ou un yâ', comme qâla, « il a dit », de q-w-l, et bâ'a, « il a vendu », de b-y-'.",
+  "facts": {
+    "english": "Verbe concave",
+    "opposite": "الصَّحِيحُ (al-sahîh), le verbe sain"
+  },
   "body": [
-    "Au passé, la lettre faible du milieu devient alif (qâla, bâ'a) ; au présent, elle apparaît comme une voyelle longue (yaqûlu, yabî'u) ; à l'impératif et au jazm, quand la dernière lettre est sans voyelle, elle tombe (qul). Le participe actif met une hamza à sa place (qâ'il). Les livres l'appellent aussi dhû al-thalâtha, « celui des trois », puisque son passé à la première personne a trois lettres (qultu)."
+    "La lettre radicale du milieu de قَالَ (qâla), « il a dit », est un wâw : q-w-l. Celle de بَاعَ (bâ'a), « il a vendu », est un yâ' : b-y-'. Ajwaf veut dire « creux » : l'intérieur du verbe est vide d'une lettre saine, comme l'explique Marâh al-arwâh. Au passé, les deux lettres sont devenues un alif, parce qu'elles avaient une voyelle après une fatha : qâla était قَوَلَ (qawala).",
+    "Au présent, la voyelle de la lettre faible recule vers la lettre qui la précède, qui était quiescente (sans voyelle), et il reste une voyelle longue : يَقُولُ (yaqûlu) de yaqwulu, يَبِيعُ (yabî'u) de yabyi'u. Dans يَخَافُ (yakhâfu), « il craint », de yakhwafu, le wâw devient ensuite lui aussi un alif.",
+    "Quand la dernière lettre est quiescente, deux lettres quiescentes se rencontreraient, et la faible tombe : قُلْتُ (qultu), « j'ai dit », بِعْتُ (bi'tu), « j'ai vendu », قُلْ (qul), « dis ! ». La première lettre en garde une trace : une damma pour le wâw, une kasra pour le yâ'. خِفْتُ (khiftu), « j'ai craint », a une kasra bien que sa lettre soit un wâw, parce que sa forme d'origine est khawifa. Quand la dernière lettre a une voyelle, la voyelle longue est de retour : قُولَا (qûlâ), « dites ! » à deux.",
+    "Le participe actif a une hamza à la place de la lettre faible : قَائِلٌ (qâ'ilun), « disant ». Le participe passif a perdu une lettre : مَقُولٌ (maqûlun), « dit », de maqwûl. Sîbawayh dit que c'est le wâw ajouté qui est tombé, al-Akhfash que c'est la lettre radicale."
+  ],
+  "recognise": [
+    "Cherchez un passé de trois lettres avec un alif au milieu : qâla, bâ'a, khâfa, « il a craint ».",
+    "Regardez le présent : un û long indique un wâw, un î long un yâ'. Avec un â long, comme dans yakhâfu, interrogez le masdar : khawf, « crainte », a un wâw.",
+    "Ajoutez -tu, « je » : le milieu disparaît et il reste trois lettres, qultu. Les livres disent donc aussi dhû al-thalâtha, « celui des trois »."
+  ],
+  "kinds": [
+    {
+      "name": "Avec un wâw",
+      "text": "Un û long au présent, et une damma devant -tu : qultu."
+    },
+    {
+      "name": "Avec un yâ'",
+      "text": "Un î long au présent, et une kasra devant -tu : bi'tu."
+    },
+    {
+      "name": "Avec une kasra dans sa forme d'origine",
+      "text": "Sur la mesure fa'ila yaf'alu : un â long au présent, et une kasra devant -tu, quelle que soit la lettre."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le verbe concave est faible au milieu, le verbe défectueux à la fin. Qâla et رَمَى (ramâ), « il a lancé », ont tous deux un alif au passé, mais dans qâla une lettre le suit. Devant -tu, le verbe concave perd sa lettre faible, qultu ; le verbe défectueux la montre, رَمَيْتُ (ramaytu), « j'ai lancé »."
+    }
   ],
   "examples": [
     {
-      "text": "qâla, yaqûlu, qul : de q-w-l."
+      "text": "qâla yaqûlu, « dire », de q-w-l.",
+      "source": "al-Maqsûd",
+      "irab": [
+        {
+          "role": "passé, de qawala sur la mesure fa'ala : le wâw avait une voyelle après une fatha et est devenu un alif"
+        },
+        {
+          "role": "mudâri', de yaqwulu sur la mesure yaf'ulu : la damma a reculé vers le qâf, et le wâw est maintenant un û long"
+        }
+      ]
     },
     {
-      "text": "bâ'a, yabî'u : de b-y-'."
+      "text": "bâ'a yabî'u, « vendre », de b-y-'.",
+      "source": "Marâh al-arwâh",
+      "irab": [
+        {
+          "role": "passé, de baya'a sur la mesure fa'ala : le yâ' est devenu un alif"
+        },
+        {
+          "role": "mudâri', de yabyi'u sur la mesure yaf'ilu : la kasra a reculé vers le bâ'"
+        }
+      ]
     },
     {
-      "text": "qâ'il, le participe actif : une hamza à la place du wâw."
+      "text": "qâ'il, « disant », le participe actif.",
+      "source": "al-Maqsûd",
+      "irab": [
+        {
+          "role": "racine q-w-l, mesure fâ'il, de qâwil : l'alif du schème a rencontré l'alif fait du wâw, et le second est devenu une hamza"
+        }
+      ]
+    },
+    {
+      "text": "Dis : Il est Dieu, Un.",
+      "source": "al-Ikhlâs 112:1",
+      "irab": [
+        {
+          "role": "impératif, de uqwul : la damma a reculé vers le qâf, le wâw est tombé devant le lâm quiescent, et la hamza n'était plus nécessaire ; son agent est caché : « tu »"
+        },
+        {
+          "role": "pronom de l'affaire (damîr al-sha'n), « il en est ainsi que » ; sujet (mubtada'), en position de raf'"
+        },
+        {
+          "role": "sujet (mubtada') de la phrase qui l'explique, au raf' par la damma"
+        },
+        {
+          "role": "son prédicat (khabar), au raf' par la damma ; cette phrase est le prédicat (khabar) de huwa"
+        }
+      ]
     }
   ]
 }

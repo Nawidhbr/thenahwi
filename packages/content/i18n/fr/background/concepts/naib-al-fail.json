@@ -4,21 +4,112 @@
   "alsoKnownAs": [
     "naib al-fail",
     "nâ'ib al-fâ'il",
+    "naib fail",
+    "na'ib al-fa'il",
     "substitut de l'agent",
+    "pro-agent",
+    "sujet du verbe passif",
+    "sujet du passif en arabe",
+    "voix passive en arabe",
     "al-maf'ul alladhi lam yusamma fa'iluh",
-    "al-maf'ûl alladhî lam yusamma fâ'iluh"
+    "maf'ul ma lam yusamma fa'iluhu"
   ],
-  "definition": "Le nom marfû' après un verbe au passif, qui se tient là où se tiendrait l'agent : celui sur qui l'acte a été fait.",
+  "definition": "Le nom au raf' après un verbe au passif, qui se tient là où se tiendrait l'agent : « Zayd » dans duriba Zaydun, « Zayd a été frappé ».",
+  "facts": {
+    "english": "Sujet du verbe passif",
+    "state": "Le raf', toujours",
+    "asks": "À qui ou à quoi l'a-t-on fait ?",
+    "opposite": "fâ'il, l'agent lui-même"
+  },
   "body": [
-    "Quand l'agent est omis, le verbe est mis au passif et le complément d'objet prend la place de l'agent et son raf'. Al-Âjurrûmiyya l'appelle « l'objet dont l'agent n'est pas nommé » (al-maf'ûl alladhî lam yusamma fâ'iluh) et le définit comme le nom marfû' dont l'agent n'est pas mentionné avec lui.",
-    "Son verbe se reconnaît à ses voyelles : au passé, la première lettre prend la damma et l'avant-dernière la kasra (duriba) ; au présent, la première lettre prend la damma et l'avant-dernière la fatha (yudrabu). Comme l'agent, c'est un nom apparent ou un pronom."
+    "Prenez ضَرَبَ عَمْرٌو زَيْدًا (daraba 'Amrun Zaydan), « 'Amr a frappé Zayd », et omettez 'Amr. Le complément d'objet prend sa place et son état, le raf', et le verbe change de forme : ضُرِبَ زَيْدٌ (duriba Zaydun), « Zayd a été frappé ». Zayd est maintenant le substitut de l'agent. On omet un agent parce que tout le monde le connaît, parce que personne ne le connaît, par crainte ou par respect, ou pour être bref.",
+    "La nouvelle forme du verbe est le signe de tout cela. Au passé, la première lettre prend la damma et l'avant-dernière la kasra : duriba. Au présent, la première prend la damma et l'avant-dernière la fatha : يُضْرَبُ (yudrabu), « il est frappé ». Écrits sans voyelles, « Zayd a frappé » et « Zayd a été frappé » sont exactement pareils.",
+    "Le substitut reprend tout ce qui appartient à l'agent. Il est au raf', il vient après son verbe, et on ne peut pas l'omettre. Le verbe reste au singulier devant lui et prend un tâ' pour un féminin : كُتِبَتِ الرِّسَالَةُ (kutibati al-risâlatu), « la lettre a été écrite ».",
+    "S'il y a un complément d'objet, c'est lui le substitut, et tout le reste demeure au nasb. Un verbe sans complément d'objet peut avoir pour substitut un groupe prépositionnel, un adverbe ou un nom verbal, si celui-ci dit quelque chose de précis. Al-Kâfiya et al-Âjurrûmiyya l'appellent de son nom plus ancien, « l'objet dont l'agent n'est pas nommé ». Nâ'ib al-fâ'il est le nom qu'il porte dans l'Alfiyya et Qatr al-nadâ."
+  ],
+  "recognise": [
+    "Regardez d'abord les voyelles du verbe : une damma au début, puis une kasra (passé) ou une fatha (présent) avant la dernière lettre. C'est un passif.",
+    "Prenez le nom au raf' qui le suit. Demandez « à qui l'a-t-on fait ? », non « qui l'a fait ? ».",
+    "S'il n'y a pas de nom de ce genre, cherchez un pronom, comme le -tu dans ضُرِبْتُ (duribtu), « j'ai été frappé ».",
+    "S'il n'y a pas non plus de pronom, un groupe prépositionnel peut être le substitut, comme dans murra bi-Zaydin, « on est passé près de Zayd »."
+  ],
+  "kinds": [
+    {
+      "name": "Le complément d'objet",
+      "text": "Le premier choix : là où il y a un complément d'objet, les Basriens ne laissent rien d'autre être le substitut."
+    },
+    {
+      "name": "Une particule du jarr avec son nom",
+      "text": "Le nom garde sa kasra et n'est qu'en position de raf'. Le verbe reste au masculin."
+    },
+    {
+      "name": "Un nom verbal",
+      "text": "Seulement si un mot comme une épithète le restreint : « quand il sera soufflé dans la Trompe un seul souffle » (al-Hâqqa 69:13)."
+    },
+    {
+      "name": "Un adverbe",
+      "text": "Seulement un adverbe qui peut être plus qu'un adverbe : « on s'est assis devant l'émir ». 'Inda, « chez », ne le peut pas."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd a été frappé (al-Âjurrûmiyya)."
+      "text": "Zayd a été frappé.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, au passif, fixé sur la fatha"
+        },
+        {
+          "role": "le substitut de l'agent, au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "'Amr est honoré (al-Âjurrûmiyya)."
+      "text": "'Amr est honoré.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "mudâri' au passif, au raf' par la damma"
+        },
+        {
+          "role": "le substitut de l'agent, au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Et l'homme a été créé sans force. L'agent est omis parce qu'Il est connu.",
+      "source": "al-Nisâ' 4:28",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; verbe au passé, au passif, fixé sur la fatha"
+        },
+        {
+          "role": "le substitut de l'agent, au raf' par la damma"
+        },
+        {
+          "role": "hâl, au nasb par la fatha"
+        }
+      ]
+    },
+    {
+      "text": "La lettre a été écrite.",
+      "source": "l'Alfiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, au passif, fixé sur la fatha ; le tâ' marque le féminin, avec une kasra seulement parce que la lettre suivante n'a pas de voyelle"
+        },
+        {
+          "role": "le substitut de l'agent, au raf' par la damma"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tous deux sont au raf' après leur verbe. L'acte vient du fâ'il ou est en lui ; il tombe sur le substitut. Dans ضَرَبَ زَيْدٌ (daraba Zaydun), Zayd a frappé ; dans ضُرِبَ زَيْدٌ (duriba Zaydun), il a été frappé. Al-Zamakhsharî compte tout de même le substitut comme un fâ'il ; Ibn al-Hâjib lui donne une catégorie à part."
+    },
+    {
+      "text": "Par le sens, le substitut est toujours un complément d'objet : l'acte tombe sur lui. Par la forme, il ne l'est pas. Après un verbe à l'actif, Zayd est au nasb, Zaydan ; après le passif, il est au raf', Zaydun."
     }
   ]
 }

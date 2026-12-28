@@ -2,21 +2,98 @@
   "name": "Bina",
   "alsoKnownAs": [
     "bina",
+    "bina nedir",
     "mebni",
-    "mebni kelime",
-    "sonu değişmeyen"
+    "mebni nedir",
+    "mebni kelimeler",
+    "mebni isimler",
+    "mu'reb ve mebni",
+    "zamm üzere mebni",
+    "fetha üzere mebni",
+    "binai"
   ],
-  "definition": "Onda ne amel ederse etsin sonu aynı kalan bir kelimenin durumu; böyle bir kelime mebnidir.",
+  "definition": "Sonu, amili ne olursa olsun aynı kalan kelimenin durumu; haulai, “bunlar”, gibi. Böyle bir kelimeye mebni denir.",
+  "facts": {
+    "english": "Karşılığı yok",
+    "opposite": "i'rab, değişen son"
+  },
   "body": [
-    "هٰذَا (bu) her yerde هٰذَا olarak kalır: جَاءَ هٰذَا، رَأَيْتُ هٰذَا، مَرَرْتُ بِهٰذَا. Bütün harfler mebnidir; fiil-i mazi, emir ve zamirler ile ism-i işaretler gibi bazı isimler de öyledir.",
-    "Mebni bir kelime, mu'reb bir kelimenin değişeceği bir yerde durduğunda nahivci onun ref', nasb veya hafz mahallinde olduğunu söyler (fi mahalli…); çünkü sonu göstermese de görevi açıktır."
+    "هَؤُلَاءِ (haulai), “bunlar”, her cümlede -i ile biter: ca'eni haulai, “bana bunlar geldi”; raeytü haulai, “bunları gördüm”; merartü bi-haulai, “bunlara uğradım”. Zeyd üç kere değişirdi. Değişmeyen kelime mebnidir, durumu da binadır; bina sözlükte “yapı kurmak” demektir.",
+    "Üç sınıf aslen mebnidir: bütün harfler, fiil-i mazi ve emir. (Kufeliler emri meczum fiil sayar.) Fiil-i muzari ancak kadınların nunu veya te'kid nunu ona doğrudan bitişince mebni olur, يَضْرِبْنَ (yadribne), “onlar (kadınlar) vurur”, gibi.",
+    "İsimlerin değişmesi beklenir. Bir isim ancak harfe benzediği için mebni olur. İbn Malik dört benzerlik sayar: darabtü'nün (“vurdum”) te'si gibi harf kadar kısadır; meta (“ne zaman?”) gibi bir harfin ma'nasını taşır; bir fiilin yerini tutar ve ona asla amel edilmez; veya ellezi (“-en, -dığı”) gibi kendisinden sonra her zaman bir cümleye muhtaçtır. Bu yüzden zamirler, ism-i işaretler ve ism-i mevsullerin çoğu mebnidir. İbnü'l-Hacib bunlara, sayı sayarken olduğu gibi tek başına söylenen ismi ekler: ona henüz bir şey amel etmemiştir.",
+    "Bu sonların kendi adları vardır: zamm, feth, kesr ve sükun. Ref', nasb, cerr ve cezm adları değişen sonlar için saklanır. Mebni bir kelime fail olunca onun “ref' mahallinde” olduğunu söyleriz. Bu sitedeki i'rab tahlillerinde sabit fethe çok defa kısaca fetha denir; birçok kitap da böyle yapar."
+  ],
+  "recognise": [
+    "Harf, fiil-i mazi veya emir: mebni.",
+    "Fiil-i muzari: yalnız kadınların nunu veya te'kid nunu ile mebni.",
+    "İsim: zamir mi, “bu” veya “şu” mu, “-en” veya “-dığı” diyen ism-i mevsul mü, bir soru kelimesi mi? Bunlar hemen her zaman mebnidir.",
+    "Kelimeyi fail olarak, mef'ul olarak ve bi-'den sonra deneyin. Son aynı kalıyorsa son harfe bakın: el-feta, “genç”, gibi bir elif mi? Öyleyse kelime kurala göre değişiyor, yalnız harekeleri işitilmiyor olabilir."
+  ],
+  "kinds": [
+    {
+      "name": "Sükun üzere",
+      "text": "En hafifi olduğu için binanın aslı: “kaç?”"
+    },
+    {
+      "name": "Feth üzere",
+      "text": "“Nerede?” ve fiil-i mazi: nasara, “yardım etti”."
+    },
+    {
+      "name": "Kesr üzere",
+      "text": "“Bunlar”. Hiçbir fiil kesr üzere mebni değildir."
+    },
+    {
+      "name": "Zamm üzere",
+      "text": "“-dığı yer” ve kendisinden sonraki isim söylenmediğinde kablü, “önce”."
+    }
+  ],
+  "compare": [
+    {
+      "text": "الْفَتَى (el-feta), “genç”, de her yerde aynı okunur, ama mebni değildir. Elifi hareke taşıyamaz, bu yüzden harekeleri takdir edilir. Haulai'de ise son harf hareke taşır, ama hareke yine de hiç değişmez."
+    }
   ],
   "examples": [
     {
-      "text": "haza, bu: sükun üzere mebni."
+      "text": "Bu: ism-i işaret, sükun üzere mebni."
     },
     {
-      "text": "nasara: fiil-i mazi fetha üzere mebnidir."
+      "text": "Yardım etti: fiil-i mazi feth üzere mebnidir."
+    },
+    {
+      "text": "Bunlar kalktı.",
+      "source": "Hidayetü'n-nahv",
+      "irab": [
+        {
+          "role": "fiil-i mazi, feth üzere mebni"
+        },
+        {
+          "role": "failidir, kesr üzere mebni, mahallen merfu"
+        }
+      ]
+    },
+    {
+      "text": "Emir önce de sonra da Allah'ındır.",
+      "source": "Rum 30/4",
+      "irab": [
+        {
+          "role": "li- cer harfi ve mecruru, kesre ile mecrur; öne alınmış haber"
+        },
+        {
+          "role": "mübteda, zamme ile merfu"
+        },
+        {
+          "role": "cer harfi, sükun üzere mebni"
+        },
+        {
+          "role": "zamm üzere mebni, mahallen mecrur; “ondan önce” kastedilmiş, “ondan” söylenmemiştir"
+        },
+        {
+          "role": "vav atf harfi; yine min"
+        },
+        {
+          "role": "zamm üzere mebni, mahallen mecrur"
+        }
+      ]
     }
   ]
 }

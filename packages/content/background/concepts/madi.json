@@ -3,7 +3,17 @@
   "name": "The past tense (māḍī)",
   "arabic": "الْفِعْلُ الْمَاضِي",
   "transliteration": "al-fiʿl al-māḍī",
-  "alsoKnownAs": ["madi", "māḍī", "maadi", "fiil madi", "past tense", "perfect", "perfect tense", "past verb", "al-māḍī"],
+  "alsoKnownAs": [
+    "madi",
+    "māḍī",
+    "maadi",
+    "fiil madi",
+    "past tense",
+    "perfect",
+    "perfect tense",
+    "past verb",
+    "al-māḍī"
+  ],
   "category": "verb",
   "definition": "The verb for an act that was done before the moment of speaking: naṣara, “he helped”. Its last vowel does not depend on the words around it.",
   "facts": {
@@ -47,17 +57,23 @@
     {
       "arabic": "نَصَرَ",
       "text": "He helped.",
-      "source": "al-Amthila",
+      "source": "al-Amthila al-mukhtalifa",
       "irab": [
-        { "word": "نَصَرَ", "role": "root n-ṣ-r, pattern faʿala; past verb, fixed on fatḥa; its doer is a hidden “he”" }
+        {
+          "word": "نَصَرَ",
+          "role": "root n-ṣ-r, pattern faʿala; past verb, fixed on fatḥa; its doer is a hidden “he”"
+        }
       ]
     },
     {
       "arabic": "نَصَرْنَا",
       "text": "We helped.",
-      "source": "al-Amthila",
+      "source": "al-Amthila al-mukhtalifa",
       "irab": [
-        { "word": "نَصَرْنَا", "role": "the same root; past verb, fixed on sukūn; -nā is its doer, in the place of rafʿ" }
+        {
+          "word": "نَصَرْنَا",
+          "role": "the same root; past verb, fixed on sukūn; -nā is its doer, in the place of rafʿ"
+        }
       ]
     },
     {
@@ -65,8 +81,14 @@
       "text": "Zayd went out.",
       "source": "Bināʾ al-afʿāl",
       "irab": [
-        { "word": "خَرَجَ", "role": "root kh-r-j, pattern faʿala; past verb, fixed on fatḥa" },
-        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma" }
+        {
+          "word": "خَرَجَ",
+          "role": "root kh-r-j, pattern faʿala; past verb, fixed on fatḥa"
+        },
+        {
+          "word": "زَيْدٌ",
+          "role": "its doer (fāʿil), in rafʿ with ḍamma"
+        }
       ]
     },
     {
@@ -74,10 +96,22 @@
       "text": "And God spoke to Moses indeed.",
       "source": "al-Nisāʾ 4:164",
       "irab": [
-        { "word": "وَكَلَّمَ", "role": "the wāw joins; past verb on faʿʿala, fixed on fatḥa" },
-        { "word": "اللَّهُ", "role": "its doer, in rafʿ with ḍamma" },
-        { "word": "مُوسَى", "role": "direct object, in naṣb; the fatḥa cannot be heard on the final alif" },
-        { "word": "تَكْلِيمًا", "role": "absolute object (mafʿūl muṭlaq), in naṣb with fatḥa: it strengthens the verb" }
+        {
+          "word": "وَكَلَّمَ",
+          "role": "the wāw joins; past verb on faʿʿala, fixed on fatḥa"
+        },
+        {
+          "word": "اللَّهُ",
+          "role": "its doer, in rafʿ with ḍamma"
+        },
+        {
+          "word": "مُوسَى",
+          "role": "direct object, in naṣb; the fatḥa cannot be heard on the final alif"
+        },
+        {
+          "word": "تَكْلِيمًا",
+          "role": "absolute object (mafʿūl muṭlaq), in naṣb with fatḥa: it strengthens the verb"
+        }
       ]
     }
   ],
@@ -92,22 +126,77 @@
     }
   ],
   "passages": [
-    { "book": "hidaya", "lesson": 47, "text": 0 },
-    { "book": "qatr", "lesson": 2, "text": 0 },
-    { "book": "kafiya", "lesson": 183, "text": 0 }
+    {
+      "book": "hidaya",
+      "lesson": 47,
+      "text": 0
+    },
+    {
+      "book": "qatr",
+      "lesson": 2,
+      "text": 0
+    },
+    {
+      "book": "kafiya",
+      "lesson": 183,
+      "text": 0
+    }
   ],
   "lessons": [
-    { "book": "amthila", "lesson": 3 },
-    { "book": "ajurrumiyya", "lesson": 9 },
-    { "book": "izzi", "lesson": 6 },
-    { "book": "marah", "lesson": 7 },
-    { "book": "hidaya", "lesson": 47 },
-    { "book": "qatr", "lesson": 2 },
-    { "book": "shafiya", "lesson": 14 },
-    { "book": "kafiya", "lesson": 183 }
+    {
+      "book": "amthila",
+      "lesson": 3
+    },
+    {
+      "book": "ajurrumiyya",
+      "lesson": 9
+    },
+    {
+      "book": "izzi",
+      "lesson": 6
+    },
+    {
+      "book": "marah",
+      "lesson": 7
+    },
+    {
+      "book": "hidaya",
+      "lesson": 47
+    },
+    {
+      "book": "qatr",
+      "lesson": 2
+    },
+    {
+      "book": "shafiya",
+      "lesson": 14
+    },
+    {
+      "book": "kafiya",
+      "lesson": 183
+    }
   ],
-  "quiz": ["amthila-3-4", "qatr-2-1", "qatr-2-4", "kafiya-183-3", "kafiya-183-4"],
-  "related": ["fil", "mudari", "amr", "majhul", "bina", "abwab"],
+  "quiz": [
+    "amthila-3-4",
+    "qatr-2-1",
+    "qatr-2-4",
+    "kafiya-183-3",
+    "kafiya-183-4"
+  ],
+  "related": [
+    "fil",
+    "mudari",
+    "amr",
+    "majhul",
+    "bina",
+    "abwab"
+  ],
   "term": "madi",
-  "books": ["ajurrumiyya", "izzi", "qatr", "shafiya", "kafiya"]
+  "books": [
+    "ajurrumiyya",
+    "izzi",
+    "qatr",
+    "shafiya",
+    "kafiya"
+  ]
 }

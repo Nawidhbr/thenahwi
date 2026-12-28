@@ -4,20 +4,114 @@
   "alsoKnownAs": [
     "majhul",
     "majhûl",
+    "al-majhul",
+    "majhoul",
     "passif",
+    "passif en arabe",
+    "voix passive arabe",
     "mabni lil-majhul",
-    "mabnî li-l-majhûl"
+    "mabnî li-l-majhûl",
+    "verbe à la voix passive arabe"
   ],
-  "definition": "Le verbe dont l'agent n'est pas nommé, construit pour son complément d'objet : au passé avec u sur la première lettre et i devant la dernière (nusira), au présent avec u sur le préfixe et a devant la dernière (yunsaru).",
+  "definition": "Le verbe dont l'agent n'est pas nommé : nusira, « il a été aidé », de nasara. Ses voyelles changent, et le complément d'objet prend la place de l'agent.",
+  "facts": {
+    "english": "Voix passive",
+    "state": "Le nom dont il parle est au raf'",
+    "opposite": "Al-ma'lûm, l'actif"
+  },
   "body": [
-    "Les livres l'appellent le verbe « construit pour l'inconnu » (al-mabnî li-l-majhûl) ou « pour l'objet » (li-l-maf'ûl), et le nom qui prend la place de l'agent le nâ'ib al-fâ'il (le substitut de l'agent). Ses formes se font à partir de l'actif en changeant les voyelles, et chaque classe donne le même schème ; le moteur des tableaux de conjugaison les forme à partir du verbe actif."
+    "Dans ضُرِبَ زَيْدٌ (duriba Zaydun), « Zayd a été frappé », personne ne dit qui a frappé. L'agent a été omis. Zayd était le complément d'objet ; il se tient maintenant à la place de l'agent et en a le raf'. Le verbe montre le changement par ses voyelles. On l'appelle majhûl, « inconnu », parce que son agent n'est pas nommé. Les livres disent aussi « le verbe dont l'agent n'est pas nommé » et « construit pour l'objet ».",
+    "La règle est courte. Au passé, la première lettre prend une damma et l'avant-dernière une kasra : نُصِرَ (nusira), « il a été aidé », أُكْرِمَ (ukrima), « il a été honoré ». Au mudâri', la première lettre prend une damma et l'avant-dernière une fatha : يُنْصَرُ (yunsaru), « il est aidé ». Les voyelles de l'actif n'y changent rien, et les terminaisons restent : نُصِرْتُ (nusirtu), « j'ai été aidé ».",
+    "Les verbes qui commencent par un tâ' ajouté ou par une hamza de liaison ont besoin d'une damma de plus, par crainte de la confusion. Sans elle, تُعُلِّمَ (tu'ullima), « cela a été appris », sonnerait à la pause comme تُعَلِّمُ (tu'allimu), « tu enseignes ».",
+    "En règle générale, seul un verbe qui prend un complément d'objet a un passif, car quelque chose doit prendre la place de l'agent. Un groupe de mots le peut aussi : مُرَّ بِزَيْدٍ (murra bi-Zaydin), « on est passé près de Zayd ». L'agent peut être omis parce que tout le monde le connaît, parce que personne ne le connaît, ou parce qu'on préfère ne pas le nommer. « L'homme a été créé faible » (al-Nisâ' 4:28) : le Créateur est connu."
+  ],
+  "recognise": [
+    "Écoutez la première lettre. Une damma en tête d'un verbe au passé en est la marque : duriba, ukrima.",
+    "Au mudâri', la damma ne suffit pas, car يُكْرِمُ (yukrimu), « il honore », est actif. Regardez l'avant-dernière lettre : avec une fatha, يُكْرَمُ (yukramu), c'est « il est honoré ».",
+    "Regardez le nom au raf' qui le suit. C'est celui sur qui l'acte est tombé.",
+    "Dans un texte sans voyelles, les deux lectures peuvent être possibles. Demandez qui a pu faire l'acte, et si le complément d'objet est là."
+  ],
+  "kinds": [
+    {
+      "name": "Le passé",
+      "text": "Une damma sur la première lettre, une kasra avant la dernière. Dans le verbe nu, toujours fu'ila."
+    },
+    {
+      "name": "Le présent et le futur",
+      "text": "Une damma sur le préfixe, une fatha avant la dernière lettre. Dans le verbe nu, toujours yuf'alu."
+    },
+    {
+      "name": "Avec une hamza de liaison",
+      "text": "La troisième lettre prend elle aussi une damma : « il a été sorti »."
+    },
+    {
+      "name": "Avec un tâ' ajouté en tête",
+      "text": "La deuxième lettre prend elle aussi une damma : « il a été appris »."
+    },
+    {
+      "name": "Avec une lettre faible au milieu",
+      "text": "Le passé prend une kasra, « il a été dit ». Au mudâri', la lettre faible est un alif, yuqâlu."
+    }
+  ],
+  "compare": [
+    {
+      "text": "كَسَرْتُهُ فَانْكَسَرَ (kasartuhu fa-nkasara), c'est « je l'ai cassé, et il s'est cassé ». Inkasara est un verbe actif avec des lettres ajoutées, et la chose qui s'est cassée est son agent. Dans duriba Zaydun, aucune lettre n'est ajoutée, seules les voyelles changent, et Zayd n'est pas l'agent : il remplace quelqu'un qui est omis."
+    },
+    {
+      "text": "ضُرِبَ (duriba), « il a été frappé », est un verbe : il a un temps. مَضْرُوبٌ (madrûbun), « frappé », est un nom qui décrit quelqu'un, et il prend le tanwîn comme les autres noms."
+    }
   ],
   "examples": [
     {
-      "text": "nusira, yunsaru : le passif de nasara."
+      "text": "Zayd a été aidé.",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "racine n-s-r, schème fu'ila ; verbe au passé, au passif, fixé sur la fatha"
+        },
+        {
+          "role": "substitut de l'agent (nâ'ib al-fâ'il), au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "duriba, yudrabu : le passif de daraba."
+      "text": "Zayd est frappé.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "racine d-r-b, schème yuf'alu ; mudâri' au passif, au raf' par la damma"
+        },
+        {
+          "role": "substitut de l'agent, au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "La missive a été écrite.",
+      "source": "l'Alfiyya",
+      "irab": [
+        {
+          "role": "racine k-t-b, schème fu'ila ; verbe au passé, au passif ; le tâ' marque le féminin, et sa kasra ne fait que le lier au mot suivant"
+        },
+        {
+          "role": "substitut de l'agent, au raf' par la damma"
+        }
+      ]
+    },
+    {
+      "text": "Et l'homme a été créé faible.",
+      "source": "al-Nisâ' 4:28",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; verbe au passé, au passif, fixé sur la fatha"
+        },
+        {
+          "role": "substitut de l'agent, au raf' par la damma"
+        },
+        {
+          "role": "hâl, au nasb par la fatha : la manière d'être dans laquelle il a été créé"
+        }
+      ]
     }
   ]
 }

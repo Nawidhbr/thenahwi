@@ -1,0 +1,117 @@
+{
+  "name": "Le pronom caché (damîr mustatir)",
+  "transliteration": "al-damîr al-mustatir",
+  "alsoKnownAs": [
+    "damir mustatir",
+    "dhamir moustatir",
+    "al-damir al-mustatir",
+    "damir mustatar",
+    "pronom caché",
+    "pronom sous-entendu",
+    "pronom implicite",
+    "sujet sous-entendu en arabe",
+    "wâjib al-istitâr",
+    "jâ'iz al-istitâr"
+  ],
+  "definition": "Un agent visé dans le verbe mais que l'on n'entend pas : dans Zaydun qâma, « Zayd s'est levé », le verbe contient un « il » caché.",
+  "facts": {
+    "english": "Pas d'équivalent ; un pronom sujet implicite",
+    "state": "En position de raf', toujours",
+    "asks": "Qui le fait, si personne n'est nommé ?",
+    "opposite": "Damîr bâriz (le pronom apparent, que l'on entend)"
+  },
+  "body": [
+    "Tout verbe a un agent, et l'agent vient après lui. Dans زَيْدٌ قَامَ (Zaydun qâma), « Zayd s'est levé », Zayd vient avant ; il est donc le sujet de la phrase et non l'agent de qâma. L'agent est un pronom, huwa, « il », que l'on vise sans le dire. De même اِضْرِبْ (idrib), « frappe ! », est un seul mot sur le papier et pourtant une phrase entière, car « tu » y est caché.",
+    "Seul le pronom attaché du raf' peut se cacher. L'agent est presque une partie de son verbe ; le verbe seul peut donc le montrer. Un complément d'objet ou un pronom au jarr que l'on ne dit pas est appelé supprimé (mahdhûf), non caché.",
+    "Au passé, il se cache pour « il » et « elle » : ضَرَبَ (daraba) et ضَرَبَتْ (darabat). Au mudâri', il se cache pour « je », « nous », « tu » (à un homme), « il » et « elle », et à l'impératif pour « tu » (à un homme). Dans toutes les autres formes, on entend une lettre, et cette lettre est le pronom : l'alif de ضَرَبَا (darabâ), le wâw de darabû, le yâ' de tadribîna. Sur ce yâ', al-Akhfash est d'un autre avis : pour lui, ce n'est qu'un signe, et l'agent y est caché aussi.",
+    "Le tâ' de darabat n'est pas un pronom, mais le signe du féminin. La preuve en est qu'il reste quand l'agent est nommé : ضَرَبَتْ هِنْدٌ (darabat Hindun), « Hind a frappé ». Si c'était un pronom, le verbe aurait deux agents."
+  ],
+  "recognise": [
+    "Trouvez le verbe et demandez qui fait l'acte.",
+    "Y a-t-il après lui un nom au raf' qui répond ? C'est alors l'agent, et rien n'est caché.",
+    "Y a-t-il à sa fin un pronom que vous pouvez entendre, comme -tu, -nâ ou -û ? Alors rien n'est caché non plus.",
+    "Sinon, la forme dit de quel pronom il s'agit : adribu cache anâ, nadribu nahnu, yadribu huwa, et tadribu cache anta ou hiya.",
+    "Essayez ensuite un nom à sa place. Si l'on peut dire yaqûmu Zaydun, il est seulement permis de le cacher ; si aucun nom ne convient, comme avec aqûmu, c'est nécessaire."
+  ],
+  "kinds": [
+    {
+      "name": "Nécessairement caché",
+      "text": "Aucun nom ne pourrait jamais prendre sa place : « je », « nous » et « tu » (à un homme) au mudâri', et « tu » à l'impératif."
+    },
+    {
+      "name": "Facultativement caché",
+      "text": "« Il » et « elle ». Un nom peut se tenir là à sa place : « Zayd, son père s'est levé »."
+    },
+    {
+      "name": "Caché dans un adjectif",
+      "text": "Dans les participes et les autres adjectifs. L'alif de dâribâni n'est pas un pronom, car il change : dâribayni. Un « eux deux » est donc caché derrière lui."
+    }
+  ],
+  "examples": [
+    {
+      "text": "Zayd s'est levé.",
+      "source": "l'Alfiyya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "verbe au passé, fixé sur la fatha ; son agent est un pronom caché, huwa, qui renvoie à Zayd ; la phrase est le prédicat"
+        }
+      ]
+    },
+    {
+      "text": "Hind a frappé.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "sujet (mubtada'), au raf' par la damma"
+        },
+        {
+          "role": "verbe au passé ; le tâ' est le signe du féminin ; son agent est un pronom caché, hiya, « elle » ; la phrase est le prédicat"
+        }
+      ]
+    },
+    {
+      "text": "Fais-le, je serai d'accord ; nous nous réjouissons quand tu remercies : les quatre pronoms cachés d'Ibn Mâlik en un seul vers.",
+      "source": "l'Alfiyya",
+      "irab": [
+        {
+          "role": "impératif, fixé sur le sukûn ; caché : anta, « tu »"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn, comme réponse à l'impératif ; caché : anâ, « je »"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn, comme badal de uwâfiq ; caché : nahnu, « nous »"
+        },
+        {
+          "role": "« quand », zarf de temps, fixé sur le sukûn ; mudâf à la phrase qui le suit"
+        },
+        {
+          "role": "mudâri' au raf' par la damma ; caché : anta, « tu »"
+        }
+      ]
+    },
+    {
+      "text": "Et ne donne pas en cherchant à recevoir davantage.",
+      "source": "al-Muddaththir 74:6",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; le lâ de l'interdiction, qui met le verbe au jazm"
+        },
+        {
+          "role": "mudâri' au jazm par le sukûn ; caché : anta, nécessairement"
+        },
+        {
+          "role": "mudâri' au raf' par la damma ; caché : anta ; la phrase est un hâl, en position de nasb"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Caché n'est pas la même chose que supprimé. Dans زَيْدٌ قَامَ (Zaydun qâma), l'agent est caché : le verbe le montre, et c'est un agent. Dans قَامَ الَّذِي ضَرَبْتُ (qâma alladhî darabtu), « celui que j'ai frappé s'est levé », un complément d'objet, -hu, a été supprimé et pourrait être rétabli."
+    }
+  ]
+}

@@ -2,23 +2,95 @@
   "name": "İbdal",
   "alsoKnownAs": [
     "ibdal",
+    "ibdâl",
     "harf değiştirme",
-    "ibdal harfleri"
+    "ibdal harfleri",
+    "huruf-ı ibdal",
+    "ifti'al te'si",
+    "iftial babı değişiklikleri",
+    "i'lal ve ibdal"
   ],
-  "definition": "Telaffuz kolaylığı için, illet harflerinin değişiklikleri dışında, bir kelimede bir harfin yerine başka bir harf koymak: hepsinden önce ifte'ale vezninin te'sinin belli harflerden sonra değişmesi.",
+  "definition": "Kelimede bir harfin yerine başkasını koymak: istebera [te ile] yerine istabera, “sabretti”; veznin te'si tı olmuştur.",
+  "facts": {
+    "english": "Karşılığı yok (ünsüz değişmesi)",
+    "asks": "Burada önce hangi harf vardı?"
+  },
   "body": [
-    "En bilinen örnek ifte'ale veznidir. Sad, dad, tı ve zı'dan sonra te'si tı olur (s-b-r'den istabera); dal, zel ve ze'den sonra dal olur (z-c-r'den izdecera); ilk harf olan vav veya ya da te olur ve onunla idğam edilir (v-'-d'den itte'ade). İbdal, illet harfinin hemzeye dönmesine de denir (k-v-l'den kail).",
-    "Kitaplar, birbirine girse de ibdali i'lalden ayırır ve ibdal harflerini sayar; İbn Usfur'un el-Mümti'i ve Şafiye onları eksiksiz ele alır; Ebu't-Tayyib el-Lugavi de ibdal edilmiş kelimeler üzerine bir kitap yazdı."
+    "Şafiye ibdali, bir harfi başka birinin yerine koymak olarak tarif eder. تُرَاثٌ (türasün), “miras”, v-r-s köküne aittir, öyleyse te'si bir vavın yerindedir. مَاءٌ (ma'ün), “su”, aslında mah idi: cem'i مِيَاهٌ (miyahün) he'yi yine taşır. Ad geniştir. İllet harflerinin dönmesini, kuralla yapılan başka değişiklikleri ve tek tek kelimelerde veya tek tek kabilelerden işitilen değişiklikleri içine alır.",
+    "En çok karşılaşılan kural ifte'ale vezninin kuralıdır; bu veznin eklenen te'si kendinden önceki harfe uyar. Sad, dad, tı ve zı'dan sonra tı olur: اصْطَبَرَ (istabera), “sabretti”. Dal, zel ve ze'den sonra dal olur: ازْدَجَرَ (izdecera), “alıkonuldu”. Birinci kök harfi vav veya ya ise o harfin kendisi te olur ve idğam edilir: اتَّعَدَ (itte'ade), “va'di kabul etti”. Değişiklik bütün sigalarda sürer.",
+    "Hemze çoğu zaman bir illet harfinin yerindedir. Kelimenin sonunda, eklenmiş bir eliften sonra böyledir: k-s-v'den كِسَاءٌ (kisa'ün), “giysi”. Ecvef fiilin ism-i failinde de böyledir: k-v-l'den قَائِلٌ (kailün), “diyen”.",
+    "Kitaplar ibdal harflerini farklı sayar. Merahu'l-ervah'ta on beş, Şafiye'de on dörttür. İbn Malik, kurala göre kullanılan dokuzunu hede'tü mutıya sözünde toplar."
+  ],
+  "recognise": [
+    "Akraba kelimeleri karşılaştırın. Ortak olan köktür: türas'ın yanında vavıyla وَرِثَ (verise), “miras aldı” durur.",
+    "İfte'ale vezninde sad, dad, tı, zı'dan sonra gelen tı'yı veya dal, zel, ze'den sonra gelen dal'i eklenen te sayın. Öyleyse izdecera'yı z-c-r altında arayın.",
+    "O veznin başındaki şeddeli bir te bir vavı gizleyebilir: ittaka, “sakındı”, v-k-y'dendir.",
+    "Uzun a'dan sonraki hemze çoğu zaman bir vavın veya ya'nın yerindedir: kail, بَائِعٌ (bai'un), “satan”."
+  ],
+  "kinds": [
+    {
+      "name": "Kurala göre vacip",
+      "text": "O şekildeki her kelimede yapılması gerekir: kail'in hemzesi, istabera'nın tı'sı."
+    },
+    {
+      "name": "Kurala göre caiz",
+      "text": "O şekildeki her kelimede yapılabilir: vucuh, “yüzler” yerine ucuh, çünkü zamme vav üzerinde ağırdır."
+    },
+    {
+      "name": "Yalnız işitilen",
+      "text": "Bazı kelimelerde bulunur, başkalarında örnek alınmaz: ma' kelimesinin he yerine gelen hemzesi."
+    }
   ],
   "examples": [
     {
-      "text": "istabera, ifte'ale vezninde s-b-r'den: sad'dan sonra te, tı olur."
+      "text": "istabera, “sabretti”: sad'dan sonra te yerine tı.",
+      "source": "Maksud",
+      "irab": [
+        {
+          "role": "ifte'ale'nin mazisi, kökü s-b-r: birinci kök harfi sad'dır, ondan sonra eklenen te tı olmuştur"
+        }
+      ]
     },
     {
-      "text": "izdecera, z-c-r'den: ze'den sonra te, dal olur."
+      "text": "izdecera, “alıkonuldu”: ze'den sonra te yerine dal.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "ifte'ale'nin mazisi, kökü z-c-r: ze'den sonra eklenen te dal olmuştur"
+        }
+      ]
     },
     {
-      "text": "itte'ade, v-'-d'den: vav te olur ve veznin te'siyle idğam edilir."
+      "text": "itte'ade, “va'di kabul etti”: kökün vavı yerine te.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "ifte'ale'nin mazisi, kökü v-'-d: vav te olmuş ve eklenen te ile idğam edilmiştir"
+        }
+      ]
+    },
+    {
+      "text": "Ve bir süre sonra hatırladı.",
+      "source": "Yusuf 12/45",
+      "irab": [
+        {
+          "role": "vav atf harfi; ifte'ale'nin mazisi, kökü z-k-r [zel ile]: eklenen te dal oldu, sonra zel de dal oldu ve idğam edildiler; faili müstetirdir: “o”"
+        },
+        {
+          "role": "zarf-ı zamandır, fetha ile mansub; muzaftır"
+        },
+        {
+          "role": "muzafun ileyh, kesre ile mecrur"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "قَالَ (kale), “dedi” fiilinde vavın elife dönmesi iki adın da altına girer. İ'lal yalnız illet harflerine bakar, ama harekeyi taşımayı ve düşürmeyi de kapsar. İbdal her harfe bakar, ama yalnız bir harfin başka biri yerine gelmesine."
+    },
+    {
+      "text": "Bedel nahvin bir kelimesidir: bir başkasına tabi' olan ve asıl kastedilen isim; جَاءَنِي زَيْدٌ أَخُوكَ (ca'eni Zeydün ahuke), “bana kardeşin Zeyd geldi” sözündeki ahuke gibi. İbdal ise bir kelimenin içinde olur."
     }
   ]
 }

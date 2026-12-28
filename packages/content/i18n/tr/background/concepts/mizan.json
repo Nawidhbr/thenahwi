@@ -1,22 +1,113 @@
 {
   "name": "Mizan-ı sarfi (fe'ale)",
   "alsoKnownAs": [
-    "mizan",
     "mizan-ı sarfi",
+    "mizan",
     "vezin",
-    "fe'ale"
+    "evzan",
+    "sarf vezinleri",
+    "fe'ale vezni",
+    "faü'l-fiil aynü'l-fiil lamü'l-fiil",
+    "Arapça kalıplar",
+    "kelime tartma"
   ],
-  "definition": "Faü'l-fiil, aynü'l-fiil ve lamü'l-fiil harfleri her kelimenin birinci, ikinci ve üçüncü kök harfini temsil eden فَعَلَ vezni.",
+  "definition": "Bir kelimenin yapısını göstermek için kök harflerinin yerine konan fe, ayn, lam: nasara fe'ale, yensuru yef'ulü vezninde tartılır.",
+  "facts": {
+    "english": "Kalıp (vezin)",
+    "asks": "Hangi harfler kökten, hangileri eklenmiş?",
+    "plural": "أَوْزَانٌ (evzan), müfredi vezn, “tartı”"
+  },
   "body": [
-    "Bir kelimenin şeklini anlatmak için sarf onu فعل ile tartar. نَصَرَ, فَعَلَ veznindedir: nun'u faü'l-fiil, sad'ı aynü'l-fiil, ra'sı lamü'l-fiildir. يَنْصُرُ, يَفْعُلُ vezninde, نَاصِرٌ de فَاعِلٌ veznindedir.",
-    "Köke eklenen harfler vezinde oldukları gibi görünür: أَكْرَمَ kelimesi أَفْعَلَ veznindedir, اِسْتَغْفَرَ kelimesi de اِسْتَفْعَلَ veznindedir. Böylece mizan, hangi harflerin köke ait olduğunu ve hangilerinin eklendiğini bir bakışta gösterir."
+    "Bir kelimenin nasıl kurulduğunu söylemek için sarf onu فَعَلَ (fe'ale), “yaptı” ile tartar. Birinci kök harfini fe, ikincisini ayn, üçüncüsünü lam karşılar; mizan kelimenin harekelerini de alır. نَصَرَ (nasara), “yardım etti”, fe'ale'dir: nunu fe, sad'ı ayn, ra'sı lamdır. Kitaplar bu yüzden orta kök harfi için “fiilin aynı” (aynü'l-fiil) der.",
+    "Eklenen harf mizanda kendisi olarak durur. أَكْرَمَ (ekrame), “ikram etti”, أَفْعَلَ (ef'ale)'dir. ضَارِبٌ (daribün), “vuran”, فَاعِلٌ (fa'ilün)'dür. مَضْرُوبٌ (madrubün), “vurulan”, مَفْعُولٌ (mef'ulün)'dür. Böylece vezin denen ölçü, hangi harflerin köke ait olduğunu, hangilerinin eklendiğini bir bakışta gösterir.",
+    "Mizan, kelimenin o anda taşıdığı sesi değil, kalıbı gösterir. Bu yüzden birkaç çeşit harf dikkat ister; aşağıdaki liste onları verir. Harfler (ma'na harfleri) ve zamirler hiç tartılmaz. مِنْ (min), “-den” veya هُوَ (hüve), “o” kelimesinin kökünü kimse sormaz.",
+    "Neden bu üç harf? Merahu'l-ervah, konuşmanın üç bölgesinden geldikleri cevabını verir: dudaklar, boğaz ve ağzın ortası. Başkaları “yapmak” ma'nasının bütün fiillerde ortak olduğunu ekler."
+  ],
+  "recognise": [
+    "Kökü bulun. Akraba kelimelerde düşen harfleri atın: كَتَبَ (ketebe), “yazdı” yanında مَكْتُوبٌ (mektubün), “yazılmış”, geriye k-t-b kalır.",
+    "Üç kök harfinin yerine fe, ayn ve lam yazın.",
+    "Eklenen her harfi kendi yerine, değiştirmeden koyun: burada mim ve vav.",
+    "Her harfe kelimede aldığı harekeyi veya sükunu verin: mef'ul."
+  ],
+  "kinds": [
+    {
+      "name": "Eklenen harf",
+      "text": "Kendisi olarak yazılır."
+    },
+    {
+      "name": "Dördüncü veya beşinci kök harfi",
+      "text": "İkinci ve üçüncü bir lam olarak yazılır."
+    },
+    {
+      "name": "Tekrarlanan harf",
+      "text": "Tekrarladığı harf olarak yazılır: şeddeli tı, şeddeli bir ayn olarak."
+    },
+    {
+      "name": "Yanındaki harfin değiştirdiği te",
+      "text": "İfte'ale vezninde te, tı veya dal olabilir. Mizanda te olarak kalır."
+    },
+    {
+      "name": "Düşen harf",
+      "text": "Mizandan da düşer: v-'-d'den ide, “va'd”, عِلَةٌ (iletün) veznindedir."
+    },
+    {
+      "name": "Yer değiştiren harfler",
+      "text": "Mizan onları izler: ye'ise'den eyise, “ümidini kesti”, afile veznindedir."
+    }
   ],
   "examples": [
     {
-      "text": "nasara, fe'ale veznindedir."
+      "text": "Yardım etti: fe'ale vezninde.",
+      "source": "İzzi",
+      "irab": [
+        {
+          "role": "üç harf, hepsi köktendir: nun fe, sad ayn, ra lamdır; her birinin fethası vardır"
+        },
+        {
+          "role": "veznidir, aynı üç harekeyle"
+        }
+      ]
     },
     {
-      "text": "istağfera, istef'ale veznindedir: elif, sin ve te eklenmiştir."
+      "text": "Mağfiret diledi: istef'ale vezninde.",
+      "source": "Maksud",
+      "irab": [
+        {
+          "role": "kökü ğ-f-r; öndeki hemze, sin ve te eklenmiştir"
+        },
+        {
+          "role": "veznidir: eklenen üç harf kendileri olarak, sonra fe, ayn ve lam"
+        }
+      ]
+    },
+    {
+      "text": "Kazandığı kendi lehine, yüklendiği kendi aleyhinedir.",
+      "source": "Bakara 2/286",
+      "irab": [
+        {
+          "role": "zamiriyle bir cer harfi: tartılmaz"
+        },
+        {
+          "role": "“şey”, mebni bir isim: tartılmaz"
+        },
+        {
+          "role": "kökü k-s-b, vezni fe'alet; te'nis te'si kendisi olarak"
+        },
+        {
+          "role": "harfler ve bir zamir: tartılmaz"
+        },
+        {
+          "role": "yukarıdaki gibi"
+        },
+        {
+          "role": "aynı kök, vezni ifte'alet: önde bir hemze ve fe'den sonra bir te eklenmiştir"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Vezin tek bir kelimenin yapısıdır: darabe fe'ale, yadribü yef'ilü veznindedir. Bab ise bir fiilin iki veznini, mazisini ve muzarisini bir araya koyar: fe'ale yef'ilü."
     }
   ]
 }

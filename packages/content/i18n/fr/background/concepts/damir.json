@@ -1,0 +1,122 @@
+{
+  "name": "Le pronom (damîr)",
+  "transliteration": "al-damîr",
+  "alsoKnownAs": [
+    "damir",
+    "dhamir",
+    "al-damir",
+    "ad-damir",
+    "mudmar",
+    "pronoms arabes",
+    "pronom personnel arabe",
+    "pronom suffixe",
+    "pronom attaché",
+    "pronom isolé",
+    "damîr muttasil",
+    "damîr munfasil"
+  ],
+  "definition": "Un nom qui représente celui qui parle, à qui l'on parle ou qui a été mentionné : anâ, « je », anta, « tu », huwa, « il ».",
+  "facts": {
+    "english": "Pronom personnel ; pronom suffixe",
+    "state": "Fixe : en position de raf', de nasb ou de jarr",
+    "asks": "Qui ? Je, tu ou il ?",
+    "plural": "ضَمَائِرُ (damâ'ir)"
+  },
+  "body": [
+    "« Je » et « tu » sont clairs par la conversation elle-même. « Il » ne l'est pas : quelqu'un doit d'abord avoir été mentionné. Dans ضَرَبَ زَيْدٌ غُلَامَهُ (daraba Zaydun ghulâmahu), « Zayd a frappé son serviteur », le -hu renvoie à Zayd. Le pronom est le plus défini de tous les noms.",
+    "Un pronom isolé (munfasil) se tient seul, comme أَنَا (anâ), « je ». Un pronom attaché (muttasil) s'accroche au mot qui le précède : le tâ' de قُمْتُ (qumtu), « je me suis levé », le kâf de أَكْرَمَكَ (akramaka), « il t'a honoré », le hâ' [ه] de غُلَامِهِ (ghulâmihi), « son serviteur ».",
+    "Tout pronom est fixe. Au lieu d'autres finales, il a d'autres mots pour d'autres places : « je » est -tu ou anâ au raf', -nî ou iyyâya au nasb, -î au jarr. Au jarr, il n'y a pas de pronom isolé, puisqu'il s'accroche toujours à sa particule ou à son nom. Cela fait cinq séries. Avec douze dans chacune, la Hidâya compte soixante pronoms ; Nahw-i Mîr compte à part le duel des hommes et celui des femmes et arrive à soixante-dix.",
+    "Là où le pronom attaché est possible, on n'emploie pas le pronom isolé. Akramtuka est correct, akramtu iyyâka ne l'est pas. L'isolé vient là où rien ne se tient devant lui pour qu'il s'y accroche, comme dans إِيَّاكَ نَعْبُدُ (iyyâka na'budu), « c'est Toi seul que nous adorons », et après illâ, « sauf »."
+  ],
+  "recognise": [
+    "Cherchez un mot qui ne nomme personne mais désigne « je », « tu » ou « il ».",
+    "Se tient-il seul ? Anâ, anta, huwa et leurs semblables sont en position de raf', tout ce qui a iyyâ- en position de nasb.",
+    "S'accroche-t-il à un verbe ? C'est alors l'agent (-tu, -ta, le wâw de -û) ou le complément d'objet (-nî, -ka, -hu).",
+    "S'accroche-t-il à un nom ou à une particule comme li- ? Il est alors en position de jarr. Après inna, il est au nasb.",
+    "N'en entendez-vous aucun, alors que l'agent du verbe n'est pas nommé ? Le pronom est alors caché."
+  ],
+  "kinds": [
+    {
+      "name": "Isolé, au raf'",
+      "text": "Anâ, nahnu ; anta, anti, antumâ, antum, antunna ; huwa, hiya, humâ, hum, hunna."
+    },
+    {
+      "name": "Isolé, au nasb",
+      "text": "Iyyâya, « moi », iyyânâ, iyyâka, iyyâhu et ainsi de suite : un complément d'objet qui vient en premier ou après illâ."
+    },
+    {
+      "name": "Attaché, au raf'",
+      "text": "L'agent sur son verbe : -tu, -nâ, -ta, -ti, l'alif du duel, le wâw des hommes, le nûn des femmes."
+    },
+    {
+      "name": "Attaché, au nasb",
+      "text": "Le complément d'objet sur son verbe, ou le nom de inna : -nî, -nâ, -ka, -hu, -hâ."
+    },
+    {
+      "name": "Attaché, au jarr",
+      "text": "Après un nom ou une particule du jarr. Les formes sont celles du nasb : le -ka de bika est le -ka de akramaka."
+    },
+    {
+      "name": "Caché",
+      "text": "Un agent que l'on vise sans l'entendre : « il » dans qâma, « il s'est levé »."
+    }
+  ],
+  "examples": [
+    {
+      "text": "C'est Toi seul que nous adorons.",
+      "source": "al-Fâtiha 1:5",
+      "irab": [
+        {
+          "role": "pronom isolé, en position de nasb : le complément d'objet, placé avant son verbe"
+        },
+        {
+          "role": "mudâri' au raf' par la damma ; son agent est un pronom caché, nahnu, « nous »"
+        }
+      ]
+    },
+    {
+      "text": "Zayd a frappé son serviteur.",
+      "source": "al-Kâfiya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha, mudâf ; le hâ' [ه] est un pronom attaché, en position de jarr, et renvoie à Zayd"
+        }
+      ]
+    },
+    {
+      "text": "Reconnais-nous, car nous avons obtenu les dons : un seul pronom, nâ, à trois places.",
+      "source": "l'Alfiyya",
+      "irab": [
+        {
+          "role": "impératif, fixé sur le sukûn ; son agent est caché : « tu »"
+        },
+        {
+          "role": "bi- et le pronom nâ, en position de jarr ; rattachés à l'impératif"
+        },
+        {
+          "role": "le fâ', inna, et nâ, son nom, en position de nasb"
+        },
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; nâ est son agent, en position de raf' ; la phrase est le prédicat de inna"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Tous deux désignent, mais le pronom désigne dans l'esprit et le démonstratif avec la main ou l'œil. Le kâf montre combien ils se ressemblent : dans أَكْرَمَكَ (akramaka), c'est un pronom, « te » ; dans ذَاكَ (dhâka), « celui-là », c'est une particule qui indique à qui l'on parle."
+    },
+    {
+      "text": "Dans زَيْدٌ هُوَ الْقَائِمُ (Zaydun huwa al-qâ'imu), « Zayd est celui qui est debout », huwa n'a que la forme d'un pronom. Il empêche seulement que le prédicat ne soit entendu comme une épithète, et pour al-Khalîl il n'a pas de position dans l'i'râb."
+    }
+  ]
+}

@@ -5,16 +5,61 @@
     "matn",
     "syarah",
     "syarh",
-    "sharh",
     "hasyiyah",
-    "hashiya",
+    "hasyiah",
+    "khasyiyah",
+    "matan syarah hasyiyah",
+    "perbedaan matan syarah dan hasyiyah",
     "taqrir",
     "ta'liq",
-    "mamzuj"
+    "kitab kuning"
   ],
-  "definition": "Lapisan-lapisan sebuah kitab madrasah: teks pendek yang dihafal (matan), syarah yang menjelaskannya, dan hasyiyah yang ditulis atas syarah itu, kadang-kadang dengan catatan atas hasyiyah (taqrir).",
+  "definition": "Lapisan-lapisan kitab madrasah: teks pendek yang dihafalkan (matan), penjelasannya (syarah), dan catatan atas penjelasan itu (hasyiyah).",
+  "facts": {
+    "english": "Teks pokok, komentar, dan catatan pinggir",
+    "plural": "مُتُونٌ، شُرُوحٌ، حَوَاشٍ (mutun, syuruh, hawasyin)"
+  },
   "body": [
-    "Kebanyakan kitab tata bahasa yang dibaca di madrasah datang berlapis-lapis. Al-Kafiyah karya Ibnul Hajib adalah matannya; al-Fawa'id adh-Dhiya'iyyah karya al-Jami adalah syarah atasnya; karya 'Abdul Ghafur al-Lari dan 'Ishamuddin adalah hasyiyah atas al-Jami. Alfiyah memiliki bentuk yang sama: syarah Ibnu 'Aqil dan syarah al-Asymuni, serta hasyiyah al-Khudhari dan hasyiyah ash-Shabban atas keduanya.",
-    "Sebuah syarah dapat bercampur (mamzuj), menenun kata-kata matan ke dalam kalimat-kalimatnya sendiri, atau disusun bagian demi bagian (“perkataannya …, aku katakan …”). Ta'liq adalah kumpulan catatan yang lebih longgar. Membaca sebuah kitab dengan syarah dan hasyiyahnya adalah cara madrasah mengajari santri berargumen."
+    "Matan adalah teks pendek yang mengatakan sebanyak mungkin dengan kata sesedikit mungkin. Ia dibuat untuk dihafalkan, dalam bentuk prosa, seperti Jurumiyah dan al-Kafiyah, atau dalam bentuk nazham, seperti Alfiyah. Al-Kafiyah memakai satu baris untuk kaidah yang memerlukan satu halaman penjelasan. Santri membawa baris itu dalam hafalannya; guru atau sebuah kitab memberikan halamannya.",
+    "Kitab itulah syarah. Ia menelusuri matan kata demi kata: apa makna kata itu, mengapa kata itu dipilih, apa yang dikeluarkannya, keberatan apa yang dapat diajukan dan bagaimana dijawab. Untuk al-Kafiyah, madrasah-madrasah di India dan di negeri-negeri Utsmani membaca al-Fawa'id adh-Dhiya'iyyah, yang ditulis al-Jami (w. 898/1492) untuk putranya Dhiya'uddin Yusuf. Untuk Alfiyah orang membaca Ibnu 'Aqil atau al-Asymuni.",
+    "Syarah mempunyai pembaca yang menemukan kesulitan di dalamnya, dan pada gilirannya mereka menulis tentangnya. Itulah hasyiyah, “pinggir”, dan di sanalah ia sering berada dalam cetakan. 'Abdul Ghafur al-Lari dan 'Ishamuddin menulis hasyiyah atas al-Jami, ash-Shabban atas al-Asymuni. Catatan atas hasyiyah disebut taqrir, dan kumpulan catatan yang lebih lepas disebut ta'liq.",
+    "Tidak ada apa pun dalam lapisan-lapisan atas itu yang harus mengubah suatu kaidah. Lapisan-lapisan itu mengajarkan cara membaca dengan teliti dan cara berargumen. Itulah sebabnya madrasah bertahan dengan satu matan begitu lama."
+  ],
+  "recognise": [
+    "Temukan dahulu kata-kata matannya. Cetakan menandainya dengan hiasan atau tanda kurung; dalam pelajaran kami kata-kata itu berada di antara « ».",
+    "Bacalah kata-kata itu sendiri, dan lihatlah apa yang dikatakannya. Kemudian bacalah lagi dengan kata-kata yang diletakkan pensyarah di antaranya.",
+    "Carilah kata-kata kecil yang membawa penjelasan: ay, “yaitu”; fa-in qulta, “jika engkau berkata”, untuk keberatan; qultu, “aku katakan”, untuk jawabannya."
+  ],
+  "kinds": [
+    {
+      "name": "Matan prosa",
+      "text": "Kitab pegangan dengan kata sesedikit mungkin, sering disebut mukhtashar, “ringkasan”, atau muqaddimah, “pengantar”."
+    },
+    {
+      "name": "Matan nazham",
+      "text": "Syair pengajaran, mudah disimpan dalam hafalan, seperti Alfiyah dan Lamiyatul Af'al."
+    },
+    {
+      "name": "Syarah mamzuj (yang bercampur)",
+      "text": "Pensyarah menjalin matan ke dalam kata-katanya sendiri, sehingga keduanya terbaca sebagai satu teks. Demikianlah al-Jami."
+    },
+    {
+      "name": "Syarah per bagian",
+      "text": "Satu potong matan dikutip, “perkataannya …”, kemudian dijelaskan, “aku katakan …”."
+    }
+  ],
+  "examples": [
+    {
+      "text": "“Boleh menjadikannya munsharif karena dharurah atau karena keselarasan.” Inilah matannya: satu baris tentang isim ghairu munsharif, untuk dihafalkan sebagaimana adanya.",
+      "source": "al-Kafiyah"
+    },
+    {
+      "text": "“‘Dan boleh’, yaitu tidak mustahil.” Inilah syarah atas kata pertama baris itu. Al-Jami melanjutkan dengan cara yang sama untuk setiap kata sesudahnya.",
+      "source": "Syarh Jami"
+    },
+    {
+      "text": "“Inilah faedah-faedah yang cukup untuk mengurai kesulitan-kesulitan al-Kafiyah.” Pensyarah mengatakan untuk apa kitabnya. Faedah-faedah itu, fawa'id, memberinya nama.",
+      "source": "Syarh Jami"
+    }
   ]
 }

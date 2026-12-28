@@ -4,23 +4,111 @@
     "lazim",
     "muta'addi",
     "mutaaddi",
-    "onovergankelijk",
-    "overgankelijk",
-    "ta'diya"
+    "lāzim",
+    "mutaʿaddī",
+    "onovergankelijk werkwoord",
+    "overgankelijk werkwoord",
+    "intransitief",
+    "transitief",
+    "ta'diya",
+    "overgankelijk Arabisch"
   ],
-  "definition": "Een werkwoord is onovergankelijk (lazim) als zijn betekenis bij de fa'il blijft en het geen lijdend voorwerp neemt, overgankelijk (muta'addi) als ze overgaat op een voorwerp.",
+  "definition": "Een onovergankelijk werkwoord (lazim) blijft bij zijn fa'il: “hij zat”. Een overgankelijk (muta'addi) gaat over op een voorwerp: “hij sloeg Zayd”.",
+  "facts": {
+    "english": "Onovergankelijk en overgankelijk werkwoord",
+    "state": "Het voorwerp van het overgankelijke: nasb",
+    "asks": "Heeft de handeling iemand nodig aan wie ze gedaan wordt?"
+  },
   "body": [
-    "Karuma, “edel zijn”, is lazim; daraba, “slaan”, is muta'addi. Een onovergankelijk werkwoord kan op drie manieren overgankelijk gemaakt worden, die de boeken van de sarf noemen: door het patroon af'ala (karuma, akrama, “eren”), door het patroon fa''ala, of door een partikel van de jarr (dhahaba bihi, “hij nam hem mee”). De patronen van de meegaandheid (mutawa'a) gaan de andere kant op en maken een overgankelijk werkwoord onovergankelijk."
+    "قَعَدَ زَيْدٌ (qa'ada Zaydun), “Zayd zat”, wordt met zijn fa'il alleen begrepen. ضَرَبَ (daraba), “hij sloeg”, niet: men wacht om te horen wie er geslagen werd. Het eerste werkwoord is lazim, “vastzittend”, omdat zijn betekenis bij de fa'il blijft. Het tweede is muta'addi, “verder gaand”, omdat het overgaat op een lijdend voorwerp, dat het in nasb zet.",
+    "Sommige werkwoorden kunnen alleen onovergankelijk zijn. Het patroon fa'ula vertelt van een aard, zoals حَسُنَ (hasuna), “goed of mooi zijn”, en een aard gaat niet over op een ander. Werkwoorden van reinheid en vuil, werkwoorden van een voorbijgaande toestand, zoals ziek of blij zijn, en het patroon infa'ala zijn ook altijd onovergankelijk.",
+    "Een onovergankelijk werkwoord kan overgankelijk gemaakt worden. Twee manieren veranderen zijn vorm: het patroon af'ala, van jalasa, “hij zat”, أَجْلَسْتُهُ (ajlastuhu), “ik liet hem zitten”; en de verdubbelde middelste letter (de 'ayn), van fariha, “hij was blij”, فَرَّحْتُ زَيْدًا (farrahtu Zaydan), “ik maakte Zayd blij”. De derde is een partikel van de jarr, en die dient voor elk werkwoord: ذَهَبْتُ بِزَيْدٍ (dhahabtu bi-Zaydin), “ik nam Zayd mee”.",
+    "Het verschil is van belang voor het passief. Een onovergankelijk werkwoord heeft geen voorwerp dat de plaats van de fa'il zou kunnen innemen, dus geeft het op zichzelf geen passief en geen passief deelwoord."
+  ],
+  "recognise": [
+    "Vraag of de handeling iemand of iets nodig heeft waaraan ze gedaan wordt. Slaan heeft iemand nodig die geslagen wordt; zitten niet.",
+    "Probeer -hu, “het”, aan het werkwoord te hechten: عَمِلْتُهُ ('amiltuhu), “ik deed het”. Is dat juist, en betekent -hu niet de handeling zelf, dan is het werkwoord overgankelijk.",
+    "Kijk naar het patroon: fa'ula en infa'ala nemen geen voorwerp.",
+    "Bereikt het werkwoord zijn naamwoord alleen door een partikel, zoals marra met bi-, dan is het onovergankelijk."
+  ],
+  "kinds": [
+    {
+      "name": "Onovergankelijk",
+      "text": "Geen lijdend voorwerp: “Zayd was goed”."
+    },
+    {
+      "name": "Met één voorwerp",
+      "text": "De gewone soort."
+    },
+    {
+      "name": "Met twee voorwerpen",
+      "text": "Twee verschillende dingen, en een ervan mag weggelaten worden: “ik gaf Zayd een dirham”."
+    },
+    {
+      "name": "De werkwoorden van het hart",
+      "text": "“Weten” en “denken”: het tweede voorwerp wordt van het eerste gezegd, en geen van beide mag alleen weggelaten worden."
+    },
+    {
+      "name": "Met drie voorwerpen",
+      "text": "Zeven werkwoorden die “doen weten” betekenen, zoals a'lama."
+    }
+  ],
+  "compare": [
+    {
+      "text": "De twee gaan tegengestelde kanten op. Overgankelijk maken geeft een werkwoord een voorwerp: jalasa, “hij zat”, ajlasa, “hij liet zitten”. De mutawa'a neemt er een weg: كَسَرَ (kasara), “hij brak het”, انْكَسَرَ (inkasara), “het brak”."
+    },
+    {
+      "text": "In مَرَرْتُ بِزَيْدٍ (marartu bi-Zaydin), “ik passeerde Zayd”, lijkt Zayd in het Nederlands een voorwerp. In het Arabisch is het werkwoord lazim, en staat Zayd in jarr door het partikel."
+    }
   ],
   "examples": [
     {
-      "text": "karuma, “hij was edel”: lazim."
+      "text": "Hij was edel: onovergankelijk.",
+      "source": "de Shafiya",
+      "irab": [
+        {
+          "role": "wortel k-r-m, patroon fa'ula, het patroon van de aard: het neemt geen voorwerp"
+        }
+      ]
     },
     {
-      "text": "akrama, “hij eerde”: overgankelijk gemaakt door het patroon af'ala."
+      "text": "Hij eerde: dezelfde wortel, nu overgankelijk.",
+      "source": "de Bina' al-af'al",
+      "irab": [
+        {
+          "role": "wortel k-r-m, patroon af'ala: de toegevoegde hamza laat het werkwoord overgaan op een voorwerp"
+        }
+      ]
     },
     {
-      "text": "daraba, “hij sloeg”: muta'addi."
+      "text": "Zayd sloeg 'Amr.",
+      "source": "de Hidaya",
+      "irab": [
+        {
+          "role": "madi, overgankelijk naar één voorwerp, mabni op de fatha"
+        },
+        {
+          "role": "zijn fa'il, in raf' met de damma"
+        },
+        {
+          "role": "maf'ul bihi, in nasb met de fatha"
+        }
+      ]
+    },
+    {
+      "text": "Wij hebben jou al-Kawthar gegeven.",
+      "source": "al-Kawthar 108:1",
+      "irab": [
+        {
+          "role": "inna met zijn ism, het voornaamwoord -na, op de plaats van de nasb"
+        },
+        {
+          "role": "madi, overgankelijk naar twee voorwerpen, mabni op de sukun; -na is zijn fa'il, de kaf zijn eerste voorwerp; de zin is de khabar van inna"
+        },
+        {
+          "role": "tweede voorwerp, in nasb met de fatha"
+        }
+      ]
     }
   ]
 }

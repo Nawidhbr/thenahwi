@@ -4,19 +4,100 @@
   "alsoKnownAs": [
     "mutall",
     "mu'tall",
-    "verbe faible"
+    "mou'tall",
+    "al-mu'tall",
+    "fi'l mu'tall",
+    "verbe faible",
+    "verbe faible arabe",
+    "verbe malade arabe",
+    "verbes irréguliers arabes",
+    "verbe à lettre faible"
   ],
-  "definition": "Un verbe qui a une lettre faible (wâw, yâ' ou alif) parmi ses lettres radicales. Ces lettres changent ou tombent souvent quand il est conjugué.",
+  "definition": "Un verbe qui a une lettre faible (wâw, yâ' ou alif) dans sa racine, laquelle change ou tombe souvent : qâla, « il a dit », vient de la racine q-w-l.",
+  "facts": {
+    "english": "Verbe faible (ou malade), verbe irrégulier",
+    "opposite": "الصَّحِيحُ (al-sahîh), le verbe sain"
+  },
   "body": [
-    "قَالَ (« il a dit ») a la racine ق و ل : son wâw apparaît dans يَقُولُ, mais devient alif dans قَالَ. رَمَى (« il a lancé ») a la racine ر م ي. وَعَدَ (« il a promis ») perd son wâw dans يَعِدُ.",
-    "Les livres nomment le verbe faible d'après la place de la lettre faible : mithâl au début (وَعَدَ), ajwaf au milieu (قَالَ), nâqis à la fin (رَمَى). Les règles de ces changements, l'i'lâl, sont une grande partie du sarf."
+    "La racine de قَالَ (qâla), « il a dit », est q-w-l. Son wâw s'entend dans يَقُولُ (yaqûlu), « il dit ». Dans qâla, il est devenu un alif, et dans قُلْ (qul), « dis ! », il est tombé. Un verbe qui a une telle lettre dans sa racine s'appelle mu'tall. Les lettres sont trois, wâw, yâ' et alif : les hurûf al-'illa, « lettres de faiblesse ».",
+    "Un alif n'est jamais une lettre radicale dans un verbe. Al-'Izzî et al-Shâfiya le disent tous deux : là où une racine semble en avoir un, il vient d'un wâw ou d'un yâ'. Le présent (mudâri') ou le nom de l'acte (masdar) montre duquel. Yaqûlu et قَوْلٌ (qawlun), « une parole », montrent le wâw de qâla ; يَرْمِي (yarmî), « il lance », montre le yâ' de رَمَى (ramâ), « il a lancé ».",
+    "Le verbe faible se nomme d'après la place de sa lettre faible : au début (mithâl), au milieu (ajwaf), à la fin (nâqis), ou deux à la fois (lafîf). Al-'Izzî en compte sept sortes en tout, mais deux d'entre elles ne se trouvent que dans des noms, comme يَوْمٌ (yawmun), « un jour ».",
+    "Les verbes faibles ne sont pas une liste d'exceptions. Al-Maqsûd enseigne une seule méthode pour tous : formez la forme comme d'un verbe sain, puis appliquez la règle qui convient. Yaqûlu commence donc comme يَقْوُلُ (yaqwulu), sur la mesure de yansuru, « il aide ». La voyelle du wâw recule vers le qâf, et il reste yaqûlu. De tels changements s'appellent i'lâl."
+  ],
+  "recognise": [
+    "Regardez la deuxième et la troisième lettre d'un passé de trois lettres. Un alif à cette place, comme dans qâla ou ramâ, est un wâw ou un yâ' déguisé.",
+    "Regardez le présent. S'il semble manquer une lettre après le préfixe, comme dans ya'idu, « il promet », un wâw est tombé.",
+    "Prenez le masdar ou la forme « je » pour trouver la lettre elle-même : qawl, ramaytu, « j'ai lancé ».",
+    "Un impératif de deux lettres, comme qul, ou d'une seule, comme qi, « protège ! », indique le plus souvent une racine faible. Mais khudh, kul et mur, « prends !, mange !, ordonne ! », viennent de racines à hamza."
+  ],
+  "kinds": [
+    {
+      "name": "Faible au début (mithâl)",
+      "text": "Le wâw tombe au présent quand une kasra le suit."
+    },
+    {
+      "name": "Faible au milieu (ajwaf)",
+      "text": "Le verbe concave : un alif au passé, une voyelle longue au présent."
+    },
+    {
+      "name": "Faible à la fin (nâqis)",
+      "text": "Le verbe défectueux : il perd sa dernière lettre au jazm, lam yarmi, « il n'a pas lancé »."
+    },
+    {
+      "name": "Faible à deux places (lafîf)",
+      "text": "Les deux lettres faibles se tiennent côte à côte, comme dans tawâ, « plier », ou séparées, comme dans waqâ, « protéger »."
+    }
+  ],
+  "compare": [
+    {
+      "text": "Mettez نَصَرَ يَنْصُرُ (nasara yansuru), « aider », à côté de qâla yaqûlu. Dans le premier, la lettre du milieu est la même dans les deux formes, dans le second, c'est un alif puis un û long. En nahw, on n'interroge que la dernière lettre : là, yarmî est faible, mais non yaqûlu."
+    },
+    {
+      "text": "La hamza n'est pas une lettre faible : سَأَلَ (sa'ala), « il a demandé », va comme un verbe sain. Mais un verbe peut avoir les deux. جَاءَ (jâ'a), « il est venu », est faible au milieu et a une hamza à la fin."
+    }
   ],
   "examples": [
     {
-      "text": "qâla, yaqûlu : concave (ajwaf)."
+      "text": "qâla yaqûlu, « dire » : concave (ajwaf).",
+      "source": "al-Maqsûd",
+      "irab": [
+        {
+          "role": "passé, racine q-w-l, de qawala sur la mesure fa'ala : le wâw avait une voyelle après une fatha et est devenu un alif"
+        },
+        {
+          "role": "mudâri', de yaqwulu sur la mesure yaf'ulu : la damma du wâw a reculé vers le qâf"
+        }
+      ]
     },
     {
-      "text": "ramâ, yarmî : défectueux (nâqis)."
+      "text": "ramâ yarmî, « lancer » : défectueux (nâqis).",
+      "source": "al-'Izzî",
+      "irab": [
+        {
+          "role": "passé, racine r-m-y, de ramaya : le yâ' avait une voyelle après une fatha et est devenu un alif"
+        },
+        {
+          "role": "mudâri', de yarmiyu sur la mesure yaf'ilu : la damma est trop lourde sur le yâ' et ne se dit pas"
+        }
+      ]
+    },
+    {
+      "text": "Et il n'a craint que Dieu.",
+      "source": "al-Tawba 9:18",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; lam nie et met le verbe au jazm"
+        },
+        {
+          "role": "mudâri' au jazm, dont le signe est la suppression de l'alif de yakhshâ ; racine kh-sh-y ; son agent est caché : « il »"
+        },
+        {
+          "role": "particule d'exception, ici sans effet"
+        },
+        {
+          "role": "complément d'objet, au nasb par la fatha : la phrase avant illâ n'avait pas encore de complément d'objet"
+        }
+      ]
     }
   ]
 }

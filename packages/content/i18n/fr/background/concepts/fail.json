@@ -4,20 +4,114 @@
   "alsoKnownAs": [
     "fail",
     "fâ'il",
+    "fa'il",
+    "faa'il",
+    "al-fail",
     "agent",
-    "sujet du verbe"
+    "agent du verbe",
+    "sujet du verbe",
+    "sujet du verbe en arabe",
+    "sujet de la phrase verbale"
   ],
-  "definition": "Le nom marfû' qui vient après son verbe et nomme celui qui a fait l'acte, ou celui dont on rapporte l'acte.",
+  "definition": "Le nom dont on dit le verbe : « Zayd » dans qâma Zaydun, « Zayd s'est levé ». Au raf' après son verbe, il fait l'acte ou l'acte est en lui.",
+  "facts": {
+    "english": "Sujet du verbe",
+    "state": "Le raf', toujours",
+    "asks": "Qui l'a fait ? De qui le dit-on ?",
+    "opposite": "maf'ûl bihi, le complément d'objet"
+  },
   "body": [
-    "Dans قَامَ زَيْدٌ, zaydun est le fâ'il. Dans مَاتَ زَيْدٌ (« Zayd est mort »), c'est aussi le fâ'il, bien que mourir ne soit pas quelque chose qu'il a fait : le terme appartient à la grammaire, non à l'action.",
-    "Al-Âjurrûmiyya le définit comme le nom marfû' dont le verbe est mentionné avant lui. Ce peut être un nom apparent (قَامَ زَيْدٌ) ou un pronom (قُمْتُ, « je me suis levé », où le -tu est le fâ'il)."
+    "Dans قَامَ زَيْدٌ (qâma Zaydun), « Zayd s'est levé », le verbe dit « s'est levé », et Zayd est celui dont on le dit. Il est le fâ'il, et le verbe le met au raf', l'état à finale en -u. « Agent » est un terme de grammaire, non du monde. Dans مَاتَ زَيْدٌ (mâta Zaydun), « Zayd est mort », il n'a rien fait. Dans مَا ضَرَبَ زَيْدٌ عَمْرًا (mâ daraba Zaydun 'Amran), « Zayd n'a pas frappé 'Amr », rien n'a été fait du tout. Il est le fâ'il dans les deux.",
+    "Le verbe doit venir avant lui : cela fait partie de la définition. Dans زَيْدٌ قَامَ (Zaydun qâma), Zayd est un mubtada', et le fâ'il est un « il » caché dans le verbe. C'est ce qu'enseignent les Basriens ; les Koufiens laissent le fâ'il se tenir devant son verbe. Aucun verbe n'est sans fâ'il. S'il n'y a pas de nom, c'est un pronom, attaché ou caché.",
+    "Devant un fâ'il qui est un nom, le verbe reste au singulier : قَامَ الزَّيْدَانِ (qâma al-Zaydâni), « les deux Zayd se sont levés ». Pour un fâ'il féminin, le verbe prend un tâ'. C'est obligatoire pour un être féminin nommé juste après le verbe, قَامَتْ هِنْدٌ (qâmat Hindun), « Hind s'est levée ». C'est libre pour un mot qui n'est féminin que par la grammaire : « le soleil s'est levé » se dit طَلَعَتِ الشَّمْسُ (tala'ati al-shamsu) ou طَلَعَ الشَّمْسُ (tala'a al-shamsu).",
+    "Sa place est juste après le verbe, avant le complément d'objet. Celui-ci peut se glisser entre eux, car les finales montrent qui est qui. Là où on ne peut pas les entendre et où rien d'autre ne décide, le premier nom est le fâ'il : ضَرَبَ مُوسَى عِيسَى (daraba Mûsâ 'Îsâ), « Mûsâ a frappé 'Îsâ »."
+  ],
+  "recognise": [
+    "Trouvez le verbe, ou un mot qui agit comme un verbe, tel qu'un participe.",
+    "Cherchez après lui un nom au raf' : par la damma, par l'alif dans un duel, par le wâw dans un pluriel masculin sain ou dans akhûka, « ton frère ».",
+    "Posez au verbe la question « qui ? » : qui s'est levé ? qui est mort ? La réponse est le fâ'il.",
+    "Si aucun nom ne répond, prenez le pronom : le tâ' dans ضَرَبْتُ (darabtu), « j'ai frappé », le wâw dans ضَرَبُوا (darabû), « ils ont frappé », ou un « il », « elle », « je » ou « tu » caché. Le -t quiescent de « elle a frappé » n'est que le signe du féminin.",
+    "Regardez les voyelles du verbe. S'il est au passif, le nom au raf' n'est pas le fâ'il, mais son substitut."
+  ],
+  "kinds": [
+    {
+      "name": "Un nom visible",
+      "text": "Le verbe qui le précède est toujours au singulier."
+    },
+    {
+      "name": "Un pronom attaché",
+      "text": "Une lettre ou deux à la fin du verbe, en position de raf' : -tu, « je » ; le wâw, « ils »."
+    },
+    {
+      "name": "Un pronom caché",
+      "text": "On le sous-entend, mais aucune lettre ne le montre : « Zayd, il a frappé »."
+    },
+    {
+      "name": "Une proposition lue comme un nom",
+      "text": "أَنْ (an) ou أَنَّ (anna) avec ce qui suit : « il m'est parvenu que tu es debout », c'est-à-dire ta station debout."
+    }
   ],
   "examples": [
     {
-      "text": "Zayd s'est levé : zaydun est le fâ'il."
+      "text": "Zayd s'est levé.",
+      "source": "al-Âjurrûmiyya",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma"
+        }
+      ]
     },
     {
-      "text": "Je me suis levé : le -tu est le fâ'il."
+      "text": "Je me suis levé.",
+      "irab": [
+        {
+          "role": "verbe au passé, fixé sur le sukûn ; le -tu est son agent (fâ'il), un pronom en position de raf'"
+        }
+      ]
+    },
+    {
+      "text": "Les croyants ont réussi.",
+      "source": "al-Mu'minûn 23:1",
+      "irab": [
+        {
+          "role": "une particule qui confirme le verbe"
+        },
+        {
+          "role": "verbe au passé, fixé sur la fatha ; au singulier, bien que son agent soit un pluriel"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par le wâw : un pluriel masculin sain"
+        }
+      ]
+    },
+    {
+      "text": "Et quand son Seigneur éprouva Abraham. Le fâ'il vient en dernier, car son « son » renvoie à Abraham.",
+      "source": "al-Baqara 2:124",
+      "irab": [
+        {
+          "role": "le wâw coordonne ; idh, « quand », est un adverbe (zarf) du temps passé, fixé sur le sukûn (la kasra ne fait que le relier au mot suivant), en position de nasb par un « rappelle-toi » non dit"
+        },
+        {
+          "role": "verbe au passé, fixé sur une fatha que l'alif ne peut pas montrer"
+        },
+        {
+          "role": "complément d'objet, placé en premier, au nasb par la fatha"
+        },
+        {
+          "role": "son agent (fâ'il), au raf' par la damma ; -hu est mudâf ilayhi, en position de jarr"
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "text": "Le verbe avant le nom donne un fâ'il, le nom avant le verbe un mubtada'. Essayez avec un duel : ضَرَبَ الزَّيْدَانِ (daraba al-Zaydâni) a le nom pour fâ'il ; dans الزَّيْدَانِ ضَرَبَا (al-Zaydâni darabâ), le fâ'il est l'alif, « tous deux »."
+    },
+    {
+      "text": "Dans ضَرَبَ زَيْدٌ (daraba Zaydun), Zayd a frappé. Dans ضُرِبَ زَيْدٌ (duriba Zaydun), il a été frappé : l'acte est tombé sur lui, et il ne fait que se tenir à la place de l'agent."
     }
   ]
 }
