@@ -62,7 +62,9 @@ s11 القسم الثالث في الحروف (p224–p287).
 - p.92 «فلا يقال قلت له أن اكتب ذكر لفظ القول لا معناه»: vowelled ذُكِرَ لَفْظُ الْقَوْلِ لَا مَعْنَاهُ ("[for there] the word qawl itself is mentioned, not a verb meaning it"); check.
 - p.96 «أما الذين سعدوا ففي الجنة وأما الذين شقوا ففي النار» (cf. Hūd 11:106–108; the print writes the first relative as الذى); given in the plural; vowelled سُعِدُوا as in the Qurʾān reading of Ḥafṣ.
 - p.97 the line on kallā ends «… كلا إن الإنسان ليطغى بمعنى إن»; the last two words look like a gloss run into the line and are left out. Check.
-- p.98 «وينتقد الإلحاق لكون الضمائر لئلا يلزم الإضمار قبل الذكر، بل علامات …»: the print is crowded here; the sense is that these letters are not pronouns (that would be iḍmār before mention) but signs. Our reading is uncertain; check with the teacher.
+- p.98 «وبتقدير الحاق لا تكون الضمائر لئلا يلزم الإضمار قبل الذكر بل علامات …»: read so from the scan on 29 December 2026
+  (an interlinear gloss, «تلك العلامات», gives the subject of تكون, so الضمائر is its khabar, in naṣb); it had been misread as
+  «وينتقد الإلحاق لكون الضمائر».
 - p.98 «لا لتأكيد الفعل» in the definition of tanwīn, as printed.
 
 ## Points raised while writing the lessons (for the teacher)
