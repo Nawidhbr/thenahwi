@@ -141,9 +141,10 @@ the app; Vercel's trailing-slash redirect leaves `/.well-known/` alone.
   must be able to see a `noindex`. The domain is verified in Google Search Console by a TXT record at Yourname: keep
   that record.
 - Twice a week (Tuesday and Saturday), GitHub Actions `indexnow.yml` (`scripts/indexnow.mjs`) sends the sitemap to
-  IndexNow; the key file is `public/<key>.txt`. Each engine is asked on its own (api.indexnow.org and Yandex): Bing has refused the key
-  (UserForbiddedToAccessSite) while Yandex accepts it; verifying the site in Bing Webmaster Tools should end that. The
-  site is verified there by `public/BingSiteAuth.xml` (19 December 2026): keep that file.
+  IndexNow, the glossary and the lessons first and the entries of the ṭabaqāt last, in batches of 2,000; the key file is
+  `public/<key>.txt`. Each engine is asked on its own (api.indexnow.org, which is Bing, and Yandex). Bing takes the key
+  since 22 December 2026, after the site was verified in Bing Webmaster Tools by `public/BingSiteAuth.xml`: keep that
+  file. Until 28 December the batches were of 100, the job ran out of its time, and Yandex heard only of the Arabic pages.
 - Never hard-code the domain: use `SITE_URL` via `apps/web/src/config/site.ts`. The site lives at thenahwi.com
   only; www.thenahwi.com redirects there through the Vercel domain settings (not `vercel.json`, which would loop
   against them).

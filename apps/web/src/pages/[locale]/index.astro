@@ -104,6 +104,7 @@ const T = ui.kb.tabaqat;
       <h1 set:html={H.title} />
       <p class="home-hero-ar kufi" lang="ar">الصَّرْفُ وَالنَّحْوُ</p>
       <p class="home-hero-lead">{H.lead}</p>
+      <p class="home-hero-start"><a class="btn btn-main" href={kbPath.study(locale)}>{H.studyCta}</a></p>
       <form class="search-field home-search" role="search" data-kb-search>
         <label for="kb-q" class="visually-hidden">{H.search}</label>
         <input id="kb-q" type="search" placeholder={H.search} autocomplete="off" />

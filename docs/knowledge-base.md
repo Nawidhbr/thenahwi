@@ -6,7 +6,7 @@ pipeline is in `docs/news.md`.
 ## Pages
 
 - **Home** `/<locale>/` (Atlas, B-Home; `pages/[locale]/index.astro`, styles `atlas/home.css`): the hero (kicker, title,
-  the Arabic, the lead, the search and the line on The Mantiqi) beside a short film (below); the site in figures, counted from
+  the Arabic, the lead, the button to the study portal, the search and the line on The Mantiqi) beside a short film (below); the site in figures, counted from
   the content (books and lessons of the study portal, scholars, ṭabaqāt entries, glossary terms); the grammarians from
   Abū al-Aswad to Birgivī on a timeline of their hijri death years (`TIMELINE` in the page, the years from their pages; an
   SVG on wide screens, a list on phones); the six handbooks as a table with their sciences as tags (`sciences` in
@@ -179,6 +179,10 @@ pipeline is in `docs/news.md`.
 Interface text of the knowledge base is in the `kb` dictionary.
 
 ## Search marks
+
+The site search (`scripts/search.js`) first looks for a name as it was typed (without marks, case or al-). When no name
+has the word, it compares by sound (`__hl.sound`, with `__hl.near` for one letter's difference in a longer word), so
+mansoob, haal, idhafa, i3rab, alfiyah and Sibawaih find their pages (`test/search-sound.test.ts`; since 2026-12-28).
 
 Every search (the site search with its result list and the page opened from it via `?hl=`, the glossary A–Z, the
 scholars list, the book catalogues) finds and marks words the same way, through `window.__hl`
