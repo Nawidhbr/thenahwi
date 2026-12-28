@@ -16,6 +16,7 @@ export interface Update {
 }
 
 export const UPDATES: Update[] = [
+  { date: "2026-12-28", kind: "feature", title: "The search understands your spelling", body: "The search now finds a term or a name however you are used to writing it in Latin letters: mansoob, haal, idhafa, i3rab, alfiyah or Sibawaih lead to the same page as our own spelling. The home page has a button to the study portal at the top.", href: "/" },
   { date: "2026-12-28", kind: "text", title: "The Alfiyya whole in seven more languages", body: "All 267 lessons of the Alfiyya, with a translation of its 1,002 verses beside the Arabic, can now be read in Urdu, Persian, Turkish, Indonesian, Russian and French, and its lessons in Arabic. Corrections have been made in every language along the way.", href: "/study/alfiyya/" },
   { date: "2026-12-27", kind: "text", title: "al-Shāfiya whole in eight more languages", body: "All 211 lessons of al-Shāfiya can now be read in Dutch, Urdu, Persian, Turkish, Indonesian, Russian, French and Arabic.", href: "/study/shafiya/" },
   { date: "2026-12-27", kind: "text", title: "All of level 3 in Dutch", body: "The Alfiyya, with all its 1,002 verses, and Sharḥ Jāmī are whole in Dutch too, so that every book of the paths can be followed in Dutch from the first lesson to the last. In the other languages their translation goes on; a lesson that is not translated yet is shown in English.", href: "/study/" },

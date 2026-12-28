@@ -6,7 +6,7 @@ pipeline is in `docs/news.md`.
 ## Pages
 
 - **Home** `/<locale>/` (Atlas, B-Home; `pages/[locale]/index.astro`, styles `atlas/home.css`): the hero (kicker, title,
-  the Arabic, the lead, the search and the line on The Mantiqi) beside a short film (below); the site in figures, counted from
+  the Arabic, the lead, the button to the study portal, the search and the line on The Mantiqi) beside a short film (below); the site in figures, counted from
   the content (books and lessons of the study portal, scholars, ṭabaqāt entries, glossary terms); the grammarians from
   Abū al-Aswad to Birgivī on a timeline of their hijri death years (`TIMELINE` in the page, the years from their pages; an
   SVG on wide screens, a list on phones); the six handbooks as a table with their sciences as tags (`sciences` in
