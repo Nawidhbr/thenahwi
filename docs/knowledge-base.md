@@ -180,6 +180,10 @@ Interface text of the knowledge base is in the `kb` dictionary.
 
 ## Search marks
 
+The site search (`scripts/search.js`) first looks for a name as it was typed (without marks, case or al-). When no name
+has the word, it compares by sound (`__hl.sound`, with `__hl.near` for one letter's difference in a longer word), so
+mansoob, haal, idhafa, i3rab, alfiyah and Sibawaih find their pages (`test/search-sound.test.ts`; since 2026-12-28).
+
 Every search (the site search with its result list and the page opened from it via `?hl=`, the glossary A–Z, the
 scholars list, the book catalogues) finds and marks words the same way, through `window.__hl`
 (`components/HighlightLib.astro`, in `<head>`): folded like the search, all words must occur, hits wrapped in

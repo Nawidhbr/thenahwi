@@ -52,6 +52,23 @@
       return best;
     };
 
+    // For a word that is no name as it was typed: the names that sound like it (window.__hl.sound), or differ by one
+    // letter. The sounds are worked out once, at the first such word.
+    const soundScore = (it, q) => {
+      const { sound, near } = window.__hl;
+      it.sounds ??= it.names.filter((n) => /[a-z]/.test(n)).map((n) => n.split(" ").map(sound));
+      const terms = q.split(" ").map(sound).filter(Boolean);
+      if (terms.length === 0) return 0;
+      let best = 0;
+      for (const name of it.sounds) {
+        if (name.join(" ") === terms.join(" ")) best = Math.max(best, 58);
+        else if (terms.every((t) => name.includes(t))) best = Math.max(best, 50);
+        else if (terms.every((t) => t.length > 3 && name.some((w) => w.startsWith(t)))) best = Math.max(best, 45);
+        else if (terms.every((t) => t.length > 4 && name.some((w) => near(w, t)))) best = Math.max(best, 35);
+      }
+      return best;
+    };
+
     const el = (tag, cls, text) => {
       const e = document.createElement(tag);
       if (cls) e.className = cls;
@@ -113,8 +130,9 @@
       const q = words(input.value).join(" ");
       if (!q) return render([], "");
       const items = await load();
-      const results = items
-        .map((it) => ({ it, s: score(it, q) }))
+      let scored = items.map((it) => ({ it, s: score(it, q) }));
+      if (window.__hl && /[a-z]/.test(q) && !scored.some((r) => r.s >= 60)) scored = scored.map(({ it, s }) => ({ it, s: Math.max(s, soundScore(it, q)) }));
+      const results = scored
         .filter((r) => r.s > 0)
         .sort((a, b) => b.s - a.s || (a.it.k === b.it.k ? 0 : a.it.k === "term" ? -1 : 1))
         .slice(0, 12)

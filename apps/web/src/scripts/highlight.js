@@ -88,5 +88,25 @@
     if (b < text.length) { const sp = text.lastIndexOf(" ", b); b = sp > hits[0].end ? sp : b; }
     return (a > 0 ? "…" : "") + text.slice(a, b).trim() + (b < text.length ? "…" : "");
   };
-  window.__hl = { fold, terms, matches, mark, clear, snippet };
+  // How a word in Latin letters sounds, whatever the habit of spelling: mansoob is mansub, haal is hal, idhafa is idafa,
+  // i3rab is i'rab, alfiyah is alfiyya, Sibawaih is Sibawayh. Only to compare two words with, never to show.
+  const DIGITS = { 2: "", 3: "", 5: "kh", 6: "t", 7: "h", 8: "gh", 9: "q" };
+  const sound = (word) =>
+    fold(word)
+      .replace(/[2356789]/g, (d) => DIGITS[d])
+      .replace(/kh/g, "k").replace(/gh/g, "g").replace(/s[hy]/g, "s").replace(/d[hz]|zh/g, "d").replace(/t[hs]/g, "t")
+      .replace(/oo|ou/g, "u").replace(/ee/g, "i")
+      .replace(/o/g, "u").replace(/[eı]/g, "a").replace(/[vw]/g, "u").replace(/y/g, "i").replace(/q/g, "k").replace(/z/g, "d")
+      .replace(/(.)\1+/g, "$1")
+      .replace(/(?<=[aiu])h$/, "");
+  // Whether two words differ by at most one letter (left out, added or another one).
+  const near = (a, b) => {
+    if (a === b) return true;
+    if (Math.abs(a.length - b.length) > 1) return false;
+    let i = 0;
+    while (i < a.length && a[i] === b[i]) i++;
+    if (a.length === b.length) return a.slice(i + 1) === b.slice(i + 1);
+    return a.length > b.length ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
+  };
+  window.__hl = { sound, near, fold, terms, matches, mark, clear, snippet };
 })();
