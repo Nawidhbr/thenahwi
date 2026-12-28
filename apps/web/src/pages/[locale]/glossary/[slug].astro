@@ -6,12 +6,16 @@ import { fmt, LIVE_LOCALES, t } from "../../../i18n";
 import { gloss } from "../../../lib/gloss";
 import { localTerms } from "../../../lib/localize";
 import { KB_SECTIONS, kbBook, kbPath } from "../../../lib/kb";
+import { conceptDescription, conceptLessons, conceptPassages, conceptQuestions, conceptTitle, shortTerm } from "../../../lib/concept";
+import ConceptQuiz from "../../../components/ConceptQuiz.astro";
+import PrimerOriginal from "../../../components/PrimerOriginal.astro";
 import { breadcrumbs, concept } from "../../../lib/structured-data";
 
 /**
- * A concept of the glossary: free to read, with its Arabic and transliteration, a definition, an explanation and
- * examples; beside it the lesson of the study path that teaches it (which may ask for an account), the related
- * concepts and the handbooks that treat it.
+ * A concept of the glossary: free to read, with its Arabic and transliteration, a definition, the facts at a glance, an
+ * explanation, how to recognise it, its kinds, examples parsed word by word, what it is easily taken for, what the
+ * books say of it in their own words, and a few questions (docs/knowledge-base.md, "Glossary"); beside it the lessons
+ * that teach it (which may ask for an account), the related concepts and the handbooks that treat it.
  */
 export function getStaticPaths() {
   return LIVE_LOCALES.flatMap((locale) => {
@@ -29,16 +33,27 @@ const ui = t(locale);
 const G = ui.kb.glossary;
 const cats = G.categories as Record<string, string>;
 const path = kbPath.glossary(locale, c.slug);
-// The search title: "The doer (al-fāʿil): meaning in naḥw", shorter when that runs over what a result shows.
-const long = fmt(G.pageTitle, { name: c.name, transliteration: c.transliteration });
-const title = long.length <= 65 ? long : fmt(G.pageTitleShort, { name: c.name }).length <= 65 ? fmt(G.pageTitleShort, { name: c.name }) : c.name;
+const title = conceptTitle(c, G);
 const related = c.related.map((s) => concepts.find((x) => x.slug === s)).filter((x): x is BackgroundConcept => !!x);
 const term = c.term ? localTerms(locale).find((x) => x.slug === c.term) : undefined;
 const books = c.books.map(kbBook).filter((b) => b !== undefined);
 const isAr = locale === "ar";
+const latin = !["ar", "ur", "fa"].includes(locale);
+const F = G.facts as Record<string, string>;
+const facts = (["english", "state", "asks", "plural", "opposite"] as const).filter((k) => c.facts?.[k]).map((k) => ({ label: F[k], value: c.facts![k]! }));
+const compare = c.compare.flatMap((x) => {
+  const other = concepts.find((y) => y.slug === x.slug);
+  return other ? [{ ...x, other }] : [];
+});
+// "Hal or tamyiz?": the two words as readers type them.
+const wordOf = (x: BackgroundConcept) => (latin ? shortTerm(x) : x.name);
+const lower = (s: string) => s.replace(/\p{Lu}/u, (l) => l.toLocaleLowerCase(locale));
+const passages = conceptPassages(c, locale);
+const lessons = conceptLessons(c, locale);
+const questions = conceptQuestions(c, locale);
 ---
 
-<BaseLayout image={KB_SECTIONS.glossary.photo} title={title} description={c.definition} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[concept(c, locale), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: G.title, path: kbPath.glossary(locale) }, { name: c.name, path }])]}>
+<BaseLayout image={KB_SECTIONS.glossary.photo} title={title} description={conceptDescription(c, G.descriptionMore)} path={path.slice(locale.length + 1)} locale={locale} bleed jsonLd={[concept(c, locale), breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: G.title, path: kbPath.glossary(locale) }, { name: c.name, path }])]}>
   <KbHero
     locale={locale}
     photo={KB_SECTIONS.glossary.photo}
@@ -47,6 +62,8 @@ const isAr = locale === "ar";
     arabic={c.arabic}
     title={isAr ? c.transliteration : c.name}
     sub={isAr ? undefined : c.transliteration}
+    facts={facts}
+    photoWide
   />
   <div class="atlas-wrap">
     <div class="kb-layout">
@@ -54,17 +71,77 @@ const isAr = locale === "ar";
         <p class="kb-lead" set:html={gloss(c.definition, locale, c.term, "kb")} />
         <h2>{G.explanation}</h2>
         {c.body.map((x) => <p set:html={gloss(x, locale, c.term, "kb")} />)}
+        {c.recognise.length > 0 && (
+          <>
+            <h2 id="recognise">{G.recognise}</h2>
+            <ol class="gl-steps">{c.recognise.map((x) => <li><span set:html={gloss(x, locale, c.term, "kb")} /></li>)}</ol>
+          </>
+        )}
+        {c.kinds.length > 0 && (
+          <>
+            <h2 id="kinds">{G.kinds}</h2>
+            <ul class="rule-list gl-kinds">
+              {c.kinds.map((x) => (
+                <li>
+                  <p class="gl-kind-name"><strong>{x.name}</strong>{x.arabic && <span class="kufi" lang="ar">{x.arabic}</span>}</p>
+                  <p set:html={gloss(x.text, locale, c.term, "kb")} />
+                  {x.example && <p class="ar gl-kind-ar" lang="ar">{x.example}</p>}
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
         {c.examples.length > 0 && (
           <>
-            <h2>{G.examples}</h2>
+            <h2 id="examples">{G.examples}</h2>
             <ul class="rule-list gl-examples">
               {c.examples.map((x) => (
                 <li>
                   {x.arabic && <p class="ar gl-example-ar" lang="ar">{x.arabic}</p>}
-                  <p class="gl-example-text">{x.text}</p>
+                  <p class="gl-example-text">{x.text}{x.source && <span class="muted"> · {x.source}</span>}</p>
+                  {x.irab && (
+                    <table class="gl-irab">
+                      <caption>{G.irab}</caption>
+                      <tbody>{x.irab.map((w) => <tr><th scope="row" class="ar" lang="ar">{w.word}</th><td>{w.role}</td></tr>)}</tbody>
+                    </table>
+                  )}
                 </li>
               ))}
             </ul>
+          </>
+        )}
+        {compare.length > 0 && (
+          <>
+            <h2 id="compare">{G.compare}</h2>
+            {compare.map((x) => (
+              <>
+                <h3 class="gl-or">{fmt(G.compareOr, { a: wordOf(c), b: latin ? lower(wordOf(x.other)) : wordOf(x.other) })}</h3>
+                <p set:html={gloss(x.text, locale, c.term, "kb")} />
+                <p class="gl-to"><a href={kbPath.glossary(locale, x.slug)}>{x.other.name} →</a></p>
+              </>
+            ))}
+          </>
+        )}
+        {passages.length > 0 && (
+          <>
+            <h2 id="books">{G.passages}</h2>
+            <ul class="rule-list gl-passages">
+              {passages.map((x) => (
+                <li>
+                  <p class="gl-passage-book"><strong>{x.book.title}</strong> <span class="kufi" lang="ar">{x.book.arabicTitle}</span></p>
+                  <PrimerOriginal text={x.text.original} lang={x.book.textEdition?.language ?? "ar"} />
+                  {!isAr && x.text.en && <p class="gl-passage-tr" lang={x.text.lang ?? (locale === "en" ? undefined : "en")} dir={x.text.lang || locale === "en" ? undefined : "ltr"}>{x.text.en}</p>}
+                  <p class="gl-to"><a href={x.href}>{fmt(G.passageLesson, { n: x.lesson.n, title: x.lesson.title })} →</a></p>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+        {questions.length > 0 && (
+          <>
+            <h2 id="practice">{G.quiz}</h2>
+            <p class="muted">{G.quizNote}</p>
+            <ConceptQuiz items={questions} locale={locale} />
           </>
         )}
         <p class="kb-back"><a href={kbPath.glossary(locale)}>← {G.all}</a></p>
@@ -75,6 +152,14 @@ const isAr = locale === "ar";
             <p class="kicker">{G.lesson}</p>
             <p class="link-card-sub">{G.lessonText}</p>
             <p class="kb-lesson-link"><a href={`/${locale}/terms/${term.slug}/`}>{G.lessonLink}: {term.english} →</a></p>
+          </div>
+        )}
+        {lessons.length > 0 && (
+          <div class="kb-aside-block">
+            <p class="kicker kb-aside-label">{G.inLessons}</p>
+            <ul class="rule-list gl-lessons">
+              {lessons.map((x) => <li><a href={x.href}><span class="k">{x.lesson.title}</span><span class="muted">{x.book.title} · {x.lesson.n}</span></a></li>)}
+            </ul>
           </div>
         )}
         {related.length > 0 && (

@@ -118,6 +118,37 @@ export function getCommentaries(): Commentary[] {
   return commentaryData as unknown as Commentary[];
 }
 
+/**
+ * A concept of the glossary in another language: its texts laid over the English, the Arabic and the references kept. The
+ * parts a translation does not have yet (the signs, the kinds, the comparisons, the parsing) are left out rather than
+ * shown in English among the page's own language; what comes from the books is there in every language they are in.
+ */
+function conceptIn(c: BackgroundConcept, t?: Partial<BackgroundConcept>): BackgroundConcept {
+  if (!t) return c;
+  return {
+    ...c,
+    ...t,
+    slug: c.slug,
+    arabic: c.arabic,
+    category: c.category,
+    related: c.related,
+    term: c.term,
+    books: c.books,
+    passages: c.passages,
+    lessons: c.lessons,
+    quiz: c.quiz,
+    facts: t.facts,
+    recognise: t.recognise ?? [],
+    kinds: t.kinds ? c.kinds.map((x, i) => ({ ...x, ...t.kinds![i], arabic: x.arabic, example: x.example })) : [],
+    compare: t.compare ? c.compare.map((x, i) => ({ ...x, text: t.compare![i]?.text ?? x.text })) : [],
+    // An example added after the translation was made has no text in it yet: left out until it has.
+    examples: c.examples.flatMap((x, i) => {
+      const own = t.examples?.[i];
+      return own ? [{ ...x, text: own.text, source: own.source ?? (own.irab ? x.source : undefined), irab: own.irab && x.irab ? x.irab.map((w, j) => ({ word: w.word, role: own.irab![j]?.role ?? w.role })) : undefined }] : [];
+    }),
+  };
+}
+
 /** The background section in a language: people and articles, translated where available. */
 export function getBackground(code = "en"): { people: BackgroundPerson[]; articles: BackgroundArticle[]; concepts: BackgroundConcept[] } {
   const data = backgroundData as unknown as Background;
@@ -125,7 +156,7 @@ export function getBackground(code = "en"): { people: BackgroundPerson[]; articl
   return {
     people: data.people.map((p) => ({ ...p, ...(t?.people[p.slug] ?? {}), slug: p.slug, roles: p.roles, sources: p.sources, works: p.works.map((w, i) => ({ ...w, ...((t?.people[p.slug]?.works as typeof p.works | undefined)?.[i] ?? {}), kind: w.kind, on: w.on })) })),
     articles: data.articles.map((a) => ({ ...a, ...(t?.articles[a.slug] ?? {}), slug: a.slug, order: a.order, people: a.people, sources: a.sources })),
-    concepts: (data.concepts ?? []).map((c) => ({ ...c, ...(t?.concepts?.[c.slug] ?? {}), slug: c.slug, arabic: c.arabic, category: c.category, related: c.related, term: c.term, books: c.books, examples: c.examples.map((x, i) => ({ ...x, text: (t?.concepts?.[c.slug]?.examples as typeof c.examples | undefined)?.[i]?.text ?? x.text })) })),
+    concepts: (data.concepts ?? []).map((c) => (code === "en" ? c : conceptIn(c, t?.concepts?.[c.slug]))),
   };
 }
 

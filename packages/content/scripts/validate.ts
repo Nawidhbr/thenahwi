@@ -23,6 +23,27 @@ tabaqatErrors.push(...tabaqatTrErrors);
 tabaqatNotes.push(...tabaqatTrNotes);
 const { primers, errors: primerErrors } = loadPrimers();
 const { translations: primerTranslations, errors: primerTrErrors, notes: primerTrNotes } = loadPrimerTranslations(primers);
+// The glossary takes passages, lessons and questions from the books, and tells its concepts apart from one another.
+{
+  const slugs = new Set(background.concepts.map((c) => c.slug));
+  const lessonAt = new Map(primers.flatMap((p) => p.parts.flatMap((part) => part.lessons.map((l) => [`${p.id}/${l.n}`, l] as const))));
+  const questions = new Set([...lessonAt.values()].flatMap((l) => l.quiz.map((q) => q.id)));
+  for (const c of background.concepts) {
+    const err = (m: string) => backgroundErrors.push(`background/concepts/${c.slug}: ${m}`);
+    for (const x of c.compare) if (!slugs.has(x.slug) || x.slug === c.slug) err(`compare "${x.slug}" is not another concept`);
+    for (const x of c.passages) if (!lessonAt.get(`${x.book}/${x.lesson}`)?.text?.[x.text]) err(`no passage ${x.text} in ${x.book} ${x.lesson}`);
+    for (const x of c.lessons) if (!lessonAt.has(`${x.book}/${x.lesson}`)) err(`no lesson ${x.book} ${x.lesson}`);
+    for (const q of c.quiz) if (!questions.has(q)) err(`no question ${q}`);
+  }
+  // A translation keeps the lists of the English: as many signs, kinds, comparisons and words parsed (an example added
+  // to the English later may still be missing: it is then left out of the page).
+  for (const [code, t] of Object.entries(background.translations)) for (const c of background.concepts) {
+    const x = t.concepts[c.slug] as Partial<typeof c> | undefined;
+    if (!x) continue;
+    for (const k of ["recognise", "kinds", "compare", "examples"] as const) if (x[k] && (k === "examples" ? x[k]!.length > c[k].length : x[k]!.length !== c[k].length)) backgroundErrors.push(`i18n/${code}/background/concepts/${c.slug}: ${x[k]!.length} ${k}, the English has ${c[k].length}`);
+    c.examples.forEach((e, i) => { const r = x.examples?.[i]?.irab; if (r && r.length !== e.irab?.length) backgroundErrors.push(`i18n/${code}/background/concepts/${c.slug}: example ${i + 1} is parsed in ${r.length} words, the English in ${e.irab?.length ?? 0}`); });
+  }
+}
 const { curriculum, errors: curriculumErrors } = loadCurriculum([{ id: "mabadi", kind: "first reading" }, ...primers.map((p) => ({ id: p.id, kind: "primer", subject: p.subject })), ...commentaries.filter((c) => c.track).map((c) => ({ id: c.id, kind: "book" }))]);
 const reviewKeys = new Set<string>([
   ...primers.flatMap((p) => p.parts.flatMap((part) => part.lessons.map((l) => `${p.id}-${l.n}`))),

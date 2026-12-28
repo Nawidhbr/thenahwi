@@ -39,6 +39,9 @@
 @media (max-width: 900px) {
   .kb-hero .kb-hero-in, .kb-hero.has-facts .kb-hero-in, .kb-hero.has-photo .kb-hero-in, .kb-hero.has-photo.has-facts .kb-hero-in { grid-template-columns: minmax(0, 1fr); grid-template-areas: "main" "facts" "photo"; grid-template-rows: none; align-items: start; gap: 22px; padding-block: 24px 28px; }
   .kb-hero-photo, .kb-hero-big .kb-hero-photo { min-height: 0; height: auto; aspect-ratio: 2 / 1; }
+  .kb-hero-photo-wide .kb-hero-photo { display: none; }
+  .kb-hero.kb-hero-photo-wide .kb-hero-in { grid-template-areas: "main"; }
+  .kb-hero.kb-hero-photo-wide.has-facts .kb-hero-in { grid-template-areas: "main" "facts"; }
   .kb-hero .facts dd { font-size: 1.15rem; }
 }
 
@@ -295,9 +298,42 @@
   .gl-ar .kufi { font-size: 1.15rem; }
 }
 /* A glossary entry: the examples under an ink rule, the Arabic in the reader's face. */
-.gl-examples > li { padding: 14px 0; }
+.gl-examples > li, .gl-kinds > li, .gl-passages > li { padding: 16px 0; }
 .gl-example-ar { margin: 0 0 4px; font-size: 1.45rem; line-height: 1.9; }
-.gl-examples .gl-example-text { margin: 0; color: var(--ink-2); }
+.kb-body .gl-example-text { margin: 0; color: var(--ink-2); }
+/* How to recognise it: numbers, not tiles (house style). */
+.gl-steps { list-style: none; counter-reset: s; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.gl-steps > li { counter-increment: s; display: grid; grid-template-columns: 1.75rem minmax(0, 1fr); gap: 8px; padding: 12px 0; border-bottom: 1px solid var(--hairline); }
+.gl-steps > li::before { content: counter(s); font-family: var(--font-head); color: var(--blue); font-variant-numeric: tabular-nums; }
+.gl-kind-name { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; }
+.gl-kind-name strong { font-family: var(--font-head); font-weight: 600; }
+.gl-kind-name .kufi { font-size: 1.15rem; font-weight: 500; color: var(--muted); }
+.kb-body .gl-kinds p { margin: 0; }
+.kb-body .gl-kinds .gl-kind-ar { margin-top: 4px; font-size: 1.3rem; line-height: 1.9; }
+/* An example parsed word by word: the Arabic word at the start of its row, what it is after it. */
+.gl-irab { width: 100%; margin: 12px 0 4px; border-collapse: collapse; background: var(--soft); font-size: 0.95rem; line-height: 1.55; }
+.gl-irab caption { padding: 8px 14px; background: var(--soft); border-bottom: 1px solid var(--hairline); font-size: 0.8125rem; font-weight: 600; color: var(--muted); text-align: start; }
+.gl-irab th, .gl-irab td { padding: 6px 14px; border-top: 1px solid var(--hairline); text-align: start; vertical-align: baseline; }
+.gl-irab th { width: 32%; font-size: 1.25rem; font-weight: 400; line-height: 1.8; }
+.kb-body .gl-or { margin: 20px 0 6px; font-size: 1.15rem; }
+.kb-body .gl-to { margin: 6px 0 0; font-size: 0.95rem; }
+.kb-body .gl-to a { text-decoration: none; font-weight: 600; }
+.kb-body .gl-to a:hover { text-decoration: underline; }
+.kb-body .gl-passage-book { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; margin: 0 0 6px; }
+.gl-passage-book strong { font-family: var(--font-head); font-weight: 600; }
+.gl-passage-book .kufi { font-size: 1.1rem; color: var(--muted); }
+.gl-passages p.primer-original { margin: 0 0 8px; font-size: 1.35rem; line-height: 1.95; }
+.kb-body .gl-passage-tr { margin: 0; color: var(--ink-2); white-space: pre-line; }
+.gl-lessons a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1px 12px; padding: 10px 0; color: var(--ink); text-decoration: none; line-height: 1.4; }
+.gl-lessons a:hover .k { color: var(--blue); }
+.gl-lessons .k, .gl-lessons .muted { grid-column: 1; }
+.gl-lessons a > :not(.k, .muted) { grid-column: 2; grid-row: 1 / span 2; }
+.gl-lessons .k { font-weight: 600; }
+.gl-lessons .muted { font-size: 0.875rem; }
+.concept-quiz { border-top: 1px solid var(--ink); }
+.concept-quiz .question { padding: 16px 0; border-bottom: 1px solid var(--hairline); }
+.concept-quiz .question[data-state] { border-color: var(--hairline); }
+.kb-body .concept-quiz .q-number, .kb-body .concept-quiz .q-prompt, .kb-body .concept-quiz .q-ar { margin: 4px 0 0; }
 .kb-lesson-card { border-color: var(--blue); border-inline-start-width: 3px; }
 
 /* ----- News: The Mantiqi's items under an ink rule (the news page and the home page). ----- */

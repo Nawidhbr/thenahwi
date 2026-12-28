@@ -457,7 +457,7 @@ export const BackgroundArticle = z.object({
  * of the knowledge base that treat it. The category `jargon` holds the words of the commentaries and of the Baṣran–Kūfan
  * debate (samāʿ and qiyās, ʿilla, taqdīr, "fa-in qīla … qultu …").
  */
-export const CONCEPT_CATEGORIES = ["foundations", "word", "root", "verb", "sound-weak", "derived", "irab", "sentence", "governors", "followers", "accusatives", "jargon"] as const;
+export const CONCEPT_CATEGORIES = ["foundations", "word", "noun", "root", "verb", "sound-weak", "derived", "irab", "sentence", "governors", "followers", "accusatives", "particles", "sound", "jargon"] as const;
 export const BackgroundConcept = z.object({
   slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   name: z.string().min(1),
@@ -467,7 +467,26 @@ export const BackgroundConcept = z.object({
   category: z.enum(CONCEPT_CATEGORIES),
   definition: z.string().min(1),
   body: z.array(z.string().min(1)).min(1),
-  examples: z.array(z.object({ arabic: z.string().optional(), text: z.string().min(1) })).default([]),
+  /**
+   * `source`: where an example comes from (a book, a verse of the Qurʾān). `irab`: the example parsed word by word, the
+   * Arabic word and what it is.
+   */
+  examples: z.array(z.object({ arabic: z.string().optional(), text: z.string().min(1), source: z.string().min(1).optional(), irab: z.array(z.object({ word: z.string().min(1), role: z.string().min(1) })).optional() })).default([]),
+  /** The concept at a glance, beside the title: what English grammar calls it, its case or mood, the question it answers, its plural (Arabic and Latin), its opposite. */
+  facts: z.object({ english: z.string().min(1).optional(), state: z.string().min(1).optional(), asks: z.string().min(1).optional(), plural: z.string().min(1).optional(), opposite: z.string().min(1).optional() }).strict().optional(),
+  /** How to recognise it in a text: the steps or the signs, in order. */
+  recognise: z.array(z.string().min(1)).default([]),
+  /** Its kinds: a name with its Arabic, what it is, and an example in vocalised Arabic. */
+  kinds: z.array(z.object({ name: z.string().min(1), arabic: z.string().optional(), text: z.string().min(1), example: z.string().optional() })).default([]),
+  /** What it is easily taken for, and how the two are told apart: another concept of the glossary. */
+  compare: z.array(z.object({ slug: z.string(), text: z.string().min(1) })).default([]),
+  /**
+   * What the page takes from the books, in the language of the page: passages (the text's index in a lesson, counted from
+   * 0), the lessons on the concept, and questions of their tests by id. Checked by scripts/validate.ts.
+   */
+  passages: z.array(z.object({ book: z.string(), lesson: z.number().int().min(1), text: z.number().int().min(0).default(0) })).max(4).default([]),
+  lessons: z.array(z.object({ book: z.string(), lesson: z.number().int().min(1) })).max(10).default([]),
+  quiz: z.array(z.string()).max(6).default([]),
   related: z.array(z.string()).default([]),
   term: z.string().optional(),
   books: z.array(z.string()).default([]),

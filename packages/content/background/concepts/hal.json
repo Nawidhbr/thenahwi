@@ -3,35 +3,112 @@
   "name": "The state (ḥāl)",
   "arabic": "الْحَالُ",
   "transliteration": "al-ḥāl",
-  "alsoKnownAs": [
-    "hal",
-    "ḥāl",
-    "circumstantial accusative",
-    "state"
-  ],
+  "alsoKnownAs": ["hal", "ḥāl", "haal", "circumstantial accusative", "adverb of manner", "ṣāḥib al-ḥāl", "dhū al-ḥāl", "state"],
   "category": "accusatives",
-  "definition": "A noun in naṣb that tells the state of a person or thing at the time of the act.",
+  "definition": "A noun in naṣb that tells in what state someone or something was when the act took place: “Zayd came riding”.",
+  "facts": {
+    "english": "Circumstantial accusative",
+    "state": "Naṣb, always",
+    "asks": "How? In what state?",
+    "plural": "أَحْوَالٌ (aḥwāl)"
+  },
   "body": [
-    "Jāʾa zaydun rākiban: Zayd came riding. The ḥāl answers 'in what state?'. Al-Ājurrūmiyya: it is always indefinite, comes only after a complete sentence, and the one whose state it tells (ṣāḥib al-ḥāl) is mostly definite.",
-    "It differs from the naʿt: al-rākibu after zaydun would describe Zayd always; rākiban tells only how he came."
+    "In جَاءَ زَيْدٌ رَاكِبًا (jāʾa Zaydun rākiban), “Zayd came riding”, the sentence is already whole with “Zayd came”. Rākiban is added to it and answers the question كَيْفَ (kayfa), “how?”. That word is the ḥāl. The one whose state it tells, here Zayd, is called ṣāḥib al-ḥāl or dhū al-ḥāl, “the owner of the ḥāl”.",
+    "The owner may be the doer or the object. In رَكِبْتُ الْفَرَسَ مُسْرَجًا (rakibtu al-farasa musrajan), “I rode the horse saddled”, it is the horse that is saddled. In لَقِيتُ عَمْرًا رَاكِبَيْنِ (laqītu ʿAmran rākibayni), “I met ʿAmr, both of us riding”, the dual shows that the ḥāl belongs to both.",
+    "The books give it three conditions. It is indefinite: rākiban, never al-rākiba. It comes after a sentence that is complete without it. And its owner is as a rule definite; where the owner is indefinite, the ḥāl is put before it: جَاءَنِي رَاكِبًا رَجُلٌ (jāʾanī rākiban rajulun), “a man came to me riding”, so that no one takes it for an adjective.",
+    "The ḥāl is an addition (faḍla): it is neither what the sentence is about nor what is said of it. That does not make it idle. In “do not walk on the earth in insolence” (al-Isrāʾ 17:37) the ḥāl, maraḥan, holds the whole point."
+  ],
+  "recognise": [
+    "Look for a noun in naṣb that comes after a complete sentence.",
+    "Ask “how?” or “in what state?”. If the word answers, it is a ḥāl; if it answers “in what respect?”, it is a tamyīz.",
+    "Check that it is indefinite, and as a rule a derived word that describes: a participle such as رَاكِبًا (rākiban, “riding”) or مَكْتُوفًا (maktūfan, “bound”).",
+    "Find its owner: the definite noun or the pronoun whose state it tells. It agrees with it in gender and number."
+  ],
+  "kinds": [
+    {
+      "name": "A single word",
+      "arabic": "الْحَالُ الْمُفْرَدَةُ",
+      "text": "One word in naṣb, mostly a participle. It needs nothing to tie it to its owner.",
+      "example": "جَاءَ زَيْدٌ رَاكِبًا"
+    },
+    {
+      "name": "A nominal sentence",
+      "arabic": "الْجُمْلَةُ الِاسْمِيَّةُ",
+      "text": "Tied to its owner by the wāw of the ḥāl (“while”), a pronoun, or both: “Zayd came while he was riding”.",
+      "example": "جَاءَ زَيْدٌ وَهُوَ رَاكِبٌ"
+    },
+    {
+      "name": "A verbal sentence",
+      "arabic": "الْجُمْلَةُ الْفِعْلِيَّةُ",
+      "text": "An affirmed muḍāriʿ is tied by its pronoun alone, without wāw: “Zayd went out laughing”. A past verb takes qad.",
+      "example": "خَرَجَ زَيْدٌ يَضْحَكُ"
+    },
+    {
+      "name": "The underived ḥāl",
+      "arabic": "الْحَالُ الْجَامِدَةُ",
+      "text": "A noun that is no adjective but can be read as one: “Zayd charged, a lion”, that is, like a lion.",
+      "example": "كَرَّ زَيْدٌ أَسَدًا"
+    }
   ],
   "examples": [
     {
       "arabic": "جَاءَ زَيْدٌ رَاكِبًا",
-      "text": "Zayd came riding."
+      "text": "Zayd came riding.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "جَاءَ", "role": "past verb, fixed on fatḥa" },
+        { "word": "زَيْدٌ", "role": "its doer (fāʿil), in rafʿ with ḍamma; the owner of the ḥāl" },
+        { "word": "رَاكِبًا", "role": "ḥāl, in naṣb with fatḥa" }
+      ]
     },
     {
       "arabic": "لَقِيتُ عَبْدَ اللَّهِ رَاكِبًا",
-      "text": "I met ʿAbd Allāh riding (al-Ājurrūmiyya)."
+      "text": "I met ʿAbd Allāh riding: either the speaker or ʿAbd Allāh may be the one who rides, and the context decides.",
+      "source": "al-Ājurrūmiyya",
+      "irab": [
+        { "word": "لَقِيتُ", "role": "past verb, fixed on sukūn; the tāʾ is its doer, in the place of rafʿ" },
+        { "word": "عَبْدَ", "role": "direct object, in naṣb with fatḥa; it is muḍāf" },
+        { "word": "اللَّهِ", "role": "muḍāf ilayhi, in jarr with kasra" },
+        { "word": "رَاكِبًا", "role": "ḥāl, of the doer or of the object, in naṣb with fatḥa" }
+      ]
+    },
+    {
+      "arabic": "وَلَا تَمْشِ فِي الْأَرْضِ مَرَحًا",
+      "text": "And do not walk on the earth in insolence.",
+      "source": "al-Isrāʾ 17:37",
+      "irab": [
+        { "word": "وَلَا", "role": "the wāw joins; lā of prohibition, which puts the verb in jazm" },
+        { "word": "تَمْشِ", "role": "muḍāriʿ in jazm, its sign the dropping of the yāʾ; its doer is hidden: “you”" },
+        { "word": "فِي الْأَرْضِ", "role": "particle of jarr and its noun, in jarr with kasra; attached to the verb" },
+        { "word": "مَرَحًا", "role": "ḥāl, in naṣb with fatḥa: a maṣdar read as “insolent”" }
+      ]
     }
   ],
-  "related": [
-    "tamyiz",
-    "naat"
+  "compare": [
+    {
+      "slug": "tamyiz",
+      "text": "Both are indefinite nouns in naṣb after a complete sentence. The ḥāl tells the state someone is in and answers “how?”; it is mostly a derived word. The tamyīz clears up what is vague and answers “in what respect?” or “of what?”; it is mostly an underived noun, as in طَابَ زَيْدٌ نَفْسًا (ṭāba Zaydun nafsan), “Zayd is of good heart”."
+    },
+    {
+      "slug": "naat",
+      "text": "An adjective follows its noun in definiteness and in case; the ḥāl does not. جَاءَ زَيْدٌ الرَّاكِبُ (jāʾa Zaydun al-rākibu) is “Zayd the rider came”: it tells which Zayd. جَاءَ زَيْدٌ رَاكِبًا (jāʾa Zaydun rākiban) is “Zayd came riding”: it tells how he came."
+    }
   ],
-  "books": [
-    "ajurrumiyya",
-    "qatr",
-    "alfiyya"
-  ]
+  "passages": [
+    { "book": "ajurrumiyya", "lesson": 28, "text": 0 },
+    { "book": "hidaya", "lesson": 20, "text": 1 },
+    { "book": "alfiyya", "lesson": 96, "text": 0 }
+  ],
+  "lessons": [
+    { "book": "ajurrumiyya", "lesson": 28 },
+    { "book": "hidaya", "lesson": 20 },
+    { "book": "izhar", "lesson": 35 },
+    { "book": "qatr", "lesson": 34 },
+    { "book": "kafiya", "lesson": 70 },
+    { "book": "jami", "lesson": 80 },
+    { "book": "alfiyya", "lesson": 96 }
+  ],
+  "quiz": ["ajurrumiyya-28-1", "ajurrumiyya-28-4", "ajurrumiyya-28-5", "hidaya-20-4", "kafiya-73-3"],
+  "related": ["tamyiz", "naat", "maful-bih", "fail"],
+  "books": ["ajurrumiyya", "qatr", "kafiya", "alfiyya"]
 }

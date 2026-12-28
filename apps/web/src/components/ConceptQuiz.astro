@@ -1,0 +1,41 @@
+---
+import type { Quiz } from "@nahwi/content";
+import { fmt, t } from "../i18n";
+import { optionArabic } from "../lib/option-arabic";
+import conceptQuizScript from "../scripts/concept-quiz.js?url";
+
+/**
+ * A few questions from the lessons under a concept of the glossary: free, for the reader alone. Nothing is scored or
+ * kept and no heart is taken; an answer shows at once whether it is right, and why (scripts/concept-quiz.js).
+ */
+interface Props {
+  items: Quiz["items"];
+  locale: string;
+}
+const { items, locale } = Astro.props;
+const ui = t(locale);
+const letters = "ABCDEFG";
+---
+
+<ol class="quiz concept-quiz" data-concept-quiz data-right={ui.practice.right} data-wrong={ui.practice.wrong}>
+  {items.map((q, k) => (
+    <li class="question" data-answer={q.answer}>
+      <p class="q-number">{fmt(ui.practice.question, { n: k + 1 })}</p>
+      <p class="q-prompt" id={`cq-${k}`}>{q.prompt}</p>
+      {q.arabic && <p class="ar q-ar" lang="ar">{q.arabic}</p>}
+      <div class="options" role="group" aria-labelledby={`cq-${k}`}>
+        {q.options.map((o, i) => {
+          const arabic = optionArabic(q, i, locale);
+          return (
+            <button type="button" class="option" data-index={i}>
+              <span class="option-key" aria-hidden="true"><span>{letters[i]}</span></span>
+              {arabic ? <span class="option-text"><span>{o}</span> <span class="ar option-ar" lang="ar" dir="rtl">{arabic}</span></span> : <span>{o}</span>}
+            </button>
+          );
+        })}
+      </div>
+      <div class="feedback" hidden aria-live="polite"><p class="verdict"></p><p>{q.explanation}</p></div>
+    </li>
+  ))}
+</ol>
+<script is:inline src={conceptQuizScript}></script>

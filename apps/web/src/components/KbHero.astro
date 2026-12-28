@@ -31,15 +31,17 @@ interface Props {
   /** A long Arabic line (a full name) is set smaller. */
   arabicSmall?: boolean;
   facts?: Fact[];
+  /** The photo only where it stands beside the text: on a phone the page goes straight on to what it is about. */
+  photoWide?: boolean;
 }
-const { photo, crumbs = [], kicker, arabic, title, sub, big = false, arabicSmall = (arabic ?? "").length > 22, facts = [] } = Astro.props;
+const { photo, crumbs = [], kicker, arabic, title, sub, big = false, arabicSmall = (arabic ?? "").length > 22, facts = [], photoWide = false } = Astro.props;
 const info = photo ? photoInfo(photo) : undefined;
 // The slot "facts" is rendered first, so a slot that renders nothing (a condition that is false) leaves no empty column.
 const factsSlot = Astro.slots.has("facts") ? (await Astro.slots.render("facts")).trim() : "";
 const hasFacts = facts.length > 0 || factsSlot.length > 0;
 ---
 
-<section class:list={["kb-hero", { "kb-hero-big": big, "has-photo": !!photo, "has-facts": hasFacts }]}>
+<section class:list={["kb-hero", { "kb-hero-big": big, "has-photo": !!photo, "has-facts": hasFacts, "kb-hero-photo-wide": photoWide }]}>
   <div class="atlas-wrap kb-hero-in">
     <div class="kb-hero-main">
       {crumbs.length > 0 && (
@@ -76,7 +78,7 @@ const hasFacts = facts.length > 0 || factsSlot.length > 0;
     {photo && (
       <figure class="kb-hero-photo">
         {/* The head opens every knowledge-base page, so its photo is among the first things on screen: load it first. */}
-        <Photo slug={photo} sizes="(max-width: 900px) 100vw, 480px" alt={info?.alt ?? ""} loading="eager" fetchpriority="high" />
+        <Photo slug={photo} sizes="(max-width: 900px) 100vw, 480px" alt={info?.alt ?? ""} loading={photoWide ? "lazy" : "eager"} fetchpriority={photoWide ? "auto" : "high"} />
         {info?.place && <figcaption class="kb-credit">{info.place}</figcaption>}
       </figure>
     )}
