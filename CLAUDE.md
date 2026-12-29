@@ -50,8 +50,8 @@ Read the document for an area before changing it, and correct it in the same com
   `<script is:inline src={url}>` (`docs/architecture.md`). A new outside resource needs an entry in the CSP in
   `vercel.json`.
 - Never write interface text into a page: use `t(locale)` and `fmt()`, with the English in `src/i18n/en.json`.
-- Colours only as CSS tokens in `src/styles/global.css` (light and dark values). Blue under white text uses
-  `--blue`/`--on-blue`; locked items are greyed with `--muted`, not opacity. Use logical CSS properties
+- Colours only as CSS tokens in `src/styles/global.css` (light and dark values). Green under text uses
+  `--accent`/`--on-accent`, gold only on deep green (`--gold`/`--on-gold`); locked items are greyed with `--muted`, not opacity. Use logical CSS properties
   (`margin-inline-start`), not left and right.
 - One `<h1>` per page; titles up to 65 characters, descriptions about 155; every page has an og:image
   (`components/Seo.astro`).
@@ -93,9 +93,10 @@ Read the document for an area before changing it, and correct it in the same com
 
 ## House style ("Atlas")
 
-White ground, deep ink and one blue (since 2026-12-01; design B, `docs/redesign-atlas.md`): ink for text and structure,
-blue only for links, the main action, the current item and kickers, a soft grey for bands and the study portal's
-ground. True red only for wrong answers and errors (`--bad`). Noto Kufi Arabic for titles and the names of things (the
+White ground, a deep green bar and footer, one green and gold (design B since 2026-12-01, `docs/redesign-atlas.md`; the
+colours "Madrasa green" since 2026-12-29): a green-black ink for text and structure, green for links, the main action
+and the current item, gold for kickers, stars and, on deep green, the main action, a soft green-grey for bands and the
+study portal's ground. True red only for wrong answers and errors (`--bad`). Noto Kufi Arabic for titles and the names of things (the
 logo, every h1–h3, books, scholars, paths, the big numbers, every Arabic title; it sets the Latin names too), Inter for
 running text; long vocalised Arabic keeps the reader's typeface (Kufi, Naskh or Amiri in the settings). No marks on
 Latin letters anywhere: write interface text plain (nahw, sarf, Sibawayh). The sciences are tags in Arabic in bright

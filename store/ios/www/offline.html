@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Nahwi</title>
 <style>
-  :root { color-scheme: light dark; --bg: #ffffff; --ink: #0b1220; --muted: #5b6474; --blue: #0f5e9c; --on-blue: #ffffff; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #0b1220; --ink: #e8ecf2; --muted: #9aa6b8; --blue: #5aa9e6; --on-blue: #0b1220; } }
+  :root { color-scheme: light dark; --bg: #ffffff; --ink: #0e1f18; --muted: #51645a; --accent: #14613f; --on-accent: #ffffff; --mark: #0d3b29; --letter: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1511; --ink: #e8f0eb; --muted: #98aba0; --accent: #6fca9b; --on-accent: #0b1511; --mark: #ffffff; --letter: #0d3b29; } }
   html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); }
   body { font: 17px/1.5 -apple-system, system-ui, sans-serif; display: grid; place-items: center; padding: max(24px, env(safe-area-inset-top)) 24px max(24px, env(safe-area-inset-bottom)); box-sizing: border-box; }
   main { max-width: 26rem; }
   svg { display: block; margin-bottom: 28px; }
-  svg .square { fill: var(--ink); }
-  svg .letter { fill: var(--bg); }
+  svg .square { fill: var(--mark); }
+  svg .letter { fill: var(--letter); }
   h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 12px; }
   p { margin: 0 0 28px; color: var(--muted); }
-  a { display: inline-block; background: var(--blue); color: var(--on-blue); text-decoration: none; font-weight: 600; padding: 14px 22px; }
+  a { display: inline-block; background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600; padding: 14px 22px; }
 </style>
 </head>
 <body>

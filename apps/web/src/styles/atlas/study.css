@@ -3,8 +3,8 @@
    the texts, diagrams, comments and moderation, progress, the daily goal and reminder, the certificate.
 
    The portal stands on the soft ground (--soft, global.css), its cards white with a hairline, square. Ink for the
-   structure, one blue for the current item and the main action; a 1px ink rule on top of a list, hairlines between its
-   rows. Numbers where the old house had rotated tiles (.tile is a square now: outlined, ink, or blue for the current).
+   structure, one green for the current item and the main action; a 1px ink rule on top of a list, hairlines between its
+   rows. Numbers where the old house had rotated tiles (.tile is a square now: outlined, ink, or green for the current).
    Titles and the names of books, lessons and terms in Noto Kufi Arabic; long vocalised Arabic in the reader's face
    (.ar). Colours only as tokens, logical properties only. ===== */
 
@@ -27,12 +27,12 @@
 }
 .tile > * { line-height: 1; }
 .tile-filled { background: var(--ink); border-color: var(--ink); color: var(--ground); }
-.tile-current { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.tile-current { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .tile-sub > span { font-size: 0.8rem; white-space: nowrap; }
 
 /* ----- A list of lessons or terms (.path; states set in the browser by settings-menu.js): an ink rule on top, a
    hairline under each row; the number, the name, its Arabic, the stars. The current one (the page itself, or the next
-   to pass on a book's page) in the soft blue with a 3px blue rule at its start (B-Lesson). ----- */
+   to pass on a book's page) in the soft green with a 3px green rule at its start (B-Lesson). ----- */
 .path { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
 .path > li { border-bottom: 1px solid var(--hairline); }
 .path a {
@@ -49,10 +49,10 @@
 .path .name .ar { margin-inline-start: 4px; }
 /* .ar is right to left, so its own start is its right side: on a left-to-right page the gap before it is its end. */
 [dir="ltr"] .path .name .ar { margin-inline: 0 4px; }
-.path .state { display: none; margin-inline-start: 8px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); }
+.path .state { display: none; margin-inline-start: 8px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
 .path a[data-state="done"] .tile { color: var(--ink); }
-.path a:is([data-state="current"], [aria-current="page"]) { background: var(--blue-soft); border-inline-start-color: var(--blue); }
-.path a:is([data-state="current"], [aria-current="page"]) .tile { color: var(--blue); }
+.path a:is([data-state="current"], [aria-current="page"]) { background: var(--accent-soft); border-inline-start-color: var(--accent); }
+.path a:is([data-state="current"], [aria-current="page"]) .tile { color: var(--accent); }
 .path a:is([data-state="current"], [aria-current="page"]) :is(.name strong, .lesson-path-title) { font-weight: 700; }
 .path a[data-state="current"] .state { display: inline; }
 /* Locked: the muted ink (not opacity), with a small lock after the name. */
@@ -62,9 +62,9 @@
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
-/* Stars of a passed lesson: the blue from two stars (passed) on. */
+/* Stars of a passed lesson: gold from two stars (passed) on. */
 .stars { margin-inline-start: 8px; font-size: 0.8rem; letter-spacing: 1px; color: var(--muted); white-space: nowrap; }
-.stars[data-n="2"], .stars[data-n="3"] { color: var(--blue); }
+.stars[data-n="2"], .stars[data-n="3"] { color: var(--star); }
 @media (max-width: 560px) {
   .path a { flex-wrap: wrap; row-gap: 0; }
   .path .name { flex-basis: calc(100% - 3rem); }
@@ -95,7 +95,7 @@ html[data-madrasa] .study-change { display: flex; flex-wrap: wrap; align-items: 
 html[data-madrasa] .madrasas:not([data-open]) { display: none; }
 html[data-madrasa] .madrasas[data-open] { margin-bottom: 32px; }
 
-/* The madrasa paths: three white cards, the photo in black and white beside the text; the chosen one with a blue rule
+/* The madrasa paths: three white cards, the photo in black and white beside the text; the chosen one with a green rule
    at its start and the kicker "Your path". */
 .madrasa-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
 @media (min-width: 900px) { .madrasa-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -113,8 +113,8 @@ html[data-madrasa] .madrasas[data-open] { margin-bottom: 32px; }
 .madrasa-photo { position: relative; min-height: 160px; background: var(--soft); }
 .madrasa-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (max-width: 899px) { .madrasa-card { grid-template-columns: 1fr; min-height: 0; } .madrasa-photo { grid-row: 1; height: 150px; } }
-.madrasa-chosen { display: none; font-size: 0.8125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--blue); }
-html[data-madrasa="indian"] [data-pick="indian"], html[data-madrasa="ottoman"] [data-pick="ottoman"], html[data-madrasa="north-african"] [data-pick="north-african"] { border-color: var(--blue); border-inline-start-width: 3px; }
+.madrasa-chosen { display: none; font-size: 0.8125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); }
+html[data-madrasa="indian"] [data-pick="indian"], html[data-madrasa="ottoman"] [data-pick="ottoman"], html[data-madrasa="north-african"] [data-pick="north-african"] { border-color: var(--accent); border-inline-start-width: 3px; }
 html[data-madrasa="indian"] [data-pick="indian"] .madrasa-chosen, html[data-madrasa="ottoman"] [data-pick="ottoman"] .madrasa-chosen, html[data-madrasa="north-african"] [data-pick="north-african"] .madrasa-chosen { display: block; }
 html:not([data-madrasa="indian"]) [data-path="indian"], html:not([data-madrasa="ottoman"]) [data-path="ottoman"], html:not([data-madrasa="north-african"]) [data-path="north-african"] { display: none; }
 html[data-madrasa] .madrasa-none { display: none; }
@@ -132,7 +132,7 @@ html[data-madrasa] .madrasa-none { display: none; }
   border: 1px solid var(--hairline); color: var(--ink); text-decoration: none;
 }
 a.level-card:hover { border-color: var(--ink); color: var(--ink); }
-a.level-card:hover .level-card-title { color: var(--blue); }
+a.level-card:hover .level-card-title { color: var(--accent); }
 .level-card .tile-wrap { margin-top: 2px; }
 .level-card .tile { min-width: 2.5rem; height: 2.5rem; font-size: 1.05rem; }
 .level-card-body { display: grid; gap: 4px; min-width: 0; flex: 1; }
@@ -146,7 +146,7 @@ a.level-card:hover .level-card-title { color: var(--blue); }
 .level-card[data-state="current"] .level-card-title { font-size: 1.45rem; }
 .level-card[data-state="current"] .level-card-lead { color: var(--on-deep-sub); max-width: 44rem; }
 .level-card[data-state="current"] .level-card-ar { color: var(--on-deep-accent); }
-.level-card[data-state="current"] .tile { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.level-card[data-state="current"] .tile { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 a.level-card[data-state="current"]:hover { border-color: var(--on-deep-accent); }
 a.level-card[data-state="current"]:hover .level-card-title { color: var(--on-deep); text-decoration: underline; text-underline-offset: 4px; }
 /* A level that has not opened, or a book in preparation: one quiet line, its name and when it opens; what it holds
@@ -280,8 +280,8 @@ html[data-level-locked] .track-path, html[data-level-locked] .track-full { displ
 /* Opened parts and chapters sit straight on the page: no card behind the list of terms, a hairline between chapters. */
 .part .chapter.card { background: transparent; border-color: transparent; padding-inline: 0; }
 .part .chapter.card + .chapter.card { border-top: 1px solid var(--hairline); }
-.chapter-practice { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; font-weight: 600; text-decoration: none; color: var(--blue); }
-.chapter-practice::before { content: ""; width: 8px; height: 8px; background: var(--blue); }
+.chapter-practice { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; font-weight: 600; text-decoration: none; color: var(--accent); }
+.chapter-practice::before { content: ""; width: 8px; height: 8px; background: var(--accent); }
 .chapter-practice:hover { text-decoration: underline; }
 /* Open or close every part and chapter at once (components/FoldAll.astro). */
 .fold-all-row { display: flex; justify-content: flex-end; margin: 6px 0 -16px; }
@@ -311,13 +311,13 @@ html[lang="ar"] .part-ar, html[lang="ar"] .chapter-head > .ar { display: none; }
 }
 .lesson-crumbs { flex: 1 1 20rem; min-width: 0; margin: 0; color: var(--muted); }
 .lesson-crumbs a { color: var(--muted); }
-.lesson-crumbs a:hover { color: var(--blue); }
+.lesson-crumbs a:hover { color: var(--accent); }
 .lesson-crumbs strong, .lesson-crumbs strong a { color: var(--ink); font-weight: 600; }
 .lesson-count { display: flex; align-items: center; gap: 12px; margin: 0; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.lesson-meter { -webkit-appearance: none; appearance: none; display: block; width: 140px; height: 6px; border: 0; background: var(--hairline); color: var(--blue); }
+.lesson-meter { -webkit-appearance: none; appearance: none; display: block; width: 140px; height: 6px; border: 0; background: var(--hairline); color: var(--accent); }
 .lesson-meter::-webkit-progress-bar { background: var(--hairline); }
-.lesson-meter::-webkit-progress-value { background: var(--blue); }
-.lesson-meter::-moz-progress-bar { background: var(--blue); }
+.lesson-meter::-webkit-progress-value { background: var(--accent); }
+.lesson-meter::-moz-progress-bar { background: var(--accent); }
 
 /* The columns: the lessons of the book | the lesson | its terms and tikrar. Spacing by margins, not gaps, so a note
    that is not shown leaves no room. */
@@ -415,13 +415,13 @@ html[lang="ar"] .lesson-head h1 { line-height: 1.6; }
 .lesson-path a[aria-current="page"] { color: var(--ink); }
 .lesson-path a[aria-current="page"] .lesson-path-title { font-weight: 600; }
 /* In the list at the side the page itself is the current one; the next lesson to pass, if another, only gets its
-   number in blue. */
+   number in green. */
 .lesson-path a[data-state="current"]:not([aria-current]) { background: none; border-inline-start-color: transparent; }
 .lesson-path a[data-state="current"]:not([aria-current]) .lesson-path-title { font-weight: 400; }
 .lesson-nav-other { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 44px; padding: 8px 16px; border-top: 1px solid var(--hairline); color: var(--ink-2); text-decoration: none; font-size: 0.875rem; }
 .lesson-nav-other:hover { background: var(--soft); color: var(--ink); }
 .lesson-nav-all { display: flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 6px; padding: 8px 16px 4px; border-top: 1px solid var(--hairline); font-size: 0.875rem; }
-/* The way on: back outlined, on in blue once the test is passed (B-Lesson). */
+/* The way on: back outlined, on in green once the test is passed (B-Lesson). */
 .lesson-pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
 /* With no lesson before it and the way on still closed, the row is not there at all. */
 .lesson-pager:not(:has(> *)), :is(html:not([data-passed]), html[data-preview]) .lesson-pager:not(:has(> .lesson-prev)) { display: none; }
@@ -433,7 +433,7 @@ html[lang="ar"] .lesson-head h1 { line-height: 1.6; }
 .task-list > li::marker { font-family: var(--font-head); font-weight: 700; color: var(--ink); }
 .task-prompt { margin: 0 0 4px; }
 .task-ar { margin: 2px 0 6px; font-size: 1.45rem; line-height: 1.9; }
-.task-answer summary { display: flex; align-items: center; min-height: 44px; width: max-content; max-width: 100%; cursor: pointer; font-weight: 600; color: var(--blue); font-size: 0.92rem; }
+.task-answer summary { display: flex; align-items: center; min-height: 44px; width: max-content; max-width: 100%; cursor: pointer; font-weight: 600; color: var(--accent); font-size: 0.92rem; }
 .task-answer p { margin: 4px 0 0; padding: 10px 14px; border-inline-start: 3px solid var(--line); background: var(--soft); white-space: pre-line; }
 @media (max-width: 759px) {
   .lesson-bar { margin-bottom: 18px; padding-block: 10px; }
@@ -475,7 +475,7 @@ html:is([data-locked="term"], [data-locked="access"]) .lockable { display: none;
 html:not([data-passed]) [data-gated] { display: none; }
 html[data-locked="practice"] main .wrap > :not(.crumbs):not(.lock-note) { display: none; }
 /* A preview lesson can be read; its test and the way on stay closed. */
-.preview-note { display: none; border-inline-start: 3px solid var(--blue); }
+.preview-note { display: none; border-inline-start: 3px solid var(--accent); }
 html[data-preview] .preview-note { display: block; }
 html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; }
 .preview-note .hero-actions { margin-top: 14px; }
@@ -484,16 +484,16 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 .quiz-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: 12px; }
 .quiz-head h2 { margin: 0; }
 .quiz-head .quiz-hearts { margin: 0; }
-/* Hearts: full in blue, spent as outlines; the info tile explains them. */
+/* Hearts: full in green, spent as outlines; the info tile explains them. */
 .quiz-hearts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 12px; font-size: 0.92rem; color: var(--muted); }
 .hearts-row { display: inline-flex; gap: 4px; font-size: 1.2rem; line-height: 1; }
-.heart::before { content: "♥"; color: var(--blue); }
+.heart::before { content: "♥"; color: var(--accent); }
 .heart[data-on="0"]::before { content: "♡"; color: var(--muted); }
 .quiz-hearts[hidden], .quiz-stop[hidden], .quiz-start[hidden] { display: none; }
 /* Free refills in hand, beside the hearts; and the note when a run of three stars earns one. */
-.refill-badge { font-size: 0.8rem; font-weight: 600; padding: 2px 8px; border: 1px solid var(--blue); color: var(--blue); white-space: nowrap; }
+.refill-badge { font-size: 0.8rem; font-weight: 600; padding: 2px 8px; border: 1px solid var(--accent); color: var(--accent); white-space: nowrap; }
 .refill-badge[hidden] { display: none; }
-.quiz-earned { margin: 8px 0 0; font-weight: 600; color: var(--blue); }
+.quiz-earned { margin: 8px 0 0; font-weight: 600; color: var(--accent); }
 /* The start: what the test asks, what it costs, and the one main button. */
 .quiz-start { display: grid; justify-items: start; gap: 10px; margin: 0 0 14px; padding: 18px 20px; background: var(--soft); border: 1px solid var(--hairline); }
 .quiz-cost { margin: 0; font-size: 0.92rem; }
@@ -502,7 +502,7 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 /* What stands before a test: no hearts left, or the lesson to read again. */
 .quiz-stop { display: grid; gap: 12px; justify-items: start; margin: 0 0 14px; padding: 14px 16px; border: 1px solid var(--hairline); border-inline-start: 3px solid var(--ink); background: var(--soft); }
 .quiz-check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 600; cursor: pointer; }
-.quiz-check input { width: 20px; height: 20px; accent-color: var(--blue); }
+.quiz-check input { width: 20px; height: 20px; accent-color: var(--accent); }
 .quiz-best { font-size: 0.9rem; }
 /* The questions: rows between hairlines; the answers bordered, a letter in a square before each ("Check yourself"). */
 .quiz { list-style: none; padding: 0; margin: 20px 0 0; }
@@ -542,9 +542,9 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 .question[data-state="wrong"] .verdict { color: var(--bad); }
 /* The result: the stars, the score in the title face, the verdict, and the way on right under it. */
 .quiz-result { margin-top: 14px; padding: 20px 18px; background: var(--soft); border: 1px solid var(--hairline); border-top: 1px solid var(--ink); text-align: center; }
-.quiz-result[data-state="pass"] { background: var(--blue-soft); }
+.quiz-result[data-state="pass"] { background: var(--accent-soft); }
 .quiz-result .hero-actions { justify-content: center; margin: 12px 0 0; }
-.quiz-stars { margin: 0; font-size: 1.8rem; letter-spacing: 4px; color: var(--blue); line-height: 1.2; }
+.quiz-stars { margin: 0; font-size: 1.8rem; letter-spacing: 4px; color: var(--star); line-height: 1.2; }
 .quiz-score { margin: 4px 0 0; font-family: var(--font-head); font-weight: 700; font-size: 1.3rem; }
 .quiz-verdict { margin: 6px 0 12px; }
 
@@ -568,7 +568,7 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 .text-chapter > summary .ar { color: var(--muted); }
 .text-chapter-body { display: grid; gap: 14px; margin-top: 14px; }
 .text-chapter-body .card + .card { margin-top: 0; }
-.text-part > summary:focus-visible, .text-chapter > summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+.text-part > summary:focus-visible, .text-chapter > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 /* Chapter heads in a text: title, Arabic under it, the toggle beside both. */
 .text-chapter > .chapter-head { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; row-gap: 2px; }
 .text-chapter > .chapter-head h3 { grid-column: 1; min-width: 0; }
@@ -582,12 +582,12 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 .primer-text .eyebrow a { color: inherit; text-decoration: none; }
 .primer-text .eyebrow a:hover { text-decoration: underline; }
 .block-heading { font-weight: 700; font-size: 1.2rem; margin: 0 0 2px; color: var(--ink); }
-/* Commentary blocks: the quoted matn in blue, then the commentary. */
-.sharh-quote { font-size: clamp(1.15rem, 1rem + 0.8vw, 1.45rem); line-height: 2; margin: 8px 0 4px; color: var(--blue-ink); font-weight: 700; }
+/* Commentary blocks: the quoted matn in green, then the commentary. */
+.sharh-quote { font-size: clamp(1.15rem, 1rem + 0.8vw, 1.45rem); line-height: 2; margin: 8px 0 4px; color: var(--accent-ink); font-weight: 700; }
 .sharh-qala { color: var(--muted); font-weight: 700; }
 .sharh-ar, .sharh-block .seg-en { white-space: pre-line; }
 /* A mixed commentary: the matn's own words, woven into the commentary. */
-.matn-in { color: var(--blue-ink); font-weight: 700; }
+.matn-in { color: var(--accent-ink); font-weight: 700; }
 /* The library of texts (/text/): white cards, the Arabic title large in Kufi. */
 .library { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
 .library-item { display: flex; flex-direction: column; gap: 4px; height: 100%; color: var(--ink); text-decoration: none; }
@@ -595,17 +595,17 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 .library-ar { align-self: flex-start; font-family: var(--font-kufi); font-size: 1.9rem; font-weight: 600; color: var(--ink); line-height: 1.6; }
 .library-title { font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; }
 .library-meta { font-size: 0.875rem; }
-.library-kind { align-self: flex-start; margin-top: 4px; background: var(--blue-soft); color: var(--blue-ink); }
+.library-kind { align-self: flex-start; margin-top: 4px; background: var(--accent-soft); color: var(--accent-ink); }
 .library-go { align-self: flex-start; margin-top: 12px; }
 
 /* ===== Diagrams (components/Diagram.astro, LessonFigure.astro): plain lines on a soft pane, square boxes with a
-   hairline, the focus in blue. Labels stay at least 13px in a 360-wide viewBox. ===== */
+   hairline, the focus in green. Labels stay at least 13px in a 360-wide viewBox. ===== */
 .diagram { margin: 0; padding: 22px clamp(12px, 3vw, 24px) 16px; border: 1px solid var(--hairline); background: var(--soft); }
 .diagram .dg { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; overflow: visible; font-family: var(--font-body); }
 .diagram figcaption { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--hairline); color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
 .dg .fill { fill: var(--surface); stroke: var(--line); stroke-width: 1; }
 .dg .half { fill-opacity: 0.6; }
-.dg .focus { fill: var(--blue-soft); stroke: var(--blue); stroke-width: 2; }
+.dg .focus { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 2; }
 .dg .ln { fill: none; stroke: var(--muted); stroke-width: 1; stroke-linecap: square; stroke-linejoin: miter; }
 .dg .dash { stroke-dasharray: 5 5; }
 .dg .dot { fill: var(--ink); }
@@ -614,10 +614,10 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 .dg .tm { fill: var(--muted); font-size: 13px; }
 .dg .ts { fill: var(--ink); font-size: 13px; }
 .dg .tb { font-weight: 600; }
-.dg .tf { fill: var(--blue-ink); }
+.dg .tf { fill: var(--accent-ink); }
 .dg .ta { font-family: var(--font-arabic); font-size: 15px; }
 .dg .dim { opacity: 0.4; }
-.dg .onred { fill: var(--on-blue); }
+.dg .onred { fill: var(--on-accent); }
 /* A lesson's own table of forms (LessonFigure.astro): an ink rule under the head, hairlines between the rows. */
 .figure-grid-wrap { overflow-x: auto; }
 .figure-grid { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: var(--surface); }
@@ -641,7 +641,7 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 [dir="rtl"] svg.dg text { unicode-bidi: plaintext; }
 
 /* ===== Tikrar (pages/[locale]/practice/, scripts/practice.js): choose passed lessons, shuffle, and review ===== */
-.tikrar-due { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 0 0 18px; border-inline-start: 3px solid var(--blue); }
+.tikrar-due { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 0 0 18px; border-inline-start: 3px solid var(--accent); }
 .tikrar-due[hidden], .tikrar-due-saved[hidden] { display: none; }
 .tikrar-due-body { flex: 1 1 22rem; min-width: 0; }
 .tikrar-due-body .eyebrow { margin: 0 0 4px; }
@@ -655,7 +655,7 @@ html[data-preview] .term-quiz, html[data-preview] [data-gated] { display: none; 
 .tikrar-steps { list-style: none; padding: 0; margin: 8px 0 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; border-top: 1px solid var(--ink); }
 .tikrar-steps li { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; font-size: 0.95rem; border-bottom: 1px solid var(--hairline); }
 .tikrar-steps .tile-wrap { flex: none; min-width: 0; }
-.tikrar-steps .tile { min-width: 0; height: auto; padding: 0; border: 0; background: none; color: var(--blue); font-size: 1.25rem; }
+.tikrar-steps .tile { min-width: 0; height: auto; padding: 0; border: 0; background: none; color: var(--accent); font-size: 1.25rem; }
 @media (max-width: 720px) { .tikrar-steps { grid-template-columns: 1fr; } }
 .tikrar-steps[hidden] { display: none; }
 /* The bar with the count and Start stays in view under the sticky header (104px on phones, 112px from 901px wide, the
@@ -672,7 +672,7 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .tikrar-options[open] > summary { flex-basis: 100%; }
 .tikrar-path { margin-top: 28px; }
 .tikrar-path-head { display: flex; align-items: baseline; gap: 12px; font-size: 1.25rem; margin: 0 0 10px; padding-top: 10px; border-top: 1px solid var(--ink); }
-.tikrar-path-mine { font-family: var(--font-body); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--blue); }
+.tikrar-path-mine { font-family: var(--font-body); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); }
 .tikrar-path-mine[hidden], .tikrar-others-head[hidden] { display: none; }
 .tikrar-others { margin: 34px 0 0; }
 .tikrar-others-head { display: flex; align-items: center; min-height: 44px; font-size: 0.875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0; padding: 6px 0; cursor: pointer; }
@@ -683,7 +683,7 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .tikrar-book > summary::-webkit-details-marker { display: none; }
 .tikrar-book > summary::after { content: ""; width: 9px; height: 9px; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; transform: rotate(45deg); margin-top: -4px; grid-column: 3; grid-row: 1 / span 2; }
 .tikrar-book[open] > summary::after { transform: rotate(-135deg); margin-top: 4px; }
-.tikrar-book > summary:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+.tikrar-book > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .tikrar-book-titles { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; min-width: 0; }
 .tikrar-book-titles .eyebrow { flex-basis: 100%; margin: 0 0 2px; }
 .tikrar-book-titles strong { font-family: var(--font-head); font-size: 1.1rem; font-weight: 700; }
@@ -708,7 +708,7 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .tikrar-lessons .check, .tikrar-chapter-head { width: 100%; }
 /* A box to tick: a whole row to tap, at least 44px. */
 .check { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; padding: 6px 4px; border-radius: 0; }
-.check input { width: 18px; height: 18px; accent-color: var(--blue); flex: none; margin: 0; }
+.check input { width: 18px; height: 18px; accent-color: var(--accent); flex: none; margin: 0; }
 .check[data-state="locked"], .check[data-state="locked"] :is(strong, span) { cursor: not-allowed; color: var(--muted); }
 .check[data-state="locked"] input { opacity: 0.5; }
 /* The Arabic at the line's end in the page's direction (see "The Arabic at the end of a row" below). */
@@ -745,7 +745,7 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 /* The last 30 days: a strip of squares, filled on a day with a test. */
 .progress-activity { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 32px; }
 .progress-activity .tile, .study-today-tiles .tile { min-width: 0; width: 16px; height: 16px; padding: 0; border-color: var(--line); background: var(--surface); }
-.progress-activity .tile-filled, .study-today-tiles .tile-filled { background: var(--blue); border-color: var(--blue); }
+.progress-activity .tile-filled, .study-today-tiles .tile-filled { background: var(--accent); border-color: var(--accent); }
 .progress-books { list-style: none; margin: 0 0 32px; padding: 0; border-top: 1px solid var(--ink); }
 .progress-books .card + .card { margin-top: 0; }
 /* Al-Mabadi', level 0, heads the list; the chosen path's books follow it as one list. */
@@ -757,14 +757,14 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .progress-book-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; }
 .progress-book-head .ar { font-family: var(--font-kufi); color: var(--muted); }
 .progress-book-title { font-family: var(--font-head); font-weight: 700; font-size: 1.1rem; color: var(--ink); text-decoration: none; }
-.progress-book-title:hover { color: var(--blue); text-decoration: underline; }
+.progress-book-title:hover { color: var(--accent); text-decoration: underline; }
 .progress-bar { display: block; block-size: 6px; background: var(--hairline); overflow: hidden; margin-block: 6px 2px; }
 .progress-bar > span { display: block; block-size: 100%; inline-size: 0; background: var(--ink); }
 .progress-book-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .progress-book-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
-.progress-book[data-state="current"] { padding-inline: 13px 16px; border-inline-start: 3px solid var(--blue); background: var(--blue-soft); }
-.progress-book[data-state="current"] .tile { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
-.progress-book[data-state="current"] .progress-bar > span { background: var(--blue); }
+.progress-book[data-state="current"] { padding-inline: 13px 16px; border-inline-start: 3px solid var(--accent); background: var(--accent-soft); }
+.progress-book[data-state="current"] .tile { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.progress-book[data-state="current"] .progress-bar > span { background: var(--accent); }
 .progress-book[data-state="locked"] .tile { border-style: dashed; color: var(--muted); }
 .progress-book[data-state="locked"] .progress-book-title { color: var(--muted); }
 /* A closed book is one quiet line: no bar, and its reason only when it differs from the one above. */
@@ -775,7 +775,7 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .progress-weak a { font-weight: 600; }
 .progress-note { margin-top: 28px; font-size: 0.9rem; }
 /* The "Today" bar at the top of the progress page (components/StudyToday.astro, scripts/study-today.js). */
-.study-today { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin: 18px 0 24px; padding: 14px 22px; border-inline-start: 3px solid var(--blue); }
+.study-today { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin: 18px 0 24px; padding: 14px 22px; border-inline-start: 3px solid var(--accent); }
 .study-today[hidden], .study-today [hidden] { display: none; }
 .study-today-main { flex: 1 1 16rem; min-width: 0; }
 .study-today-main .eyebrow { margin: 0 0 8px; }
@@ -807,7 +807,7 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .certificate-record { margin: 6px 0; color: var(--muted); }
 .certificate-name { margin: 6px auto 10px; max-width: 32rem; }
 .certificate-name input { width: 100%; text-align: center; font: 700 clamp(1.5rem, 4vw, 2.2rem)/1.4 var(--font-head); color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--ink); padding: 4px 8px; border-radius: 0; }
-.certificate-name input:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.certificate-name input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .certificate-name input::placeholder { color: var(--muted); font-weight: 400; }
 .certificate-book { margin: 14px 0 6px; font-size: clamp(1.6rem, 4.5vw, 2.4rem); }
 .certificate-book .ar { display: block; margin-top: 8px; font-size: 0.85em; }
@@ -850,7 +850,7 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .comment[data-status] { margin: 8px 0; padding-inline: 14px; border: 1px dashed var(--line); background: var(--surface); }
 .comment[data-status] + .comment { border-top-color: transparent; }
 .comment-note { margin: 8px 0 0; font-size: 0.85rem; color: var(--muted); }
-.comment-reply { margin: 12px 0 0; padding-block: 4px; padding-inline: 14px 0; border-inline-start: 3px solid var(--blue); }
+.comment-reply { margin: 12px 0 0; padding-block: 4px; padding-inline: 14px 0; border-inline-start: 3px solid var(--accent); }
 .comment-reply .eyebrow { margin: 0 0 2px; }
 .comment-reply p:last-child { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
 .comment-remove { display: inline-flex; align-items: center; min-height: 44px; margin: 0; padding: 0; background: none; border: 0; font: inherit; font-size: 0.85rem; font-weight: 600; color: var(--muted); text-decoration: underline; cursor: pointer; }
@@ -885,7 +885,7 @@ html[data-app="ios"] .tikrar-bar { top: calc(104px + env(safe-area-inset-top, 0p
 .moderate-tabs { display: flex; flex-wrap: wrap; gap: 0; margin: 18px 0; border-bottom: 1px solid var(--hairline); }
 .moderate-tabs button { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 0; background: none; color: var(--muted); font: inherit; font-weight: 600; cursor: pointer; box-shadow: inset 0 -2px 0 transparent; }
 .moderate-tabs button:hover { color: var(--ink); }
-.moderate-tabs button[aria-selected="true"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--blue); }
+.moderate-tabs button[aria-selected="true"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); }
 .moderate-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
 .moderate-item { padding: 16px 0; border-bottom: 1px solid var(--hairline); }
 .moderate-item[data-busy] { color: var(--muted); }

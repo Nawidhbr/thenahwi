@@ -21,11 +21,11 @@
 // the logo on a dark vault. Requests outside the build are not made (the news feed, analytics). Run from the
 // repository root after `npm run build`, while no other build runs (it would rewrite dist; where builds share a lock,
 // take it: `flock /tmp/nahwi-gen.lock node …`):
-//   node apps/web/scripts/make-screenshots.mjs
+//   node apps/web/scripts/make-screenshots.mjs        (ONLY=graphic before it: the feature graphic alone)
 // Make them again after a visible change to these pages.
 import { createRequire } from "node:module";
 import { spawn } from "node:child_process";
-import { readFileSync, mkdirSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, rmSync, mkdirSync, existsSync } from "node:fs";
 
 const root = new URL("../../../", import.meta.url).pathname;
 const require = createRequire(import.meta.url);
@@ -161,7 +161,7 @@ await new Promise((ok, fail) => {
 
 const browser = await chromium.launch();
 try {
-  for (const set of SETS) {
+  for (const set of process.env.ONLY === "graphic" ? [] : SETS) {
     mkdirSync(`${root}${set.dir}`, { recursive: true });
     const ctx = await browser.newContext({ viewport: set.viewport, deviceScaleFactor: set.scale, isMobile: !!set.mobile, hasTouch: !!set.mobile, userAgent: UA[set.ua], colorScheme: "light", locale: "en-GB", reducedMotion: "reduce" });
     await ctx.route((url) => !url.href.startsWith(SITE) && !url.href.startsWith(SUPABASE), (route) => route.abort());
@@ -186,30 +186,34 @@ try {
     await ctx.close();
   }
 
-  // The feature graphic (1024×500): the icon, the kicker in the one blue, the name in Noto Kufi Arabic with the Arabic
-  // under it, a thin ink rule and one line in Inter. Colours from the tokens (global.css, light), fonts from the
+  // The feature graphic (1024×500), on the bar's green: the logo as the bar shows it (white, the letter green), the kicker
+  // in gold, the name in Noto Kufi Arabic with the Arabic under it, a gold rule and one line in Inter. Colours from the tokens (global.css, light), fonts from the
   // site's own packages.
   const css = readFileSync(`${root}apps/web/src/styles/global.css`, "utf8");
   const token = (name) => css.match(new RegExp(`--${name}:\\s*(#[0-9a-fA-F]{6})\\s*;`))[1];
-  const C = { ground: token("ground"), ink: token("ink"), ink2: token("ink-2"), blue: token("blue"), hairline: token("hairline") };
+  const C = { bar: token("bar"), onBar: token("on-bar"), sub: token("on-bar-sub"), gold: token("gold") };
   const font = (pkg, file) => `file://${root}node_modules/@fontsource-variable/${pkg}/files/${file}`;
-  const icon = readFileSync(`${root}apps/web/public/favicon.svg`, "utf8").replace("<svg ", '<svg class="icon" ');
+  const icon = readFileSync(`${root}apps/web/public/favicon.svg`, "utf8").replace("<svg ", '<svg class="icon" ').replaceAll(C.onBar, "#LETTER").replaceAll(C.bar, C.onBar).replaceAll("#LETTER", C.bar);
   const graphic = `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
 @font-face { font-family: Inter; font-weight: 100 900; src: url(${font("inter", "inter-latin-wght-normal.woff2")}); }
 @font-face { font-family: Kufi; font-weight: 100 900; src: url(${font("noto-kufi-arabic", "noto-kufi-arabic-latin-wght-normal.woff2")}); unicode-range: U+0000-00FF; }
 @font-face { font-family: Kufi; font-weight: 100 900; src: url(${font("noto-kufi-arabic", "noto-kufi-arabic-arabic-wght-normal.woff2")}); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
-html, body { margin: 0; width: 1024px; height: 500px; background: ${C.ground}; color: ${C.ink}; overflow: hidden; }
+html, body { margin: 0; width: 1024px; height: 500px; background: ${C.bar}; color: ${C.onBar}; overflow: hidden; }
 body { display: grid; grid-template-columns: 216px 1fr; gap: 56px; align-items: center; padding: 0 72px; box-sizing: border-box; font-family: Inter, sans-serif; }
 .icon { width: 216px; height: 216px; display: block; }
-.kicker { margin: 0 0 14px; color: ${C.blue}; font-size: 15px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.kicker { margin: 0 0 14px; color: ${C.gold}; font-size: 15px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
 h1 { margin: 0; font-family: Kufi, sans-serif; font-weight: 700; font-size: 68px; line-height: 1.15; }
 .ar { margin: 4px 0 22px; font-family: Kufi, sans-serif; font-weight: 600; font-size: 40px; line-height: 1.5; }
-.line { margin: 0; padding-top: 18px; border-top: 1px solid ${C.ink}; color: ${C.ink2}; font-size: 21px; line-height: 1.45; max-width: 34em; }
+.line { margin: 0; padding-top: 18px; border-top: 2px solid ${C.gold}; color: ${C.sub}; font-size: 21px; line-height: 1.45; max-width: 34em; }
 </style></head><body>${icon}<div><p class="kicker">Sarf and nahw · Arabic grammar</p><h1>The Nahwi</h1><p class="ar" lang="ar">النَّحْوِيّ</p><p class="line">The books of the madrasa, sarf first, then nahw: lessons, tests, tikrar and a conjugation tool.</p></div></body></html>`;
   const page = await browser.newPage({ viewport: { width: 1024, height: 500 }, deviceScaleFactor: 1 });
-  await page.setContent(graphic, { waitUntil: "load" });
+  // From a file, not setContent: a blank page may not load the fonts from disk.
+  const tmp = `${root}store/android/.feature-graphic.html`;
+  writeFileSync(tmp, graphic);
+  await page.goto(`file://${tmp}`, { waitUntil: "load" });
   await page.evaluate(() => document.fonts.ready);
   await sharp(await page.screenshot()).png({ compressionLevel: 9 }).toFile(`${root}store/android/feature-graphic.png`);
+  rmSync(tmp);
   console.log("store/android/feature-graphic.png");
   await page.close();
 } finally {

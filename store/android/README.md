@@ -41,7 +41,9 @@ change.
 2. **Make the package** at pwabuilder.com: enter `https://thenahwi.com/en/`, choose Android → "Google Play", and set:
    - package ID `com.thenahwi.app`, app name `The Nahwi`, launcher name `The Nahwi`;
    - start URL `/en/?source=android` (the site then leaves out every payment, see below);
-   - theme (status bar) and navigation colour `#ffffff`, and for dark mode `#0b1220`, background `#ffffff` (the splash
+   - theme (status bar) and navigation colour `#ffffff`, and for dark mode `#0b1220` (since 29 December 2026 the bar is
+     green: give `#0d3b29` for both in the next package; until then the site's own `theme-color` colours the status bar
+     once a page is open), background `#ffffff` (the splash
      screen: the icon on white), display "standalone" (the colours of the site's header in the "Atlas" look, decisions
      2026-12-01). The icons come from the manifest (`icon-512.png`, `icon-maskable-512.png`). The app sends no
      notifications of its own (the daily reminder is a calendar file there, `components/Reminder.astro`), so there is

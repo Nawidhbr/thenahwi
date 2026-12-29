@@ -107,8 +107,7 @@ const buildVersion = (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7) || "l
     <script is:inline src={`/${locale}/study-data.js?v=${studyData(locale).v}`}></script>
     <script is:inline src={headStudyScript}></script>
     {/* The browser's bar (and the Android app's status bar) in the colour of the header: white, or the dark ground. */}
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0d3b29" />
     {[interLatin, kufiLatin].map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />

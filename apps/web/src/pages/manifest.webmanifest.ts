@@ -13,11 +13,11 @@ export const GET: APIRoute = () =>
         start_url: "/en/",
         scope: "/",
         display: "standalone",
-        // The white header of "Atlas" (BaseLayout's theme-color is #0b1220 in dark mode; a manifest has one colour).
+        // The deep green bar at the top (--bar in global.css, BaseLayout's theme-color), on the white ground.
         background_color: "#ffffff",
-        theme_color: "#ffffff",
+        theme_color: "#0d3b29",
         categories: ["education", "books"],
-        // apps/web/scripts/make-icons.mjs: the header's mark, an ink square with the letter in white.
+        // apps/web/scripts/make-icons.mjs: the logo, a deep green square with the letter in white.
         icons: [
           { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
           { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },

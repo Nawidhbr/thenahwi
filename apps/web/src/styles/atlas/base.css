@@ -15,9 +15,9 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-a { color: var(--blue); text-underline-offset: 3px; text-decoration-thickness: 1px; }
-a:hover { color: var(--blue-ink); text-decoration-thickness: 2px; }
-:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: var(--accent-ink); text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* Titles and the big names of things in Noto Kufi Arabic (the owner's rule); running text in Inter. */
 h1, h2, h3 { font-family: var(--font-head); font-weight: 700; line-height: 1.3; letter-spacing: 0; color: var(--ink); }
@@ -46,26 +46,26 @@ strong, b { font-weight: 600; }
 main { padding: 24px 0 64px; }
 main.bleed { padding-top: 0; }
 
-/* Kickers: small capitals in blue above a title (.eyebrow is the older name). */
-.kicker, .eyebrow { margin: 0; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); }
+/* Kickers: small capitals in gold above a title (.eyebrow is the older name). */
+.kicker, .eyebrow { margin: 0; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--kicker); }
 
 .crumbs { font-size: 0.875rem; color: var(--muted); margin: 0 0 16px; }
 .crumbs a { color: var(--muted); }
-.crumbs a:hover { color: var(--blue); }
+.crumbs a:hover { color: var(--accent); }
 
-/* ----- Buttons: square; the main action blue, the others outlined; at least 44px tall. ----- */
+/* ----- Buttons: square; the main action green, the others outlined; at least 44px tall. ----- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 20px;
   border: 1px solid transparent; border-radius: 0; background: var(--surface); color: var(--ink);
   font: inherit; font-size: 0.95rem; font-weight: 600; line-height: 1.3; text-align: center; text-decoration: none; cursor: pointer;
 }
 .btn:hover { text-decoration: none; }
-.btn-main, .btn-red { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
-.btn-main:hover, .btn-red:hover { background: var(--blue-ink); border-color: var(--blue-ink); color: var(--on-blue); }
+.btn-main, .btn-red { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn-main:hover, .btn-red:hover { background: var(--accent-ink); border-color: var(--accent-ink); color: var(--on-accent); }
 .btn-outline { background: var(--surface); border-color: var(--line); color: var(--ink); }
 .btn-outline:hover { border-color: var(--ink); color: var(--ink); }
 .btn-ink { background: var(--ink); border-color: var(--ink); color: var(--ground); }
-.btn-ink:hover { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.btn-ink:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .btn-small { min-height: 32px; padding: 5px 12px; font-size: 0.85rem; line-height: 1.4; }
 .btn[hidden] { display: none; }
 .btn:disabled, .btn[aria-disabled="true"] { background: var(--soft); border-color: var(--hairline); color: var(--muted); cursor: not-allowed; }
@@ -73,12 +73,12 @@ main.bleed { padding-top: 0; }
 .more-link { font-weight: 600; text-decoration: none; white-space: nowrap; }
 .more-link:hover { text-decoration: underline; }
 
-/* ----- Form fields: a 1px line, square, 44px; the focus a blue ring. Zero specificity, so a component's own rules win. */
+/* ----- Form fields: a 1px line, square, 44px; the focus a green ring. Zero specificity, so a component's own rules win. */
 :where(input:not([type="checkbox"], [type="radio"], [type="range"], [type="submit"], [type="button"], [type="hidden"]), select, textarea) {
   font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 0; min-height: 44px; padding: 9px 12px;
 }
-:where(input, select, textarea):focus-visible { outline: 2px solid var(--blue); outline-offset: 0; border-color: var(--blue); }
-:where(input[type="checkbox"], input[type="radio"]) { accent-color: var(--blue); }
+:where(input, select, textarea):focus-visible { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
+:where(input[type="checkbox"], input[type="radio"]) { accent-color: var(--accent); }
 ::placeholder { color: var(--muted); opacity: 1; }
 .field { display: flex; flex-direction: column; gap: 6px; margin: 0 0 16px; }
 .field > span { font-weight: 600; }
@@ -88,9 +88,9 @@ main.bleed { padding-top: 0; }
 /* The Atlas search bar: field and button as one, under a 1.5px ink line (B-Home). */
 .search-field { display: flex; max-width: 36rem; border: 1.5px solid var(--ink); background: var(--surface); }
 .search-field input { flex: 1 1 auto; min-width: 0; border: 0; background: transparent; padding: 13px 16px; font-size: 1rem; }
-.search-field input:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+.search-field input:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .search-field button { flex: none; border: 0; background: var(--ink); color: var(--ground); padding: 0 22px; min-height: 48px; font: inherit; font-weight: 600; cursor: pointer; }
-.search-field button:hover { background: var(--blue); color: var(--on-blue); }
+.search-field button:hover { background: var(--accent); color: var(--on-accent); }
 
 /* ----- Tables: a 1px ink rule under the head, hairlines between the rows; the names in the title face. ----- */
 .table-scroll { overflow-x: auto; }
@@ -105,7 +105,7 @@ main.bleed { padding-top: 0; }
 .atlas-table .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .atlas-table .end { text-align: end; }
 .atlas-table .name { font-family: var(--font-head); font-weight: 600; color: var(--ink); text-decoration: none; }
-.atlas-table a.name:hover { color: var(--blue); text-decoration: underline; }
+.atlas-table a.name:hover { color: var(--accent); text-decoration: underline; }
 /* An Arabic cell keeps the page's direction (a right-to-left cell would put "end" on the left of an English page and
    "start" on the right); only its content reads right to left. */
 .atlas-table td.kufi { font-size: 1.25rem; font-weight: 500; line-height: 1.6; direction: inherit; }
@@ -130,13 +130,13 @@ main.bleed { padding-top: 0; }
 .card { background: var(--surface); border: 1px solid var(--hairline); border-radius: 0; padding: 20px 22px; }
 .card + .card { margin-top: 14px; }
 .card h2:first-child { margin-top: 0; }
-.card-current { border-inline-start: 3px solid var(--blue); }
+.card-current { border-inline-start: 3px solid var(--accent); }
 .panel-soft { background: var(--soft); }
 .panel-deep { background: var(--deep); color: var(--on-deep); }
 /* A card that is a link (B-Scholar's aside, the madrasa paths): kicker, a name in the title face, a line under it. */
 .link-card { display: flex; flex-direction: column; gap: 4px; padding: 20px 22px; background: var(--surface); border: 1px solid var(--hairline); color: var(--ink); text-decoration: none; }
 .link-card:hover { border-color: var(--ink); color: var(--ink); }
-.link-card:hover .link-card-title { color: var(--blue); }
+.link-card:hover .link-card-title { color: var(--accent); }
 .link-card-title { font-family: var(--font-head); font-size: 1.2rem; font-weight: 600; line-height: 1.4; }
 /* The Arabic under a name sits at the start of the line, as the name does (B-Scholar), not at its own right. */
 .link-card .kufi { align-self: flex-start; font-size: 1.3rem; color: var(--muted); }
@@ -163,13 +163,13 @@ main.bleed { padding-top: 0; }
 .facts dt { font-size: 0.8125rem; color: var(--muted); }
 .facts dd { margin: 0; font-family: var(--font-head); font-size: 1.3rem; font-weight: 600; line-height: 1.5; }
 
-/* ----- Chips and badges: square, a hairline, the chosen one in blue ----- */
+/* ----- Chips and badges: square, a hairline, the chosen one in green ----- */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
 .chips a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none; font-weight: 500; font-size: 0.92rem; }
 .chips a:hover { border-color: var(--ink); color: var(--ink); }
 .badge { display: inline-block; font-size: 0.8rem; padding: 2px 8px; border: 1px solid transparent; border-radius: 0; background: var(--soft); color: var(--ink-2); font-weight: 600; }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
-.badge-level { background: var(--blue-soft); color: var(--blue-ink); }
+.badge-level { background: var(--accent-soft); color: var(--accent-ink); }
 .badge-source { background: var(--soft); color: var(--muted); }
 .badge.badge-reviewed { border-color: var(--ink); color: var(--ink); background: transparent; }
 .badge.badge-reviewed::before { content: "✓ "; }
@@ -195,7 +195,7 @@ picture img { filter: grayscale(1) contrast(1.12); }
   margin: 5px;
 }
 .info-tile > span { font-family: var(--font-body); font-weight: 700; font-size: 0.75rem; }
-.info-tile:hover, .info-tile:focus-visible { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.info-tile:hover, .info-tile:focus-visible { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .info-tile::after { content: ""; position: absolute; inset: -11px; }
 .info-pop {
   margin: auto; width: min(38rem, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); overflow: auto; border: 1px solid var(--line); border-radius: 0;
@@ -204,15 +204,15 @@ picture img { filter: grayscale(1) contrast(1.12); }
 .info-pop::backdrop { background: var(--scrim); }
 .info-pop p { margin: 0 0 12px; }
 .info-pop-title { font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
-.info-pop-title .ar { color: var(--blue); font-size: 1.4rem; }
+.info-pop-title .ar { color: var(--accent); font-size: 1.4rem; }
 
 /* Word explanations: technical words are buttons; the pop-up gives a plain word. */
 .gloss {
   display: inline; padding: 0; margin: 0; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; text-align: inherit;
   text-decoration: underline dotted; text-decoration-color: var(--muted); text-decoration-thickness: 1.5px; text-underline-offset: 0.22em;
 }
-.gloss:hover, .gloss[aria-expanded="true"] { color: var(--blue); text-decoration-color: var(--blue); }
-.gloss:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.gloss:hover, .gloss[aria-expanded="true"] { color: var(--accent); text-decoration-color: var(--accent); }
+.gloss:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .gloss-pop {
   margin: 0; position: fixed; inset: auto; width: min(20rem, calc(100vw - 32px)); border: 1px solid var(--line); border-top: 2px solid var(--ink); border-radius: 0;
   background: var(--surface); color: var(--ink); padding: 14px 16px 16px; box-shadow: var(--shadow-pop); text-align: start;
@@ -221,7 +221,7 @@ picture img { filter: grayscale(1) contrast(1.12); }
 .gloss-pop .gloss-plain { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; color: var(--ink); line-height: 1.45; }
 .gloss-pop .gloss-note { margin: 8px 0 0; font-size: 0.92rem; line-height: 1.5; }
 .gloss-pop .gloss-link { display: flex; align-items: baseline; gap: 8px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--hairline); font-weight: 600; font-size: 0.9rem; }
-.gloss-pop .gloss-link .ar { font-weight: 700; color: var(--blue); }
+.gloss-pop .gloss-link .ar { font-weight: 700; color: var(--accent); }
 .gloss-pop .gloss-link[hidden], .gloss-pop .gloss-note[hidden] { display: none; }
 .gloss-close { position: absolute; top: 4px; inset-inline-end: 4px; width: 40px; height: 40px; border-radius: 0; border: 0; background: none; color: var(--muted); font-size: 1.3rem; line-height: 1; cursor: pointer; }
 .gloss-close:hover { background: var(--soft); color: var(--ink); }
@@ -238,7 +238,7 @@ a[data-lock]::after { content: ""; display: inline-block; width: 10px; height: 1
 :root[data-font="naskh"][dir="rtl"] body { line-height: 1.8; }
 
 /* Words found by the search, on the page the result opens (components/SearchHighlight.astro). */
-mark.search-hl { background: var(--blue-soft); color: var(--blue-ink); font-weight: 700; border-radius: 0; padding: 0 1px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+mark.search-hl { background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; border-radius: 0; padding: 0 1px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
 /* Where a text comes from (components/SourceNote.astro). */
 .source-rows { display: grid; gap: 10px; margin: 0 0 14px; }
@@ -263,7 +263,7 @@ mark.search-hl { background: var(--blue-soft); color: var(--blue-ink); font-weig
 /* The language of the translations (Translation.astro): English unless the reader chose another in the settings or
    beside a text (TextLanguage.astro); a passage without the chosen language keeps its English. */
 .tr-v:not([data-tr-lang="en"]) { display: none; }
-.tr-name { margin: 0 0 2px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue); }
+.tr-name { margin: 0 0 2px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
 .tr-v[dir="rtl"] .tr-name { text-transform: none; letter-spacing: 0; font-size: 0.9rem; }
 .seg-rtl { font-family: var(--font-arabic); font-size: 1.12rem; line-height: 1.9; }
 :root[data-trlang="id"] .tr-set:has(> [data-tr-lang="id"]) > .tr-v, :root[data-trlang="tr"] .tr-set:has(> [data-tr-lang="tr"]) > .tr-v,
@@ -283,4 +283,4 @@ mark.search-hl { background: var(--blue-soft); color: var(--blue-ink); font-weig
 .u-8bdabc { color: inherit; text-decoration: none; }
 .u-ib { display: inline-block; }
 .u-m0 { margin: 0; }
-.u-red { color: var(--blue); }
+.u-red { color: var(--accent); }

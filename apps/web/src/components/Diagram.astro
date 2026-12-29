@@ -3,7 +3,7 @@
  * Diagrams that show a term or a lesson at a glance: the divisions of ṣarf and naḥw as trees of boxes, each with its
  * Arabic name. Drawn as inline SVG with the site's colour tokens, so they follow the light and dark theme: Atlas, plain
  * lines and square boxes on a soft pane (styles/atlas/study.css, "Diagrams"). The `focus` marks what the current term
- * or lesson is about, in blue (the one colour for the current item). Every focus a term or lesson uses has its own caption in
+ * or lesson is about, in green (the one colour for the current item). Every focus a term or lesson uses has its own caption in
  * `diagram.cap` of the UI dictionaries (test/diagrams.test.ts).
  */
 import type { DiagramType } from "@nahwi/content";
@@ -34,7 +34,7 @@ const two = (label: string): [string, string] => {
   const at = spaces.reduce((a, b) => (Math.abs(b - mid) < Math.abs(a - mid) ? b : a));
   return [label.slice(0, at), label.slice(at + 1)];
 };
-// The tree diagrams: a box with its label (and a second line, an example or a gloss), blue when it is the focus.
+// The tree diagrams: a box with its label (and a second line, an example or a gloss), green when it is the focus.
 const box = (x: number, y: number, w: number, h: number, label: string, sub: string, on: boolean) => ({ x, y, w, h, label, sub, on });
 const kn = (keys: string[]) => !!focus && keys.includes(focus);
 

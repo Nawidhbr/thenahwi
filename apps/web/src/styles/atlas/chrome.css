@@ -3,26 +3,29 @@
    knowledge base and the study portal (layouts/BaseLayout.astro). ===== */
 
 /* ----- The header: one white row under a hairline that stays at the top: the logo (an ink tile with the nūn, the
-   name in Kufi), the menu, the tools, and the study portal as the blue main action. ----- */
+   name in Kufi), the menu, the tools, and the study portal in gold, on the deep green bar. ----- */
 .site-header { position: sticky; top: 0; z-index: 20; background: var(--ground); }
-.site-tabs { background: var(--ground); color: var(--ink); border-bottom: 1px solid var(--hairline); }
+.site-tabs { background: var(--bar); color: var(--on-bar); }
+/* On the bar the focus ring is gold: the green one would sink into it. */
+.site-bar :is(a, button):focus-visible { outline-color: var(--gold); }
+.site-bar [popover] :is(a, button):focus-visible { outline-color: var(--accent); }
 .site-bar { display: flex; align-items: center; gap: 12px 28px; min-height: 64px; }
-.brand { display: flex; align-items: center; gap: 10px; flex: none; color: var(--ink); text-decoration: none; }
-.brand:hover { color: var(--ink); }
-.brand-mark { width: 34px; height: 34px; flex: none; display: grid; place-items: center; background: var(--mark-bg); color: var(--mark-ink); }
+.brand { display: flex; align-items: center; gap: 10px; flex: none; color: var(--on-bar); text-decoration: none; }
+.brand:hover { color: var(--on-bar); }
+.brand-mark { width: 34px; height: 34px; flex: none; display: grid; place-items: center; background: var(--on-bar); color: var(--bar); --mark-dot: var(--bar); }
 .brand-mark svg { display: block; width: 34px; height: 34px; }
 .brand-latin { font-family: var(--font-head); font-size: 1.125rem; font-weight: 700; line-height: 1; white-space: nowrap; }
 .site-nav { display: flex; align-items: center; gap: 4px 22px; flex: 1 1 auto; min-width: 0; font-size: 0.9375rem; font-weight: 500; }
-.site-nav a { position: relative; display: flex; align-items: center; min-height: 64px; color: var(--ink); text-decoration: none; white-space: nowrap; }
-.site-nav a:hover { color: var(--blue); }
-.site-nav a[aria-current="page"] { color: var(--blue); font-weight: 600; box-shadow: inset 0 -2px 0 var(--blue); }
+.site-nav a { position: relative; display: flex; align-items: center; min-height: 64px; color: var(--on-bar); text-decoration: none; white-space: nowrap; }
+.site-nav a:hover { color: var(--gold); }
+.site-nav a[aria-current="page"] { color: var(--gold); font-weight: 600; box-shadow: inset 0 -3px 0 var(--gold); }
 .header-tools { display: flex; align-items: center; gap: 8px; margin-inline-start: auto; }
 /* The square tools: search and settings (the class name is older than the look). */
 .theme-toggle {
   width: 40px; height: 40px; padding: 0; display: grid; place-items: center; flex: none; cursor: pointer;
-  border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--bar-line); border-radius: 0; background: transparent; color: var(--on-bar);
 }
-.theme-toggle:hover, .theme-toggle[aria-expanded="true"] { border-color: var(--ink); background: var(--surface); }
+.theme-toggle:hover, .theme-toggle[aria-expanded="true"] { border-color: var(--on-bar); }
 .theme-toggle .icon-sun { display: none; }
 :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
@@ -30,13 +33,14 @@
   :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
   :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
 }
-.nav-study { flex: none; white-space: nowrap; }
-.nav-study[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--blue-ink); }
-/* News in the menu: a blue dot while there is news the reader has not seen (scripts/news-dot.js). */
+.nav-study.btn-main { flex: none; white-space: nowrap; background: var(--gold); border-color: var(--gold); color: var(--on-gold); }
+.nav-study.btn-main:hover { background: var(--gold-hover); border-color: var(--gold-hover); color: var(--on-gold); }
+.nav-study[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--on-bar); }
+/* News in the menu: a green dot while there is news the reader has not seen (scripts/news-dot.js). */
 [data-news-link].has-new { position: relative; }
-.site-nav [data-news-link].has-new::after { content: ""; position: absolute; top: 18px; inset-inline-end: -9px; width: 7px; height: 7px; background: var(--blue); }
-.tabbar [data-news-link].has-new::after { content: ""; position: absolute; top: 8px; inset-inline-start: calc(50% + 10px); width: 8px; height: 8px; background: var(--blue); }
-.menu-sheet [data-news-link].has-new::after { content: ""; width: 8px; height: 8px; margin-inline-start: auto; background: var(--blue); }
+.site-nav [data-news-link].has-new::after { content: ""; position: absolute; top: 18px; inset-inline-end: -9px; width: 7px; height: 7px; background: var(--gold); }
+.tabbar [data-news-link].has-new::after { content: ""; position: absolute; top: 8px; inset-inline-start: calc(50% + 10px); width: 8px; height: 8px; background: var(--accent); }
+.menu-sheet [data-news-link].has-new::after { content: ""; width: 8px; height: 8px; margin-inline-start: auto; background: var(--accent); }
 
 /* A narrow desktop: the name beside the logo goes before the menu would run into the tools. */
 @media (min-width: 901px) and (max-width: 1120px) {
@@ -57,13 +61,13 @@
 }
 
 /* ----- The second row of a section (About; the study portal: levels, text, practice): its label as a kicker, the
-   current page in ink on a blue rule. On phones it stays, as a strip that scrolls sideways. ----- */
+   current page in ink on a green rule. On phones it stays, as a strip that scrolls sideways. ----- */
 .study-nav { background: var(--ground); border-bottom: 1px solid var(--hairline); }
 .study-nav .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; min-height: 46px; font-size: 0.9375rem; }
-.study-nav-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); }
+.study-nav-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--kicker); }
 .study-nav a { display: flex; align-items: center; min-height: 46px; color: var(--muted); text-decoration: none; box-shadow: inset 0 -2px 0 transparent; white-space: nowrap; }
 .study-nav a:hover { color: var(--ink); }
-.study-nav a[aria-current="page"] { color: var(--ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--blue); }
+.study-nav a[aria-current="page"] { color: var(--ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--accent); }
 @media (max-width: 900px) {
   .study-nav .wrap { flex-wrap: nowrap; overflow-x: auto; gap: 0 20px; scrollbar-width: none; }
   .study-nav .wrap::-webkit-scrollbar { display: none; }
@@ -91,9 +95,9 @@
     padding: 6px 2px 4px; border: 0; background: none; font: inherit; font-size: 0.72rem; font-weight: 500; line-height: 1.2;
     color: var(--muted); text-decoration: none; white-space: nowrap; cursor: pointer;
   }
-  .tabbar > [aria-current="page"] { color: var(--ink); font-weight: 600; box-shadow: inset 0 2px 0 var(--blue); }
-  .tabbar > .tab-study { color: var(--blue); font-weight: 600; }
-  .tabbar > .tab-study[aria-current="page"] { color: var(--blue); }
+  .tabbar > [aria-current="page"] { color: var(--ink); font-weight: 600; box-shadow: inset 0 2px 0 var(--accent); }
+  .tabbar > .tab-study { color: var(--accent); font-weight: 600; }
+  .tabbar > .tab-study[aria-current="page"] { color: var(--accent); }
   .menu-tab { display: flex; }
 }
 @media (max-width: 360px) { .tabbar > a, .tabbar > button { font-size: 0.68rem; } }
@@ -109,9 +113,9 @@
   display: flex; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid var(--hairline);
   font-family: var(--font-head); font-size: 1.05rem; font-weight: 600; color: var(--ink); text-decoration: none;
 }
-.menu-sheet li > a[aria-current="page"] { color: var(--blue); }
+.menu-sheet li > a[aria-current="page"] { color: var(--accent); }
 .menu-sheet .menu-sub li > a { min-height: 44px; padding-inline-start: 16px; font-family: var(--font-body); font-size: 0.95rem; font-weight: 500; color: var(--ink-2); }
-.menu-sheet .menu-sub li > a[aria-current="page"] { color: var(--blue); font-weight: 600; }
+.menu-sheet .menu-sub li > a[aria-current="page"] { color: var(--accent); font-weight: 600; }
 .menu-sheet .menu-study { margin-top: 12px; width: 100%; }
 @media (min-width: 901px) { .menu-sheet { display: none; } }
 
@@ -131,7 +135,7 @@
 .lang-menu li > * { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 44px; padding: 6px 8px; border-bottom: 1px solid var(--hairline); text-decoration: none; color: var(--ink); }
 .lang-menu a:hover { background: var(--soft); color: var(--ink); }
 .lang-menu a[aria-current="true"] { font-weight: 600; }
-.lang-check { color: var(--blue); }
+.lang-check { color: var(--accent); }
 .lang-soon { color: var(--muted); cursor: default; }
 .lang-soon small { font-size: 0.75rem; }
 .lang-note { font-size: 0.82rem; margin: 0; }
@@ -140,12 +144,12 @@
 .setting-icon { width: 26px; height: 26px; flex: none; display: grid; place-items: center; border: 1px solid var(--line); color: var(--ink); font-weight: 600; font-size: 0.9rem; line-height: 1; }
 .setting-icon.ar { font-family: var(--font-arabic); }
 .setting-label { flex: 1; font-size: 0.95rem; }
-/* A switch: square, ink when off, blue when on. 44px of tap area around a 40×24 drawing. */
+/* A switch: square, ink when off, green when on. 44px of tap area around a 40×24 drawing. */
 .switch { position: relative; width: 44px; height: 26px; flex: none; border-radius: 0; border: 1px solid var(--line); background: var(--soft); cursor: pointer; padding: 0; }
 .switch::after { content: ""; position: absolute; inset: -9px -2px; }
 .switch > span { position: absolute; top: 3px; inset-inline-start: 3px; width: 18px; height: 18px; background: var(--muted); transition: inset-inline-start 0.15s; }
-.switch[aria-checked="true"] { background: var(--blue); border-color: var(--blue); }
-.switch[aria-checked="true"] > span { inset-inline-start: 21px; background: var(--on-blue); }
+.switch[aria-checked="true"] { background: var(--accent); border-color: var(--accent); }
+.switch[aria-checked="true"] > span { inset-inline-start: 21px; background: var(--on-accent); }
 @media (prefers-reduced-motion: reduce) { .switch > span { transition: none; } }
 .install { margin: 0 0 14px; }
 .install-btn { width: 100%; }
@@ -154,7 +158,7 @@
 .setting-fonts { display: grid; gap: 8px; padding: 4px 0 14px; }
 .font-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .font-choice { display: grid; justify-items: center; gap: 2px; min-height: 64px; padding: 8px 4px; border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--ink); cursor: pointer; font: inherit; }
-.font-choice[aria-checked="true"] { border-color: var(--blue); box-shadow: inset 0 0 0 1px var(--blue); }
+.font-choice[aria-checked="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 .font-sample { font-size: 1.15rem; line-height: 1.5; white-space: nowrap; }
 .font-sample .ar { line-height: 1.5; }
 .font-name { font-size: 0.8rem; color: var(--muted); }
@@ -166,23 +170,23 @@
 .setting-note { margin: 0; font-size: 0.82rem; }
 
 /* ----- Support and the account place at the end of the header ----- */
-.nav-support { display: inline-flex; align-items: center; gap: 7px; height: 40px; padding: 0 12px; border: 1px solid var(--line); color: var(--ink); font-weight: 600; font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
-.nav-support svg { color: var(--blue); }
-.nav-support:hover { color: var(--ink); border-color: var(--ink); }
+.nav-support { display: inline-flex; align-items: center; gap: 7px; height: 40px; padding: 0 12px; border: 1px solid var(--bar-line); color: var(--on-bar); font-weight: 600; font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
+.nav-support svg { color: var(--gold); }
+.nav-support:hover { color: var(--on-bar); border-color: var(--on-bar); }
 /* Below a wide screen, Support and Sign in become square icons, so the menu never runs into them. */
 @media (max-width: 1279px) { .nav-support { width: 40px; padding: 0; justify-content: center; } .nav-support .nav-account-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
-.nav-account { display: inline-flex; align-items: center; color: var(--ink); text-decoration: none; }
-.nav-account-out { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 0; font-weight: 600; font-size: 0.9rem; white-space: nowrap; }
-.nav-account:hover .nav-account-out { border-color: var(--ink); color: var(--ink); }
-.nav-account-in { display: none; width: 40px; height: 40px; place-items: center; border-radius: 0; background: var(--ink); color: var(--ground); font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; }
+.nav-account { display: inline-flex; align-items: center; color: var(--on-bar); text-decoration: none; }
+.nav-account-out { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border: 1px solid var(--bar-line); border-radius: 0; font-weight: 600; font-size: 0.9rem; white-space: nowrap; }
+.nav-account:hover .nav-account-out { border-color: var(--on-bar); color: var(--on-bar); }
+.nav-account-in { display: none; width: 40px; height: 40px; place-items: center; border-radius: 0; background: var(--on-bar); color: var(--bar); font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; }
 .nav-account-in::before { content: var(--account-initial, "·"); }
-.nav-account[aria-current="page"] .nav-account-in, .nav-account-btn[data-current] .nav-account-in { box-shadow: inset 0 -3px 0 var(--blue); }
-.nav-account[aria-current="page"] .nav-account-out { border-color: var(--ink); box-shadow: inset 0 -2px 0 var(--blue); }
+.nav-account[aria-current="page"] .nav-account-in, .nav-account-btn[data-current] .nav-account-in { box-shadow: inset 0 -3px 0 var(--gold); }
+.nav-account[aria-current="page"] .nav-account-out { border-color: var(--on-bar); box-shadow: inset 0 -3px 0 var(--gold); }
 :root[data-signed-in] .nav-account-signin { display: none; }
 .nav-account-btn { display: none; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; }
 :root[data-signed-in] .nav-account-btn { display: inline-flex; }
 :root[data-signed-in] .nav-account-in { display: grid; }
-.nav-account-btn:hover .nav-account-in { background: var(--blue); color: var(--on-blue); }
+.nav-account-btn:hover .nav-account-in { background: var(--gold); color: var(--on-gold); }
 /* The account menu (components/AccountMenu.astro), opened from the initial. */
 .account-menu-id { display: flex; align-items: center; gap: 12px; margin: 0 0 6px; padding: 0 2px 12px; border-bottom: 1px solid var(--hairline); }
 .account-menu-initial { flex: none; display: grid; place-items: center; width: 40px; height: 40px; background: var(--ink); color: var(--ground); font-family: var(--font-head); font-weight: 700; font-size: 1.1rem; }
@@ -229,7 +233,7 @@
 .search-results { list-style: none; margin: 0; padding: 0 6px 6px; overflow-y: auto; }
 .search-results li + li { border-top: 1px solid var(--hairline); }
 .search-hit { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 10px 12px; color: var(--ink); text-decoration: none; }
-.search-hit:hover, .search-results li[aria-selected="true"] .search-hit { background: var(--blue-soft); color: var(--ink); }
+.search-hit:hover, .search-results li[aria-selected="true"] .search-hit { background: var(--accent-soft); color: var(--ink); }
 .search-main { display: grid; gap: 2px; min-width: 0; }
 .search-main .tr { display: inline; }
 .search-where { font-size: 0.8rem; }
@@ -240,9 +244,13 @@
 @media (max-width: 420px) { .search-hit .ar { font-size: 1rem; max-width: 45%; text-align: end; } }
 
 /* ----- The footer (B-Home): the site and its parent, the languages; the accounts and the address; the fine print. */
-.site-footer { margin-top: 24px; border-top: 1px solid var(--hairline); padding: 28px 0 40px; font-size: 0.875rem; color: var(--muted); }
+.site-footer {
+  /* The footer is the bar again: everything in it takes the bar's colours. */
+  --ink: var(--on-bar); --muted: var(--on-bar-sub); --hairline: var(--bar-hairline); --line: var(--bar-line); --surface: transparent; --accent: var(--gold);
+  margin-top: 24px; padding: 28px 0 40px; font-size: 0.875rem; background: var(--bar); color: var(--muted);
+}
 .site-footer a { color: var(--ink); }
-.site-footer a:hover { color: var(--blue); }
+.site-footer a:hover { color: var(--accent); }
 .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 32px; }
 .site-footer p.footer-parent { margin: 0; max-width: 40rem; }
 .site-footer p.footer-parent a { font-weight: 600; white-space: nowrap; }
@@ -259,14 +267,14 @@
 .social-links svg .dot { fill: currentColor; }
 .social-links strong { font-size: 0.95rem; font-weight: 600; }
 .social-links span { color: var(--muted); font-size: 0.9rem; }
-.social-links a:hover strong, .social-links a:focus-visible strong { color: var(--blue); }
+.social-links a:hover strong, .social-links a:focus-visible strong { color: var(--accent); }
 .social-links-stack, .contact-side .social-links-stack { display: grid; justify-content: start; gap: 2px; margin: 4px 0 14px; padding: 0; border: 0; list-style: none; }
 /* The apps in the stores (components/AppBadges.astro): Google's own badge, and a plain "coming soon" button for the
    App Store in the house style (square, a thin rule), the same height; a row under the accounts. */
 .app-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin: 14px 0 0; }
 .app-badge { display: inline-flex; height: 44px; text-decoration: none; }
 .app-badge img { display: block; height: 44px; width: auto; max-width: 100%; }
-.app-badge-play:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.app-badge-play:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .app-badge-store { box-sizing: border-box; min-width: 132px; flex-direction: column; justify-content: center; align-items: flex-start; padding: 0 16px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); line-height: 1.15; }
 .app-badge-store small { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
 .app-badge-store strong { font-size: 1.05rem; color: var(--ink); }

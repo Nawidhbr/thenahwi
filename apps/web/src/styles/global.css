@@ -1,7 +1,9 @@
-/* The Nahwi house style, "Atlas" (design B, chosen by the owner on 1 December 2026; docs/redesign-atlas.md): a white
-   ground, deep ink, one blue; a strict grid, thin rules (a 1px ink rule on top of lists and tables, hairlines between
-   rows), square corners; tables, a timeline and figures where the content is data; photos in black and white. Titles
-   and the big names of things in Noto Kufi Arabic, running text in Inter.
+/* The Nahwi house style, "Atlas" (design B, chosen by the owner on 1 December 2026; docs/redesign-atlas.md) in the
+   colours "Madrasa green" (chosen by him on 29 December 2026): a white ground, a deep green bar and footer, one green for
+   links, the main action and the current item, gold for kickers, stars and the way into the study portal; a strict grid,
+   thin rules (a 1px ink rule on top of lists and tables, hairlines between rows), square corners; tables, a timeline and
+   figures where the content is data; photos in black and white. Titles and the big names of things in Noto Kufi Arabic,
+   running text in Inter.
 
    This file holds the colour and type tokens, light and dark, and nothing else: every rule is in a file of
    src/styles/atlas/, one per part of the site, imported here in cascade order (a later file wins a tie):
@@ -31,33 +33,46 @@
 :root {
   /* ===== Atlas ===== */
   --ground: #ffffff;
-  --soft: #f4f5f7;
+  --soft: #f0f6f1;
   --surface: #ffffff;
-  --ink: #0b1220;
+  --ink: #0e1f18;
   /* Secondary reading text, a step lighter than ink (the lead under a title). */
-  --ink-2: #3b4453;
-  --muted: #5b6474;
-  --hairline: #e3e6eb;
-  --line: #cdd2da;
-  --blue: #0f5e9c;
-  --blue-ink: #0a4572;
-  --blue-soft: #e8f1f8;
-  /* Text on a blue fill (the main action): white on the deep blue, ink on the light blue of dark mode. */
-  --on-blue: #ffffff;
+  --ink-2: #33463d;
+  --muted: #51645a;
+  --hairline: #dce7df;
+  --line: #c0d1c6;
+  --accent: #14613f;
+  --accent-ink: #0c4029;
+  --accent-soft: #e0f0e6;
+  /* Text on a green fill (the main action): white on the deep green, ink on the gold of dark mode. */
+  --on-accent: #ffffff;
   /* The sciences as tags (white text on the colour, at least 4.5:1, in both themes: decisions 2026-12-01). */
   --nahw: #1d6fe0;
   --sarf: #c2410c;
   --lugha: #0f766e;
   --balagha: #7c3aed;
   --on-tag: #ffffff;
-  /* The ink panel (B-Lesson's tikrār box, the current level): white text, a light blue for its accent. */
-  --deep: #0b1220;
+  /* The deep panel (B-Lesson's tikrār box, the current level): white text, gold for its accent. */
+  --deep: #0d3b29;
   --on-deep: #ffffff;
-  --on-deep-sub: #c9d2de;
-  --on-deep-accent: #8cc4f0;
+  --on-deep-sub: #c9ddd1;
+  --on-deep-accent: #e6c468;
+  /* The bar at the top and the footer: deep green in both themes, white text; the menu's current item and the way into
+     the study portal in gold. */
+  --bar: #0d3b29;
+  --on-bar: #ffffff;
+  --on-bar-sub: #c9ddd1;
+  --bar-line: rgb(255 255 255 / 0.32);
+  --bar-hairline: rgb(255 255 255 / 0.16);
+  --gold: #e6c468;
+  --gold-hover: #f1d88f;
+  --on-gold: #0d3b29;
+  /* Gold as text on the light ground (kickers), and as a drawing (the stars of a passed lesson). */
+  --kicker: #7a5c0c;
+  --star: #a87c10;
   /* The veil behind a window, and the one shadow a floating menu or window casts. */
-  --scrim: rgb(11 18 32 / 0.45);
-  --shadow-pop: 0 16px 40px rgb(11 18 32 / 0.16);
+  --scrim: rgb(8 28 20 / 0.5);
+  --shadow-pop: 0 16px 40px rgb(8 28 20 / 0.18);
   /* True red only for wrong answers and errors. */
   --bad: #c4251b;
   --bad-soft: #fde8e6;
@@ -87,10 +102,11 @@
 
   /* The page's ground: the soft ground in the study portal (data-area="study", below). */
   --bg: var(--ground);
-  /* The logo's square (the header and the certificate): ink, with its dot in the ground's colour. */
-  --mark-bg: var(--ink);
-  --mark-ink: var(--ground);
-  --mark-dot: var(--ground);
+  /* The logo's square: the bar's green with the letter in white (the icons, the certificate); on the bar itself the
+     other way round (chrome.css). */
+  --mark-bg: var(--bar);
+  --mark-ink: var(--on-bar);
+  --mark-dot: var(--on-bar);
   color-scheme: light;
 }
 
@@ -105,22 +121,24 @@
   --font-arabic: "Nahwi Amiri", "Nahwi Naskh", serif;
 }
 
-/* Dark: the same tokens on a deep blue-black. Written twice, for the system's setting and for the reader's own. */
+/* Dark: the same tokens on a green-black. Written twice, for the system's setting and for the reader's own. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --ground: #0b1220;
-    --soft: #111a2b;
-    --surface: #131d30;
-    --ink: #e8ecf2;
-    --ink-2: #c3ccd8;
-    --muted: #9aa6b8;
-    --hairline: #233046;
-    --line: #2e3b55;
-    --blue: #5aa9e6;
-    --blue-ink: #8cc4f0;
-    --blue-soft: #16304d;
-    --on-blue: #0b1220;
-    --deep: #18253d;
+    --ground: #0b1511;
+    --soft: #101e18;
+    --surface: #13241c;
+    --ink: #e8f0eb;
+    --ink-2: #c3d1c9;
+    --muted: #98aba0;
+    --hairline: #21372c;
+    --line: #2f4a3c;
+    --accent: #6fca9b;
+    --accent-ink: #a0dfbd;
+    --accent-soft: #173a2a;
+    --on-accent: #0b1511;
+    --deep: #143c2b;
+    --kicker: #e6c468;
+    --star: #e6c468;
     --scrim: rgb(0 0 0 / 0.6);
     --shadow-pop: 0 16px 40px rgb(0 0 0 / 0.5);
     --bad: #ff6b5c;
@@ -133,19 +151,21 @@
   }
 }
 :root[data-theme="dark"] {
-  --ground: #0b1220;
-  --soft: #111a2b;
-  --surface: #131d30;
-  --ink: #e8ecf2;
-  --ink-2: #c3ccd8;
-  --muted: #9aa6b8;
-  --hairline: #233046;
-  --line: #2e3b55;
-  --blue: #5aa9e6;
-  --blue-ink: #8cc4f0;
-  --blue-soft: #16304d;
-  --on-blue: #0b1220;
-  --deep: #18253d;
+  --ground: #0b1511;
+  --soft: #101e18;
+  --surface: #13241c;
+  --ink: #e8f0eb;
+  --ink-2: #c3d1c9;
+  --muted: #98aba0;
+  --hairline: #21372c;
+  --line: #2f4a3c;
+  --accent: #6fca9b;
+  --accent-ink: #a0dfbd;
+  --accent-soft: #173a2a;
+  --on-accent: #0b1511;
+  --deep: #143c2b;
+  --kicker: #e6c468;
+  --star: #e6c468;
   --scrim: rgb(0 0 0 / 0.6);
   --shadow-pop: 0 16px 40px rgb(0 0 0 / 0.5);
   --bad: #ff6b5c;
@@ -161,9 +181,14 @@
    Otherwise the two areas look the same. */
 :root[data-area="study"] { --bg: var(--soft); }
 
-/* On the ink panel the text is white and its accent a light blue (set where it is used: kickers, links); the main
-   action keeps its blue fill. The current level is an ink panel without the class. */
+/* On the deep green panel the text is white and the accent gold, the main action too: a green one would sink into it. The
+   current level is such a panel without the class. */
 :is(.panel-deep, .level-card[data-state="current"]) {
   --ink: var(--on-deep);
   --muted: var(--on-deep-sub);
+  --accent: var(--gold);
+  --accent-ink: var(--gold-hover);
+  --on-accent: var(--on-gold);
+  --kicker: var(--on-deep-accent);
+  --star: var(--on-deep-accent);
 }

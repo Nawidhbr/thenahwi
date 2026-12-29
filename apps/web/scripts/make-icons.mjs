@@ -1,5 +1,5 @@
 // Makes every icon of The Nahwi from one drawing, in the house style "Atlas" (docs/redesign-atlas.md, "Apps and
-// icons"): the header's mark (BaseLayout's `.brand-mark`), an ink square with the letter nun in white.
+// icons"): the logo, a deep green square with the letter nun in white (the header shows it the other way round, on its green bar).
 //
 //   apps/web/public/favicon.svg                 the browser tab, and the manifest's icon of any size
 //   apps/web/public/icons/apple-touch-icon.png  180×180, opaque (iOS rounds the corners itself)
@@ -10,13 +10,13 @@
 //   store/ios/ios/App/App/Assets.xcassets/
 //     AppIcon.appiconset/AppIcon-512@2x.png     1024×1024, opaque, as the App Store wants
 //     Splash.imageset/splash-*.png              the launch image, 2732×2732 (cropped to the screen): the mark small in
-//                                               the middle of the white ground, and in dark mode on #0b1220 the mark as
-//                                               the dark header draws it (a light square, the letter in the ground's colour)
+//                                               the middle of the white ground, and in dark mode on the dark ground the
+//                                               mark as the header's bar shows it (a white square, the letter green)
 //     SplashBackground.colorset                 the launch screen's own colour under the image, light and dark
 //
 // The letter is the header's, fitted to a 16-pixel grid: every edge falls on a multiple of 32 in the 512 box, so the
 // favicon is sharp at 16 and 32 pixels; the strokes are a little heavier than the header's 34-pixel mark, which keeps
-// its own drawing. Colours are the tokens of src/styles/global.css (--ink and --ground, light and dark).
+// its own drawing. Colours are the tokens of src/styles/global.css (--bar and --on-bar; --ground, light and dark, under the launch image).
 //
 // Run from the repository root after a change to the logo or the colours, then commit the images:
 //   node apps/web/scripts/make-icons.mjs
@@ -46,7 +46,7 @@ const token = (name, from = 0) => {
 };
 const darkAt = css.indexOf("@media (prefers-color-scheme: dark)");
 if (darkAt < 0) throw new Error("The dark tokens of global.css were not found");
-const C = { ink: token("ink"), ground: token("ground"), darkInk: token("ink", darkAt), darkGround: token("ground", darkAt) };
+const C = { ground: token("ground"), darkGround: token("ground", darkAt), bar: token("bar"), onBar: token("on-bar") };
 
 // The mark: a square of `size` at (x, y) on a canvas of `canvas`, the letter at `scale` (1 fills it as the favicon).
 const mark = ({ canvas, ground = null, square, letter, x = 0, y = 0, size = canvas, scale = 1 }) => {
@@ -61,10 +61,10 @@ const png = async (svg, file) => {
 };
 
 // The favicon: the same drawing as a file of its own, square corners as everywhere in Atlas.
-writeFileSync(at("apps/web/public/favicon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="${C.ink}"/>${LETTER(C.ground)}</svg>\n`);
+writeFileSync(at("apps/web/public/favicon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="${C.bar}"/>${LETTER(C.onBar)}</svg>\n`);
 console.log("apps/web/public/favicon.svg");
 
-const icon = (canvas, scale = 1) => mark({ canvas, square: C.ink, letter: C.ground, scale });
+const icon = (canvas, scale = 1) => mark({ canvas, square: C.bar, letter: C.onBar, scale });
 await png(icon(180), "apps/web/public/icons/apple-touch-icon.png");
 await png(icon(192), "apps/web/public/icons/icon-192.png");
 await png(icon(512), "apps/web/public/icons/icon-512.png");
@@ -76,8 +76,8 @@ await png(icon(1024), `${assets}AppIcon.appiconset/AppIcon-512@2x.png`);
 // The launch image: 2732 is shown cropped to the screen (aspect fill), at about 900 points on an iPhone and 1,370 on
 // an iPad, so a square of 256 is some 80 points on a large iPhone and 128 on an iPad.
 const S = 2732, M = 256, O = (S - M) / 2;
-const light = mark({ canvas: S, ground: C.ground, square: C.ink, letter: C.ground, x: O, y: O, size: M });
-const dark = mark({ canvas: S, ground: C.darkGround, square: C.darkInk, letter: C.darkGround, x: O, y: O, size: M });
+const light = mark({ canvas: S, ground: C.ground, square: C.bar, letter: C.onBar, x: O, y: O, size: M });
+const dark = mark({ canvas: S, ground: C.darkGround, square: C.onBar, letter: C.bar, x: O, y: O, size: M });
 const images = [];
 for (const [scale, suffix] of [["1x", "-2"], ["2x", "-1"], ["3x", ""]]) {
   await png(light, `${assets}Splash.imageset/splash-2732x2732${suffix}.png`);

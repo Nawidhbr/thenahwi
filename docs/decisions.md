@@ -7,6 +7,7 @@ code would otherwise question.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-29 | Colours "Madrasa green", chosen by the owner from four themes shown on the site's own pages (lapis and gold, turquoise tile, bordeaux binding, madrasa green): a deep green bar and footer (`#0d3b29`), green for links and the main action (`#14613f`), gold for kickers, stars and the way into the study portal; the logo, icons, share images, the app's launch image and the film's tile in green too; the photos stay black and white and the tags of the sciences keep their colours. The tokens `--blue…` are now `--accent…` | the first blue looked like an office's; green and gold belong to the madrasa |
 | 2026-12-29 | The glossary is a page per concept with facts, signs, kinds, examples parsed word by word, comparisons, the books' own words and questions (157 concepts, nine languages), and stays free | people look for one word ("what is hal in Arabic grammar") and should find a whole answer; from there they find the lesson |
 | 2026-12-29 | The sitemap is split by section (glossary, study, scholars, ṭabaqāt, other pages) | Search Console and Bing then show per section how many pages are indexed |
 | 2026-12-29 | In the parsing lines a fixed fatḥ is called fatḥa, as in the lessons; the page on bināʾ says so | the lessons and most translations write it so; one word is easier for a beginner |

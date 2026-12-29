@@ -16,16 +16,16 @@ pipeline is in `docs/news.md`.
   the ṭabaqāt of the grammarians, Basra and Kufa) and `/curricula/` (articles
   with `book: "nahw"` or `"curricula"`). A curriculum article
   with `madrasa` ends with the books of that study path (`pathBooks` in `lib/course.ts`). The two section pages list
-  their articles numbered under an ink rule (`.kb-index`: the number in blue Kufi, the title, the summary). An article
+  their articles numbered under an ink rule (`.kb-index`: the number in green Kufi, the title, the summary). An article
   (`components/KbArticle.astro`) has the knowledge-base head (kicker "section · article 2 of 5", the title, the
   section's Arabic, the summary, the photo) and, below it, its contents numbered under an ink rule and the people in
-  it at the side, the text (each heading with its number in blue), a photo halfway in long articles, the books of the
+  it at the side, the text (each heading with its number in green), a photo halfway in long articles, the books of the
   study path as a list, the sources under an ink rule and the previous and next article as outlined boxes.
 - **Library** `/books/`: the six handbooks of `lib/kb.ts` `KB_BOOKS` and the works of `background/library.json` in one
   table by century (work with its first sentence, author, died, kind, science, Arabic; Atlas, B-Home), the column
   heads once above the centuries; with a search field and dropdowns for period, kind, language and handbook (through
   `scripts/scholars-filter.js`, which hides list items: so the rows are list items laid out on one grid, `.lib-…` in
-  `atlas/kb.css`). The whole row is the link. The handbooks stand out with a blue rule at their start, the kicker "One
+  `atlas/kb.css`). The whole row is the link. The handbooks stand out with a green rule at their start, the kicker "One
   of the six handbooks", their whole summary and the size of their catalogue. A work's sciences are tags, only from the
   data (`workSciences` in `lib/work-sciences.ts`, tested in `test/work-sciences.test.ts`): first the work's own
   `sciences` in `background/library.json` (set from what it is, one science unless it really treats more; only in the
@@ -174,7 +174,7 @@ pipeline is in `docs/news.md`.
   site's Arabic name under the title, the introduction as lead), the two parts of the site as a list, the text, and at
   the side the people as cards and a link card to the contact page.
 - **Updates** `/updates/`: a log of what was added (texts, courses, languages, encyclopedia, site), newest first, by
-  month: the head, then each month under an ink rule, each entry a row with its date and kind (in blue) in a column at
+  month: the head, then each month under an ink rule, each entry a row with its date and kind (in green) in a column at
   the start. Add an entry to `config/updates.ts` whenever something a reader would notice goes live.
 - **Contact** `/contact/` (the head, the form beside a soft panel with the address and what to write about): a form (name, email, subject, page, message; `#topic=` and `page=` fill it in, as a fragment or a query) posted to
   `api/contact.js`, which checks it and forwards it to The Mantiqi's contact function (`https://themantiqi.com/api/contact/`,
@@ -196,21 +196,26 @@ mansoob, haal, idhafa, i3rab, alfiyah and Sibawaih find their pages (`test/searc
 Every search (the site search with its result list and the page opened from it via `?hl=`, the glossary A–Z, the
 scholars list, the book catalogues) finds and marks words the same way, through `window.__hl`
 (`components/HighlightLib.astro`, in `<head>`): folded like the search, all words must occur, hits wrapped in
-`mark.search-hl` (blue). Results whose match is not in the title show the piece of text where it occurs. A new search
+`mark.search-hl` (green). Results whose match is not in the title show the piece of text where it occurs. A new search
 field uses the same helper.
 
 ## House style: "Atlas"
 
 Chosen by the owner on 1 December 2026 (design B; decisions 2026-12-01, `docs/redesign-atlas.md`), for the whole site:
-the knowledge base and the study portal look the same.
+the knowledge base and the study portal look the same. The colours are "Madrasa green", which he chose from four themes
+on 29 December 2026, in place of the first ink and green.
 
 - **Colours** are tokens in `apps/web/src/styles/global.css`, light and dark; never hard-code a colour. A white ground
-  (`--ground`), deep ink (`--ink`, `#0b1220`) for text and the strong rules, `--muted` for secondary text, `--soft` for
+  (`--ground`), a green-black ink (`--ink`, `#0e1f18`) for text and the strong rules, `--muted` for secondary text, `--soft` for
   bands and side panels and as the study portal's ground, `--surface` for cards on it, `--hairline` between rows and
-  `--line` around fields and outlined buttons. One blue (`--blue`, `--blue-ink` on hover, `--blue-soft` for the selected
-  row) for links, the main action, the current item and the kickers. The ink panel (`--deep`, `.panel-deep`) for the one
-  thing that matters now (the current level). True red only for wrong answers and errors (`--bad`). Locked items are
-  greyed with `--muted`, not with opacity. Dark mode is a deep blue-black (`#0b1220`) with the same roles. The tokens of
+  `--line` around fields and outlined buttons. One green (`--accent`, `--accent-ink` on hover, `--accent-soft` for the
+  selected row, `--on-accent` for text on it) for links, the main action and the current item. The bar at the top and the
+  footer are deep green in both themes (`--bar`, `--on-bar…`). Gold (`--gold`, `--on-gold`) only on deep green: the
+  menu's current item, the way into the study portal, the main action on a panel; on the light ground gold is text
+  (`--kicker`, the kickers) and a drawing (`--star`, the stars of a passed lesson), each dark enough to read. The deep
+  panel (`--deep`, `.panel-deep`) for the one thing that matters now (the current level); inside it the accent turns gold.
+  True red only for wrong answers and errors (`--bad`); a right answer has its own, brighter green (`--good`). Locked
+  items are greyed with `--muted`, not with opacity. Dark mode is a green-black (`#0b1511`) with the same roles. The tokens of
   "Turkoois en koper" (`--red`, `--red-fill`, `--header`, `--sky…`, `--glass…`, `--panel…`) are gone (1 December
   2026); `--bg` (the page's ground, soft in the study portal) and `--mark-…` (the logo's square) remain.
 - **Shape**: a strict grid (`.atlas-wrap`, 1280px), square corners, thin rules: a 1px ink rule on top of lists and
@@ -225,11 +230,11 @@ the knowledge base and the study portal look the same.
 - **The sciences** are tags in Arabic, white on a bright colour, in Kufi (`components/ScienceTag.astro`, `.sci`,
   `lib/sciences.ts`): نَحْو blue (`--nahw`), صَرْف orange (`--sarf`), لُغَة teal and بَلَاغَة violet; at least 4.5:1, in both
   themes.
-- **Buttons**: square, at least 44px; the main action blue (`.btn-main`, `.btn-red` is the older name), the others
-  outlined (`.btn-outline`), `.btn-ink` for the search button. Fields have a 1px line and a blue focus ring; the search
+- **Buttons**: square, at least 44px; the main action green (`.btn-main`, `.btn-red` is the older name), the others
+  outlined (`.btn-outline`), `.btn-ink` for the search button. Fields have a 1px line and a green focus ring; the search
   bar is field and button under one ink line (`.search-field`).
 - **A knowledge-base page** (B-Scholar; `components/KbHero.astro`, `atlas/kb.css`) opens with its head: a soft band
-  across the page with the crumbs, a blue kicker, the title in Kufi, its Arabic under it in Kufi and muted (at the start
+  across the page with the crumbs, a gold kicker, the title in Kufi, its Arabic under it in Kufi and muted (at the start
   of the line, as the title), the lead, and the facts in two columns under an ink rule (`facts`, or a `<dl
   class="facts">` in the slot "facts"; `.facts-wide` spans both). The page's photo stands at the end of the band, as tall
   as the text, in black and white; without a photo (About, contact, updates, a scholar) the facts stand beside the text.
@@ -238,14 +243,14 @@ the knowledge base and the study portal look the same.
   the end (`.kb-head`), lists and tables under a 1px ink rule with hairlines between rows (`.atlas-table` with
   `.kb-table`, which turns each row into a block on a phone; `.rule-list` with `.kb-index`, `.kb-link-list`), the body
   (`.kb-body`, at most 46rem) beside its aside (`.kb-aside`: link cards, lists), sources under an ink rule, outlined
-  previous and next (`.kb-pager`), notes on the soft ground with a blue rule at the start (`.kb-note`), filters as a
-  search field under an ink line beside square dropdowns (`.kb-toolbar`, `.kb-select`: a chosen one in blue soft).
+  previous and next (`.kb-pager`), notes on the soft ground with a green rule at the start (`.kb-note`), filters as a
+  search field under an ink line beside square dropdowns (`.kb-toolbar`, `.kb-select`: a chosen one in soft green).
   The old turquoise panels, the square-Kufic numbers and the rotated tiles are gone from these pages: numbers and rules
   mark the order. An Arabic title in a table cell sits in a span of its own (`<td class="end"><span class="kufi">`), so
   the cell keeps the page's direction and "end" is the page's end in both directions.
-- **The header** is one white row under a hairline that stays at the top: the logo (an ink tile with the square-Kufic
-  nūn, the name in Kufi), the menu (Library, Scholars, Ṭabaqāt, Curricula, Glossary, News, About), the tools (search,
-  settings, support and account when on) and the study portal as the blue button. About and the study portal show their
+- **The header** is one deep green row that stays at the top: the logo (a white tile with the square-Kufic nūn in green,
+  the name in Kufi), the menu (Library, Scholars, Ṭabaqāt, Curricula, Glossary, News, About), the tools (search,
+  settings, support and account when on) and the study portal as the gold button. About and the study portal show their
   pages in a second row. On phones and upright tablets the menu is a tab bar at the bottom (Library, Scholars, Glossary,
   Study, and Menu, which opens the whole menu as a sheet above the bar), the same in both areas. The footer: the site and
   The Mantiqi, the languages, the accounts and the address, the apps in the stores (Google's Google Play badge and an
@@ -259,13 +264,14 @@ the knowledge base and the study portal look the same.
   (`painted-vault-allah`, Pexels, from 1 December 2026, the owner's choice); since 18 December a short film starts from
   it (below), and the vault stays the share image of the pages without one of their own (`default` in `make-og.cjs`).
 - **The home page's film** (`public/video/home-intro.{webm,mp4}`, since 18 December 2026): made in Google Flow from two
-  frames, the painted vault and the logo on the darkened vault, like The Mantiqi's: the vault dims and the navy tile with
+  frames, the painted vault and the logo on the darkened vault, like The Mantiqi's: the vault dims and the green tile with
   the nūn rises into the middle and stays. Five seconds, silent, 1920×1080 (Flow's upscale), WebM (VP9) offered first and
-  MP4 (H.264) for Safari (about 0.7 and 0.8 MB; the detailed vault of the first second is most of it); played once (`autoplay muted playsinline`, no loop), it stops on the logo. Its first frame is
+  MP4 (H.264) for Safari (about 0.7 and 1 MB; the detailed vault of the first second is most of it); played once (`autoplay muted playsinline`, no loop), it stops on the logo. Its first frame is
   the poster (`home-intro-start.webp`, 1280 wide, about the weight of the photo it replaced), so the hero is never empty while it loads; with reduced motion
   `scripts/hero-video.js` shows only the last frame (`home-intro-end.webp`). Unlike the photos it is shown in colour, as The
-  Mantiqi's is: in black and white the navy tile of the logo sank into the darkened vault (one `filter` on
-  `.home-hero-video` in `atlas/home.css` would change that). It is decorative (`aria-hidden`). Cached like
+  Mantiqi's is: in black and white the tile of the logo sank into the darkened vault (one `filter` on
+  `.home-hero-video` in `atlas/home.css` would change that). Flow made it with a navy tile; `scripts/green-film.py` turned that into the
+  green of the bar, frame by frame (29 December 2026). It is decorative (`aria-hidden`). Cached like
   the photos (`/video/` in `vercel.json`). Sultan Ali's painted arch with Allāh kāfī
   (`painted-arch-allah-kafi`) stays the home page's share image and the Indian path's photo; the glossary has the tiled
   portal with its verse (`tiled-portal-verse`); the carved stucco medallion (`stucco-medallion-blue`) is kept for

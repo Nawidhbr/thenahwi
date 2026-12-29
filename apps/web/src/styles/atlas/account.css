@@ -1,11 +1,11 @@
 /* ===== The account, the prices and legal pages, the subscribe and support windows, the access note, in Atlas (phase 2,
    1 December 2026; docs/redesign-atlas.md, B-Home's tables, buttons and soft band). A soft panel or band for the head,
-   an ink rule over the plans and lists, hairlines between rows, square blue main actions, outlined others; the access
+   an ink rule over the plans and lists, hairlines between rows, square green main actions, outlined others; the access
    note is an ink panel. Only the look: what is sold, the prices and the scripts are untouched. ===== */
 
-/* A check in the blue before what an account, a plan or full access gives (a mask, so it takes the colour of a token). */
+/* A check in the green before what an account, a plan or full access gives (a mask, so it takes the colour of a token). */
 .account-perks li::before, .price-plan li::before {
-  content: ""; position: absolute; inset-inline-start: 0; top: calc(var(--check-top, 0px) + 0.75em - 8px); width: 16px; height: 16px; background: var(--blue);
+  content: ""; position: absolute; inset-inline-start: 0; top: calc(var(--check-top, 0px) + 0.75em - 8px); width: 16px; height: 16px; background: var(--accent);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center / contain no-repeat;
 }
@@ -47,30 +47,30 @@
 .account-google .g-green { fill: var(--google-green); }
 .account-or { display: flex; align-items: center; gap: 14px; margin: 24px 0; color: var(--muted); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
 .account-or::before, .account-or::after { content: ""; flex: 1; border-top: 1px solid var(--hairline); }
-/* Code by email or a password (lib/email-signin.ts): two halves of one bar, the chosen one blue-soft on a blue rule. */
+/* Code by email or a password (lib/email-signin.ts): two halves of one bar, the chosen one accent-soft on a green rule. */
 .account-modes { display: flex; margin: 0 0 18px; border: 1px solid var(--line); }
 .account-modes button { flex: 1; min-height: 44px; padding: 8px 12px; border: 0; background: var(--surface); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
 .account-modes button + button { border-inline-start: 1px solid var(--line); }
 .account-modes button:hover { background: var(--soft); }
-.account-modes button[aria-pressed="true"] { background: var(--blue-soft); color: var(--blue-ink); box-shadow: inset 0 -2px 0 var(--blue); }
-.account-modes button:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+.account-modes button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-ink); box-shadow: inset 0 -2px 0 var(--accent); }
+.account-modes button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .account-pw-hint { margin: -6px 0 4px; }
 .account-field { display: flex; flex-direction: column; gap: 6px; margin: 0 0 14px; }
 .account-field > span { font-size: 0.9rem; font-weight: 600; color: var(--ink); }
 .account-field input { width: 100%; min-height: 48px; font: inherit; font-size: 1rem; padding: 11px 14px; border: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--ink); }
 .account-field input:hover { border-color: var(--muted); }
-.account-field input:focus-visible { border-color: var(--blue); outline: 2px solid var(--blue); outline-offset: 0; }
+.account-field input:focus-visible { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: 0; }
 .account-code { font-size: 1.6rem !important; letter-spacing: 0.35em; font-variant-numeric: tabular-nums; max-width: 11ch; }
-/* The main action: square, blue, white text. */
+/* The main action: square, green, white text. */
 .account-primary {
   width: 100%; min-height: 48px; display: flex; align-items: center; justify-content: center; padding: 10px 18px;
-  border: 1px solid var(--blue); border-radius: 0; background: var(--blue); color: var(--on-blue); font: inherit; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer;
+  border: 1px solid var(--accent); border-radius: 0; background: var(--accent); color: var(--on-accent); font: inherit; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer;
 }
-.account-primary:hover { background: var(--blue-ink); border-color: var(--blue-ink); color: var(--on-blue); text-decoration: none; }
+.account-primary:hover { background: var(--accent-ink); border-color: var(--accent-ink); color: var(--on-accent); text-decoration: none; }
 .account-primary[disabled] { cursor: progress; background: var(--soft); border-color: var(--hairline); color: var(--muted); }
 .account-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; margin: 14px 0 4px; }
-.account-links :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--blue); font: inherit; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; cursor: pointer; }
-.account-links :is(a, button):hover { color: var(--blue-ink); text-decoration-thickness: 2px; }
+.account-links :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; cursor: pointer; }
+.account-links :is(a, button):hover { color: var(--accent-ink); text-decoration-thickness: 2px; }
 .account-links button[disabled] { color: var(--muted); cursor: default; }
 .account-links .account-danger, .account-links .account-danger:hover { color: var(--bad); }
 .account-links a[hidden] { display: none; }
@@ -100,7 +100,7 @@
 }
 
 /* ----- Prices (pages/[locale]/pricing.astro) and the legal pages: a soft band with the crumbs and the h1 (B-Scholar's
-   head), then the plans side by side under an ink rule, full access marked by a blue rule and the soft ground. ----- */
+   head), then the plans side by side under an ink rule, full access marked by a green rule and the soft ground. ----- */
 .price-hero, .legal-head { background: var(--soft); border-bottom: 1px solid var(--hairline); padding-block: 36px 40px; }
 .price-hero .crumbs, .legal-head .crumbs { margin: 0 0 24px; }
 .price-hero h1, .legal-head h1 { margin: 10px 0 0; font-size: clamp(2rem, 1.4rem + 2vw, 3rem); line-height: 1.25; max-width: 20em; hyphens: manual; }
@@ -119,22 +119,22 @@
 .price-alt { margin: 0; min-height: 1.5em; color: var(--muted); font-size: 0.95rem; }
 .price-plan ul { list-style: none; margin: 14px 0 22px; padding: 0; border-top: 1px solid var(--hairline); }
 .price-plan li { position: relative; padding-block: 10px; padding-inline-start: 26px; border-bottom: 1px solid var(--hairline); line-height: 1.5; --check-top: 10px; }
-/* Full access: the soft ground and a blue rule over the ink one. */
-.price-plan-full { background: var(--soft); box-shadow: inset 0 3px 0 var(--blue); }
+/* Full access: the soft ground and a green rule over the ink one. */
+.price-plan-full { background: var(--soft); box-shadow: inset 0 3px 0 var(--accent); }
 .price-plan-full li { border-bottom-color: var(--line); }
 .price-plan-full ul { border-top-color: var(--line); }
 .price-cta {
   margin-top: auto; min-height: 48px; display: flex; align-items: center; justify-content: center; padding: 10px 18px;
-  border: 1px solid var(--blue); background: var(--blue); color: var(--on-blue); font: inherit; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer;
+  border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); font: inherit; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer;
 }
-.price-cta:hover { background: var(--blue-ink); border-color: var(--blue-ink); color: var(--on-blue); text-decoration: none; }
+.price-cta:hover { background: var(--accent-ink); border-color: var(--accent-ink); color: var(--on-accent); text-decoration: none; }
 .price-cta-outline { background: var(--surface); border-color: var(--line); color: var(--ink); }
 .price-cta-outline:hover { background: var(--surface); border-color: var(--ink); color: var(--ink); }
 .price-cta-soon, .price-cta-soon:hover { background: transparent; border: 1px dashed var(--line); color: var(--muted); cursor: default; }
 .price-checkout { margin-top: auto; display: flex; flex-direction: column; gap: 4px; }
 .price-checkout .price-cta { margin-top: 0; }
-.price-cta-text { display: flex; align-items: center; justify-content: center; min-height: 44px; color: var(--blue); font-weight: 600; text-align: center; text-underline-offset: 4px; }
-.price-cta-text:hover { color: var(--blue-ink); }
+.price-cta-text { display: flex; align-items: center; justify-content: center; min-height: 44px; color: var(--accent); font-weight: 600; text-align: center; text-underline-offset: 4px; }
+.price-cta-text:hover { color: var(--accent-ink); }
 .price-checkout[data-low] .price-cta-text[data-subscribe="monthly"] { display: none; }
 :root[data-signed-in] .price-signin-note { display: none; }
 .price-cta-in { display: none; margin-top: auto; font-weight: 600; }
@@ -162,9 +162,9 @@ html[data-access="paid"] .support-dialog [data-subscribe] { display: none; }
 .price-faq > h2 + details { border-top: 1px solid var(--ink); }
 .price-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; padding-block: 12px; font-weight: 600; cursor: pointer; list-style: none; }
 .price-faq summary::-webkit-details-marker { display: none; }
-.price-faq summary::after { content: "+"; flex: none; width: 1em; color: var(--blue); font-size: 1.4rem; font-weight: 400; line-height: 1; text-align: center; }
+.price-faq summary::after { content: "+"; flex: none; width: 1em; color: var(--accent); font-size: 1.4rem; font-weight: 400; line-height: 1; text-align: center; }
 .price-faq details[open] > summary::after { content: "\2212"; }
-.price-faq summary:hover { color: var(--blue); }
+.price-faq summary:hover { color: var(--accent); }
 .price-faq details p { margin: 0 0 16px; line-height: 1.65; color: var(--ink-2); }
 .price-legal { margin-top: 28px; color: var(--muted); }
 /* The legal pages: the text in a reading column, each part under a hairline. */
@@ -191,7 +191,7 @@ html[data-access="paid"] .support-dialog [data-subscribe] { display: none; }
 }
 
 /* ----- The access note (components/AccessNote.astro): a lesson the reader's access does not open, once payments are
-   on. An ink panel (.panel-deep): white text, the kicker light blue, the main action blue. ----- */
+   on. An ink panel (.panel-deep): white text, the kicker gold, the main action green. ----- */
 .access-note { display: none; margin: 8px 0 24px; padding: 32px clamp(20px, 4vw, 44px) 36px; background: var(--deep); color: var(--on-deep); border: 0; border-radius: 0; box-shadow: none; }
 html[data-locked="access"] .access-note { display: block; }
 html[data-access="free"] .access-note .access-signin { display: none; }
@@ -199,8 +199,8 @@ html[data-access="free"] .access-note .access-signin { display: none; }
 .access-title { margin: 10px 0 0; font-family: var(--font-head); font-weight: 700; font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem); line-height: 1.3; color: var(--on-deep); overflow-wrap: break-word; }
 .access-body { margin: 12px 0 0; max-width: 38em; color: var(--on-deep-sub); font-size: 1.05rem; line-height: 1.6; }
 .access-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 24px; }
-.access-cta { min-height: 48px; display: inline-flex; align-items: center; padding: 10px 24px; border-radius: 0; background: var(--blue); color: var(--on-blue); font-weight: 600; text-decoration: none; }
-.access-cta:hover { background: var(--blue-ink); color: var(--on-blue); text-decoration: none; }
+.access-cta { min-height: 48px; display: inline-flex; align-items: center; padding: 10px 24px; border-radius: 0; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; }
+.access-cta:hover { background: var(--accent-ink); color: var(--on-accent); text-decoration: none; }
 .access-alt { display: inline-flex; align-items: center; min-height: 44px; color: var(--on-deep); font-weight: 600; text-underline-offset: 4px; }
 .access-alt:hover { color: var(--on-deep-accent); }
 
@@ -219,15 +219,15 @@ html[data-access="free"] .access-note .access-signin { display: none; }
 .sub-main { position: relative; padding: 32px 28px 28px; }
 .sub-close { position: absolute; inset-block-start: 8px; inset-inline-end: 8px; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid transparent; border-radius: 0; background: none; color: var(--muted); cursor: pointer; }
 .sub-close:hover { color: var(--ink); border-color: var(--line); }
-/* The plans as bordered answers (B-Lesson's "Check yourself"); the chosen one blue-soft with a blue rule at its start. */
+/* The plans as bordered answers (B-Lesson's "Check yourself"); the chosen one accent-soft with a green rule at its start. */
 .sub-plans { margin: 0 0 6px; padding: 0; border: 0; display: grid; gap: 8px; min-width: 0; }
 .sub-plans legend { margin-bottom: 12px; padding-inline-end: 44px; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .sub-plan { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 4px 12px; min-height: 60px; padding: 12px 16px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; }
 .sub-plan:hover { border-color: var(--ink); }
-.sub-plan:has(input:checked) { border-color: var(--blue); border-inline-start-width: 4px; padding-inline-start: 13px; background: var(--blue-soft); }
-.sub-plan input { width: 20px; height: 20px; margin: 0; accent-color: var(--blue); }
+.sub-plan:has(input:checked) { border-color: var(--accent); border-inline-start-width: 4px; padding-inline-start: 13px; background: var(--accent-soft); }
+.sub-plan input { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); }
 .sub-plan-name { font-weight: 600; display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; }
-.sub-save { padding: 1px 8px; background: var(--blue); color: var(--on-blue); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.02em; }
+.sub-save { padding: 1px 8px; background: var(--accent); color: var(--on-accent); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.02em; }
 .sub-plan-price { color: var(--muted); white-space: nowrap; }
 .sub-plan-price strong { color: var(--ink); font-family: var(--font-head); font-size: 1.35rem; font-weight: 700; }
 .sub-main .account-primary { margin-top: 14px; }

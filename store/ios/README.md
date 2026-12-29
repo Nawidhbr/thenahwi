@@ -252,23 +252,23 @@ the native bridge) and part 7 and 8 of `npm run check:payments` (buying through 
 
 ## The look ("Atlas", since 2 December 2026)
 
-The app has the site's look, so the parts that are the app's own follow the house style "Atlas" (white ground, ink, one
-blue; `docs/redesign-atlas.md`, "Apps and icons"):
+The app has the site's look, so the parts that are the app's own follow the house style "Atlas" (white ground, a
+deep green bar, green and gold; `docs/knowledge-base.md`, "House style"):
 
-- **The icon** is the site's: the header's mark, an ink square (`#0b1220`) with the letter nūn in white, full bleed
+- **The icon** is the site's: the logo, a deep green square (`#0d3b29`) with the letter nūn in white, full bleed
   (iOS rounds the corners). It is made with the site's icons and favicon by `apps/web/scripts/make-icons.mjs` (from the
   repository root: `node apps/web/scripts/make-icons.mjs`), which writes `AppIcon.appiconset/AppIcon-512@2x.png`
   (1024×1024, no transparency). iOS makes the dark and tinted versions itself; the icon is dark already.
 - **The launch screen** (`LaunchScreen.storyboard`, also shown for 1.5 s by `@capacitor/splash-screen`): the launch
   image `Splash.imageset` (2732×2732, shown cropped to the screen) is the mark small in the middle of the white ground,
-  and in dark mode on `#0b1220` the mark as the dark header draws it (a light square, the letter dark); the colour under
-  it is `SplashBackground.colorset` (white, `#0b1220` in dark mode). Both are made by `make-icons.mjs` from the tokens
+  and in dark mode on `#0b1511` the mark as the header's bar shows it (a white square, the letter green); the colour under
+  it is `SplashBackground.colorset` (white, `#0b1511` in dark mode). Both are made by `make-icons.mjs` from the tokens
   in `global.css`. `capacitor.config.json` gives the splash screen no colour of its own, so the launch screen's colour
   with its dark variant stays (the plug-in takes only one colour for both modes).
-- **The web view** is white under the page (`ios.backgroundColor`), the colour of the header.
-- **The status bar**: the page reaches up behind it and the clock is dark over the white header, light over the dark
-  one (`lib/app-ios.ts`, `e2e/app-ios.spec.ts`).
-- **Notifications**: `LocalNotifications.iconColor` is the Atlas blue `#0f5e9c`. iOS itself shows a notification with
+- **The web view** is white under the page (`ios.backgroundColor`), the colour of the page's ground.
+- **The status bar**: the page reaches up behind it and the clock is light over the green bar, in both
+  modes (`lib/app-ios.ts`, `e2e/app-ios.spec.ts`).
+- **Notifications**: `LocalNotifications.iconColor` is the site's green `#14613f`. iOS itself shows a notification with
   the app's icon and does not use this colour (the plug-in uses it on Android only); it is set so the config has no
   colour of the old look.
 - **The offline page** (`www/offline.html`) has the Atlas colours and the header's mark, light and dark.

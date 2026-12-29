@@ -24,26 +24,26 @@
 .home-figures dd { font-size: clamp(1.6rem, 1.3rem + 1vw, 2rem); }
 @media (max-width: 560px) { .home-figures { grid-template-columns: repeat(2, minmax(0, 1fr)); } .home-figures > div:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 
-/* The timeline of the grammarians: an ink axis, a blue dot at each year of death, the names in the title face. */
+/* The timeline of the grammarians: an ink axis, a green dot at each year of death, the names in the title face. */
 .timeline-svg { display: block; overflow: visible; direction: ltr; margin-top: 8px; }
 .timeline-svg text { unicode-bidi: plaintext; }
 .tl-axis { stroke: var(--ink); stroke-width: 2; }
 .tl-tick { stroke: var(--ink); stroke-width: 1; }
 .tl-scale { font-family: var(--font-body); font-size: 12px; fill: var(--muted); }
-.tl-dot { fill: var(--blue); stroke: var(--ground); stroke-width: 3; }
+.tl-dot { fill: var(--accent); stroke: var(--ground); stroke-width: 3; }
 .tl-name { font-family: var(--font-head); font-size: 13.5px; font-weight: 600; fill: var(--ink); }
 .tl-year { font-family: var(--font-body); font-size: 13px; fill: var(--muted); font-variant-numeric: tabular-nums; }
 .timeline-svg a { text-decoration: none; }
-.timeline-svg a:hover .tl-name, .timeline-svg a:focus-visible .tl-name { fill: var(--blue); text-decoration: underline; }
-.timeline-svg a:hover .tl-dot, .timeline-svg a:focus-visible .tl-dot { fill: var(--blue-ink); }
-.timeline-svg a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.timeline-svg a:hover .tl-name, .timeline-svg a:focus-visible .tl-name { fill: var(--accent); text-decoration: underline; }
+.timeline-svg a:hover .tl-dot, .timeline-svg a:focus-visible .tl-dot { fill: var(--accent-ink); }
+.timeline-svg a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* On a narrow screen the same as a list down an axis. */
 .tl-list { display: none; list-style: none; margin: 8px 0 0; padding: 0; border-inline-start: 2px solid var(--ink); }
 .tl-list li { position: relative; }
-.tl-list li::before { content: ""; position: absolute; inset-inline-start: -8px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 3px var(--bg); }
+.tl-list li::before { content: ""; position: absolute; inset-inline-start: -8px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--bg); }
 .tl-list a { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); align-items: center; gap: 12px; min-height: 48px; padding-inline-start: 20px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hairline); }
 .tl-list li:last-child a { border-bottom: 0; }
-.tl-list a:hover strong { color: var(--blue); }
+.tl-list a:hover strong { color: var(--accent); }
 .tl-list-year { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
 .tl-list strong { font-weight: 600; }
 @media (max-width: 900px) {
@@ -54,7 +54,7 @@
 /* The handbooks: a table; on a phone each book becomes a block (title and tags, author and year, the Arabic). */
 .home-book-list .hb-book .name { font-size: 1.05rem; }
 .home-book-list .hb-author a { color: var(--ink); text-decoration: none; }
-.home-book-list .hb-author a:hover { color: var(--blue); text-decoration: underline; }
+.home-book-list .hb-author a:hover { color: var(--accent); text-decoration: underline; }
 .home-book-list .hb-ar { font-size: 1.3rem; }
 /* The Arabic title at the end of its row, under its head, in both directions (base.css: td.kufi keeps the page's
    direction). */

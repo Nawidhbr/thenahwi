@@ -1,5 +1,9 @@
 # The redesign "Atlas" (design B, chosen by the owner on 1 December 2026)
 
+**The colours in this document are the first ones (ink and blue). Since 29 December 2026 they are "Madrasa green": see
+`docs/knowledge-base.md`, "House style", and `global.css`. The layout, the type and the rules below still hold; where it
+says `--blue`, read `--accent`.**
+
 The owner chose design B, "Atlas", from three designs on a canvas
 (https://claude.ai/artifact/VcHnvFcQ7pGhXM5miMCW6D). The designs are also on disk:
 `/home/claude/design-nahwi/project/B-Home.dc.html`, `B-Lesson.dc.html`, `B-Scholar.dc.html` and `B-Entry.dc.html`.

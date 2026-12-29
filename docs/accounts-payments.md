@@ -31,7 +31,7 @@ they say otherwise. `docs/setup-new-site.md` says in which order to turn them on
   with `?code=`). It offers save now, a password to set, sign out (progress stays on the device), download my data and
   delete my account. It is laid out in Atlas (`atlas/account.css`, since 1 December 2026): a soft panel (what an account
   gives as a list under an ink rule, or the initial on an ink square and the address of who is signed in) beside the
-  form, or the progress as two figures; each later part under an ink rule; square buttons, the main one blue, Google and
+  form, or the progress as two figures; each later part under an ink rule; square buttons, the main one green, Google and
   Apple outlined.
 - The session is in localStorage (`nahwi-auth`, no cookie). `components/AccountSync.astro` on every page loads
   `lib/account-sync.ts` only when that key exists, so other readers download nothing more. It merges scores, seen
@@ -191,10 +191,10 @@ access on one site has it on the other. How:
   `scripts/checkout.ts`). Signed out, free, ended or not yet known: the buttons as before. The access note never shows
   to such a reader (it stands only on a page locked by access). Tested in `npm run check:payments`.
 - The look (Atlas, `atlas/account.css`): the pricing page has a soft band with the h1, then the three levels side by
-  side under an ink rule, full access on the soft ground under a blue rule; the questions are rows that open. The
+  side under an ink rule, full access on the soft ground under a green rule; the questions are rows that open. The
   subscribe, support and App Store windows are square with a hairline and one shadow, a soft panel beside the steps (a
-  sheet from the bottom on phones, clear of the home indicator), the plans as bordered answers, the chosen one blue-soft
-  with a blue rule at its start. The access note is an ink panel (`.panel-deep`) with the main action blue.
+  sheet from the bottom on phones, clear of the home indicator), the plans as bordered answers, the chosen one in soft green
+  with a green rule at its start. The access note is a deep green panel (`.panel-deep`) with the main action gold.
 - Paddle.js loads from cdn.paddle.com, allowed in the CSP (script, style, img, frame buy.paddle.com, connect
   *.paddle.com; `payment` allowed for buy.paddle.com; the opener policy is same-origin-allow-popups for the payment
   pop-ups), with the public client-side token in `pricing.json`.
