@@ -55,7 +55,7 @@
   :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru)) .site-nav { gap: 4px 18px; }
 }
 @media (min-width: 901px) and (max-width: 1060px) {
-  :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru), :lang(fa)) .site-bar { flex-wrap: wrap; row-gap: 0; }
+  :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru), :lang(fa)) .site-bar { flex-wrap: wrap; row-gap: 0; padding-top: 10px; }
   :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru), :lang(fa)) .site-nav { order: 1; flex-basis: 100%; }
   :root:is(:lang(nl), :lang(fr), :lang(id), :lang(tr), :lang(ru), :lang(fa)) .site-nav a { min-height: 44px; }
 }
