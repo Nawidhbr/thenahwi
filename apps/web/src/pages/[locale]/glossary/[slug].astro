@@ -33,7 +33,7 @@ const ui = t(locale);
 const G = ui.kb.glossary;
 const cats = G.categories as Record<string, string>;
 const path = kbPath.glossary(locale, c.slug);
-const title = conceptTitle(c, G);
+const title = conceptTitle(c, G, locale);
 const related = c.related.map((s) => concepts.find((x) => x.slug === s)).filter((x): x is BackgroundConcept => !!x);
 const term = c.term ? localTerms(locale).find((x) => x.slug === c.term) : undefined;
 const books = c.books.map(kbBook).filter((b) => b !== undefined);

@@ -74,7 +74,10 @@ const path = kbPath.scholar(locale, p.slug);
 // apart and keeps the title of one scholar different in each language, where the Latin name alone is the same.
 const diedShort = p.died ? shortDied(p.died, locale) : "";
 const withDate = diedShort ? `${shortName(p)} (${B.died} ${diedShort})` : "";
-const pageTitle = withDate && withDate.length <= 51 ? withDate : shortName(p);
+const dated = withDate && withDate.length <= 51 ? withDate : shortName(p);
+// With what the page gives, where it has a list of his works and the title still fits a search result.
+const withWorks = works.length > 0 ? fmt(ui.kb.scholar.pageTitle, { name: dated }) : dated;
+const pageTitle = withWorks.length <= 65 ? withWorks : dated;
 const diedFact = p.died ? (locale === "en" ? p.died.split(/ \(/)[0] : diedShort) : "";
 const place = lastPlace(p);
 const from = p.places.length > 1 ? p.places[0].replace(/\s*\(.*\)\s*$/, "") : "";

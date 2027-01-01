@@ -155,7 +155,9 @@ pipeline is in `docs/news.md`.
     the lessons' tests by id (`quiz`), answered on the page and kept nowhere (`components/ConceptQuiz.astro`). Both come from
     the primers, so they are there in every language the lessons are in (a passage without a translation is left out);
   - at the side the lessons on it (`lessons`), the lesson of al-Mabādiʾ (`term`), related concepts and handbooks.
-  Its search title is the word as it is typed in Latin letters and in Arabic, with what the page gives (`conceptTitle`).
+  Its search title is its name in the page's language with the term in Latin letters, and what the page gives
+  (`conceptTitle`: "Broken plural (jam' taksir) in Arabic: meaning and examples"): Search Console shows that readers look
+  for the word of their own language as well as for the term.
   In another language the parts a translation does not have yet are left out, not shown in English (`conceptIn` in
   `packages/content/src/index.ts`). `scripts/validate.ts` checks every reference, and that a translation keeps the lists.
   The category `jargon` holds the words of the commentaries and of the Baṣran–Kūfan debate (samāʿ, qiyās, ʿilla, taqdīr,

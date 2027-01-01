@@ -46,9 +46,8 @@ export const conceptQuestions = (c: BackgroundConcept, locale: string) =>
     return q ? [q] : [];
   });
 
+/** Arabic letters as readers type them: without the vowel marks. */
 const bare = (s: string) => s.normalize("NFC").replace(/[\u064B-\u0652\u0670\u0640]/g, "");
-/** The Arabic as readers type it: without its vowel marks. */
-export const bareArabic = (c: Pick<BackgroundConcept, "arabic">) => bare(c.arabic);
 /** The word as readers of Latin letters type it: the transliteration without the article, with a capital. */
 export const shortTerm = (c: Pick<BackgroundConcept, "transliteration">) => {
   const x = c.transliteration.replace(/^al-/, "");
@@ -56,13 +55,15 @@ export const shortTerm = (c: Pick<BackgroundConcept, "transliteration">) => {
 };
 
 /**
- * The search title of a concept: the word as it is typed in Latin letters and in Arabic, and what the page gives. The
- * longest of the forms that fits what a result shows (65 characters).
+ * The search title of a concept: its name in the page's language with the Arabic term in Latin letters (people look for
+ * "broken plural" as much as for "jam' taksir"), and what the page gives. The longest of the forms that fits what a
+ * result shows (65 characters). In English without the article, in Arabic letters without the vowel marks: as typed.
  */
-export function conceptTitle(c: BackgroundConcept, G: { pageTitle: string; pageTitleShort: string }): string {
+export function conceptTitle(c: BackgroundConcept, G: { pageTitle: string; pageTitleShort: string }, locale: string): string {
   if (c.title) return c.title;
-  const v = { name: c.name, term: shortTerm(c), arabic: bareArabic(c) };
-  return [fmt(G.pageTitle, v), fmt(G.pageTitleShort, v)].find((x) => x.length <= 65) ?? (c.name.length <= 65 ? c.name : v.term);
+  const typed = locale === "en" ? c.name.replace(/^The (\p{L})/u, (_, a: string) => a.toLocaleUpperCase("en")) : c.name;
+  const name = bare(typed);
+  return [fmt(G.pageTitle, { name }), fmt(G.pageTitleShort, { name }), name].find((x) => x.length <= 65) ?? shortTerm(c);
 }
 /** The description for a search result: the definition, and what else the page has where there is room. */
 export function conceptDescription(c: BackgroundConcept, more: string): string {
